@@ -1,5 +1,6 @@
 import { getTranslation, getLang } from '../utils/i18n.js';
 import { renderDsIcon } from '../utils/designSystemIcons.js';
+import { getJuletraeetT } from '../utils/juletraeet_translations.js';
 
 /**
  * SangeMenuView - Hub for danske sange og deres interaktive vrimlebilleder.
@@ -172,6 +173,11 @@ export function renderSangeMenuView(container, navigateFn) {
             color: #fde047;
         }
 
+        .badge-scene-juletrae {
+            border-color: #ef4444;
+            color: #fca5a5;
+        }
+
         .scene-card-content {
             padding: 1.4rem 1.5rem 1.6rem;
             display: flex;
@@ -260,7 +266,7 @@ export function renderSangeMenuView(container, navigateFn) {
         }</p>
         <div class="hub-facts-badge">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-            <span>${isEn ? '2 interactive song scenes with wimmelbilder' : '2 sange med hver sit vrimlebillede · Billedjagt · Udtale & Grammatik'}</span>
+            <span>${isEn ? '3 interactive song scenes with wimmelbilder' : '3 sange med hver sit vrimlebillede · Billedjagt · Udtale & Grammatik'}</span>
         </div>
     `;
     viewContainer.appendChild(hero);
@@ -314,6 +320,30 @@ export function renderSangeMenuView(container, navigateFn) {
     `;
     cardGodmorgen.onclick = () => navigateFn('sang_godmorgen_lille_land');
     grid.appendChild(cardGodmorgen);
+
+    // 3. Song 3: Juletræet med sin pynt
+    const jtT = getJuletraeetT(getLang());
+    const cardJuletrae = document.createElement('div');
+    cardJuletrae.className = 'scene-card';
+    cardJuletrae.innerHTML = `
+        <div class="scene-card-img-wrap">
+            <img src="assets/sang_juletraeet_pynt_vrimmel.jpg?v=2" alt="Juletræet med sin pynt vrimlebillede" class="scene-card-img">
+            <div class="scene-pill-badge badge-scene-juletrae">
+                ${renderDsIcon('star', '', { size: 14 })} ${jtT.ui.menuBadge}
+            </div>
+        </div>
+        <div class="scene-card-content">
+            <h3>
+                ${renderDsIcon('star', '', { size: 24 })}
+                <span>Juletræet med sin pynt</span>
+            </h3>
+            <button type="button" class="scene-action-btn">
+                ${jtT.ui.menuBtn} →
+            </button>
+        </div>
+    `;
+    cardJuletrae.onclick = () => navigateFn('sang_juletraeet_pynt');
+    grid.appendChild(cardJuletrae);
 
     viewContainer.appendChild(grid);
     container.appendChild(viewContainer);

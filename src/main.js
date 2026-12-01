@@ -101,6 +101,7 @@ import { renderHistorierMenuView } from './views/HistorierMenuView.js';
 import { renderSangeMenuView } from './views/SangeMenuView.js';
 import { renderSangEnebaerbuskView } from './views/SangEnebaerbuskView.js';
 import { renderSangGodmorgenLilleLandView } from './views/SangGodmorgenLilleLandView.js';
+import { renderSangJuletraeetPyntView } from './views/SangJuletraeetPyntView.js';
 import { renderHistorierSygdomJobView } from './views/HistorierSygdomJobView.js';
 import { renderHCAndersenView } from './views/HCAndersenView.js';
 import { installGlobalVrimmelStandard } from './utils/vrimmelPegefeltStandard.js';
@@ -504,6 +505,9 @@ export function navigate(viewTarget, extraData = {}, skipHashUpdate = false) {
   } else if (viewTarget === 'sang_godmorgen_lille_land' || viewTarget === 'sang_godmorgen') {
     appState.currentView = 'sang_godmorgen_lille_land';
     renderSangGodmorgenLilleLandView(appDiv, navigate, extraData);
+  } else if (viewTarget === 'sang_juletraeet_pynt' || viewTarget === 'sang_juletraeet') {
+    appState.currentView = 'sang_juletraeet_pynt';
+    renderSangJuletraeetPyntView(appDiv, navigate, extraData);
   } else if (viewTarget === 'hc_andersen_eventyr' || viewTarget === 'hc_andersen_menu' || viewTarget === 'hc_andersen') {
     appState.currentView = 'hc_andersen_eventyr';
     renderHCAndersenView(appDiv, navigate, extraData);

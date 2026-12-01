@@ -1,5 +1,6 @@
 import { getLang } from '../utils/i18n.js';
 import { getJuletraeetT, RTL_LANGS } from '../utils/juletraeet_translations.js';
+import { getJuletraeetTab4T } from '../utils/juletraeet_tab4_i18n.js';
 
 /**
  * SangJuletraeetPyntView.js
@@ -472,120 +473,231 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
         .jt-det-fb.ok { color: #4ade80; }
         .jt-det-fb.no { color: #fca5a5; }
 
-        /* Tab 4: Sætningsbygger */
+        /* Tab 4: Sætningsopbygning via spørgsmål (stillads til Fane 5) */
         .jt-puzzle-card {
-            background: rgba(15, 23, 42, 0.82);
+            background: rgba(15, 23, 42, 0.84);
             border: 1px solid rgba(255, 255, 255, 0.12);
-            border-radius: 14px;
+            border-radius: 15px;
             padding: 1.1rem 1.2rem;
-            margin-bottom: 0.95rem;
+            margin-bottom: 1rem;
         }
-        .jt-puzzle-tray {
-            min-height: 46px;
-            background: #0c1424;
+        .jt-qslots-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 0.55rem;
+            margin: 0.75rem 0;
+        }
+        .jt-qslot {
+            background: #0b1220;
             border: 1.5px dashed rgba(148, 163, 184, 0.3);
             border-radius: 10px;
-            padding: 0.45rem 0.65rem;
+            padding: 0.55rem 0.7rem;
+            min-height: 62px;
             display: flex;
-            flex-wrap: wrap;
-            gap: 0.4rem;
-            align-items: center;
-            margin: 0.6rem 0;
+            flex-direction: column;
+            justify-content: center;
+            gap: 0.25rem;
+            transition: all 0.18s ease;
+        }
+        .jt-qslot.active-step {
+            border-style: solid;
+            border-color: #38bdf8;
+            background: rgba(14, 165, 233, 0.12);
+            box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.25);
+        }
+        .jt-qslot.filled-1 { border-style: solid; border-color: #38bdf8; background: rgba(56, 189, 248, 0.14); }
+        .jt-qslot.filled-2 { border-style: solid; border-color: #4ade80; background: rgba(34, 197, 94, 0.14); }
+        .jt-qslot.filled-3 { border-style: solid; border-color: #fb923c; background: rgba(249, 115, 22, 0.14); }
+        .jt-qslot.filled-4 { border-style: solid; border-color: #c084fc; background: rgba(168, 85, 247, 0.14); }
+        .jt-qslot-q {
+            font-size: 0.74rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            color: #94a3b8;
+        }
+        .jt-qslot.active-step .jt-qslot-q { color: #7dd3fc; }
+        .jt-qslot-val {
+            font-size: 0.94rem;
+            font-weight: 800;
+            color: #ffffff;
+        }
+        .jt-qslot-empty {
+            font-size: 0.8rem;
+            color: #475569;
+            font-style: italic;
         }
         .jt-word-row {
             display: flex;
             flex-wrap: wrap;
             gap: 0.45rem;
-            margin-top: 0.5rem;
+            margin-top: 0.55rem;
         }
         .jt-word-btn {
             background: #1e293b;
             border: 1px solid rgba(255, 255, 255, 0.18);
             color: #f8fafc;
-            border-radius: 8px;
-            padding: 0.42rem 0.8rem;
+            border-radius: 9px;
+            padding: 0.45rem 0.85rem;
             font-size: 0.9rem;
             font-weight: 700;
             cursor: pointer;
+            transition: all 0.15s ease;
         }
-        .jt-word-btn:hover { border-color: #38bdf8; }
-        .jt-word-btn.used { opacity: 0.28; pointer-events: none; }
-
-        /* Tab 5: Parring */
-        .jt-match-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 0.9rem;
-        }
-        @media (max-width: 680px) {
-            .jt-match-grid { grid-template-columns: 1fr; }
-        }
-        .jt-match-col {
-            display: flex;
-            flex-direction: column;
-            gap: 0.5rem;
-        }
-        .jt-match-btn {
-            background: rgba(15, 23, 42, 0.8);
-            border: 1.5px solid rgba(255, 255, 255, 0.14);
-            color: #f1f5f9;
-            border-radius: 11px;
-            padding: 0.72rem 0.95rem;
-            text-align: left;
-            font-size: 0.9rem;
-            font-weight: 600;
-            cursor: pointer;
-            transition: all 0.16s ease;
-        }
-        .jt-match-btn.selected { border-color: #38bdf8; background: rgba(14, 165, 233, 0.22); }
-        .jt-match-btn.matched { border-color: #22c55e; background: rgba(34, 197, 94, 0.18); color: #bbf7d0; pointer-events: none; }
-        .jt-match-btn.wrong { border-color: #ef4444; background: rgba(239, 68, 68, 0.2); }
-
-        /* Tab 6: Samtale */
-        .jt-chat-card {
-            background: rgba(15, 23, 42, 0.82);
-            border: 1px solid rgba(255, 255, 255, 0.12);
+        .jt-word-btn:hover { border-color: #38bdf8; background: #26354d; }
+        .jt-word-btn.used { opacity: 0.25; pointer-events: none; }
+        .jt-word-btn.wrong-shake { border-color: #ef4444; background: rgba(239, 68, 68, 0.22); }
+        .jt-bridge-cta {
+            margin-top: 1.2rem;
+            padding: 1rem 1.2rem;
             border-radius: 14px;
-            padding: 1.1rem 1.2rem;
-            margin-bottom: 0.95rem;
-        }
-        .jt-chat-q {
-            font-size: 1.05rem;
-            font-weight: 800;
-            color: #7dd3fc;
-            margin: 0 0 0.35rem;
-        }
-        .jt-chat-sub {
-            font-size: 0.85rem;
-            color: #94a3b8;
-            margin: 0 0 0.7rem;
-        }
-        .jt-starter-btn {
-            background: #172133;
-            border: 1px solid rgba(56, 189, 248, 0.28);
-            color: #e2e8f0;
-            border-radius: 9px;
-            padding: 0.45rem 0.8rem;
-            font-size: 0.86rem;
-            font-weight: 600;
-            cursor: pointer;
-            margin: 0 0.4rem 0.4rem 0;
-        }
-        .jt-starter-btn:hover { background: rgba(14, 165, 233, 0.22); color: #ffffff; }
-        .jt-answer-preview {
-            margin-top: 0.6rem;
-            padding: 0.65rem 0.85rem;
-            border-radius: 9px;
-            background: #0c1424;
-            border: 1px solid rgba(56, 189, 248, 0.25);
-            color: #f8fafc;
-            font-size: 0.94rem;
-            min-height: 2.4rem;
+            background: rgba(14, 165, 233, 0.14);
+            border: 1px solid rgba(56, 189, 248, 0.4);
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 0.5rem;
+            flex-wrap: wrap;
+            gap: 0.75rem;
         }
+
+        /* Tab 5: Samtale-puslesætninger (samme 4-boksers model som Godmorgen, lille land) */
+        .jt-samtale-intro {
+            background: rgba(15, 23, 42, 0.82);
+            border: 1px solid rgba(56, 189, 248, 0.25);
+            border-radius: 14px;
+            padding: 1rem 1.2rem;
+            margin-bottom: 1.1rem;
+        }
+        .jt-samtale-intro h2 {
+            margin: 0 0 0.25rem;
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: #ffffff;
+        }
+        .jt-samtale-intro p {
+            margin: 0;
+            font-size: 0.88rem;
+            color: #cbd5e1;
+            line-height: 1.45;
+        }
+        .jt-samtale-card {
+            background: rgba(15, 23, 42, 0.86);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 16px;
+            padding: 1.15rem 1.25rem;
+            margin-bottom: 1.15rem;
+        }
+        .jt-samtale-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+            margin-bottom: 0.8rem;
+        }
+        .jt-samtale-qwrap {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+            flex: 1;
+            min-width: 220px;
+        }
+        .jt-samtale-qnum {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background: rgba(56, 189, 248, 0.2);
+            border: 1px solid #38bdf8;
+            color: #7dd3fc;
+            font-weight: 900;
+            font-size: 0.85rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .jt-chat-q {
+            font-size: 1.04rem;
+            font-weight: 800;
+            color: #f8fafc;
+            margin: 0;
+        }
+        .jt-assembled-box {
+            background: #0b1220;
+            border: 1.5px solid rgba(56, 189, 248, 0.3);
+            border-radius: 12px;
+            padding: 0.85rem 1rem;
+            margin-bottom: 0.9rem;
+        }
+        .jt-assembled-text {
+            font-size: 1.05rem;
+            line-height: 1.65;
+            font-weight: 700;
+            margin-bottom: 0.65rem;
+            color: #f8fafc;
+        }
+        .jt-piece { padding: 0.08rem 0.28rem; border-radius: 5px; }
+        .jt-piece-1 { color: #7dd3fc; background: rgba(56, 189, 248, 0.14); }
+        .jt-piece-2 { color: #86efac; background: rgba(34, 197, 94, 0.14); }
+        .jt-piece-3 { color: #fdba74; background: rgba(249, 115, 22, 0.14); }
+        .jt-piece-4 { color: #d8b4fe; background: rgba(168, 85, 247, 0.14); }
+        .jt-assembled-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+        }
+        .jt-slot-row {
+            margin-bottom: 0.7rem;
+        }
+        .jt-slot-row:last-child { margin-bottom: 0; }
+        .jt-slot-head {
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+            margin-bottom: 0.4rem;
+            font-size: 0.82rem;
+            font-weight: 800;
+        }
+        .jt-slot-num {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.72rem;
+            font-weight: 900;
+            color: #0b1220;
+        }
+        .jt-slot-num-1 { background: #38bdf8; }
+        .jt-slot-num-2 { background: #4ade80; }
+        .jt-slot-num-3 { background: #fb923c; }
+        .jt-slot-num-4 { background: #c084fc; }
+        .jt-slot-label-1 { color: #7dd3fc; }
+        .jt-slot-label-2 { color: #86efac; }
+        .jt-slot-label-3 { color: #fdba74; }
+        .jt-slot-label-4 { color: #d8b4fe; }
+        .jt-slot-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+        }
+        .jt-slot-chip {
+            background: #172133;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            color: #cbd5e1;
+            border-radius: 9px;
+            padding: 0.4rem 0.78rem;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+        .jt-slot-chip:hover { color: #ffffff; border-color: rgba(255, 255, 255, 0.35); }
+        .jt-slot-chip.slot-active-1 { background: rgba(14, 165, 233, 0.28); border-color: #38bdf8; color: #ffffff; }
+        .jt-slot-chip.slot-active-2 { background: rgba(34, 197, 94, 0.25); border-color: #4ade80; color: #ffffff; }
+        .jt-slot-chip.slot-active-3 { background: rgba(249, 115, 22, 0.25); border-color: #fb923c; color: #ffffff; }
+        .jt-slot-chip.slot-active-4 { background: rgba(168, 85, 247, 0.25); border-color: #c084fc; color: #ffffff; }
     `;
     viewContainer.appendChild(style);
 
@@ -616,24 +728,15 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
     });
     viewContainer.appendChild(switcher);
 
-    // Hero Header
+    // Hero Header (skåret ind til benet — info står kun én gang)
     const hero = document.createElement('div');
     hero.className = 'jt-hero';
     hero.innerHTML = `
         <div class="jt-hero-badge">${t.heroBadge}</div>
         <h1>Juletræet med sin pynt</h1>
-        <p ${dirAttr}>${t.heroDesc}</p>
+        <p ${dirAttr}>${t.creditTitle}</p>
     `;
     viewContainer.appendChild(hero);
-
-    // Credit Banner
-    const creditBanner = document.createElement('div');
-    creditBanner.className = 'jt-credit-banner';
-    creditBanner.innerHTML = `
-        <div class="jt-credit-title" ${dirAttr}>${t.creditTitle}</div>
-        <div class="jt-credit-sub" ${dirAttr}>${t.creditSub}</div>
-    `;
-    viewContainer.appendChild(creditBanner);
 
     // Monochrome SVG Icons
     const monoSvgs = {
@@ -651,7 +754,6 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
         { id: 'tab_sang', icon: monoSvgs.music, label: t.tabs.tab_sang },
         { id: 'tab_detektiv', icon: monoSvgs.search, label: t.tabs.tab_detektiv },
         { id: 'tab_saetning', icon: monoSvgs.puzzle, label: t.tabs.tab_saetning },
-        { id: 'tab_tradition', icon: monoSvgs.star, label: t.tabs.tab_tradition },
         { id: 'tab_samtale', icon: monoSvgs.chat, label: t.tabs.tab_samtale }
     ];
 
@@ -682,11 +784,29 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
     }
 
     // =========================================================================
-    // DATA: 12 PEGEFELTER PÅ VRIMLEBILLEDET (FORANKRET I ALLE 5 VERS)
+    // DATA: 12 PEGEFELTER PÅ VRIMLEBILLEDET (KRONOLOGISK FRA VERS 1 TIL VERS 5)
     // =========================================================================
     const christmasItems = [
         {
-            num: 1, id: 'stjerne', cat: 'pynt', catLabel: t.cats.pynt,
+            num: 1, id: 'familie', cat: 'natur', catLabel: t.cats.forventning,
+            quote: '»Juletræet med sin pynt venter på, vi får begyndt.« (1. vers)',
+            title: t.items.familie.title,
+            vocab: 'at vente på · at begynde → får begyndt · aldrig · grønt · kønt',
+            desc: t.items.familie.desc,
+            saetning: 'Juletræet står klar og venter på, at familien får begyndt.',
+            x: 20, y: 46
+        },
+        {
+            num: 2, id: 'skovbund', cat: 'magi', catLabel: t.cats.magi,
+            quote: '»Aldrig har det vær’t så grønt, aldrig har det vær’t så kønt.« (1. vers)',
+            title: t.items.skovbund.title,
+            vocab: 'en grankogle · en gren · en gave → gaver · vær’t (været)',
+            desc: t.items.skovbund.desc,
+            saetning: 'Under træet ligger både gaver, nødder og små grankogler fra skoven.',
+            x: 46, y: 92
+        },
+        {
+            num: 3, id: 'stjerne', cat: 'pynt', catLabel: t.cats.pynt,
             quote: '»Og fra selve himlen gled vist den store stjerne ned.« (1. vers)',
             title: t.items.stjerne.title,
             vocab: 'en stjerne → stjernen · himlen · at glide → gled (datid) · vist (måske)',
@@ -695,16 +815,7 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
             x: 50, y: 10
         },
         {
-            num: 2, id: 'lys', cat: 'magi', catLabel: t.cats.magi,
-            quote: '»og når alle lys er tændt, og her lugter brunt og brændt, er det som en sommerdag der, hvor træet kommer fra.« (3. vers)',
-            title: t.items.lys.title,
-            vocab: 'et lys → lysene · at tænde → tændt · at lugte brunt og brændt · en sommerdag',
-            desc: t.items.lys.desc,
-            saetning: 'Når alle lys er tændt, dufter stuen som en varm sommerdag i skoven.',
-            x: 41, y: 26
-        },
-        {
-            num: 3, id: 'hjerter', cat: 'pynt', catLabel: t.cats.pynt,
+            num: 4, id: 'hjerter', cat: 'pynt', catLabel: t.cats.pynt,
             quote: '»Hjerter klippet med en saks af den fingernemme slags« (2. vers)',
             title: t.items.hjerter.title,
             vocab: 'et hjerte → hjerter · at klippe → klippet · en saks · fingernem',
@@ -713,22 +824,13 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
             x: 42, y: 50
         },
         {
-            num: 4, id: 'spind', cat: 'magi', catLabel: t.cats.magi,
-            quote: '»Alle vegne ud og ind glimrer edderkoppespind« (4. vers)',
-            title: t.items.spind.title,
-            vocab: 'alle vegne · at glimre · et edderkoppespind · sølvtråde / englehår',
-            desc: t.items.spind.desc,
-            saetning: 'Alle vegne mellem grenene glimrer det fine edderkoppespind.',
-            x: 56, y: 40
-        },
-        {
-            num: 5, id: 'spurv', cat: 'magi', catLabel: t.cats.magi,
-            quote: '»mon der ikke bor en spurv her i denne lille kurv?« (4. vers)',
-            title: t.items.spurv.title,
-            vocab: 'mon · en spurv · en kurv → kurven · at bo',
-            desc: t.items.spurv.desc,
-            saetning: 'Mon der bor en lille spurv her i denne flettede kurv?',
-            x: 56, y: 54
+            num: 5, id: 'saks_bord', cat: 'pynt', catLabel: t.cats.pynt,
+            quote: '»Hjerter klippet med en saks af den fingernemme slags« (2. vers)',
+            title: t.items.saks_bord.title,
+            vocab: 'en saks · glanspapir · nødder · grankogler · at lave julepynt',
+            desc: t.items.saks_bord.desc,
+            saetning: 'På bordet ligger saksen, rødt papir og nødder til julepynten.',
+            x: 11, y: 85
         },
         {
             num: 6, id: 'kraemmerhus', cat: 'pynt', catLabel: t.cats.pynt,
@@ -749,31 +851,31 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
             x: 63, y: 61
         },
         {
-            num: 8, id: 'saks_bord', cat: 'pynt', catLabel: t.cats.pynt,
-            quote: '»Hjerter klippet med en saks af den fingernemme slags« (2. vers)',
-            title: t.items.saks_bord.title,
-            vocab: 'en saks · glanspapir · nødder · grankogler · at lave julepynt',
-            desc: t.items.saks_bord.desc,
-            saetning: 'På bordet ligger saksen, rødt papir og nødder til julepynten.',
-            x: 11, y: 85
+            num: 8, id: 'lys', cat: 'magi', catLabel: t.cats.magi,
+            quote: '»og når alle lys er tændt, og her lugter brunt og brændt, er det som en sommerdag der, hvor træet kommer fra.« (3. vers)',
+            title: t.items.lys.title,
+            vocab: 'et lys → lysene · at tænde → tændt · at lugte brunt og brændt · en sommerdag',
+            desc: t.items.lys.desc,
+            saetning: 'Når alle lys er tændt, dufter stuen som en varm sommerdag i skoven.',
+            x: 41, y: 26
         },
         {
-            num: 9, id: 'familie', cat: 'natur', catLabel: t.cats.forventning,
-            quote: '»Juletræet med sin pynt venter på, vi får begyndt.« (1. vers)',
-            title: t.items.familie.title,
-            vocab: 'at vente på · at begynde → får begyndt · aldrig · grønt · kønt',
-            desc: t.items.familie.desc,
-            saetning: 'Juletræet står klar og venter på, at familien får begyndt.',
-            x: 20, y: 46
+            num: 9, id: 'spind', cat: 'magi', catLabel: t.cats.magi,
+            quote: '»Alle vegne ud og ind glimrer edderkoppespind« (4. vers)',
+            title: t.items.spind.title,
+            vocab: 'alle vegne · at glimre · et edderkoppespind · sølvtråde / englehår',
+            desc: t.items.spind.desc,
+            saetning: 'Alle vegne mellem grenene glimrer det fine edderkoppespind.',
+            x: 56, y: 40
         },
         {
-            num: 10, id: 'skovbund', cat: 'magi', catLabel: t.cats.magi,
-            quote: '»Aldrig har det vær’t så grønt, aldrig har det vær’t så kønt.« (1. vers)',
-            title: t.items.skovbund.title,
-            vocab: 'en grankogle · en gren · en gave → gaver · vær’t (været)',
-            desc: t.items.skovbund.desc,
-            saetning: 'Under træet ligger både gaver, nødder og små grankogler fra skoven.',
-            x: 46, y: 92
+            num: 10, id: 'spurv', cat: 'magi', catLabel: t.cats.magi,
+            quote: '»mon der ikke bor en spurv her i denne lille kurv?« (4. vers)',
+            title: t.items.spurv.title,
+            vocab: 'mon · en spurv · en kurv → kurven · at bo',
+            desc: t.items.spurv.desc,
+            saetning: 'Mon der bor en lille spurv her i denne flettede kurv?',
+            x: 56, y: 54
         },
         {
             num: 11, id: 'eg_og_boeg', cat: 'natur', catLabel: t.cats.natur,
@@ -803,7 +905,15 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
     panel1.dataset.panel = 'tab_vrimmel';
 
     let activeCat = 'alle';
-    let activeItemId = christmasItems[0].id;
+    const rawFocus = (extraData.focusWord || extraData.targetWord || '').toString().toLowerCase().trim();
+    const initialMatch = rawFocus
+        ? christmasItems.find(it =>
+            it.id === rawFocus ||
+            it.title.toLowerCase().includes(rawFocus) ||
+            it.vocab.toLowerCase().includes(rawFocus)
+        )
+        : null;
+    let activeItemId = initialMatch ? initialMatch.id : christmasItems[0].id;
     let pinsHidden = false;
 
     function renderPanel1() {
@@ -825,7 +935,7 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
                 <img src="assets/sang_juletraeet_pynt_vrimmel.jpg?v=2" alt="Juletræet med sin pynt vrimlebillede" class="jt-vrimmel-img" />
                 ${christmasItems.map(it => {
                     const dimmed = activeCat !== 'alle' && it.cat !== activeCat;
-                    return `<button type="button" class="jt-pin ${it.id === activeItemId ? 'active' : ''} ${dimmed ? 'dimmed' : ''}" style="left:${it.x}%; top:${it.y}%;" data-id="${it.id}" title="${it.title}">${it.num}</button>`;
+                    return `<button type="button" class="jt-pin ${it.id === activeItemId ? 'active' : ''} ${dimmed ? 'dimmed' : ''}" style="left:${it.x}%; top:${it.y}%;" data-id="${it.id}" data-word="${it.id}" title="${it.title}">${it.num}</button>`;
                 }).join('')}
             </div>
 
@@ -840,7 +950,6 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
                 <h3 class="jt-detail-title" ${dirAttr}>${currentItem.title}</h3>
                 <div class="jt-detail-quote jt-ltr">${currentItem.quote}</div>
                 <p class="jt-detail-desc" ${dirAttr}>${currentItem.desc}</p>
-                <p class="jt-detail-desc jt-ltr" style="color:#e0f2fe; font-weight:600;">${t.ui.example}: »${currentItem.saetning}«</p>
                 <div class="jt-detail-vocab jt-ltr"><strong>${t.ui.vocab}:</strong> ${currentItem.vocab}</div>
             </div>
 
@@ -869,6 +978,7 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
         panel1.querySelectorAll('[data-id]').forEach(el => {
             el.onclick = () => {
                 activeItemId = el.dataset.id;
+                history.replaceState(null, '', `#/${getLang()}/sang_juletraeet_pynt/ord/${encodeURIComponent(activeItemId)}`);
                 renderPanel1();
             };
         });
@@ -940,6 +1050,112 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
             speakDanish(v.lines.replace(/\n/g, '. '), btn, Number(btn.dataset.rate));
         };
     });
+
+    // 12 pusleopgaver (samme 4-pladsers spørgsmålsmodel som Min Sprogskole)
+    const t2q = getJuletraeetTab4T(lang);
+    const sangPuzzles = [
+        { verse: t.verseNums[0], slots: [t2q.q.hvem, t2q.q.goer_hvad, t2q.q.hvor, t2q.q.hvornaar_forrest.replace(/\s*\(.*?\)/, '')], target: ['Familien', 'venter', 'ved juletræet', 'juleaften'], pool: ['ved juletræet', 'juleaften', 'Familien', 'venter'] },
+        { verse: t.verseNums[0], slots: [t2q.q.hvad, t2q.q.goer_hvad, t2q.q.hvordan, t2q.q.hvor], target: ['Juletræet', 'står', 'grønt og kønt', 'i stuen'], pool: ['grønt og kønt', 'Juletræet', 'i stuen', 'står'] },
+        { verse: t.verseNums[0], slots: [t2q.q.hvor_forrest, t2q.q.goer_hvad_v2, t2q.q.hvad, t2q.q.hvor], target: ['Fra himlen', 'gled', 'den store stjerne', 'ned i toppen'], pool: ['den store stjerne', 'gled', 'Fra himlen', 'ned i toppen'] },
+        { verse: t.verseNums[1], slots: [t2q.q.hvem, t2q.q.goer_hvad, t2q.q.hvad, t2q.q.med_hvad], target: ['Børnene', 'klipper', 'røde julehjerter', 'med en saks'], pool: ['røde julehjerter', 'med en saks', 'Børnene', 'klipper'] },
+        { verse: t.verseNums[1], slots: [t2q.q.hvem, t2q.q.goer_hvad, t2q.q.hvad, t2q.q.hvor], target: ['De', 'lægger', 'saks og papir', 'på bordet'], pool: ['saks og papir', 'på bordet', 'De', 'lægger'] },
+        { verse: t.verseNums[1], slots: [t2q.q.hvad, t2q.q.goer_hvad, t2q.q.hvad, t2q.q.hvor], target: ['Kræmmerhuset', 'får', 'let en skavank', 'på hanken'], pool: ['let en skavank', 'Kræmmerhuset', 'på hanken', 'får'] },
+        { verse: t.verseNums[1], slots: [t2q.q.hvad, t2q.q.goer_hvad, t2q.q.hvordan, t2q.q.hvor], target: ['Kugler og flag', 'hænger', 'op og ned', 'på hele træet'], pool: ['op og ned', 'på hele træet', 'Kugler og flag', 'hænger'] },
+        { verse: t.verseNums[2], slots: [t2q.q.hvad, t2q.q.goer_hvad, t2q.q.hvordan, t2q.q.hvor], target: ['Alle lysene', 'brænder', 'varmt og roligt', 'på grenene'], pool: ['varmt og roligt', 'Alle lysene', 'på grenene', 'brænder'] },
+        { verse: t.verseNums[3], slots: [t2q.q.hvad, t2q.q.goer_hvad, t2q.q.hvordan, t2q.q.hvor], target: ['Sølvtrådene', 'glimrer', 'som edderkoppespind', 'mellem grenene'], pool: ['som edderkoppespind', 'mellem grenene', 'Sølvtrådene', 'glimrer'] },
+        { verse: t.verseNums[3], slots: [t2q.q.hvor_forrest, t2q.q.goer_hvad_v2, t2q.q.hvem, t2q.q.hvor], target: ['I den lille kurv', 'bor', 'der måske en spurv', 'midt på træet'], pool: ['der måske en spurv', 'bor', 'I den lille kurv', 'midt på træet'] },
+        { verse: t.verseNums[4], slots: [t2q.q.hvem, t2q.q.goer_hvad, t2q.q.hvem, t2q.q.hvor], target: ['Juletræet', 'hilser', 'os alle', 'fra eg og bøg'], pool: ['os alle', 'fra eg og bøg', 'Juletræet', 'hilser'] },
+        { verse: t.verseNums[4], slots: [t2q.q.hvad, t2q.q.goer_hvad, t2q.q.hvad, t2q.q.hvor], target: ['Solen', 'ønsker', 'os glædelig jul', 'fra sit skjul'], pool: ['os glædelig jul', 'Solen', 'fra sit skjul', 'ønsker'] }
+    ];
+
+    const sangPuzBox = document.createElement('div');
+    sangPuzBox.className = 'jt-puzzle-card';
+    sangPuzBox.style.marginTop = '1.25rem';
+    let sangPuzIdx = 0;
+    let sangPuzPlaced = [];
+    let sangPuzStatus = null;
+    const slotHex = ['#38bdf8', '#4ade80', '#fb923c', '#c084fc'];
+
+    function renderSangPuzzle() {
+        const puz = sangPuzzles[sangPuzIdx];
+        const fullTarget = puz.target.join(' ') + '.';
+        sangPuzBox.innerHTML = `
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.7rem;">
+                <div>
+                    <div style="font-weight:800; color:#7dd3fc; font-size:0.98rem;" ${dirAttr}>${t2q.introTitle}</div>
+                    <div style="font-size:0.8rem; color:#94a3b8;">${puz.verse}</div>
+                </div>
+                <span class="jt-detail-badge">${sangPuzIdx + 1} / ${sangPuzzles.length}</span>
+            </div>
+            <div class="jt-qslots-grid jt-ltr">
+                ${[0, 1, 2, 3].map(i => `
+                    <div class="jt-qslot" data-sp-rm="${i}" style="cursor:pointer; border-style:${sangPuzPlaced[i] ? 'solid' : 'dashed'}; border-color:${sangPuzPlaced[i] ? slotHex[i] : 'rgba(148,163,184,0.3)'};">
+                        <span class="jt-qslot-q" style="color:${slotHex[i]};" ${dirAttr}>${i + 1}. ${puz.slots[i]}</span>
+                        <span class="${sangPuzPlaced[i] ? 'jt-qslot-val' : 'jt-qslot-empty'}">${sangPuzPlaced[i] || '—'}</span>
+                    </div>
+                `).join('')}
+            </div>
+            <div class="jt-word-row jt-ltr" style="margin-bottom:0.8rem;">
+                ${puz.pool.map(w => `
+                    <button type="button" class="jt-word-btn ${sangPuzPlaced.includes(w) ? 'used' : ''}" data-sp-add="${w}">${w}</button>
+                `).join('')}
+            </div>
+            <div style="display:flex; gap:0.45rem; flex-wrap:wrap; align-items:center;">
+                <button type="button" class="jt-audio-btn" id="sp-check" ${sangPuzPlaced.length < 4 ? 'disabled style="opacity:0.45; cursor:not-allowed;"' : ''}>${lang === 'en' ? 'Check sentence' : 'Tjek sætning'}</button>
+                <button type="button" class="jt-pins-toggle" id="sp-clear">${t.ui.clear}</button>
+                ${sangPuzStatus === 'ok' ? `<button type="button" class="jt-audio-btn" id="sp-listen">${monoSvgs.audio} <span>${t.ui.listen}</span></button>` : ''}
+                <div style="margin-left:auto; display:flex; gap:0.4rem;">
+                    ${sangPuzIdx > 0 ? `<button type="button" class="jt-pins-toggle" id="sp-prev">←</button>` : ''}
+                    <button type="button" class="jt-audio-btn" id="sp-next">${sangPuzIdx < sangPuzzles.length - 1 ? (lang === 'en' ? 'Next puzzle →' : 'Næste pusleopgave →') : (lang === 'en' ? 'Start over' : 'Start forfra')}</button>
+                </div>
+            </div>
+            ${sangPuzStatus ? `<div style="margin-top:0.65rem; font-size:0.9rem; font-weight:700; color:${sangPuzStatus === 'ok' ? '#4ade80' : '#fca5a5'};" ${sangPuzStatus === 'ok' ? 'class="jt-ltr"' : dirAttr}>${sangPuzStatus === 'ok' ? `»${fullTarget}«` : t.ui.puzzleWrong}</div>` : ''}
+        `;
+
+        sangPuzBox.querySelectorAll('[data-sp-add]').forEach(btn => {
+            btn.onclick = () => {
+                if (sangPuzPlaced.length < 4 && !sangPuzPlaced.includes(btn.dataset.spAdd)) {
+                    sangPuzPlaced.push(btn.dataset.spAdd);
+                    sangPuzStatus = null;
+                    renderSangPuzzle();
+                }
+            };
+        });
+        sangPuzBox.querySelectorAll('[data-sp-rm]').forEach(slot => {
+            slot.onclick = () => {
+                const idx = Number(slot.dataset.spRm);
+                if (sangPuzPlaced[idx]) {
+                    sangPuzPlaced.splice(idx, 1);
+                    sangPuzStatus = null;
+                    renderSangPuzzle();
+                }
+            };
+        });
+        sangPuzBox.querySelector('#sp-check').onclick = () => {
+            if (sangPuzPlaced.length < 4) return;
+            sangPuzStatus = sangPuzPlaced.every((w, i) => w === puz.target[i]) ? 'ok' : 'wrong';
+            if (sangPuzStatus === 'ok') speakDanish(fullTarget, null, 0.9);
+            renderSangPuzzle();
+        };
+        sangPuzBox.querySelector('#sp-clear').onclick = () => {
+            sangPuzPlaced = [];
+            sangPuzStatus = null;
+            renderSangPuzzle();
+        };
+        const spListen = sangPuzBox.querySelector('#sp-listen');
+        if (spListen) spListen.onclick = (e) => speakDanish(fullTarget, e.currentTarget, 0.9);
+        const spPrev = sangPuzBox.querySelector('#sp-prev');
+        if (spPrev) spPrev.onclick = () => { sangPuzIdx--; sangPuzPlaced = []; sangPuzStatus = null; renderSangPuzzle(); };
+        sangPuzBox.querySelector('#sp-next').onclick = () => {
+            sangPuzIdx = (sangPuzIdx + 1) % sangPuzzles.length;
+            sangPuzPlaced = [];
+            sangPuzStatus = null;
+            renderSangPuzzle();
+        };
+    }
+    renderSangPuzzle();
+    panel2.appendChild(sangPuzBox);
+
     panelsHolder.appendChild(panel2);
 
     // =========================================================================
@@ -1018,255 +1234,510 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
     panelsHolder.appendChild(panel3);
 
     // =========================================================================
-    // TAB 4: SÆTNINGSBYGGER & PUSLESPIL (JUL & V2)
+    // TAB 4: SÆTNINGSOPBYGNING VIA SPØRGSMÅL (STILLADS TIL FANE 5)
+    // Konstaterende sætninger som man siger i stuen sammen med familien på billedet
     // =========================================================================
     const panel4 = document.createElement('div');
     panel4.className = `jt-panel ${currentTab === 'tab_saetning' ? 'active' : ''}`;
     panel4.dataset.panel = 'tab_saetning';
 
+    const t4 = getJuletraeetTab4T(lang);
     const puzzles = [
         {
             id: 'p1',
-            title: t.puzzles[0].title,
-            hint: t.puzzles[0].hint,
-            pieces: ['den store stjerne', 'gled', 'Fra himlen', 'ned.'],
-            answer: ['Fra himlen', 'gled', 'den store stjerne', 'ned.']
+            context: t4.contexts[0],
+            steps: [
+                { q: `1. ${t4.q.hvem}`, color: '1', ans: 'Familien' },
+                { q: `2. ${t4.q.goer_hvad}`, color: '2', ans: 'står' },
+                { q: `3. ${t4.q.hvor}`, color: '3', ans: 'ved det grønne juletræ' },
+                { q: `4. ${t4.q.hvordan}`, color: '4', ans: 'og holder i hånd.' }
+            ],
+            shuffled: ['ved det grønne juletræ', 'Familien', 'og holder i hånd.', 'står']
         },
         {
             id: 'p2',
-            title: t.puzzles[1].title,
-            hint: t.puzzles[1].hint,
-            pieces: ['det som en sommerdag.', 'Når alle lys er tændt,', 'er'],
-            answer: ['Når alle lys er tændt,', 'er', 'det som en sommerdag.']
+            context: t4.contexts[1],
+            steps: [
+                { q: `1. ${t4.q.hvem}`, color: '1', ans: 'Børnene' },
+                { q: `2. ${t4.q.goer_hvad}`, color: '2', ans: 'klipper' },
+                { q: `3. ${t4.q.hvad}`, color: '3', ans: 'røde julehjerter' },
+                { q: `4. ${t4.q.med_hvad}`, color: '4', ans: 'med en saks.' }
+            ],
+            shuffled: ['røde julehjerter', 'med en saks.', 'Børnene', 'klipper']
         },
         {
             id: 'p3',
-            title: t.puzzles[2].title,
-            hint: t.puzzles[2].hint,
-            pieces: ['der måske en spurv.', 'I den lille kurv', 'bor'],
-            answer: ['I den lille kurv', 'bor', 'der måske en spurv.']
+            context: t4.contexts[2],
+            steps: [
+                { q: `1. ${t4.q.hvor_forrest}`, color: '1', ans: 'I toppen af træet' },
+                { q: `2. ${t4.q.goer_hvad_v2}`, color: '2', ans: 'sidder' },
+                { q: `3. ${t4.q.hvad}`, color: '3', ans: 'en stor guldstjerne' },
+                { q: `4. ${t4.q.hvordan}`, color: '4', ans: 'og skinner.' }
+            ],
+            shuffled: ['en stor guldstjerne', 'sidder', 'I toppen af træet', 'og skinner.']
         },
         {
             id: 'p4',
-            title: t.puzzles[3].title,
-            hint: t.puzzles[3].hint,
-            pieces: ['fra eg og bøg.', 'Juletræet', 'os', 'hilser'],
-            answer: ['Juletræet', 'hilser', 'os', 'fra eg og bøg.']
+            context: t4.contexts[3],
+            steps: [
+                { q: `1. ${t4.q.hvad}`, color: '1', ans: 'De tændte lys' },
+                { q: `2. ${t4.q.goer_hvad}`, color: '2', ans: 'gør' },
+                { q: `3. ${t4.q.hvad}`, color: '3', ans: 'hele stuen varm' },
+                { q: `4. ${t4.q.hvorfor}`, color: '4', ans: 'mens det dufter af gran.' }
+            ],
+            shuffled: ['hele stuen varm', 'De tændte lys', 'mens det dufter af gran.', 'gør']
+        },
+        {
+            id: 'p5',
+            context: t4.contexts[4],
+            steps: [
+                { q: `1. ${t4.q.hvor_forrest}`, color: '1', ans: 'Uden for vinduet' },
+                { q: `2. ${t4.q.goer_hvad_v2}`, color: '2', ans: 'skinner' },
+                { q: `3. ${t4.q.hvad}`, color: '3', ans: 'vintersolen' },
+                { q: `4. ${t4.q.hvor}`, color: '4', ans: 'over eg og bøg.' }
+            ],
+            shuffled: ['vintersolen', 'Uden for vinduet', 'over eg og bøg.', 'skinner']
+        },
+        {
+            id: 'p6',
+            context: t4.contexts[5],
+            steps: [
+                { q: `1. ${t4.q.hvornaar_forrest}`, color: '1', ans: 'I juleferien' },
+                { q: `2. ${t4.q.goer_hvad_v2}`, color: '2', ans: 'slapper' },
+                { q: `3. ${t4.q.hvem}`, color: '3', ans: 'jeg' },
+                { q: `4. ${t4.q.med_hvem}`, color: '4', ans: 'af sammen med min familie.' }
+            ],
+            shuffled: ['jeg', 'af sammen med min familie.', 'I juleferien', 'slapper']
         }
     ];
     const puzzleState = {};
 
     function renderPanel4() {
-        panel4.innerHTML = '';
+        panel4.innerHTML = `
+            <div class="jt-samtale-intro">
+                <h2 ${dirAttr}>${t4.introTitle}</h2>
+                <p ${dirAttr}>${t4.introDesc}</p>
+            </div>
+        `;
+
         puzzles.forEach(pz => {
-            const st = puzzleState[pz.id] || { built: [], status: '' };
+            const st = puzzleState[pz.id] || { step: 0, wrongWord: '', fb: '' };
+            const done = st.step >= pz.steps.length;
+            const activeStep = !done ? pz.steps[st.step] : null;
+            const fullSentence = pz.steps.map(s => s.ans).join(' ');
+
             const card = document.createElement('div');
             card.className = 'jt-puzzle-card';
             card.innerHTML = `
-                <div style="font-weight:800; color:#7dd3fc; font-size:0.95rem;" ${dirAttr}>${pz.title}</div>
-                <div style="font-size:0.84rem; color:#94a3b8; margin-top:0.2rem;" ${dirAttr}>${pz.hint}</div>
-                <div class="jt-puzzle-tray jt-ltr">
-                    ${st.built.length === 0
-                        ? `<span style="color:#64748b; font-size:0.84rem;" ${dirAttr}>${t.ui.puzzlePlaceholder}</span>`
-                        : st.built.map((w, i) => `<button type="button" class="jt-word-btn" data-remove="${i}">${w}</button>`).join('')}
+                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+                    <div style="font-weight:800; color:#7dd3fc; font-size:0.95rem;" ${dirAttr}>${pz.context}</div>
+                    ${st.step > 0 ? `<button type="button" class="jt-pins-toggle" data-reset="1">${t.ui.reset}</button>` : ''}
                 </div>
-                <div class="jt-word-row jt-ltr">
-                    ${pz.pieces.map(w => `<button type="button" class="jt-word-btn ${st.built.includes(w) ? 'used' : ''}" data-add="${w}">${w}</button>`).join('')}
-                    ${st.built.length > 0 ? `<button type="button" class="jt-pins-toggle" data-reset="1">${t.ui.reset}</button>` : ''}
+                <div class="jt-qslots-grid jt-ltr">
+                    ${pz.steps.map((s, idx) => {
+                        const isFilled = idx < st.step;
+                        const isActive = idx === st.step;
+                        return `
+                            <div class="jt-qslot ${isFilled ? `filled-${s.color}` : ''} ${isActive ? 'active-step' : ''}">
+                                <span class="jt-qslot-q" ${dirAttr}>${s.q}</span>
+                                ${isFilled
+                                    ? `<span class="jt-qslot-val">${s.ans}</span>`
+                                    : `<span class="jt-qslot-empty" ${dirAttr}>${isActive ? t4.pickBelow : '...'}</span>`}
+                            </div>
+                        `;
+                    }).join('')}
                 </div>
-                ${st.status === 'ok' ? `<div style="margin-top:0.6rem; color:#4ade80; font-weight:700; font-size:0.88rem;" ${dirAttr}>${t.ui.correct} »${pz.answer.join(' ')}«</div>` : ''}
-                ${st.status === 'no' ? `<div style="margin-top:0.6rem; color:#fca5a5; font-weight:700; font-size:0.88rem;" ${dirAttr}>${t.ui.puzzleWrong}</div>` : ''}
+                ${done ? `
+                    <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-top:0.5rem;">
+                        <div style="color:#4ade80; font-weight:800; font-size:0.95rem;" class="jt-ltr">»${fullSentence}«</div>
+                        <div style="display:flex; gap:0.4rem;">
+                            <button type="button" class="jt-audio-btn" data-speak-full="0.9">${monoSvgs.audio} <span>${t.ui.listen}</span></button>
+                            <button type="button" class="jt-audio-btn" data-speak-full="0.68">${monoSvgs.audio} <span>${t.ui.slow}</span></button>
+                        </div>
+                    </div>
+                ` : `
+                    <div class="jt-word-row jt-ltr">
+                        ${pz.shuffled.map(w => {
+                            const used = pz.steps.slice(0, st.step).some(s => s.ans === w);
+                            const isWrong = st.wrongWord === w;
+                            return `<button type="button" class="jt-word-btn ${used ? 'used' : ''} ${isWrong ? 'wrong-shake' : ''}" data-pick="${w}">${w}</button>`;
+                        }).join('')}
+                    </div>
+                    ${st.fb ? `<div style="margin-top:0.5rem; color:#fca5a5; font-weight:700; font-size:0.85rem;" ${dirAttr}>${st.fb}</div>` : ''}
+                `}
             `;
-            card.querySelectorAll('[data-add]').forEach(b => {
+
+            card.querySelectorAll('[data-pick]').forEach(b => {
                 b.onclick = () => {
-                    const next = [...st.built, b.dataset.add];
-                    let status = '';
-                    if (next.length === pz.answer.length) {
-                        status = next.join(' ') === pz.answer.join(' ') ? 'ok' : 'no';
-                        if (status === 'ok') speakDanish(next.join(' '), null, 0.9);
+                    const picked = b.dataset.pick;
+                    if (activeStep && picked === activeStep.ans) {
+                        const nextStep = st.step + 1;
+                        puzzleState[pz.id] = { step: nextStep, wrongWord: '', fb: '' };
+                        if (nextStep >= pz.steps.length) {
+                            speakDanish(fullSentence, null, 0.9);
+                        }
+                        renderPanel4();
+                    } else if (activeStep) {
+                        puzzleState[pz.id] = {
+                            step: st.step,
+                            wrongWord: picked,
+                            fb: `${t4.tryAgainPrefix} ${activeStep.q}`
+                        };
+                        renderPanel4();
                     }
-                    puzzleState[pz.id] = { built: next, status };
-                    renderPanel4();
                 };
             });
-            card.querySelectorAll('[data-remove]').forEach(b => {
-                b.onclick = () => {
-                    const idx = Number(b.dataset.remove);
-                    puzzleState[pz.id] = { built: st.built.filter((_, i) => i !== idx), status: '' };
-                    renderPanel4();
-                };
+
+            card.querySelectorAll('[data-speak-full]').forEach(b => {
+                b.onclick = () => speakDanish(fullSentence, b, Number(b.dataset.speakFull));
             });
+
             const rst = card.querySelector('[data-reset]');
             if (rst) {
                 rst.onclick = () => {
-                    puzzleState[pz.id] = { built: [], status: '' };
+                    puzzleState[pz.id] = { step: 0, wrongWord: '', fb: '' };
                     renderPanel4();
                 };
             }
             panel4.appendChild(card);
         });
+
+        const bridge = document.createElement('div');
+        bridge.className = 'jt-bridge-cta';
+        bridge.innerHTML = `
+            <span style="font-weight:700; color:#e0f2fe; font-size:0.92rem;" ${dirAttr}>${t4.bridgeText}</span>
+            <button type="button" class="jt-audio-btn" id="jt-goto-samtale">${t4.bridgeBtn}</button>
+        `;
+        bridge.querySelector('#jt-goto-samtale').onclick = () => switchTab('tab_samtale');
+        panel4.appendChild(bridge);
     }
     renderPanel4();
     panelsHolder.appendChild(panel4);
 
     // =========================================================================
-    // TAB 5: DANSK JULEKULTUR & PARRING
+    // TAB 5: SAMTALE & PUSLESÆTNINGER (6 SPØRGSMÅL · 4-BOKSERS MODEL)
     // =========================================================================
-    const panel5 = document.createElement('div');
-    panel5.className = `jt-panel ${currentTab === 'tab_tradition' ? 'active' : ''}`;
-    panel5.dataset.panel = 'tab_tradition';
+    const panelSamtale = document.createElement('div');
+    panelSamtale.className = `jt-panel ${currentTab === 'tab_samtale' ? 'active' : ''}`;
+    panelSamtale.dataset.panel = 'tab_samtale';
 
-    const matchPairs = [
-        { id: 'm1', left: 'Fingernem (2. vers)', right: t.matchRights[0] },
-        { id: 'm2', left: 'En skavank (2. vers)', right: t.matchRights[1] },
-        { id: 'm3', left: 'Lugter brunt og brændt (3. vers)', right: t.matchRights[2] },
-        { id: 'm4', left: 'Glimrende edderkoppespind (4. vers)', right: t.matchRights[3] },
-        { id: 'm5', left: 'Grangiv’lig kogleri (4. vers)', right: t.matchRights[4] },
-        { id: 'm6', left: 'Det lysner dag for dag (5. vers)', right: t.matchRights[5] }
-    ];
-    const rightShuffled = [matchPairs[2], matchPairs[5], matchPairs[0], matchPairs[4], matchPairs[1], matchPairs[3]];
-    let selLeft = null;
-    const matchedIds = new Set();
-    let wrongFlash = null;
+    const samtaleIntro = document.createElement('div');
+    samtaleIntro.className = 'jt-samtale-intro';
+    samtaleIntro.innerHTML = `
+        <h2 ${dirAttr}>${lang === 'en' ? 'Build your own answers: December, traditions & winter light' : 'Byg dine egne svar: December, traditioner & vinterlys'}</h2>
+        <p ${dirAttr}>${lang === 'en'
+            ? 'Click the pieces in the 4 colored boxes to build a personal Danish answer, then listen and practice aloud.'
+            : 'Klik på brikkerne i de 4 farvede bokse for at sammensætte dit eget svar, og lyt til udtalen.'
+        }</p>
+    `;
+    panelSamtale.appendChild(samtaleIntro);
 
-    function renderPanel5() {
-        panel5.innerHTML = `
-            <div class="jt-det-box">
-                <div style="font-weight:800; color:#7dd3fc;" ${dirAttr}>${t.ui.matchPrompt} (${matchedIds.size} / ${matchPairs.length})</div>
-                ${matchedIds.size === matchPairs.length ? `<div style="margin-top:0.45rem; color:#4ade80; font-weight:700;" ${dirAttr}>${t.ui.matchAllFound}</div>` : ''}
-            </div>
-            <div class="jt-match-grid">
-                <div class="jt-match-col">
-                    ${matchPairs.map(p => `
-                        <button type="button" class="jt-match-btn jt-ltr ${matchedIds.has(p.id) ? 'matched' : ''} ${selLeft === p.id ? 'selected' : ''}" data-left="${p.id}">
-                            ${p.left}
-                        </button>
-                    `).join('')}
-                </div>
-                <div class="jt-match-col">
-                    ${rightShuffled.map(p => `
-                        <button type="button" class="jt-match-btn ${matchedIds.has(p.id) ? 'matched' : ''} ${wrongFlash === p.id ? 'wrong' : ''}" ${dirAttr} data-right="${p.id}">
-                            ${p.right}
-                        </button>
-                    `).join('')}
-                </div>
-            </div>
-        `;
-        panel5.querySelectorAll('[data-left]').forEach(btn => {
-            btn.onclick = () => {
-                selLeft = btn.dataset.left;
-                wrongFlash = null;
-                renderPanel5();
-            };
-        });
-        panel5.querySelectorAll('[data-right]').forEach(btn => {
-            btn.onclick = () => {
-                if (!selLeft) return;
-                const rid = btn.dataset.right;
-                if (rid === selLeft) {
-                    matchedIds.add(rid);
-                    const p = matchPairs.find(x => x.id === rid);
-                    if (p) speakDanish(p.left, null, 0.9);
-                    selLeft = null;
-                    wrongFlash = null;
-                    renderPanel5();
-                } else {
-                    wrongFlash = rid;
-                    renderPanel5();
+    const samtalePuzzles = [
+        {
+            num: 1,
+            q: 'Hvordan fejrer man december eller vinteren der, hvor du kommer fra?',
+            slots: [
+                {
+                    label: 'Start (Hvor & hvem)',
+                    color: '1',
+                    chips: ['I mit hjemland fejrer vi', 'Min familie og jeg plejer at fejre', 'Hvor jeg kommer fra, samles man om', 'Vi holder ikke jul, men vi fejrer', 'I december nyder vi']
+                },
+                {
+                    label: 'Tradition / Fest',
+                    color: '2',
+                    chips: ['nytår og vinterferie', 'en stor familiefest med god mad', 'jul med lys og gaver', 'vinterens højtider', 'hyggelige aftener indendørs', 'lysene i gaderne og butikkerne']
+                },
+                {
+                    label: 'Hvad gør man?',
+                    color: '3',
+                    chips: ['hvor vi spiser varm mad sammen', 'hvor vi giver hinanden små gaver', 'hvor vi besøger familie og venner', 'hvor vi synger og hører musik', 'hvor børnene leger og får søde sager']
+                },
+                {
+                    label: 'Afrunding',
+                    color: '4',
+                    chips: ['og det giver en dejlig stemning.', 'selvom det er koldt udenfor.', 'og det glæder jeg mig altid til.', 'på vores helt egen måde.', '(ingen ekstra)']
                 }
-            };
-        });
-    }
-    renderPanel5();
-    panelsHolder.appendChild(panel5);
-
-    // =========================================================================
-    // TAB 6: SAMTALE & SVARBYGGER (DIN DECEMBER & VINTERFEST)
-    // =========================================================================
-    const panel6 = document.createElement('div');
-    panel6.className = `jt-panel ${currentTab === 'tab_samtale' ? 'active' : ''}`;
-    panel6.dataset.panel = 'tab_samtale';
-
-    const chatQuestions = [
-        {
-            id: 'c1',
-            q: t.chat[0].q,
-            sub: t.chat[0].sub,
-            starters: [
-                'I mit hjemland fejrer vi...',
-                'I december er det koldt, så vi spiser varm mad sammen.',
-                'Vi holder ikke jul, men vi har en stor familiefest om vinteren.',
-                'Jeg kan godt lide lysene i gaderne i december.'
-            ]
+            ],
+            defaults: [0, 0, 0, 0]
         },
         {
-            id: 'c2',
-            q: t.chat[1].q,
-            sub: t.chat[1].sub,
-            starters: [
-                'Jeg synes, det er meget hyggeligt at danse rundt om træet.',
-                'Jeg kan bedst lide de flettede julehjerter og de levende lys.',
-                'Første gang jeg så et dansk juletræ, blev jeg overrasket over flagene.',
-                'Det vigtigste for mig er at være sammen med familie og venner.'
-            ]
+            num: 2,
+            q: 'Hvad synes du om den danske tradition med juletræ og dans?',
+            slots: [
+                {
+                    label: 'Din holdning',
+                    color: '1',
+                    chips: ['Jeg synes, at traditionen med juletræ', 'Efter min mening er dansen om træet', 'Første gang jeg så et dansk juletræ, syntes jeg, det', 'Jeg kan rigtig godt lide, at familien', 'Jeg bliver glad, når jeg ser, at man']
+                },
+                {
+                    label: 'Oplevelse / Indtryk',
+                    color: '2',
+                    chips: ['er meget hyggelig og varm', 'er lidt anderledes, men rigtig sød', 'skaber et stærkt fællesskab', 'holder hinanden i hånden og synger', 'sætter små danske flag og levende lys på træet']
+                },
+                {
+                    label: 'Begrundelse',
+                    color: '3',
+                    chips: ['fordi børn og voksne er sammen', 'fordi det gør stuen lys i mørket', 'fordi alle kan synge med på sangene', 'fordi træet dufter friskt af skov', 'fordi man tager sig tid til hinanden']
+                },
+                {
+                    label: 'Afrunding',
+                    color: '4',
+                    chips: ['juleaften den 24. december.', 'og det vil jeg gerne prøve igen.', 'som en smuk dansk tradition.', 'midt i den mørke vinter.', '(ingen ekstra)']
+                }
+            ],
+            defaults: [0, 0, 0, 0]
         },
         {
-            id: 'c3',
-            q: t.chat[2].q,
-            sub: t.chat[2].sub,
-            starters: [
-                'Når det er koldt udenfor, drikker jeg gerne varm te eller kaffe.',
-                'Jeg har prøvet danske æbleskiver, og de smager godt.',
-                'Jeg elsker hjemmelavet mad og kager sammen med min familie.'
-            ]
+            num: 3,
+            q: 'Hvad spiser eller drikker du helst, når det er koldt og mørkt udenfor?',
+            slots: [
+                {
+                    label: 'Når det er koldt',
+                    color: '1',
+                    chips: ['Når det er koldt udenfor, drikker jeg helst', 'På en mørk decemberaften elsker jeg', 'I vintermånederne laver jeg gerne', 'Efter en kold gåtur vil jeg gerne have', 'Sammen med venner nyder jeg ofte']
+                },
+                {
+                    label: 'Mad & Drikke',
+                    color: '2',
+                    chips: ['varm te med citron eller krydderier', 'en stor kop kaffe eller varm kakao', 'hjemmelavet suppe og frisk brød', 'lune æbleskiver og pebernødder', 'risengrød med kanel og smør', 'varm mad fra mit eget hjemland']
+                },
+                {
+                    label: 'Hvor & med hvem?',
+                    color: '3',
+                    chips: ['hjemme i sofaen med et tæppe', 'rundt om bordet med min familie', 'på en hyggelig café i byen', 'med tændte stearinlys på bordet', 'mens jeg snakker med gode venner']
+                },
+                {
+                    label: 'Afrunding',
+                    color: '4',
+                    chips: ['fordi det giver varme i kroppen.', 'og det smager helt fantastisk.', 'så glemmer man kulden udenfor.', 'og så er det rigtig hygge.', '(ingen ekstra)']
+                }
+            ],
+            defaults: [0, 0, 0, 0]
+        },
+        {
+            num: 4,
+            q: 'Hvilken pynt eller detalje på juletræet kan du bedst lide – og hvorfor?',
+            slots: [
+                {
+                    label: 'Dit valg',
+                    color: '1',
+                    chips: ['Jeg kan bedst lide', 'Min yndlingspynt på træet er', 'Jeg lægger altid mærke til', 'Jeg synes, det fineste på træet er', 'Hvis jeg skal pynte et træ, vælger jeg']
+                },
+                {
+                    label: 'Pynt / Detalje',
+                    color: '2',
+                    chips: ['den store guldstjerne i toppen', 'de flettede røde og hvide julehjerter', 'de levende hvide stearinlys', 'kræmmerhusene med nødder i', 'de små danske flag og glaskugler', 'den lille spurv i kurven og sølvtrådene']
+                },
+                {
+                    label: 'Hvorfor?',
+                    color: '3',
+                    chips: ['fordi det er lavet i hånden', 'fordi det lyser så varmt i stuen', 'fordi det minder om skoven og naturen', 'fordi det ser festligt og farverigt ud', 'fordi det hører til i sangen']
+                },
+                {
+                    label: 'Afrunding',
+                    color: '4',
+                    chips: ['og det gør træet helt levende.', 'og jeg vil gerne prøve at flette selv.', 'når hele familien kigger på træet.', 'fra top til tå.', '(ingen ekstra)']
+                }
+            ],
+            defaults: [0, 0, 0, 0]
+        },
+        {
+            num: 5,
+            q: 'Hvordan mærker du mørket og lyset i Danmark i december?',
+            slots: [
+                {
+                    label: 'Din oplevelse',
+                    color: '1',
+                    chips: ['I december synes jeg, at mørket', 'Når dagene er korte i Danmark, bliver jeg', 'Jeg har lagt mærke til, at danskerne', 'Lige efter den 21. december glæder jeg mig over, at', 'Om vinteren har jeg ekstra meget brug for']
+                },
+                {
+                    label: 'Mørke & Lys',
+                    color: '2',
+                    chips: ['kan føles lidt tungt om eftermiddagen', 'tænder stearinlys og lyskæder overalt', 'det langsomt lysner dag for dag', 'solen kigger frem fra sit skjul', 'frisk luft og dagslys midt på dagen', 'træt tidligere end om sommeren']
+                },
+                {
+                    label: 'Hvad hjælper dig?',
+                    color: '3',
+                    chips: ['så jeg går en tur, mens det er lyst', 'og lysene i vinduerne gør mig glad', 'så jeg hygger mig inde med te og musik', 'og jeg glæder mig allerede til foråret', 'og jeg tænder selv levende lys derhjemme']
+                },
+                {
+                    label: 'Afrunding',
+                    color: '4',
+                    chips: ['præcis som i sangens sidste vers.', 'så vinteren føles lettere.', 'sammen med dem, jeg holder af.', 'indtil de lyse dage kommer tilbage.', '(ingen ekstra)']
+                }
+            ],
+            defaults: [0, 0, 0, 0]
+        },
+        {
+            num: 6,
+            q: 'Hvad betyder naturen og skoven for dig om vinteren?',
+            slots: [
+                {
+                    label: 'Forhold til naturen',
+                    color: '1',
+                    chips: ['For mig betyder naturen om vinteren', 'Selvom det er koldt, elsker jeg at gå i', 'Når jeg mærker duften af gran og skov,', 'Jeg kan godt lide at tage lidt natur med ind,', 'I en dansk vinterskov med eg og bøg']
+                },
+                {
+                    label: 'Hvad oplever du?',
+                    color: '2',
+                    chips: ['ro i hovedet og frisk luft', 'skoven mellem de høje træer', 'minder det mig om en varm sommerdag', 'som grønne grene og kogler i stuen', 'kan man høre fuglene og mærke stilheden', 'smuk hvid sne og klar vinterluft']
+                },
+                {
+                    label: 'Aktivitet / Følelse',
+                    color: '3',
+                    chips: ['hvor jeg kan slappe helt af', 'når jeg går tur i weekenden', 'som giver mig ny energi i hverdagen', 'hvor man glemmer travlheden i byen', 'sammen med min familie eller alene']
+                },
+                {
+                    label: 'Afrunding',
+                    color: '4',
+                    chips: ['og det gør mig i godt humør.', 'selv på en grå vinterdag.', 'og så smager varm kaffe endnu bedre bagefter.', 'fordi naturen altid lever videre.', '(ingen ekstra)']
+                }
+            ],
+            defaults: [0, 0, 0, 0]
+        },
+        {
+            num: 7,
+            q: 'Hvis du ikke holder jul, hvad laver du så i juleferien?',
+            slots: [
+                {
+                    label: 'Start (I juleferien)',
+                    color: '1',
+                    chips: ['Jeg holder ikke jul, så i juleferien', 'Når der er juleferie, plejer jeg at', 'I fridagene i december kan jeg godt lide at', 'Selvom jeg ikke holder jul, nyder jeg at', 'Hvis jeg har fri i juleferien, vil jeg helst']
+                },
+                {
+                    label: 'Aktivitet',
+                    color: '2',
+                    chips: ['slappe helt af derhjemme', 'besøge min familie og mine venner', 'lave god mad og se film', 'rejse på ferie eller besøge mit hjemland', 'gå lange ture i byen eller naturen', 'arbejde, fordi der er ekstra vagter', 'læse dansk og øve mig i ro og mag']
+                },
+                {
+                    label: 'Med hvem / Hvordan?',
+                    color: '3',
+                    chips: ['sammen med min familie', 'sammen med gode venner', 'i roligt tempo uden stress', 'mens gaderne er stille og rolige', 'og sove længe om morgenen']
+                },
+                {
+                    label: 'Afrunding',
+                    color: '4',
+                    chips: ['så jeg får ny energi til det nye år.', 'og det er dejligt med nogle fridage.', 'fordi alt alligevel holder lukket.', 'inden hverdagen begynder igen.', '(ingen ekstra)']
+                }
+            ],
+            defaults: [0, 0, 0, 0]
         }
     ];
-    const chatState = {};
 
-    function renderPanel6() {
-        panel6.innerHTML = '';
-        chatQuestions.forEach(cq => {
-            const picked = chatState[cq.id] || [];
-            const fullAnswer = picked.join(' ');
-            const card = document.createElement('div');
-            card.className = 'jt-chat-card';
-            card.innerHTML = `
-                <h3 class="jt-chat-q" ${dirAttr}>${cq.q}</h3>
-                <p class="jt-chat-sub" ${dirAttr}>${cq.sub}</p>
-                <div class="jt-ltr">
-                    ${cq.starters.map((s, idx) => `<button type="button" class="jt-starter-btn" data-sidx="${idx}">${s}</button>`).join('')}
-                </div>
-                <div class="jt-answer-preview jt-ltr">
-                    <span>${fullAnswer || `<span style="color:#64748b;" ${dirAttr}>${t.ui.chatPlaceholder}</span>`}</span>
-                    ${fullAnswer ? `<div style="display:flex; gap:0.4rem; flex-shrink:0;">
-                        <button type="button" class="jt-audio-btn" data-speak="1">${monoSvgs.audio} <span>${t.ui.listen}</span></button>
-                        <button type="button" class="jt-pins-toggle" data-clear="1">${t.ui.clear}</button>
-                    </div>` : ''}
+    samtalePuzzles.forEach(pz => {
+        const currentChoices = [...pz.defaults];
+        const card = document.createElement('div');
+        card.className = 'jt-samtale-card';
+
+        const head = document.createElement('div');
+        head.className = 'jt-samtale-head';
+        head.innerHTML = `
+            <div class="jt-samtale-qwrap">
+                <span class="jt-samtale-qnum">${pz.num}</span>
+                <h3 class="jt-chat-q jt-ltr">${pz.q}</h3>
+            </div>
+            <button type="button" class="jt-audio-btn jt-speak-q">${monoSvgs.audio} <span>${lang === 'en' ? 'Listen to question' : 'Lyt til spørgsmål'}</span></button>
+        `;
+        head.querySelector('.jt-speak-q').onclick = (e) => speakDanish(pz.q, e.currentTarget, 0.88);
+        card.appendChild(head);
+
+        const assembledBox = document.createElement('div');
+        assembledBox.className = 'jt-assembled-box jt-ltr';
+
+        const assembledText = document.createElement('div');
+        assembledText.className = 'jt-assembled-text';
+        assembledBox.appendChild(assembledText);
+
+        const actionsRow = document.createElement('div');
+        actionsRow.className = 'jt-assembled-actions';
+        actionsRow.innerHTML = `
+            <button type="button" class="jt-audio-btn jt-listen-ans">${monoSvgs.audio} <span>${lang === 'en' ? 'Listen to your answer' : 'Lyt til dit svar'}</span></button>
+            <button type="button" class="jt-audio-btn jt-listen-slow">${monoSvgs.audio} <span>${t.ui.slow}</span></button>
+            <button type="button" class="jt-pins-toggle jt-reset-ans">${t.ui.reset}</button>
+        `;
+        assembledBox.appendChild(actionsRow);
+        card.appendChild(assembledBox);
+
+        const slotsWrap = document.createElement('div');
+        slotsWrap.className = 'jt-ltr';
+
+        function getParts() {
+            const parts = [];
+            pz.slots.forEach((slot, sIdx) => {
+                const txt = slot.chips[currentChoices[sIdx]];
+                if (txt && txt !== '(ingen ekstra)') {
+                    parts.push({ text: txt, color: slot.color });
+                }
+            });
+            return parts;
+        }
+
+        function getSpoken(parts) {
+            let full = parts.map(p => p.text).join(' ').trim().replace(/\s+([.,!?;])/g, '$1');
+            if (!/[.!?]$/.test(full)) full += '.';
+            return full;
+        }
+
+        function updateDisplay() {
+            const parts = getParts();
+            let html = parts.map(p => `<span class="jt-piece jt-piece-${p.color}">${p.text}</span>`).join(' ');
+            if (parts.length > 0 && !/[.!?]$/.test(parts[parts.length - 1].text)) {
+                html += '<span>.</span>';
+            }
+            assembledText.innerHTML = `»${html}«`;
+        }
+
+        const chipGroups = [];
+        pz.slots.forEach((slot, sIdx) => {
+            const row = document.createElement('div');
+            row.className = 'jt-slot-row';
+            row.innerHTML = `
+                <div class="jt-slot-head">
+                    <span class="jt-slot-num jt-slot-num-${slot.color}">${sIdx + 1}</span>
+                    <span class="jt-slot-label-${slot.color}">${slot.label}:</span>
                 </div>
             `;
-            card.querySelectorAll('[data-sidx]').forEach(btn => {
+            const group = document.createElement('div');
+            group.className = 'jt-slot-chips';
+            slot.chips.forEach((cText, cIdx) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = `jt-slot-chip ${currentChoices[sIdx] === cIdx ? `slot-active-${slot.color}` : ''}`;
+                btn.textContent = cText;
                 btn.onclick = () => {
-                    const text = cq.starters[Number(btn.dataset.sidx)];
-                    if (!picked.includes(text)) {
-                        chatState[cq.id] = [...picked, text];
-                        renderPanel6();
-                    }
+                    currentChoices[sIdx] = cIdx;
+                    group.querySelectorAll('.jt-slot-chip').forEach((b, idx) => {
+                        b.className = `jt-slot-chip ${idx === cIdx ? `slot-active-${slot.color}` : ''}`;
+                    });
+                    updateDisplay();
                 };
+                group.appendChild(btn);
             });
-            const spk = card.querySelector('[data-speak]');
-            if (spk) spk.onclick = () => speakDanish(fullAnswer, spk, 0.88);
-            const clr = card.querySelector('[data-clear]');
-            if (clr) {
-                clr.onclick = () => {
-                    chatState[cq.id] = [];
-                    renderPanel6();
-                };
-            }
-            panel6.appendChild(card);
+            chipGroups.push({ group, color: slot.color });
+            row.appendChild(group);
+            slotsWrap.appendChild(row);
         });
-    }
-    renderPanel6();
-    panelsHolder.appendChild(panel6);
+
+        card.appendChild(slotsWrap);
+
+        actionsRow.querySelector('.jt-listen-ans').onclick = (e) => speakDanish(getSpoken(getParts()), e.currentTarget, 0.9);
+        actionsRow.querySelector('.jt-listen-slow').onclick = (e) => speakDanish(getSpoken(getParts()), e.currentTarget, 0.68);
+        actionsRow.querySelector('.jt-reset-ans').onclick = () => {
+            pz.defaults.forEach((defIdx, sIdx) => {
+                currentChoices[sIdx] = defIdx;
+                const { group, color } = chipGroups[sIdx];
+                group.querySelectorAll('.jt-slot-chip').forEach((b, idx) => {
+                    b.className = `jt-slot-chip ${idx === defIdx ? `slot-active-${color}` : ''}`;
+                });
+            });
+            updateDisplay();
+        };
+
+        updateDisplay();
+        panelSamtale.appendChild(card);
+    });
+
+    panelsHolder.appendChild(panelSamtale);
 
     viewContainer.appendChild(panelsHolder);
     container.appendChild(viewContainer);

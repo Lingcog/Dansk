@@ -105,6 +105,7 @@ import { renderSangJuletraeetPyntView } from './views/SangJuletraeetPyntView.js'
 import { renderHistorierSygdomJobView } from './views/HistorierSygdomJobView.js';
 import { renderHCAndersenView } from './views/HCAndersenView.js';
 import { installGlobalVrimmelStandard } from './utils/vrimmelPegefeltStandard.js';
+import { installGlobalWordDeepLinks, applyWordDeepLinkFocus, extractTargetWordFromExtra } from './utils/wordDeepLink.js';
 import { renderSporgsmalInteractiveView } from './views/SporgsmalInteractiveView.js';
 import { renderPronomenView } from './views/PronomenView.js';
 import { renderPronomenFladeView } from './views/PronomenFladeView.js';
@@ -198,11 +199,24 @@ export function navigate(viewTarget, extraData = {}, skipHashUpdate = false) {
     // handle other params
     const otherParams = { ...extraData };
     delete otherParams.subPath;
+    if (extraData.subPath && String(extraData.subPath).startsWith('ord/')) {
+      delete otherParams.targetWord;
+      delete otherParams.focusWord;
+      delete otherParams.targetVerb;
+    }
     if (Object.keys(otherParams).length > 0) {
       const params = new URLSearchParams(otherParams);
       hash += '?' + params.toString();
     }
     history.pushState(null, '', hash);
+  }
+
+  // Hvis subPath er et målord (fx "ord/aldrig"), fjern det fra subPath før viewet renderes,
+  // så views der bruger subPath som fane-navn (fx AdverbierTidView) altid åbner på Fane 1!
+  const deepLinkWord = extractTargetWordFromExtra(extraData);
+  if (deepLinkWord && extraData.subPath && (String(extraData.subPath).startsWith('ord/') || !String(extraData.subPath).startsWith('tab_'))) {
+    extraData = { ...extraData, focusWord: deepLinkWord };
+    delete extraData.subPath;
   }
 
   // Define components that need extraData or segments
@@ -1172,6 +1186,9 @@ export function navigate(viewTarget, extraData = {}, skipHashUpdate = false) {
     appState.currentView = 'main';
     renderMainView(appDiv, navigate);
   }
+
+  // Universel målords-fokus & URL deep-link på tværs af hele appen (fx #/da/adverbier_tid/ord/aldrig)
+  applyWordDeepLinkFocus(appDiv, appState.currentView, extraData, lang);
 }
 
 // Handle routing from hash
@@ -1219,6 +1236,7 @@ function boot() {
   initDesignSystemToggle();
   initSpotlightSearch(navigate);
   installGlobalVrimmelStandard();
+  installGlobalWordDeepLinks(() => ({ lang: appState.lang || getLang(), currentView: appState.currentView }));
   window.addEventListener('hashchange', handleRouting);
   window.addEventListener('popstate', handleRouting);
   handleRouting();

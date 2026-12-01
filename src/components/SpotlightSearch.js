@@ -1,10 +1,12 @@
 import { getLang, translations } from '../utils/i18n.js';
+import { normalizeDanishWord } from '../utils/wordDeepLink.js';
 import { allNounsRegistry, openNounQuickPeekModal } from '../utils/nounQuickPeekModal.js';
 import { byrumVerbsRegistry, openVerbQuickPeekModal } from '../utils/verbQuickPeekModal.js';
 import { verberWordTranslations } from '../utils/top100_verber_translations.js';
 import { adjektiverWordTranslations } from '../utils/top100_adjektiver_translations.js';
 import { adverbierWordTranslations } from '../utils/top100_adverbier_translations.js';
 import { konjunktionerWordTranslations } from '../utils/top100_konjunktioner_translations.js';
+import { juletraeetTranslations } from '../utils/juletraeet_translations.js';
 
 // TTS Helper
 function speakDanish(text) {
@@ -186,6 +188,19 @@ const GRAMMAR_TOPICS = [
         icon: '🗣️',
         badge: 'Udtale & Lyd',
         color: '#8b5cf6'
+    },
+    {
+        id: 'sang_juletraeet_pynt',
+        category: 'grammar',
+        title: 'Juletræet med sin pynt (Dansk julesang)',
+        subtitle: 'Mogens Lorentzen (1939) · Interaktivt vrimlebillede, 5 vers, ordspil & naturmagi',
+        desc: 'Udforsk den elskede danske julesang med 12 pegefelter, naturforbindelsen mellem skoven udenfor og stuen indenfor, alle 5 vers med oplæsning, billedjagt, V2-puslespil og samtale.',
+        example: 'Juletræet på besøg hilser os fra eg og bøg, at det lysner dag for dag.',
+        viewTarget: 'sang_juletraeet_pynt',
+        extraData: {},
+        icon: '🎄',
+        badge: 'Danske sange',
+        color: '#ef4444'
     }
 ];
 
@@ -193,6 +208,17 @@ const GRAMMAR_TOPICS = [
 let searchIndex = null;
 let currentNavigate = null;
 let isInitialized = false;
+
+function buildGotoExtraData(item) {
+    const base = { ...(item.extraData || {}) };
+    if (item && item.category !== 'grammar') {
+        const cleanWord = normalizeDanishWord(base.focusWord || base.targetVerb || base.targetWord || item.baseWord || item.title);
+        if (cleanWord && !base.subPath) {
+            base.subPath = `ord/${encodeURIComponent(cleanWord)}`;
+        }
+    }
+    return base;
+}
 
 // Adjective field metadata
 const ADJ_FIELD_META = {
@@ -428,7 +454,7 @@ function buildSearchIndex() {
             icon: topic.icon,
             badge: topic.badge,
             badgeColor: topic.color,
-            location: 'Grammatik & Sætningsopbygning',
+            location: topic.badge === 'Danske sange' ? 'Danske sange' : 'Grammatik & Sætningsopbygning',
             viewTarget: topic.viewTarget,
             extraData: topic.extraData,
             sentence: topic.example,
@@ -436,6 +462,52 @@ function buildSearchIndex() {
             translations: {},
             raw: topic,
             type: 'grammar'
+        });
+    });
+
+    // 7. Danske sange: "Juletræet med sin pynt" (12 indekserede pegefelter & nøgleord på alle 18 sprog)
+    const JULETRAEET_INDEX_ITEMS = [
+        { id: 'stjerne', word: 'stjerne', display: 'en stjerne (topstjernen)', forms: 'en stjerne · stjernen · at glide → gled', sentence: 'Fra selve himlen gled den store stjerne ned i toppen af træet.' },
+        { id: 'lys', word: 'lys', display: 'stearinlys (brunt og brændt)', forms: 'et lys · lysene · at tænde · en sommerdag', sentence: 'Når alle lys er tændt, dufter stuen som en varm sommerdag i skoven.' },
+        { id: 'hjerter', word: 'julehjerter', display: 'flettede julehjerter (fingernem)', forms: 'et hjerte · hjerter · en saks · fingernem', sentence: 'Hjerterne er klippet og flettet med en saks af fingernemme hænder.' },
+        { id: 'spind', word: 'edderkoppespind', display: 'edderkoppespind (glimrer)', forms: 'et edderkoppespind · at glimre · alle vegne', sentence: 'Alle vegne mellem grenene glimrer det fine edderkoppespind.' },
+        { id: 'spurv', word: 'spurv', display: 'en spurv i kurven', forms: 'en spurv · en kurv → kurven · mon', sentence: 'Mon der bor en lille spurv her i denne flettede kurv?' },
+        { id: 'kraemmerhus', word: 'kræmmerhus', display: 'kræmmerhus · skavank · kogleri', forms: 'et kræmmerhus · en hank · en skavank · grangiv’lig kogleri', sentence: 'Kræmmerhuset med nødder ligner ægte kogler — rent kogleri!' },
+        { id: 'flag_kugler', word: 'flag', display: 'kurve, kugler, fugle, flag', forms: 'en kurv · en kugle · en fugl · et flag', sentence: 'Der hænger kurve, kugler, fugle og flag op og ned på hele træet.' },
+        { id: 'saks_bord', word: 'saks', display: 'en saks & glanspapir', forms: 'en saks · glanspapir · nødder · grankogler', sentence: 'På bordet ligger saksen, rødt papir og nødder til julepynten.' },
+        { id: 'familie', word: 'juletræet', display: 'juletræet med sin pynt', forms: 'et juletræ · pynt · at vente på · kønt', sentence: 'Juletræet står klar og venter på, at familien får begyndt.' },
+        { id: 'skovbund', word: 'grankogle', display: 'skovbund, kogler & gaver', forms: 'en grankogle · en gren · en gave · vær’t', sentence: 'Under træet ligger både gaver, nødder og små grankogler fra skoven.' },
+        { id: 'eg_og_boeg', word: 'eg og bøg', display: 'eg og bøg (på besøg)', forms: 'en eg · en bøg · på besøg · at hilse fra', sentence: 'Uden for vinduet står skovens eg og bøg og sender en hilsen med juletræet.' },
+        { id: 'solen', word: 'solen', display: 'solen fra sit skjul (lysner dag for dag)', forms: 'at lysne · dag for dag · et skjul · en glæd’lig jul', sentence: 'Solen kigger frem ved horisonten og minder os om, at det lysner dag for dag.' }
+    ];
+
+    JULETRAEET_INDEX_ITEMS.forEach(jtItem => {
+        const transMap = {};
+        if (juletraeetTranslations) {
+            Object.entries(juletraeetTranslations).forEach(([langCode, langObj]) => {
+                const entry = langObj?.items?.[jtItem.id];
+                if (entry?.title) transMap[langCode] = entry.title;
+            });
+        }
+        const daEntry = juletraeetTranslations?.da?.items?.[jtItem.id];
+        list.push({
+            id: `jt_${jtItem.id}`,
+            key: jtItem.word,
+            category: 'nouns',
+            title: jtItem.display,
+            baseWord: jtItem.word,
+            forms: jtItem.forms,
+            icon: '🎄',
+            badge: 'Julesang',
+            badgeColor: '#ef4444',
+            location: 'Danske sange: Juletræet med sin pynt',
+            viewTarget: 'sang_juletraeet_pynt',
+            extraData: { focusWord: jtItem.id, subPath: `ord/${jtItem.id}` },
+            sentence: jtItem.sentence,
+            meaning: daEntry?.desc || jtItem.display,
+            translations: transMap,
+            raw: jtItem,
+            type: 'song_word'
         });
     });
 
@@ -654,7 +726,7 @@ export function openWordPresentation(item) {
             closePresModal();
             closeSpotlightModal();
             if (currentNavigate && item.viewTarget) {
-                currentNavigate(item.viewTarget, item.extraData || {});
+                currentNavigate(item.viewTarget, buildGotoExtraData(item));
             }
         };
     }
@@ -1431,7 +1503,7 @@ function renderResults(container, results, selectedIdx = 0) {
             e.stopPropagation();
             closeSpotlightModal();
             if (currentNavigate && item.viewTarget) {
-                currentNavigate(item.viewTarget, item.extraData || {});
+                currentNavigate(item.viewTarget, buildGotoExtraData(item));
             }
         };
 

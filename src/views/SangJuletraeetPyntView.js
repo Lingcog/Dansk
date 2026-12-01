@@ -1254,15 +1254,16 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
     panel3.className = `jt-panel ${currentTab === 'tab_detektiv' ? 'active' : ''}`;
     panel3.dataset.panel = 'tab_detektiv';
 
+    const daT = getJuletraeetT('da');
     const huntQuestions = [
-        { targetId: 'stjerne', q: t.hunt[0].q, hint: t.hunt[0].hint },
-        { targetId: 'saks_bord', q: t.hunt[1].q, hint: t.hunt[1].hint },
-        { targetId: 'lys', q: t.hunt[2].q, hint: t.hunt[2].hint },
-        { targetId: 'spind', q: t.hunt[3].q, hint: t.hunt[3].hint },
-        { targetId: 'spurv', q: t.hunt[4].q, hint: t.hunt[4].hint },
-        { targetId: 'kraemmerhus', q: t.hunt[5].q, hint: t.hunt[5].hint },
-        { targetId: 'eg_og_boeg', q: t.hunt[6].q, hint: t.hunt[6].hint },
-        { targetId: 'solen', q: t.hunt[7].q, hint: t.hunt[7].hint }
+        { targetId: 'stjerne', q: daT.hunt[0].q, hint: t.hunt[0].hint },
+        { targetId: 'saks_bord', q: daT.hunt[1].q, hint: t.hunt[1].hint },
+        { targetId: 'lys', q: daT.hunt[2].q, hint: t.hunt[2].hint },
+        { targetId: 'spind', q: daT.hunt[3].q, hint: t.hunt[3].hint },
+        { targetId: 'spurv', q: daT.hunt[4].q, hint: t.hunt[4].hint },
+        { targetId: 'kraemmerhus', q: daT.hunt[5].q, hint: t.hunt[5].hint },
+        { targetId: 'eg_og_boeg', q: daT.hunt[6].q, hint: t.hunt[6].hint },
+        { targetId: 'solen', q: daT.hunt[7].q, hint: t.hunt[7].hint }
     ];
     let huntIdx = 0;
     let huntScore = 0;
@@ -1281,7 +1282,7 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
                     <p class="jt-det-prompt" ${dirAttr}>${t.ui.huntDone.replace('{score}', huntScore).replace('{total}', huntQuestions.length)}</p>
                     <button type="button" class="jt-audio-btn" id="jt-hunt-restart">${t.ui.huntRestart}</button>
                 ` : `
-                    <p class="jt-det-prompt" ${dirAttr}>${cur.q}</p>
+                    <p class="jt-det-prompt jt-ltr">${cur.q}</p>
                     <div style="font-size:0.84rem; color:#94a3b8;" ${dirAttr}>${t.ui.tip}: ${cur.hint}</div>
                     <div class="jt-det-fb ${huntFb.cls}" ${dirAttr}>${huntFb.text}</div>
                 `}

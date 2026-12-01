@@ -150,6 +150,54 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
             font-size: 1rem;
             line-height: 1.55;
         }
+        .jt-melody-bar {
+            margin: 0.9rem auto 1.35rem;
+            background: rgba(15, 23, 42, 0.84);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 14px;
+            padding: 0.75rem 1rem;
+        }
+        .jt-melody-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.65rem;
+        }
+        .jt-melody-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.9rem;
+            font-weight: 800;
+            color: #f1f5f9;
+        }
+        .jt-melody-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            align-items: center;
+        }
+        .jt-yt-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            background: #dc2626;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 0.45rem 0.95rem;
+            border-radius: 9px;
+            font-size: 0.84rem;
+            font-weight: 800;
+            transition: background 0.16s ease;
+        }
+        .jt-yt-link:hover { background: #b91c1c; }
+        .jt-yt-embed {
+            margin-top: 0.85rem;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
 
         /* Credit Banner */
         .jt-credit-banner {
@@ -737,6 +785,47 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
         <p ${dirAttr}>${t.creditTitle}</p>
     `;
     viewContainer.appendChild(hero);
+
+    // Melodi-bjælke (YouTube-link + valgfri indbygget afspiller)
+    const melodyBar = document.createElement('div');
+    melodyBar.className = 'jt-melody-bar';
+    const ytLinkText = lang === 'en' ? 'Listen to melody on YouTube' : 'Hør melodi på YouTube';
+    const showPlayerText = lang === 'en' ? 'Show player' : 'Vis afspiller';
+    const hidePlayerText = lang === 'en' ? 'Hide player' : 'Skjul afspiller';
+    melodyBar.innerHTML = `
+        <div class="jt-melody-row">
+            <span class="jt-melody-label">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+                <span>${lang === 'en' ? 'Melody: Juletræet med sin pynt' : 'Melodi: Juletræet med sin pynt'}</span>
+            </span>
+            <div class="jt-melody-actions">
+                <a href="https://youtu.be/koQhGVhmtzY?si=k5jDustfXp4NTQCF" target="_blank" rel="noopener noreferrer" class="jt-yt-link">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                    <span>${ytLinkText}</span>
+                </a>
+                <button type="button" class="jt-pins-toggle" id="jt-toggle-yt">${showPlayerText}</button>
+            </div>
+        </div>
+        <div class="jt-yt-embed" id="jt-yt-embed" style="display:none;">
+            <iframe
+                width="100%"
+                height="315"
+                src="https://www.youtube-nocookie.com/embed/koQhGVhmtzY"
+                title="Juletræet med sin pynt - Melodi"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+            </iframe>
+        </div>
+    `;
+    const ytToggleBtn = melodyBar.querySelector('#jt-toggle-yt');
+    const ytEmbedBox = melodyBar.querySelector('#jt-yt-embed');
+    ytToggleBtn.onclick = () => {
+        const isHidden = ytEmbedBox.style.display === 'none';
+        ytEmbedBox.style.display = isHidden ? 'block' : 'none';
+        ytToggleBtn.textContent = isHidden ? hidePlayerText : showPlayerText;
+    };
+    viewContainer.appendChild(melodyBar);
 
     // Monochrome SVG Icons
     const monoSvgs = {

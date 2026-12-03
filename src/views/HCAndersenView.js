@@ -1,8 +1,11 @@
 import { getTranslation, getLang } from '../utils/i18n.js';
 import { hcAndersenStories } from '../data/hc_andersen_stories.js';
 import { renderKlodsHansFinaleActivities } from '../components/KlodsHansFinaleActivities.js';
-import { createSentence1VisualLab, findVisualNodeForBrotherToken, findSentence2NodeByToken, findDel1VisualNodeByToken } from '../components/KlodsHansVisualSentence1Lab.js';
+import { renderGrantraeetReflectionPanel } from '../components/GrantraeetReflectionPanel.js';
+import { createSentence1VisualLab, SENTENCE_1_VISUAL_NODES, SCENE_2_VISUAL_NODES, findVisualNodeForBrotherToken, findSentence2NodeByToken, findDel1VisualNodeByToken, findDel2VisualNodeByToken } from '../components/KlodsHansVisualSentence1Lab.js';
+import { GRANTRAEET_VISUAL_NODES, findGrantraeetVisualNode } from '../components/GrantraeetVisualLab.js';
 import { createSentencePartsLab } from '../components/KlodsHansSentencePartsLab.js';
+import { createKeySentenceBridge } from '../components/KlodsHansKeySentenceBridge.js';
 import { allNounsRegistry, wordToNounKey, openNounQuickPeekModal } from '../utils/nounQuickPeekModal.js';
 import { byrumVerbsRegistry, openVerbQuickPeekModal } from '../utils/verbQuickPeekModal.js';
 import { openPronounQuickPeekModal } from '../utils/pronounQuickPeekModal.js';
@@ -72,6 +75,38 @@ function classifyAdvType(rawText) {
     return 'grad_maade';
 }
 
+const CONN_TID_DA = new Set(['da', 'nu', 'så', 'pludselig', 'før', 'efter', 'først', 'indtil', 'mens', 'endelig', 'igen']);
+const CONN_MODSAETNING_DA = new Set(['men', 'eller']);
+const CONN_AARSAG_DA = new Set(['for', 'fordi', 'derfor']);
+const CONN_TILFOEJELSE_DA = new Set(['og']);
+
+function classifyConnectorType(rawText, normalizedType = '', ctx = {}) {
+    const t = (rawText || '').toLowerCase().replace(/[^a-zæøå]/g, '').trim();
+    if (!t) return '';
+    if (t === 'så') {
+        // Undgå at datidsverbet "så" (= kiggede) mærkes som sammenhængsord
+        if (normalizedType === 'vrb') return '';
+        // Undgå gradsadverbiet "så" (= meget), fx "så travlt", "så vredt", "så kloge"
+        const nextTok = ctx.nextWordToken;
+        const nextText = (nextTok?.text || '').toLowerCase().replace(/[^a-zæøå]/g, '').trim();
+        const nextType = nextTok?.type || '';
+        if (nextType === 'adj' || nextType === 'adjektiv' || nextText === 'travlt' || nextText === 'vredt') {
+            return '';
+        }
+        // Kontekstspecifik følge/konsekvens ("så" = derfor / i så fald) i Grantræet
+        if (ctx.storyId === 'grantraeet') {
+            if (ctx.sectionIndex === 0 && ctx.lineIndex === 6) return 'aarsag'; // "Så kunne jeg se ud over hele verden."
+            if (ctx.sectionIndex === 1 && ctx.lineIndex === 4) return 'aarsag'; // "…så grenene rystede lidt"
+        }
+        return 'tid';
+    }
+    if (CONN_MODSAETNING_DA.has(t)) return 'modsaetning';
+    if (CONN_AARSAG_DA.has(t)) return 'aarsag';
+    if (CONN_TILFOEJELSE_DA.has(t)) return 'tilfoejelse';
+    if (CONN_TID_DA.has(t)) return 'tid';
+    return '';
+}
+
 /**
  * HCAndersenView - H.C. Andersens Eventyr
  * Læs og lær dansk med forkortede, forsimplede udgaver af klassiske eventyr.
@@ -107,8 +142,8 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
     const viewContainer = document.createElement('div');
     viewContainer.className = 'view-container hc-andersen-container';
 
-    // State
-    let activeStoryId = extraData?.storyId || extraData?.story || extraData?.subPath || null;
+    // State + Deep-link URL parsing (e.g. "klods_hans/del-2", "klods_hans/talemaader")
+    let activeStoryId = extraData?.storyId || extraData?.story || null;
     let activeStorySubView = extraData?.subView === 'talemaader' ? 'talemaader' : 'story'; // 'story' | 'talemaader'
     let isPlaying = false;
     let activeUtterance = null;
@@ -116,6 +151,46 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
     let readingMode = 'steps'; // 'steps' | 'full'
     let currentStepIdx = 0;
     let completedScenes = {};
+    let isInitialHcRender = true;
+
+    const rawSubPath = String(extraData?.subPath || '').trim().toLowerCase();
+    if (rawSubPath) {
+        const parts = rawSubPath.split('/').filter(Boolean);
+        const seg1 = parts[0];
+        const seg2 = parts[1] || '';
+        const matchedStory = hcAndersenStories.find(s => s.id === seg1);
+        if (matchedStory) {
+            activeStoryId = matchedStory.id;
+            if (seg2 === 'talemaader') {
+                activeStorySubView = 'talemaader';
+            } else if (seg2) {
+                const delMatch = seg2.match(/^(?:del[-_]?)?(\d+)$/);
+                if (delMatch) {
+                    const maxIdx = Math.max(0, (matchedStory.sections?.length || 1) - 1);
+                    currentStepIdx = Math.min(maxIdx, Math.max(0, parseInt(delMatch[1], 10) - 1));
+                }
+            }
+        }
+    }
+
+    function syncHcUrl(push = true) {
+        const lang = getLang() || 'da';
+        let targetHash = `#/${lang}/hc_andersen_eventyr`;
+        if (activeStoryId) {
+            if (activeStorySubView === 'talemaader') {
+                targetHash += `/${activeStoryId}/talemaader`;
+            } else {
+                targetHash += `/${activeStoryId}/del-${currentStepIdx + 1}`;
+            }
+        }
+        if (window.location.hash !== targetHash) {
+            if (push) {
+                history.pushState(null, '', targetHash);
+            } else {
+                history.replaceState(null, '', targetHash);
+            }
+        }
+    }
 
     // TTS Helper
     function stopSpeech() {
@@ -213,6 +288,8 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
     const availableStories = hcAndersenStories;
 
     function renderView() {
+        syncHcUrl(!isInitialHcRender);
+        isInitialHcRender = false;
         updateTopBar();
         mainContent.innerHTML = '';
 
@@ -263,25 +340,39 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         const grid = document.createElement('div');
         grid.className = 'hc-stories-grid';
 
-        availableStories.forEach(story => {
-            const card = document.createElement('div');
-            card.className = 'hc-story-card';
-            card.dataset.storyId = story.id;
-            card.onclick = () => {
-                activeStoryId = story.id;
-                currentStepIdx = 0;
-                renderView();
-            };
+        const orderedStories = [...availableStories].sort((a, b) => {
+            if (a.id === 'grantraeet') return -1;
+            if (b.id === 'grantraeet') return 1;
+            return 0;
+        });
 
-            const previewImage = (story.id === 'klods_hans' && story.sections?.[0]?.vrimmelImage)
+        const lockSvg = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>`;
+
+        orderedStories.forEach(story => {
+            const isLockedStory = story.id === 'klods_hans';
+            const card = document.createElement('div');
+            card.className = `hc-story-card${isLockedStory ? ' is-locked' : ''}`;
+            card.dataset.storyId = story.id;
+            if (!isLockedStory) {
+                card.onclick = () => {
+                    activeStoryId = story.id;
+                    currentStepIdx = 0;
+                    renderView();
+                };
+            }
+
+            const previewImage = (story.hasWimmelbilder && story.sections?.[0]?.vrimmelImage)
                 ? story.sections[0].vrimmelImage
                 : null;
 
             card.innerHTML = `
                 <div class="hc-card-header">
-                    <span class="hc-card-icon">${SVG_BOOK}</span>
+                    <span class="hc-card-icon">${isLockedStory ? lockSvg : SVG_BOOK}</span>
                     <div class="hc-card-badges">
-                        ${story.hasWimmelbilder ? `<span class="hc-wimmel-tag">${isEn ? '3 Wimmelbuch scenes' : '3 Vrimlebilleder'}</span>` : ''}
+                        ${isLockedStory
+                            ? `<span class="hc-locked-tag">${lockSvg}<span>Kommer senere</span></span>`
+                            : `${story.hasWimmelbilder ? `<span class="hc-wimmel-tag">${isEn ? '3 Wimmelbuch scenes' : '3 Vrimlebilleder'}</span>` : ''}`
+                        }
                         <span class="hc-level-tag">${story.level}</span>
                         <span class="hc-time-tag">${story.readingTime}</span>
                     </div>
@@ -296,10 +387,16 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                        <p class="hc-card-teaser">${isEn ? story.teaserEn : story.teaser}</p>`
                 }
                 <div class="hc-card-footer">
-                    <button class="hc-read-btn">
-                        <span>${isEn ? 'Read Tale' : 'Læs eventyr'}</span>
-                        <span>→</span>
-                    </button>
+                    ${isLockedStory
+                        ? `<button type="button" class="hc-read-btn is-locked" disabled>
+                               ${lockSvg}
+                               <span>Kommer senere</span>
+                           </button>`
+                        : `<button type="button" class="hc-read-btn">
+                               <span>${isEn ? 'Read Tale' : 'Læs eventyr'}</span>
+                               <span>→</span>
+                           </button>`
+                    }
                 </div>
             `;
             grid.appendChild(card);
@@ -311,7 +408,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
     // --- 2. READER / LÆSEFLADE ---
     function renderReader(story) {
         const readerWrapper = document.createElement('div');
-        readerWrapper.className = `hc-reader-wrapper font-size-${fontSizeLevel}${story.id === 'klods_hans' ? ' hc-theme-nordic' : ''}`;
+        readerWrapper.className = `hc-reader-wrapper font-size-${fontSizeLevel}${story.hasWimmelbilder ? ' hc-theme-nordic' : ''}`;
 
         // Story Header
         const headerCard = document.createElement('div');
@@ -408,8 +505,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 // Active section card
                 const activeSec = story.sections[currentStepIdx];
                 const hasStepFlow = activeSec && activeSec.dialogue && activeSec.dialogue.length > 0;
-                const activeSceneKey = `hc_scene_${story?.id || 'story'}_${currentStepIdx}`;
-                isActiveSectionUnlocked = !hasStepFlow || !!completedScenes[activeSceneKey];
+                isActiveSectionUnlocked = !hasStepFlow;
 
                 const secCard = createSectionCard(activeSec, currentStepIdx, story, (unlocked) => {
                     isActiveSectionUnlocked = unlocked;
@@ -468,7 +564,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
 
         // Grammar Spot Card
         // Grammar Spot (skjules på Klods-Hans, som bruger den visuelle forklaringsboks)
-        if (story.id !== 'klods_hans' && story.grammarFocus) {
+        if (!story.hasWimmelbilder && story.grammarFocus) {
             const grammarSpot = document.createElement('div');
             grammarSpot.className = 'hc-grammar-spot';
             grammarSpot.innerHTML = `
@@ -482,7 +578,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         }
 
         // Vocabulary List (skjules på Klods-Hans, som bruger den visuelle forklaringsboks)
-        if (story.id !== 'klods_hans' && story.vocabulary && story.vocabulary.length > 0) {
+        if (!story.hasWimmelbilder && story.vocabulary && story.vocabulary.length > 0) {
             const vocabCard = document.createElement('div');
             vocabCard.className = 'hc-vocab-card';
             vocabCard.innerHTML = `
@@ -520,15 +616,20 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         // I trinvis visning vises kun forståelsesspørgsmålet for den pågældende del,
         // og først når alle sætninger i delen er læst eller "Vis samlet tekst" er trykket.
         if (story.quiz && story.quiz.length > 0) {
-            const quizItemsToRender = (readingMode === 'steps' && story.quiz[currentStepIdx])
-                ? [story.quiz[currentStepIdx]]
+            const hasSectionTagged = story.quiz.some(q => typeof q.sectionIndex === 'number');
+            const quizItemsToRender = (readingMode === 'steps')
+                ? (hasSectionTagged
+                    ? story.quiz.filter(q => q.sectionIndex === currentStepIdx)
+                    : (story.quiz[currentStepIdx] ? [story.quiz[currentStepIdx]] : []))
                 : story.quiz;
-            const quizCard = createQuizSection(quizItemsToRender);
-            if (readingMode === 'steps') {
-                quizCard.hidden = !isActiveSectionUnlocked;
-                activeQuizCard = quizCard;
+            if (quizItemsToRender.length > 0) {
+                const quizCard = createQuizSection(quizItemsToRender);
+                if (readingMode === 'steps') {
+                    quizCard.hidden = !isActiveSectionUnlocked;
+                    activeQuizCard = quizCard;
+                }
+                readerWrapper.appendChild(quizCard);
             }
-            readerWrapper.appendChild(quizCard);
         }
 
         // Optional Advanced Feature: Fairy Tale Idioms Challenge Banner (kun i sidste / 3. del)
@@ -594,7 +695,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         mainContent.appendChild(readerWrapper);
     }
 
-    function createSectionTasks(section, index, onCategoryChange, onGuideToNextSentence) {
+    function createSectionTasks(section, index, onCategoryChange, onGuideToNextSentence, storyId = 'klods_hans') {
         if (!section.tasks) return null;
 
         const categories = [
@@ -608,7 +709,8 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             { key: 'verber', label: isEn ? 'Verbs' : 'Verber', subLabel: 'Tider & modsætninger', dotColor: '#ef4444' },
             { key: 'adjektiver', label: isEn ? 'Adjectives' : 'Adjektiver', subLabel: 'Modsætninger & grader', dotColor: '#f97316' },
             { key: 'adverbier', label: isEn ? 'Adverbs' : 'Adverbier', subLabel: 'Grader & synonymer', dotColor: '#38bdf8' },
-            { key: 'pronominer', label: isEn ? 'Pronouns' : 'Pronominer', subLabel: 'Subjekt & objekt', dotColor: '#ec4899' }
+            { key: 'pronominer', label: isEn ? 'Pronouns' : 'Pronominer', subLabel: 'Subjekt & objekt', dotColor: '#ec4899' },
+            { key: 'sammenhaeng', label: isEn ? 'Connectors' : 'Sammenhængsord', subLabel: 'Tid · modsætning · årsag', dotColor: '#a855f7' }
         ].filter(cat => section.tasks[cat.key] && section.tasks[cat.key].questions && section.tasks[cat.key].questions.length > 0);
 
         if (categories.length === 0) return null;
@@ -622,6 +724,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         let activePronounCase = null; // null | 'subjekt' | 'objekt'
         let activeAdjForm = null; // null | 'grundform' | 'e_form' | 'grad'
         let activeAdvType = null; // null | 'sted' | 'tid' | 'grad_maade' | 'smaaord'
+        let activeConnType = null; // null | 'tid' | 'modsaetning' | 'aarsag' | 'tilfoejelse'
         const currentQuestionIdx = {};
         const catScores = {};
         const userAnswers = {};
@@ -637,10 +740,15 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 }
                 shuffledOptionsMap[cacheKey] = {
                     options: indices.map(origIdx => q.options[origIdx]),
+                    optionsEn: Array.isArray(q.optionsEn) ? indices.map(origIdx => q.optionsEn[origIdx] || '') : null,
                     correct: indices.indexOf(q.correct)
                 };
             }
-            return shuffledOptionsMap[cacheKey] || { options: q.options || [], correct: q.correct };
+            return shuffledOptionsMap[cacheKey] || {
+                options: q.options || [],
+                optionsEn: Array.isArray(q.optionsEn) ? q.optionsEn : null,
+                correct: q.correct
+            };
         }
 
         categories.forEach(c => {
@@ -662,9 +770,51 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             return cat.questions.filter(q => !q.line || q.line <= currentRevealedCount);
         }
 
-        // Top Header
+        // Top Header + stillads-toggle (Støtte på brugersprog som standard vs. Kun dansk)
+        let showSupportLang = localStorage.getItem('hc_task_support_lang_v1') !== 'da-only';
+        tasksWrap.dataset.supportMode = showSupportLang ? 'on' : 'da-only';
+
+        const renderDiagramExplainHtml = (info, matched, extraExplainCls = '', extraFoundCls = '') => {
+            if (!info) return '';
+            return `
+                <div class="hc-tense-explain ${extraExplainCls}">
+                    <span>${info.descDa}</span>
+                    ${info.descEn ? `<div class="hc-task-prompt-support hc-diagram-support"><span class="hc-support-lang-tag">EN</span><span>${info.descEn}</span></div>` : ''}
+                    ${matched.length > 0 ? `<div class="hc-tense-found ${extraFoundCls}"><strong>${isEn ? 'In text above:' : 'I teksten ovenfor:'}</strong> ${matched.join(', ')}</div>` : ''}
+                </div>
+            `;
+        };
+
         const tasksHeader = document.createElement('div');
         tasksHeader.className = 'hc-tasks-header';
+
+        const buildSupportToggleHtml = () => `
+            <button type="button" class="hc-support-toggle-btn ${showSupportLang ? 'active' : ''}" title="Slå oversættelse af opgaveinstruktioner, svarmuligheder og grammatiske forklaringer til/fra (danske ord fra teksten oversættes aldrig)">
+                <span class="hc-support-lang-tag">EN</span>
+                <span class="hc-support-toggle-label">${showSupportLang ? 'Støtte: Til' : 'Kun dansk'}</span>
+            </button>
+        `;
+
+        let activeKeySentenceBridge = null;
+
+        function syncSupportToggleButtons() {
+            tasksWrap.dataset.supportMode = showSupportLang ? 'on' : 'da-only';
+            tasksWrap.querySelectorAll('.hc-support-toggle-btn').forEach(btn => {
+                btn.classList.toggle('active', showSupportLang);
+                const lbl = btn.querySelector('.hc-support-toggle-label');
+                if (lbl) lbl.textContent = showSupportLang ? 'Støtte: Til' : 'Kun dansk';
+            });
+            if (activeKeySentenceBridge && typeof activeKeySentenceBridge.setSupportMode === 'function') {
+                activeKeySentenceBridge.setSupportMode(showSupportLang);
+            }
+        }
+
+        function handleToggleSupportLang() {
+            showSupportLang = !showSupportLang;
+            localStorage.setItem('hc_task_support_lang_v1', showSupportLang ? 'on' : 'da-only');
+            syncSupportToggleButtons();
+            window.dispatchEvent(new CustomEvent('hc-support-mode-changed', { detail: { showSupportLang } }));
+        }
 
         function renderHeader() {
             tasksHeader.innerHTML = `
@@ -674,7 +824,10 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     </div>
                     <div class="hc-tasks-subtitle">${isEn ? 'Practice words and sentence parts from this scene:' : 'Træn ord, ordklasser og sætningsdele fra denne scene:'}</div>
                 </div>
+                ${buildSupportToggleHtml()}
             `;
+            const toggleBtn = tasksHeader.querySelector('.hc-support-toggle-btn');
+            if (toggleBtn) toggleBtn.onclick = handleToggleSupportLang;
         }
         renderHeader();
         tasksWrap.appendChild(tasksHeader);
@@ -684,7 +837,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         layer1Wrap.className = 'hc-tasks-layer-1';
         let layer2Wrap = null;
 
-        if (index === 0) {
+        if (storyId === 'grantraeet' || index === 0 || index === 1) {
             const layerSwitch = document.createElement('div');
             layerSwitch.className = 'hc-task-layer-switch';
             layerSwitch.innerHTML = `
@@ -692,10 +845,115 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 <button type="button" class="hc-task-layer-btn" data-layer="2">${isEn ? '2. Sentence Parts' : '2. Sætningsdele'}</button>
             `;
 
+            const clearPartsPhraseMarks = (cardEl) => {
+                if (!cardEl) return;
+                cardEl.querySelectorAll('.hc-word-token.hc-parts-phrase-match').forEach(el => {
+                    el.classList.remove('hc-parts-phrase-match');
+                    delete el.dataset.partsRole;
+                });
+            };
+
+            const clearWordFilters = (cardEl) => {
+                if (!cardEl) return;
+                delete cardEl.dataset.verbTenseFilter;
+                delete cardEl.dataset.nounFormFilter;
+                delete cardEl.dataset.pronounCaseFilter;
+                delete cardEl.dataset.adjFormFilter;
+                delete cardEl.dataset.advTypeFilter;
+                delete cardEl.dataset.connTypeFilter;
+            };
+
+            const highlightPhraseInStory = (cardEl, phrase, role) => {
+                clearPartsPhraseMarks(cardEl);
+                if (!cardEl || !phrase) return;
+                const cleanWords = phrase
+                    .toLowerCase()
+                    .replace(/[»«.,!?;:—–()-]/g, ' ')
+                    .split(/\s+/)
+                    .filter(Boolean);
+                if (cleanWords.length === 0) return;
+
+                const tokens = Array.from(cardEl.querySelectorAll('.hc-word-token'));
+                const normTokens = tokens.map(el =>
+                    (el.textContent || '').toLowerCase().replace(/[»«.,!?;:—–()-]/g, '').trim()
+                );
+
+                let matchedAny = false;
+                // Først: find eksakt sammenhængende ord-sekvens i historieteksten
+                if (cleanWords.length > 1) {
+                    for (let i = 0; i <= normTokens.length - cleanWords.length; i++) {
+                        let ok = true;
+                        for (let j = 0; j < cleanWords.length; j++) {
+                            if (normTokens[i + j] !== cleanWords[j]) {
+                                ok = false;
+                                break;
+                            }
+                        }
+                        if (ok) {
+                            for (let j = 0; j < cleanWords.length; j++) {
+                                tokens[i + j].classList.add('hc-parts-phrase-match');
+                                tokens[i + j].dataset.partsRole = role || 'default';
+                            }
+                            matchedAny = true;
+                        }
+                    }
+                }
+                // Fallback: fremhæv individuelle matchende ord (fx hvis sætningen har småord imellem)
+                if (!matchedAny) {
+                    const targetSet = new Set(cleanWords);
+                    tokens.forEach((el, idx) => {
+                        if (targetSet.has(normTokens[idx])) {
+                            el.classList.add('hc-parts-phrase-match');
+                            el.dataset.partsRole = role || 'default';
+                        }
+                    });
+                }
+            };
+
+            const applyPartsTextHighlight = ({ category = 'hvem_handling', role = null, phrase = null } = {}) => {
+                const cardEl = tasksWrap.closest('.hc-section-card');
+                if (!cardEl) return;
+                clearWordFilters(cardEl);
+                cardEl.dataset.activeHighlight = `parts_${category}`;
+                highlightPhraseInStory(cardEl, phrase, role);
+            };
+
+            const sentencePartsLab = createSentencePartsLab({
+                storyId,
+                sceneIndex: index,
+                onHighlightParts: (payload) => applyPartsTextHighlight(payload)
+            });
+
+            const keySentenceBridge = createKeySentenceBridge({
+                storyId,
+                sceneIndex: index,
+                lang: getLang(),
+                supportOn: showSupportLang,
+                onPickCategory: (key) => {
+                    if (tasksWrap.switchCategory) tasksWrap.switchCategory(key);
+                },
+                onPickPart: (tabKey) => {
+                    const cardEl = tasksWrap.closest('.hc-section-card');
+                    if (!cardEl) return;
+                    clearWordFilters(cardEl);
+                    clearPartsPhraseMarks(cardEl);
+                    if (tabKey) {
+                        cardEl.dataset.activeHighlight = tabKey;
+                    } else {
+                        cardEl.dataset.activeHighlight = `parts_${sentencePartsLab.getActiveCategory()}`;
+                    }
+                },
+                onSwitchLayer: (layerNum) => {
+                    const targetBtn = layerSwitch.querySelector(`[data-layer="${layerNum}"]`);
+                    if (targetBtn) targetBtn.click();
+                }
+            });
+            activeKeySentenceBridge = keySentenceBridge;
+
             layer2Wrap = document.createElement('div');
             layer2Wrap.className = 'hc-tasks-layer-2';
             layer2Wrap.hidden = true;
-            layer2Wrap.appendChild(createSentencePartsLab());
+            layer2Wrap.appendChild(sentencePartsLab);
 
             layerSwitch.querySelectorAll('.hc-task-layer-btn').forEach(btn => {
                 btn.onclick = () => {
@@ -703,10 +961,20 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     layerSwitch.querySelectorAll('.hc-task-layer-btn').forEach(b => b.classList.toggle('active', b === btn));
                     layer1Wrap.hidden = (chosen !== '1');
                     layer2Wrap.hidden = (chosen !== '2');
+                    keySentenceBridge.setMode(chosen === '2' ? 'saetningsdele' : 'ord');
+
+                    const cardEl = tasksWrap.closest('.hc-section-card');
+                    if (chosen === '2') {
+                        applyPartsTextHighlight({ category: sentencePartsLab.getActiveCategory() });
+                    } else if (cardEl) {
+                        clearPartsPhraseMarks(cardEl);
+                        if (onCategoryChange) onCategoryChange(activeCatKey);
+                    }
                 };
             });
 
             tasksWrap.appendChild(layerSwitch);
+            tasksWrap.appendChild(keySentenceBridge);
         }
 
         // Tab buttons container
@@ -764,6 +1032,10 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     activeAdvType = null;
                     if (parentCard) delete parentCard.dataset.advTypeFilter;
                 }
+                if (activeCatKey !== 'sammenhaeng') {
+                    activeConnType = null;
+                    if (parentCard) delete parentCard.dataset.connTypeFilter;
+                }
                 Object.keys(tabButtons).forEach(k => {
                     tabButtons[k].classList.toggle('active', k === activeCatKey);
                 });
@@ -798,22 +1070,26 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 {
                     id: 'datid',
                     label: isEn ? 'Past (Datid)' : 'Datid',
-                    desc: isEn ? 'Finished in the past — the main storytelling tense.' : 'Afsluttet i fortiden — eventyrets fortælletid (var, havde, fortalte, sagde, red).'
+                    descDa: 'Afsluttet i fortiden — eventyrets fortælletid (var, havde, fortalte, sagde, red).',
+                    descEn: 'Finished in the past — the main storytelling tense (var, havde, fortalte, sagde, red).'
                 },
                 {
                     id: 'foernutid',
                     label: isEn ? 'Present perfect (Førnutid)' : 'Førnutid',
-                    desc: isEn ? 'Happened before, still relevant NOW (har sagt).' : 'Sket før, men gælder stadig NU (har sagt).'
+                    descDa: 'Sket før, men gælder stadig NU (har sagt).',
+                    descEn: 'Happened before, still relevant NOW (har sagt).'
                 },
                 {
                     id: 'nutid',
                     label: isEn ? 'Present (Nutid)' : 'Nutid',
-                    desc: isEn ? 'Happening right now or inside direct speech (tager, taler, vinder, er).' : 'Sker lige nu — bruges i replikkerne (tager, taler, vinder, er, får).'
+                    descDa: 'Sker lige nu — bruges i replikkerne (tager, taler, vinder, er, får).',
+                    descEn: 'Happening right now — used in direct speech (tager, taler, vinder, er, får).'
                 },
                 {
                     id: 'fremtid',
                     label: isEn ? '(Future)' : '(Fremtid)',
-                    desc: isEn ? 'Plan or intention ahead — Danish uses "skal" / "vil" (skal finde, vil gå).' : 'Plan eller vilje fremad — dansk bruger "skal" eller "vil" (skal finde, vil).'
+                    descDa: 'Plan eller vilje fremad — dansk bruger "skal" eller "vil" (skal finde, vil).',
+                    descEn: 'Plan or intention ahead — Danish uses "skal" or "vil" (skal finde, vil).'
                 }
             ];
 
@@ -866,12 +1142,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     `).join('')}
                     ${activeVerbTense ? `<button type="button" class="hc-tense-btn hc-tense-clear" data-tense-pick="">${isEn ? 'Show all' : 'Vis alle'}</button>` : ''}
                 </div>
-                ${activeInfo ? `
-                    <div class="hc-tense-explain">
-                        <span>${activeInfo.desc}</span>
-                        ${matchedInText.length > 0 ? `<div class="hc-tense-found"><strong>${isEn ? 'In text above:' : 'I teksten ovenfor:'}</strong> ${matchedInText.join(', ')}</div>` : ''}
-                    </div>
-                ` : ''}
+                ${renderDiagramExplainHtml(activeInfo, matchedInText)}
             `;
 
             box.querySelectorAll('[data-tense-pick]').forEach(btn => {
@@ -900,16 +1171,14 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 {
                     id: 'ubestemt',
                     label: isEn ? 'Indefinite (en / et)' : 'Ubestemt (en / et)',
-                    desc: isEn
-                        ? 'Used when something is NEW in the story or one of many (en gård, en hest, en ged, et slot).'
-                        : 'Bruges når noget er NYT i historien eller én blandt flere — kendeordet står FORAN (en gård, en hest, en ged, et slot).'
+                    descDa: 'Bruges når noget er NYT i historien eller én blandt flere — kendeordet står FORAN (en gård, en hest, en ged, et slot).',
+                    descEn: 'Used when something is NEW in the story or one of many — the article stands IN FRONT (en gård, en hest, en ged, et slot).'
                 },
                 {
                     id: 'bestemt',
                     label: isEn ? 'Definite (-en / -et / -ne)' : 'Bestemt (-en / -et / -ne)',
-                    desc: isEn
-                        ? 'Used when we KNOW exactly which one — the article moves to the END (gården, geden, slottet, Kongen, Faren).'
-                        : 'Bruges når vi KENDER tingen/personen — kendeordet flytter OM BAG ordet (gården, geden, slottet, Kongen, Faren, vejen).'
+                    descDa: 'Bruges når vi KENDER tingen/personen — kendeordet flytter OM BAG ordet (gården, geden, slottet, Kongen, Faren, vejen).',
+                    descEn: 'Used when we KNOW the thing/person — the article moves to the END of the word (gården, geden, slottet, Kongen, Faren, vejen).'
                 }
             ];
 
@@ -932,9 +1201,9 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     <div class="hc-tense-diagram-title">${isEn ? 'Nouns: Indefinite vs. Definite' : 'Substantiver: Ubestemt vs. bestemt'}</div>
                     <span class="hc-tense-diagram-hint">${isEn ? 'Click a form to highlight it in the text above' : 'Klik på en form for at se den i teksten ovenfor'}</span>
                 </div>
-                <svg class="hc-tense-svg" viewBox="0 0 560 128" role="img" aria-label="Visuel forskel på ubestemt (en gård) og bestemt (gården)">
+                <svg class="hc-tense-svg" viewBox="0 0 560 146" role="img" aria-label="Visuel forskel på ubestemt (en gård, heste) og bestemt (gården, hestene)">
                     <!-- VENSTRE: UBESTEMT (én blandt flere) -->
-                    <rect x="10" y="8" width="234" height="112" rx="10"
+                    <rect x="10" y="8" width="234" height="130" rx="10"
                         fill="${isUbestemt ? 'rgba(34, 197, 94, 0.14)' : '#151a21'}"
                         stroke="${isUbestemt ? '#22c55e' : 'rgba(203, 213, 225, 0.16)'}"
                         stroke-width="${isUbestemt ? '2' : '1.2'}"/>
@@ -959,15 +1228,17 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     <text x="156" y="106" text-anchor="middle" fill="${isUbestemt ? '#052e16' : '#86efac'}" font-size="11" font-weight="800">et</text>
                     <text x="178" y="106" text-anchor="middle" fill="#64748b" font-size="11" font-weight="700">+</text>
                     <text x="202" y="106" text-anchor="middle" fill="#f1f5f9" font-size="11.5" font-weight="700">slot</text>
+                    <text x="127" y="129" text-anchor="middle" fill="#94a3b8" font-size="9.5">${isEn ? 'Plural: heste · geder' : 'Flertal: heste · geder'}</text>
 
                     <!-- MIDTE: Pil der viser at en/et flytter om bagved -->
-                    <line x1="252" y1="64" x2="296" y2="64" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round"/>
-                    <polygon points="294,58 308,64 294,70" fill="#22c55e"/>
-                    <text x="280" y="52" text-anchor="middle" fill="#86efac" font-size="9.5" font-weight="700">-en / -et</text>
-                    <text x="280" y="82" text-anchor="middle" fill="#64748b" font-size="9">${isEn ? 'moves back' : 'bag på'}</text>
+                    <line x1="252" y1="68" x2="296" y2="68" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round"/>
+                    <polygon points="294,62 308,68 294,74" fill="#22c55e"/>
+                    <text x="280" y="55" text-anchor="middle" fill="#86efac" font-size="9.5" font-weight="700">-en / -et</text>
+                    <text x="280" y="86" text-anchor="middle" fill="#64748b" font-size="9">${isEn ? 'moves back' : 'bag på'}</text>
+                    <text x="280" y="129" text-anchor="middle" fill="#86efac" font-size="9" font-weight="700">-ne / -ene</text>
 
                     <!-- HØJRE: BESTEMT (præcis den vi kender) -->
-                    <rect x="316" y="8" width="234" height="112" rx="10"
+                    <rect x="316" y="8" width="234" height="130" rx="10"
                         fill="${isBestemt ? 'rgba(34, 197, 94, 0.14)' : '#151a21'}"
                         stroke="${isBestemt ? '#22c55e' : 'rgba(203, 213, 225, 0.16)'}"
                         stroke-width="${isBestemt ? '2' : '1.2'}"/>
@@ -989,6 +1260,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     <text x="454" y="106" text-anchor="middle" fill="#f1f5f9" font-size="11.5" font-weight="700">slott</text>
                     <rect x="476" y="92" width="32" height="20" rx="5" fill="${isBestemt ? '#22c55e' : '#1e293b'}" stroke="${isBestemt ? '#86efac' : '#22c55e'}" stroke-width="1.2"/>
                     <text x="492" y="106" text-anchor="middle" fill="${isBestemt ? '#052e16' : '#86efac'}" font-size="11" font-weight="800">-et</text>
+                    <text x="433" y="129" text-anchor="middle" fill="#86efac" font-size="9.5" font-weight="700">${isEn ? 'Plural: hestene · gederne' : 'Flertal: hestene · gederne'}</text>
                 </svg>
                 <div class="hc-tense-btns">
                     ${forms.map(f => `
@@ -996,12 +1268,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     `).join('')}
                     ${activeNounForm ? `<button type="button" class="hc-tense-btn hc-tense-clear" data-noun-pick="">${isEn ? 'Show all' : 'Vis alle'}</button>` : ''}
                 </div>
-                ${activeInfo ? `
-                    <div class="hc-tense-explain hc-noun-explain">
-                        <span>${activeInfo.desc}</span>
-                        ${matchedInText.length > 0 ? `<div class="hc-tense-found hc-noun-found"><strong>${isEn ? 'In text above:' : 'I teksten ovenfor:'}</strong> ${matchedInText.join(', ')}</div>` : ''}
-                    </div>
-                ` : ''}
+                ${renderDiagramExplainHtml(activeInfo, matchedInText, 'hc-noun-explain', 'hc-noun-found')}
             `;
 
             box.querySelectorAll('[data-noun-pick]').forEach(btn => {
@@ -1030,16 +1297,14 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 {
                     id: 'subjekt',
                     label: isEn ? 'Subject (jeg, du, han, hun, vi, I, de)' : 'Subjekt (jeg, du, han, hun, vi, I, de)',
-                    desc: isEn
-                        ? 'The DOER of the action — usually stands before or right next to the verb (Jeg taler, Han red, Hun ser).'
-                        : 'Den, der GØR handlingen i sætningen — f.eks. Jeg taler, Han red, Hun vil, Du får, De lo.'
+                    descDa: 'Den, der GØR handlingen i sætningen — f.eks. Jeg taler, Han red, Hun vil, Du får, De lo.',
+                    descEn: 'The DOER of the action — usually stands before or right next to the verb (Jeg taler, Han red, Hun vil, Du får, De lo).'
                 },
                 {
                     id: 'objekt',
                     label: isEn ? 'Object (mig, dig, ham, hende, os, jer, dem)' : 'Objekt (mig, dig, ham, hende, os, jer, dem)',
-                    desc: isEn
-                        ? 'The RECEIVER of the action — stands after the verb or a preposition (giv mig, lo af ham, vinder hende, fortalte dem).'
-                        : 'Den, handlingen RAMMER (eller efter et forholdsord) — f.eks. giv mig, lo af ham, vinder hende, fortalte dem.'
+                    descDa: 'Den, handlingen RAMMER (eller efter et forholdsord) — f.eks. giv mig, lo af ham, vinder hende, fortalte dem.',
+                    descEn: 'The RECEIVER of the action — stands after the verb or a preposition (giv mig, lo af ham, vinder hende, fortalte dem).'
                 }
             ];
 
@@ -1119,12 +1384,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     `).join('')}
                     ${activePronounCase ? `<button type="button" class="hc-tense-btn hc-tense-clear" data-pro-pick="">${isEn ? 'Show all' : 'Vis alle'}</button>` : ''}
                 </div>
-                ${activeInfo ? `
-                    <div class="hc-tense-explain hc-pro-explain">
-                        <span>${activeInfo.desc}</span>
-                        ${matchedInText.length > 0 ? `<div class="hc-tense-found hc-pro-found"><strong>${isEn ? 'In text above:' : 'I teksten ovenfor:'}</strong> ${matchedInText.join(', ')}</div>` : ''}
-                    </div>
-                ` : ''}
+                ${renderDiagramExplainHtml(activeInfo, matchedInText, 'hc-pro-explain', 'hc-pro-found')}
             `;
 
             box.querySelectorAll('[data-pro-pick]').forEach(btn => {
@@ -1153,23 +1413,20 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 {
                     id: 'grundform',
                     label: isEn ? 'Base form (gammel, klog, glad)' : 'Grundform (gammel, klog, glad)',
-                    desc: isEn
-                        ? 'Describes 1 person or thing in indefinite singular (en gammel gård, jeg er klog, altid glad).'
-                        : 'Beskriver 1 ting eller person i ubestemt ental (en gammel gård, jeg er klog, altid glad, god).'
+                    descDa: 'Beskriver 1 ting eller person i ubestemt ental (en gammel gård, jeg er klog, altid glad, god).',
+                    descEn: 'Describes 1 person or thing in indefinite singular (en gammel gård, jeg er klog, altid glad, god).'
                 },
                 {
                     id: 'e_form',
                     label: isEn ? 'Plural / Definite (-e)' : 'Flertal / bestemt (-e)',
-                    desc: isEn
-                        ? 'Adjectives add -e in plural (tre kloge sønner, fine heste) or definite form (den gamle far).'
-                        : 'Adjektiver får -e i flertal (tre kloge sønner, store ting, fine heste) eller bestemt form (den gamle far).'
+                    descDa: 'Adjektiver får -e i flertal (tre kloge sønner, store ting, fine heste) eller bestemt form (den gamle far).',
+                    descEn: 'Adjectives add -e in plural (tre kloge sønner, store ting, fine heste) or definite form (den gamle far).'
                 },
                 {
                     id: 'grad',
                     label: isEn ? 'Comparison (god → bedre → bedst)' : 'Gradbøjning (bedst)',
-                    desc: isEn
-                        ? 'Compares degree: 1st step (god), 2nd step (bedre), highest step (bedst — "Den, som taler bedst").'
-                        : 'Sammenligner grader: 1. trin (god), 2. trin (bedre), højeste trin (bedst — "Den, som taler bedst").'
+                    descDa: 'Sammenligner grader: 1. trin (god), 2. trin (bedre), højeste trin (bedst — "Den, som taler bedst").',
+                    descEn: 'Compares degree: 1st step (god), 2nd step (bedre), highest step (bedst — "Den, som taler bedst").'
                 }
             ];
 
@@ -1243,12 +1500,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     `).join('')}
                     ${activeAdjForm ? `<button type="button" class="hc-tense-btn hc-tense-clear" data-adj-pick="">${isEn ? 'Show all' : 'Vis alle'}</button>` : ''}
                 </div>
-                ${activeInfo ? `
-                    <div class="hc-tense-explain hc-adj-explain">
-                        <span>${activeInfo.desc}</span>
-                        ${matchedInText.length > 0 ? `<div class="hc-tense-found hc-adj-found"><strong>${isEn ? 'In text above:' : 'I teksten ovenfor:'}</strong> ${matchedInText.join(', ')}</div>` : ''}
-                    </div>
-                ` : ''}
+                ${renderDiagramExplainHtml(activeInfo, matchedInText, 'hc-adj-explain', 'hc-adj-found')}
             `;
 
             box.querySelectorAll('[data-adj-pick]').forEach(btn => {
@@ -1277,30 +1529,26 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 {
                     id: 'sted',
                     label: isEn ? 'Place (ude, frem, af sted)' : 'Sted (ude, frem, af sted)',
-                    desc: isEn
-                        ? 'Answers WHERE or WHERE TO (Ude på landet, trådte frem, red af sted).'
-                        : 'Svarer på HVOR eller HVORHEN (Ude på landet, der, trådte frem, red af sted).'
+                    descDa: 'Svarer på HVOR eller HVORHEN (Ude på landet, der, trådte frem, red af sted).',
+                    descEn: 'Answers WHERE or WHERE TO (Ude på landet, der, trådte frem, red af sted).'
                 },
                 {
                     id: 'tid',
                     label: isEn ? 'Time (da, altid)' : 'Tid (da, altid)',
-                    desc: isEn
-                        ? 'Answers WHEN or HOW OFTEN (Da trådte mellembror frem, altid glad).'
-                        : 'Svarer på HVORNÅR eller HVOR OFTE (Da trådte mellembror frem, altid glad).'
+                    descDa: 'Svarer på HVORNÅR eller HVOR OFTE (Da trådte mellembror frem, altid glad).',
+                    descEn: 'Answers WHEN or HOW OFTEN (Da trådte mellembror frem, altid glad).'
                 },
                 {
                     id: 'grad_maade',
                     label: isEn ? 'Degree & Manner (meget, stolt, højt)' : 'Grad & måde (meget, stolt, højt)',
-                    desc: isEn
-                        ? 'Answers HOW MUCH or HOW (så kloge, meget klog, sagde stolt, lo højt).'
-                        : 'Svarer på HVOR MEGET eller HVORDAN — f.eks. "meget klog" (grad foran adjektiv), "sagde stolt", "lo højt".'
+                    descDa: 'Svarer på HVOR MEGET eller HVORDAN — f.eks. "meget klog" (grad foran adjektiv), "sagde stolt", "lo højt".',
+                    descEn: 'Answers HOW MUCH or HOW (så kloge, meget klog, sagde stolt, lo højt).'
                 },
                 {
                     id: 'smaaord',
                     label: isEn ? 'Small words (ikke, også, alligevel)' : 'Småord (ikke, også, alligevel)',
-                    desc: isEn
-                        ? 'Small adverbs that negate or add nuance/attitude (ikke, også, alligevel).'
-                        : 'Små biord der nægter eller giver nuancer til sætningen (ikke, også, alligevel).'
+                    descDa: 'Små biord der nægter eller giver nuancer til sætningen (ikke, også, alligevel).',
+                    descEn: 'Small adverbs that negate or add nuance/attitude (ikke, også, alligevel).'
                 }
             ];
 
@@ -1325,9 +1573,9 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     <div class="hc-tense-diagram-title">${isEn ? 'Adverbs: 4 Jobs in the Sentence' : 'Adverbier: 4 roller i sætningen'}</div>
                     <span class="hc-tense-diagram-hint">${isEn ? 'Click a type to highlight it in the text above' : 'Klik på en type for at se den i teksten ovenfor'}</span>
                 </div>
-                <svg class="hc-tense-svg" viewBox="0 0 560 112" role="img" aria-label="Visuel oversigt over adverbier: sted, tid, grad og måde, og småord">
+                <svg class="hc-tense-svg" viewBox="0 0 560 124" role="img" aria-label="Visuel oversigt over adverbier: sted, tid, grad og måde, og småord">
                     <!-- 1. STED -->
-                    <rect x="6" y="8" width="128" height="96" rx="10"
+                    <rect x="6" y="8" width="128" height="108" rx="10"
                         fill="${isSted ? 'rgba(56, 189, 248, 0.16)' : '#151a21'}"
                         stroke="${isSted ? '#38bdf8' : 'rgba(203, 213, 225, 0.16)'}"
                         stroke-width="${isSted ? '2' : '1.2'}"/>
@@ -1336,9 +1584,10 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     <text x="70" y="66" text-anchor="middle" fill="${isSted ? '#bae6fd' : '#cbd5e1'}" font-size="11" font-weight="800">STED</text>
                     <text x="70" y="80" text-anchor="middle" fill="#94a3b8" font-size="9">Hvor / hvorhen?</text>
                     <text x="70" y="95" text-anchor="middle" fill="#7dd3fc" font-size="9.5" font-weight="700">ude · frem · af sted</text>
+                    <text x="70" y="109" text-anchor="middle" fill="#64748b" font-size="8.2">ude ⟷ inde</text>
 
                     <!-- 2. TID -->
-                    <rect x="146" y="8" width="128" height="96" rx="10"
+                    <rect x="146" y="8" width="128" height="108" rx="10"
                         fill="${isTid ? 'rgba(56, 189, 248, 0.16)' : '#151a21'}"
                         stroke="${isTid ? '#38bdf8' : 'rgba(203, 213, 225, 0.16)'}"
                         stroke-width="${isTid ? '2' : '1.2'}"/>
@@ -1347,9 +1596,10 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     <text x="210" y="66" text-anchor="middle" fill="${isTid ? '#bae6fd' : '#cbd5e1'}" font-size="11" font-weight="800">TID</text>
                     <text x="210" y="80" text-anchor="middle" fill="#94a3b8" font-size="9">Hvornår / hvor ofte?</text>
                     <text x="210" y="95" text-anchor="middle" fill="#7dd3fc" font-size="9.5" font-weight="700">da · altid</text>
+                    <text x="210" y="109" text-anchor="middle" fill="#64748b" font-size="8.2">altid ⟷ aldrig</text>
 
                     <!-- 3. GRAD & MÅDE -->
-                    <rect x="286" y="8" width="128" height="96" rx="10"
+                    <rect x="286" y="8" width="128" height="108" rx="10"
                         fill="${isGrad ? 'rgba(56, 189, 248, 0.16)' : '#151a21'}"
                         stroke="${isGrad ? '#38bdf8' : 'rgba(203, 213, 225, 0.16)'}"
                         stroke-width="${isGrad ? '2' : '1.2'}"/>
@@ -1360,9 +1610,10 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     <text x="350" y="66" text-anchor="middle" fill="${isGrad ? '#bae6fd' : '#cbd5e1'}" font-size="11" font-weight="800">GRAD &amp; MÅDE</text>
                     <text x="350" y="80" text-anchor="middle" fill="#94a3b8" font-size="9">Hvor meget / hvordan?</text>
                     <text x="350" y="95" text-anchor="middle" fill="#7dd3fc" font-size="9.5" font-weight="700">meget · stolt · højt</text>
+                    <text x="350" y="109" text-anchor="middle" fill="#64748b" font-size="8.2">meget (grad) ≠ mange</text>
 
                     <!-- 4. SMÅORD -->
-                    <rect x="426" y="8" width="128" height="96" rx="10"
+                    <rect x="426" y="8" width="128" height="108" rx="10"
                         fill="${isSmaa ? 'rgba(56, 189, 248, 0.16)' : '#151a21'}"
                         stroke="${isSmaa ? '#38bdf8' : 'rgba(203, 213, 225, 0.16)'}"
                         stroke-width="${isSmaa ? '2' : '1.2'}"/>
@@ -1371,6 +1622,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     <text x="490" y="66" text-anchor="middle" fill="${isSmaa ? '#bae6fd' : '#cbd5e1'}" font-size="11" font-weight="800">SMÅORD</text>
                     <text x="490" y="80" text-anchor="middle" fill="#94a3b8" font-size="9">Nægtelse / nuance</text>
                     <text x="490" y="95" text-anchor="middle" fill="#7dd3fc" font-size="9.5" font-weight="700">ikke · også · alligevel</text>
+                    <text x="490" y="109" text-anchor="middle" fill="#64748b" font-size="8.2">alligevel = trods alt</text>
                 </svg>
                 <div class="hc-tense-btns">
                     ${types.map(t => `
@@ -1378,12 +1630,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     `).join('')}
                     ${activeAdvType ? `<button type="button" class="hc-tense-btn hc-tense-clear" data-adv-pick="">${isEn ? 'Show all' : 'Vis alle'}</button>` : ''}
                 </div>
-                ${activeInfo ? `
-                    <div class="hc-tense-explain hc-adv-explain">
-                        <span>${activeInfo.desc}</span>
-                        ${matchedInText.length > 0 ? `<div class="hc-tense-found hc-adv-found"><strong>${isEn ? 'In text above:' : 'I teksten ovenfor:'}</strong> ${matchedInText.join(', ')}</div>` : ''}
-                    </div>
-                ` : ''}
+                ${renderDiagramExplainHtml(activeInfo, matchedInText, 'hc-adv-explain', 'hc-adv-found')}
             `;
 
             box.querySelectorAll('[data-adv-pick]').forEach(btn => {
@@ -1406,6 +1653,245 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             return box;
         }
 
+        function renderConnectorDiagram() {
+            const parentCard = tasksWrap.closest('.hc-section-card');
+            const types = [
+                {
+                    id: 'tid',
+                    label: isEn ? 'Time & Order (da, nu, så, mens)' : 'Tid & rækkefølge (da, nu, så, mens)',
+                    descDa: 'Viser HVORNÅR noget sker, hvad der sker BAGEFTER, eller hvad der sker SAMTIDIG (da, nu, så, før, efter, pludselig, indtil, mens, endelig).',
+                    descEn: 'Shows WHEN something happens, what happens NEXT, or what happens AT THE SAME TIME (da, nu, så, før, efter, pludselig, indtil, mens, endelig).'
+                },
+                {
+                    id: 'modsaetning',
+                    label: isEn ? 'Contrast & Choice (men, eller)' : 'Modsætning & valg (men, eller)',
+                    descDa: 'Vender retningen om (men = modsætning ⇄) eller viser et valg mellem to muligheder (eller = skillevej ⑂).',
+                    descEn: 'Turns the direction around (men: contrast ⇄) or shows a choice between two alternatives (eller: fork ⑂).'
+                },
+                {
+                    id: 'aarsag',
+                    label: isEn ? 'Cause & Result (for, for at, så)' : 'Årsag & følge (for, for at, så)',
+                    descDa: 'Forklarer HVORFOR noget sker (for, for at) eller RESULTATET af noget (så).',
+                    descEn: 'Explains WHY something happens (for, for at) or the RESULT of something (så).'
+                },
+                {
+                    id: 'tilfoejelse',
+                    label: isEn ? 'Addition (og)' : 'Tilføjelse (og)',
+                    descDa: 'Binder to ligestillede ord eller handlinger sammen på samme linje (og = +).',
+                    descEn: 'Connects two equal words or actions on the same line (og: +).'
+                }
+            ];
+
+            const activeInfo = types.find(t => t.id === activeConnType);
+            const matchedInText = [];
+            if (parentCard && activeConnType) {
+                parentCard.querySelectorAll(`.hc-word-token[data-conn-type="${activeConnType}"]`).forEach(el => {
+                    const txt = el.textContent.trim().toLowerCase();
+                    if (txt && !matchedInText.includes(txt)) matchedInText.push(txt);
+                });
+            }
+
+            const isTid = activeConnType === 'tid';
+            const isMod = activeConnType === 'modsaetning';
+            const isAar = activeConnType === 'aarsag';
+            const isTil = activeConnType === 'tilfoejelse';
+
+            const box = document.createElement('div');
+            box.className = 'hc-tense-diagram hc-conn-diagram';
+            box.innerHTML = `
+                <div class="hc-tense-diagram-head">
+                    <div class="hc-tense-diagram-title">${isEn ? 'Connectors: 4 Ways to Link Ideas' : 'Sammenhængsord: 4 måder at binde sætninger sammen'}</div>
+                    <span class="hc-tense-diagram-hint">${isEn ? 'Click a box to highlight it in the story above' : 'Klik på en funktion for at se ordene i teksten ovenfor'}</span>
+                </div>
+                <svg class="hc-tense-svg" viewBox="0 0 560 128" role="img" aria-label="Visuel oversigt over sammenhængsord: tid og rækkefølge, modsætning og valg, årsag og følge, og tilføjelse">
+                    <!-- 1. TID & RÆKKEFØLGE -->
+                    <g class="hc-conn-svg-card" data-conn-pick="tid" style="cursor:pointer;">
+                        <rect x="6" y="8" width="128" height="112" rx="10"
+                            fill="${isTid ? 'rgba(168, 85, 247, 0.18)' : '#151a21'}"
+                            stroke="${isTid ? '#a855f7' : 'rgba(203, 213, 225, 0.16)'}"
+                            stroke-width="${isTid ? '2' : '1.2'}"/>
+                        <!-- [1] -> [2] -> [3] -->
+                        <rect x="20" y="24" width="22" height="18" rx="4" fill="none" stroke="${isTid ? '#d8b4fe' : '#64748b'}" stroke-width="1.6"/>
+                        <text x="31" y="36" text-anchor="middle" fill="${isTid ? '#f3e8ff' : '#94a3b8'}" font-size="9.5" font-weight="800">1</text>
+                        <path d="M 45 33 L 57 33 M 54 29.5 L 58 33 L 54 36.5" fill="none" stroke="${isTid ? '#c084fc' : '#94a3b8'}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                        <rect x="60" y="24" width="22" height="18" rx="4" fill="${isTid ? 'rgba(168,85,247,0.28)' : 'none'}" stroke="${isTid ? '#c084fc' : '#64748b'}" stroke-width="1.6"/>
+                        <text x="71" y="36" text-anchor="middle" fill="${isTid ? '#f3e8ff' : '#94a3b8'}" font-size="9.5" font-weight="800">2</text>
+                        <path d="M 85 33 L 97 33 M 94 29.5 L 98 33 L 94 36.5" fill="none" stroke="${isTid ? '#c084fc' : '#94a3b8'}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                        <rect x="100" y="24" width="22" height="18" rx="4" fill="none" stroke="${isTid ? '#d8b4fe' : '#64748b'}" stroke-width="1.6"/>
+                        <text x="111" y="36" text-anchor="middle" fill="${isTid ? '#f3e8ff' : '#94a3b8'}" font-size="9.5" font-weight="800">3</text>
+                        <text x="70" y="65" text-anchor="middle" fill="${isTid ? '#e9d5ff' : '#cbd5e1'}" font-size="10.5" font-weight="800">TID &amp; RÆKKEFØLGE</text>
+                        <text x="70" y="80" text-anchor="middle" fill="#94a3b8" font-size="8.8">Hvornår / hvad så?</text>
+                        <text x="70" y="96" text-anchor="middle" fill="#d8b4fe" font-size="9.2" font-weight="700">da · nu · så · mens</text>
+                        <text x="70" y="110" text-anchor="middle" fill="#64748b" font-size="8">før · indtil · endelig</text>
+                    </g>
+
+                    <!-- 2. MODSÆTNING & VALG -->
+                    <g class="hc-conn-svg-card" data-conn-pick="modsaetning" style="cursor:pointer;">
+                        <rect x="146" y="8" width="128" height="112" rx="10"
+                            fill="${isMod ? 'rgba(168, 85, 247, 0.18)' : '#151a21'}"
+                            stroke="${isMod ? '#a855f7' : 'rgba(203, 213, 225, 0.16)'}"
+                            stroke-width="${isMod ? '2' : '1.2'}"/>
+                        <!-- [A] ⇄ [B] -->
+                        <rect x="164" y="24" width="24" height="18" rx="4" fill="none" stroke="${isMod ? '#d8b4fe' : '#64748b'}" stroke-width="1.6"/>
+                        <text x="176" y="36" text-anchor="middle" fill="${isMod ? '#f3e8ff' : '#94a3b8'}" font-size="9.5" font-weight="800">A</text>
+                        <path d="M 195 29 L 224 29 M 220 25.5 L 224.5 29 L 220 32.5" fill="none" stroke="${isMod ? '#c084fc' : '#94a3b8'}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M 224 37 L 195 37 M 199 33.5 L 194.5 37 L 199 40.5" fill="none" stroke="${isMod ? '#f472b6' : '#64748b'}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                        <rect x="232" y="24" width="24" height="18" rx="4" fill="none" stroke="${isMod ? '#d8b4fe' : '#64748b'}" stroke-width="1.6"/>
+                        <text x="244" y="36" text-anchor="middle" fill="${isMod ? '#f3e8ff' : '#94a3b8'}" font-size="9.5" font-weight="800">B</text>
+                        <text x="210" y="65" text-anchor="middle" fill="${isMod ? '#e9d5ff' : '#cbd5e1'}" font-size="10.5" font-weight="800">MODSÆTNING &amp; VALG</text>
+                        <text x="210" y="80" text-anchor="middle" fill="#94a3b8" font-size="8.8">Skift eller skillevej</text>
+                        <text x="210" y="96" text-anchor="middle" fill="#d8b4fe" font-size="9.5" font-weight="700">men · eller</text>
+                        <text x="210" y="110" text-anchor="middle" fill="#64748b" font-size="8">men (⇄) · eller (⑂)</text>
+                    </g>
+
+                    <!-- 3. ÅRSAG & FØLGE -->
+                    <g class="hc-conn-svg-card" data-conn-pick="aarsag" style="cursor:pointer;">
+                        <rect x="286" y="8" width="128" height="112" rx="10"
+                            fill="${isAar ? 'rgba(168, 85, 247, 0.18)' : '#151a21'}"
+                            stroke="${isAar ? '#a855f7' : 'rgba(203, 213, 225, 0.16)'}"
+                            stroke-width="${isAar ? '2' : '1.2'}"/>
+                        <!-- [?] ==> [!] -->
+                        <rect x="304" y="24" width="26" height="18" rx="4" fill="none" stroke="${isAar ? '#d8b4fe' : '#64748b'}" stroke-width="1.6"/>
+                        <text x="317" y="36" text-anchor="middle" fill="${isAar ? '#f3e8ff' : '#94a3b8'}" font-size="9.5" font-weight="800">?</text>
+                        <line x1="335" y1="30.5" x2="361" y2="30.5" stroke="${isAar ? '#c084fc' : '#94a3b8'}" stroke-width="1.6"/>
+                        <line x1="335" y1="35.5" x2="361" y2="35.5" stroke="${isAar ? '#c084fc' : '#94a3b8'}" stroke-width="1.6"/>
+                        <path d="M 358 26.5 L 365 33 L 358 39.5" fill="none" stroke="${isAar ? '#c084fc' : '#94a3b8'}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                        <rect x="370" y="24" width="26" height="18" rx="4" fill="${isAar ? 'rgba(168,85,247,0.28)' : 'none'}" stroke="${isAar ? '#c084fc' : '#64748b'}" stroke-width="1.6"/>
+                        <text x="383" y="36" text-anchor="middle" fill="${isAar ? '#f3e8ff' : '#94a3b8'}" font-size="9.5" font-weight="800">!</text>
+                        <text x="350" y="65" text-anchor="middle" fill="${isAar ? '#e9d5ff' : '#cbd5e1'}" font-size="10.5" font-weight="800">ÅRSAG &amp; FØLGE</text>
+                        <text x="350" y="80" text-anchor="middle" fill="#94a3b8" font-size="8.8">Hvorfor / resultat?</text>
+                        <text x="350" y="96" text-anchor="middle" fill="#d8b4fe" font-size="9.5" font-weight="700">for · for at · så</text>
+                        <text x="350" y="110" text-anchor="middle" fill="#64748b" font-size="8">grund ══▶ resultat</text>
+                    </g>
+
+                    <!-- 4. TILFØJELSE -->
+                    <g class="hc-conn-svg-card" data-conn-pick="tilfoejelse" style="cursor:pointer;">
+                        <rect x="426" y="8" width="128" height="112" rx="10"
+                            fill="${isTil ? 'rgba(168, 85, 247, 0.18)' : '#151a21'}"
+                            stroke="${isTil ? '#a855f7' : 'rgba(203, 213, 225, 0.16)'}"
+                            stroke-width="${isTil ? '2' : '1.2'}"/>
+                        <!-- [A] + [B] -->
+                        <rect x="446" y="24" width="24" height="18" rx="4" fill="none" stroke="${isTil ? '#d8b4fe' : '#64748b'}" stroke-width="1.6"/>
+                        <text x="458" y="36" text-anchor="middle" fill="${isTil ? '#f3e8ff' : '#94a3b8'}" font-size="9.5" font-weight="800">A</text>
+                        <line x1="483" y1="33" x2="497" y2="33" stroke="${isTil ? '#c084fc' : '#94a3b8'}" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="490" y1="26" x2="490" y2="40" stroke="${isTil ? '#c084fc' : '#94a3b8'}" stroke-width="2" stroke-linecap="round"/>
+                        <rect x="510" y="24" width="24" height="18" rx="4" fill="none" stroke="${isTil ? '#d8b4fe' : '#64748b'}" stroke-width="1.6"/>
+                        <text x="522" y="36" text-anchor="middle" fill="${isTil ? '#f3e8ff' : '#94a3b8'}" font-size="9.5" font-weight="800">B</text>
+                        <text x="490" y="65" text-anchor="middle" fill="${isTil ? '#e9d5ff' : '#cbd5e1'}" font-size="10.5" font-weight="800">TILFØJELSE</text>
+                        <text x="490" y="80" text-anchor="middle" fill="#94a3b8" font-size="8.8">Lægger sammen</text>
+                        <text x="490" y="96" text-anchor="middle" fill="#d8b4fe" font-size="9.5" font-weight="700">og</text>
+                        <text x="490" y="110" text-anchor="middle" fill="#64748b" font-size="8">ting A + ting B</text>
+                    </g>
+                </svg>
+                <div class="hc-tense-btns">
+                    ${types.map(t => `
+                        <button type="button" class="hc-tense-btn hc-conn-btn ${activeConnType === t.id ? 'active' : ''}" data-conn-pick="${t.id}">${t.label}</button>
+                    `).join('')}
+                    ${activeConnType ? `<button type="button" class="hc-tense-btn hc-tense-clear" data-conn-pick="">${isEn ? 'Show all' : 'Vis alle'}</button>` : ''}
+                </div>
+                ${renderDiagramExplainHtml(activeInfo, matchedInText, 'hc-conn-explain', 'hc-conn-found')}
+            `;
+
+            box.querySelectorAll('[data-conn-pick]').forEach(btn => {
+                btn.onclick = () => {
+                    const picked = btn.dataset.connPick || null;
+                    activeConnType = (activeConnType === picked) ? null : picked;
+                    const cardEl = tasksWrap.closest('.hc-section-card');
+                    if (cardEl) {
+                        if (activeConnType) {
+                            cardEl.dataset.activeHighlight = 'sammenhaeng';
+                            cardEl.dataset.connTypeFilter = activeConnType;
+                        } else {
+                            delete cardEl.dataset.connTypeFilter;
+                        }
+                    }
+                    renderActivePanel();
+                };
+            });
+
+            return box;
+        }
+
+        function inferDiagramMirrorTarget(catKey, q) {
+            if (!q) return null;
+            if (catKey === 'sammenhaeng') {
+                if (q.connFunction) return q.connFunction;
+                const text = `${q.badge || ''} ${q.prompt || ''} ${q.explanation || ''}`.toLowerCase();
+                if (/modsætning|valg|men\b|eller\b/.test(text)) return 'modsaetning';
+                if (/årsag|følge|fordi|for at/.test(text)) return 'aarsag';
+                if (/tilføjelse|\bog\b/.test(text)) return 'tilfoejelse';
+                return 'tid';
+            }
+            const text = `${q.badge || ''} ${q.prompt || ''} ${q.explanation || ''}`.toLowerCase();
+            if (catKey === 'substantiver') {
+                if (q.id === 's1_s2' || q.id === 's1_s3' || /et-ord|ubestemt form \(ental\)/.test(text)) return 'ubestemt';
+                return 'bestemt';
+            }
+            if (catKey === 'verber') {
+                if (/førnutid|har sagt/.test(text)) return 'foernutid';
+                if (/fremtid|skal.*vil/.test(text)) return 'fremtid';
+                if (/nutid i replik|kommer.*i nutid/.test(text)) return 'nutid';
+                return 'datid';
+            }
+            if (catKey === 'adjektiver') {
+                if (/gradbøj|bedst|klogest/.test(text)) return 'grad';
+                if (/flertal|bestemt form|-e/.test(text)) return 'e_form';
+                return 'grundform';
+            }
+            if (catKey === 'adverbier') {
+                if (/sted|ude på landet|frem/.test(text)) return 'sted';
+                if (/tid:|altid|aldrig/.test(text)) return 'tid';
+                if (/småord|alligevel|også/.test(text)) return 'smaaord';
+                return 'grad_maade';
+            }
+            if (catKey === 'pronominer') {
+                if (/objektform/.test(text)) return 'objekt';
+                return 'subjekt';
+            }
+            return null;
+        }
+
+        function activateDiagramMirror(catKey, q) {
+            const target = inferDiagramMirrorTarget(catKey, q);
+            if (!target) return false;
+            const cardEl = tasksWrap.closest('.hc-section-card');
+            let freshDiagram = null;
+            if (catKey === 'substantiver') {
+                activeNounForm = target;
+                if (cardEl) { cardEl.dataset.activeHighlight = 'substantiver'; cardEl.dataset.nounFormFilter = target; }
+                freshDiagram = renderNounDefinitenessDiagram();
+            } else if (catKey === 'verber') {
+                activeVerbTense = target;
+                if (cardEl) { cardEl.dataset.activeHighlight = 'verber'; cardEl.dataset.verbTenseFilter = target; }
+                freshDiagram = renderVerbTenseDiagram();
+            } else if (catKey === 'adjektiver') {
+                activeAdjForm = target;
+                if (cardEl) { cardEl.dataset.activeHighlight = 'adjektiver'; cardEl.dataset.adjFormFilter = target; }
+                freshDiagram = renderAdjectiveDiagram();
+            } else if (catKey === 'adverbier') {
+                activeAdvType = target;
+                if (cardEl) { cardEl.dataset.activeHighlight = 'adverbier'; cardEl.dataset.advTypeFilter = target; }
+                freshDiagram = renderAdverbDiagram();
+            } else if (catKey === 'pronominer') {
+                activePronounCase = target;
+                if (cardEl) { cardEl.dataset.activeHighlight = 'pronominer'; cardEl.dataset.pronounCaseFilter = target; }
+                freshDiagram = renderPronounCaseDiagram();
+            } else if (catKey === 'sammenhaeng') {
+                activeConnType = target;
+                if (cardEl) { cardEl.dataset.activeHighlight = 'sammenhaeng'; cardEl.dataset.connTypeFilter = target; }
+                freshDiagram = renderConnectorDiagram();
+            }
+            if (!freshDiagram) return false;
+            freshDiagram.classList.add('hc-diagram-mirror-pulse');
+            const existing = panelHolder.querySelector('.hc-tense-diagram');
+            if (existing) {
+                existing.replaceWith(freshDiagram);
+            } else {
+                panelHolder.prepend(freshDiagram);
+            }
+            return true;
+        }
+
         function renderActivePanel() {
             panelHolder.innerHTML = '';
             const catData = section.tasks[activeCatKey];
@@ -1421,6 +1907,8 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 panelHolder.appendChild(renderAdverbDiagram());
             } else if (activeCatKey === 'pronominer') {
                 panelHolder.appendChild(renderPronounCaseDiagram());
+            } else if (activeCatKey === 'sammenhaeng') {
+                panelHolder.appendChild(renderConnectorDiagram());
             }
 
             const unlocked = getUnlockedQuestions(activeCatKey);
@@ -1501,31 +1989,96 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             `;
             panel.appendChild(headerRow);
 
-            if (['substantiver', 'verber', 'adjektiver', 'adverbier'].includes(activeCatKey)) {
-                const hintPill = document.createElement('div');
-                hintPill.className = 'hc-task-highlight-hint';
-                const catInfo = categories.find(c => c.key === activeCatKey);
-                const catLabel = catInfo ? catInfo.label : activeCatKey;
-                const catColor = catInfo ? catInfo.color : '#4ade80';
-                hintPill.innerHTML = `
-                    <span class="hint-bullet" style="background:${catColor};"></span>
-                    <span>${isEn ? `All <strong>${catLabel.toLowerCase()}</strong> are highlighted in the text above` : `Alle <strong>${catLabel.toLowerCase()}</strong> toner nu frem i teksten ovenfor`}</span>
-                `;
-                panel.appendChild(hintPill);
-            }
-
-            if (catData.desc && qIdx === 0) {
+            if ((catData.desc || catData.descEn) && qIdx === 0) {
                 const descP = document.createElement('div');
                 descP.className = 'hc-task-cat-desc';
-                descP.textContent = catData.desc;
+                descP.textContent = (isEn && catData.descEn) ? catData.descEn : catData.desc;
                 panel.appendChild(descP);
             }
 
-            // Question prompt with audio button
+            // Question prompt with audio button (+ støttelinje på brugerens sprog + lille billed-anker fra forklaringsboksen)
+            const findVisualAnchorForQuestion = (q, catKey) => {
+                if ((storyId !== 'grantraeet' && index !== 0 && index !== 1) || catKey === 'detektiv' || !q || !q.prompt) return null;
+                const nodePool = storyId === 'grantraeet'
+                    ? GRANTRAEET_VISUAL_NODES.filter(n => n.scene === index && n.leftImg)
+                    : (index === 1 ? SCENE_2_VISUAL_NODES : SENTENCE_1_VISUAL_NODES);
+                const STOP_WORDS = new Set([
+                    'en', 'et', 'den', 'det', 'de', 'er', 'var', 'og', 'i', 'på', 'til', 'af', 'at',
+                    'som', 'der', 'har', 'kan', 'vil', 'skal', 'jeg', 'du', 'han', 'hun', 'vi',
+                    'mig', 'dig', 'ham', 'hende', 'dem', 'så', 'om', 'for', 'med', 'fra', 'men', 'ikke'
+                ]);
+                const boldMatches = Array.from(q.prompt.matchAll(/\*\*(.*?)\*\*/g)).map(m => m[1]);
+                const rawCandidates = (boldMatches.length > 0 ? boldMatches.join(' ') : q.prompt)
+                    .toLowerCase()
+                    .replace(/[»«.,!?;:—–()"]/g, ' ')
+                    .split(/\s+/)
+                    .filter(w => w.length >= 2 && !STOP_WORDS.has(w));
+                if (rawCandidates.length === 0) return null;
+
+                const STEM_ALIASES = {
+                    gården: 'gård', gårde: 'gård', gårdene: 'gård',
+                    faren: 'far', faderen: 'far',
+                    slottet: 'slot',
+                    geden: 'ged', geder: 'ged',
+                    hesten: 'hest', heste: 'hest', hestene: 'hest',
+                    kongen: 'kongen', konge: 'kongen',
+                    datteren: 'datter',
+                    søn: 'sønner', sønnerne: 'sønner',
+                    klog: 'kloge', klogere: 'kloge', klogest: 'kloge',
+                    gamle: 'gammel',
+                    landet: 'landet', land: 'landet',
+                    stolt: 'stolt',
+                    glad: 'glad',
+                    højt: 'højt', lo: 'lo',
+                    altid: 'altid',
+                    sang: 'sange', synge: 'sange',
+                    fortalte: 'fortalte',
+                    vinder: 'vinder',
+                    rystede: 'rystede',
+                    sprang: 'sprang',
+                    red: 'red',
+                    råbte: 'råbte',
+                    ude: 'ude'
+                };
+                const expanded = [];
+                rawCandidates.forEach(w => {
+                    expanded.push(w);
+                    if (STEM_ALIASES[w]) expanded.push(STEM_ALIASES[w]);
+                });
+
+                for (const word of expanded) {
+                    const found = nodePool.find(node =>
+                        node && node.leftImg && Array.isArray(node.matchTokens) &&
+                        node.matchTokens.some(tok => tok.toLowerCase() === word)
+                    );
+                    if (found) return found;
+                }
+                return null;
+            };
+
+            const visualAnchorNode = findVisualAnchorForQuestion(currentQ, activeCatKey);
+
+            const fmtMiniMd = (str) => (str || '')
+                .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+                .replace(/\*(.*?)\*/g, '<em>$1</em>');
+
             const promptBox = document.createElement('div');
             promptBox.className = 'hc-task-prompt-box';
+            const promptSupportHtml = currentQ.promptEn
+                ? `<div class="hc-task-prompt-support"><span class="hc-support-lang-tag">EN</span><span>${fmtMiniMd(currentQ.promptEn)}</span></div>`
+                : '';
+            const visualAnchorHtml = visualAnchorNode ? `
+                <button type="button" class="hc-task-visual-anchor" title="Klik for at se billedkortet fra teksten">
+                    <img src="${visualAnchorNode.leftImg}" alt="${visualAnchorNode.leftTitle || visualAnchorNode.chipLabel || ''}" loading="lazy" />
+                    <span class="hc-task-visual-anchor-cap">${visualAnchorNode.chipLabel || visualAnchorNode.leftTitle || ''}</span>
+                </button>
+            ` : '';
             promptBox.innerHTML = `
-                <div class="hc-task-prompt">${currentQ.prompt.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')}</div>
+                <div class="hc-task-prompt-col">
+                    <div class="hc-task-prompt">${currentQ.prompt.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')}</div>
+                    ${promptSupportHtml}
+                </div>
+                ${visualAnchorHtml}
                 <button type="button" class="hc-task-speak-btn" title="${isEn ? 'Listen to question' : 'Lyt til spørgsmålet'}">${SVG_AUDIO}</button>
             `;
             promptBox.querySelector('.hc-task-speak-btn').onclick = () => {
@@ -1533,6 +2086,44 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 speakDanish(plainText);
             };
             panel.appendChild(promptBox);
+
+            // Valgfri klik-udfoldning af billed-ankeret (kontrastkort fra forklaringsboksen)
+            if (visualAnchorNode) {
+                const peekDrawer = document.createElement('div');
+                peekDrawer.className = 'hc-task-anchor-peek';
+                peekDrawer.hidden = true;
+                peekDrawer.innerHTML = `
+                    <div class="hc-task-anchor-peek-head">
+                        <span>Fra forklaringsboksen i teksten: <strong>${visualAnchorNode.chipLabel || visualAnchorNode.leftTitle}</strong></span>
+                        <button type="button" class="hc-task-anchor-peek-close" aria-label="Luk">Luk</button>
+                    </div>
+                    <div class="hc-task-anchor-peek-grid">
+                        <div class="hc-task-anchor-peek-card is-primary">
+                            <img src="${visualAnchorNode.leftImg}" alt="${visualAnchorNode.leftTitle || ''}" />
+                            <div class="hc-task-anchor-peek-label">${visualAnchorNode.leftTitle || ''}</div>
+                        </div>
+                        ${visualAnchorNode.rightImg ? `
+                            <div class="hc-task-anchor-peek-vs">≠</div>
+                            <div class="hc-task-anchor-peek-card">
+                                <img src="${visualAnchorNode.rightImg}" alt="${visualAnchorNode.rightTitle || ''}" />
+                                <div class="hc-task-anchor-peek-label">${visualAnchorNode.rightTitle || ''}</div>
+                            </div>
+                        ` : ''}
+                    </div>
+                `;
+                const anchorBtn = promptBox.querySelector('.hc-task-visual-anchor');
+                if (anchorBtn) {
+                    anchorBtn.onclick = () => {
+                        peekDrawer.hidden = !peekDrawer.hidden;
+                        anchorBtn.classList.toggle('is-open', !peekDrawer.hidden);
+                    };
+                }
+                peekDrawer.querySelector('.hc-task-anchor-peek-close').onclick = () => {
+                    peekDrawer.hidden = true;
+                    if (anchorBtn) anchorBtn.classList.remove('is-open');
+                };
+                panel.appendChild(peekDrawer);
+            }
 
             // Options grid
             const optionsGrid = document.createElement('div');
@@ -1549,9 +2140,13 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 const optBtn = document.createElement('button');
                 optBtn.type = 'button';
                 optBtn.className = 'hc-task-opt-btn';
+                const optSupport = (shuffledQ.optionsEn && shuffledQ.optionsEn[optIdx]) ? shuffledQ.optionsEn[optIdx] : '';
                 optBtn.innerHTML = `
                     <span class="opt-bullet">${String.fromCharCode(65 + optIdx)}</span>
-                    <span class="opt-text">${optText}</span>
+                    <span class="opt-text-wrap">
+                        <span class="opt-text">${optText}</span>
+                        ${optSupport ? `<span class="hc-option-support"><span class="hc-support-lang-tag">EN</span><span>${fmtMiniMd(optSupport)}</span></span>` : ''}
+                    </span>
                 `;
 
                 if (isAnswered) {
@@ -1581,14 +2176,18 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                         }
                     });
 
-                    showFeedback(isCorrect);
+                    let mirroredDiagram = false;
+                    if (!isCorrect) {
+                        mirroredDiagram = activateDiagramMirror(activeCatKey, currentQ);
+                    }
+                    showFeedback(isCorrect, mirroredDiagram);
                 };
 
                 optionsGrid.appendChild(optBtn);
             });
             panel.appendChild(optionsGrid);
 
-            function showFeedback(isCorrect) {
+            function showFeedback(isCorrect, mirroredDiagram = false) {
                 const isLastUnlocked = qIdx === unlocked.length - 1;
                 const hasMoreInCat = unlocked.length < totalQ;
 
@@ -1609,13 +2208,19 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     }
                 }
 
+                const fmtMiniMd = (str) => (str || '')
+                    .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+                    .replace(/\*(.*?)\*/g, '<em>$1</em>');
+
                 feedbackWrap.innerHTML = `
                     <div class="hc-task-feedback ${isCorrect ? 'correct' : 'incorrect'}">
                         <div style="display: flex; align-items: flex-start; gap: 0.6rem;">
                             <span style="font-size: 1.2rem; display: inline-flex; align-items: center;">${isCorrect ? SVG_CHECK : SVG_INFO}</span>
                             <div class="hc-task-feedback-text">
-                                <strong>${isCorrect ? (isEn ? 'Correct!' : 'Rigtigt!') : (isEn ? 'Note:' : 'Bemærk:')}</strong>
-                                <span>${currentQ.explanation}</span>
+                                <strong>${isCorrect ? (isEn ? 'Correct!' : 'Rigtigt!') : (isEn ? 'Not quite:' : 'Ikke helt:')}</strong>
+                                <span>${fmtMiniMd(currentQ.explanation)}</span>
+                                ${currentQ.explanationEn ? `<div class="hc-task-fb-support"><span class="hc-support-lang-tag">EN</span><span>${fmtMiniMd(currentQ.explanationEn)}</span></div>` : ''}
+                                ${!isCorrect && mirroredDiagram ? `<div class="hc-mirror-cue">↑ ${isEn ? 'See the highlighted rule in the diagram above' : 'Se reglen fremhævet i diagrammet ovenfor'}</div>` : ''}
                             </div>
                         </div>
                         ${nextPromptNoteHtml}
@@ -2014,37 +2619,65 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                                 const at = classifyAdvType(token.text);
                                 if (at) tokenBtn.dataset.advType = at;
                             }
+                            const nextWordToken = line.tokens.slice(tokenIdx + 1).find(nt => nt && nt.type !== 'plain') || null;
+                            const ct = classifyConnectorType(token.text, normalizedType, {
+                                storyId: activeStoryId,
+                                sectionIndex,
+                                lineIndex: i,
+                                tokenIndex: tokenIdx,
+                                nextWordToken
+                            });
+                            if (ct) tokenBtn.dataset.connType = ct;
                             tokenBtn.textContent = token.text;
-                            const brotherNode = findVisualNodeForBrotherToken(token);
-                            const del1Node = (sectionIndex === 0 && i >= 1 && i <= 8) ? findDel1VisualNodeByToken(i, token) : null;
-                            tokenBtn.title = (sectionIndex === 0 && (i === 0 || del1Node)) || brotherNode
-                                ? 'Klik for visuel forklaring'
-                                : `${token.type.toUpperCase()}: Klik for detaljer`;
-                            tokenBtn.onclick = (e) => {
-                                e.stopPropagation();
-                                if (brotherNode && sentence1VisualLab) {
-                                    activeLabLineIndex = i;
-                                    lineEl.appendChild(sentence1VisualLab);
-                                    sentence1VisualLab.selectNodeById(brotherNode.id);
-                                    return;
-                                }
-                                if (del1Node && sentence1VisualLab) {
-                                    activeLabLineIndex = i;
-                                    lineEl.appendChild(sentence1VisualLab);
-                                    sentence1VisualLab.selectNodeById(del1Node.id);
-                                    return;
-                                }
-                                if (sectionIndex === 0 && i === 0 && sentence1VisualLab) {
-                                    activeLabLineIndex = 0;
-                                    lineEl.appendChild(sentence1VisualLab);
-                                    sentence1VisualLab.selectToken(token, tokenIdx);
-                                    return;
-                                }
-                                if (!isProseFlow) {
-                                    speakDanish(token.text);
-                                }
-                                handleWordClick(token, line.audioText);
-                            };
+                            const isGrantraeetStory = activeStoryId === 'grantraeet';
+                            const brotherNode = isGrantraeetStory ? null : findVisualNodeForBrotherToken(token);
+                            const del1Node = (!isGrantraeetStory && sectionIndex === 0 && i >= 1 && i <= 8) ? findDel1VisualNodeByToken(i, token) : null;
+                            const del2Node = (!isGrantraeetStory && sectionIndex === 1) ? findDel2VisualNodeByToken(token) : null;
+                            const grNode = isGrantraeetStory ? findGrantraeetVisualNode(sectionIndex, token, i, tokenIdx) : null;
+                            if (isGrantraeetStory && !grNode) {
+                                tokenBtn.classList.add('hc-token-nonclickable');
+                            } else {
+                                tokenBtn.title = (!isGrantraeetStory && sectionIndex === 0 && (i === 0 || del1Node)) || del2Node || grNode || brotherNode
+                                    ? 'Klik for visuel forklaring'
+                                    : `${token.type.toUpperCase()}: Klik for detaljer`;
+                                tokenBtn.onclick = (e) => {
+                                    e.stopPropagation();
+                                    if (grNode && sentence1VisualLab) {
+                                        activeLabLineIndex = i;
+                                        lineEl.appendChild(sentence1VisualLab);
+                                        sentence1VisualLab.selectNodeById(grNode.id);
+                                        return;
+                                    }
+                                    if (brotherNode && sentence1VisualLab) {
+                                        activeLabLineIndex = i;
+                                        lineEl.appendChild(sentence1VisualLab);
+                                        sentence1VisualLab.selectNodeById(brotherNode.id);
+                                        return;
+                                    }
+                                    if (del1Node && sentence1VisualLab) {
+                                        activeLabLineIndex = i;
+                                        lineEl.appendChild(sentence1VisualLab);
+                                        sentence1VisualLab.selectNodeById(del1Node.id);
+                                        return;
+                                    }
+                                    if (del2Node && sentence1VisualLab) {
+                                        activeLabLineIndex = i;
+                                        lineEl.appendChild(sentence1VisualLab);
+                                        sentence1VisualLab.selectNodeById(del2Node.id);
+                                        return;
+                                    }
+                                    if (sectionIndex === 0 && i === 0 && sentence1VisualLab) {
+                                        activeLabLineIndex = 0;
+                                        lineEl.appendChild(sentence1VisualLab);
+                                        sentence1VisualLab.selectToken(token, tokenIdx);
+                                        return;
+                                    }
+                                    if (!isProseFlow) {
+                                        speakDanish(token.text);
+                                    }
+                                    handleWordClick(token, line.audioText);
+                                };
+                            }
                             speechEl.appendChild(tokenBtn);
                         }
                     });
@@ -2265,6 +2898,9 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             if (mapped !== 'adverbier') {
                 delete card.dataset.advTypeFilter;
             }
+            if (mapped !== 'sammenhaeng') {
+                delete card.dataset.connTypeFilter;
+            }
             if (legendBar) {
                 legendBar.querySelectorAll('.hc-legend-item').forEach(it => {
                     it.classList.toggle('active-legend', it.dataset.cat === mapped);
@@ -2329,6 +2965,16 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     syncPinsBtn();
                 };
                 stageControlRow.appendChild(togglePinsBtn);
+                if (story?.id === 'grantraeet' && index === 0) {
+                    const guideLink = document.createElement('a');
+                    guideLink.className = 'hc-pins-toggle-btn hc-teacher-guide-link';
+                    guideLink.href = 'grantraeet_vejledning.html';
+                    guideLink.target = '_blank';
+                    guideLink.rel = 'noopener';
+                    guideLink.title = 'Åbn underviservejledningen i en ny fane';
+                    guideLink.innerHTML = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Til underviseren</span>`;
+                    stageControlRow.appendChild(guideLink);
+                }
                 card.appendChild(stageControlRow);
             } else {
                 card.appendChild(vrimmelStage);
@@ -2365,7 +3011,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 if (flowEl && flowEl.guideToSentenceConfirm) {
                     flowEl.guideToSentenceConfirm();
                 }
-            });
+            }, story?.id || 'klods_hans');
         }
 
         const hasDialogue = section.dialogue && section.dialogue.length > 0;
@@ -2378,14 +3024,18 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 }
                 const isUnlocked = !!(progress.isCompleted || progress.isAllViewMode);
                 lastUnlockedState = isUnlocked;
-                if (isUnlocked) {
-                    completedScenes[sceneKey] = true;
-                }
+                completedScenes[sceneKey] = isUnlocked;
                 if (tasksDrawerEl) {
                     tasksDrawerEl.hidden = !isUnlocked;
                 }
                 if (finaleDrawerEl) {
                     finaleDrawerEl.hidden = !isUnlocked;
+                    const finaleBtn = finaleDrawerEl.querySelector('.hc-tasks-drawer-toggle');
+                    if (finaleBtn) {
+                        finaleBtn.classList.toggle('is-ready', isUnlocked);
+                        const fStatus = finaleBtn.querySelector('.hc-drawer-status');
+                        if (fStatus) fStatus.textContent = isUnlocked ? (isEn ? 'Ready' : 'Klar') : '';
+                    }
                 }
                 if (drawerToggleBtn) {
                     drawerToggleBtn.classList.toggle('is-ready', isUnlocked);
@@ -2442,7 +3092,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
 
             const drawer = document.createElement('div');
             drawer.className = 'hc-tasks-drawer';
-            const initiallyUnlocked = !hasDialogue || lastUnlockedState || !!completedScenes[sceneKey];
+            const initiallyUnlocked = !hasDialogue || lastUnlockedState;
             drawer.hidden = !initiallyUnlocked;
             tasksDrawerEl = drawer;
 
@@ -2494,7 +3144,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         if (story?.id === 'klods_hans' && index === 2) {
             const finaleDrawer = document.createElement('div');
             finaleDrawer.className = 'hc-tasks-drawer hc-finale-drawer';
-            const initiallyUnlockedFinale = !hasDialogue || lastUnlockedState || !!completedScenes[sceneKey];
+            const initiallyUnlockedFinale = !hasDialogue || lastUnlockedState;
             finaleDrawer.hidden = !initiallyUnlockedFinale;
             finaleDrawerEl = finaleDrawer;
 
@@ -2546,13 +3196,63 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             card.appendChild(finaleDrawer);
         }
 
-        // Diskret download-knap til den oprindelige skuespiltekst med replikker i 3. del af Klods-Hans
-        if (story?.id === 'klods_hans' && index === 2) {
+        // Sammenfoldet nordisk boks til refleksionsspørgsmål i 3. del af Grantræet ("Spørgsmål du kan tænke over")
+        if (story?.id === 'grantraeet' && index === 2) {
+            const reflDrawer = document.createElement('div');
+            reflDrawer.className = 'hc-tasks-drawer hc-finale-drawer';
+            const initiallyUnlockedRefl = !hasDialogue || lastUnlockedState;
+            reflDrawer.hidden = !initiallyUnlockedRefl;
+            finaleDrawerEl = reflDrawer;
+
+            const reflToggleBtn = document.createElement('button');
+            reflToggleBtn.type = 'button';
+            reflToggleBtn.className = 'hc-tasks-drawer-toggle';
+            reflToggleBtn.setAttribute('aria-expanded', 'false');
+            if (completedScenes[sceneKey]) reflToggleBtn.classList.add('is-ready');
+            reflToggleBtn.innerHTML = `
+                <span class="hc-drawer-left">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                    </svg>
+                    <span>Spørgsmål du kan tænke over · 4 refleksioner</span>
+                </span>
+                <span class="hc-drawer-right">
+                    <span class="hc-drawer-status">${completedScenes[sceneKey] ? (isEn ? 'Ready' : 'Klar') : ''}</span>
+                    <svg class="hc-drawer-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="6 9 12 15 18 9"/>
+                    </svg>
+                </span>
+            `;
+
+            const reflBody = document.createElement('div');
+            reflBody.className = 'hc-tasks-drawer-body';
+            reflBody.hidden = true;
+            let reflMounted = false;
+
+            reflToggleBtn.onclick = () => {
+                const willOpen = reflBody.hidden;
+                reflBody.hidden = !willOpen;
+                reflToggleBtn.classList.toggle('is-open', willOpen);
+                reflToggleBtn.setAttribute('aria-expanded', String(willOpen));
+                if (willOpen && !reflMounted) {
+                    reflMounted = true;
+                    renderGrantraeetReflectionPanel(reflBody, { isEn });
+                }
+            };
+
+            reflDrawer.appendChild(reflToggleBtn);
+            reflDrawer.appendChild(reflBody);
+            card.appendChild(reflDrawer);
+        }
+
+        // Diskret download-knap til skuespiltekst med replikker i 3. del
+        if ((story?.id === 'klods_hans' || story?.id === 'grantraeet') && index === 2) {
+            const scriptFile = story.id === 'grantraeet' ? 'Grantraeet_Skuespil.docx' : 'Klods_Hans_Skuespil.docx';
             const downloadRow = document.createElement('div');
             downloadRow.className = 'hc-script-download-row';
             const downloadSvg = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>`;
             downloadRow.innerHTML = `
-                <a class="hc-script-download-btn" href="downloads/Klods_Hans_Skuespil.docx" download="Klods_Hans_Skuespil.docx">
+                <a class="hc-script-download-btn" href="downloads/${scriptFile}" download="${scriptFile}">
                     ${downloadSvg}
                     <span>${isEn ? 'Download original play script (.docx)' : 'Hent skuespil med replikker (.docx)'}</span>
                 </a>
@@ -3457,6 +4157,41 @@ function injectStyles() {
             background: #1a212b;
             box-shadow: 0 10px 26px rgba(0, 0, 0, 0.32);
         }
+        .hc-story-card.is-locked {
+            opacity: 0.68;
+            cursor: default;
+        }
+        .hc-story-card.is-locked:hover {
+            transform: none;
+            border-color: rgba(203, 213, 225, 0.13);
+            background: #151a21;
+            box-shadow: none;
+        }
+        .hc-story-card.is-locked .hc-card-vrimmel-img {
+            filter: grayscale(45%) brightness(0.8);
+        }
+        .hc-locked-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.32rem;
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: #94a3b8;
+            background: #1a212b;
+            border: 1px solid rgba(203, 213, 225, 0.22);
+            border-radius: 999px;
+            padding: 0.2rem 0.62rem;
+        }
+        .hc-read-btn.is-locked {
+            background: #1a212b !important;
+            border: 1px solid rgba(203, 213, 225, 0.18) !important;
+            color: #94a3b8 !important;
+            cursor: default !important;
+            box-shadow: none !important;
+        }
+        .hc-teacher-guide-link {
+            text-decoration: none;
+        }
         .hc-card-header {
             display: flex;
             justify-content: space-between;
@@ -4039,6 +4774,16 @@ function injectStyles() {
             transform: translateY(-1.5px);
             box-shadow: 0 4px 10px rgba(0,0,0,0.25);
         }
+        .hc-word-token.hc-token-nonclickable {
+            cursor: default;
+        }
+        .hc-word-token.hc-token-nonclickable:hover {
+            color: #f1f5f9;
+            background: transparent;
+            border-bottom: 2px solid transparent;
+            transform: none;
+            box-shadow: none;
+        }
 
         /* Grammar Highlights: Fader frem når den pågældende kategori aktiveres */
         .hc-section-card[data-active-highlight="substantiver"] .hc-word-token.token-class-sub,
@@ -4083,7 +4828,8 @@ function injectStyles() {
             animation: grammarToneFrem 0.45s cubic-bezier(0.16, 1, 0.3, 1);
         }
         .hc-section-card[data-active-highlight="konjunktioner"] .hc-word-token.token-class-konj,
-        .hc-section-card[data-active-highlight="konjunktioner"] .hc-word-token.token-konj {
+        .hc-section-card[data-active-highlight="konjunktioner"] .hc-word-token.token-konj,
+        .hc-section-card[data-active-highlight="sammenhaeng"] .hc-word-token[data-conn-type] {
             color: #c084fc !important;
             background: rgba(168, 85, 247, 0.22) !important;
             border-bottom: 2px solid #a855f7 !important;
@@ -4252,6 +4998,551 @@ function injectStyles() {
         }
         .hc-tense-found.hc-adv-found {
             color: #7dd3fc;
+        }
+        /* Sammenhængsord-funktionsfilter oppe i eventyrteksten når man klikker på én af de 4 funktioner */
+        .hc-section-card[data-conn-type-filter="tid"] .hc-word-token[data-conn-type]:not([data-conn-type="tid"]),
+        .hc-section-card[data-conn-type-filter="modsaetning"] .hc-word-token[data-conn-type]:not([data-conn-type="modsaetning"]),
+        .hc-section-card[data-conn-type-filter="aarsag"] .hc-word-token[data-conn-type]:not([data-conn-type="aarsag"]),
+        .hc-section-card[data-conn-type-filter="tilfoejelse"] .hc-word-token[data-conn-type]:not([data-conn-type="tilfoejelse"]) {
+            opacity: 0.28 !important;
+            background: transparent !important;
+            border-bottom-color: transparent !important;
+            box-shadow: none !important;
+        }
+        .hc-section-card[data-conn-type-filter="tid"] .hc-word-token[data-conn-type="tid"],
+        .hc-section-card[data-conn-type-filter="modsaetning"] .hc-word-token[data-conn-type="modsaetning"],
+        .hc-section-card[data-conn-type-filter="aarsag"] .hc-word-token[data-conn-type="aarsag"],
+        .hc-section-card[data-conn-type-filter="tilfoejelse"] .hc-word-token[data-conn-type="tilfoejelse"] {
+            color: #ffffff !important;
+            background: rgba(168, 85, 247, 0.34) !important;
+            border-bottom: 2.5px solid #d8b4fe !important;
+            box-shadow: 0 0 16px rgba(168, 85, 247, 0.55) !important;
+        }
+        .hc-tense-btn.hc-conn-btn:hover {
+            border-color: rgba(216, 180, 254, 0.55);
+            color: #ffffff;
+        }
+        .hc-tense-btn.hc-conn-btn.active {
+            background: rgba(168, 85, 247, 0.24);
+            border-color: #a855f7;
+            color: #e9d5ff;
+        }
+        .hc-tense-explain.hc-conn-explain {
+            border-left-color: #a855f7;
+        }
+        .hc-tense-found.hc-conn-found {
+            color: #d8b4fe;
+        }
+        .hc-diagram-mirror-pulse {
+            animation: hcDiagramMirrorPulse 0.7s ease;
+        }
+        @keyframes hcDiagramMirrorPulse {
+            0% { box-shadow: 0 0 0 0 rgba(126, 196, 206, 0.55); }
+            55% { box-shadow: 0 0 0 6px rgba(126, 196, 206, 0.22); }
+            100% { box-shadow: 0 0 0 0 rgba(126, 196, 206, 0); }
+        }
+        .hc-mirror-cue {
+            margin-top: 0.45rem;
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: #7ec4ce;
+        }
+        /* Diskret støttelinje på brugerens sprog under danske opgave-spørgsmål og feedback */
+        .hc-task-prompt-col {
+            flex: 1;
+            min-width: 0;
+        }
+        .hc-task-prompt-support,
+        .hc-task-fb-support {
+            display: flex;
+            align-items: baseline;
+            gap: 0.45rem;
+            margin-top: 0.4rem;
+            font-size: 0.82rem;
+            line-height: 1.45;
+            color: #94a3b8;
+            font-weight: 400;
+        }
+        .hc-support-lang-tag {
+            display: inline-block;
+            flex-shrink: 0;
+            font-size: 0.65rem;
+            font-weight: 800;
+            letter-spacing: 0.05em;
+            color: #7ec4ce;
+            background: rgba(126, 196, 206, 0.12);
+            border: 1px solid rgba(126, 196, 206, 0.28);
+            border-radius: 4px;
+            padding: 0.05rem 0.32rem;
+            text-transform: uppercase;
+        }
+        .hc-support-toggle-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.35rem 0.7rem;
+            border-radius: 999px;
+            border: 1px solid rgba(203, 213, 225, 0.18);
+            background: #1a212b;
+            color: #94a3b8;
+            font-size: 0.78rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+            white-space: nowrap;
+        }
+        .hc-support-toggle-btn:hover {
+            border-color: rgba(126, 196, 206, 0.45);
+            color: #e2e8f0;
+        }
+        .hc-support-toggle-btn.active {
+            border-color: rgba(126, 196, 206, 0.5);
+            background: rgba(43, 110, 120, 0.22);
+            color: #e2e8f0;
+        }
+        .hc-diagram-support {
+            margin-top: 0.32rem;
+            margin-bottom: 0.15rem;
+        }
+        .hc-task-opt-btn .opt-text-wrap {
+            display: flex;
+            flex-direction: column;
+            gap: 0.22rem;
+            min-width: 0;
+            text-align: left;
+        }
+        .hc-option-support {
+            display: flex;
+            align-items: baseline;
+            gap: 0.38rem;
+            font-size: 0.77rem;
+            line-height: 1.38;
+            color: #94a3b8;
+            font-weight: 400;
+        }
+        .hc-section-tasks[data-support-mode="da-only"] .hc-task-prompt-support,
+        .hc-section-tasks[data-support-mode="da-only"] .hc-task-fb-support,
+        .hc-section-tasks[data-support-mode="da-only"] .hc-diagram-support,
+        .hc-section-tasks[data-support-mode="da-only"] .hc-option-support {
+            display: none !important;
+        }
+        /* Lille billed-anker fra forklaringsboksen i grammatikopgaverne */
+        .hc-task-visual-anchor {
+            flex-shrink: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.2rem;
+            background: #141a22;
+            border: 1px solid rgba(203, 213, 225, 0.2);
+            border-radius: 9px;
+            padding: 0.25rem;
+            cursor: pointer;
+            transition: border-color 0.15s ease, transform 0.12s ease;
+            max-width: 76px;
+        }
+        .hc-task-visual-anchor:hover,
+        .hc-task-visual-anchor.is-open {
+            border-color: #7ec4ce;
+            transform: translateY(-1px);
+        }
+        .hc-task-visual-anchor img {
+            width: 58px;
+            height: 44px;
+            object-fit: cover;
+            border-radius: 6px;
+            display: block;
+        }
+        .hc-task-visual-anchor-cap {
+            font-size: 0.64rem;
+            font-weight: 700;
+            color: #cbd5e1;
+            line-height: 1.15;
+            text-align: center;
+            max-width: 68px;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        .hc-task-anchor-peek {
+            background: #12171e;
+            border: 1px solid rgba(126, 196, 206, 0.32);
+            border-radius: 10px;
+            padding: 0.7rem 0.85rem;
+            margin-bottom: 0.85rem;
+        }
+        .hc-task-anchor-peek-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+            font-size: 0.78rem;
+            color: #94a3b8;
+            margin-bottom: 0.55rem;
+        }
+        .hc-task-anchor-peek-head strong {
+            color: #e2e8f0;
+        }
+        .hc-task-anchor-peek-close {
+            background: transparent;
+            border: 1px solid rgba(203, 213, 225, 0.22);
+            color: #94a3b8;
+            border-radius: 6px;
+            padding: 0.15rem 0.45rem;
+            font-size: 0.72rem;
+            cursor: pointer;
+        }
+        .hc-task-anchor-peek-close:hover {
+            color: #f8fafc;
+            border-color: rgba(203, 213, 225, 0.45);
+        }
+        .hc-task-anchor-peek-grid {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+            flex-wrap: wrap;
+        }
+        .hc-task-anchor-peek-card {
+            flex: 1;
+            min-width: 130px;
+            max-width: 210px;
+            background: #18202a;
+            border: 1px solid rgba(203, 213, 225, 0.14);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .hc-task-anchor-peek-card.is-primary {
+            border-color: rgba(126, 196, 206, 0.45);
+        }
+        .hc-task-anchor-peek-card img {
+            width: 100%;
+            height: 96px;
+            object-fit: cover;
+            display: block;
+        }
+        .hc-task-anchor-peek-label {
+            padding: 0.32rem 0.5rem;
+            font-size: 0.76rem;
+            font-weight: 700;
+            color: #e2e8f0;
+            text-align: center;
+        }
+        .hc-task-anchor-peek-vs {
+            font-size: 1.05rem;
+            font-weight: 800;
+            color: #64748b;
+        }
+        /* Nøglesætningsbro (Ord <-> Sætningsdele + transfer-spejl) */
+        .hc-ks-bridge {
+            background: #12171e;
+            border: 1px solid rgba(203, 213, 225, 0.14);
+            border-radius: 12px;
+            padding: 0.85rem 1rem;
+            margin-bottom: 1rem;
+        }
+        .hc-ks-bridge.mode-parts {
+            border-color: rgba(126, 196, 206, 0.28);
+        }
+        .hc-ks-head {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+        }
+        .hc-ks-title-group {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            gap: 0.55rem;
+        }
+        .hc-ks-kicker {
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
+            color: #e2e8f0;
+        }
+        .hc-ks-sub {
+            font-size: 0.78rem;
+            color: #94a3b8;
+        }
+        .hc-ks-controls {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+        .hc-ks-lang-wrap {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            font-size: 0.76rem;
+            color: #94a3b8;
+        }
+        .hc-ks-lang-select {
+            background: #1b222c;
+            color: #e2e8f0;
+            border: 1px solid rgba(203, 213, 225, 0.22);
+            border-radius: 7px;
+            padding: 0.22rem 0.5rem;
+            font-size: 0.76rem;
+            font-family: inherit;
+            cursor: pointer;
+        }
+        .hc-ks-lang-select:focus {
+            outline: none;
+            border-color: #7ec4ce;
+        }
+        .hc-ks-toggle-btn {
+            background: transparent;
+            border: 1px solid rgba(203, 213, 225, 0.18);
+            color: #94a3b8;
+            border-radius: 7px;
+            padding: 0.22rem 0.55rem;
+            font-size: 0.74rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .hc-ks-toggle-btn:hover {
+            color: #e2e8f0;
+            border-color: rgba(203, 213, 225, 0.38);
+        }
+        .hc-ks-words-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            margin-top: 0.7rem;
+        }
+        .hc-ks-word-chip {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 0.12rem;
+            background: #171d26;
+            border: 1px solid rgba(203, 213, 225, 0.14);
+            border-top-width: 2.5px;
+            border-radius: 9px;
+            padding: 0.45rem 0.7rem;
+            cursor: pointer;
+            transition: transform 0.12s ease, background 0.15s ease;
+            text-align: left;
+            font-family: inherit;
+        }
+        .hc-ks-word-chip:hover {
+            background: #1e2632;
+            transform: translateY(-1px);
+        }
+        .hc-ks-word-chip.role-adv { border-top-color: #38bdf8; }
+        .hc-ks-word-chip.role-vrb { border-top-color: #f87171; }
+        .hc-ks-word-chip.role-adj { border-top-color: #fbbf24; }
+        .hc-ks-word-chip.role-sub { border-top-color: #4ade80; }
+        .hc-ks-word-chip.role-pro { border-top-color: #f472b6; }
+        .hc-ks-word-chip.role-neu { border-top-color: #64748b; }
+        .hc-ks-word-da {
+            font-size: 0.96rem;
+            font-weight: 700;
+            color: #f8fafc;
+        }
+        .hc-ks-word-role {
+            font-size: 0.74rem;
+            font-weight: 700;
+            color: #cbd5e1;
+        }
+        .hc-ks-word-gram {
+            font-size: 0.68rem;
+            color: #64748b;
+        }
+        .hc-ks-parts-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.55rem;
+            margin-top: 0.75rem;
+        }
+        @media (max-width: 720px) {
+            .hc-ks-parts-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+        .hc-ks-part-card {
+            background: #171d26;
+            border: 1px solid rgba(203, 213, 225, 0.14);
+            border-left: 3px solid #64748b;
+            border-radius: 9px;
+            padding: 0.55rem 0.7rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.22rem;
+        }
+        .hc-ks-part-card.role-adv { border-left-color: #38bdf8; }
+        .hc-ks-part-card.role-vrb { border-left-color: #f87171; }
+        .hc-ks-part-card.role-sub { border-left-color: #4ade80; }
+        .hc-ks-part-card.role-pro { border-left-color: #f472b6; }
+        .hc-ks-part-q {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 0.3rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            color: #7ec4ce;
+        }
+        .hc-ks-part-q-tr {
+            font-weight: 600;
+            text-transform: none;
+            color: #94a3b8;
+        }
+        .hc-ks-part-da {
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: #f8fafc;
+        }
+        .hc-ks-part-tr {
+            font-size: 0.84rem;
+            color: #cbd5e1;
+            padding-top: 0.15rem;
+            border-top: 1px dashed rgba(203, 213, 225, 0.14);
+        }
+        .hc-ks-part-slot {
+            font-size: 0.69rem;
+            color: #64748b;
+            margin-top: auto;
+        }
+        .hc-ks-foot {
+            margin-top: 0.65rem;
+            font-size: 0.76rem;
+            color: #94a3b8;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.35rem;
+        }
+        .hc-ks-foot strong {
+            color: #e2e8f0;
+        }
+        .hc-ks-jump-parts {
+            background: rgba(126, 196, 206, 0.14);
+            border: 1px solid rgba(126, 196, 206, 0.35);
+            color: #7ec4ce;
+            border-radius: 6px;
+            padding: 0.14rem 0.5rem;
+            font-size: 0.74rem;
+            font-weight: 700;
+            cursor: pointer;
+            font-family: inherit;
+        }
+        .hc-ks-jump-parts:hover {
+            background: rgba(126, 196, 206, 0.24);
+            color: #f8fafc;
+        }
+        .hc-stage-wrap {
+            margin-top: 0.7rem;
+            width: 100%;
+        }
+        .hc-stage-svg {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-width: 100%;
+        }
+        .hc-stage-slot {
+            cursor: pointer;
+            transition: opacity 0.15s ease;
+        }
+        .hc-stage-slot:hover > rect {
+            filter: brightness(1.22);
+        }
+        .hc-stage-subchip {
+            cursor: pointer;
+        }
+        .hc-stage-subchip:hover > rect {
+            filter: brightness(1.28);
+        }
+        .hc-stage-slot.is-active-slot > rect {
+            stroke-width: 2.6;
+            filter: drop-shadow(0 0 8px rgba(126, 196, 206, 0.5));
+        }
+        /* Sætningsdele: sammensat tekst-farvelægning oppe i eventyrteksten */
+        .hc-section-card[data-active-highlight="parts_hvem_handling"] .hc-word-token.token-class-sub,
+        .hc-section-card[data-active-highlight="parts_hvem_handling"] .hc-word-token.token-sub,
+        .hc-section-card[data-active-highlight="parts_hvem_handling"] .hc-word-token.token-substantiv,
+        .hc-section-card[data-active-highlight="parts_navne_pakker"] .hc-word-token.token-class-sub,
+        .hc-section-card[data-active-highlight="parts_navne_pakker"] .hc-word-token.token-sub,
+        .hc-section-card[data-active-highlight="parts_navne_pakker"] .hc-word-token.token-substantiv {
+            color: #4ade80 !important;
+            background: rgba(34, 197, 94, 0.18) !important;
+            border-bottom: 2px solid #22c55e !important;
+            border-radius: 6px;
+        }
+        .hc-section-card[data-active-highlight="parts_hvem_handling"] .hc-word-token.token-class-vrb,
+        .hc-section-card[data-active-highlight="parts_hvem_handling"] .hc-word-token.token-vrb,
+        .hc-section-card[data-active-highlight="parts_hvem_handling"] .hc-word-token.token-verbum,
+        .hc-section-card[data-active-highlight="parts_sted_tid"] .hc-word-token.token-class-vrb,
+        .hc-section-card[data-active-highlight="parts_sted_tid"] .hc-word-token.token-vrb,
+        .hc-section-card[data-active-highlight="parts_sted_tid"] .hc-word-token.token-verbum {
+            color: #f87171 !important;
+            background: rgba(239, 68, 68, 0.18) !important;
+            border-bottom: 2px solid #ef4444 !important;
+            border-radius: 6px;
+        }
+        .hc-section-card[data-active-highlight="parts_navne_pakker"] .hc-word-token.token-class-adj,
+        .hc-section-card[data-active-highlight="parts_navne_pakker"] .hc-word-token.token-adj,
+        .hc-section-card[data-active-highlight="parts_navne_pakker"] .hc-word-token.token-adjektiv {
+            color: #fb923c !important;
+            background: rgba(249, 115, 22, 0.2) !important;
+            border-bottom: 2px solid #f97316 !important;
+            border-radius: 6px;
+        }
+        .hc-section-card[data-active-highlight="parts_sted_tid"] .hc-word-token.token-class-adv,
+        .hc-section-card[data-active-highlight="parts_sted_tid"] .hc-word-token.token-adv,
+        .hc-section-card[data-active-highlight="parts_sted_tid"] .hc-word-token.token-adverbium {
+            color: #38bdf8 !important;
+            background: rgba(56, 189, 248, 0.2) !important;
+            border-bottom: 2px solid #38bdf8 !important;
+            border-radius: 6px;
+        }
+        .hc-section-card[data-active-highlight="parts_uddybninger"] .hc-word-token.token-class-konj,
+        .hc-section-card[data-active-highlight="parts_uddybninger"] .hc-word-token.token-konj,
+        .hc-section-card[data-active-highlight="parts_uddybninger"] .hc-word-token.token-class-pro,
+        .hc-section-card[data-active-highlight="parts_uddybninger"] .hc-word-token.token-pro {
+            color: #7ec4ce !important;
+            background: rgba(126, 196, 206, 0.2) !important;
+            border-bottom: 2px solid #7ec4ce !important;
+            border-radius: 6px;
+        }
+        /* Direkte frase-match i teksten når brugeren klikker en klods i Sætningsdele */
+        .hc-word-token.hc-parts-phrase-match {
+            color: #ffffff !important;
+            background: rgba(126, 196, 206, 0.34) !important;
+            border-bottom: 2.5px solid #7ec4ce !important;
+            border-radius: 6px;
+            box-shadow: 0 0 16px rgba(126, 196, 206, 0.55) !important;
+            animation: grammarToneFrem 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .hc-word-token.hc-parts-phrase-match[data-parts-role="sub"],
+        .hc-word-token.hc-parts-phrase-match[data-parts-role="np"] {
+            background: rgba(34, 197, 94, 0.34) !important;
+            border-bottom-color: #4ade80 !important;
+            box-shadow: 0 0 16px rgba(34, 197, 94, 0.55) !important;
+        }
+        .hc-word-token.hc-parts-phrase-match[data-parts-role="vrb"] {
+            background: rgba(239, 68, 68, 0.34) !important;
+            border-bottom-color: #f87171 !important;
+            box-shadow: 0 0 16px rgba(239, 68, 68, 0.55) !important;
+        }
+        .hc-word-token.hc-parts-phrase-match[data-parts-role="tid"],
+        .hc-word-token.hc-parts-phrase-match[data-parts-role="adv"] {
+            background: rgba(56, 189, 248, 0.34) !important;
+            border-bottom-color: #7dd3fc !important;
+            box-shadow: 0 0 16px rgba(56, 189, 248, 0.55) !important;
+        }
+        .hc-word-token.hc-parts-phrase-match[data-parts-role="obj"] {
+            background: rgba(236, 72, 153, 0.34) !important;
+            border-bottom-color: #f472b6 !important;
+            box-shadow: 0 0 16px rgba(236, 72, 153, 0.55) !important;
         }
         .hc-tense-diagram {
             background: #101419;
@@ -5229,6 +6520,9 @@ function injectStyles() {
         /* ========================================= */
         .hc-tasks-drawer {
             margin-top: 1.25rem;
+        }
+        .hc-tasks-drawer[hidden] {
+            display: none !important;
         }
         .hc-tasks-drawer-toggle {
             width: 100%;

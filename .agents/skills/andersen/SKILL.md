@@ -1,7 +1,7 @@
 ---
 name: andersen
 description: >-
-  Activate when the user writes "@andersen" or asks to build, expand, or refine a H.C. Andersen fairy tale in the app. Transfers the complete pedagogical architecture, visual Nordic minimalist design, hybrid image+diagram explanation box, prose-book layout, vrimlebillede workflow, and two-layer exercise model (Words + Sentence Parts) established in "Klods-Hans" to any scene or new fairy tale.
+  Activate when the user writes "@andersen" or asks to build, expand, or refine a H.C. Andersen fairy tale in the app. Transfers the complete pedagogical architecture, visual Nordic minimalist design, translation-free reading + cognitive transfer exercise model, chunk-based hybrid image+diagram overlay explanation boxes, spatial stage diagram, interactive grammar diagrams with error-mirroring, visual anchors, prose-book layout, vrimlebillede workflow, and two-layer exercise model (Words + Sentence Parts) established in "Klods-Hans" and "Grantræet" to any scene or new fairy tale.
 ---
 
 # `@andersen` — Master-blueprint for H.C. Andersens Eventyr
@@ -10,9 +10,36 @@ Når brugeren skriver **`@andersen`** (eller beder om at bygge/udvide et eventyr
 
 ---
 
+## 0. Pædagogisk grundprincip: Oversættelsesfri læsning + Transfertanken i opgaverne
+
+Eventyrene bygger på en skarp adskillelse mellem **læseoplevelse/sprogstof** (rent dansk) og **opgaveramme/kognitiv transfer** (støtte på brugerens sprog):
+
+| Lag | Sprog | Princip |
+|---|---|---|
+| **Eventyrtekst + billedforklaringer** | **100 % dansk** | Kongstanken: eventyret læses uden oversættelse gennem billeder, kontekst og lyd. |
+| **Rene danske ord-/bøjningssvar & byggeklodser** | **100 % dansk** | Når svarmulighederne er selve sprogstoffet — dvs. danske ord, bøjningsformer eller chunks (fx `lægger / ligger / lagdede / har lagt`, `at gå og at løbe`, eller danske citat-svar i *Visuel detektiv*) — forbliver de **100 % danske uden `optionsEn`**. |
+| **Forklarende svarmuligheder, spørgsmål, grammatiske forklaringer & feedback i *Opgaver til scenen*** | **Altid dansk + støtte på brugerens sprog fra starten** | Når støttesprog er slået til (`EN · Støtte: Til`), skal **selve opgave-spørgsmålet (`promptEn`)**, **alle forklarende svarmuligheder (`optionsEn`)**, **grammatiske forklaringer i diagrammer (`descEn`)** og **feedback (`explanationEn`)** oversættes til brugerens sprog — **undtagen selve citatet fra eventyret og alle de danske ord, der henvises til fra teksten**. Brugeren kan altid skifte mellem **`Støtte: Til`** og **`Kun dansk`** i *Opgaver til scenen*. |
+| **STRENG REGEL: Citater & eksempelord i opgaver og forklaringer** | **ALDRIG oversat (100 % dansk)** | **Ingen eventyrcitater og ingen af de danske ord, der henvises til i teksten i opgaverne eller i de grammatiske forklaringer, må nogensinde oversættes** (hverken i `promptEn`, `optionsEn`, `explanationEn` eller `descEn` — ingen engelske gloser i parentes som `('stood')` eller `('have seen')`). Behold altid de danske ord uoversat, og oversæt udelukkende resten! |
+| **Scenediagrammets *Sætningsdele*-spejl** | **Kontrastivt (1 nøglesætning pr. scene)** | Viser transfertanken direkte: mennesker tænker i de samme roller (*Tid · Aktivitet · Bestemmer · Beskrivelse · Person · Modtager*), selv om sprogene ordner brikkerne forskelligt (dansk V2). |
+
+**Konkret reference-eksempel for *Opgaver til scenen* (hvad der oversættes, og hvad der IKKE oversættes):**
+- **Dansk spørgsmål (`prompt`):** `Børnene **sagde**: »Nej, hvor **er** det lille og sødt!« Hvorfor skifter teksten fra **sagde** til **er**?`
+  - **Citatet** (`Børnene sagde: »Nej, hvor er det lille og sødt!«`) oversættes **IKKE**.
+  - **Spørgsmålet (`promptEn`):** `Why does the text switch from **sagde** to **er**?` *(kun spørgsmålet oversættes; `sagde` og `er` forbliver dansk)*.
+- **Forklarende svarmulighed (`options` → `optionsEn`):**
+  - Dansk: `'sagde' er nutid, og 'er' er datid`
+  - Støttesprog (`optionsEn`): `'sagde' is present tense, and 'er' is past tense` *(`'sagde'` og `'er'` forbliver dansk — resten oversættes)*.
+- **Teknisk krav:** `optionsEn` skal altid have samme længde som `options` og shuffles i takt med `options` i `getShuffledQuestion` (`src/views/HCAndersenView.js`). Opgaver med rene danske bøjningsformer som svarmuligheder udelader `optionsEn`.
+
+**Prioriteret rækkefølge:**
+1. **Primært (under læsningen):** Lette billed- og ordforklaringsbokse inde i eventyrteksten åbner forståelsen af historien uden grammatisk støj.
+2. **Sekundært (sammenfoldet under teksten):** Grammatikdiagrammer og opgaver åbner for yderligere fordybelse i de grammatiske kategorier, der er mest fremtrædende i scenen — **grammatikdiagrammer åbner aldrig inde i selve sætningerne**.
+
+---
+
 ## 1. Visuel stil & Farvepalet (Kølig Skandinavisk Minimalisme)
 
-Formålet er en rolig **museums-/forlagsramme**, der fungerer på tværs af alle fem eventyr uden at kollidere med vrimlebilledernes farver eller ordklassefarverne i teksten.
+Formålet er en rolig **museums-/forlagsramme**, der fungerer på tværs af alle eventyr uden at kollidere med vrimlebilledernes farver eller ordklassefarverne i teksten.
 
 - **Baggrunde & rammer:** Mat kølig skifer (`#101419`, `#151a21`, `#1a212b`) med tynde 1px-linjer (`rgba(203, 213, 225, 0.13)`). Ingen tunge farvede gradienter eller glødende skygger.
 - **Sekundære knapper & mærkater:** 100 % monokrome (`#1a212b`, tekst `#94a3b8`, aktiv state `#e2e8f0` med mørk tekst `#0f172a`).
@@ -22,18 +49,21 @@ Formålet er en rolig **museums-/forlagsramme**, der fungerer på tværs af alle
   - `3 Vrimlebilleder`-badge og aktivt lag i 2-lags opgaveomskifteren.
 - **Klasse:** Alle eventyr i denne model får `.hc-theme-nordic` på `.hc-reader-wrapper` (og katalog-forsiden bruger samme palet).
 - **STRENG REGEL — Fravalg af emojis ("clutter AI"):**
-  - Brug **aldrig** farvede Unicode-emojis (`🎨`, `📐`, `🎯`, `🔵`, `🟠`, `🔊`, `🎭`, `🏡`, osv.) i UI-knapper, forklaringsrammen, hint-pills, opgavefaner eller vrimlebillede-spotlights.
-  - Brug i stedet **stramme monokrome SVG-ikoner** (`fill="none" stroke="currentColor" stroke-width="2"`), f.eks. øje, luk-kryds, kontrast `≠`, fyldt/åben prik, hus, krone, ur, relationstræ, søjler, reference-pil `↺`.
+  - Brug **aldrig** farvede Unicode-emojis (`🎨`, `📐`, `🎯`, `🔵`, `🟠`, `🔊`, `🎭`, `🏡`, osv.) i UI-knapper, forklaringsrammen, opgavefaner, diagrammer eller vrimlebillede-spotlights.
+  - Brug i stedet **stramme monokrome SVG-ikoner** (`fill="none" stroke="currentColor" stroke-width="2"`).
 
 ---
 
-## 2. Katalog-forsidekort (Eventyroversigten)
+## 2. Katalog-forsidekort & Deep-link URL'er
 
-- På eventyroversigten (`renderCatalog` i `src/views/HCAndersenView.js`) viser eventyr med vrimlebilleder:
+- På eventyroversigten (`renderCatalog` i `src/views/HcAndersenView.js`) viser eventyr med vrimlebilleder:
   - Badges (`3 Vrimlebilleder`, niveau, læsetid)
   - Dansk titel + engelsk undertitel
-  - **Første vrimlebillede** (`sections[0].vrimmelImage`) i `.hc-card-vrimmel-preview` som appetitvækker (i stedet for citat-boks og lang teaser-tekst)
+  - **Første vrimlebillede** (`sections[0].vrimmelImage`) i `.hc-card-vrimmel-preview` som appetitvækker
   - Primær knap: **«Læs eventyr →»**.
+- **Deep-link URL'er:** Hver del og talemåde-udfordring har sin egen direkte URL:
+  - `#/[lang]/hc_andersen_eventyr/[story_id]/del-1` (til `del-3`)
+  - `#/[lang]/hc_andersen_eventyr/[story_id]/talemaader`
 
 ---
 
@@ -42,9 +72,9 @@ Formålet er en rolig **museums-/forlagsramme**, der fungerer på tværs af alle
 - **3 dele pr. eventyr** (`Del 1`, `Del 2`, `Del 3`), hver med ét 16:9 vrimlebillede (`public/assets/[eventyr_id]_scene[1-3].jpg`).
 - **Kunstnerisk stil:** Klassisk dansk eventyr-vrimlebillede (Wimmelbuch) med sprøde sorte blæk-konturer, varm håndmalet akvarel/gouache, 1800-tals dansk eventyratmosfære, **ingen tekst inde i billederne**.
 - **Mobilvenlige pegefelter & diskret skjul-knap:**
-  - På telefon (`@media (max-width: 640px)`) skal pegefelterne (`.hc-hotspot-pin`) være små, rolige prikker (`14px`, uden pulserende animation) **uden** synlige tekst-piller (`.hc-hotspot-pill { display: none; }`), så illustrationen kan ånde uden overlap — men med udvidet usynligt tryk-område (`::before { inset: -9px; }`), så de stadig er lette at ramme.
-  - Lige under vrimlebilledet (højrejusteret i `.hc-vrimmel-controls`) placeres en diskret nordisk pille-knap (`.hc-pins-toggle-btn`, `#151a21`, petrol-hover, monokromt øje-SVG): **`Skjul pegefelter` / `Vis pegefelter`**, som gemmer brugerens valg i `localStorage` (`hc_hotspots_hidden_v1`).
-- **Separate forklaringsbilleder** gemmes i `public/assets/[eventyr_id]_s[nr]/` i **præcis samme stil** som vrimlebilledet (nygenererede i samme stil eller knivskarpe 16:10 beskæringer fra eventyrets egne vrimlebilleder).
+  - På telefon (`@media (max-width: 640px)`) skal pegefelterne (`.hc-hotspot-pin`) være små, rolige prikker (`14px`, uden pulserende animation) **uden** synlige tekst-piller (`.hc-hotspot-pill { display: none; }`), men med udvidet usynligt tryk-område (`::before { inset: -9px; }`).
+  - Under vrimlebilledet (`.hc-vrimmel-controls`): diskret pille-knap **`Skjul pegefelter` / `Vis pegefelter`** (`localStorage`: `hc_hotspots_hidden_v1`).
+- **Separate forklaringsbilleder** gemmes i `public/assets/[eventyr_id]_s[nr]/` i **præcis samme stil** som vrimlebilledet.
 
 ---
 
@@ -52,35 +82,32 @@ Formålet er en rolig **museums-/forlagsramme**, der fungerer på tværs af alle
 
 - **Rigtig eventyr-prosa — ikke teater-replikker:**
   - Sæt `proseFlow: true` på eventyret i `src/data/hc_andersen_stories.js`.
-  - Brug `.hc-dialogue-list.hc-prose-book` (samlet bogside-ramme uden separate chat-bobler og uden `Speaker:`-headere).
-  - Forfatteren fortæller løbende hvem der taler med **varierede, naturlige danske fortællemarkører** (ikke ensformigt *"X siger: ..."* — brug f.eks. *sagde X stolt*, *trådte Y frem og smilede*, *råbte*, *rystede på hovedet og svarede*, *spurgte forundret*, *nikkede*, *stønnede*).
-  - Ingen teater-regibemærkninger i parentes (`(sveder)`, `(griner)` osv.).
+  - Brug `.hc-dialogue-list.hc-prose-book` (samlet bogside-ramme uden chat-bobler og uden `Speaker:`-headere).
+  - Brug varierede, naturlige danske fortællemarkører (*sagde X stolt*, *trådte Y frem og smilede*, *råbte*, *rystede på hovedet og svarede* osv.) og hverdagssprog frem for arkaiske participier (fx *mens han sang* frem for *syngende*).
+  - Ingen teater-regibemærkninger i parentes.
 - **Sætning-for-sætning flow:**
-  - Teksten afsløres én sætning ad gangen med knappen **«Jeg forstår sætningen – Næste sætning →»**.
-  - Knappen **«Vis samlet tekst»** lader brugeren/underviseren vise hele scenens tekst på én gang.
-  - Instruktionstekst over teksten: *«Læs replikkerne sætning for sætning og tryk på de ord du ikke forstår.»*
-  - **Ingen tvungne ordstillings-spærringer (`challenge`)** midt i teksten, som blokerer forståelsesflowet.
+  - Teksten afsløres én sætning ad gangen med **«Jeg forstår sætningen – Næste sætning →»** (samt **«Vis samlet tekst»**).
+  - **Ingen tvungne ordstillings-spærringer (`challenge`)** midt i teksten.
 - **Skuespil med replikker til download (`.docx`):**
-  - Selvom læsefladen præsenteres som ren eventyr-prosa (`proseFlow: true`), skal der til hvert eventyr også genereres en printklar Word-fil i `public/downloads/[Eventyr_Navn]_Skuespil.docx` (reference: `public/downloads/Klods_Hans_Skuespil.docx`) med eventyrets titel, rolleliste og alle 3 scener omskrevet til rene, letlæste teaterreplikker (`Rolle: Replik`) med fed rollenavn-markering — klar til højtlæsning og rollespil i klassen.
+  - Generér en printklar Word-fil i `public/downloads/[Eventyr_Navn]_Skuespil.docx` med titel, rolleliste og alle 3 scener som rene teaterreplikker til højtlæsning i klassen.
 
 ---
 
-## 5. Visuel Forklaringsramme (Hybrid-princippet: Billede + Diagram)
+## 5. Visuel Forklaringsramme (Hybrid-chunk-princippet: Illustration + Diagram-overlay for et større tekststykke)
 
-Reference-implementering: `src/components/KlodsHansVisualSentence1Lab.js`.
+Reference-implementering: `src/components/KlodsHansVisualSentence1Lab.js` (*»far, som havde tre sønner«*) og `src/components/GrantraeetVisualLab.js`.
 
-- **On-demand & minimal støj:**
-  - Ingen faste knap-rækker. Forklaringsrammen dukker **kun** op, når brugeren klikker på et ord i en sætning, og placeres direkte under den pågældende sætning.
-  - **Auto-luk:** Klik på **«Jeg forstår sætningen – Næste sætning»** lukker automatisk forklaringsrammen, fjerner spotlight-ringe på vrimlebilledet og skjuler idle-hintet.
-  - **Ingen oplæsning**, **ingen bund-opgaver** og **ingen meta-badges** (som *"Billede + Diagram"*) inde i forklaringsrammen.
-- **Hybrid-reglen for indholdet (Venstre match `●` `≠` Højre kontrast `○`):**
-  1. **Konkrete indholdsord** *(steder, ting, personer, sanselige adjektiver)* → **2 separate eventyr-billeder** i vrimlebilledets stil (f.eks. *en gård* `≠` *et slot*, *gammel far* `≠` *ung mand*, *kongen* `≠` *en bonde*).
-  2. **Grammatiske, relationelle & abstrakte ord** *(tid/datid/perfektum, eksistens, præpositioner/beholder, pronominer/reference `↺`, ejerskab/relationstræ, grad/superlativ, rækkefølge i familietræ)* → **Eventyr-billede med gennemskinneligt, 100 % ordløst SVG-diagram-lag ovenpå** (eller rent ordløst SVG-diagram, når et billede ikke kan vise den logiske struktur):
-     - *Tid (`var der`, `har sagt`, `en dag`)*: Tidslinje med fortidspunkt / perfektum-pil til NU / kalender-række.
-     - *Reference & rum (`og i den`, `hans datter`)*: Beholder-ramme + gul bue-pil (`↺`) tilbage til ankeret.
-     - *Relation & familietræ (`havde tre sønner`, `storebror`, `mellembror`)*: 1 forældre-node → 3 grene til 3 lodrette sønne-prikker, hvor henholdsvis alle 3, den øverste prik (`storebror`) eller den mellemste prik (`mellembror`) lyser op.
-     - *Grad & superlativ (`så kloge`, `taler bedst`)*: 3 stigende søjler mod maksimum / krone på nr. 1.
-- **Forbindelse til vrimlebilledet:** Når et ord med en visuel placering i scenen vælges, tændes pulserende petrol-spotlight-ringe (`.kh-vrimmel-spotlight-ring`) direkte på det tilsvarende element i vrimlebilledet.
+- **HOVEDREGEL — Hybrid illustration + diagram for større tekststykker (chunks):**
+  - Forklaringsbokse skal **fortrinsvis være en kombination af en eventyr-illustration og et halvtransparent, ordløst SVG-diagram-overlay** lagt direkte over den nederste tredjedel af billedet (`renderHybridOverlaySvg` i `KlodsHansVisualSentence1Lab.js`).
+  - Forklaringsboksen skal **fortrinsvis gælde et større, sammenhængende tekststykke (en meningsbærende chunk / frase)** — fx *»far, som havde tre sønner«*, *»Ude i skoven«*, *»stod der et lille, smukt grantræ«*, *»helt oppe i toppen satte de en stor guldstjerne«* eller *»trak det gamle grantræ ned«* — **ikke** fragmenterede, isolerede småords-bokse (*på*, *op*, *store*, *bliver*, *ind*).
+  - Billedet forankrer den konkrete virkelighed i scenen, mens overlay-diagrammet visualiserer den usynlige grammatiske relation (fx datidspil `←`, fremtidspil `→`, påpegende pil, rumlig retning, mængde/vækst eller lydstyrke) uden ord.
+  - Undgå unødige vs.-kontrastbilleder, når et enkelt fokuseret billede + diagram-overlay allerede forklarer udtrykket klart.
+  - **Tidspile-konvention:** Datidspile peger **altid mod venstre (`←`)** (tilbage i fortiden); fremtidspile peger **altid mod højre (`→`)**.
+- **On-demand & 100 % synk med teksten:**
+  - Forklaringsrammen dukker **kun** op ved klik på et ord i teksten, og lukker automatisk ved klik på **«Jeg forstår sætningen – Næste sætning»**.
+  - **Ingen oplæsning**, **ingen bund-opgaver** og **ingen meta-badges** inde i forklaringsrammen.
+  - Ved enhver omskrivning af eventyrteksten skal forældede klik-noder ryddes op, så alle noder i forklaringsboksen svarer 100 % til den faktiske tekst.
+- **Forbindelse til vrimlebilledet:** Valgte udtryk tænder pulserende petrol-spotlight-ringe (`.kh-vrimmel-spotlight-ring`) på vrimlebilledet.
 
 ---
 
@@ -88,40 +115,71 @@ Reference-implementering: `src/components/KlodsHansVisualSentence1Lab.js`.
 
 - **Header:** Kun bog-ikon, titel, engelsk undertitel, niveau og læsetid.
 - **Trin-piller:** Kun `Del 1`, `Del 2`, `Del 3`.
-- **Bundnavigation:** `← Tilbage til alle eventyr` + diskret monokrom **`Hovedsiden`**-knap med hus-SVG (`navigateFn('home')`).
+- **Bundnavigation:** `← Tilbage til alle eventyr` + diskret monokrom **`Hovedsiden`**-knap med hus-SVG.
 - **Gating (vises FØRST når alle sætninger i delen er læst ELLER «Vis samlet tekst» er trykket):**
-  1. **`Valgfri træning · X opgaver`** (`.hc-tasks-drawer`): Skjult under læsningen; dukker frem som en slank, sammenfoldet streg-knap nederst i scenekortet, som kursist/underviser kan folde ud efter behov.
-  2. **Forståelsesspørgsmål** (`.hc-quiz-card`): Skjult under læsningen; viser **kun det forståelsesspørgsmål, der vedrører den pågældende del** (1 spørgsmål pr. del).
-- **Eventyrets talemåder:** Vises **kun** som invitationsboks nederst i **3. del** (aldrig i 1. eller 2. del, og ingen knap øverst).
-- **Diskret download af skuespil i 3. del:** Nederst til højre i scenekortet på **Del 3** (`index === 2`) placeres en afdæmpet nordisk pille-knap (`.hc-script-download-btn` i `.hc-script-download-row`, `#151a21`, petrol-hover, monokromt download-SVG — aldrig i Del 1 eller Del 2): **`Hent skuespil med replikker (.docx)`** (`Download original play script (.docx)` på engelsk), der downloader `downloads/[Eventyr_Navn]_Skuespil.docx`.
-- **Bevisst fjernede elementer (må IKKE genindføres):**
-  - Citat-banner i reader-header, `.hc-toolbar` (*Lyt til historien*, *Afsnit for afsnit / Hele teksten*, *Tekst A/A+/A++*), *TEKSTEN*-mærkat, *Gloser & ordforklaringer*-boks, *Sprog-spot*-boks, *Afslutning: 2 opgaver*, *Næste afsnit →*, *Næste eventyr →*, *Alle X sætninger læst*-badge.
+  1. **`Valgfri træning · X opgaver`** (`.hc-tasks-drawer`): Skjult under læsningen; åbnes som sammenfoldet streg-knap nederst i scenekortet.
+  2. **Forståelsesquiz** (`.hc-quiz-card`): Skjult under læsningen; bruger `sectionIndex` (`0`, `1`, `2`) på hvert spørgsmål i `story.quiz`, så hver del frit kan have **1–2 korte, præcise forståelsesspørgsmål** (med stramme, parallelle svarmuligheder — fx *En stor sort hest / En stor hvid ged / En stor sort ko*) uden at forskyde de andre dele.
+- **Eventyrets talemåder & skuespil-download (`.docx`):** Vises **kun** nederst i **3. del** (`index === 2`).
+- **Bevidst fjernede elementer (må IKKE genindføres):**
+  - Citat-banner, `.hc-toolbar`, *TEKSTEN*-mærkat, *Gloser & ordforklaringer*-boks, *Sprog-spot*-boks, *Afslutning: 2 opgaver*, *Næste afsnit →*, *Næste eventyr →*, *Alle X sætninger læst*-badge.
+  - **Hint-piller om tekstfarvelægning** (`.hc-task-highlight-hint`: *"All nouns are highlighted in the text above"* / *"Alle substantiver toner nu frem i teksten ovenfor"*) — brugeren opdager selv farvelægningen, og det gør det grafiske udtryk skarpere.
 
 ---
 
-## 7. Opgaver til scenen — To-lags struktur (`1. Ord` & `2. Sætningsdele`)
+## 7. Opgaver til scenen — Rumligt Scenediagram + To-lags struktur (`1. Ord` & `2. Sætningsdele`)
 
-Inde i `.hc-tasks-drawer` → `.hc-section-tasks` skifter brugeren mellem to lag:
+Inde i `.hc-tasks-drawer` → `.hc-section-tasks` møder kursisten først omskifteren **`1. Ord` / `2. Sætningsdele`** og lige under den et **rumligt Scenediagram** (nøglesætningsbro), som følger det aktive lag:
 
-- **Lag 1 (`1. Ord`):**
-  - Faner for *Visuel detektiv* og ordklasser (*Substantiver, Verber, Adjektiver, Adverbier*).
-  - **Kobling mellem tekst og opgave:** Klik på en ordklasse-fane sætter `card.dataset.activeHighlight` og fremhæver netop den valgte ordklasse direkte i eventyrteksten ovenfor.
-- **Lag 2 (`2. Sætningsdele`):**
-  - Reference-implementering: `src/components/KlodsHansSentencePartsLab.js`.
-  - Viser at sætninger består af sammenhængende, manipulerbare byggeklodser i 4 populært navngivne kategorier:
-    1. **Hvem & Handling** *(Subjekt & Verbal)* — udpeg samlede subjekt-klodser + indsæt småord i verbal-tangen (`vil [også] gå`).
-    2. **Navne-pakker** *(Adjektiv + navneord)* — klods-puslespil for ubestemt vs. bestemt form (`en gammel gård`, `den gamle far`, `store og komplicerede ting`).
-    3. **Sted & Tid** *(Præpositionsfraser & V2)* — flyt sted-/tidspakke forrest og oplev V2-inversion (`En dag fortalte den gamle far dem`), plus puslespil for præpositionsfraser.
-    4. **Uddybninger (`som`/`der`)** *(Relativsætninger)* — flet to sætninger med `som`/`der`, hægt relativsætning på det rigtige anker, og fold relativsætningen ind/ud for at mærke hovedsætningen alene.
+### 7.1 Rumligt Scenediagram / Nøglesætningsbro (`src/components/KlodsHansKeySentenceBridge.js`)
+- Placerer **én central nøglesætning** fra scenen rumligt på en **perspektiv-teaterscene (SVG)** i stedet for en flad lineær række (reference i Del 1: *»En dag fortalte den gamle far dem …«*):
+  - **Bagtæppe (plads 1):** *Tid* (`En dag`)
+  - **Venstre scene (plads 3):** *Person* (`den gamle far` — i `1. Ord` opdelt i 3 klikbare del-brikker: *Bestemmer* · *Beskrivelse* · *Person*)
+  - **Midtscene i spotlys (V2):** *Aktivitet* (`fortalte`) med handlingspile `Person → Aktivitet → Modtager`
+  - **Højre scene (plads 4):** *Modtager* (`dem`)
+  - **Scenekant nederst:** Viser overgangen fra den mentale scene til dansk V2-rækkefølge (`1. En dag → 2. fortalte → 3. den gamle far → 4. dem`).
+- **De 6 kognitive funktioner på brugerens sprog (18 sprog inkl. RTL):** *Tid · Aktivitet · Bestemmer · Beskrivelse · Person · Modtager* (på engelsk: *Time · Action · Determiner · Description · Person · Receiver*).
+- **To tilstande:**
+  - I **`1. Ord`**: Ordene står på rent dansk; klik på et element på scenen hopper direkte til ordklasse-fanen.
+  - I **`2. Sætningsdele`**: Samme sætning vises som 4 samlede sætningsled med oversatte blokke på brugerens sprog, og klik på et felt på scenen farvelægger den tilhørende ordklasse i eventyrteksten ovenfor.
+- Kan foldes sammen med `Skjul` / `Vis scene`.
+
+### 7.2 Lag 1 (`1. Ord`) — Interaktive grammatikdiagrammer, Hjælpe-spejl & Billed-ankre
+- **Faner:** *Visuel detektiv* (korte, konkrete spørgsmål uden teksttunge blokke) + 5 ordklasse-faner (*Substantiver, Verber, Adjektiver, Adverbier, Pronominer*).
+- **Interaktive SVG-diagrammer (1:1 med spørgsmålene):**
+  - *Substantiver:* Ubestemt (`en/et`) vs. Bestemt (`-en/-et`) + flertalsrække (`-er/-e` → `-erne/-ene`).
+  - *Verber:* Tidslinje (*Datid · Førnutid · Nutid · (Fremtid)*).
+  - *Adjektiver:* 3-delt diagram (*Grundform · Flertal/Bestemt -e · Gradbøjning -ere/-est*).
+  - *Adverbier:* 4-rolle diagram (*Sted · Tid · Grad & måde · Småord*) med indbyggede kontrast-huskeord (`ude ⟷ inde`, `altid ⟷ aldrig`, `meget ≠ mange`, `alligevel = trods alt`).
+  - *Pronominer:* Subjektform vs. Objektform.
+- **Diagrammet som "hjælpe-spejl" ved fejl (`activateDiagramMirror`):**
+  - Ved forkert svar fremhæver diagrammet ovenfor automatisk den rigtige boks/tid/form med puls-animation (`.hc-diagram-mirror-pulse`), fremhæver matchende ord i teksten ovenfor og viser `↑ Se reglen fremhævet i diagrammet ovenfor`.
+- **Lille billed-anker fra forklaringsboksen (`.hc-task-visual-anchor`):**
+  - Når et grammatikspørgsmål handler om et ord med illustration i forklaringsboksen, vises en kompakt `58×44 px` thumbnail lige ved spørgsmålet. Klik på billed-ankeret folder hele kontrastkortet ud (`.hc-task-anchor-peek`) uden at forlade opgaven.
+- **Støttelinje på brugerens sprog:** Alle spørgsmål (`promptEn`) og forklaringer ved både rigtigt og forkert svar (`explanationEn`) har en rolig støttelinje på brugerens sprog under dansk, mens A–D altid er 100 % dansk.
+
+### 7.3 Lag 2 (`2. Sætningsdele`) — Manipulerbare byggeklodser med tekst-farvelægning
+- Reference-implementering: `src/components/KlodsHansSentencePartsLab.js`.
+- 4 populært navngivne kategorier:
+  1. **Hvem & Handling** *(Subjekt & Verbal)*
+  2. **Navne-pakker** *(Adjektiv + navneord)*
+  3. **Sted & Tid** *(Præpositionsfraser & V2)*
+  4. **Uddybninger (`som`/`der`)** *(Relativsætninger)*
+- **Aktiv tekst-farvelægning ovenfor:**
+  - Skift af underfane farvelægger de tilhørende ordklasser sammensat i eventyrteksten (`parts_hvem_handling`, `parts_navne_pakker`, `parts_sted_tid`, `parts_uddybninger`).
+  - Klik på en konkret opgaveklods (fx `den gamle far`, `fortalte`, `En dag`, `, som havde tre sønner`) fremhæver desuden **den præcise frase/ordene** oppe i eventyrteksten i rollens farve (`.hc-parts-phrase-match`).
 
 ---
 
 ## 8. Arbejdsgang ved næste eventyr (`@andersen [Eventyrnavn]`)
 
-1. **Data (`src/data/hc_andersen_stories.js`):** Omskriv eventyrets 3 scener til `proseFlow: true` med varierede danske fortællemarkører, farvekodede ord-tokens og 1 forståelsesspørgsmål pr. del (`quiz[0..2]`).
+1. **Data (`src/data/hc_andersen_stories.js`):** Omskriv eventyrets 3 scener til `proseFlow: true` med varierede danske fortællemarkører, farvekodede ord-tokens, korte *Visuel detektiv*-spørgsmål, 1:1 diagram-synkroniserede grammatikopgaver med `promptEn`/`explanationEn`/`descEn`, samt `sectionIndex`-taggede forståelsesspørgsmål (1–2 pr. del).
 2. **Grafik:** Generér/indsæt 3 vrimlebilleder i Wimmelbuch-stil (0 tekst) + separate forklaringsbilleder i `public/assets/[eventyr_id]_s[nr]/` i nøjagtig samme stil.
-3. **Visuel forklaringsboks:** Udvid eller opret en eventyr-specifik hybrid-konfiguration (eventyr-billeder til konkrete ord + ordløse SVG-diagram-lag til tid, rum, reference, relationer og grad), koblet med spotlight-ringe til vrimlebilledet.
-4. **Lag 2 (Sætningsdele):** Opret scene-specifikke klods-opgaver i de 4 kategorier (*Hvem & Handling*, *Navne-pakker*, *Sted & Tid*, *Uddybninger*).
-5. **Skuespil til download (`.docx`):** Generér `public/downloads/[Eventyr_Navn]_Skuespil.docx` (rolleliste + alle 3 scener som rene replikker) via `python-docx`, og kobl den diskrete `.hc-script-download-btn`-knap ind nederst i **Del 3** i `src/views/HCAndersenView.js`.
-6. **Tema & Visning (`src/views/HCAndersenView.js`):** Aktivér `.hc-theme-nordic`, forside-vrimlebillede, `proseFlow` og gating-reglerne på det nye eventyr.
-7. **Verifikation:** Verificér i headless Chrome CDP på `http://localhost:5175/Dansk/#/da/hc_andersen_eventyr`: `0` konsol-/runtime-fejl, `0` Unicode-emojis i de nye komponenter, alle billeder indlæst (`naturalWidth > 0`), auto-luk på *«Jeg forstår sætningen – Næste sætning»*, korrekt gating af *Valgfri træning* + per-del forståelsesspørgsmål, begge lag (*1. Ord* og *2. Sætningsdele*), samt at `.hc-script-download-btn` kun vises i **Del 3** og returnerer `HTTP 200` på `.docx`-filen.
+3. **Visuel forklaringsboks:** Opret en eventyr-specifik hybrid-konfiguration (eventyr-billeder til konkrete ord + ordløse SVG-diagram-lag til tid, rum, reference, relationer og grad), 100 % synkroniseret med teksten og koblet til både vrimlebillede-spotlights og grammatikopgavernes lille billed-anker.
+4. **Scenediagram & Lag 2 (Sætningsdele):** Vælg én central nøglesætning pr. scene til det rumlige Scenediagram (med de 6 kognitive funktioner på brugerens sprog) og opret scene-specifikke klods-opgaver i de 4 kategorier med aktiv tekst-farvelægning (`.hc-parts-phrase-match`).
+5. **Skuespil til download (`.docx`):** Generér `public/downloads/[Eventyr_Navn]_Skuespil.docx` og kobl `.hc-script-download-btn` ind nederst i **Del 3**.
+6. **Tema & Visning (`src/views/HcAndersenView.js`):** Aktivér `.hc-theme-nordic`, deep-link URL'er, forside-vrimlebillede, `proseFlow`, gating-reglerne, interaktive ordklasse-diagrammer med hjælpe-spejl og lille billed-anker.
+7. **Verifikation (lokalt på `http://localhost:5175/Dansk/#/da/hc_andersen_eventyr` — hold H.C. Andersen låst til `localhost` via `src/utils/devMode.js` medmindre brugeren eksplicit beder om deploy):**
+   - `node --check` + `HTTP 200` på alle ændrede filer
+   - `0` Unicode-emojis i UI, ingen *"highlighted in the text above"*-piller
+   - Alle billeder indlæst (`naturalWidth > 0`), auto-luk på *«Jeg forstår sætningen – Næste sætning»*
+   - Scenediagram skifter rent mellem `1. Ord` og `2. Sætningsdele`, klik i `Sætningsdele` farvelægger teksten ovenfor, hjælpe-spejl blinker ved fejl, billed-anker folder ud ved klik, og `sectionIndex`-quizzer viser de rette spørgsmål pr. del.

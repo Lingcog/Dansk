@@ -178,7 +178,604 @@ const PARTS_CATEGORIES = [
     }
 ];
 
-export function createSentencePartsLab() {
+const SCENE_2_PARTS_CATEGORIES = [
+    {
+        key: 'hvem_handling',
+        label: 'Hvem & Handling',
+        subLabel: 'Subjekt & Verbal',
+        tasks: [
+            {
+                id: 's2_hh_1',
+                kind: 'pick_chunk',
+                instruction: 'Klik på hele »Hvem«-klodsen (subjektet) i sætning 1:',
+                chunks: [
+                    { text: 'De to brødre', role: 'sub', isCorrect: true },
+                    { text: 'red', role: 'vrb' },
+                    { text: 'foran', role: 'tid' },
+                    { text: 'på deres heste', role: 'tid' }
+                ],
+                feedbackOk: 'Rigtigt. »De to brødre« er én samlet Hvem-klods (subjekt) på tre ord.',
+                feedbackNo: 'Prøv igen — hvem er det, der rider foran?'
+            },
+            {
+                id: 's2_hh_2',
+                kind: 'insert_slot',
+                instruction: 'Verbal-tangen: Klik der hvor »også« skal stå i brødrenes spørgsmål:',
+                wordToInsert: 'også',
+                segments: ['Skal prinsessen', 'have', 'den?'],
+                correctSlot: 1,
+                feedbackOk: 'Rigtigt: »Skal prinsessen også have den?« — småordet lægger sig mellem subjektet og det andet verbum.',
+                feedbackNo: 'Prøv igen — læg »også« lige før »have«.'
+            },
+            {
+                id: 's2_hh_3',
+                kind: 'pick_chunk',
+                instruction: 'Klik på hele »Hvad«-klodsen (objektet) i sætning 2:',
+                chunks: [
+                    { text: 'Så', role: 'tid' },
+                    { text: 'viste', role: 'vrb' },
+                    { text: 'han dem', role: 'sub' },
+                    { text: 'en død krage', role: 'np', isCorrect: true }
+                ],
+                feedbackOk: 'Rigtigt. »en død krage« er én samlet ting-klods, som Klods-Hans viser dem.',
+                feedbackNo: 'Prøv igen — hvad er det, han viser dem?'
+            }
+        ]
+    },
+    {
+        key: 'navne_pakker',
+        label: 'Navne-pakker',
+        subLabel: 'Adjektiv + navneord',
+        tasks: [
+            {
+                id: 's2_np_1',
+                kind: 'puzzle',
+                instruction: 'Saml navne-pakken for fund 1 (ubestemt form):',
+                pieces: ['krage', 'en', 'død'],
+                answer: ['en', 'død', 'krage'],
+                feedbackOk: 'Rigtigt: »en død krage« — kendeord + adjektiv + navneord.',
+                feedbackNo: 'Tjek rækkefølgen: først kendeord (en), så beskrivelse (død), så dyret (krage).'
+            },
+            {
+                id: 's2_np_2',
+                kind: 'puzzle',
+                instruction: 'Saml navne-pakken for fund 2 (ubestemt form):',
+                pieces: ['træsko', 'gammel', 'en'],
+                answer: ['en', 'gammel', 'træsko'],
+                feedbackOk: 'Rigtigt: »en gammel træsko« — kendeord + adjektiv + navneord.',
+                feedbackNo: 'Prøv igen: først »en«, så »gammel«, så »træsko«.'
+            },
+            {
+                id: 's2_np_3',
+                kind: 'puzzle',
+                instruction: 'Saml navne-pakken i bestemt superlativ (læg mærke til -e på »fineste«):',
+                pieces: ['slags', 'den', 'fineste'],
+                answer: ['den', 'fineste', 'slags'],
+                feedbackOk: 'Rigtigt: »den fineste slags« — efter »den« får superlativen -e.',
+                feedbackNo: 'Prøv igen: først »den«, så »fineste«, så »slags«.'
+            }
+        ]
+    },
+    {
+        key: 'sted_tid',
+        label: 'Sted & Tid (V2)',
+        subLabel: 'Adverbial + verbum',
+        tasks: [
+            {
+                id: 's2_st_1',
+                kind: 'v2_flip',
+                instruction: 'Flyt stedspakken »På landevejen« forrest. Hvad sker der med verbet »fandt« (V2)?',
+                baseChunks: ['Jeg', 'fandt', 'en død krage', 'på landevejen'],
+                choices: [
+                    { label: 'På landevejen fandt jeg en død krage.', isCorrect: true },
+                    { label: 'På landevejen jeg fandt en død krage.', isCorrect: false }
+                ],
+                feedbackOk: 'Rigtigt (V2-reglen). Når »På landevejen« står på plads 1, skal verbet »fandt« straks på plads 2.',
+                feedbackNo: 'Husk V2-reglen: verbet (»fandt«) skal altid stå på plads 2 lige efter »På landevejen«.'
+            },
+            {
+                id: 's2_st_2',
+                kind: 'v2_flip',
+                instruction: 'Flyt »Lidt længere fremme« forrest — hvilken rækkefølge følger dansk V2?',
+                baseChunks: ['Han', 'råbte', 'igen', 'lidt længere fremme'],
+                choices: [
+                    { label: 'Lidt længere fremme råbte han igen.', isCorrect: true },
+                    { label: 'Lidt længere fremme han råbte igen.', isCorrect: false }
+                ],
+                feedbackOk: 'Rigtigt: »Lidt længere fremme råbte han igen.« — verbet »råbte« står fast på plads 2.',
+                feedbackNo: 'Husk V2: »råbte« skal komme før »han«, når »Lidt længere fremme« åbner sætningen.'
+            },
+            {
+                id: 's2_st_3',
+                kind: 'puzzle',
+                instruction: 'Saml præpositions-pakken fra sætning 9:',
+                pieces: ['grøften', 'mudder', 'fra'],
+                answer: ['mudder', 'fra', 'grøften'],
+                feedbackOk: 'Rigtigt: »mudder fra grøften«.',
+                feedbackNo: 'Prøv igen: først tingen (mudder), så præpositionen (fra), så stedet (grøften).'
+            }
+        ]
+    },
+    {
+        key: 'uddybninger',
+        label: 'Uddybninger',
+        subLabel: 'for / som / hvad',
+        tasks: [
+            {
+                id: 's2_ud_1',
+                kind: 'merge_rel',
+                instruction: 'Flet de to sætninger fra sætning 1 med et årsags-bindeord:',
+                leftSentence: 'De talte ikke.',
+                rightSentence: 'De tænkte over alt det kloge.',
+                templateBefore: 'De talte ikke, ',
+                templateAfter: ' de tænkte over alt det kloge.',
+                choices: [
+                    { label: 'for', isCorrect: true },
+                    { label: 'men', isCorrect: false },
+                    { label: 'eller', isCorrect: false }
+                ],
+                feedbackOk: 'Rigtigt. »for« giver årsagen til, at brødrene ikke talte.',
+                feedbackNo: 'Prøv igen — hvilket bindeord forklarer årsagen (hvorfor)?'
+            },
+            {
+                id: 's2_ud_2',
+                kind: 'pick_chunk',
+                instruction: 'Hvilken navne-pakke uddyber klodsen »han havde fundet« i sætning 2?',
+                chunks: [
+                    { text: 'en død krage', role: 'np', isCorrect: true },
+                    { text: 'på landevejen', role: 'tid' },
+                    { text: 'de to brødre', role: 'sub' }
+                ],
+                feedbackOk: 'Rigtigt. »han havde fundet« uddyber præcis »en død krage«.',
+                feedbackNo: 'Prøv igen — hvad var det, han havde fundet?'
+            },
+            {
+                id: 's2_ud_3',
+                kind: 'fold_rel',
+                instruction: 'Klik på uddybningen for at folde den ind og ud. Giver hovedsætningen stadig mening alene?',
+                mainBefore: 'Og så viste han dem en død krage',
+                relClause: ', han havde fundet',
+                mainAfter: '.',
+                choices: [
+                    { label: 'Ja — hovedsætningen giver stadig mening alene', isCorrect: true },
+                    { label: 'Nej — hovedsætningen falder fra hinanden', isCorrect: false }
+                ],
+                feedbackOk: 'Rigtigt. Uddybningen er en ekstra klods, man kan hægte på eller tage af.',
+                feedbackNo: 'Klik på klodsen for at skjule den — »Og så viste han dem en død krage.« fungerer helt fint alene.'
+            }
+        ]
+    }
+];
+
+const GRANTRAEET_PARTS_BY_SCENE = {
+    0: [
+        {
+            key: 'hvem_handling',
+            label: 'Hvem & Handling',
+            subLabel: 'Subjekt & Verbal',
+            tasks: [
+                {
+                    id: 'gr1_hh_1',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele »Hvem«-klodsen (subjektet) i sætning 10:',
+                    chunks: [
+                        { text: 'En kold decemberdag', role: 'tid' },
+                        { text: 'fældede', role: 'vrb' },
+                        { text: 'nogle mænd med skarpe økser', role: 'sub', isCorrect: true },
+                        { text: 'det unge grantræ', role: 'np' }
+                    ],
+                    feedbackOk: 'Rigtigt. »nogle mænd med skarpe økser« er hele Hvem-klodsen.',
+                    feedbackNo: 'Prøv igen — hvem er det, der fælder grantræet?'
+                },
+                {
+                    id: 'gr1_hh_2',
+                    kind: 'insert_slot',
+                    instruction: 'Verbal-tangen: Klik der hvor »slet ikke« skal stå i sætning 5:',
+                    wordToInsert: 'slet ikke',
+                    segments: ['Det kunne grantræet', 'lide', 'at høre.'],
+                    correctSlot: 1,
+                    feedbackOk: 'Rigtigt: »Det kunne grantræet slet ikke lide at høre.« — nægtelsen lægger sig inde i verbal-tangen.',
+                    feedbackNo: 'Prøv igen — læg »slet ikke« mellem »grantræet« og »lide«.'
+                },
+                {
+                    id: 'gr1_hh_3',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele »Hvad«-klodsen (objektet) i sætning 10:',
+                    chunks: [
+                        { text: 'En kold decemberdag', role: 'tid' },
+                        { text: 'fældede', role: 'vrb' },
+                        { text: 'mændene', role: 'sub' },
+                        { text: 'det unge grantræ', role: 'np', isCorrect: true }
+                    ],
+                    feedbackOk: 'Rigtigt. »det unge grantræ« er hele Hvad-klodsen (objektet).',
+                    feedbackNo: 'Prøv igen — hvad er det, mændene fælder?'
+                }
+            ]
+        },
+        {
+            key: 'navne_pakker',
+            label: 'Navne-pakker',
+            subLabel: 'Adjektiv + navneord',
+            tasks: [
+                {
+                    id: 'gr1_np_1',
+                    kind: 'puzzle',
+                    instruction: 'Saml navne-pakken fra sætning 1 (ubestemt intetkøn):',
+                    pieces: ['grantræ', 'smukt', 'et'],
+                    answer: ['et', 'smukt', 'grantræ'],
+                    feedbackOk: 'Rigtigt: »et smukt grantræ« — et-ord giver -t på adjektivet.',
+                    feedbackNo: 'Prøv igen: først »et«, så »smukt«, så »grantræ«.'
+                },
+                {
+                    id: 'gr1_np_2',
+                    kind: 'puzzle',
+                    instruction: 'Saml navne-pakken i bestemt form fra sætning 10 (-e på »unge«):',
+                    pieces: ['grantræ', 'det', 'unge'],
+                    answer: ['det', 'unge', 'grantræ'],
+                    feedbackOk: 'Rigtigt: »det unge grantræ« — efter »det« får adjektivet -e.',
+                    feedbackNo: 'Prøv igen: først »det«, så »unge«, så »grantræ«.'
+                },
+                {
+                    id: 'gr1_np_3',
+                    kind: 'puzzle',
+                    instruction: 'Saml navne-pakken i bestemt superlativ fra sætning 9:',
+                    pieces: ['ting', 'dejligste', 'de'],
+                    answer: ['de', 'dejligste', 'ting'],
+                    feedbackOk: 'Rigtigt: »de dejligste ting« — efter »de« får superlativen -e.',
+                    feedbackNo: 'Prøv igen: først »de«, så »dejligste«, så »ting«.'
+                }
+            ]
+        },
+        {
+            key: 'sted_tid',
+            label: 'Sted & Tid (V2)',
+            subLabel: 'Adverbial + verbum',
+            tasks: [
+                {
+                    id: 'gr1_st_1',
+                    kind: 'v2_flip',
+                    instruction: 'Flyt »Om sommeren« forrest — hvilken rækkefølge følger dansk V2?',
+                    baseChunks: ['Børnene', 'kom', 'ind i skoven', 'om sommeren'],
+                    choices: [
+                        { label: 'Om sommeren kom børnene ind i skoven.', isCorrect: true },
+                        { label: 'Om sommeren børnene kom ind i skoven.', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt (V2): verbet »kom« bliver stående på plads 2 lige efter »Om sommeren«.',
+                    feedbackNo: 'Husk V2-reglen: verbet (»kom«) skal stå på plads 2.'
+                },
+                {
+                    id: 'gr1_st_2',
+                    kind: 'v2_flip',
+                    instruction: 'Flyt »Ude i skoven« forrest — hvor står verbet »stod«?',
+                    baseChunks: ['Der', 'stod', 'et lille grantræ', 'ude i skoven'],
+                    choices: [
+                        { label: 'Ude i skoven stod der et lille grantræ.', isCorrect: true },
+                        { label: 'Ude i skoven der stod et lille grantræ.', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt: »Ude i skoven stod der et lille grantræ.«',
+                    feedbackNo: 'Husk V2: »stod« skal komme før »der«.'
+                },
+                {
+                    id: 'gr1_st_3',
+                    kind: 'v2_flip',
+                    instruction: 'Flyt »En kold decemberdag« forrest — hvor står verbet »fældede«?',
+                    baseChunks: ['Mændene', 'fældede', 'det unge grantræ', 'en kold decemberdag'],
+                    choices: [
+                        { label: 'En kold decemberdag fældede mændene det unge grantræ.', isCorrect: true },
+                        { label: 'En kold decemberdag mændene fældede det unge grantræ.', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt: »En kold decemberdag fældede mændene det unge grantræ.« — verbet er låst på plads 2.',
+                    feedbackNo: 'Husk V2: »fældede« skal komme lige efter »En kold decemberdag«.'
+                }
+            ]
+        },
+        {
+            key: 'uddybninger',
+            label: 'Uddybninger',
+            subLabel: 'for / men / at',
+            tasks: [
+                {
+                    id: 'gr1_ud_1',
+                    kind: 'merge_rel',
+                    instruction: 'Flet de to sætninger fra sætning 5 med et årsags-bindeord:',
+                    leftSentence: 'Det kunne grantræet ikke lide.',
+                    rightSentence: 'Det ville være stort.',
+                    templateBefore: 'Det kunne grantræet ikke lide, ',
+                    templateAfter: ' det ville være stort.',
+                    choices: [
+                        { label: 'for', isCorrect: true },
+                        { label: 'eller', isCorrect: false },
+                        { label: 'men', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt. »for« giver årsagen (hvorfor).',
+                    feedbackNo: 'Prøv igen — hvilket bindeord forklarer årsagen?'
+                },
+                {
+                    id: 'gr1_ud_2',
+                    kind: 'merge_rel',
+                    instruction: 'Flet sætningen fra sætning 8 med et modsætnings-bindeord:',
+                    leftSentence: 'Solstrålerne sagde: Glæd dig!',
+                    rightSentence: 'Grantræet lyttede ikke.',
+                    templateBefore: 'Solstrålerne sagde: »Glæd dig!«, ',
+                    templateAfter: ' grantræet lyttede ikke.',
+                    choices: [
+                        { label: 'men', isCorrect: true },
+                        { label: 'for', isCorrect: false },
+                        { label: 'eller', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt. »men« viser modsætningen mellem opfordringen og grantræets reaktion.',
+                    feedbackNo: 'Prøv igen — hvilket bindeord viser en modsætning?'
+                },
+                {
+                    id: 'gr1_ud_3',
+                    kind: 'fold_rel',
+                    instruction: 'Klik på bisætningen fra sætning 9 for at folde den ind og ud. Kan hovedsætningen stå alene?',
+                    mainBefore: 'En dag fortalte de små gråspurve',
+                    relClause: ', at nogle træer bliver fældet og pyntet',
+                    mainAfter: '.',
+                    choices: [
+                        { label: 'Nej — »fortalte« mangler at sige HVAD de fortalte', isCorrect: true },
+                        { label: 'Ja — bisætningen har intet med »fortalte« at gøre', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt. En »at«-sætning fungerer her som objekt (HVAD de fortalte) for verbet »fortalte«.',
+                    feedbackNo: 'Læs sætningen uden klodsen: »En dag fortalte de små gråspurve.« — man mangler straks at høre HVAD!'
+                }
+            ]
+        }
+    ],
+    1: [
+        {
+            key: 'hvem_handling',
+            label: 'Hvem & Handling',
+            subLabel: 'Subjekt & Verbal',
+            tasks: [
+                {
+                    id: 'gr2_hh_1',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele »Hvem«-klodsen (subjektet) i sætning 6:',
+                    chunks: [
+                        { text: 'en flok glade børn', role: 'sub', isCorrect: true },
+                        { text: 'løb', role: 'vrb' },
+                        { text: 'ind i stuen', role: 'tid' }
+                    ],
+                    feedbackOk: 'Rigtigt. »en flok glade børn« er én samlet Hvem-klods på fire ord.',
+                    feedbackNo: 'Prøv igen — hvem er det, der løber ind i stuen?'
+                },
+                {
+                    id: 'gr2_hh_2',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele »Hvad«-klodsen (objektet) i sætning 5:',
+                    chunks: [
+                        { text: 'De', role: 'sub' },
+                        { text: 'tændte', role: 'vrb' },
+                        { text: 'alle de små lys', role: 'np', isCorrect: true }
+                    ],
+                    feedbackOk: 'Rigtigt. »alle de små lys« er hele objektet for verbet »tændte«.',
+                    feedbackNo: 'Prøv igen — hvad er det, pigerne tænder?'
+                },
+                {
+                    id: 'gr2_hh_3',
+                    kind: 'insert_slot',
+                    instruction: 'Verbal-tangen: Klik der hvor »igen« naturligt står i sætning 8:',
+                    wordToInsert: 'igen',
+                    segments: ['I morgen bliver jeg', 'pyntet', '!'],
+                    correctSlot: 2,
+                    feedbackOk: 'Rigtigt: »I morgen bliver jeg pyntet igen!«',
+                    feedbackNo: 'Prøv igen — hvor klinger »igen« mest naturligt i sætningen?'
+                }
+            ]
+        },
+        {
+            key: 'navne_pakker',
+            label: 'Navne-pakker',
+            subLabel: 'Adjektiv + navneord',
+            tasks: [
+                {
+                    id: 'gr2_np_1',
+                    kind: 'puzzle',
+                    instruction: 'Saml navne-pakken i bestemt flertal fra sætning 5:',
+                    pieces: ['lys', 'de', 'små'],
+                    answer: ['de', 'små', 'lys'],
+                    feedbackOk: 'Rigtigt: »de små lys« — »små« bruges altid i flertal for »lille«.',
+                    feedbackNo: 'Prøv igen: først »de«, så »små«, så »lys«.'
+                },
+                {
+                    id: 'gr2_np_2',
+                    kind: 'puzzle',
+                    instruction: 'Saml navne-pakken fra sætning 1:',
+                    pieces: ['stue', 'en', 'varm'],
+                    answer: ['en', 'varm', 'stue'],
+                    feedbackOk: 'Rigtigt: »en varm stue«.',
+                    feedbackNo: 'Prøv igen: først »en«, så »varm«, så »stue«.'
+                },
+                {
+                    id: 'gr2_np_3',
+                    kind: 'puzzle',
+                    instruction: 'Saml navne-pakken i bestemt flertal fra sætning 6:',
+                    pieces: ['døre', 'store', 'de'],
+                    answer: ['de', 'store', 'døre'],
+                    feedbackOk: 'Rigtigt: »de store døre« — efter »de« får adjektivet -e.',
+                    feedbackNo: 'Prøv igen: først »de«, så »store«, så »døre«.'
+                }
+            ]
+        },
+        {
+            key: 'sted_tid',
+            label: 'Sted & Tid (V2)',
+            subLabel: 'Adverbial + verbum',
+            tasks: [
+                {
+                    id: 'gr2_st_1',
+                    kind: 'v2_flip',
+                    instruction: 'Flyt »I aften« forrest — hvilken rækkefølge følger dansk V2?',
+                    baseChunks: ['Det', 'skal', 'stråle', 'i aften'],
+                    choices: [
+                        { label: 'I aften skal det stråle!', isCorrect: true },
+                        { label: 'I aften det skal stråle!', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt: »I aften skal det stråle!« — verbet »skal« står fast på plads 2.',
+                    feedbackNo: 'Husk V2: »skal« skal komme før »det«.'
+                },
+                {
+                    id: 'gr2_st_2',
+                    kind: 'v2_flip',
+                    instruction: 'Flyt »Helt oppe i toppen« forrest (sætning 4) — hvor står verbet »satte«?',
+                    baseChunks: ['De', 'satte', 'en stor guldstjerne', 'helt oppe i toppen'],
+                    choices: [
+                        { label: 'Helt oppe i toppen satte de en stor guldstjerne.', isCorrect: true },
+                        { label: 'Helt oppe i toppen de satte en stor guldstjerne.', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt (V2): verbet »satte« står på plads 2 lige efter stedspakken.',
+                    feedbackNo: 'Husk V2: »satte« skal stå før »de«.'
+                },
+                {
+                    id: 'gr2_st_3',
+                    kind: 'v2_flip',
+                    instruction: 'Flyt »I morgen« forrest (sætning 8) — hvilken rækkefølge er rigtig?',
+                    baseChunks: ['Jeg', 'bliver', 'pyntet igen', 'i morgen'],
+                    choices: [
+                        { label: 'I morgen bliver jeg pyntet igen!', isCorrect: true },
+                        { label: 'I morgen jeg bliver pyntet igen!', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt: »I morgen bliver jeg pyntet igen!« — »bliver« står på plads 2.',
+                    feedbackNo: 'Husk V2: »bliver« skal stå lige efter »I morgen«.'
+                }
+            ]
+        },
+        {
+            key: 'uddybninger',
+            label: 'Uddybninger',
+            subLabel: 'så / før / og',
+            tasks: [
+                {
+                    id: 'gr2_ud_1',
+                    kind: 'merge_rel',
+                    instruction: 'Flet sætningen fra sætning 5 med følge-bindeordet:',
+                    leftSentence: 'Træet blev helt overvældet.',
+                    rightSentence: 'Grenene rystede lidt.',
+                    templateBefore: 'Træet blev helt overvældet, ',
+                    templateAfter: ' grenene rystede lidt.',
+                    choices: [
+                        { label: 'så', isCorrect: true },
+                        { label: 'men', isCorrect: false },
+                        { label: 'eller', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt. »så« viser følgen af, at træet blev overvældet.',
+                    feedbackNo: 'Prøv igen — hvilket bindeord viser følgen/resultatet?'
+                },
+                {
+                    id: 'gr2_ud_2',
+                    kind: 'merge_rel',
+                    instruction: 'Flet sætningen fra sætning 6 med tids-bindeordet:',
+                    leftSentence: 'Børnene stod helt stille et øjeblik.',
+                    rightSentence: 'De jublede højt.',
+                    templateBefore: 'Børnene stod helt stille et øjeblik, ',
+                    templateAfter: ' de jublede højt.',
+                    choices: [
+                        { label: 'før', isCorrect: true },
+                        { label: 'for', isCorrect: false },
+                        { label: 'eller', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt. »før« viser rækkefølgen i tid (først stille, så jubel).',
+                    feedbackNo: 'Prøv igen — hvilket bindeord viser rækkefølgen i tid?'
+                },
+                {
+                    id: 'gr2_ud_3',
+                    kind: 'fold_rel',
+                    instruction: 'Klik på bisætningen fra sætning 6 for at folde den ind og ud. Kan hovedsætningen stå alene?',
+                    mainBefore: 'En flok glade børn stod helt stille et øjeblik',
+                    relClause: ', før de jublede højt',
+                    mainAfter: '.',
+                    choices: [
+                        { label: 'Ja — hovedsætningen giver stadig mening alene', isCorrect: true },
+                        { label: 'Nej — hovedsætningen mangler et verbum', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt. Tidsbisætningen giver ekstra oplysning, men hovedsætningen fungerer helt fint alene.',
+                    feedbackNo: 'Klik på klodsen for at skjule den — »En flok glade børn stod helt stille et øjeblik.« giver fin mening alene.'
+                }
+            ]
+        }
+    ],
+    2: [
+        {
+            key: 'hvem_handling',
+            label: 'Hvem & Handling',
+            subLabel: 'Subjekt & Verbal',
+            tasks: [
+                {
+                    id: 'gr3_hh_1',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele »Hvem«-klodsen i sætning 7:',
+                    chunks: [
+                        { text: 'En af de små drenge', role: 'sub', isCorrect: true },
+                        { text: 'løb', role: 'vrb' },
+                        { text: 'hen til grantræet', role: 'tid' }
+                    ],
+                    feedbackOk: 'Rigtigt. »En af de små drenge« fungerer som én samlet Hvem-klods.',
+                    feedbackNo: 'Prøv igen — hvem løb hen til grantræet?'
+                }
+            ]
+        },
+        {
+            key: 'navne_pakker',
+            label: 'Navne-pakker',
+            subLabel: 'Adjektiv + navneord',
+            tasks: [
+                {
+                    id: 'gr3_np_1',
+                    kind: 'puzzle',
+                    instruction: 'Saml navne-pakken i bestemt form fra sætning 5:',
+                    pieces: ['gård', 'lyse', 'den'],
+                    answer: ['den', 'lyse', 'gård'],
+                    feedbackOk: 'Rigtigt: »den lyse gård«.',
+                    feedbackNo: 'Prøv igen: først »den«, så »lyse«, så »gård«.'
+                }
+            ]
+        },
+        {
+            key: 'sted_tid',
+            label: 'Sted & Tid (V2)',
+            subLabel: 'Adverbial + verbum',
+            tasks: [
+                {
+                    id: 'gr3_st_1',
+                    kind: 'v2_flip',
+                    instruction: 'Flyt »Næste morgen« forrest — hvilken rækkefølge følger dansk V2?',
+                    baseChunks: ['Tjenestefolkene', 'kom', 'ind i stuen', 'næste morgen'],
+                    choices: [
+                        { label: 'Næste morgen kom tjenestefolkene ind i stuen.', isCorrect: true },
+                        { label: 'Næste morgen tjenestefolkene kom ind i stuen.', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt (V2): verbet »kom« bliver på plads 2 lige efter »Næste morgen«.',
+                    feedbackNo: 'Husk V2: »kom« skal komme før »tjenestefolkene«.'
+                }
+            ]
+        },
+        {
+            key: 'uddybninger',
+            label: 'Uddybninger',
+            subLabel: 'der / hvor',
+            tasks: [
+                {
+                    id: 'gr3_ud_1',
+                    kind: 'fold_rel',
+                    instruction: 'Klik på uddybningen for at folde den ind og ud. Kan hovedsætningen stå alene?',
+                    mainBefore: 'En af de små drenge',
+                    relClause: ', der havde danset rundt om træet til jul',
+                    mainAfter: ', løb hen til grantræet.',
+                    choices: [
+                        { label: 'Ja — hovedsætningen giver stadig mening alene', isCorrect: true },
+                        { label: 'Nej — hovedsætningen falder fra hinanden', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt. En relativsætning er en ekstra klods, man kan hægte på eller tage af.',
+                    feedbackNo: 'Klik på klodsen for at skjule den — »En af de små drenge løb hen til grantræet.« virker helt fint alene.'
+                }
+            ]
+        }
+    ]
+};
+
+export function createSentencePartsLab({ storyId = 'klods_hans', sceneIndex = 0, onHighlightParts = null } = {}) {
     if (!document.getElementById('kh-parts-lab-styles')) {
         const st = document.createElement('style');
         st.id = 'kh-parts-lab-styles';
@@ -389,8 +986,19 @@ export function createSentencePartsLab() {
     const wrap = document.createElement('div');
     wrap.className = 'kh-parts-lab';
 
-    let activeCatKey = PARTS_CATEGORIES[0].key;
+    const activeCategories = storyId === 'grantraeet'
+        ? (GRANTRAEET_PARTS_BY_SCENE[sceneIndex] || GRANTRAEET_PARTS_BY_SCENE[0])
+        : (sceneIndex === 1 ? SCENE_2_PARTS_CATEGORIES : PARTS_CATEGORIES);
+    let activeCatKey = activeCategories[0].key;
     const stateMap = {};
+
+    function emitHighlight(payload) {
+        if (onHighlightParts) {
+            onHighlightParts({ category: activeCatKey, ...(payload || {}) });
+        }
+    }
+
+    wrap.getActiveCategory = () => activeCatKey;
 
     function render() {
         wrap.innerHTML = '';
@@ -399,7 +1007,7 @@ export function createSentencePartsLab() {
         const subTabs = document.createElement('div');
         subTabs.className = 'kh-parts-subtabs';
 
-        PARTS_CATEGORIES.forEach(cat => {
+        activeCategories.forEach(cat => {
             const btn = document.createElement('button');
             btn.type = 'button';
             btn.className = `kh-parts-tab ${cat.key === activeCatKey ? 'active' : ''}`;
@@ -410,13 +1018,14 @@ export function createSentencePartsLab() {
             `;
             btn.onclick = () => {
                 activeCatKey = cat.key;
+                emitHighlight({ phrase: null, role: null });
                 render();
             };
             subTabs.appendChild(btn);
         });
         wrap.appendChild(subTabs);
 
-        const activeCat = PARTS_CATEGORIES.find(c => c.key === activeCatKey) || PARTS_CATEGORIES[0];
+        const activeCat = activeCategories.find(c => c.key === activeCatKey) || activeCategories[0];
         const list = document.createElement('div');
         list.className = 'kh-parts-list';
 
@@ -447,6 +1056,7 @@ export function createSentencePartsLab() {
                     b.textContent = ch.text;
                     b.onclick = () => {
                         stateMap[task.id] = { picked: idx, status: ch.isCorrect ? 'ok' : 'no' };
+                        emitHighlight({ phrase: ch.text, role: ch.role || null });
                         render();
                     };
                     row.appendChild(b);
@@ -465,6 +1075,7 @@ export function createSentencePartsLab() {
                         slotBtn.textContent = isPicked ? task.wordToInsert : `+ ${task.wordToInsert}`;
                         slotBtn.onclick = () => {
                             stateMap[task.id] = { pickedSlot: idx, status: ok ? 'ok' : 'no' };
+                            emitHighlight({ phrase: task.wordToInsert, role: 'adv' });
                             render();
                         };
                         row.appendChild(slotBtn);
@@ -512,6 +1123,7 @@ export function createSentencePartsLab() {
                             status = next.join(' ') === task.answer.join(' ') ? 'ok' : 'no';
                         }
                         stateMap[task.id] = { assembled: next, status };
+                        emitHighlight({ phrase: next.join(' '), role: 'np' });
                         render();
                     };
                     bank.appendChild(b);
@@ -554,6 +1166,7 @@ export function createSentencePartsLab() {
                     b.textContent = ch.label;
                     b.onclick = () => {
                         stateMap[task.id] = { picked: idx, status: ch.isCorrect ? 'ok' : 'no' };
+                        emitHighlight({ phrase: ch.label, role: 'tid' });
                         render();
                     };
                     choicesRow.appendChild(b);
@@ -580,6 +1193,7 @@ export function createSentencePartsLab() {
                     b.textContent = ch.label;
                     b.onclick = () => {
                         stateMap[task.id] = { picked: idx, status: ch.isCorrect ? 'ok' : 'no' };
+                        emitHighlight({ phrase: ch.label, role: 'rel' });
                         render();
                     };
                     choicesRow.appendChild(b);
@@ -594,6 +1208,7 @@ export function createSentencePartsLab() {
                 `;
                 box.querySelector('.kh-fold-clause').onclick = () => {
                     stateMap[task.id] = { ...st, folded: !isFolded };
+                    emitHighlight({ phrase: task.relClause, role: 'rel' });
                     render();
                 };
                 card.appendChild(box);

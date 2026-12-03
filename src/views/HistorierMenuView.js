@@ -35,8 +35,7 @@ export function renderHistorierMenuView(container, navigateFn) {
             desc: isEn 
                 ? 'Read and learn Danish with simplified, shortened editions of classic fairy tales. Includes audio read-aloud, vocabulary notes, and quizzes.'
                 : 'Læs og lær dansk med forkortede og forsimplede udgaver af klassiske eventyr. Med indbygget oplæsning, gloser og quiz.',
-            action: () => navigateFn('hc_andersen_eventyr'),
-            comingSoon: true
+            action: () => navigateFn('hc_andersen_eventyr')
         },
         {
             icon: '🕹️',

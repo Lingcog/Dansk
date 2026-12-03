@@ -11,6 +11,8 @@
  * - Kun stramme monokrome SVG-ikoner og rene kontrast-billeder.
  */
 
+import { GRANTRAEET_VISUAL_NODES } from './GrantraeetVisualLab.js';
+
 // ============================================================================
 // MONOKROME SVG-IKONER (Stram, redaktionel stil — nul emojis)
 // ============================================================================
@@ -365,18 +367,7 @@ export const SENTENCE_1_VISUAL_NODES = [
         rightTitle: 'Ikke god til',
         rightDiagramType: 's4_svaer'
     },
-    // --- SÆTNING 5 (Del 1, linje 4): Jeg prøver også! råbte Klods-Hans. Jeg har ingen hest, men jeg tager min ged! ---
-    {
-        id: 'proever_ogsaa',
-        icon: ICON_TROPHY,
-        chipLabel: 'prøver også',
-        matchTokens: ['prøver', 'prøve', 'også', 'ogsaa'],
-        leftTitle: 'Prøver (tør forsøge)',
-        leftDiagramType: 's5_proever',
-        rightTitle: 'Giver op (0)',
-        rightDiagramType: 's5_giver_op',
-        vrimmelSpot: { x: 68, y: 48, radius: 13, label: 'Klods-Hans prøver' }
-    },
+    // --- SÆTNING 5–6 (Del 1) ---
     {
         id: 'raabte',
         icon: ICON_SPEECH,
@@ -430,17 +421,6 @@ export const SENTENCE_1_VISUAL_NODES = [
         rightTitle: 'Tavs (intet svar)',
         rightDiagramType: 's2_ikke_sagt',
         vrimmelSpot: { x: 88, y: 58, radius: 13, label: 'Faren svarer' }
-    },
-    {
-        id: 'tag_du_bare',
-        icon: ICON_LINK,
-        chipLabel: 'Tag du bare',
-        matchTokens: ['tag', 'tage', 'du', 'bare', 'geden'],
-        leftTitle: 'Tag du bare (tilladelse)',
-        leftDiagramType: 's6_tilladelse',
-        rightTitle: 'Nej / forbudt',
-        rightDiagramType: 's6_forbud',
-        vrimmelSpot: { x: 72, y: 66, radius: 14, label: 'Tag geden' }
     },
     // --- NYE HUMOR-SÆTNINGER I DEL 1 (Linje 4–8) ---
     {
@@ -652,6 +632,264 @@ export function findVisualNodeForBrotherToken(token) {
     return null;
 }
 
+// ============================================================================
+// VISUELLE KORT FOR SCENE 2 (På landevejen til slottet — 100 % visuel/diagram-dækning, nul ordopslag)
+// ============================================================================
+export const SCENE_2_VISUAL_NODES = [
+    {
+        id: 's2_doed_krage',
+        icon: ICON_SEARCH,
+        chipLabel: 'en død krage',
+        matchTokens: ['død', 'krage'],
+        leftTitle: 'En død krage (fund 1)',
+        leftImg: 'assets/klods_hans_s2/krage.jpg',
+        rightTitle: 'Fin gave fra slottet',
+        rightImg: 'assets/klods_hans_s1/et_slot.jpg',
+        vrimmelSpot: { x: 81, y: 20, radius: 13, label: 'En død krage' }
+    },
+    {
+        id: 's2_gammel_traesko',
+        icon: ICON_SEARCH,
+        chipLabel: 'en gammel træsko',
+        matchTokens: ['træsko', 'gammel'],
+        leftTitle: 'En gammel træsko (fund 2)',
+        leftImg: 'assets/klods_hans_s2/traesko.jpg',
+        rightTitle: 'Nyt og fint',
+        rightImg: 'assets/klods_hans_s1/et_slot.jpg',
+        vrimmelSpot: { x: 19, y: 88, radius: 13, label: 'En gammel træsko' }
+    },
+    {
+        id: 's2_mudder_groeften',
+        icon: ICON_SEARCH,
+        chipLabel: 'mudder fra grøften',
+        matchTokens: ['mudder', 'grøften', 'grøft'],
+        leftTitle: 'Mudder fra grøften (fund 3)',
+        leftImg: 'assets/klods_hans_s2/mudder.jpg',
+        rightTitle: 'Et fint slot',
+        rightImg: 'assets/klods_hans_s1/et_slot.jpg',
+        vrimmelSpot: { x: 23, y: 82, radius: 14, label: 'Mudder fra grøften' }
+    },
+    {
+        id: 's2_fineste_slags',
+        icon: ICON_CROWN,
+        chipLabel: 'den fineste slags',
+        matchTokens: ['fineste', 'fin', 'slags'],
+        leftTitle: 'Den fineste slags (stolt!)',
+        leftImg: 'assets/klods_hans_s2/fineste_slags.jpg',
+        rightTitle: 'Almindeligt mudder i grøften',
+        rightImg: 'assets/klods_hans_s2/mudder.jpg',
+        vrimmelSpot: { x: 23, y: 82, radius: 14, label: 'Den fineste slags!' }
+    },
+    {
+        id: 's2_fyldte_lommen',
+        icon: ICON_SEARCH,
+        chipLabel: 'fyldte han lommen',
+        matchTokens: ['fyldte', 'fylde', 'lommen', 'lomme'],
+        leftTitle: 'Fyldte lommen (helt fuld)',
+        leftImg: 'assets/klods_hans_s2/fyldt_lomme.jpg',
+        rightTitle: 'Tom lomme (intet i)',
+        rightImg: 'assets/klods_hans_s2/tom_lomme.jpg',
+        vrimmelSpot: { x: 74, y: 54, radius: 14, label: 'Fyldte lommen' }
+    },
+    {
+        id: 's2_to_broedre',
+        icon: ICON_PERSON,
+        chipLabel: 'De to brødre',
+        matchTokens: ['de', 'to', 'brødre', 'brødrene', 'bror', 'deres'],
+        leftTitle: 'De to brødre (foran)',
+        leftImg: 'assets/klods_hans_s2/broedre_foran.jpg',
+        rightTitle: 'Klods-Hans alene (bagefter)',
+        rightImg: 'assets/klods_hans_s2/klods_hans_ged.jpg',
+        vrimmelSpot: { x: 38, y: 50, radius: 15, label: 'De to brødre' }
+    },
+    {
+        id: 's2_foran_heste',
+        icon: ICON_LANDSCAPE,
+        chipLabel: 'red foran på heste',
+        matchTokens: ['red', 'ride', 'foran', 'på', 'heste', 'hest'],
+        leftTitle: 'Foran på heste',
+        leftImg: 'assets/klods_hans_s2/broedre_foran.jpg',
+        rightTitle: 'Bagefter på ged',
+        rightImg: 'assets/klods_hans_s2/klods_hans_ged.jpg',
+        vrimmelSpot: { x: 38, y: 55, radius: 15, label: 'Foran på heste' }
+    },
+    {
+        id: 's2_talte_ikke',
+        icon: ICON_SPEECH,
+        chipLabel: 'talte ikke',
+        matchTokens: ['talte', 'tale', 'ikke'],
+        leftTitle: 'Talte ikke (helt stille)',
+        leftDiagramType: 's2_ikke_sagt',
+        rightTitle: 'Taler højt',
+        rightDiagramType: 's3_kan_tale',
+        vrimmelSpot: { x: 42, y: 48, radius: 14, label: 'Stille på vejen' }
+    },
+    {
+        id: 's2_for_aarsag',
+        icon: ICON_LINK,
+        chipLabel: 'for / og / så (sammenhæng)',
+        matchTokens: ['for', 'og', 'så'],
+        leftTitle: 'Årsag & sammenhæng (A → B)',
+        leftDiagramType: 's2_cause_for',
+        rightTitle: 'Uden sammenhæng',
+        rightDiagramType: 's2_no_link',
+        vrimmelSpot: { x: 42, y: 48, radius: 14, label: 'Sammenhæng' }
+    },
+    {
+        id: 's2_taenkte_kloge',
+        icon: ICON_BARS,
+        chipLabel: 'tænkte over alt det kloge',
+        matchTokens: ['tænkte', 'tænke', 'over', 'kloge', 'klog', 'sige'],
+        leftTitle: 'Tænker over kloge ord',
+        leftImg: 'assets/klods_hans_s1/saa_kloge.jpg',
+        rightTitle: 'Tænker ikke over fine ord',
+        rightImg: 'assets/klods_hans_s1/ikke_klog.jpg',
+        vrimmelSpot: { x: 42, y: 48, radius: 14, label: 'Tænker over kloge ord' }
+    },
+    {
+        id: 's2_vil_skal',
+        icon: ICON_CLOCK,
+        chipLabel: 'vil / skal (plan fremad)',
+        matchTokens: ['vil', 'ville', 'skal', 'skulle', 'have', 'blive', 'gør', 'gøre'],
+        leftTitle: 'Vil / skal (plan fremad)',
+        leftDiagramType: 's6_tilladelse',
+        rightTitle: 'Vil ikke / stop',
+        rightDiagramType: 's6_forbud',
+        vrimmelSpot: { x: 50, y: 24, radius: 14, label: 'Plan mod slottet' }
+    },
+    {
+        id: 's2_her_kommer_jeg',
+        icon: ICON_LANDSCAPE,
+        chipLabel: 'Her kommer jeg!',
+        matchTokens: ['her', 'kommer', 'komme', 'jeg', 'er', 'være'],
+        leftTitle: 'Her kommer jeg! (hen imod)',
+        leftDiagramType: 's8_kommer',
+        rightTitle: 'Går væk',
+        rightDiagramType: 's8_gaar_vaek',
+        vrimmelSpot: { x: 74, y: 44, radius: 14, label: 'Her kommer jeg!' }
+    },
+    {
+        id: 's2_raabte',
+        icon: ICON_SPEECH,
+        chipLabel: 'råbte / sagde / spurgte',
+        matchTokens: ['råbte', 'råbe', 'spurgte', 'spørge', 'sagde', 'svarede', 'svare'],
+        leftTitle: 'Råbte højt',
+        leftDiagramType: 's5_raabte',
+        rightTitle: 'Hviskede stille',
+        rightDiagramType: 's5_hviskede',
+        vrimmelSpot: { x: 74, y: 44, radius: 14, label: 'Råber på vejen' }
+    },
+    {
+        id: 's2_se_fundet',
+        icon: ICON_SEARCH,
+        chipLabel: 'har fundet / viste',
+        matchTokens: ['se', 'har', 'havde', 'fundet', 'finde', 'viste', 'vise'],
+        leftTitle: 'Har fundet og viser frem',
+        leftImg: 'assets/klods_hans_s2/krage.jpg',
+        rightTitle: 'Tom hånd (intet fundet)',
+        rightImg: 'assets/klods_hans_s1/var_der_tom.jpg',
+        vrimmelSpot: { x: 81, y: 20, radius: 14, label: 'Se, hvad jeg har fundet!' }
+    },
+    {
+        id: 's2_landevejen',
+        icon: ICON_LANDSCAPE,
+        chipLabel: 'på landevejen (videre frem)',
+        matchTokens: ['landevejen', 'landevej', 'vej', 'videre', 'fremme', 'længere', 'lidt'],
+        leftTitle: 'Videre frem ad landevejen',
+        leftImg: 'assets/klods_hans_s2/landevej.jpg',
+        rightTitle: 'Inde i byen',
+        rightImg: 'assets/klods_hans_s1/inde_byen.jpg',
+        vrimmelSpot: { x: 50, y: 50, radius: 16, label: 'Landevejen' }
+    },
+    {
+        id: 's2_give_prinsessen',
+        icon: ICON_CROWN,
+        chipLabel: 'give til prinsessen',
+        matchTokens: ['give', 'kongedatteren', 'kongedatter', 'prinsessen', 'prinsesse'],
+        leftTitle: 'Give til prinsessen',
+        leftImg: 'assets/klods_hans_s1/prinsessen.jpg',
+        rightTitle: 'Klods-Hans på landevejen',
+        rightImg: 'assets/klods_hans_s1/klods_hans.jpg',
+        vrimmelSpot: { x: 50, y: 22, radius: 14, label: 'Slottet & prinsessen' }
+    },
+    {
+        id: 's2_han_dem_du',
+        icon: ICON_PERSON,
+        chipLabel: 'han / hun / du / dem',
+        matchTokens: ['han', 'dem', 'du', 'hun', 'sig', 'hvad', 'hvor'],
+        leftTitle: 'Taler sammen (han → dem)',
+        leftDiagramType: 's6_svarede',
+        rightTitle: 'Helt alene',
+        rightDiagramType: 's7_udenfor',
+        vrimmelSpot: { x: 55, y: 48, radius: 15, label: 'Samtale på vejen' }
+    },
+    {
+        id: 's2_den_det',
+        icon: ICON_REF_LOOP,
+        chipLabel: 'den / det / til / fra / med',
+        matchTokens: ['den', 'det', 'med', 'fra', 'til'],
+        leftTitle: 'Peger på tingen (A → B)',
+        leftDiagramType: 's2_give_to',
+        rightTitle: 'Væk fra målet',
+        rightDiagramType: 's8_gaar_vaek',
+        vrimmelSpot: { x: 81, y: 20, radius: 14, label: 'Peger på fundet' }
+    },
+    {
+        id: 's2_lo_hoejt',
+        icon: ICON_SPEECH,
+        chipLabel: 'lo højt',
+        matchTokens: ['lo', 'le', 'højt', 'bare', 'jo'],
+        leftTitle: 'Lo højt',
+        leftDiagramType: 's7_lo',
+        rightTitle: 'Alvorlig / ked af det',
+        rightDiagramType: 's4_ked',
+        vrimmelSpot: { x: 38, y: 50, radius: 14, label: 'Brødrene ler højt' }
+    },
+    {
+        id: 's2_glad_fantastisk',
+        icon: ICON_BARS,
+        chipLabel: 'glad / helt fantastisk',
+        matchTokens: ['glad', 'fantastisk', 'helt'],
+        leftTitle: 'Glad & begejstret',
+        leftDiagramType: 's4_glad',
+        rightTitle: 'Ked af det',
+        rightDiagramType: 's4_ked',
+        vrimmelSpot: { x: 74, y: 44, radius: 14, label: 'Glad & munter' }
+    },
+    {
+        id: 's2_igen_nu',
+        icon: ICON_CLOCK,
+        chipLabel: 'nu / igen / også',
+        matchTokens: ['igen', 'nu', 'også'],
+        leftTitle: 'Igen / også (+1 mere)',
+        leftDiagramType: 's4_ogsaa',
+        rightTitle: 'Kun én gang',
+        rightDiagramType: 's4_kun_en',
+        vrimmelSpot: { x: 74, y: 44, radius: 14, label: 'Igen!' }
+    },
+    {
+        id: 's2_vendte_om',
+        icon: ICON_REF_LOOP,
+        chipLabel: 'vendte sig om',
+        matchTokens: ['vendte', 'vende', 'om'],
+        leftTitle: 'Vendte sig om (kigger tilbage)',
+        leftDiagramType: 's2_turn_around',
+        rightTitle: 'Kigger lige frem',
+        rightDiagramType: 's4_frem',
+        vrimmelSpot: { x: 38, y: 50, radius: 14, label: 'Vendte sig om' }
+    }
+];
+
+export function findDel2VisualNodeByToken(token) {
+    if (!token) return null;
+    const rawText = (token.text || '').toLowerCase().trim();
+    const rawKey = (token.key || '').toLowerCase().trim();
+    if (!rawText && !rawKey) return null;
+    return SCENE_2_VISUAL_NODES.find(node =>
+        node.matchTokens.includes(rawText) || (rawKey && node.matchTokens.includes(rawKey))
+    ) || null;
+}
+
 function renderCustomDiagram(variant) {
     // 1. Familietræ (storebror / mellembror)
     if (variant.startsWith('family_')) {
@@ -660,6 +898,716 @@ function renderCustomDiagram(variant) {
 
     // 2. Sætning 2 ordløse universelle diagrammer
     switch (variant) {
+        case 'gr_past_timeline_full':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <line x1="26" y1="78" x2="234" y2="78" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+                <line x1="194" y1="36" x2="194" y2="112" stroke="#64748b" stroke-width="2" stroke-dasharray="4 4"/>
+                <text x="194" y="28" text-anchor="middle" fill="#94a3b8" font-size="10" font-weight="800">NU</text>
+                <path d="M 184 78 L 84 78" stroke="#f87171" stroke-width="4" stroke-linecap="round"/>
+                <polygon points="92,69 72,78 92,87" fill="#f87171"/>
+                <circle cx="62" cy="78" r="13" fill="#ef4444" stroke="#fca5a5" stroke-width="2.5"/>
+                <text x="62" y="116" text-anchor="middle" fill="#fca5a5" font-size="10" font-weight="800">DATID</text>
+            </svg>`;
+        case 'gr_hoere_ear':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <!-- Indkommende lydbølger mod øret -->
+                <path d="M 62 56 A 26 26 0 0 1 62 94" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round"/>
+                <path d="M 80 46 A 38 38 0 0 1 80 104" fill="none" stroke="#7dd3fc" stroke-width="2.8" stroke-linecap="round"/>
+                <path d="M 98 38 A 48 48 0 0 1 98 112" fill="none" stroke="#bae6fd" stroke-width="3" stroke-linecap="round"/>
+                <!-- Pil ind mod øret -->
+                <path d="M 112 75 L 132 75" stroke="#7ec4ce" stroke-width="2.6" stroke-linecap="round"/>
+                <polygon points="128,69 138,75 128,81" fill="#7ec4ce"/>
+                <!-- Minimalistisk øre -->
+                <path d="M 150 58 C 150 38, 190 38, 190 64 C 190 80, 174 84, 174 96 C 174 106, 162 112, 154 106" fill="none" stroke="#e2e8f0" stroke-width="3.2" stroke-linecap="round"/>
+                <path d="M 162 62 C 162 52, 178 52, 178 65 C 178 74, 166 76, 166 86" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>`;
+        case 'gr_hoere_mute':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <path d="M 118 58 C 118 38, 158 38, 158 64 C 158 80, 142 84, 142 96 C 142 106, 130 112, 122 106" fill="none" stroke="#64748b" stroke-width="3" stroke-linecap="round"/>
+                <line x1="94" y1="108" x2="174" y2="40" stroke="#f87171" stroke-width="3.5" stroke-linecap="round"/>
+            </svg>`;
+        case 'gr_om_season':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <circle cx="130" cy="75" r="48" fill="rgba(56,189,248,0.08)" stroke="#475569" stroke-width="2"/>
+                <line x1="130" y1="27" x2="130" y2="123" stroke="#334155" stroke-width="1.5"/>
+                <line x1="82" y1="75" x2="178" y2="75" stroke="#334155" stroke-width="1.5"/>
+                <!-- Op-lyst årstids-kvadrant -->
+                <path d="M 130 75 L 130 27 A 48 48 0 0 1 178 75 Z" fill="rgba(56,189,248,0.28)" stroke="#38bdf8" stroke-width="2"/>
+                <!-- Sol-prik (sommer) og sne-prik (vinter) -->
+                <circle cx="152" cy="54" r="8" fill="#fbbf24"/>
+                <circle cx="108" cy="96" r="7" fill="#bae6fd"/>
+                <circle cx="108" cy="54" r="5" fill="#4ade80" opacity="0.6"/>
+                <circle cx="152" cy="96" r="5" fill="#fb923c" opacity="0.6"/>
+            </svg>`;
+        case 'gr_over_arc':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <line x1="32" y1="120" x2="228" y2="120" stroke="#334155" stroke-width="2"/>
+                <!-- Grantræ i midten -->
+                <polygon points="130,66 112,96 122,96 106,120 154,120 138,96 148,96" fill="rgba(74,222,128,0.34)" stroke="#4ade80" stroke-width="2"/>
+                <!-- Bue-pil HEN OVER toppen -->
+                <path d="M 52 96 Q 130 14 202 90" fill="none" stroke="#7dd3fc" stroke-width="3.5" stroke-linecap="round"/>
+                <polygon points="194,94 210,96 204,81" fill="#7dd3fc"/>
+            </svg>`;
+        case 'gr_saa_degree':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <rect x="64" y="92" width="26" height="30" rx="5" fill="rgba(148,163,184,0.22)" stroke="#64748b" stroke-width="2"/>
+                <rect x="116" y="64" width="26" height="58" rx="5" fill="rgba(251,191,36,0.26)" stroke="#fbbf24" stroke-width="2"/>
+                <rect x="168" y="28" width="26" height="94" rx="5" fill="rgba(248,113,113,0.42)" stroke="#f87171" stroke-width="2.5"/>
+                <circle cx="181" cy="18" r="5" fill="#fca5a5"/>
+            </svg>`;
+        case 'gr_past_left_arrow':
+            return `<svg viewBox="0 0 260 66" class="kh-pure-diagram" style="margin-top:0.45rem; aspect-ratio:auto; height:64px;" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="66" rx="8" fill="#10151c" stroke="rgba(203,213,225,0.12)" stroke-width="1"/>
+                <line x1="24" y1="36" x2="236" y2="36" stroke="#334155" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="196" y1="14" x2="196" y2="54" stroke="#64748b" stroke-width="2" stroke-dasharray="3 3"/>
+                <text x="196" y="11" text-anchor="middle" fill="#94a3b8" font-size="8.5" font-weight="800">NU</text>
+                <path d="M 188 36 L 82 36" stroke="#f87171" stroke-width="3.2" stroke-linecap="round"/>
+                <polygon points="88,29 72,36 88,43" fill="#f87171"/>
+                <circle cx="62" cy="36" r="9" fill="#ef4444" stroke="#fca5a5" stroke-width="2"/>
+                <text x="62" y="59" text-anchor="middle" fill="#fca5a5" font-size="8.5" font-weight="800">DATID</text>
+            </svg>`;
+        case 'gr_igen_repeat':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <circle cx="76" cy="84" r="18" fill="rgba(148,163,184,0.18)" stroke="#94a3b8" stroke-width="2.2"/>
+                <text x="76" y="89" text-anchor="middle" fill="#cbd5e1" font-size="13" font-weight="800">1</text>
+                <circle cx="184" cy="84" r="22" fill="rgba(56,189,248,0.28)" stroke="#38bdf8" stroke-width="3"/>
+                <text x="184" y="90" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="900">2</text>
+                <path d="M 88 60 Q 130 16, 174 56" fill="none" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round"/>
+                <polygon points="165,58 180,62 175,46" fill="#38bdf8"/>
+                <path d="M 170 108 Q 130 138, 92 108" fill="none" stroke="#7dd3fc" stroke-width="2.2" stroke-dasharray="4 4" stroke-linecap="round"/>
+                <polygon points="98,104 86,105 93,115" fill="#7dd3fc"/>
+            </svg>`;
+        case 'gr_pronoun_det_den':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <!-- Række 1: et træ <- det -->
+                <rect x="20" y="22" width="84" height="42" rx="10" fill="rgba(74,222,128,0.18)" stroke="#4ade80" stroke-width="2"/>
+                <polygon points="40,32 30,52 50,52" fill="#4ade80"/>
+                <text x="74" y="47" text-anchor="middle" fill="#bbf7d0" font-size="12" font-weight="800">et træ</text>
+                <path d="M 164 43 L 114 43" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/>
+                <polygon points="118,37 106,43 118,49" fill="#7dd3fc"/>
+                <rect x="168" y="22" width="72" height="42" rx="10" fill="rgba(56,189,248,0.28)" stroke="#38bdf8" stroke-width="2.5"/>
+                <text x="204" y="48" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="900">det</text>
+                <!-- Række 2: en stjerne <- den -->
+                <rect x="20" y="84" width="84" height="42" rx="10" fill="rgba(251,191,36,0.18)" stroke="#fbbf24" stroke-width="2"/>
+                <polygon points="39,94 42,102 50,102 44,107 46,115 39,110 32,115 34,107 28,102 36,102" fill="#fbbf24"/>
+                <text x="76" y="109" text-anchor="middle" fill="#fef08a" font-size="11.5" font-weight="800">en gave</text>
+                <path d="M 164 105 L 114 105" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
+                <polygon points="118,99 106,105 118,111" fill="#c084fc"/>
+                <rect x="168" y="84" width="72" height="42" rx="10" fill="rgba(168,85,247,0.28)" stroke="#c084fc" stroke-width="2.5"/>
+                <text x="204" y="110" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="900">den</text>
+            </svg>`;
+        case 'gr_helt_oppe_toppen':
+            return `<svg viewBox="0 0 260 92" class="kh-pure-diagram" style="margin-top:0.45rem; aspect-ratio:auto; height:88px;" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="92" rx="8" fill="#10151c" stroke="rgba(203,213,225,0.12)" stroke-width="1"/>
+                <polygon points="108,24 88,52 98,52 78,78 138,78 118,52 128,52" fill="rgba(74,222,128,0.28)" stroke="#4ade80" stroke-width="2"/>
+                <polygon points="108,6 111,14 119,14 113,19 115,27 108,22 101,27 103,19 97,14 105,14" fill="#fbbf24" stroke="#fef08a" stroke-width="1.2"/>
+                <circle cx="108" cy="17" r="13" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="3 2"/>
+                <path d="M 176 74 L 176 22" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
+                <polygon points="169,26 176,13 183,26" fill="#38bdf8"/>
+                <path d="M 168 18 L 128 18" stroke="#fbbf24" stroke-width="2.4" stroke-dasharray="3 3"/>
+            </svg>`;
+        case 'gr_morgen_vs_aften_future':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <!-- Venstre: Morgen (NU) -->
+                <rect x="14" y="18" width="96" height="114" rx="10" fill="rgba(251,191,36,0.14)" stroke="#fbbf24" stroke-width="2"/>
+                <line x1="26" y1="84" x2="98" y2="84" stroke="#fbbf24" stroke-width="2"/>
+                <path d="M 42 84 A 20 20 0 0 1 82 84 Z" fill="#fbbf24"/>
+                <line x1="62" y1="48" x2="62" y2="56" stroke="#fde047" stroke-width="2.2" stroke-linecap="round"/>
+                <line x1="40" y1="58" x2="46" y2="63" stroke="#fde047" stroke-width="2.2" stroke-linecap="round"/>
+                <line x1="84" y1="58" x2="78" y2="63" stroke="#fde047" stroke-width="2.2" stroke-linecap="round"/>
+                <text x="62" y="114" text-anchor="middle" fill="#fef08a" font-size="10.5" font-weight="800">MORGEN</text>
+                <!-- Fremtidspil -> -->
+                <path d="M 114 75 L 140 75" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round"/>
+                <polygon points="136,68 148,75 136,82" fill="#38bdf8"/>
+                <!-- Højre: Aften (FREMTID) -->
+                <rect x="150" y="18" width="96" height="114" rx="10" fill="rgba(56,189,248,0.18)" stroke="#38bdf8" stroke-width="2.5"/>
+                <path d="M 204 48 A 18 18 0 1 0 218 74 A 14 14 0 1 1 204 48 Z" fill="#fde047"/>
+                <circle cx="174" cy="46" r="2.2" fill="#e0f2fe"/>
+                <circle cx="226" cy="44" r="2.5" fill="#e0f2fe"/>
+                <circle cx="182" cy="78" r="2" fill="#e0f2fe"/>
+                <text x="198" y="114" text-anchor="middle" fill="#7dd3fc" font-size="10.5" font-weight="800">I AFTEN →</text>
+            </svg>`;
+        case 'gr_straale':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <circle cx="130" cy="75" r="46" fill="rgba(251,191,36,0.14)"/>
+                <circle cx="130" cy="75" r="26" fill="rgba(251,191,36,0.32)"/>
+                <polygon points="130,44 138,65 160,65 142,78 149,100 130,87 111,100 118,78 100,65 122,65" fill="#fbbf24" stroke="#fef08a" stroke-width="2"/>
+                <g stroke="#fde047" stroke-width="3" stroke-linecap="round">
+                    <line x1="130" y1="12" x2="130" y2="30"/>
+                    <line x1="130" y1="120" x2="130" y2="138"/>
+                    <line x1="62" y1="75" x2="84" y2="75"/>
+                    <line x1="176" y1="75" x2="198" y2="75"/>
+                    <line x1="82" y1="30" x2="96" y2="44"/>
+                    <line x1="164" y1="106" x2="178" y2="120"/>
+                    <line x1="178" y1="30" x2="164" y2="44"/>
+                    <line x1="96" y1="106" x2="82" y2="120"/>
+                </g>
+            </svg>`;
+        case 'gr_de_ref_piger':
+            return `<svg viewBox="0 0 260 66" class="kh-pure-diagram" style="margin-top:0.45rem; aspect-ratio:auto; height:64px;" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="66" rx="8" fill="#10151c" stroke="rgba(203,213,225,0.12)" stroke-width="1"/>
+                <circle cx="52" cy="24" r="8" fill="none" stroke="#4ade80" stroke-width="2.2"/>
+                <path d="M 40 50 C 40 38, 64 38, 64 50" fill="none" stroke="#4ade80" stroke-width="2.2"/>
+                <circle cx="82" cy="24" r="8" fill="none" stroke="#4ade80" stroke-width="2.2"/>
+                <path d="M 70 50 C 70 38, 94 38, 94 50" fill="none" stroke="#4ade80" stroke-width="2.2"/>
+                <path d="M 164 33 L 112 33" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
+                <polygon points="118,26 104,33 118,40" fill="#38bdf8"/>
+                <rect x="172" y="14" width="68" height="38" rx="9" fill="rgba(56,189,248,0.28)" stroke="#38bdf8" stroke-width="2.5"/>
+                <text x="206" y="38" text-anchor="middle" fill="#ffffff" font-size="13.5" font-weight="900">de (1)</text>
+            </svg>`;
+        case 'gr_de_ref_lys':
+            return `<svg viewBox="0 0 260 66" class="kh-pure-diagram" style="margin-top:0.45rem; aspect-ratio:auto; height:64px;" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="66" rx="8" fill="#10151c" stroke="rgba(203,213,225,0.12)" stroke-width="1"/>
+                <rect x="20" y="14" width="68" height="38" rx="9" fill="rgba(251,191,36,0.28)" stroke="#fbbf24" stroke-width="2.5"/>
+                <text x="54" y="38" text-anchor="middle" fill="#fef08a" font-size="13.5" font-weight="900">de (2)</text>
+                <path d="M 96 33 L 148 33" stroke="#fbbf24" stroke-width="3.2" stroke-linecap="round"/>
+                <polygon points="142,26 156,33 142,40" fill="#fbbf24"/>
+                <rect x="172" y="28" width="8" height="24" rx="2" fill="#e2e8f0"/>
+                <ellipse cx="176" cy="20" rx="4" ry="7" fill="#fbbf24"/>
+                <rect x="196" y="28" width="8" height="24" rx="2" fill="#e2e8f0"/>
+                <ellipse cx="200" cy="20" rx="4" ry="7" fill="#fbbf24"/>
+                <rect x="220" y="28" width="8" height="24" rx="2" fill="#e2e8f0"/>
+                <ellipse cx="224" cy="20" rx="4" ry="7" fill="#fbbf24"/>
+            </svg>`;
+        case 'gr_vidunderligt':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <!-- Trin 1: Neutral -->
+                <circle cx="52" cy="96" r="18" fill="rgba(148,163,184,0.15)" stroke="#64748b" stroke-width="2"/>
+                <circle cx="46" cy="92" r="2" fill="#94a3b8"/><circle cx="58" cy="92" r="2" fill="#94a3b8"/>
+                <line x1="46" y1="103" x2="58" y2="103" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+                <!-- Trin 2: Glad -->
+                <circle cx="122" cy="82" r="22" fill="rgba(74,222,128,0.18)" stroke="#4ade80" stroke-width="2.2"/>
+                <circle cx="115" cy="77" r="2.5" fill="#86efac"/><circle cx="129" cy="77" r="2.5" fill="#86efac"/>
+                <path d="M 113 88 Q 122 97, 131 88" fill="none" stroke="#86efac" stroke-width="2.4" stroke-linecap="round"/>
+                <!-- Trin 3: Vidunderligt! (maksimal glæde + stjerner) -->
+                <circle cx="198" cy="66" r="30" fill="rgba(251,191,36,0.28)" stroke="#fbbf24" stroke-width="3"/>
+                <circle cx="188" cy="58" r="3.2" fill="#fef08a"/><circle cx="208" cy="58" r="3.2" fill="#fef08a"/>
+                <path d="M 184 72 Q 198 88, 212 72 Z" fill="#fde047"/>
+                <polygon points="198,14 201,22 209,22 203,26 205,34 198,29 191,34 193,26 187,22 195,22" fill="#fbbf24"/>
+                <polygon points="236,36 238,42 244,42 239,45 241,51 236,47 231,51 233,45 228,42 234,42" fill="#7dd3fc"/>
+                <path d="M 74 96 L 94 86 M 148 78 L 162 72" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 2"/>
+            </svg>`;
+        case 'gr_ryste':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <polygon points="130,28 106,68 118,68 96,106 164,106 142,68 154,68" fill="rgba(74,222,128,0.3)" stroke="#4ade80" stroke-width="2.4"/>
+                <line x1="130" y1="106" x2="130" y2="124" stroke="#86efac" stroke-width="4" stroke-linecap="round"/>
+                <!-- Ryste-buer venstre -->
+                <path d="M 86 48 Q 74 72, 84 96" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+                <path d="M 70 42 Q 56 72, 68 102" fill="none" stroke="#7dd3fc" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round"/>
+                <!-- Ryste-buer højre -->
+                <path d="M 174 48 Q 186 72, 176 96" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+                <path d="M 190 42 Q 204 72, 192 102" fill="none" stroke="#7dd3fc" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round"/>
+                <!-- Dobbeltpil frem og tilbage -->
+                <path d="M 96 136 L 164 136" stroke="#fbbf24" stroke-width="2.5"/>
+                <polygon points="100,131 90,136 100,141" fill="#fbbf24"/>
+                <polygon points="160,131 170,136 160,141" fill="#fbbf24"/>
+            </svg>`;
+        case 'gr_ondt':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <!-- Brændende gnist / smerte-stjerne -->
+                <polygon points="94,32 104,58 130,52 110,72 132,92 104,88 94,116 84,88 56,92 78,72 58,52 84,58" fill="rgba(239,68,68,0.35)" stroke="#ef4444" stroke-width="2.6"/>
+                <circle cx="94" cy="74" r="10" fill="#fbbf24"/>
+                <!-- Smerte-ansigt (Av!) -->
+                <circle cx="188" cy="76" r="30" fill="rgba(239,68,68,0.16)" stroke="#f87171" stroke-width="2.5"/>
+                <path d="M 174 66 L 182 72 L 174 78" fill="none" stroke="#fca5a5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M 202 66 L 194 72 L 202 78" fill="none" stroke="#fca5a5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M 176 92 Q 188 82, 200 92" fill="none" stroke="#fca5a5" stroke-width="2.8" stroke-linecap="round"/>
+            </svg>`;
+        case 'gr_pludselig':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <!-- Rolig linje -->
+                <line x1="22" y1="88" x2="146" y2="88" stroke="#64748b" stroke-width="3" stroke-dasharray="6 5" stroke-linecap="round"/>
+                <circle cx="48" cy="88" r="5" fill="#94a3b8"/>
+                <circle cx="96" cy="88" r="5" fill="#94a3b8"/>
+                <!-- Skarpt lyn / pludseligt udbrud -->
+                <polygon points="178,22 152,78 176,78 164,128 212,64 186,64" fill="#fbbf24" stroke="#fef08a" stroke-width="2.2" stroke-linejoin="round"/>
+                <circle cx="222" cy="40" r="5" fill="#f87171"/>
+                <line x1="222" y1="54" x2="222" y2="90" stroke="#f87171" stroke-width="4.5" stroke-linecap="round"/>
+                <circle cx="222" cy="104" r="3.5" fill="#f87171"/>
+            </svg>`;
+        case 'gr_stille_lyd_ring':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <!-- Venstre (nedtonet): Larm / tale -->
+                <g opacity="0.38">
+                    <polygon points="34,66 48,66 62,52 62,98 48,84 34,84" fill="#94a3b8"/>
+                    <path d="M 72 62 Q 82 75, 72 88" fill="none" stroke="#94a3b8" stroke-width="2.5"/>
+                    <path d="M 82 52 Q 96 75, 82 98" fill="none" stroke="#94a3b8" stroke-width="2.5"/>
+                </g>
+                <!-- Højre (FREMHÆVET MED TYDELIG RING): Helt stille / 0 lyd -->
+                <circle cx="178" cy="75" r="46" fill="rgba(56,189,248,0.16)" stroke="#38bdf8" stroke-width="4"/>
+                <polygon points="150,66 164,66 178,52 178,98 164,84 150,84" fill="#7dd3fc"/>
+                <line x1="190" y1="62" x2="210" y2="88" stroke="#f87171" stroke-width="4" stroke-linecap="round"/>
+                <line x1="210" y1="62" x2="190" y2="88" stroke="#f87171" stroke-width="4" stroke-linecap="round"/>
+            </svg>`;
+        case 'gr_jublede_loud':
+            return `<svg viewBox="0 0 260 88" class="kh-pure-diagram" style="margin-top:0.45rem; aspect-ratio:auto; height:84px;" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="88" rx="8" fill="#10151c" stroke="rgba(203,213,225,0.12)" stroke-width="1"/>
+                <!-- Almindelig tale (lille, nedtonet) -->
+                <g opacity="0.42">
+                    <circle cx="34" cy="44" r="10" fill="none" stroke="#94a3b8" stroke-width="2"/>
+                    <path d="M 52 38 Q 58 44, 52 50" fill="none" stroke="#94a3b8" stroke-width="2"/>
+                </g>
+                <text x="86" y="49" text-anchor="middle" fill="#64748b" font-size="14" font-weight="900">&lt;&lt;</text>
+                <!-- JUBEL! (meget kraftigere bølger + !) -->
+                <circle cx="128" cy="44" r="14" fill="rgba(251,191,36,0.28)" stroke="#fbbf24" stroke-width="3"/>
+                <path d="M 150 32 Q 160 44, 150 56" fill="none" stroke="#fbbf24" stroke-width="3.2" stroke-linecap="round"/>
+                <path d="M 164 24 Q 178 44, 164 64" fill="none" stroke="#f97316" stroke-width="3.8" stroke-linecap="round"/>
+                <path d="M 178 16 Q 196 44, 178 72" fill="none" stroke="#ef4444" stroke-width="4.4" stroke-linecap="round"/>
+                <path d="M 194 10 Q 216 44, 194 78" fill="none" stroke="#f87171" stroke-width="4.8" stroke-linecap="round"/>
+                <line x1="230" y1="18" x2="230" y2="54" stroke="#fde047" stroke-width="5" stroke-linecap="round"/>
+                <circle cx="230" cy="68" r="4" fill="#fde047"/>
+            </svg>`;
+        case 'gr_stille_no_move':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <!-- Grantræ i fuldstændig ro -->
+                <polygon points="130,22 106,62 118,62 96,100 164,100 142,62 154,62" fill="rgba(74,222,128,0.3)" stroke="#4ade80" stroke-width="2.4"/>
+                <line x1="130" y1="100" x2="130" y2="114" stroke="#86efac" stroke-width="4"/>
+                <line x1="74" y1="114" x2="186" y2="114" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
+                <!-- Overstreget bevægelsespil = INGEN BEVÆGELSE -->
+                <path d="M 88 132 L 172 132" stroke="#94a3b8" stroke-width="2.4"/>
+                <polygon points="94,127 82,132 94,137" fill="#94a3b8"/>
+                <polygon points="166,127 178,132 166,137" fill="#94a3b8"/>
+                <line x1="112" y1="120" x2="148" y2="144" stroke="#ef4444" stroke-width="4" stroke-linecap="round"/>
+                <line x1="148" y1="120" x2="112" y2="144" stroke="#ef4444" stroke-width="4" stroke-linecap="round"/>
+            </svg>`;
+        case 'gr_i_morgen_future':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <line x1="24" y1="88" x2="236" y2="88" stroke="#334155" stroke-width="2.5"/>
+                <!-- I DAG -->
+                <circle cx="58" cy="88" r="10" fill="#64748b" stroke="#cbd5e1" stroke-width="2"/>
+                <text x="58" y="120" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-weight="800">I DAG</text>
+                <!-- Fremtidspil -> -->
+                <path d="M 76 88 L 164 88" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>
+                <polygon points="158,79 176,88 158,97" fill="#38bdf8"/>
+                <!-- I MORGEN (solopgang + fremtid) -->
+                <circle cx="204" cy="64" r="18" fill="rgba(251,191,36,0.32)" stroke="#fbbf24" stroke-width="2.5"/>
+                <circle cx="204" cy="88" r="11" fill="#38bdf8" stroke="#e0f2fe" stroke-width="2.5"/>
+                <text x="204" y="120" text-anchor="middle" fill="#7dd3fc" font-size="10.5" font-weight="900">I MORGEN →</text>
+            </svg>`;
+        case 'gr_finere_comp':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <!-- 1: Fin -->
+                <rect x="24" y="76" width="56" height="48" rx="8" fill="rgba(148,163,184,0.16)" stroke="#64748b" stroke-width="2"/>
+                <polygon points="52,86 55,94 63,94 57,99 59,107 52,102 45,107 47,99 41,94 49,94" fill="#cbd5e1"/>
+                <text x="52" y="140" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-weight="800">fin</text>
+                <!-- Pil -->
+                <path d="M 86 96 L 98 86" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
+                <!-- 2: Finere -->
+                <rect x="102" y="54" width="56" height="70" rx="8" fill="rgba(56,189,248,0.2)" stroke="#38bdf8" stroke-width="2.5"/>
+                <polygon points="120,76 123,84 131,84 125,89 127,97 120,92 113,97 115,89 109,84 117,84" fill="#7dd3fc"/>
+                <polygon points="142,64 145,72 153,72 147,77 149,85 142,80 135,85 137,77 131,72 139,72" fill="#7dd3fc"/>
+                <text x="130" y="140" text-anchor="middle" fill="#7dd3fc" font-size="9.5" font-weight="900">finere</text>
+                <!-- Pil -->
+                <path d="M 164 76 L 176 62" stroke="#fbbf24" stroke-width="2.8" stroke-linecap="round"/>
+                <!-- 3: Endnu finere! -->
+                <rect x="180" y="26" width="60" height="98" rx="8" fill="rgba(251,191,36,0.24)" stroke="#fbbf24" stroke-width="3"/>
+                <polygon points="210,36 213,44 221,44 215,49 217,57 210,52 203,57 205,49 199,44 207,44" fill="#fbbf24"/>
+                <polygon points="198,66 201,74 209,74 203,79 205,87 198,82 191,87 193,79 187,74 195,74" fill="#fde047"/>
+                <polygon points="222,66 225,74 233,74 227,79 229,87 222,82 215,87 217,79 211,74 219,74" fill="#fde047"/>
+                <text x="210" y="140" text-anchor="middle" fill="#fef08a" font-size="9.5" font-weight="900">endnu finere</text>
+            </svg>`;
+        case 'gr_slet_ikke_x':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <!-- 3 alternativer med tydeligt kryds over alle -->
+                <circle cx="62" cy="75" r="24" fill="rgba(148,163,184,0.12)" stroke="#64748b" stroke-width="2"/>
+                <line x1="46" y1="59" x2="78" y2="91" stroke="#ef4444" stroke-width="4" stroke-linecap="round"/>
+                <line x1="78" y1="59" x2="46" y2="91" stroke="#ef4444" stroke-width="4" stroke-linecap="round"/>
+
+                <circle cx="130" cy="75" r="24" fill="rgba(148,163,184,0.12)" stroke="#64748b" stroke-width="2"/>
+                <line x1="114" y1="59" x2="146" y2="91" stroke="#ef4444" stroke-width="4" stroke-linecap="round"/>
+                <line x1="146" y1="59" x2="114" y2="91" stroke="#ef4444" stroke-width="4" stroke-linecap="round"/>
+
+                <circle cx="198" cy="75" r="24" fill="rgba(148,163,184,0.12)" stroke="#64748b" stroke-width="2"/>
+                <line x1="182" y1="59" x2="214" y2="91" stroke="#ef4444" stroke-width="4" stroke-linecap="round"/>
+                <line x1="214" y1="59" x2="182" y2="91" stroke="#ef4444" stroke-width="4" stroke-linecap="round"/>
+            </svg>`;
+        case 'gr_eller_valg':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <!-- Valg mellem 2 ting (gaffel-pil + ?) -->
+                <circle cx="44" cy="75" r="14" fill="rgba(56,189,248,0.22)" stroke="#38bdf8" stroke-width="2.5"/>
+                <text x="44" y="81" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="900">?</text>
+                <path d="M 60 72 Q 108 42, 162 42" fill="none" stroke="#fbbf24" stroke-width="3.2" stroke-linecap="round"/>
+                <polygon points="156,35 170,42 156,49" fill="#fbbf24"/>
+                <path d="M 60 78 Q 108 108, 162 108" fill="none" stroke="#4ade80" stroke-width="3.2" stroke-linecap="round"/>
+                <polygon points="156,101 170,108 156,115" fill="#4ade80"/>
+                <!-- Mulighed A (sol) -->
+                <circle cx="204" cy="42" r="20" fill="rgba(251,191,36,0.25)" stroke="#fbbf24" stroke-width="2.5"/>
+                <circle cx="204" cy="42" r="8" fill="#fde047"/>
+                <!-- Mulighed B (luft / blad) -->
+                <rect x="184" y="88" width="40" height="40" rx="10" fill="rgba(74,222,128,0.22)" stroke="#4ade80" stroke-width="2.5"/>
+                <circle cx="204" cy="108" r="8" fill="#86efac"/>
+            </svg>`;
+        case 'gr_hvad_sker_der_saa':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <!-- 3 små pile i rækkefølge + stort spørgsmålstegn -->
+                <path d="M 24 75 L 54 75" stroke="#94a3b8" stroke-width="3.5" stroke-linecap="round"/>
+                <polygon points="48,68 62,75 48,82" fill="#94a3b8"/>
+                <path d="M 74 75 L 104 75" stroke="#7dd3fc" stroke-width="3.5" stroke-linecap="round"/>
+                <polygon points="98,68 112,75 98,82" fill="#7dd3fc"/>
+                <path d="M 124 75 L 154 75" stroke="#38bdf8" stroke-width="3.8" stroke-linecap="round"/>
+                <polygon points="148,68 162,75 148,82" fill="#38bdf8"/>
+                <!-- Stort spørgsmålstegn -->
+                <circle cx="206" cy="75" r="32" fill="rgba(251,191,36,0.2)" stroke="#fbbf24" stroke-width="3"/>
+                <text x="206" y="89" text-anchor="middle" fill="#fde047" font-size="40" font-weight="900">?</text>
+            </svg>`;
+        case 'gr_ikke_negation':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <circle cx="130" cy="75" r="44" fill="rgba(239,68,68,0.16)" stroke="#ef4444" stroke-width="5"/>
+                <line x1="99" y1="44" x2="161" y2="106" stroke="#ef4444" stroke-width="6" stroke-linecap="round"/>
+                <line x1="161" y1="44" x2="99" y2="106" stroke="#ef4444" stroke-width="6" stroke-linecap="round"/>
+            </svg>`;
+        case 'gr_skal_future':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <line x1="24" y1="82" x2="236" y2="82" stroke="#334155" stroke-width="2.5" stroke-linecap="round"/>
+                <!-- NU -->
+                <line x1="64" y1="54" x2="64" y2="106" stroke="#64748b" stroke-width="2" stroke-dasharray="3 3"/>
+                <circle cx="64" cy="82" r="9" fill="#64748b" stroke="#cbd5e1" stroke-width="2"/>
+                <text x="64" y="46" text-anchor="middle" fill="#94a3b8" font-size="10" font-weight="800">NU</text>
+                <!-- Fremtidspil -> -->
+                <path d="M 78 82 L 180 82" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>
+                <polygon points="174,73 192,82 174,91" fill="#38bdf8"/>
+                <circle cx="204" cy="82" r="11" fill="#0284c7" stroke="#7dd3fc" stroke-width="2.5"/>
+                <text x="204" y="116" text-anchor="middle" fill="#7dd3fc" font-size="10" font-weight="900">FREMTID →</text>
+            </svg>`;
+        case 'gr_mund_toner':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <!-- Profil-ansigt med åben syngende mund -->
+                <path d="M 48 34 C 76 34, 88 52, 86 70 L 96 78 L 84 84 C 86 96, 80 108, 66 114 L 48 118" fill="none" stroke="#e2e8f0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="72" cy="58" r="3" fill="#e2e8f0"/>
+                <!-- Åben mund -->
+                <ellipse cx="86" cy="88" rx="9" ry="7" fill="rgba(248,113,113,0.45)" stroke="#fca5a5" stroke-width="2.2"/>
+                <!-- Musiknoder der svæver ud af munden -->
+                <path d="M 110 88 Q 130 78, 146 66" fill="none" stroke="#7dd3fc" stroke-width="2" stroke-dasharray="4 3"/>
+                <!-- Node 1 -->
+                <ellipse cx="132" cy="76" rx="7" ry="5" transform="rotate(-18 132 76)" fill="#fbbf24"/>
+                <line x1="138" y1="74" x2="138" y2="44" stroke="#fbbf24" stroke-width="2.8"/>
+                <path d="M 138 44 Q 150 48, 148 58" fill="none" stroke="#fbbf24" stroke-width="2.8" stroke-linecap="round"/>
+                <!-- Dobbelt-node 2 -->
+                <ellipse cx="170" cy="64" rx="7" ry="5" transform="rotate(-18 170 64)" fill="#38bdf8"/>
+                <line x1="176" y1="62" x2="176" y2="34" stroke="#38bdf8" stroke-width="2.8"/>
+                <ellipse cx="198" cy="56" rx="7" ry="5" transform="rotate(-18 198 56)" fill="#38bdf8"/>
+                <line x1="204" y1="54" x2="204" y2="28" stroke="#38bdf8" stroke-width="2.8"/>
+                <line x1="176" y1="34" x2="204" y2="28" stroke="#38bdf8" stroke-width="4"/>
+                <!-- Node 3 -->
+                <ellipse cx="220" cy="92" rx="7" ry="5" transform="rotate(-18 220 92)" fill="#4ade80"/>
+                <line x1="226" y1="90" x2="226" y2="62" stroke="#4ade80" stroke-width="2.8"/>
+                <path d="M 226 62 Q 238 66, 236 76" fill="none" stroke="#4ade80" stroke-width="2.8" stroke-linecap="round"/>
+            </svg>`;
+        case 'gr_naeste_morgen':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <!-- Aften/nat (måne) til venstre -->
+                <rect x="16" y="24" width="88" height="102" rx="10" fill="rgba(30,41,59,0.7)" stroke="#475569" stroke-width="2"/>
+                <path d="M 64 52 A 16 16 0 1 0 76 76 A 12 12 0 1 1 64 52 Z" fill="#94a3b8"/>
+                <circle cx="40" cy="52" r="2" fill="#cbd5e1"/><circle cx="82" cy="48" r="2" fill="#cbd5e1"/>
+                <!-- Pil til næste morgen -->
+                <line x1="110" y1="75" x2="140" y2="75" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round"/>
+                <polygon points="136,68 148,75 136,82" fill="#38bdf8"/>
+                <!-- Næste morgen (solopgang) til højre -->
+                <rect x="154" y="24" width="90" height="102" rx="10" fill="rgba(251,191,36,0.16)" stroke="#fbbf24" stroke-width="2.5"/>
+                <line x1="168" y1="88" x2="230" y2="88" stroke="#fbbf24" stroke-width="2.2"/>
+                <path d="M 181 88 A 18 18 0 0 1 217 88 Z" fill="#fbbf24"/>
+                <line x1="199" y1="52" x2="199" y2="62" stroke="#fde047" stroke-width="2.4" stroke-linecap="round"/>
+                <line x1="176" y1="62" x2="183" y2="68" stroke="#fde047" stroke-width="2.4" stroke-linecap="round"/>
+                <line x1="222" y1="62" x2="215" y2="68" stroke="#fde047" stroke-width="2.4" stroke-linecap="round"/>
+            </svg>`;
+        case 'gr_trae_taenke_spm':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <!-- Grantræ til venstre -->
+                <polygon points="62,56 42,96 52,96 34,128 90,128 72,96 82,96" fill="rgba(74,222,128,0.34)" stroke="#4ade80" stroke-width="2.2"/>
+                <line x1="62" y1="128" x2="62" y2="140" stroke="#86efac" stroke-width="3.5"/>
+                <!-- Tankeboble med stort spørgsmålstegn -->
+                <circle cx="98" cy="86" r="4" fill="#cbd5e1"/>
+                <circle cx="112" cy="74" r="6" fill="#e2e8f0"/>
+                <rect x="128" y="24" width="106" height="78" rx="34" fill="rgba(56,189,248,0.16)" stroke="#7dd3fc" stroke-width="2.8"/>
+                <text x="181" y="79" text-anchor="middle" fill="#fde047" font-size="46" font-weight="900">?</text>
+            </svg>`;
+        case 'gr_hvem_er_du':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <!-- Spørger (lille prik) peger på ukendt person/væsen med ? -->
+                <circle cx="48" cy="96" r="12" fill="rgba(148,163,184,0.3)" stroke="#cbd5e1" stroke-width="2.2"/>
+                <line x1="68" y1="88" x2="124" y2="76" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
+                <polygon points="118,70 132,74 121,84" fill="#38bdf8"/>
+                <!-- Ukendt figur med stort ? -->
+                <circle cx="182" cy="54" r="24" fill="rgba(251,191,36,0.18)" stroke="#fbbf24" stroke-width="2.6"/>
+                <path d="M 146 124 C 146 92, 218 92, 218 124" fill="rgba(251,191,36,0.14)" stroke="#fbbf24" stroke-width="2.6" stroke-linecap="round"/>
+                <text x="182" y="64" text-anchor="middle" fill="#fde047" font-size="28" font-weight="900">?</text>
+            </svg>`;
+        case 'gr_hvor_fra':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <!-- Ukendt oprindelsessted (?) -->
+                <rect x="22" y="40" width="70" height="70" rx="14" fill="rgba(251,191,36,0.16)" stroke="#fbbf24" stroke-width="2.6" stroke-dasharray="5 3"/>
+                <text x="57" y="88" text-anchor="middle" fill="#fde047" font-size="36" font-weight="900">?</text>
+                <!-- Pil FRA (?) HEN TIL (HER) -->
+                <line x1="100" y1="75" x2="164" y2="75" stroke="#38bdf8" stroke-width="3.8" stroke-linecap="round"/>
+                <polygon points="158,66 174,75 158,84" fill="#38bdf8"/>
+                <!-- Her (nuværende sted) -->
+                <circle cx="206" cy="75" r="24" fill="rgba(74,222,128,0.22)" stroke="#4ade80" stroke-width="2.6"/>
+                <circle cx="206" cy="75" r="8" fill="#4ade80"/>
+            </svg>`;
+        case 'gr_trae_smiley_datid':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <!-- Grantræ til venstre -->
+                <polygon points="56,36 38,72 48,72 30,104 82,104 64,72 74,72" fill="rgba(202,138,4,0.4)" stroke="#eab308" stroke-width="2.2"/>
+                <!-- Tankeboble med glad smiley -->
+                <circle cx="92" cy="64" r="3.5" fill="#cbd5e1"/>
+                <circle cx="106" cy="54" r="5" fill="#e2e8f0"/>
+                <rect x="122" y="14" width="114" height="74" rx="34" fill="rgba(251,191,36,0.16)" stroke="#fbbf24" stroke-width="2.6"/>
+                <circle cx="179" cy="51" r="24" fill="rgba(251,191,36,0.3)" stroke="#fde047" stroke-width="2.4"/>
+                <circle cx="170" cy="45" r="2.8" fill="#fef08a"/><circle cx="188" cy="45" r="2.8" fill="#fef08a"/>
+                <path d="M 168 57 Q 179 68, 190 57" fill="none" stroke="#fef08a" stroke-width="2.8" stroke-linecap="round"/>
+                <!-- Datidspil <- nederst -->
+                <line x1="226" y1="126" x2="72" y2="126" stroke="#f87171" stroke-width="3.4" stroke-linecap="round"/>
+                <polygon points="78,119 62,126 78,133" fill="#f87171"/>
+                <circle cx="52" cy="126" r="8" fill="#ef4444" stroke="#fca5a5" stroke-width="2"/>
+            </svg>`;
+        case 'gr_dejlige_tider_boble':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <defs>
+                    <clipPath id="grDejligeClip">
+                        <rect x="106" y="12" width="138" height="82" rx="22"/>
+                    </clipPath>
+                </defs>
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <!-- Grantræet til venstre -->
+                <polygon points="44,36 28,70 36,70 22,102 66,102 52,70 60,70" fill="rgba(202,138,4,0.42)" stroke="#eab308" stroke-width="2"/>
+                <!-- Tankeboble med illustration af træets liv indeni -->
+                <circle cx="76" cy="64" r="3.5" fill="#cbd5e1"/>
+                <circle cx="90" cy="54" r="5" fill="#e2e8f0"/>
+                <image href="assets/grantraeet_scene1.jpg" x="106" y="12" width="138" height="82" preserveAspectRatio="xMidYMid slice" clip-path="url(#grDejligeClip)"/>
+                <rect x="106" y="12" width="138" height="82" rx="22" fill="none" stroke="#7dd3fc" stroke-width="2.6"/>
+                <!-- Datidspil <- nedenunder med glad smiley for enden -->
+                <line x1="230" y1="124" x2="88" y2="124" stroke="#f87171" stroke-width="3.5" stroke-linecap="round"/>
+                <polygon points="94,117 78,124 94,131" fill="#f87171"/>
+                <circle cx="54" cy="124" r="18" fill="rgba(251,191,36,0.3)" stroke="#fbbf24" stroke-width="2.4"/>
+                <circle cx="48" cy="120" r="2.2" fill="#fef08a"/><circle cx="60" cy="120" r="2.2" fill="#fef08a"/>
+                <path d="M 46 128 Q 54 136, 62 128" fill="none" stroke="#fef08a" stroke-width="2.4" stroke-linecap="round"/>
+            </svg>`;
+        case 'gr_saa_paa_sig_selv':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <!-- Grantræet i midten (gule/visne grene) -->
+                <polygon points="104,26 84,64 94,64 74,104 134,104 114,64 124,64" fill="rgba(202,138,4,0.38)" stroke="#eab308" stroke-width="2.4"/>
+                <!-- Øje på træet -->
+                <path d="M 92 54 Q 104 44, 116 54 Q 104 64, 92 54 Z" fill="#0f172a" stroke="#7dd3fc" stroke-width="2"/>
+                <circle cx="104" cy="54" r="3.5" fill="#38bdf8"/>
+                <!-- Refleksiv blik-pil der buer ud og peger direkte tilbage på sig selv -->
+                <path d="M 122 52 C 194 26, 206 106, 136 92" fill="none" stroke="#38bdf8" stroke-width="3.6" stroke-linecap="round"/>
+                <polygon points="142,84 126,90 139,99" fill="#38bdf8"/>
+                <!-- Datidspil <- nederst -->
+                <line x1="226" y1="128" x2="72" y2="128" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
+                <polygon points="78,122 64,128 78,134" fill="#f87171"/>
+                <circle cx="54" cy="128" r="7" fill="#ef4444" stroke="#fca5a5" stroke-width="1.8"/>
+            </svg>`;
+        case 'gr_der_stage':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <rect x="26" y="22" width="208" height="106" rx="12" fill="rgba(126,196,206,0.08)" stroke="#7ec4ce" stroke-width="2" stroke-dasharray="5 4"/>
+                <!-- Ting 1: Grantræ -->
+                <polygon points="74,46 56,82 66,82 50,108 98,108 82,82 92,82" fill="rgba(74,222,128,0.28)" stroke="#4ade80" stroke-width="2"/>
+                <line x1="74" y1="108" x2="74" y2="118" stroke="#86efac" stroke-width="3"/>
+                <!-- Ting 2: Sol / objekt -->
+                <circle cx="136" cy="54" r="13" fill="rgba(251,191,36,0.26)" stroke="#fbbf24" stroke-width="2"/>
+                <rect x="122" y="84" width="28" height="24" rx="4" fill="rgba(56,189,248,0.2)" stroke="#38bdf8" stroke-width="2"/>
+                <!-- Person -->
+                <circle cx="192" cy="64" r="11" fill="none" stroke="#e2e8f0" stroke-width="2.2"/>
+                <path d="M 176 106 C 176 88, 208 88, 208 106" fill="none" stroke="#e2e8f0" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>`;
+        case 'gr_havde_own':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <circle cx="130" cy="75" r="48" fill="rgba(74,222,128,0.1)" stroke="#4ade80" stroke-width="2" stroke-dasharray="4 4"/>
+                <polygon points="130,42 110,92 150,92" fill="rgba(74,222,128,0.38)" stroke="#86efac" stroke-width="2"/>
+                <circle cx="96" cy="54" r="8" fill="#fbbf24"/>
+                <circle cx="166" cy="58" r="7" fill="#38bdf8"/>
+                <circle cx="162" cy="96" r="7" fill="#7ec4ce"/>
+            </svg>`;
+        case 'gr_frisk_luft':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <path d="M 38 52 Q 86 36, 134 52 T 218 46" fill="none" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/>
+                <path d="M 48 78 Q 102 64, 152 78 T 226 74" fill="none" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
+                <path d="M 34 104 Q 88 92, 140 104 T 212 98" fill="none" stroke="#7ec4ce" stroke-width="2.6" stroke-linecap="round"/>
+                <ellipse cx="196" cy="48" rx="9" ry="4.5" transform="rotate(-18 196 48)" fill="#4ade80"/>
+                <ellipse cx="168" cy="100" rx="8" ry="4" transform="rotate(14 168 100)" fill="#86efac"/>
+            </svg>`;
+        case 'gr_rundt_omkring':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <circle cx="130" cy="75" r="46" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 4"/>
+                <circle cx="130" cy="75" r="11" fill="#4ade80" stroke="#bbf7d0" stroke-width="2"/>
+                <circle cx="130" cy="29" r="7" fill="#7ec4ce"/><circle cx="170" cy="52" r="7" fill="#7ec4ce"/>
+                <circle cx="170" cy="98" r="7" fill="#7ec4ce"/><circle cx="130" cy="121" r="7" fill="#7ec4ce"/>
+                <circle cx="90" cy="98" r="7" fill="#7ec4ce"/><circle cx="90" cy="52" r="7" fill="#7ec4ce"/>
+            </svg>`;
+        case 'gr_men_contrast':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <line x1="130" y1="32" x2="130" y2="118" stroke="#64748b" stroke-width="2.5" stroke-dasharray="4 4"/>
+                <path d="M 116 62 L 56 62" stroke="#7ec4ce" stroke-width="3.5" stroke-linecap="round"/>
+                <polygon points="62,54 46,62 62,70" fill="#7ec4ce"/>
+                <path d="M 144 88 L 204 88" stroke="#fbbf24" stroke-width="3.5" stroke-linecap="round"/>
+                <polygon points="198,80 214,88 198,96" fill="#fbbf24"/>
+            </svg>`;
+        case 'gr_travlt':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <line x1="42" y1="60" x2="78" y2="60" stroke="#fbbf24" stroke-width="2.8" stroke-linecap="round"/>
+                <line x1="30" y1="76" x2="74" y2="76" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
+                <line x1="48" y1="92" x2="78" y2="92" stroke="#fbbf24" stroke-width="2.8" stroke-linecap="round"/>
+                <circle cx="144" cy="75" r="34" fill="rgba(248,113,113,0.14)" stroke="#f87171" stroke-width="3"/>
+                <path d="M 144 52 L 144 75 L 164 82" fill="none" stroke="#fecaca" stroke-width="3" stroke-linecap="round"/>
+                <path d="M 192 60 L 210 75 L 192 90" fill="none" stroke="#fbbf24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>`;
+        case 'gr_rolig':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <circle cx="130" cy="75" r="34" fill="rgba(74,222,128,0.1)" stroke="#4ade80" stroke-width="2.5"/>
+                <path d="M 130 56 L 130 75 L 144 75" fill="none" stroke="#86efac" stroke-width="2.8" stroke-linecap="round"/>
+            </svg>`;
+        case 'gr_blive_change':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <circle cx="64" cy="75" r="14" fill="rgba(148,163,184,0.22)" stroke="#94a3b8" stroke-width="2.2"/>
+                <path d="M 88 75 L 142 75" stroke="#7ec4ce" stroke-width="3" stroke-linecap="round"/>
+                <polygon points="136,68 150,75 136,82" fill="#7ec4ce"/>
+                <circle cx="190" cy="75" r="28" fill="rgba(74,222,128,0.26)" stroke="#4ade80" stroke-width="2.8"/>
+            </svg>`;
+        case 'gr_taenkte_bubble':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <circle cx="76" cy="96" r="18" fill="none" stroke="#cbd5e1" stroke-width="2.4"/>
+                <path d="M 52 134 C 52 116, 100 116, 100 134" fill="none" stroke="#cbd5e1" stroke-width="2.4" stroke-linecap="round"/>
+                <circle cx="108" cy="78" r="5" fill="#7ec4ce"/>
+                <circle cx="124" cy="64" r="7.5" fill="#7ec4ce"/>
+                <ellipse cx="172" cy="48" rx="44" ry="26" fill="rgba(126,196,206,0.18)" stroke="#7ec4ce" stroke-width="2.4"/>
+                <polygon points="172,33 160,57 184,57" fill="#4ade80"/>
+            </svg>`;
+        case 'gr_grow_bars':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <line x1="36" y1="122" x2="224" y2="122" stroke="#334155" stroke-width="2"/>
+                <polygon points="72,92 56,122 88,122" fill="rgba(74,222,128,0.28)" stroke="#4ade80" stroke-width="2"/>
+                <polygon points="130,64 108,122 152,122" fill="rgba(74,222,128,0.42)" stroke="#4ade80" stroke-width="2"/>
+                <polygon points="194,28 164,122 224,122" fill="rgba(74,222,128,0.62)" stroke="#86efac" stroke-width="2.4"/>
+                <path d="M 64 76 L 170 28" stroke="#7ec4ce" stroke-width="2.5" stroke-linecap="round"/>
+                <polygon points="164,23 177,25 169,35" fill="#7ec4ce"/>
+            </svg>`;
+        case 'gr_stay_small':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <line x1="36" y1="122" x2="224" y2="122" stroke="#334155" stroke-width="2"/>
+                <polygon points="72,92 56,122 88,122" fill="rgba(148,163,184,0.2)" stroke="#64748b" stroke-width="2"/>
+                <polygon points="130,92 114,122 146,122" fill="rgba(148,163,184,0.2)" stroke="#64748b" stroke-width="2"/>
+                <polygon points="188,92 172,122 204,122" fill="rgba(148,163,184,0.2)" stroke="#64748b" stroke-width="2"/>
+                <line x1="56" y1="84" x2="204" y2="84" stroke="#64748b" stroke-width="1.8" stroke-dasharray="4 4"/>
+            </svg>`;
+        case 'gr_neg_no':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <circle cx="130" cy="75" r="38" fill="rgba(248,113,113,0.14)" stroke="#f87171" stroke-width="3"/>
+                <line x1="112" y1="57" x2="148" y2="93" stroke="#fca5a5" stroke-width="4" stroke-linecap="round"/>
+                <line x1="148" y1="57" x2="112" y2="93" stroke="#fca5a5" stroke-width="4" stroke-linecap="round"/>
+            </svg>`;
+        case 'gr_pos_yes':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <circle cx="130" cy="75" r="38" fill="rgba(74,222,128,0.14)" stroke="#4ade80" stroke-width="3"/>
+                <polyline points="110,76 124,90 152,60" fill="none" stroke="#86efac" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>`;
+        case 'gr_dir_out':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <rect x="46" y="42" width="90" height="66" rx="10" fill="rgba(56,189,248,0.08)" stroke="#64748b" stroke-width="2.2"/>
+                <circle cx="196" cy="75" r="14" fill="rgba(56,189,248,0.28)" stroke="#38bdf8" stroke-width="2.5"/>
+                <path d="M 104 75 L 174 75" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/>
+                <polygon points="168,68 180,75 168,82" fill="#7dd3fc"/>
+            </svg>`;
+        case 'gr_dir_in':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <rect x="124" y="42" width="90" height="66" rx="10" fill="rgba(56,189,248,0.14)" stroke="#38bdf8" stroke-width="2.4"/>
+                <circle cx="169" cy="75" r="14" fill="rgba(56,189,248,0.35)" stroke="#bae6fd" stroke-width="2.5"/>
+                <path d="M 48 75 L 146 75" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/>
+                <polygon points="140,68 152,75 140,82" fill="#7dd3fc"/>
+            </svg>`;
+        case 'gr_many_dots':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <circle cx="84" cy="52" r="11" fill="#7ec4ce"/><circle cx="116" cy="48" r="11" fill="#7ec4ce"/><circle cx="148" cy="52" r="11" fill="#7ec4ce"/><circle cx="178" cy="56" r="11" fill="#7ec4ce"/>
+                <circle cx="96" cy="82" r="11" fill="#bae6fd"/><circle cx="130" cy="78" r="11" fill="#bae6fd"/><circle cx="164" cy="84" r="11" fill="#bae6fd"/>
+                <circle cx="112" cy="108" r="11" fill="#7ec4ce"/><circle cx="148" cy="108" r="11" fill="#7ec4ce"/>
+            </svg>`;
+        case 'gr_one_dot':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <circle cx="130" cy="75" r="15" fill="none" stroke="#64748b" stroke-width="2.5"/>
+                <circle cx="130" cy="75" r="7" fill="#94a3b8"/>
+            </svg>`;
+        case 's2_cause_for':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <circle cx="72" cy="75" r="24" fill="rgba(126,196,206,0.16)" stroke="#7ec4ce" stroke-width="2.5"/>
+                <circle cx="72" cy="75" r="7" fill="#7ec4ce"/>
+                <path d="M 102 75 L 154 75" stroke="#7ec4ce" stroke-width="3" stroke-linecap="round"/>
+                <polygon points="150,68 164,75 150,82" fill="#7ec4ce"/>
+                <circle cx="192" cy="75" r="24" fill="rgba(126,196,206,0.22)" stroke="#e2e8f0" stroke-width="2.5"/>
+                <circle cx="192" cy="75" r="9" fill="#e2e8f0"/>
+            </svg>`;
+        case 's2_no_link':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <circle cx="72" cy="75" r="22" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="4 4"/>
+                <line x1="120" y1="62" x2="140" y2="88" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="140" y1="62" x2="120" y2="88" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="192" cy="75" r="22" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="4 4"/>
+            </svg>`;
+        case 's2_turn_around':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <path d="M 88 92 A 42 42 0 1 1 170 92" fill="none" stroke="#7ec4ce" stroke-width="3.5" stroke-linecap="round"/>
+                <polygon points="80,82 88,98 100,85" fill="#7ec4ce"/>
+                <circle cx="130" cy="78" r="10" fill="#e2e8f0"/>
+            </svg>`;
+        case 's2_give_to':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <circle cx="62" cy="64" r="13" fill="none" stroke="#94a3b8" stroke-width="2.2"/>
+                <path d="M 44 102 C 44 86, 80 86, 80 102" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round"/>
+                <path d="M 92 75 Q 130 46 168 75" fill="none" stroke="#7ec4ce" stroke-width="3" stroke-linecap="round"/>
+                <polygon points="163,67 175,78 159,80" fill="#7ec4ce"/>
+                <rect x="118" y="42" width="20" height="20" rx="4" fill="rgba(126,196,206,0.28)" stroke="#7ec4ce" stroke-width="2"/>
+                <circle cx="198" cy="64" r="13" fill="none" stroke="#e2e8f0" stroke-width="2.4"/>
+                <path d="M 180 102 C 180 86, 216 86, 216 102" fill="none" stroke="#e2e8f0" stroke-width="2.4" stroke-linecap="round"/>
+            </svg>`;
         case 's2_one_day':
             return `
                 <svg viewBox="0 0 240 150" width="100%" style="display:block; aspect-ratio:16/10; border-radius:9px;" aria-hidden="true">
@@ -1281,7 +2229,22 @@ export function findSentence1NodeByToken(token, tokenIndex = 0) {
 const HYBRID_DIAGRAM_IDS = new Set([
     'var_der', 'i_den', 'far_havde_soenner', 'der_var_saa_kloge',
     'fortalte_dem', 'hans_datter', 'vinder_hende',
-    'tager_til_slottet', 'hest_vs_ged'
+    'tager_til_slottet', 'hest_vs_ged',
+    // Grantræet Del 1 hybrid-chunks (billede + grammatisk overlay)
+    'gr_s1_ude_i_skoven', 'gr_s1_vinterskov', 'gr_s1_stod_der_grantrae', 'gr_s1_havde_god_plads',
+    'gr_s1_rundt_omkring_graner', 'gr_s1_travlt_blive_stort', 'gr_s1_kom_boern_kurve',
+    'gr_s1_ligesom_gamle_traeer', 'gr_s1_hare_sprang_over', 'gr_s1_hvert_aar_voksede',
+    'gr_s1_bare_stort_trae', 'gr_s1_bliver_faeldet', 'gr_s1_ind_varm_stue',
+    // Grantræet Del 2 hybrid-chunks (billede + grammatisk overlay)
+    'gr_s2_vaagnede', 'gr_s2_balje_sand', 'gr_s2_kom_begyndte',
+    'gr_s2_haengte_satte', 'gr_s2_helt_oppe_toppen', 'gr_s2_de_piger',
+    'gr_s2_de_lys', 'gr_s2_roeg_kvist', 'gr_s2_det_kvist', 'gr_s2_doere',
+    'gr_s2_jublede', 'gr_s2_boern_dans', 'gr_s2_gave_zoom',
+    // Grantræet Del 3 hybrid-chunks (billede + grammatisk overlay)
+    'gr_s3_tjenestefolk_tog', 'gr_s3_slaebte_op_loft', 'gr_s3_aldrig_sollys', 'gr_s3_planter_ude_igen',
+    'gr_s3_dagene_gik_ensomt', 'gr_s3_fortalte_mus', 'gr_s3_set_meget', 'gr_s3_vaeret_lykkelig',
+    'gr_s3_foraar_endelig', 'gr_s3_trak_ned_gaard', 'gr_s3_gule_visne_grene', 'gr_s3_livet_igen_jubel',
+    'gr_s3_drenge_danset_jul', 'gr_s3_rev_stjerne_af', 'gr_s3_sukkede_stille', 'gr_s3_forbi_suk', 'gr_s3_karl_oekse'
 ]);
 
 function renderHybridOverlaySvg(nodeId, side) {
@@ -1362,6 +2325,675 @@ function renderHybridOverlaySvg(nodeId, side) {
                         <line x1="164" y1="138" x2="188" y2="114" stroke="#fb923c" stroke-width="3"/>
                     </svg>
                 `;
+
+        case 'gr_s1_ude_i_skoven':
+        case 'gr_s1_vinterskov':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                    <!-- Hus/ramme (inde) til venstre -->
+                    <rect x="26" y="112" width="38" height="28" rx="4" fill="rgba(148,163,184,0.16)" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 3"/>
+                    <!-- Pil UD -->
+                    <line x1="72" y1="126" x2="132" y2="126" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round"/>
+                    <polygon points="128,119 142,126 128,133" fill="#38bdf8"/>
+                    <!-- Træer UDE til højre -->
+                    <polygon points="168,111 157,138 179,138" fill="#4ade80"/>
+                    <polygon points="196,108 183,138 209,138" fill="#22c55e" stroke="#fde047" stroke-width="1.5"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s1_stod_der_grantrae':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                    <!-- Scene-ramme (der) med grantræ -->
+                    <rect x="18" y="109" width="76" height="34" rx="7" fill="rgba(126,196,206,0.14)" stroke="#7ec4ce" stroke-width="2" stroke-dasharray="4 3"/>
+                    <polygon points="44,114 34,136 54,136" fill="#4ade80"/>
+                    <circle cx="74" cy="126" r="7" fill="#fde047"/>
+                    <!-- Datidspil <- -->
+                    <line x1="212" y1="126" x2="122" y2="126" stroke="#f87171" stroke-width="3.2" stroke-linecap="round"/>
+                    <polygon points="128,119 114,126 128,133" fill="#f87171"/>
+                    <circle cx="110" cy="126" r="7" fill="#ef4444" stroke="#fca5a5" stroke-width="1.8"/>
+                    <line x1="212" y1="112" x2="212" y2="140" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 2"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s1_havde_god_plads':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                    <!-- Grantræet (det) -->
+                    <circle cx="46" cy="126" r="13" fill="#15803d" stroke="#fde047" stroke-width="2.5"/>
+                    <polygon points="46,117 39,132 53,132" fill="#86efac"/>
+                    <!-- 3 forbindelseslinjer (havde: sol, luft, plads) -->
+                    <line x1="60" y1="120" x2="132" y2="112" stroke="#4ade80" stroke-width="2.8"/>
+                    <line x1="60" y1="126" x2="132" y2="126" stroke="#4ade80" stroke-width="2.8"/>
+                    <line x1="60" y1="132" x2="132" y2="140" stroke="#4ade80" stroke-width="2.8"/>
+                    <!-- 3 goder -->
+                    <circle cx="146" cy="112" r="6" fill="#fbbf24"/>
+                    <path d="M 140 126 Q 148 122, 156 126" fill="none" stroke="#7dd3fc" stroke-width="2.5" stroke-linecap="round"/>
+                    <rect x="140" y="135" width="14" height="10" rx="2" fill="rgba(74,222,128,0.45)" stroke="#4ade80" stroke-width="1.5"/>
+                    <!-- 3 gule prikker (samme signatur som far, som havde 3 sønner) -->
+                    <circle cx="186" cy="126" r="4.5" fill="#fde047"/>
+                    <circle cx="202" cy="126" r="4.5" fill="#fde047"/>
+                    <circle cx="218" cy="126" r="4.5" fill="#fde047"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s1_rundt_omkring_graner':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                    <!-- Lille træ i centrum omgivet af større træer -->
+                    <circle cx="74" cy="126" r="20" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 3"/>
+                    <polygon points="74,119 69,131 79,131" fill="#fde047"/>
+                    <circle cx="52" cy="126" r="5" fill="#4ade80"/>
+                    <circle cx="96" cy="126" r="5" fill="#4ade80"/>
+                    <circle cx="62" cy="109" r="5" fill="#4ade80"/>
+                    <circle cx="86" cy="109" r="5" fill="#4ade80"/>
+                    <circle cx="62" cy="143" r="5" fill="#4ade80"/>
+                    <circle cx="86" cy="143" r="5" fill="#4ade80"/>
+                    <!-- Størrelseskontrast til højre -->
+                    <polygon points="148,125 142,138 154,138" fill="#fde047"/>
+                    <polygon points="174,113 164,138 184,138" fill="#4ade80"/>
+                    <polygon points="204,108 192,138 216,138" fill="#22c55e"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s1_travlt_blive_stort':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                    <!-- Hurtige fremad-pile (travlt) -->
+                    <path d="M 24 126 L 68 126" stroke="#f97316" stroke-width="3.2" stroke-linecap="round"/>
+                    <polygon points="62,119 74,126 62,133" fill="#f97316"/>
+                    <polygon points="78,119 90,126 78,133" fill="#fbbf24"/>
+                    <!-- 3 stigende vækst-søjler (blive stort) -->
+                    <rect x="114" y="128" width="20" height="14" rx="3" fill="rgba(148,163,184,0.45)" stroke="#94a3b8" stroke-width="1.5"/>
+                    <rect x="148" y="119" width="22" height="23" rx="3" fill="rgba(56,189,248,0.5)" stroke="#38bdf8" stroke-width="1.8"/>
+                    <rect x="184" y="108" width="26" height="34" rx="4" fill="rgba(74,222,128,0.6)" stroke="#4ade80" stroke-width="2.2"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s1_kom_boern_kurve':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                    <!-- Ind-pil ind i skov -->
+                    <line x1="18" y1="126" x2="62" y2="126" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
+                    <polygon points="58,119 70,126 58,133" fill="#38bdf8"/>
+                    <rect x="74" y="111" width="32" height="30" rx="5" fill="rgba(74,222,128,0.18)" stroke="#4ade80" stroke-width="2"/>
+                    <!-- Fyldt kurv (6 bær) -->
+                    <circle cx="134" cy="120" r="4.5" fill="#f87171"/>
+                    <circle cx="146" cy="120" r="4.5" fill="#f87171"/>
+                    <circle cx="158" cy="120" r="4.5" fill="#f87171"/>
+                    <circle cx="134" cy="133" r="4.5" fill="#fbbf24"/>
+                    <circle cx="146" cy="133" r="4.5" fill="#fbbf24"/>
+                    <circle cx="158" cy="133" r="4.5" fill="#fbbf24"/>
+                    <!-- Datidspil <- -->
+                    <line x1="222" y1="126" x2="188" y2="126" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="193,120 181,126 193,132" fill="#f87171"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s1_ligesom_gamle_traeer':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                    <!-- Gradvis vækst op til samme størrelse som det store gamle træ -->
+                    <polygon points="32,126 24,142 40,142" fill="rgba(56,189,248,0.45)" stroke="#7dd3fc" stroke-width="1.5"/>
+                    <path d="M 44 134 L 58 128" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round"/>
+                    <polygon points="72,118 61,142 83,142" fill="rgba(56,189,248,0.65)" stroke="#7dd3fc" stroke-width="1.8"/>
+                    <path d="M 88 128 L 102 122" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round"/>
+                    <polygon points="122,108 108,142 136,142" fill="rgba(56,189,248,0.85)" stroke="#7dd3fc" stroke-width="2"/>
+                    <!-- Lighedstegn = gammelt stort træ -->
+                    <line x1="146" y1="122" x2="168" y2="122" stroke="#fde047" stroke-width="3.6" stroke-linecap="round"/>
+                    <line x1="146" y1="132" x2="168" y2="132" stroke="#fde047" stroke-width="3.6" stroke-linecap="round"/>
+                    <polygon points="198,108 184,142 212,142" fill="rgba(74,222,128,0.65)" stroke="#4ade80" stroke-width="2"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s1_bare_stort_trae':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                    <!-- Lille træ der drømmer (tankeboble) om at være et stort træ -->
+                    <polygon points="44,124 35,142 53,142" fill="#4ade80"/>
+                    <circle cx="66" cy="134" r="3" fill="#cbd5e1"/>
+                    <circle cx="78" cy="128" r="4.5" fill="#e2e8f0"/>
+                    <rect x="92" y="107" width="128" height="38" rx="18" fill="rgba(56,189,248,0.18)" stroke="#7dd3fc" stroke-width="2.2"/>
+                    <polygon points="156,111 142,140 170,140" fill="rgba(251,191,36,0.72)" stroke="#fde047" stroke-width="2"/>
+                    <circle cx="192" cy="120" r="3.5" fill="#fde047"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s1_bliver_faeldet':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                    <!-- Passiv handling: udefra -> træ fældes (stamme vælter) -->
+                    <line x1="24" y1="126" x2="80" y2="126" stroke="#f87171" stroke-width="3.5" stroke-linecap="round"/>
+                    <polygon points="74,119 88,126 74,133" fill="#f87171"/>
+                    <polygon points="116,110 104,140 128,140" fill="rgba(74,222,128,0.35)" stroke="#4ade80" stroke-width="1.8" stroke-dasharray="3 2"/>
+                    <path d="M 134 118 Q 160 112, 174 134" fill="none" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="167,133 179,140 179,126" fill="#fbbf24"/>
+                    <rect x="184" y="130" width="38" height="10" rx="3" fill="rgba(74,222,128,0.65)" stroke="#4ade80" stroke-width="1.8"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s1_ind_varm_stue':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                    <!-- Pil IND i varm stue (husramme med varm glød) -->
+                    <polygon points="36,112 26,138 46,138" fill="#4ade80"/>
+                    <line x1="56" y1="126" x2="118" y2="126" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round"/>
+                    <polygon points="112,119 126,126 112,133" fill="#38bdf8"/>
+                    <rect x="134" y="109" width="76" height="34" rx="7" fill="rgba(251,191,36,0.2)" stroke="#fbbf24" stroke-width="2.4"/>
+                    <polygon points="172,114 162,137 182,137" fill="#4ade80" stroke="#fde047" stroke-width="1.5"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s1_hare_sprang_over':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                    <!-- Gentagelsesprikker (ofte) -->
+                    <circle cx="24" cy="126" r="4" fill="#fde047"/>
+                    <circle cx="38" cy="126" r="4" fill="#fde047"/>
+                    <circle cx="52" cy="126" r="4" fill="#fde047"/>
+                    <!-- Bue-pil HEN OVER det lille træ -->
+                    <polygon points="136,122 126,142 146,142" fill="#4ade80"/>
+                    <path d="M 80 138 Q 136 96, 192 134" fill="none" stroke="#7dd3fc" stroke-width="3.5" stroke-linecap="round"/>
+                    <polygon points="184,137 199,138 193,124" fill="#7dd3fc"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s1_hvert_aar_voksede':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                    <!-- Årshjul / gentagelses-cirkel (hvert år) -->
+                    <path d="M 48 112 A 14 14 0 1 1 36 130" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="44,107 54,113 44,118" fill="#38bdf8"/>
+                    <!-- 4 jævnt stigende vækst-trin (voksede lidt højere) -->
+                    <rect x="96" y="132" width="20" height="10" rx="2.5" fill="rgba(74,222,128,0.35)" stroke="#4ade80" stroke-width="1.5"/>
+                    <rect x="126" y="125" width="20" height="17" rx="2.5" fill="rgba(74,222,128,0.5)" stroke="#4ade80" stroke-width="1.5"/>
+                    <rect x="156" y="117" width="20" height="25" rx="2.5" fill="rgba(74,222,128,0.68)" stroke="#4ade80" stroke-width="1.8"/>
+                    <rect x="186" y="108" width="22" height="34" rx="3" fill="rgba(251,191,36,0.72)" stroke="#fde047" stroke-width="2"/>
+                </svg>
+            ` : '';
+
+        // --- GRANTRÆET DEL 2 HYBRID-OVERLAYS ---
+        case 'gr_s2_vaagnede':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                    <!-- Gentagelse (igen: 1 -> 2) -->
+                    <circle cx="34" cy="126" r="9" fill="rgba(148,163,184,0.25)" stroke="#94a3b8" stroke-width="1.8"/>
+                    <path d="M 44 118 Q 62 106, 80 118" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round"/>
+                    <polygon points="75,119 85,121 81,111" fill="#38bdf8"/>
+                    <circle cx="88" cy="126" r="11" fill="rgba(56,189,248,0.35)" stroke="#7dd3fc" stroke-width="2.2"/>
+                    <!-- Datidspil <- -->
+                    <line x1="216" y1="126" x2="136" y2="126" stroke="#f87171" stroke-width="3.2" stroke-linecap="round"/>
+                    <polygon points="142,119 128,126 142,133" fill="#f87171"/>
+                    <circle cx="122" cy="126" r="7" fill="#ef4444" stroke="#fca5a5" stroke-width="1.8"/>
+                    <line x1="216" y1="112" x2="216" y2="140" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 2"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s2_balje_sand':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                    <!-- Træ sat ned i balje -->
+                    <polygon points="54,108 44,124 64,124" fill="#4ade80"/>
+                    <path d="M 54 125 L 54 134" stroke="#38bdf8" stroke-width="2.6"/>
+                    <path d="M 36 130 L 42 144 L 66 144 L 72 130 Z" fill="rgba(251,191,36,0.3)" stroke="#fbbf24" stroke-width="2"/>
+                    <!-- Datidspil <- -->
+                    <line x1="214" y1="126" x2="122" y2="126" stroke="#f87171" stroke-width="3.2" stroke-linecap="round"/>
+                    <polygon points="128,119 114,126 128,133" fill="#f87171"/>
+                    <circle cx="108" cy="126" r="7" fill="#ef4444" stroke="#fca5a5" stroke-width="1.8"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s2_kom_begyndte':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                    <!-- 2 piger + ind-pil -> [stue] -->
+                    <circle cx="28" cy="120" r="6" fill="#4ade80"/><circle cx="44" cy="120" r="6" fill="#4ade80"/>
+                    <line x1="56" y1="126" x2="104" y2="126" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
+                    <polygon points="98,119 112,126 98,133" fill="#38bdf8"/>
+                    <rect x="116" y="112" width="32" height="28" rx="5" fill="rgba(74,222,128,0.16)" stroke="#4ade80" stroke-width="2"/>
+                    <!-- Datidspil <- -->
+                    <line x1="222" y1="126" x2="176" y2="126" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="182,120 170,126 182,132" fill="#f87171"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s2_haengte_satte':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                    <!-- Mange pynteprikker (over hundrede) -->
+                    <circle cx="28" cy="118" r="4.5" fill="#f87171"/><circle cx="44" cy="118" r="4.5" fill="#fbbf24"/><circle cx="60" cy="118" r="4.5" fill="#4ade80"/>
+                    <circle cx="28" cy="134" r="4.5" fill="#fbbf24"/><circle cx="44" cy="134" r="4.5" fill="#7dd3fc"/><circle cx="60" cy="134" r="4.5" fill="#f87171"/>
+                    <line x1="74" y1="126" x2="112" y2="126" stroke="#fde047" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="108,120 120,126 108,132" fill="#fde047"/>
+                    <polygon points="136,110 124,140 148,140" fill="rgba(74,222,128,0.45)" stroke="#4ade80" stroke-width="2"/>
+                    <!-- Datidspil <- -->
+                    <line x1="222" y1="126" x2="176" y2="126" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="182,120 170,126 182,132" fill="#f87171"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s2_helt_oppe_toppen':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                    <!-- Lille træ fra bund til spids med ring omkring toppen -->
+                    <polygon points="74,116 60,144 88,144" fill="rgba(74,222,128,0.38)" stroke="#4ade80" stroke-width="1.8"/>
+                    <circle cx="74" cy="112" r="8" fill="none" stroke="#fbbf24" stroke-width="2.2" stroke-dasharray="3 2"/>
+                    <circle cx="74" cy="112" r="3.5" fill="#fde047"/>
+                    <!-- Op-pil helt op til toppen -->
+                    <line x1="156" y1="142" x2="156" y2="116" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round"/>
+                    <polygon points="149,120 156,107 163,120" fill="#38bdf8"/>
+                    <line x1="146" y1="112" x2="90" y2="112" stroke="#fbbf24" stroke-width="2.4" stroke-dasharray="4 3"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s2_de_piger':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                    <circle cx="42" cy="119" r="7" fill="none" stroke="#4ade80" stroke-width="2.2"/>
+                    <path d="M 32 140 C 32 130, 52 130, 52 140" fill="none" stroke="#4ade80" stroke-width="2.2"/>
+                    <circle cx="70" cy="119" r="7" fill="none" stroke="#4ade80" stroke-width="2.2"/>
+                    <path d="M 60 140 C 60 130, 80 130, 80 140" fill="none" stroke="#4ade80" stroke-width="2.2"/>
+                    <line x1="150" y1="126" x2="98" y2="126" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
+                    <polygon points="104,119 90,126 104,133" fill="#38bdf8"/>
+                    <rect x="158" y="110" width="62" height="32" rx="8" fill="rgba(56,189,248,0.32)" stroke="#38bdf8" stroke-width="2.2"/>
+                    <text x="189" y="131" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="900">de (1)</text>
+                </svg>
+            ` : '';
+
+        case 'gr_s2_de_lys':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                    <rect x="18" y="110" width="62" height="32" rx="8" fill="rgba(251,191,36,0.3)" stroke="#fbbf24" stroke-width="2.2"/>
+                    <text x="49" y="131" text-anchor="middle" fill="#fef08a" font-size="12.5" font-weight="900">de (2)</text>
+                    <line x1="88" y1="126" x2="140" y2="126" stroke="#fbbf24" stroke-width="3.2" stroke-linecap="round"/>
+                    <polygon points="134,119 148,126 134,133" fill="#fbbf24"/>
+                    <rect x="164" y="122" width="7" height="19" rx="1.5" fill="#e2e8f0"/><ellipse cx="167.5" cy="115" rx="3.5" ry="5.5" fill="#fbbf24"/>
+                    <rect x="186" y="122" width="7" height="19" rx="1.5" fill="#e2e8f0"/><ellipse cx="189.5" cy="115" rx="3.5" ry="5.5" fill="#fbbf24"/>
+                    <rect x="208" y="122" width="7" height="19" rx="1.5" fill="#e2e8f0"/><ellipse cx="211.5" cy="115" rx="3.5" ry="5.5" fill="#fbbf24"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s2_roeg_kvist':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                    <!-- Gnist på kvist -->
+                    <polygon points="56,108 62,120 74,118 65,127 74,138 62,135 56,145 50,135 38,138 47,127 38,118 50,120" fill="rgba(239,68,68,0.45)" stroke="#ef4444" stroke-width="2"/>
+                    <circle cx="56" cy="127" r="4.5" fill="#fde047"/>
+                    <!-- Datidspil <- -->
+                    <line x1="214" y1="126" x2="118" y2="126" stroke="#f87171" stroke-width="3.2" stroke-linecap="round"/>
+                    <polygon points="124,119 110,126 124,133" fill="#f87171"/>
+                    <circle cx="104" cy="126" r="7" fill="#ef4444" stroke="#fca5a5" stroke-width="1.8"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s2_det_kvist':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                    <!-- Gnist på kvist <- det -->
+                    <polygon points="56,108 62,120 74,118 65,127 74,138 62,135 56,145 50,135 38,138 47,127 38,118 50,120" fill="rgba(239,68,68,0.45)" stroke="#ef4444" stroke-width="2"/>
+                    <circle cx="56" cy="127" r="4.5" fill="#fde047"/>
+                    <line x1="150" y1="126" x2="90" y2="126" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
+                    <polygon points="96,119 82,126 96,133" fill="#38bdf8"/>
+                    <rect x="158" y="110" width="60" height="32" rx="8" fill="rgba(56,189,248,0.32)" stroke="#38bdf8" stroke-width="2.2"/>
+                    <text x="188" y="131" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="900">det</text>
+                </svg>
+            ` : '';
+
+        case 'gr_s2_doere':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                    <!-- Dobbeltdøre der går op til begge sider -->
+                    <rect x="48" y="110" width="24" height="32" rx="3" fill="rgba(56,189,248,0.22)" stroke="#7dd3fc" stroke-width="2"/>
+                    <rect x="76" y="110" width="24" height="32" rx="3" fill="rgba(56,189,248,0.22)" stroke="#7dd3fc" stroke-width="2"/>
+                    <path d="M 44 126 L 22 126" stroke="#fde047" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="27,120 16,126 27,132" fill="#fde047"/>
+                    <path d="M 104 126 L 126 126" stroke="#fde047" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="121,120 132,126 121,132" fill="#fde047"/>
+                    <!-- Datidspil <- -->
+                    <line x1="222" y1="126" x2="168" y2="126" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="174,120 162,126 174,132" fill="#f87171"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s2_jublede':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                    <!-- Lille tale << KRAFTIG JUBEL! -->
+                    <g opacity="0.42">
+                        <circle cx="24" cy="126" r="7" fill="none" stroke="#94a3b8" stroke-width="1.8"/>
+                        <path d="M 36 121 Q 41 126, 36 131" fill="none" stroke="#94a3b8" stroke-width="1.8"/>
+                    </g>
+                    <text x="64" y="131" text-anchor="middle" fill="#64748b" font-size="13" font-weight="900">&lt;&lt;</text>
+                    <circle cx="96" cy="126" r="10" fill="rgba(251,191,36,0.3)" stroke="#fbbf24" stroke-width="2.5"/>
+                    <path d="M 114 117 Q 123 126, 114 135" fill="none" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M 128 112 Q 140 126, 128 140" fill="none" stroke="#f97316" stroke-width="3.6" stroke-linecap="round"/>
+                    <path d="M 144 107 Q 158 126, 144 145" fill="none" stroke="#ef4444" stroke-width="4.2" stroke-linecap="round"/>
+                    <path d="M 162 104 Q 178 126, 162 148" fill="none" stroke="#f87171" stroke-width="4.6" stroke-linecap="round"/>
+                    <line x1="204" y1="108" x2="204" y2="132" stroke="#fde047" stroke-width="4.5" stroke-linecap="round"/>
+                    <circle cx="204" cy="141" r="3.5" fill="#fde047"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s2_boern_dans':
+        case 'gr_s3_drenge_danset_jul':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                    <!-- Dans rundt om træet (cirkel-pil) -->
+                    <ellipse cx="64" cy="127" rx="34" ry="15" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-dasharray="5 3"/>
+                    <polygon points="64,113 55,134 73,134" fill="#4ade80"/>
+                    <polygon points="94,121 102,128 92,132" fill="#38bdf8"/>
+                    <!-- Datidspil <- -->
+                    <line x1="218" y1="126" x2="140" y2="126" stroke="#f87171" stroke-width="3.2" stroke-linecap="round"/>
+                    <polygon points="146,119 132,126 146,133" fill="#f87171"/>
+                    <circle cx="126" cy="126" r="7" fill="#ef4444" stroke="#fca5a5" stroke-width="1.8"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s2_gave_zoom':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                    <!-- Den ene gave efter den anden (1 -> 2 -> 3 + ned-pil) -->
+                    <rect x="24" y="116" width="22" height="22" rx="3" fill="rgba(248,113,113,0.35)" stroke="#f87171" stroke-width="2"/>
+                    <line x1="52" y1="127" x2="66" y2="127" stroke="#fde047" stroke-width="2.5"/>
+                    <rect x="72" y="116" width="22" height="22" rx="3" fill="rgba(251,191,36,0.35)" stroke="#fbbf24" stroke-width="2"/>
+                    <line x1="100" y1="127" x2="114" y2="127" stroke="#fde047" stroke-width="2.5"/>
+                    <rect x="120" y="116" width="22" height="22" rx="3" fill="rgba(74,222,128,0.35)" stroke="#4ade80" stroke-width="2"/>
+                    <!-- Ned-pil fra grenene -->
+                    <line x1="186" y1="109" x2="186" y2="134" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
+                    <polygon points="179,130 186,143 193,130" fill="#38bdf8"/>
+                </svg>
+            ` : '';
+
+        // --- GRANTRÆET DEL 3 HYBRID-OVERLAYS ---
+        case 'gr_s3_tjenestefolk_tog':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                    <!-- Stue -> ud-pil med træ -->
+                    <rect x="18" y="110" width="38" height="30" rx="5" fill="rgba(251,191,36,0.16)" stroke="#fbbf24" stroke-width="2"/>
+                    <line x1="62" y1="126" x2="112" y2="126" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
+                    <polygon points="106,119 120,126 106,133" fill="#38bdf8"/>
+                    <polygon points="140,111 129,138 151,138" fill="#4ade80"/>
+                    <!-- Datidspil <- -->
+                    <line x1="222" y1="126" x2="176" y2="126" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="182,120 170,126 182,132" fill="#f87171"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s3_foraar_endelig':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                    <!-- Gradvis ankomst trin for trin indtil det endelig er der -->
+                    <circle cx="26" cy="126" r="4" fill="#64748b"/>
+                    <line x1="36" y1="126" x2="54" y2="126" stroke="#64748b" stroke-width="2" stroke-dasharray="3 2"/>
+                    <circle cx="66" cy="126" r="6" fill="#94a3b8"/>
+                    <line x1="78" y1="126" x2="98" y2="126" stroke="#7dd3fc" stroke-width="2.4" stroke-dasharray="3 2"/>
+                    <circle cx="112" cy="126" r="8.5" fill="#38bdf8"/>
+                    <line x1="126" y1="126" x2="156" y2="126" stroke="#fbbf24" stroke-width="3.2" stroke-linecap="round"/>
+                    <polygon points="150,119 164,126 150,133" fill="#fbbf24"/>
+                    <!-- Endelig her! (forårssol) -->
+                    <circle cx="194" cy="126" r="14" fill="rgba(251,191,36,0.38)" stroke="#fde047" stroke-width="2.6"/>
+                    <circle cx="194" cy="126" r="6" fill="#fde047"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s3_sukkede_stille':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                    <!-- Stille suk-bue nedad fra træet -->
+                    <polygon points="48,110 36,140 60,140" fill="rgba(202,138,4,0.5)" stroke="#eab308" stroke-width="2"/>
+                    <path d="M 68 118 Q 102 114, 118 136" fill="none" stroke="#7dd3fc" stroke-width="3" stroke-dasharray="4 3" stroke-linecap="round"/>
+                    <polygon points="111,135 122,142 123,129" fill="#7dd3fc"/>
+                    <!-- Datidspil <- -->
+                    <line x1="220" y1="126" x2="152" y2="126" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="158,120 146,126 158,132" fill="#f87171"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s3_slaebte_op_loft':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                    <!-- Trappe op til mørkt loft -->
+                    <polyline points="20,140 36,140 36,130 52,130 52,120 68,120 68,110 86,110" fill="none" stroke="#94a3b8" stroke-width="2.4"/>
+                    <path d="M 24 132 L 74 108" stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round"/>
+                    <polygon points="68,106 80,106 73,115" fill="#38bdf8"/>
+                    <!-- Aldrig sollys (overstreget sol) -->
+                    <circle cx="128" cy="126" r="11" fill="rgba(251,191,36,0.2)" stroke="#fbbf24" stroke-width="2"/>
+                    <line x1="114" y1="138" x2="142" y2="114" stroke="#ef4444" stroke-width="3.2" stroke-linecap="round"/>
+                    <!-- Datidspil <- -->
+                    <line x1="222" y1="126" x2="174" y2="126" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="180,120 168,126 180,132" fill="#f87171"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s3_planter_ude_igen':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                    <!-- Fremtidspil -> forår + plante ude igen -->
+                    <line x1="24" y1="126" x2="88" y2="126" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
+                    <polygon points="82,119 96,126 82,133" fill="#38bdf8"/>
+                    <polygon points="124,109 112,138 136,138" fill="#4ade80" stroke="#86efac" stroke-width="1.5"/>
+                    <line x1="106" y1="138" x2="142" y2="138" stroke="#fbbf24" stroke-width="2.5"/>
+                    <!-- Gentagelsesloop (igen) -->
+                    <path d="M 186 112 A 14 14 0 1 1 174 130" fill="none" stroke="#fde047" stroke-width="2.8" stroke-linecap="round"/>
+                    <polygon points="182,107 192,113 182,118" fill="#fde047"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s3_dagene_gik_ensomt':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                    <!-- Dage der går (• • • ->) indtil lille mus (?) -->
+                    <circle cx="28" cy="126" r="4.5" fill="#64748b"/>
+                    <circle cx="50" cy="126" r="4.5" fill="#94a3b8"/>
+                    <circle cx="72" cy="126" r="4.5" fill="#cbd5e1"/>
+                    <line x1="84" y1="126" x2="132" y2="126" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="126,120 138,126 126,132" fill="#38bdf8"/>
+                    <!-- Lille mus + spørgsmålstegn -->
+                    <ellipse cx="164" cy="130" rx="12" ry="8" fill="rgba(148,163,184,0.45)" stroke="#e2e8f0" stroke-width="2"/>
+                    <circle cx="155" cy="122" r="4" fill="#cbd5e1"/>
+                    <text x="202" y="133" text-anchor="middle" fill="#fde047" font-size="22" font-weight="900">?</text>
+                </svg>
+            ` : '';
+
+        case 'gr_s3_fortalte_mus':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                    <!-- Træet fortæller -> 3 linjer (skov, solskin, stjerne) -->
+                    <circle cx="44" cy="126" r="13" fill="#15803d" stroke="#fde047" stroke-width="2.2"/>
+                    <polygon points="44,117 37,132 51,132" fill="#86efac"/>
+                    <line x1="58" y1="120" x2="132" y2="112" stroke="#7dd3fc" stroke-width="2.6"/>
+                    <line x1="58" y1="126" x2="132" y2="126" stroke="#7dd3fc" stroke-width="2.6"/>
+                    <line x1="58" y1="132" x2="132" y2="140" stroke="#7dd3fc" stroke-width="2.6"/>
+                    <polygon points="148,106 142,118 154,118" fill="#4ade80"/>
+                    <circle cx="148" cy="126" r="5.5" fill="#fbbf24"/>
+                    <polygon points="148,134 150,139 155,139 151,142 152,147 148,144 144,147 145,142 141,139 146,139" fill="#fde047"/>
+                    <!-- 3 gule prikker (minder) -->
+                    <circle cx="186" cy="126" r="4.5" fill="#fde047"/>
+                    <circle cx="202" cy="126" r="4.5" fill="#fde047"/>
+                    <circle cx="218" cy="126" r="4.5" fill="#fde047"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s3_aldrig_sollys':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="0" width="240" height="150" fill="rgba(6, 15, 28, 0.25)"/>
+                    <line x1="28" y1="18" x2="212" y2="132" stroke="#ef4444" stroke-width="10" stroke-linecap="round"/>
+                    <line x1="212" y1="18" x2="28" y2="132" stroke="#ef4444" stroke-width="10" stroke-linecap="round"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s3_set_meget':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                    <!-- Stort åbent øje -> ser mange oplevelser (skov, sol, stjerne) + ! -->
+                    <path d="M 18 126 Q 44 106, 70 126 Q 44 146, 18 126 Z" fill="rgba(56,189,248,0.22)" stroke="#7dd3fc" stroke-width="2.4"/>
+                    <circle cx="44" cy="126" r="7" fill="#38bdf8"/>
+                    <line x1="78" y1="126" x2="108" y2="126" stroke="#fde047" stroke-width="2.8" stroke-linecap="round"/>
+                    <polygon points="103,120 114,126 103,132" fill="#fde047"/>
+                    <polygon points="130,113 122,137 138,137" fill="#4ade80"/>
+                    <circle cx="158" cy="126" r="8" fill="#fbbf24"/>
+                    <polygon points="186,114 189,122 197,122 191,127 193,135 186,130 179,135 181,127 175,122 183,122" fill="#fde047"/>
+                    <line x1="216" y1="110" x2="216" y2="130" stroke="#f87171" stroke-width="4" stroke-linecap="round"/>
+                    <circle cx="216" cy="139" r="3" fill="#f87171"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s3_vaeret_lykkelig':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                    <!-- Strålende glad smiley + stjerne + datidspil <- -->
+                    <circle cx="54" cy="126" r="17" fill="rgba(251,191,36,0.32)" stroke="#fbbf24" stroke-width="2.5"/>
+                    <circle cx="48" cy="122" r="2.2" fill="#fef08a"/><circle cx="60" cy="122" r="2.2" fill="#fef08a"/>
+                    <path d="M 46 130 Q 54 139, 62 130 Z" fill="#fde047"/>
+                    <polygon points="94,114 96,120 102,120 97,124 99,130 94,126 89,130 91,124 86,120 92,120" fill="#7dd3fc"/>
+                    <line x1="220" y1="126" x2="134" y2="126" stroke="#f87171" stroke-width="3.2" stroke-linecap="round"/>
+                    <polygon points="140,119 126,126 140,133" fill="#f87171"/>
+                    <circle cx="120" cy="126" r="6.5" fill="#ef4444" stroke="#fca5a5" stroke-width="1.8"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s3_dejlige_tider':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                    <!-- Tankeboble med sol + smil + flueben + datid <- -->
+                    <rect x="18" y="108" width="106" height="36" rx="16" fill="rgba(74,222,128,0.16)" stroke="#4ade80" stroke-width="2"/>
+                    <circle cx="44" cy="126" r="8" fill="#fbbf24"/>
+                    <path d="M 68 126 L 76 134 L 94 116" fill="none" stroke="#4ade80" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <polygon points="108,118 110,123 115,123 111,126 112,131 108,128 104,131 105,126 101,123 106,123" fill="#fde047"/>
+                    <line x1="220" y1="126" x2="146" y2="126" stroke="#f87171" stroke-width="3.2" stroke-linecap="round"/>
+                    <polygon points="152,119 138,126 152,133" fill="#f87171"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s3_trak_ned_gaard':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                    <!-- Trappe NEDAD med grantræ der slæbes ned -->
+                    <polyline points="20,110 40,110 40,120 60,120 60,130 80,130 80,140 104,140" fill="none" stroke="#94a3b8" stroke-width="2.4"/>
+                    <path d="M 38 106 L 94 134" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
+                    <polygon points="87,138 101,137 93,125" fill="#38bdf8"/>
+                    <polygon points="128,118 118,142 138,142" fill="rgba(202,138,4,0.65)" stroke="#eab308" stroke-width="1.8"/>
+                    <!-- Datidspil <- -->
+                    <line x1="222" y1="126" x2="168" y2="126" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="174,120 162,126 174,132" fill="#f87171"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s3_livet_igen_jubel':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                    <!-- Gradvis vækst (livet begynder igen) -->
+                    <rect x="18" y="132" width="16" height="10" rx="2" fill="rgba(74,222,128,0.4)" stroke="#4ade80" stroke-width="1.5"/>
+                    <rect x="40" y="122" width="18" height="20" rx="2" fill="rgba(74,222,128,0.65)" stroke="#4ade80" stroke-width="1.8"/>
+                    <rect x="64" y="110" width="20" height="32" rx="3" fill="rgba(251,191,36,0.75)" stroke="#fde047" stroke-width="2"/>
+                    <!-- Loop (igen) -->
+                    <path d="M 116 112 A 13 13 0 1 1 104 128" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round"/>
+                    <polygon points="112,107 122,113 112,118" fill="#38bdf8"/>
+                    <!-- Kraftige jubel-bølger + ! -->
+                    <path d="M 150 116 Q 160 126, 150 136" fill="none" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M 164 110 Q 178 126, 164 142" fill="none" stroke="#f97316" stroke-width="3.6" stroke-linecap="round"/>
+                    <path d="M 180 106 Q 196 126, 180 146" fill="none" stroke="#ef4444" stroke-width="4.2" stroke-linecap="round"/>
+                    <line x1="214" y1="108" x2="214" y2="130" stroke="#fde047" stroke-width="4.5" stroke-linecap="round"/>
+                    <circle cx="214" cy="140" r="3.5" fill="#fde047"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s3_gule_visne_grene':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                    <!-- Tilstandsforandring: grønt træ -> gult, vissent træ -->
+                    <polygon points="56,108 42,140 70,140" fill="rgba(74,222,128,0.55)" stroke="#4ade80" stroke-width="2"/>
+                    <line x1="84" y1="126" x2="148" y2="126" stroke="#fbbf24" stroke-width="3.2" stroke-linecap="round"/>
+                    <polygon points="142,119 156,126 142,133" fill="#fbbf24"/>
+                    <polygon points="186,108 172,140 200,140" fill="rgba(202,138,4,0.55)" stroke="#eab308" stroke-width="2" stroke-dasharray="4 2"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s3_rev_stjerne_af':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                    <!-- Stjerne revet af toppen -->
+                    <polygon points="48,112 36,142 60,142" fill="rgba(202,138,4,0.45)" stroke="#eab308" stroke-width="2"/>
+                    <line x1="64" y1="118" x2="114" y2="118" stroke="#f87171" stroke-width="3.2" stroke-linecap="round"/>
+                    <polygon points="108,112 120,118 108,124" fill="#f87171"/>
+                    <polygon points="138,108 141,116 149,116 143,121 145,129 138,124 131,129 133,121 127,116 135,116" fill="#fbbf24"/>
+                    <!-- Råbe-bølger -->
+                    <path d="M 176 116 Q 186 126, 176 136" fill="none" stroke="#fbbf24" stroke-width="2.8" stroke-linecap="round"/>
+                    <path d="M 188 110 Q 202 126, 188 142" fill="none" stroke="#f97316" stroke-width="3.4" stroke-linecap="round"/>
+                    <path d="M 202 106 Q 218 126, 202 146" fill="none" stroke="#ef4444" stroke-width="3.8" stroke-linecap="round"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s3_forbi_suk':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                    <!-- Tidslinje der slutter brat (Forbi!) -->
+                    <line x1="24" y1="126" x2="136" y2="126" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+                    <circle cx="136" cy="126" r="6" fill="#ef4444"/>
+                    <line x1="150" y1="108" x2="150" y2="144" stroke="#ef4444" stroke-width="4" stroke-linecap="round"/>
+                    <!-- Nedadgående suk-bue -->
+                    <path d="M 174 114 Q 198 114, 206 136" fill="none" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="199,134 209,143 212,130" fill="#7dd3fc"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s3_karl_oekse':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                    <!-- Hel stamme -> hugget i små stykker -->
+                    <rect x="20" y="120" width="46" height="12" rx="3" fill="rgba(202,138,4,0.55)" stroke="#eab308" stroke-width="2"/>
+                    <line x1="74" y1="126" x2="106" y2="126" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="100,120 112,126 100,132" fill="#f87171"/>
+                    <rect x="118" y="120" width="12" height="12" rx="2" fill="#eab308"/>
+                    <rect x="135" y="120" width="12" height="12" rx="2" fill="#eab308"/>
+                    <rect x="152" y="120" width="12" height="12" rx="2" fill="#eab308"/>
+                    <!-- Datidspil <- -->
+                    <line x1="224" y1="126" x2="184" y2="126" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="190,120 178,126 190,132" fill="#f87171"/>
+                </svg>
+            ` : '';
 
         case 'der_var_saa_kloge':
             return isLeft
@@ -1669,7 +3301,10 @@ export function createSentence1VisualLab(vrimmelStageEl) {
             return;
         }
 
-        const node = SENTENCE_1_VISUAL_NODES.find(n => n.id === activeNodeId) || SENTENCE_1_VISUAL_NODES[0];
+        const node = SENTENCE_1_VISUAL_NODES.find(n => n.id === activeNodeId)
+            || SCENE_2_VISUAL_NODES.find(n => n.id === activeNodeId)
+            || GRANTRAEET_VISUAL_NODES.find(n => n.id === activeNodeId)
+            || SENTENCE_1_VISUAL_NODES[0];
         updateVrimmelOverlay(node);
 
         const leftMedia = node.leftDiagramType
@@ -1679,6 +3314,7 @@ export function createSentence1VisualLab(vrimmelStageEl) {
                     <img src="${node.leftImg}" alt="${node.leftTitle}" class="kh-s1-illus-img" />
                     ${renderHybridOverlaySvg(node.id, 'left')}
                 </div>
+                ${node.leftBelowDiagramType ? renderCustomDiagram(node.leftBelowDiagramType) : ''}
             `;
 
         const hasRight = Boolean(node.rightDiagramType || node.rightImg);

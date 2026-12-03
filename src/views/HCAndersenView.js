@@ -15,6 +15,12 @@ import { adjektiverWordTranslations } from '../utils/top100_adjektiver_translati
 import { adverbierWordTranslations } from '../utils/top100_adverbier_translations.js';
 import { konjunktionerWordTranslations } from '../utils/top100_konjunktioner_translations.js';
 import { isHCDevMode, setHCDevMode } from '../utils/devMode.js';
+import {
+    getGrantraeetUi,
+    getGrantraeetDiagramDesc,
+    getGrantraeetTaskSupport,
+    getGrantraeetCatDesc
+} from '../utils/grantraeet_translations.js';
 
 const IRREGULAR_DATID_DA = new Set([
     'var', 'havde', 'sagde', 'fortalte', 'kom', 'lo', 'red', 'sprang', 'gik', 'fandt',
@@ -316,19 +322,6 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         hero.innerHTML = `
             <div class="hc-hero-badge">${isEn ? 'Danish Cultural Heritage & Graded Reading' : 'Dansk kulturarv & Letlæst'}</div>
             <h1 class="hc-hero-title">${isEn ? "H.C. Andersen's Fairy Tales" : 'H.C. Andersens eventyr'}</h1>
-            <p class="hc-hero-desc">
-                ${isEn 
-                    ? 'Read and learn Danish with shortened and simplified editions of classic fairy tales. Featuring interactive wimmelbuch scenes, grammatical color codes, audio read-aloud, and comprehension quizzes.'
-                    : 'Læs og lær dansk med forkortede og forsimplede udgaver af H.C. Andersens verdenskendte eventyr. Med interaktive vrimlebilleder, officielle grammatiske farvekoder, indbygget oplæsning og ordforklaringer.'
-                }
-            </p>
-            <div class="hc-features-pills">
-                <span class="hc-pill">${isEn ? 'Wimmelbuch scenes' : 'Interaktive vrimlebilleder'}</span>
-                <span class="hc-pill">${isEn ? 'Grammar color codes' : 'Grammatiske farvekoder'}</span>
-                <span class="hc-pill">${isEn ? 'Pronoun quick peeks' : 'Pink pronominer & opslag'}</span>
-                <span class="hc-pill">${isEn ? 'Level: Easy (A2 - B1)' : 'Niveau: Let (A2 - B1)'}</span>
-                <span class="hc-pill"><span>${SVG_AUDIO}</span> <span>${isEn ? 'Built-in audio' : 'Indbygget oplæsning'}</span></span>
-            </div>
         `;
         mainContent.appendChild(hero);
 
@@ -349,7 +342,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         const lockSvg = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>`;
 
         orderedStories.forEach(story => {
-            const isLockedStory = story.id === 'klods_hans';
+            const isLockedStory = story.id !== 'grantraeet';
             const card = document.createElement('div');
             card.className = `hc-story-card${isLockedStory ? ' is-locked' : ''}`;
             card.dataset.storyId = story.id;
@@ -715,6 +708,9 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
 
         if (categories.length === 0) return null;
 
+        const appLang = getLang();
+        const grUi = getGrantraeetUi(appLang);
+
         const tasksWrap = document.createElement('div');
         tasksWrap.className = 'hc-section-tasks';
 
@@ -732,6 +728,8 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
 
         function getShuffledQuestion(catKey, idx, q) {
             const cacheKey = `${catKey}_${idx}`;
+            const taskSupport = getGrantraeetTaskSupport(q, appLang);
+            const optSupport = taskSupport.optionsSupport;
             if (!shuffledOptionsMap[cacheKey] && Array.isArray(q.options)) {
                 const indices = q.options.map((_, i) => i);
                 for (let i = indices.length - 1; i > 0; i--) {
@@ -740,13 +738,13 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 }
                 shuffledOptionsMap[cacheKey] = {
                     options: indices.map(origIdx => q.options[origIdx]),
-                    optionsEn: Array.isArray(q.optionsEn) ? indices.map(origIdx => q.optionsEn[origIdx] || '') : null,
+                    optionsSupport: Array.isArray(optSupport) ? indices.map(origIdx => optSupport[origIdx] || '') : null,
                     correct: indices.indexOf(q.correct)
                 };
             }
             return shuffledOptionsMap[cacheKey] || {
                 options: q.options || [],
-                optionsEn: Array.isArray(q.optionsEn) ? q.optionsEn : null,
+                optionsSupport: Array.isArray(optSupport) ? optSupport : null,
                 correct: q.correct
             };
         }
@@ -776,11 +774,12 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
 
         const renderDiagramExplainHtml = (info, matched, extraExplainCls = '', extraFoundCls = '') => {
             if (!info) return '';
+            const localizedDesc = info.descEn ? getGrantraeetDiagramDesc(info.descEn, appLang) : '';
             return `
                 <div class="hc-tense-explain ${extraExplainCls}">
                     <span>${info.descDa}</span>
-                    ${info.descEn ? `<div class="hc-task-prompt-support hc-diagram-support"><span class="hc-support-lang-tag">EN</span><span>${info.descEn}</span></div>` : ''}
-                    ${matched.length > 0 ? `<div class="hc-tense-found ${extraFoundCls}"><strong>${isEn ? 'In text above:' : 'I teksten ovenfor:'}</strong> ${matched.join(', ')}</div>` : ''}
+                    ${localizedDesc ? `<div class="hc-task-prompt-support hc-diagram-support" dir="${grUi.dir}"><span class="hc-support-lang-tag">${grUi.tag}</span><span>${localizedDesc}</span></div>` : ''}
+                    ${matched.length > 0 ? `<div class="hc-tense-found ${extraFoundCls}"><strong>${grUi.inTextAbove}</strong> ${matched.join(', ')}</div>` : ''}
                 </div>
             `;
         };
@@ -789,9 +788,9 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         tasksHeader.className = 'hc-tasks-header';
 
         const buildSupportToggleHtml = () => `
-            <button type="button" class="hc-support-toggle-btn ${showSupportLang ? 'active' : ''}" title="Slå oversættelse af opgaveinstruktioner, svarmuligheder og grammatiske forklaringer til/fra (danske ord fra teksten oversættes aldrig)">
-                <span class="hc-support-lang-tag">EN</span>
-                <span class="hc-support-toggle-label">${showSupportLang ? 'Støtte: Til' : 'Kun dansk'}</span>
+            <button type="button" class="hc-support-toggle-btn ${showSupportLang ? 'active' : ''}" dir="${grUi.dir}" title="Slå oversættelse af opgaveinstruktioner, svarmuligheder og grammatiske forklaringer til/fra (danske ord fra teksten oversættes aldrig)">
+                <span class="hc-support-lang-tag">${grUi.tag}</span>
+                <span class="hc-support-toggle-label">${showSupportLang ? grUi.supportOn : grUi.daOnly}</span>
             </button>
         `;
 
@@ -802,7 +801,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             tasksWrap.querySelectorAll('.hc-support-toggle-btn').forEach(btn => {
                 btn.classList.toggle('active', showSupportLang);
                 const lbl = btn.querySelector('.hc-support-toggle-label');
-                if (lbl) lbl.textContent = showSupportLang ? 'Støtte: Til' : 'Kun dansk';
+                if (lbl) lbl.textContent = showSupportLang ? grUi.supportOn : grUi.daOnly;
             });
             if (activeKeySentenceBridge && typeof activeKeySentenceBridge.setSupportMode === 'function') {
                 activeKeySentenceBridge.setSupportMode(showSupportLang);
@@ -819,10 +818,10 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         function renderHeader() {
             tasksHeader.innerHTML = `
                 <div>
-                    <div class="hc-tasks-title">
-                        <span>${isEn ? 'Scene Exercises & Detective' : 'Opgaver til scenen'}</span>
+                    <div class="hc-tasks-title" dir="${grUi.dir}">
+                        <span>${grUi.tasksTitle}</span>
                     </div>
-                    <div class="hc-tasks-subtitle">${isEn ? 'Practice words and sentence parts from this scene:' : 'Træn ord, ordklasser og sætningsdele fra denne scene:'}</div>
+                    <div class="hc-tasks-subtitle" dir="${grUi.dir}">${grUi.tasksSubtitle}</div>
                 </div>
                 ${buildSupportToggleHtml()}
             `;
@@ -1992,7 +1991,11 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             if ((catData.desc || catData.descEn) && qIdx === 0) {
                 const descP = document.createElement('div');
                 descP.className = 'hc-task-cat-desc';
-                descP.textContent = (isEn && catData.descEn) ? catData.descEn : catData.desc;
+                const localizedCatDesc = getGrantraeetCatDesc(index, activeCatKey, catData.descEn, appLang);
+                descP.innerHTML = `
+                    <div>${catData.desc || localizedCatDesc}</div>
+                    ${localizedCatDesc ? `<div class="hc-task-prompt-support" dir="${grUi.dir}" style="margin-top:0.25rem;"><span class="hc-support-lang-tag">${grUi.tag}</span><span>${localizedCatDesc}</span></div>` : ''}
+                `;
                 panel.appendChild(descP);
             }
 
@@ -2062,10 +2065,11 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
                 .replace(/\*(.*?)\*/g, '<em>$1</em>');
 
+            const taskSupport = getGrantraeetTaskSupport(currentQ, appLang);
             const promptBox = document.createElement('div');
             promptBox.className = 'hc-task-prompt-box';
-            const promptSupportHtml = currentQ.promptEn
-                ? `<div class="hc-task-prompt-support"><span class="hc-support-lang-tag">EN</span><span>${fmtMiniMd(currentQ.promptEn)}</span></div>`
+            const promptSupportHtml = taskSupport.promptSupport
+                ? `<div class="hc-task-prompt-support" dir="${grUi.dir}"><span class="hc-support-lang-tag">${grUi.tag}</span><span>${fmtMiniMd(taskSupport.promptSupport)}</span></div>`
                 : '';
             const visualAnchorHtml = visualAnchorNode ? `
                 <button type="button" class="hc-task-visual-anchor" title="Klik for at se billedkortet fra teksten">
@@ -2140,12 +2144,12 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 const optBtn = document.createElement('button');
                 optBtn.type = 'button';
                 optBtn.className = 'hc-task-opt-btn';
-                const optSupport = (shuffledQ.optionsEn && shuffledQ.optionsEn[optIdx]) ? shuffledQ.optionsEn[optIdx] : '';
+                const optSupport = (shuffledQ.optionsSupport && shuffledQ.optionsSupport[optIdx]) ? shuffledQ.optionsSupport[optIdx] : '';
                 optBtn.innerHTML = `
                     <span class="opt-bullet">${String.fromCharCode(65 + optIdx)}</span>
                     <span class="opt-text-wrap">
                         <span class="opt-text">${optText}</span>
-                        ${optSupport ? `<span class="hc-option-support"><span class="hc-support-lang-tag">EN</span><span>${fmtMiniMd(optSupport)}</span></span>` : ''}
+                        ${optSupport ? `<span class="hc-option-support" dir="${grUi.dir}"><span class="hc-support-lang-tag">${grUi.tag}</span><span>${fmtMiniMd(optSupport)}</span></span>` : ''}
                     </span>
                 `;
 
@@ -2219,7 +2223,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                             <div class="hc-task-feedback-text">
                                 <strong>${isCorrect ? (isEn ? 'Correct!' : 'Rigtigt!') : (isEn ? 'Not quite:' : 'Ikke helt:')}</strong>
                                 <span>${fmtMiniMd(currentQ.explanation)}</span>
-                                ${currentQ.explanationEn ? `<div class="hc-task-fb-support"><span class="hc-support-lang-tag">EN</span><span>${fmtMiniMd(currentQ.explanationEn)}</span></div>` : ''}
+                                ${taskSupport.explanationSupport ? `<div class="hc-task-fb-support" dir="${grUi.dir}"><span class="hc-support-lang-tag">${grUi.tag}</span><span>${fmtMiniMd(taskSupport.explanationSupport)}</span></div>` : ''}
                                 ${!isCorrect && mirroredDiagram ? `<div class="hc-mirror-cue">↑ ${isEn ? 'See the highlighted rule in the diagram above' : 'Se reglen fremhævet i diagrammet ovenfor'}</div>` : ''}
                             </div>
                         </div>
@@ -3209,12 +3213,13 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             reflToggleBtn.className = 'hc-tasks-drawer-toggle';
             reflToggleBtn.setAttribute('aria-expanded', 'false');
             if (completedScenes[sceneKey]) reflToggleBtn.classList.add('is-ready');
+            const reflUi = getGrantraeetUi(getLang());
             reflToggleBtn.innerHTML = `
                 <span class="hc-drawer-left">
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
                     </svg>
-                    <span>Spørgsmål du kan tænke over · 4 refleksioner</span>
+                    <span>${reflUi.reflDrawerLabel}</span>
                 </span>
                 <span class="hc-drawer-right">
                     <span class="hc-drawer-status">${completedScenes[sceneKey] ? (isEn ? 'Ready' : 'Klar') : ''}</span>

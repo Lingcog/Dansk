@@ -1,0 +1,3932 @@
+// Grantræet 18-language scaffolding — Group 4: Chinese Simplified (zh), Vietnamese (vi), Thai (th), Nepali (ne)
+// STRICT @andersen RULE: Never translate Danish story quotes or referenced Danish words.
+export const grantraeetG4 = {
+  "zh": {
+    "ui": {
+      "tag": "ZH",
+      "supportOn": "辅助：开",
+      "daOnly": "仅丹麦语",
+      "tasksTitle": "场景练习与侦探任务",
+      "tasksSubtitle": "练习本场景中的词汇和句子成分：",
+      "inTextAbove": "在上方文本中：",
+      "reflTitle": "思考题",
+      "reflIntro": "结合小枞树的行为与想法，反思你自己的生活方式。点击下方 4 个方框中的短语——或在横线上写下你自己的回答。",
+      "reflWritePrompt": "你自己的回答——在这里用丹麦语写下你的个人想法（自动保存）。",
+      "reflDrawerLabel": "思考题 · 4 个反思"
+    },
+    "diagrams": {
+      "d0": "在过去已完成——主要叙事时态 (var, havde, fortalte, sagde, red)。",
+      "d1": "以前发生，但现在仍然相关 (har sagt)。",
+      "d2": "此刻正在发生——用于直接引语 (tager, taler, vinder, er, får)。",
+      "d3": "未来的计划或意图——丹麦语使用 \"skal\" 或 \"vil\" (skal finde, vil)。",
+      "d4": "用于故事中首次出现的事物或众多中的一个——冠词放在前面 (en gård, en hest, en ged, et slot)。",
+      "d5": "用于我们已知的事物/人物——冠词移到词尾 (gården, geden, slottet, Kongen, Faren, vejen)。",
+      "d6": "动作的发出者——通常位于动词之前或紧邻动词 (Jeg taler, Han red, Hun vil, Du får, De lo)。",
+      "d7": "动作的承受者——位于动词或介词之后 (giv mig, lo af ham, vinder hende, fortalte dem)。",
+      "d8": "描述单数不定形式下的 1 个人或事物 (en gammel gård, jeg er klog, altid glad, god)。",
+      "d9": "形容词在复数 (tre kloge sønner, store ting, fine heste) 或定指形式 (den gamle far) 中加 -e。",
+      "d10": "程度比较：原级 (god)，比较级 (bedre)，最高级 (bedst — \"Den, som taler bedst\")。",
+      "d11": "回答在哪里或去哪里 (Ude på landet, der, trådte frem, red af sted)。",
+      "d12": "回答什么时候或多久一次 (Da trådte mellembror frem, altid glad)。",
+      "d13": "回答程度如何或方式如何 (så kloge, meget klog, sagde stolt, lo højt)。",
+      "d14": "表示否定或增添语气/态度的小副词 (ikke, også, alligevel)。",
+      "d15": "表示某事何时发生、接下来发生什么，或同时发生什么 (da, nu, så, før, efter, pludselig, indtil, mens, endelig)。",
+      "d16": "反转方向 (men: 转折 ⇄) 或表示在两个选项之间做选择 (eller: 分岔 ⑂)。",
+      "d17": "解释为什么发生某事 (for, for at) 或某事的结果 (så)。",
+      "d18": "在同一层级上连接两个并列的词或动作 (og: +)。"
+    },
+    "catDescs": {
+      "s1_detektiv": "观察森林插图中的三个时间画格，并用丹麦语回答：",
+      "s1_substantiver": "第 1–4 题练习为什么文本使用定指或不定形式。第 5–8 题练习名词变格：",
+      "s1_verber": "使用上方的时间轴，练习场景 1 中的过去时、现在完成时、现在时、祈使语气和被动语态：",
+      "s1_adjektiver": "使用上方的形容词图表，练习场景 1 中的原形、-t、-e 和比较级：",
+      "s1_adverbier": "使用上方的 4 种功能图表（地点、时间、程度与方式、小词）练习场景 1：",
+      "s1_pronominer": "在场景 1 和新句子中练习主格与宾格、den 与 det 以及反身代词：",
+      "s2_detektiv": "观察平安夜客厅插图，并用丹麦语回答：",
+      "s2_substantiver": "第 1–4 题练习为什么场景 2 的文本使用定指或不定形式。第 5–8 题练习名词变格：",
+      "s2_verber": "使用上方的时间轴，练习场景 2 中的过去时 (←)、将来时和被动语态：",
+      "s2_adjektiver": "使用上方的形容词图表，练习场景 2 中的复数 (-e)、lille/små 和比较级：",
+      "s2_adverbier": "使用上方的 4 种功能图表（地点、时间、程度与方式、小词）练习场景 2：",
+      "s2_pronominer": "在场景 2 和新的日常句子中练习主格和宾格代词：",
+      "s3_detektiv": "观察昏暗的阁楼（左）和明亮的春日庭院（右），并用丹麦语回答：",
+      "s3_substantiver": "第 1–4 题练习为什么场景 3 的文本使用定指或不定形式。第 5–8 题练习名词变格：",
+      "s3_verber": "练习场景 3 中的过去时、现在完成时和现在时：",
+      "s3_adjektiver": "练习场景 3 中的反义对比 (**mørk ⟷ lys**, **smuk ⟷ grim**)：",
+      "s3_adverbier": "练习场景 3 中的时间副词 (**aldrig**, **endelig**, **igen**)：",
+      "s3_pronominer": "练习场景 3 中的主格和宾格代词 (**de / mig / du / han**)："
+    },
+    "questions": {
+      "gr1_d1": {
+        "p": "在小枞树旁，孩子们的篮子里装着什么？",
+        "e": "夏天，孩子们坐在小枞树旁，篮子里装满了浆果。"
+      },
+      "gr1_d2": {
+        "p": "从左边的画格到右边的画格，小枞树发生了什么变化？",
+        "e": "三个画格展示了时间的流逝：从夏天齐膝高的小树，长成十二月高大挺拔的枞树。"
+      },
+      "gr1_d3": {
+        "p": "棕色的小野兔在雪地里做什么？",
+        "e": "野兔直接从小树的树顶跳了过去——这让小树非常生气！"
+      },
+      "gr1_d4": {
+        "p": "谁坐在树枝上讲述装饰华丽的客厅？",
+        "e": "小麻雀们叽叽喳喳地讲着温暖而装饰华丽的客厅。"
+      },
+      "gr1_d5": {
+        "p": "马车旁拿着斧头的两个男人在做什么？",
+        "e": "在一个寒冷的十二月天，男人们砍倒了年轻的枞树，并把它装上马车。"
+      },
+      "gr1_s1": {
+        "p": "为什么第一句话就使用了**定指形式** (*skoven*)，尽管前面还没有提到过它？",
+        "o": [
+          "这是一种文学手法：作者直接把我们拉进场景，因为每个人都知道 **en skov**",
+          "因为这个词在丹麦语中必须始终使用定指形式",
+          "因为句子里有很多 **skove**",
+          "因为 'skoven' 是一个 *et* 类词"
+        ],
+        "e": "一开始就使用**定指形式** (*skoven*) 是一种经典的叙事手法：每个人都知道 **en skov**，从而直接把读者带入场景。"
+      },
+      "gr1_s2": {
+        "p": "为什么作者在 *Ude i skoven* 之后紧接着切换到了**不定形式** (*et lille, smukt grantræ*)？",
+        "o": [
+          "因为 **grantræet** 对读者来说是新的——我们第一次见到它",
+          "因为我们已经很熟悉 **grantræet** 了",
+          "因为有好几棵 **grantræer** 站在一起",
+          "因为 'grantræ' 不能用定指形式"
+        ],
+        "e": "当新的人物或事物首次出场时，丹麦语使用**不定形式** (*et lille, smukt grantræ*)。"
+      },
+      "gr1_s3": {
+        "p": "为什么第 1 句中的 *et lille grantræ* 在第 5 句变成了 **grantræet**？",
+        "o": [
+          "因为我们现在在故事中已经认识 **træet** 了（已知 → 定指形式）",
+          "因为突然出现了很多 **grantræer**",
+          "因为 'grantræet' 是一个过去时动词",
+          "因为 'grantræ' 必须总是加 -et"
+        ],
+        "e": "新事物使用**不定形式** (*et grantræ*)。一旦在故事中成为已知，丹麦语就切换为**定指形式** (*grantræet*)。"
+      },
+      "gr1_s4": {
+        "p": "在第 6 句中，为什么 *sneen* 是**定指形式**，而 *en lille hare* 是**不定形式**？",
+        "o": [
+          "**Sneen** 自然属于 **vinteren**（已知 → 定指），而 **haren** 是场景中新出现的（不定）",
+          "因为 'sne' 是复数，而 'hare' 是单数",
+          "因为 'hare' 是 *et* 类词",
+          "因为 **haren** 在第 1 句就已经提到过了"
+        ],
+        "e": "**sneen** 是冬天熟悉的一部分（**定指**），而 **en lille hare** 作为新事物进入场景（**不定**）。"
+      },
+      "gr1_s5": {
+        "p": "**et grantræ** 的**单数定指**形式是什么？",
+        "e": "**et grantræ** 是中性名词（*et* 类词），所以词尾加 **-et**：**grantræet**。"
+      },
+      "gr1_s6": {
+        "p": "哪一行展示了 **et år** 的完整变格（单数 → 单数定指 → 复数 → 复数定指）？",
+        "e": "像 **et år** 和 **et bær** 这样的短中性名词在不定复数时不加词尾：*et år → tre år → årene*。"
+      },
+      "gr1_s7": {
+        "p": "不规则复数 **børn** 和 **mænd** 的**单数不定**形式是什么？",
+        "e": "**et barn → børn** 和 **en mand → mænd** 都是元音变化的不规则复数。"
+      },
+      "gr1_s8": {
+        "p": "哪一行展示了 **en hare** 的完整变格？",
+        "e": "以 *-e* 结尾的 *en* 类词按规则变格：**en hare → haren → harer → harerne**。"
+      },
+      "gr1_v1": {
+        "p": "**stod**、**havde** 和 **voksede** 在时间轴上属于哪种时态——为什么？",
+        "o": [
+          "过去时 (datid)——因为故事是作为过去已完成的事情来讲述的",
+          "现在时 (nutid)——因为此刻正在发生",
+          "现在完成时 (førnutid)——因为前面有 'har'",
+          "（将来时）——因为以后才会发生"
+        ],
+        "e": "**stod**、**havde** 和 **voksede** 是**过去时 (datid)**——位于时间轴左侧的叙事时态。"
+      },
+      "gr1_v2": {
+        "p": "为什么文本从 **sagde** 切换到了 **er**？",
+        "o": [
+          "叙述者用过去时讲述 (**sagde**)，而说话者在引语中用现在时谈论他们自己的“现在” (**er**)",
+          "两个词都是过去时",
+          "'er' 在丹麦语中用于将来时",
+          "'sagde' 是现在时，而 'er' 是过去时"
+        ],
+        "e": "叙述者使用**过去时** (*sagde*)，而引语中使用**现在时** (*er*)，因为对说话者而言这是此刻正在发生的事。"
+      },
+      "gr1_v3": {
+        "p": "**har set**（现在完成时）在这里表达什么意思？",
+        "o": [
+          "以前的经历，但现在依然有效",
+          "他们明天才会做的事",
+          "没有助动词的现在时动作",
+          "命令（祈使语气）"
+        ],
+        "e": "**现在完成时** (*har set*) 在过去和**现在**之间架起桥梁。"
+      },
+      "gr1_v4": {
+        "p": "**Glæd** 是什么动词形式，它是如何构成的？",
+        "o": [
+          "祈使语气（鼓励/命令）——去掉 'at glæde' 词尾的 -e",
+          "过去时——因为是昨天发生的",
+          "现在完成时——因为省略了 'har'",
+          "单数名词"
+        ],
+        "e": "丹麦语**祈使语气**是通过去掉不定式词尾的 *-e* 构成的：*at glæde → **Glæd** dig!*"
+      },
+      "gr1_v5": {
+        "p": "被动形式 **bliver fældet** 和 **pyntet** 强调的是什么？",
+        "o": [
+          "强调发生在 **træerne** 身上的事——而不提是谁做的",
+          "强调 **mændene** 是谁",
+          "强调 **træerne** 彼此做这个动作",
+          "强调它发生在过去时"
+        ],
+        "e": "**bliver + 过去分词** (*bliver fældet*) 是**被动语态**——聚焦于发生在 **træerne** 身上的动作。"
+      },
+      "gr1_v6": {
+        "p": "**lagde** (*at lægge*) 的现在时是什么？",
+        "e": "*at lægge*（放置动作）→ **lægger**（现在时）→ **lagde**（过去时）→ **har lagt**（现在完成时）。（与 *at ligge → ligger → lå* 相对。）"
+      },
+      "gr1_a1": {
+        "p": "为什么 **smukt** 和 **stort** 加 **-t**，而 *en god plads* 中的 **god** 不加？",
+        "o": [
+          "因为 'et grantræ' 和 'et træ' 是 *et* 类词（中性），而 'en plads' 是 *en* 类词",
+          "因为 'smukt' 和 'stort' 是复数",
+          "因为它们位于 'den' 之后",
+          "因为它们是最高级"
+        ],
+        "e": "在单数不定形式中，形容词在中性 (*et*) 名词前加 **-t** (*et smukt grantræ*)，而在 *en* 类名词前不加词尾 (*en god plads*)。"
+      },
+      "gr1_a2": {
+        "p": "为什么 **varme**、**friske** 和 **unge** 在 *den / det* 后面都以 **-e** 结尾？",
+        "o": [
+          "因为形容词在 'den / det / de' 之后的定指形式中总是加 -e",
+          "因为不止有一个 **sol**",
+          "因为这是比较级",
+          "因为这些词是动词"
+        ],
+        "e": "在 *den / det / de* 之后，形容词无论修饰哪种词性，都始终使用**定指词尾 -e**。"
+      },
+      "gr1_a3": {
+        "p": "为什么 **skarpe** 和 **fulde** 在这里以 **-e** 结尾？",
+        "o": [
+          "因为 'økser' 和 'kurve' 是复数（形容词在复数时加 -e）",
+          "因为它们是单数 *et* 类词",
+          "因为它们是不规则动词",
+          "因为这是过去时"
+        ],
+        "e": "在**复数**中，丹麦语形容词加 **-e**：*en skarp økse → skarpe økser*。"
+      },
+      "gr1_a4": {
+        "p": "不规则形容词 **stor** 的比较级和最高级怎么变？",
+        "e": "*Stor* 是带元音变化的不规则形容词：**stor – større – størst**。"
+      },
+      "gr1_a5": {
+        "p": "*de dejligste ting* 中的 **dejligste** 是哪个比较等级？",
+        "o": [
+          "最高级，在 'de' 之后的定指形式中加 -e",
+          "原级",
+          "比较级",
+          "过去时"
+        ],
+        "e": "*dejlig – dejligere – dejligst* → 在 *de* 之后，最高级加 **-e**：*de **dejligste** ting*。"
+      },
+      "gr1_a6": {
+        "p": "**ung** 的反义形容词是什么？",
+        "e": "用于有生命的事物时，反义词是 **ung ⟷ gammel**（对比 *ungdom ⟷ alderdom*）。"
+      },
+      "gr1_adv1": {
+        "p": "在丹麦语中，**ind** 和 **inde** 有什么区别？",
+        "o": [
+          "'ind' 表示向里移动（去哪里？），而 'inde' 表示已经在里面（在哪里？）",
+          "'ind' 是过去时，'inde' 是现在时",
+          "'inde' 只在冬天使用",
+          "'ind' 和 'inde' 没有区别"
+        ],
+        "e": "丹麦语区分运动方向 (**ind / ud / op / ned**) 与静态位置 (**inde / ude / oppe / nede**)。"
+      },
+      "gr1_adv2": {
+        "p": "**hen over** 回答图表中的哪个问题？",
+        "o": [
+          "去哪里？（地点/方向）",
+          "什么时候？（时间）",
+          "多少/多么？（程度）",
+          "否定（小词）"
+        ],
+        "e": "**hen over** 表示移动的方向——对应图表中的**地点**框。"
+      },
+      "gr1_adv3": {
+        "p": "在 *aldrig* (0%) 和 *altid* (100%) 之间的频率标尺上，**ofte** 位于哪里？",
+        "o": [
+          "很多次，但不是每一次（接近 'altid'）",
+          "0% 的时间（与 'aldrig' 相同）",
+          "100% 的时间（与 'altid' 相同）",
+          "仅仅一次"
+        ],
+        "e": "频率标尺：*aldrig (0%) → sjældent → nogle gange → **ofte** → altid (100%)*。"
+      },
+      "gr1_adv4": {
+        "p": "**så** 和 **helt** 在形容词前面起什么作用？",
+        "o": [
+          "程度与方式——它们加强形容词的程度（多么？）",
+          "时间——说明什么时候发生",
+          "地点——说明 **træet** 站在哪里",
+          "小词——否定句子"
+        ],
+        "e": "**så** 和 **helt** 放在形容词前，用来增强程度（**程度与方式**）。"
+      },
+      "gr1_adv5": {
+        "p": "在 *slet ikke* 中，**slet** 在 *ikke* 前面增添了什么意思？",
+        "o": [
+          "它加强了否定——0%（强调否定）",
+          "它使句子变成肯定",
+          "它表达对未来的不确定",
+          "它表示 **skoven** 中的一个地点"
+        ],
+        "e": "**slet ikke** 是强调否定——0%（图表中的小词）。"
+      },
+      "gr1_adv6": {
+        "p": "在 *spurgte spændt* 中，**spændt** 起什么作用？",
+        "o": [
+          "程度与方式——描述 **grantræet** 是如何问的",
+          "时间——什么时候问的",
+          "地点——站在哪里",
+          "小词——否定"
+        ],
+        "e": "**spændt** 描述动作发生的*方式* → **程度与方式**。"
+      },
+      "gr1_pro1": {
+        "p": "对于 *et grantræ*（*et* 类词），文本用 **Det**。那么对于 *en hare*（*en* 类词），我们用什么？",
+        "e": "中性 (*et*) 名词用 **det** (*et grantræ → det*)；通性 (*en*) 名词用 **den** (*en hare → den*)。"
+      },
+      "gr1_pro2": {
+        "p": "在 *Børnene satte sig ved træet* 中，**sig** 指代谁？",
+        "o": [
+          "**Børnene** 自己（句子的主语）",
+          "**Grantræet**",
+          "**De to skovhuggere**",
+          "**Gråspurvene**"
+        ],
+        "e": "**sig** 是第三人称反身代词——它总是指回句子的主语 (*Børnene*)。"
+      },
+      "gr1_pro3": {
+        "p": "为什么这里文本用 **dig** 而不是 **du**？",
+        "o": [
+          "因为 'dig' 位于动词 'glæd' 之后的宾语位置",
+          "因为 'dig' 是主格形式",
+          "因为 'du' 只用于复数",
+          "因为 'dig' 只用于过去时"
+        ],
+        "e": "在动词之后的宾语位置，丹麦语使用 **dig**，而不是主格形式 *du*。"
+      },
+      "gr1_pro4": {
+        "p": "为空格选择正确的代词：",
+        "e": "**Gråspurvene** 是主语——所以我们用主格形式 **vi**（不是 *os*）。"
+      },
+      "gr1_pro5": {
+        "p": "为这个新句子的空格选择正确的代词：",
+        "e": "*Grantræet* 是主语，而 **børnene** 是 *hørte* 后面的宾语——所以用 **dem**（不是 *de*）。"
+      },
+      "gr1_pro6": {
+        "p": "为两个空格选择正确的主格和宾格代词：",
+        "e": "先是 *mødte* 后的宾格形式 (**mig**)，然后是 *gik* 前的主格形式 (**vi**)。"
+      },
+      "gr1_conn1": {
+        "p": "在第 8 句中：**men** 在这里起什么语法作用？",
+        "o": [
+          "表示转折/对比 (⇄)：方向发生逆转",
+          "表示原因 (══▶)：解释为什么",
+          "仅仅把两个并列事物加在一起 (+)"
+        ],
+        "e": "**men** 反转方向 (⇄)：表示两个分句之间的转折。"
+      },
+      "gr1_conn2": {
+        "p": "在第 5 句中：**for** 在这里起什么语法作用？",
+        "o": [
+          "原因 (══▶)：解释为什么 (= fordi)",
+          "选择 (⑂)：两个选项",
+          "时间 (──▶)：之后发生的事情"
+        ],
+        "e": "**for** 引出原因/理由 (══▶)。"
+      },
+      "gr1_conn3": {
+        "p": "在第 3 句中：**eller** 在这里起什么语法作用？",
+        "o": [
+          "选择 / 两个选项 (⑂)",
+          "原因 (══▶)",
+          "过去的一个时间点 (──▶)"
+        ],
+        "e": "**eller** 表示两个选项之间的分岔 (⑂)。"
+      },
+      "gr1_conn4": {
+        "p": "选择适合这个转折 (⇄) 的连接词：",
+        "e": "两个分句之间存在转折 (⇄) → **men**。"
+      },
+      "gr1_conn5": {
+        "p": "选择引出原因 (══▶) 的连接词：",
+        "e": "这里给出了原因/理由 (══▶) → **for**。"
+      },
+      "gr1_conn6": {
+        "p": "选择表示选择 (⑂) 的连接词：",
+        "e": "两个选项之间的选择 (⑂) → **eller**。"
+      },
+      "gr2_d1": {
+        "p": "地毯上的圣诞树插在什么里面？",
+        "e": "枞树插在地毯上一个装满沙子的大木桶里。"
+      },
+      "gr2_d2": {
+        "p": "左边两位女士脚边放着什么？",
+        "e": "两位女士提来了装满装饰品的大柳条篮，用来装扮树枝。"
+      },
+      "gr2_d3": {
+        "p": "圣诞树的最顶端放着什么？",
+        "e": "一颗金色大星星在所有蜡烛之上的最顶端闪耀。"
+      },
+      "gr2_d4": {
+        "p": "树左下方的其中一根树枝上发生了什么？",
+        "e": "树激动得微微颤抖，一支蜡烛烤焦了一根小树枝——可以看到一缕烟。"
+      },
+      "gr2_d5": {
+        "p": "当高大的双开门打开时，孩子们做了什么？",
+        "e": "一群快乐的孩子兴高采烈地跑进门来，手拉手围着树跳舞。"
+      },
+      "gr2_s1": {
+        "p": "为什么第 1 句中的 *en stor, varm stue* 在第 6 句变成了 **stuen**？",
+        "o": [
+          "第 1 句中 **stuen** 是新地方（不定）；第 6 句中我们已经知道 **stuen** 了（定指）",
+          "因为突然出现了很多 **stuer**",
+          "因为 'stue' 是 *et* 类词",
+          "因为 'stuen' 是动词"
+        ],
+        "e": "首次引入时，丹麦语使用**不定形式** (*en stue*)。一旦已知，就切换为**定指形式** (*stuen*)。"
+      },
+      "gr2_s2": {
+        "p": "为什么 **væggene** 在第 1 句就已经是**定指形式**，尽管前面没有提到过？",
+        "o": [
+          "因为每间 **stue** 都有 **vægge**——一旦提到 **stuen**，我们立刻就知道它的 **vægge**",
+          "因为 'væg' 永远不能用不定形式",
+          "因为 **stuen** 里只有一面 **væg**",
+          "因为 'væggene' 是单数"
+        ],
+        "e": "一旦引入一个房间 (*en stue*)，它固有的组成部分 (*væggene*) 就自动成为已知 → **定指形式**。"
+      },
+      "gr2_s3": {
+        "p": "在第 4 句中，为什么 **toppen** 是定指的，而 **en stor guldstjerne** 是不定的？",
+        "o": [
+          "**Træet** 只有一个 **top**（已知 → 定指），而 **guldstjernen** 是第一次提到（新 → 不定）",
+          "因为 **træet** 上有很多 **toppe**",
+          "因为 'guldstjerne' 是 *et* 类词",
+          "因为 **guldstjernen** 在第 1 句已经提到过了"
+        ],
+        "e": "**Træet** 只有一个 **top**（**toppen** = **定指**），而 **en stor guldstjerne** 是首次引入（**不定**）。"
+      },
+      "gr2_s4": {
+        "p": "为什么第 6 句中的 *en flok glade børn* 在第 7 句变成了 **Børnene**？",
+        "o": [
+          "一开始 **børnene** 是场景中新出现的（不定）；之后我们清楚知道是哪些 **børn**（复数定指）",
+          "因为第 7 句只剩下一个 **barn**",
+          "因为 'børn' 没有不定形式",
+          "因为它是形容词"
+        ],
+        "e": "一开始这群人是新出现的（*børn* = **复数不定**）；下一句中的 **Børnene**（**复数定指**）指回那群已知的孩子。"
+      },
+      "gr2_s5": {
+        "p": "哪一行展示了 **en balje** 的完整变格？",
+        "e": "以 *-e* 结尾的 *en* 类词按规则变格：**en balje → baljen → baljer → baljerne**。"
+      },
+      "gr2_s6": {
+        "p": "哪一行展示了 **en gren** 的完整变格？",
+        "e": "**en gren → grenen → grene → grenene**（复数加 *-e* 的 *en* 类词）。"
+      },
+      "gr2_s7": {
+        "p": "哪一行展示了 **et lys** 的完整变格？",
+        "e": "**et lys** 是不定复数不加词尾的短中性名词：*et lys → hundrede lys → lysene*。"
+      },
+      "gr2_s8": {
+        "p": "哪一行展示了 **en dør** 的完整变格？",
+        "e": "**en dør → døren → døre → dørene**（复数加 *-e* 的 *en* 类词）。"
+      },
+      "gr2_v1": {
+        "p": "**hængte**、**tændte** 和 **brændte** 中的词尾 **-te** 表示时间轴上的哪种时态？",
+        "o": [
+          "过去时 (datid)——在过去已完成 (←)",
+          "现在时 (nutid)——此刻正在发生",
+          "现在完成时 (førnutid)——带有助动词 'har'",
+          "（将来时）"
+        ],
+        "e": "词尾 **-te**（以及如 *vågnede, dansede* 中的 *-ede*）标志着时间轴左侧的**过去时 (datid)**。"
+      },
+      "gr2_v2": {
+        "p": "**skal + stråle** 表示什么时间概念？",
+        "o": [
+          "指向未来的计划或期待（将来时）",
+          "上周发生的事",
+          "已经结束的事",
+          "过去时"
+        ],
+        "e": "丹麦语用 **skal + 不定式** 指向计划中的未来事件。"
+      },
+      "gr2_v3": {
+        "p": "**gjorde** (*at gøre*) 的现在时形式是什么？",
+        "e": "*at gøre* 有一个很短的现在时：**gør**（现在时）→ **gjorde**（过去时）→ **har gjort**（现在完成时）。"
+      },
+      "gr2_v4": {
+        "p": "不规则过去时动词 **gik** 和 **løb** 的不定式 (*at + ...*) 是什么？",
+        "e": "*at gå → går → **gik*** 和 *at løbe → løber → **løb*** 是丹麦语中最重要的两个不规则动词。"
+      },
+      "gr2_v5": {
+        "p": "**sang** 和 **tog** 的现在时形式是什么？",
+        "e": "*at synge → **synger** → sang* 和 *at tage → **tager** → tog*。"
+      },
+      "gr2_v6": {
+        "p": "为什么这里使用被动语态 (**bliver pyntet**)？",
+        "o": [
+          "因为 **træet** 不是自己装饰自己——是别人在装饰 **træet**",
+          "因为 **træet** 自己拿着 **æbler** 做这个动作",
+          "因为 'bliver pyntet' 是过去时",
+          "因为昨天已经发生了"
+        ],
+        "e": "**bliver + 过去分词** (*bliver pyntet*) 表示被动：动作施加在 **træet** 身上。"
+      },
+      "gr2_a1": {
+        "p": "为什么 **bløde**、**fine** 和 **røde** 都以 **-e** 结尾？",
+        "o": [
+          "因为它们修饰复数名词（形容词在复数时加 -e）",
+          "因为它们修饰单数 *et* 类词",
+          "因为它们是过去时",
+          "因为它们是最高级"
+        ],
+        "e": "在复数中，丹麦语形容词加 **-e**：*et rødt æble → røde æbler*，*et blødt tæppe → bløde tæpper*。"
+      },
+      "gr2_a2": {
+        "p": "不规则复数形容词 **små** 的单数形式是什么？",
+        "e": "**lille** 在复数中完全变化：*et **lille** lys*（单数）→ *mange **små** lys*（复数）。"
+      },
+      "gr2_a3": {
+        "p": "为什么 *de store døre* 中的 **stor** 加 **-e**？",
+        "o": [
+          "因为它既是复数，又是位于 'de' 之后的定指形式",
+          "因为 'dør' 是 *et* 类词",
+          "因为它是比较级",
+          "因为它是动词"
+        ],
+        "e": "复数和定指 (*den/det/de*) 都要加 **-e**：*en stor dør → de **store** døre*。"
+      },
+      "gr2_a4": {
+        "p": "**fin** 的比较级和最高级怎么变？",
+        "e": "*Fin* 按规则加 **-ere** 和 **-est** 变比较级：**fin – finere – finest**。"
+      },
+      "gr2_a5": {
+        "p": "**blød** 的反义形容词是什么？",
+        "e": "**blød** (*et blødt tæppe*) 的反义词是 **hård** (*et hårdt gulv*)。"
+      },
+      "gr2_a6": {
+        "p": "**varm** 的哪个反义形容词适合填入空格？",
+        "e": "**varm** ⟷ **kold**（在 *den* 之后加 *-e*：*den **kolde** decemberdag*）。"
+      },
+      "gr2_adv1": {
+        "p": "地点副词 **oppe** 的反义词是什么？",
+        "e": "**oppe** (*i toppen*) ⟷ **nede** (*ved gulvet / baljen*)。"
+      },
+      "gr2_adv2": {
+        "p": "为什么这里 **inde** 和 **ind** 有区别？",
+        "o": [
+          "'inde' = 已经在里面（在哪里？）；'ind' = 走进房间（去哪里？）",
+          "'ind' 只用于 **piger**，'inde' 只用于 **træer**",
+          "'inde' 是 'ind' 的复数",
+          "没有区别"
+        ],
+        "e": "短形式 (**ind / op / ned**) = 运动；长形式 (**inde / oppe / nede**) = 静态位置。"
+      },
+      "gr2_adv3": {
+        "p": "**stille** 和 **højt** 在图表中属于哪种功能？",
+        "o": [
+          "程度与方式——它们描述 **børnene** 的表现方式",
+          "时间——什么时候发生",
+          "地点——站在哪里",
+          "小词——否定"
+        ],
+        "e": "**stille** 和 **højt** 都回答*怎么样？* → **程度与方式**。"
+      },
+      "gr2_adv4": {
+        "p": "在 *helt overvældet* 和 *helt stille* 中，**helt** 起什么作用？",
+        "o": [
+          "将程度加强到 100%（程度与方式）",
+          "否定句子",
+          "表示某事发生在昨天",
+          "表示向下的方向"
+        ],
+        "e": "**helt** 是表达 100% 强度的程度副词（**程度与方式**）。"
+      },
+      "gr2_adv5": {
+        "p": "**pludselig** 在这里表达了什么时间含义？",
+        "o": [
+          "出乎意料地、瞬间发生",
+          "在许多小时里非常缓慢地发生",
+          "每一天",
+          "根本不发生"
+        ],
+        "e": "**pludselig** 标志着时间上突然、出乎意料的瞬间。"
+      },
+      "gr2_adv6": {
+        "p": "**måske** 在这里表达什么？",
+        "o": [
+          "不确定性 / 一种可能性（小词）",
+          "100% 的确定性",
+          "否定",
+          "**stuen** 中的一个地点"
+        ],
+        "e": "**måske** 表达可能性或希望（图表中的小词/态度）。"
+      },
+      "gr2_pro1": {
+        "p": "为空格选择正确的代词：",
+        "e": "**Pigerne** 执行动作（主语）——所以我们用主格形式 **De**（不是 *Dem*）。"
+      },
+      "gr2_pro2": {
+        "p": "为什么第 2 句用 **Det** 而不是 *Den*？",
+        "o": [
+          "因为 'et grantræ' 是 *et* 类词（中性）",
+          "因为 'balje' 是 *et* 类词",
+          "因为它是复数",
+          "因为 'den' 只用于人"
+        ],
+        "e": "**et grantræ** 是中性 (*et*) 名词 → 用 **det** 替代。"
+      },
+      "gr2_pro3": {
+        "p": "为空格选择正确的代词：",
+        "e": "**Grantræet** 是主语——所以我们用主格形式 **jeg**（不是宾格 *mig*）。"
+      },
+      "gr2_pro4": {
+        "p": "为这个新句子的空格选择正确的代词：",
+        "e": "在介词 *til* 之后（宾语位置），丹麦语用宾格形式 **dem**（不是 *de*）。"
+      },
+      "gr2_pro5": {
+        "p": "为两个空格选择正确的主格和宾格代词：",
+        "e": "先是主语（*tændte* 前的 **De**），然后是动词后的宾语（*gav* 后的 **dem**）。"
+      },
+      "gr2_pro6": {
+        "p": "为两个空格选择正确的宾格和主格代词：",
+        "e": "*pyntede* 后的宾语 (**mig**)；*strålede* 前的主语 (**jeg**)。"
+      },
+      "gr2_pro7": {
+        "p": "选择指代 *en stor guldstjerne* 的代词：",
+        "e": "**en guldstjerne** 是通性 (*en*) 名词 → 用 **den** 指代。"
+      },
+      "gr2_pro8": {
+        "p": "在第 5 句中，**de** 出现了两次。这两个 **de** 分别指代什么？",
+        "o": [
+          "1. **de to piger** · 2. **de små lys**",
+          "两个都指代 **grantræet**",
+          "1. **de små lys** · 2. **de to piger**",
+          "两个都指代 **børnene**"
+        ],
+        "e": "第一个 **de** (*sagde de*) 指代 **de to piger**；第二个 **de** (*alle de små lys*) 指向 **lysene**。"
+      },
+      "gr2_pro9": {
+        "p": "为 *en stor balje*、*et lille grantræ* 和 *mange små lys* 选择正确的指代代词：",
+        "e": "**en 类名词 → den** (*balje*)，**et 类名词 → det** (*grantræ*)，**复数 → de** (*lys*)。"
+      },
+      "gr2_conn1": {
+        "p": "在第 3 句中：**Så** 在这里起什么语法作用？",
+        "o": [
+          "表示顺序中的下一步 (1 ──▶ 2)",
+          "表示转折 (⇄)",
+          "表示两者之间的选择 (⑂)"
+        ],
+        "e": "**Så** 推动顺序进入下一步 (1 ──▶ 2)。"
+      },
+      "gr2_conn2": {
+        "p": "在第 5 句中：**så** 在这里起什么语法作用？",
+        "o": [
+          "结果 / 后果 (══▶)",
+          "转折 (⇄)",
+          "选择 (⑂)"
+        ],
+        "e": "这里 **så** 引出后果/结果 (══▶)。"
+      },
+      "gr2_conn3": {
+        "p": "在第 6 句中：**Pludselig** 和 **før** 建立了什么语法联系？",
+        "o": [
+          "时间与顺序 (──▶)：突然的转折 + 之后发生的事",
+          "原因 (══▶)",
+          "两者之间的选择 (⑂)"
+        ],
+        "e": "**Pludselig** 标志着时间上的突然转折，而 **før** 设定了先后顺序 (1 ──▶ 2)。"
+      },
+      "gr2_conn4": {
+        "p": "选择表示逐步顺序 (1 ──▶ 2) 的连接词：",
+        "e": "**Først … så …** 表达逐步的顺序 (1 ──▶ 2)。"
+      },
+      "gr2_conn5": {
+        "p": "为步骤 1 ──▶ 步骤 2 选择时间连接词：",
+        "e": "动作 1 发生在动作 2 之前 (1 ──▶ 2) → **før**。"
+      },
+      "gr2_conn6": {
+        "p": "选择连接两个并列项 (A + B) 的连接词：",
+        "e": "把两个并列项加在一起 (A + B) → **og**。"
+      },
+      "gr3_d1": {
+        "p": "谁坐在昏暗阁楼的地板上听枞树讲故事？",
+        "e": "在昏暗的阁楼里，灰色的小老鼠们跑出来，兴致勃勃地听枞树讲故事。"
+      },
+      "gr3_d2": {
+        "p": "在明亮的春日庭院里，枞树的树枝看起来怎么样？",
+        "e": "在阁楼里过了一个冬天后，所有的树枝都变黄枯萎了。"
+      },
+      "gr3_d3": {
+        "p": "小男孩从树顶扯下了什么？",
+        "e": "小男孩跑过去，把闪亮的金色星星从树顶扯了下来。"
+      },
+      "gr3_s1": {
+        "p": "为什么第 1 句中的 *et mørkt loft* 在第 3 句变成了 **på loftet**？",
+        "o": [
+          "第 1 句中 **loftet** 是新的、未知的（不定）；第 3 句中我们已经知道 **loftet** 了（定指）",
+          "因为突然出现了很多 **lofter**",
+          "因为 'loft' 是 *en* 类词",
+          "因为 'loftet' 是复数"
+        ],
+        "e": "首次提及用**不定形式** (*et mørkt loft*)。一旦已知，丹麦语切换为**定指形式** (*loftet*)。"
+      },
+      "gr3_s2": {
+        "p": "为什么第 1 句使用了**定指形式** (*trappen*)，尽管前面没有提到过它？",
+        "o": [
+          "因为一座房子通常有一座通往 **loftet** 的已知 **trappe**——我们从语境中立刻就能认出它",
+          "因为 'trappe' 没有不定形式",
+          "因为句子里有很多 **trapper**",
+          "因为 'trappen' 是 *et* 类词"
+        ],
+        "e": "从场景 2 的语境中，**trappen** 自然被理解为房子里特定的已知部分 → **定指形式** (*trappen*)。"
+      },
+      "gr3_s3": {
+        "p": "为什么第 3 句中的 *en lille mus* 在第 4 句变成了 **musene**？",
+        "o": [
+          "起初 **musen** 是场景中新出现的（单数不定）；之后我们知道正在听故事的那些 **mus**（复数定指）",
+          "因为 'musene' 是单数不定",
+          "因为 'mus' 是 *et* 类词",
+          "因为 **musene** 在第 4 句消失了"
+        ],
+        "e": "**en lille mus** 是**单数不定**（新来者），而 **musene** 是**复数定指**（已知的听众群体）。"
+      },
+      "gr3_s4": {
+        "p": "在第 5 句中，为什么 **nogle mænd** 是**不定形式**，而 *loftsdøren* 是**定指形式**？",
+        "o": [
+          "因为 **mændene** 是场景中未知/新出现的（不定），而 **loftsdøren** 属于已知的 **loft**（定指）",
+          "因为 'mænd' 是单数",
+          "因为 'loftsdør' 是 *et* 类词",
+          "因为我们已经知道 **mændene** 的名字"
+        ],
+        "e": "**nogle mænd** 是未指明的新来者（**复数不定**），而 **loftsdøren** 属于已知的 **loft**（**定指**）。"
+      },
+      "gr3_s5": {
+        "p": "哪一行展示了 **et loft** 的完整变格？",
+        "e": "**et loft** 是复数加 *-er* 的中性名词（*et* 类词）：**et loft → loftet → lofter → lofterne**。"
+      },
+      "gr3_s6": {
+        "p": "**en mus** 在**复数不定**形式中有什么特别之处？",
+        "o": [
+          "它在单数和复数中都是 'mus'：en mus → musen → mus → musene",
+          "它在复数中是 'muser'",
+          "它在定指形式中是 'muset'",
+          "它只能用于单数"
+        ],
+        "e": "**en mus → musen → mus → musene**（不定复数不加词尾）。"
+      },
+      "gr3_s7": {
+        "p": "哪一行展示了 **en dreng** 的完整变格？",
+        "e": "**en dreng → drengen → drenge → drengene**（复数加 *-e* 的 *en* 类词）。"
+      },
+      "gr3_s8": {
+        "p": "**guldstjernen** 的**单数不定**和**复数不定**形式是什么？",
+        "e": "复合名词的词性由后半部分决定 (*en stjerne*)：**en guldstjerne → guldstjernen → guldstjerner → guldstjernerne**。"
+      },
+      "gr3_v1": {
+        "p": "**har set** 和 **har været** 在时间轴上属于哪种时态？",
+        "o": [
+          "现在完成时 (førnutid)——回望截至“现在”的人生",
+          "现在时 (nutid)——此刻正在发生",
+          "过去时 (datid)——没有助动词",
+          "（将来时）"
+        ],
+        "e": "**har + 过去分词** (*har set, har været*) 是**现在完成时 (førnutid)**。"
+      },
+      "gr3_v2": {
+        "p": "**at hugge** 的现在时形式是什么？",
+        "e": "*at hugge* → **hugger**（现在时）→ **huggede**（过去时）→ **har hugget**（现在完成时）。"
+      },
+      "gr3_a1": {
+        "p": "**mørk** 的反义词是什么？",
+        "e": "**mørk** (*loftet*) ⟷ **lys** (*forårsgården*)。"
+      },
+      "gr3_a2": {
+        "p": "**grim** 的反义词是什么？",
+        "e": "故事中的对比是 **smuk ⟷ grim**。"
+      },
+      "gr3_adv1": {
+        "p": "**aldrig** 的反义词是什么？",
+        "e": "**aldrig** (0%) ⟷ **altid** (100%)。"
+      },
+      "gr3_pro1": {
+        "p": "为什么这里用 **mig** 而不是 **jeg**？",
+        "o": [
+          "因为 'de' 是主语，而 **træet** 是宾语（动作的承受者）",
+          "因为 'mig' 是主格形式",
+          "因为 'jeg' 不能用于谈论 **foråret**",
+          "因为 'mig' 是复数"
+        ],
+        "e": "**de** 执行动作（主语），而 **mig** 承受动作（宾语）。"
+      },
+      "gr3_pro2": {
+        "p": "在第 1 句中：**der** 在这里起什么语法作用？",
+        "o": [
+          "它作为形式主语指代地点 (**loftet**)",
+          "它指代 **de to drenge**",
+          "它是一个过去时动词",
+          "它表示将来时"
+        ],
+        "e": "**der** 作为形式主语指向地点/场景 (**loftet**)。"
+      },
+      "gr3_conn1": {
+        "p": "在第 5 句中：**Da** 和 **endelig** 表示什么语法联系？",
+        "o": [
+          "漫长等待后在过去的某个时间点 (1 ──▶ 2)",
+          "两者之间的选择 (⑂)",
+          "原因 (= fordi) (══▶)"
+        ],
+        "e": "**Da** 标志着过去的一个转折点 (1 ──▶ 2)，而 **endelig** 标志着漫长等待的结束。"
+      },
+      "gr3_conn2": {
+        "p": "在第 3 句中：**indtil** 在这里起什么语法作用？",
+        "o": [
+          "表示持续到某个转折点为止 (───▶ ●)",
+          "表示把两件事加在一起 (+)",
+          "表示转折 (⇄)"
+        ],
+        "e": "**indtil** 将持续时间延伸到一个转折点 (───▶ ●)。"
+      },
+      "gr3_conn3": {
+        "p": "在第 6 句中：**men** 在这里起什么语法作用？",
+        "o": [
+          "将方向转为对比/失望 (⇄)",
+          "解释原因 (══▶)",
+          "仅仅叠加更多同类内容 (+)"
+        ],
+        "e": "先是转向现在 (**Nu**)，接着 **men** 反转方向 (⇄)。"
+      },
+      "gr3_conn4": {
+        "p": "为过去发生的单个事件 (1 ──▶ 2) 选择时间连接词：",
+        "e": "过去的某一个具体时刻 (1 ──▶ 2) → **Da**。"
+      },
+      "gr3_conn5": {
+        "p": "为两个同时发生的动作 (══) 选择连接词：",
+        "e": "两个动作在同一时刻发生 (══) → **mens**。"
+      },
+      "gr3_conn6": {
+        "p": "为持续到转折点为止的时间段 (───▶ ●) 选择连接词：",
+        "e": "持续到一个转折点为止 (───▶ ●) → **indtil**。"
+      }
+    },
+    "reflection": {
+      "q1": {
+        "q": "这棵树无视 **solen** 和 **luften**，因为它总想要更多。你自己在生活中也有这种感觉吗——还是说想要更多其实是一件好事？",
+        "labels": [
+          "你的角度",
+          "发生了什么",
+          "细微差别 / 后果",
+          "结语"
+        ],
+        "chips": [
+          [
+            "我能理解这棵树，因为",
+            "其实我不太赞同这个童话，因为",
+            "在我的日常生活中经常发生的是",
+            "一方面我理解这棵树，但是",
+            "对我来说这不仅仅是等待，因为"
+          ],
+          [
+            "我考虑下一个目标胜过考虑今天",
+            "人必须为未来做计划",
+            "我常常忘记留意身边的微小事物",
+            "梦想给人学习新事物的动力",
+            "我经常忙着迈向下一步"
+          ],
+          [
+            "于是时间就在不知不觉中流逝了",
+            "但如果没有目标，人也会停滞不前",
+            "尽管日常生活其实已经足够好了",
+            "所以这大概主要在于平衡",
+            "而且人很少会真正感到满足"
+          ],
+          [
+            "——尤其是在忙碌的时候。",
+            "尽管说起来容易做起来难。",
+            "在一个总要求你不断前进的社会里。",
+            "而且停下来歇一歇并不容易。",
+            "（无补充）"
+          ]
+        ]
+      },
+      "q2": {
+        "q": "平安夜大家都赞美 **træet**——然而到了春天，同一个男孩却叫它 »det grimme, gamle juletræ«。我们在多大程度上让别人决定自己的价值？",
+        "labels": [
+          "你的角度",
+          "发生了什么",
+          "细微差别 / 后果",
+          "结语"
+        ],
+        "chips": [
+          [
+            "我觉得大多数人",
+            "很难不在意，当",
+            "如今这一点看得很清楚，因为",
+            "对我来说很重要的是记住",
+            "说实话，我自己也能感觉到"
+          ],
+          [
+            "深受赞美和批评的影响",
+            "别人以外貌、衣着或地位来评判我们",
+            "人气和关注来得快去得也快",
+            "我们经常在社交媒体上拿自己和别人比较",
+            "人们以你当下能拿出什么成绩来衡量你"
+          ],
+          [
+            "于是人就忘记了自己究竟是谁",
+            "但我们也需要被别人看见",
+            "尽管外表的光鲜很快就会失去价值",
+            "所以自我价值不能只建立在别人的看法上",
+            "而且这在日常生活中造成了很大压力"
+          ],
+          [
+            "如果不加小心的话。",
+            "尤其是当你初来乍到一个新地方时。",
+            "但这需要时间去学会。",
+            "就像庭院里的 **træet** 一样。",
+            "（无补充）"
+          ]
+        ]
+      },
+      "q3": {
+        "q": "直到向 **musene** 讲述过去时，它才想到：»Ja, det var faktisk dejlige tider.« 为什么我们常常在一段时光结束后才看清它的价值？",
+        "labels": [
+          "你的角度",
+          "原因 / 机制",
+          "细微差别 / 视角",
+          "结语"
+        ],
+        "chips": [
+          [
+            "我觉得这是因为",
+            "当你身处一段时光之中时，",
+            "非常合乎人性的是",
+            "在我自己的生活里我体会到",
+            "只有当某些事情改变时，"
+          ],
+          [
+            "人会把日常与安稳视为理所当然",
+            "人往往只注意到缺少的东西",
+            "人太忙了，没空真正去感受",
+            "只有事后才有参照物可以比较",
+            "只有在讲述故事时才能看清全貌"
+          ],
+          [
+            "而且事后人们往往更清楚地记得美好的部分",
+            "尽管那段时光在当时可能也很艰难",
+            "所以怀念让过去变得更加清晰",
+            "而且这其实能帮我们更看清当下",
+            "但人也不能整天只顾着想这些"
+          ],
+          [
+            "当回首往事时。",
+            "当新的一章开始时。",
+            "而且几乎每个人都懂那种感觉。",
+            "就像阁楼里的 **træet** 一样。",
+            "（无补充）"
+          ]
+        ]
+      },
+      "q4": {
+        "q": "最后 **karlen** 把 **træet** 劈成了碎片，它叹息道：»Forbi, forbi!« 为什么安徒生让故事以如此残酷的方式收尾——这比大团圆结局更有力量吗？",
+        "labels": [
+          "你的看法",
+          "原因",
+          "收获",
+          "结语"
+        ],
+        "chips": [
+          [
+            "我觉得这个残酷的结局很有力量，因为",
+            "我其实不太喜欢这个结局，但是",
+            "大团圆结局在这里并不合适，因为",
+            "安徒生把结局写得如此冰冷，是因为",
+            "对我来说这个结局不只是悲伤，因为"
+          ],
+          [
+            "事后你会把故事记得更牢",
+            "生活并不总是圆满而公平地收尾",
+            "它表明虚度的时间一去不复返",
+            "它迫使读者继续思考",
+            "它打破了传统甜蜜童话的套路"
+          ],
+          [
+            "因此这个故事一直让人觉得很有现实意义",
+            "尽管我本希望能给这棵树一次新的机会",
+            "让你把这份沉重带出文本之外",
+            "而且这让整个故事显得更加诚实",
+            "但它也留下了一种冰冷的感觉"
+          ],
+          [
+            "而不是一个廉价的说教。",
+            "对今天的成年读者也是如此。",
+            "让你真正难以忘怀。",
+            "而这也许正是作者的用意。",
+            "（无补充）"
+          ]
+        ]
+      }
+    }
+  },
+  "vi": {
+    "ui": {
+      "tag": "VI",
+      "supportOn": "Hỗ trợ: Bật",
+      "daOnly": "Chỉ tiếng Đan Mạch",
+      "tasksTitle": "Bài tập theo cảnh & Thám tử",
+      "tasksSubtitle": "Luyện tập từ vựng và thành phần câu từ cảnh này:",
+      "inTextAbove": "Trong văn bản phía trên:",
+      "reflTitle": "Câu hỏi suy ngẫm",
+      "reflIntro": "Hãy dùng hành động và suy nghĩ của cây thông để suy ngẫm về cách sống của chính bạn. Nhấp vào các mảnh ghép trong 4 ô — hoặc viết câu trả lời của riêng bạn vào các dòng bên dưới.",
+      "reflWritePrompt": "Dòng của riêng bạn — viết câu trả lời cá nhân bằng tiếng Đan Mạch tại đây (tự động lưu).",
+      "reflDrawerLabel": "Câu hỏi suy ngẫm · 4 suy nghĩ"
+    },
+    "diagrams": {
+      "d0": "Đã kết thúc trong quá khứ — thì kể chuyện chính (var, havde, fortalte, sagde, red).",
+      "d1": "Đã xảy ra trước đây, vẫn còn liên quan đến HIỆN TẠI (har sagt).",
+      "d2": "Đang xảy ra ngay lúc này — dùng trong lời nói trực tiếp (tager, taler, vinder, er, får).",
+      "d3": "Kế hoạch hoặc dự định phía trước — tiếng Đan Mạch dùng \"skal\" hoặc \"vil\" (skal finde, vil).",
+      "d4": "Dùng khi một vật MỚI xuất hiện trong truyện hoặc là một trong nhiều vật — mạo từ đứng TRƯỚC (en gård, en hest, en ged, et slot).",
+      "d5": "Dùng khi chúng ta đã BIẾT vật/người đó — mạo từ chuyển ra CUỐI từ (gården, geden, slottet, Kongen, Faren, vejen).",
+      "d6": "NGƯỜI THỰC HIỆN hành động — thường đứng trước hoặc ngay cạnh động từ (Jeg taler, Han red, Hun vil, Du får, De lo).",
+      "d7": "NGƯỜI/VẬT NHẬN hành động — đứng sau động từ hoặc giới từ (giv mig, lo af ham, vinder hende, fortalte dem).",
+      "d8": "Mô tả 1 người hoặc 1 vật ở dạng số ít bất định (en gammel gård, jeg er klog, altid glad, god).",
+      "d9": "Tính từ thêm -e ở số nhiều (tre kloge sønner, store ting, fine heste) hoặc dạng xác định (den gamle far).",
+      "d10": "So sánh mức độ: bậc 1 (god), bậc 2 (bedre), bậc cao nhất (bedst — \"Den, som taler bedst\").",
+      "d11": "Trả lời Ở ĐÂU hoặc ĐI ĐÂU (Ude på landet, der, trådte frem, red af sted).",
+      "d12": "Trả lời KHI NÀO hoặc THƯỜNG XUYÊN NHƯ THẾ NÀO (Da trådte mellembror frem, altid glad).",
+      "d13": "Trả lời BAO NHIÊU hoặc NHƯ THẾ NÀO (så kloge, meget klog, sagde stolt, lo højt).",
+      "d14": "Các trạng từ nhỏ phủ định hoặc thêm sắc thái/thái độ (ikke, også, alligevel).",
+      "d15": "Cho biết KHI NÀO điều gì xảy ra, điều gì xảy ra TIẾP THEO, hoặc xảy ra CÙNG LÚC (da, nu, så, før, efter, pludselig, indtil, mens, endelig).",
+      "d16": "Đảo ngược hướng đi (men: tương phản ⇄) hoặc cho thấy sự lựa chọn giữa hai phương án (eller: phân nhánh ⑂).",
+      "d17": "Giải thích TẠI SAO điều gì xảy ra (for, for at) hoặc KẾT QUẢ của điều gì đó (så).",
+      "d18": "Nối hai từ hoặc hai hành động ngang hàng trên cùng một dòng (og: +)."
+    },
+    "catDescs": {
+      "s1_detektiv": "Hãy nhìn vào ba khung thời gian trong bức tranh khu rừng và trả lời bằng tiếng Đan Mạch:",
+      "s1_substantiver": "Câu 1–4 luyện TẠI SAO văn bản dùng dạng xác định hay bất định. Câu 5–8 luyện biến cách danh từ:",
+      "s1_verber": "Dùng trục thời gian phía trên để luyện thì quá khứ, hiện tại hoàn thành, hiện tại, mệnh lệnh và bị động trong Cảnh 1:",
+      "s1_adjektiver": "Dùng sơ đồ tính từ phía trên để luyện dạng nguyên thể, -t, -e và so sánh trong Cảnh 1:",
+      "s1_adverbier": "Dùng sơ đồ 4 vai trò phía trên (Nơi chốn, Thời gian, Mức độ & cách thức, Từ nhỏ) trong Cảnh 1:",
+      "s1_pronominer": "Luyện chủ ngữ vs. tân ngữ, den vs. det và đại từ phản thân trong Cảnh 1 và các câu mới:",
+      "s2_detektiv": "Hãy nhìn vào bức tranh phòng khách đêm Giáng Sinh và trả lời bằng tiếng Đan Mạch:",
+      "s2_substantiver": "Câu 1–4 luyện TẠI SAO văn bản dùng dạng xác định hay bất định trong Cảnh 2. Câu 5–8 luyện biến cách danh từ:",
+      "s2_verber": "Dùng trục thời gian phía trên để luyện thì quá khứ (←), tương lai và bị động trong Cảnh 2:",
+      "s2_adjektiver": "Dùng sơ đồ tính từ phía trên để luyện số nhiều (-e), lille/små và so sánh trong Cảnh 2:",
+      "s2_adverbier": "Dùng sơ đồ 4 vai trò phía trên (Nơi chốn, Thời gian, Mức độ & cách thức, Từ nhỏ) trong Cảnh 2:",
+      "s2_pronominer": "Luyện đại từ chủ ngữ và tân ngữ trong Cảnh 2 và các câu đời thường mới:",
+      "s3_detektiv": "Hãy nhìn vào gác mái tối (bên trái) và sân mùa xuân tươi sáng (bên phải) rồi trả lời bằng tiếng Đan Mạch:",
+      "s3_substantiver": "Câu 1–4 luyện TẠI SAO văn bản dùng dạng xác định hay bất định trong Cảnh 3. Câu 5–8 luyện biến cách danh từ:",
+      "s3_verber": "Luyện thì quá khứ, hiện tại hoàn thành và hiện tại trong Cảnh 3:",
+      "s3_adjektiver": "Luyện các cặp từ trái nghĩa trong Cảnh 3 (**mørk ⟷ lys**, **smuk ⟷ grim**):",
+      "s3_adverbier": "Luyện các trạng từ thời gian (**aldrig**, **endelig**, **igen**) trong Cảnh 3:",
+      "s3_pronominer": "Luyện đại từ chủ ngữ và tân ngữ (**de / mig / du / han**) trong Cảnh 3:"
+    },
+    "questions": {
+      "gr1_d1": {
+        "p": "Lũ trẻ có gì trong giỏ bên cạnh cây thông nhỏ?",
+        "e": "Vào mùa hè, lũ trẻ ngồi bên cây thông nhỏ với những chiếc giỏ đầy quả mọng."
+      },
+      "gr1_d2": {
+        "p": "Cây thông thay đổi như thế nào từ khung bên trái sang khung bên phải?",
+        "e": "Ba khung tranh cho thấy thời gian trôi qua: từ một cái cây cao ngang đầu gối vào mùa hè thành một cây thông cao lớn, oai vệ vào tháng Mười Hai."
+      },
+      "gr1_d3": {
+        "p": "Chú thỏ rừng nhỏ màu nâu đang làm gì trong tuyết?",
+        "e": "Chú thỏ nhảy vọt ngay qua ngọn cây nhỏ — điều khiến cái cây tức giận!"
+      },
+      "gr1_d4": {
+        "p": "Ai ngồi trên cành cây kể về những căn phòng khách được trang hoàng lộng lẫy?",
+        "e": "Những chú chim sẻ nhỏ hót líu lo và kể về những căn phòng khách ấm áp, được trang trí rực rỡ."
+      },
+      "gr1_d5": {
+        "p": "Hai người đàn ông cầm rìu đang làm gì gần chiếc xe ngựa?",
+        "e": "Vào một ngày tháng Mười Hai lạnh giá, những người đàn ông chặt hạ cây thông non và chất nó lên xe ngựa."
+      },
+      "gr1_s1": {
+        "p": "Tại sao ngay câu đầu tiên đã dùng **dạng xác định** (*skoven*) mặc dù trước đó chưa từng nhắc đến nó?",
+        "o": [
+          "Đó là một thủ pháp văn học: tác giả kéo chúng ta thẳng vào bối cảnh vì ai cũng biết **en skov**",
+          "Vì từ này trong tiếng Đan Mạch luôn phải ở dạng xác định",
+          "Vì có nhiều **skove** trong câu",
+          "Vì 'skoven' là một từ loại *et*"
+        ],
+        "e": "Dùng **dạng xác định** (*skoven*) ngay từ đầu là một thủ pháp kể chuyện kinh điển: ai cũng biết **en skov**, giúp kéo người đọc thẳng vào bối cảnh."
+      },
+      "gr1_s2": {
+        "p": "Tại sao tác giả lại chuyển sang **dạng bất định** (*et lille, smukt grantræ*) ngay sau *Ude i skoven*?",
+        "o": [
+          "Vì **grantræet** là MỚI đối với người đọc — chúng ta gặp nó lần đầu tiên",
+          "Vì chúng ta đã biết rất rõ về **grantræet**",
+          "Vì có nhiều **grantræer** đứng cùng nhau",
+          "Vì 'grantræ' không thể ở dạng xác định"
+        ],
+        "e": "Khi một nhân vật hoặc sự vật mới được giới thiệu lần đầu, tiếng Đan Mạch dùng **dạng bất định** (*et lille, smukt grantræ*)."
+      },
+      "gr1_s3": {
+        "p": "Tại sao *et lille grantræ* ở câu 1 lại đổi thành **grantræet** ở câu 5?",
+        "o": [
+          "Vì giờ chúng ta đã biết **træet** từ câu chuyện (đã biết → dạng xác định)",
+          "Vì đột nhiên có rất nhiều **grantræer**",
+          "Vì 'grantræet' là một động từ ở thì quá khứ",
+          "Vì 'grantræ' luôn phải có -et"
+        ],
+        "e": "Sự vật mới dùng **dạng bất định** (*et grantræ*). Khi đã biết trong câu chuyện, tiếng Đan Mạch chuyển sang **dạng xác định** (*grantræet*)."
+      },
+      "gr1_s4": {
+        "p": "Tại sao *sneen* ở **dạng xác định** trong khi *en lille hare* ở **dạng bất định** trong câu 6?",
+        "o": [
+          "**Sneen** vốn dĩ thuộc về **vinteren** (đã biết → xác định), còn **haren** mới xuất hiện trong cảnh (bất định)",
+          "Vì 'sne' là số nhiều và 'hare' là số ít",
+          "Vì 'hare' là từ loại *et*",
+          "Vì **haren** đã được nhắc đến ở câu 1"
+        ],
+        "e": "**sneen** là một phần quen thuộc của mùa đông (**xác định**), trong khi **en lille hare** bước vào cảnh như một điều mới mẻ (**bất định**)."
+      },
+      "gr1_s5": {
+        "p": "Dạng **số ít xác định** của **et grantræ** là gì?",
+        "e": "**et grantræ** là danh từ trung tính (từ loại *et*), nên **-et** gắn vào cuối từ: **grantræet**."
+      },
+      "gr1_s6": {
+        "p": "Dòng nào cho thấy đầy đủ các dạng biến cách của **et år** (số ít → xác định → số nhiều → số nhiều xác định)?",
+        "e": "Các danh từ trung tính ngắn như **et år** và **et bær** không thêm đuôi ở số nhiều bất định: *et år → tre år → årene*."
+      },
+      "gr1_s7": {
+        "p": "Dạng **số ít bất định** của hai danh từ số nhiều bất quy tắc **børn** và **mænd** là gì?",
+        "e": "Cả **et barn → børn** và **en mand → mænd** đều có dạng số nhiều bất quy tắc đổi nguyên âm."
+      },
+      "gr1_s8": {
+        "p": "Dòng nào cho thấy đầy đủ các dạng biến cách của **en hare**?",
+        "e": "Các từ loại *en* kết thúc bằng *-e* biến đổi theo quy tắc: **en hare → haren → harer → harerne**."
+      },
+      "gr1_v1": {
+        "p": "**stod**, **havde** và **voksede** thuộc thì nào trên trục thời gian — và tại sao?",
+        "o": [
+          "Thì quá khứ (datid) — vì câu chuyện được kể như điều đã hoàn thành trong quá khứ",
+          "Thì hiện tại (nutid) — vì nó đang xảy ra ngay lúc này",
+          "Thì hiện tại hoàn thành (førnutid) — vì có 'har' đứng trước",
+          "(Thì tương lai) — vì nó chỉ xảy ra sau này"
+        ],
+        "e": "**stod**, **havde** và **voksede** ở **thì quá khứ (datid)** — thì kể chuyện ở phía bên trái trục thời gian."
+      },
+      "gr1_v2": {
+        "p": "Tại sao văn bản chuyển từ **sagde** sang **er**?",
+        "o": [
+          "Người kể chuyện tường thuật ở thì quá khứ (**sagde**), còn các nhân vật nói về HIỆN TẠI của riêng họ ở thì hiện tại (**er**)",
+          "Cả hai từ đều ở thì quá khứ",
+          "'er' được dùng cho thì tương lai trong tiếng Đan Mạch",
+          "'sagde' là thì hiện tại, còn 'er' là thì quá khứ"
+        ],
+        "e": "Người kể chuyện dùng **thì quá khứ** (*sagde*), trong khi lời thoại dùng **thì hiện tại** (*er*) vì sự việc đang diễn ra ngay lúc đó đối với người nói."
+      },
+      "gr1_v3": {
+        "p": "**har set** (thì hiện tại hoàn thành) diễn tả điều gì ở đây?",
+        "o": [
+          "Một trải nghiệm từ trước đến nay vẫn còn đúng ở HIỆN TẠI",
+          "Điều họ sẽ chỉ làm vào ngày mai",
+          "Một hành động xảy ra ở thì hiện tại không có trợ động từ",
+          "Một mệnh lệnh (thức mệnh lệnh)"
+        ],
+        "e": "**Thì hiện tại hoàn thành** (*har set*) bắc một nhịp cầu từ quá khứ đến **HIỆN TẠI**."
+      },
+      "gr1_v4": {
+        "p": "**Glæd** là dạng động từ gì và được tạo thành như thế nào?",
+        "o": [
+          "Thức mệnh lệnh (khích lệ/ra lệnh) — bỏ -e ở cuối 'at glæde'",
+          "Thì quá khứ — vì nó xảy ra hôm qua",
+          "Thì hiện tại hoàn thành — vì thiếu 'har'",
+          "Một danh từ số ít"
+        ],
+        "e": "**Thức mệnh lệnh** tiếng Đan Mạch được tạo bằng cách bỏ *-e* khỏi động từ nguyên mẫu: *at glæde → **Glæd** dig!*"
+      },
+      "gr1_v5": {
+        "p": "Dạng bị động **bliver fældet** và **pyntet** tập trung vào điều gì?",
+        "o": [
+          "Vào điều xảy ra VỚI **træerne** — mà không nhắc đến ai làm việc đó",
+          "Vào việc **mændene** là ai",
+          "Vào việc **træerne** tự làm điều đó với nhau",
+          "Vào việc điều đó xảy ra ở thì quá khứ"
+        ],
+        "e": "**bliver + quá khứ phân từ** (*bliver fældet*) là **thể bị động** — tập trung vào điều xảy ra VỚI **træerne**."
+      },
+      "gr1_v6": {
+        "p": "Dạng thì hiện tại của **lagde** (*at lægge*) là gì?",
+        "e": "*at lægge* (hành động đặt) → **lægger** (hiện tại) → **lagde** (quá khứ) → **har lagt** (hiện tại hoàn thành). (Đối lập với *at ligge → ligger → lå*.)"
+      },
+      "gr1_a1": {
+        "p": "Tại sao **smukt** và **stort** thêm **-t**, còn **god** trong *en god plads* thì không?",
+        "o": [
+          "Vì 'et grantræ' và 'et træ' là từ loại *et* (trung tính), còn 'en plads' là từ loại *en*",
+          "Vì 'smukt' và 'stort' là số nhiều",
+          "Vì chúng đứng sau 'den'",
+          "Vì chúng là so sánh nhất"
+        ],
+        "e": "Ở số ít bất định, tính từ thêm **-t** trước danh từ trung tính (*et*) (*et smukt grantræ*), nhưng không thêm gì trước danh từ loại *en* (*en god plads*)."
+      },
+      "gr1_a2": {
+        "p": "Tại sao **varme**, **friske** và **unge** đều kết thúc bằng **-e** sau *den / det*?",
+        "o": [
+          "Vì tính từ ở dạng xác định sau 'den / det / de' luôn thêm -e",
+          "Vì có nhiều hơn một **sol**",
+          "Vì đó là dạng so sánh hơn",
+          "Vì những từ này là động từ"
+        ],
+        "e": "Sau *den / det / de*, tính từ luôn nhận **đuôi xác định -e**, bất kể giống của danh từ."
+      },
+      "gr1_a3": {
+        "p": "Tại sao **skarpe** và **fulde** kết thúc bằng **-e** ở đây?",
+        "o": [
+          "Vì 'økser' và 'kurve' là số nhiều (tính từ thêm -e ở số nhiều)",
+          "Vì chúng là từ loại *et* số ít",
+          "Vì chúng là động từ bất quy tắc",
+          "Vì đó là thì quá khứ"
+        ],
+        "e": "Ở **số nhiều**, tính từ tiếng Đan Mạch thêm **-e**: *en skarp økse → skarpe økser*."
+      },
+      "gr1_a4": {
+        "p": "Cách chia so sánh của tính từ bất quy tắc **stor** là gì?",
+        "e": "*Stor* bất quy tắc với sự biến đổi nguyên âm: **stor – større – størst**."
+      },
+      "gr1_a5": {
+        "p": "**dejligste** trong *de dejligste ting* thuộc bậc so sánh nào?",
+        "o": [
+          "So sánh nhất (bậc cao nhất) kèm -e ở dạng xác định sau 'de'",
+          "Dạng nguyên thể (bậc thường)",
+          "So sánh hơn (bậc 2)",
+          "Thì quá khứ"
+        ],
+        "e": "*dejlig – dejligere – dejligst* → sau *de*, dạng so sánh nhất thêm **-e**: *de **dejligste** ting*."
+      },
+      "gr1_a6": {
+        "p": "Tính từ trái nghĩa của **ung** là gì?",
+        "e": "Đối với sinh vật sống, cặp đối lập là **ung ⟷ gammel** (so sánh *ungdom ⟷ alderdom*)."
+      },
+      "gr1_adv1": {
+        "p": "Sự khác nhau giữa **ind** và **inde** trong tiếng Đan Mạch là gì?",
+        "o": [
+          "'ind' chỉ sự di chuyển vào trong (đi đâu?), còn 'inde' chỉ việc đã ở sẵn bên trong (ở đâu?)",
+          "'ind' là thì quá khứ, còn 'inde' là thì hiện tại",
+          "'inde' chỉ dùng vào mùa đông",
+          "Không có sự khác biệt giữa 'ind' và 'inde'"
+        ],
+        "e": "Tiếng Đan Mạch phân biệt chuyển động (**ind / ud / op / ned**) với vị trí tĩnh (**inde / ude / oppe / nede**)."
+      },
+      "gr1_adv2": {
+        "p": "**hen over** trả lời cho câu hỏi nào trong sơ đồ?",
+        "o": [
+          "Đi đâu? (Nơi chốn / phương hướng)",
+          "Khi nào? (Thời gian)",
+          "Bao nhiêu? (Mức độ)",
+          "Phủ định (Từ nhỏ)"
+        ],
+        "e": "**hen over** chỉ hướng chuyển động — ô **Nơi chốn** trong sơ đồ."
+      },
+      "gr1_adv3": {
+        "p": "**ofte** nằm ở đâu trên thang tần suất giữa *aldrig* (0%) và *altid* (100%)?",
+        "o": [
+          "Nhiều lần, nhưng không phải mọi lúc (gần với 'altid')",
+          "0% thời gian (giống như 'aldrig')",
+          "100% thời gian (giống như 'altid')",
+          "Chỉ một lần duy nhất"
+        ],
+        "e": "Thang tần suất: *aldrig (0%) → sjældent → nogle gange → **ofte** → altid (100%)*."
+      },
+      "gr1_adv4": {
+        "p": "**så** và **helt** có vai trò gì khi đứng trước tính từ?",
+        "o": [
+          "Mức độ & cách thức — chúng tăng cường mức độ cho tính từ (mức nào?)",
+          "Thời gian — cho biết sự việc xảy ra khi nào",
+          "Nơi chốn — cho biết **træet** đứng ở đâu",
+          "Từ nhỏ — phủ định câu"
+        ],
+        "e": "**så** và **helt** đứng trước tính từ để tăng cường độ (**Mức độ & cách thức**)."
+      },
+      "gr1_adv5": {
+        "p": "**slet** thêm sắc thái gì khi đứng trước *ikke* trong *slet ikke*?",
+        "o": [
+          "Nó tăng cường sự phủ định — 0% (phủ định nhấn mạnh)",
+          "Nó làm câu trở thành khẳng định",
+          "Nó diễn tả sự không chắc chắn về tương lai",
+          "Nó chỉ một địa điểm trong **skoven**"
+        ],
+        "e": "**slet ikke** là phủ định nhấn mạnh — 0% (Từ nhỏ trong sơ đồ)."
+      },
+      "gr1_adv6": {
+        "p": "**spændt** có vai trò gì trong *spurgte spændt*?",
+        "o": [
+          "Mức độ & cách thức — mô tả **grantræet** đã hỏi NHƯ THẾ NÀO",
+          "Thời gian — hỏi khi nào",
+          "Nơi chốn — đứng ở đâu",
+          "Từ nhỏ — phủ định"
+        ],
+        "e": "**spændt** mô tả hành động diễn ra *như thế nào* → **Mức độ & cách thức**."
+      },
+      "gr1_pro1": {
+        "p": "Với *et grantræ* (từ loại *et*), văn bản dùng **Det**. Vậy với *en hare* (từ loại *en*), ta dùng từ nào?",
+        "e": "Danh từ trung tính (*et*) dùng **det** (*et grantræ → det*); danh từ giống chung (*en*) dùng **den** (*en hare → den*)."
+      },
+      "gr1_pro2": {
+        "p": "Trong *Børnene satte sig ved træet*, từ **sig** chỉ ai?",
+        "o": [
+          "Chính **Børnene** (chủ ngữ của câu)",
+          "**Grantræet**",
+          "**De to skovhuggere**",
+          "**Gråspurvene**"
+        ],
+        "e": "**sig** là đại từ phản thân ngôi thứ 3 — nó luôn quay lại chỉ chủ ngữ (*Børnene*)."
+      },
+      "gr1_pro3": {
+        "p": "Tại sao văn bản dùng **dig** mà không dùng **du** ở đây?",
+        "o": [
+          "Vì 'dig' ở vị trí tân ngữ sau động từ 'glæd'",
+          "Vì 'dig' là dạng chủ ngữ",
+          "Vì 'du' chỉ dùng ở số nhiều",
+          "Vì 'dig' chỉ dùng ở thì quá khứ"
+        ],
+        "e": "Ở vị trí tân ngữ sau động từ, tiếng Đan Mạch dùng **dig**, không dùng dạng chủ ngữ *du*."
+      },
+      "gr1_pro4": {
+        "p": "Chọn đại từ đúng cho chỗ trống:",
+        "e": "**Gråspurvene** là chủ ngữ — nên ta dùng dạng chủ ngữ **vi** (không phải *os*)."
+      },
+      "gr1_pro5": {
+        "p": "Chọn đại từ đúng cho chỗ trống trong câu mới này:",
+        "e": "*Grantræet* là chủ ngữ còn **børnene** là tân ngữ sau *hørte* — nên dùng **dem** (không phải *de*)."
+      },
+      "gr1_pro6": {
+        "p": "Chọn đại từ chủ ngữ và tân ngữ đúng cho hai chỗ trống:",
+        "e": "Đầu tiên là dạng tân ngữ sau *mødte* (**mig**), sau đó là dạng chủ ngữ trước *gik* (**vi**)."
+      },
+      "gr1_conn1": {
+        "p": "Ở câu 8: từ **men** có vai trò ngữ pháp gì ở đây?",
+        "o": [
+          "Chỉ sự tương phản (⇄): hướng đi đảo ngược",
+          "Chỉ nguyên nhân/lý do (══▶): giải thích tại sao",
+          "Chỉ đơn giản gộp hai thứ ngang hàng (+)"
+        ],
+        "e": "**men** đảo ngược hướng đi (⇄): sự tương phản giữa hai mệnh đề."
+      },
+      "gr1_conn2": {
+        "p": "Ở câu 5: từ **for** có vai trò ngữ pháp gì ở đây?",
+        "o": [
+          "Nguyên nhân/lý do (══▶): giải thích TẠI SAO (= fordi)",
+          "Lựa chọn (⑂): hai phương án",
+          "Thời gian (──▶): điều xảy ra sau đó"
+        ],
+        "e": "**for** mở đầu cho lý do/nguyên nhân (══▶)."
+      },
+      "gr1_conn3": {
+        "p": "Ở câu 3: từ **eller** có vai trò ngữ pháp gì ở đây?",
+        "o": [
+          "Một sự lựa chọn / hai phương án (⑂)",
+          "Một nguyên nhân/lý do (══▶)",
+          "Một mốc thời gian trong quá khứ (──▶)"
+        ],
+        "e": "**eller** cho thấy sự phân nhánh giữa hai phương án (⑂)."
+      },
+      "gr1_conn4": {
+        "p": "Chọn từ nối phù hợp với sự tương phản này (⇄):",
+        "e": "Có sự tương phản (⇄) giữa hai mệnh đề → **men**."
+      },
+      "gr1_conn5": {
+        "p": "Chọn từ nối mở đầu cho lý do (══▶):",
+        "e": "Câu này đưa ra lý do/nguyên nhân (══▶) → **for**."
+      },
+      "gr1_conn6": {
+        "p": "Chọn từ nối chỉ sự lựa chọn (⑂):",
+        "e": "Sự lựa chọn giữa hai phương án (⑂) → **eller**."
+      },
+      "gr2_d1": {
+        "p": "Cây thông Noel đang đứng trong vật gì trên tấm thảm?",
+        "e": "Cây thông đứng trong một chiếc thùng gỗ lớn chứa đầy cát đặt trên tấm thảm."
+      },
+      "gr2_d2": {
+        "p": "Thứ gì đang đặt dưới chân hai người phụ nữ bên trái?",
+        "e": "Hai người phụ nữ mang vào những chiếc giỏ mây lớn đầy đồ trang trí để treo lên cành cây."
+      },
+      "gr2_d3": {
+        "p": "Thứ gì được đặt ở đỉnh cao nhất của cây thông Noel?",
+        "e": "Một ngôi sao vàng lớn tỏa sáng ở đỉnh cao nhất phía trên tất cả các ngọn nến."
+      },
+      "gr2_d4": {
+        "p": "Chuyện gì xảy ra ở một trong những cành thấp bên trái của cây?",
+        "e": "Cây hơi run lên vì xúc động, khiến một ngọn nến làm cháy xém một nhánh cây — bạn có thể thấy một làn khói mỏng."
+      },
+      "gr2_d5": {
+        "p": "Lũ trẻ làm gì khi cánh cửa đôi cao lớn mở ra?",
+        "e": "Một nhóm trẻ vui vẻ chạy ùa qua cửa và nắm tay nhau nhảy múa quanh cây thông."
+      },
+      "gr2_s1": {
+        "p": "Tại sao *en stor, varm stue* ở câu 1 đổi thành **stuen** ở câu 6?",
+        "o": [
+          "Ở câu 1 **stuen** là nơi MỚI (bất định); ở câu 6 ta đã biết **stuen** (xác định)",
+          "Vì đột nhiên có nhiều **stuer**",
+          "Vì 'stue' là từ loại *et*",
+          "Vì 'stuen' là động từ"
+        ],
+        "e": "Khi mới giới thiệu, tiếng Đan Mạch dùng **dạng bất định** (*en stue*). Khi đã biết, nó chuyển sang **dạng xác định** (*stuen*)."
+      },
+      "gr2_s2": {
+        "p": "Tại sao **væggene** đã ở **dạng xác định** ngay trong câu 1, dù trước đó chưa từng nhắc tới?",
+        "o": [
+          "Vì mọi **stue** đều có **vægge** — khi đã nhắc đến **stuen**, ta lập tức biết **vægge** của nó",
+          "Vì 'væg' không bao giờ dùng ở dạng bất định",
+          "Vì chỉ có một **væg** trong **stuen**",
+          "Vì 'væggene' là số ít"
+        ],
+        "e": "Khi một căn phòng (*en stue*) đã được giới thiệu, các bộ phận vốn có của nó (*væggene*) tự động trở nên xác định → **dạng xác định**."
+      },
+      "gr2_s3": {
+        "p": "Tại sao **toppen** ở dạng xác định còn **en stor guldstjerne** ở dạng bất định trong câu 4?",
+        "o": [
+          "**Træet** chỉ có một **top** (đã biết → xác định), còn **guldstjernen** được nhắc lần đầu (mới → bất định)",
+          "Vì có nhiều **toppe** trên **træet**",
+          "Vì 'guldstjerne' là từ loại *et*",
+          "Vì **guldstjernen** đã được nhắc ở câu 1"
+        ],
+        "e": "**Træet** chỉ có một **top** (**toppen** = **xác định**), còn **en stor guldstjerne** được giới thiệu lần đầu (**bất định**)."
+      },
+      "gr2_s4": {
+        "p": "Tại sao *en flok glade børn* ở câu 6 đổi thành **Børnene** ở câu 7?",
+        "o": [
+          "Lúc đầu **børnene** mới xuất hiện trong cảnh (bất định); sau đó ta biết chính xác đó là những **børn** nào (số nhiều xác định)",
+          "Vì ở câu 7 chỉ còn lại một **barn**",
+          "Vì 'børn' không tồn tại ở dạng bất định",
+          "Vì đó là một tính từ"
+        ],
+        "e": "Ban đầu nhóm trẻ là mới (*børn* = **số nhiều bất định**); ở câu tiếp theo **Børnene** (**số nhiều xác định**) nhắc lại nhóm đã biết đó."
+      },
+      "gr2_s5": {
+        "p": "Dòng nào cho thấy đầy đủ các dạng biến cách của **en balje**?",
+        "e": "Các từ loại *en* kết thúc bằng *-e* biến đổi theo quy tắc: **en balje → baljen → baljer → baljerne**."
+      },
+      "gr2_s6": {
+        "p": "Dòng nào cho thấy đầy đủ các dạng biến cách của **en gren**?",
+        "e": "**en gren → grenen → grene → grenene** (từ loại *en* thêm *-e* ở số nhiều)."
+      },
+      "gr2_s7": {
+        "p": "Dòng nào cho thấy đầy đủ các dạng biến cách của **et lys**?",
+        "e": "**et lys** là danh từ trung tính ngắn không có đuôi số nhiều bất định: *et lys → hundrede lys → lysene*."
+      },
+      "gr2_s8": {
+        "p": "Dòng nào cho thấy đầy đủ các dạng biến cách của **en dør**?",
+        "e": "**en dør → døren → døre → dørene** (từ loại *en* thêm *-e* ở số nhiều)."
+      },
+      "gr2_v1": {
+        "p": "Đuôi **-te** trong **hængte**, **tændte** và **brændte** biểu thị thì nào trên trục thời gian?",
+        "o": [
+          "Thì quá khứ (datid) — đã hoàn thành trong quá khứ (←)",
+          "Thì hiện tại (nutid) — đang xảy ra ngay lúc này",
+          "Thì hiện tại hoàn thành (førnutid) — có trợ động từ 'har'",
+          "(Thì tương lai)"
+        ],
+        "e": "Đuôi **-te** (và *-ede* như trong *vågnede, dansede*) đánh dấu **thì quá khứ (datid)** ở phía bên trái trục thời gian."
+      },
+      "gr2_v2": {
+        "p": "**skal + stråle** cho thấy điều gì về thời gian?",
+        "o": [
+          "Một kế hoạch hoặc kỳ vọng hướng về phía trước (tương lai)",
+          "Điều gì đó đã xảy ra tuần trước",
+          "Điều gì đó đã kết thúc rồi",
+          "Thì quá khứ"
+        ],
+        "e": "Tiếng Đan Mạch dùng **skal + động từ nguyên mẫu** để hướng tới một sự kiện tương lai đã được dự tính."
+      },
+      "gr2_v3": {
+        "p": "Dạng thì hiện tại của **gjorde** (*at gøre*) là gì?",
+        "e": "*at gøre* có dạng hiện tại ngắn: **gør** (hiện tại) → **gjorde** (quá khứ) → **har gjort** (hiện tại hoàn thành)."
+      },
+      "gr2_v4": {
+        "p": "Dạng nguyên mẫu (*at + ...*) của hai động từ quá khứ bất quy tắc **gik** và **løb** là gì?",
+        "e": "*at gå → går → **gik*** và *at løbe → løber → **løb*** là hai trong số các động từ bất quy tắc quan trọng nhất trong tiếng Đan Mạch."
+      },
+      "gr2_v5": {
+        "p": "Dạng thì hiện tại của **sang** và **tog** là gì?",
+        "e": "*at synge → **synger** → sang* và *at tage → **tager** → tog*."
+      },
+      "gr2_v6": {
+        "p": "Tại sao ở đây dùng thể bị động (**bliver pyntet**)?",
+        "o": [
+          "Vì **træet** không tự làm điều đó cho mình — người khác làm điều đó cho **træet**",
+          "Vì chính **træet** tự thực hiện hành động với **æbler**",
+          "Vì 'bliver pyntet' là thì quá khứ",
+          "Vì điều đó đã xảy ra hôm qua"
+        ],
+        "e": "**bliver + quá khứ phân từ** (*bliver pyntet*) biểu thị thể bị động: hành động tác động *lên* **træet**."
+      },
+      "gr2_a1": {
+        "p": "Tại sao **bløde**, **fine** và **røde** đều kết thúc bằng **-e**?",
+        "o": [
+          "Vì chúng mô tả danh từ số nhiều (tính từ thêm -e ở số nhiều)",
+          "Vì chúng mô tả từ loại *et* số ít",
+          "Vì chúng ở thì quá khứ",
+          "Vì chúng ở dạng so sánh nhất"
+        ],
+        "e": "Ở số nhiều, tính từ tiếng Đan Mạch thêm **-e**: *et rødt æble → røde æbler*, *et blødt tæppe → bløde tæpper*."
+      },
+      "gr2_a2": {
+        "p": "Dạng số ít của tính từ số nhiều bất quy tắc **små** là gì?",
+        "e": "**lille** biến đổi hoàn toàn ở số nhiều: *et **lille** lys* (số ít) → *mange **små** lys* (số nhiều)."
+      },
+      "gr2_a3": {
+        "p": "Tại sao **stor** thêm **-e** trong *de store døre*?",
+        "o": [
+          "Vì nó vừa là số nhiều vừa ở dạng xác định sau 'de'",
+          "Vì 'dør' là từ loại *et*",
+          "Vì đó là so sánh hơn",
+          "Vì đó là động từ"
+        ],
+        "e": "Cả số nhiều và dạng xác định (*den/det/de*) đều thêm **-e**: *en stor dør → de **store** døre*."
+      },
+      "gr2_a4": {
+        "p": "Cách chia so sánh của **fin** là gì?",
+        "e": "*Fin* chia so sánh theo quy tắc với **-ere** và **-est**: **fin – finere – finest**."
+      },
+      "gr2_a5": {
+        "p": "Tính từ trái nghĩa của **blød** là gì?",
+        "e": "Trái nghĩa của **blød** (*et blødt tæppe*) là **hård** (*et hårdt gulv*)."
+      },
+      "gr2_a6": {
+        "p": "Tính từ trái nghĩa nào của **varm** phù hợp với chỗ trống?",
+        "e": "**varm** ⟷ **kold** (thêm *-e* sau *den*: *den **kolde** decemberdag*)."
+      },
+      "gr2_adv1": {
+        "p": "Trạng từ chỉ nơi chốn trái nghĩa của **oppe** là gì?",
+        "e": "**oppe** (*i toppen*) ⟷ **nede** (*ved gulvet / baljen*)."
+      },
+      "gr2_adv2": {
+        "p": "Tại sao có sự khác biệt giữa **inde** và **ind** ở đây?",
+        "o": [
+          "'inde' = đã ở sẵn trong đó (ở đâu?); 'ind' = di chuyển vào phòng (đi đâu?)",
+          "'ind' chỉ dùng cho **piger**, còn 'inde' chỉ dùng cho **træer**",
+          "'inde' là số nhiều của 'ind'",
+          "Không có sự khác biệt nào"
+        ],
+        "e": "Dạng ngắn (**ind / op / ned**) = chuyển động; dạng dài (**inde / oppe / nede**) = vị trí tĩnh."
+      },
+      "gr2_adv3": {
+        "p": "**stille** và **højt** có vai trò gì trong sơ đồ?",
+        "o": [
+          "Mức độ & cách thức — chúng mô tả **børnene** hành xử NHƯ THẾ NÀO",
+          "Thời gian — xảy ra khi nào",
+          "Nơi chốn — đứng ở đâu",
+          "Từ nhỏ — phủ định"
+        ],
+        "e": "Cả **stille** và **højt** đều trả lời *như thế nào?* → **Mức độ & cách thức**."
+      },
+      "gr2_adv4": {
+        "p": "**helt** làm gì trong *helt overvældet* và *helt stille*?",
+        "o": [
+          "Tăng mức độ lên 100% (Mức độ & cách thức)",
+          "Phủ định câu",
+          "Cho thấy điều gì đó đã xảy ra hôm qua",
+          "Chỉ hướng đi xuống"
+        ],
+        "e": "**helt** là trạng từ chỉ mức độ diễn tả cường độ 100% (**Mức độ & cách thức**)."
+      },
+      "gr2_adv5": {
+        "p": "**pludselig** diễn tả điều gì về thời gian ở đây?",
+        "o": [
+          "Bất ngờ và trong chớp mắt",
+          "Rất chậm rãi trong nhiều giờ",
+          "Mỗi ngày",
+          "Không bao giờ"
+        ],
+        "e": "**pludselig** đánh dấu một khoảnh khắc đột ngột, bất ngờ trong thời gian."
+      },
+      "gr2_adv6": {
+        "p": "**måske** diễn tả điều gì ở đây?",
+        "o": [
+          "Sự không chắc chắn / một khả năng (Từ nhỏ)",
+          "Sự chắc chắn 100%",
+          "Một sự phủ định",
+          "Một địa điểm trong **stuen**"
+        ],
+        "e": "**måske** diễn tả khả năng hoặc hy vọng (Từ nhỏ / thái độ trong sơ đồ)."
+      },
+      "gr2_pro1": {
+        "p": "Chọn đại từ đúng cho chỗ trống:",
+        "e": "**Pigerne** thực hiện hành động (chủ ngữ) — nên ta dùng dạng chủ ngữ **De** (không phải *Dem*)."
+      },
+      "gr2_pro2": {
+        "p": "Tại sao câu 2 dùng **Det** mà không dùng *Den*?",
+        "o": [
+          "Vì 'et grantræ' là từ loại *et* (trung tính)",
+          "Vì 'balje' là từ loại *et*",
+          "Vì nó là số nhiều",
+          "Vì 'den' chỉ dùng cho người"
+        ],
+        "e": "**et grantræ** là danh từ trung tính (*et*) → thay thế bằng **det**."
+      },
+      "gr2_pro3": {
+        "p": "Chọn đại từ đúng cho chỗ trống:",
+        "e": "**Grantræet** là chủ ngữ — nên ta dùng dạng chủ ngữ **jeg** (không phải dạng tân ngữ *mig*)."
+      },
+      "gr2_pro4": {
+        "p": "Chọn đại từ đúng cho chỗ trống trong câu mới này:",
+        "e": "Sau giới từ *til* (vị trí tân ngữ), tiếng Đan Mạch dùng dạng tân ngữ **dem** (không phải *de*)."
+      },
+      "gr2_pro5": {
+        "p": "Chọn đại từ chủ ngữ và tân ngữ đúng cho hai chỗ trống:",
+        "e": "Đầu tiên là chủ ngữ (**De** trước *tændte*), sau đó là tân ngữ sau động từ (sau *gav*: **dem**)."
+      },
+      "gr2_pro6": {
+        "p": "Chọn đại từ tân ngữ và chủ ngữ đúng cho hai chỗ trống:",
+        "e": "Tân ngữ sau *pyntede* (**mig**); chủ ngữ trước *strålede* (**jeg**)."
+      },
+      "gr2_pro7": {
+        "p": "Chọn đại từ thay thế cho *en stor guldstjerne*:",
+        "e": "**en guldstjerne** là danh từ giống chung (*en*) → được thay thế bằng **den**."
+      },
+      "gr2_pro8": {
+        "p": "Trong câu 5, **de** xuất hiện hai lần. Hai từ **de** này chỉ điều gì?",
+        "o": [
+          "1. **de to piger** · 2. **de små lys**",
+          "Cả hai đều chỉ **grantræet**",
+          "1. **de små lys** · 2. **de to piger**",
+          "Cả hai đều chỉ **børnene**"
+        ],
+        "e": "Từ **de** thứ nhất (*sagde de*) chỉ **de to piger**; từ **de** thứ hai (*alle de små lys*) chỉ **lysene**."
+      },
+      "gr2_pro9": {
+        "p": "Chọn các đại từ thay thế đúng cho *en stor balje*, *et lille grantræ* và *mange små lys*:",
+        "e": "**danh từ en → den** (*balje*), **danh từ et → det** (*grantræ*), **số nhiều → de** (*lys*)."
+      },
+      "gr2_conn1": {
+        "p": "Ở câu 3: **Så** có vai trò ngữ pháp gì ở đây?",
+        "o": [
+          "Cho thấy bước tiếp theo trong trình tự (1 ──▶ 2)",
+          "Cho thấy sự tương phản (⇄)",
+          "Cho thấy sự lựa chọn giữa hai thứ (⑂)"
+        ],
+        "e": "**Så** đưa trình tự sang bước tiếp theo (1 ──▶ 2)."
+      },
+      "gr2_conn2": {
+        "p": "Ở câu 5: **så** có vai trò ngữ pháp gì ở đây?",
+        "o": [
+          "Một hệ quả / kết quả (══▶)",
+          "Một sự tương phản (⇄)",
+          "Một sự lựa chọn (⑂)"
+        ],
+        "e": "Ở đây **så** dẫn ra hệ quả/kết quả (══▶)."
+      },
+      "gr2_conn3": {
+        "p": "Ở câu 6: **Pludselig** và **før** tạo ra mối liên kết ngữ pháp gì?",
+        "o": [
+          "Thời gian và trình tự (──▶): bước ngoặt bất ngờ + điều xảy ra sau đó",
+          "Nguyên nhân và lý do (══▶)",
+          "Sự lựa chọn giữa hai thứ (⑂)"
+        ],
+        "e": "**Pludselig** đánh dấu bước ngoặt bất ngờ về thời gian, còn **før** thiết lập trình tự (1 ──▶ 2)."
+      },
+      "gr2_conn4": {
+        "p": "Chọn từ nối chỉ trình tự từng bước (1 ──▶ 2):",
+        "e": "**Først … så …** diễn tả thứ tự từng bước (1 ──▶ 2)."
+      },
+      "gr2_conn5": {
+        "p": "Chọn từ nối thời gian cho bước 1 ──▶ bước 2:",
+        "e": "Hành động 1 xảy ra trước hành động 2 (1 ──▶ 2) → **før**."
+      },
+      "gr2_conn6": {
+        "p": "Chọn từ nối gộp hai yếu tố ngang hàng (A + B):",
+        "e": "Hai yếu tố ngang hàng được gộp lại (A + B) → **og**."
+      },
+      "gr3_d1": {
+        "p": "Ai đang ngồi trên sàn gác mái tối tăm để nghe cây thông kể chuyện?",
+        "e": "Trên gác mái tối tăm, những chú chuột xám nhỏ chui ra và chăm chú lắng nghe chuyện kể của cây thông."
+      },
+      "gr3_d2": {
+        "p": "Những cành của cây thông trông như thế nào khi ở ngoài sân mùa xuân tươi sáng?",
+        "e": "Sau mùa đông trên gác mái, tất cả các cành đều đã úa vàng và khô héo."
+      },
+      "gr3_d3": {
+        "p": "Cậu bé giật lấy thứ gì khỏi ngọn cây?",
+        "e": "Cậu bé chạy lại và giật ngôi sao vàng lấp lánh khỏi ngọn cây."
+      },
+      "gr3_s1": {
+        "p": "Tại sao *et mørkt loft* ở câu 1 đổi thành **på loftet** ở câu 3?",
+        "o": [
+          "Ở câu 1 **loftet** mới và chưa biết (bất định); ở câu 3 ta đã biết **loftet** (xác định)",
+          "Vì đột nhiên có nhiều **lofter**",
+          "Vì 'loft' là từ loại *en*",
+          "Vì 'loftet' là số nhiều"
+        ],
+        "e": "Lần nhắc đầu dùng **dạng bất định** (*et mørkt loft*). Khi đã biết, tiếng Đan Mạch chuyển sang **dạng xác định** (*loftet*)."
+      },
+      "gr3_s2": {
+        "p": "Tại sao câu 1 dùng **dạng xác định** (*trappen*) mặc dù trước đó chưa từng nhắc tới?",
+        "o": [
+          "Vì một ngôi nhà thường có một **trappe** quen thuộc dẫn lên **loftet** — ta nhận ra ngay từ ngữ cảnh",
+          "Vì 'trappe' không có dạng bất định",
+          "Vì có nhiều **trapper** trong câu",
+          "Vì 'trappen' là từ loại *et*"
+        ],
+        "e": "Từ ngữ cảnh của Cảnh 2, **trappen** được hiểu một cách tự nhiên là một phần cụ thể đã biết → **dạng xác định** (*trappen*)."
+      },
+      "gr3_s3": {
+        "p": "Tại sao *en lille mus* ở câu 3 đổi thành **musene** ở câu 4?",
+        "o": [
+          "Lúc đầu **musen** mới xuất hiện trong cảnh (số ít bất định); sau đó ta biết những con **mus** đang lắng nghe (số nhiều xác định)",
+          "Vì 'musene' là số ít bất định",
+          "Vì 'mus' là từ loại *et*",
+          "Vì **musene** đã biến mất ở câu 4"
+        ],
+        "e": "**en lille mus** là **số ít bất định** (mới đến), còn **musene** là **số nhiều xác định** (nhóm đang lắng nghe đã biết)."
+      },
+      "gr3_s4": {
+        "p": "Tại sao **nogle mænd** ở **dạng bất định** trong khi *loftsdøren* ở **dạng xác định** trong câu 5?",
+        "o": [
+          "Vì **mændene** chưa biết/mới xuất hiện trong cảnh (bất định), còn **loftsdøren** thuộc về **loft** đã biết (xác định)",
+          "Vì 'mænd' là số ít",
+          "Vì 'loftsdør' là từ loại *et*",
+          "Vì ta đã biết tên của **mændene**"
+        ],
+        "e": "**nogle mænd** là những người mới đến chưa xác định (**số nhiều bất định**), còn **loftsdøren** thuộc về **loft** đã biết (**xác định**)."
+      },
+      "gr3_s5": {
+        "p": "Dòng nào cho thấy đầy đủ các dạng biến cách của **et loft**?",
+        "e": "**et loft** là danh từ trung tính (từ loại *et*) thêm *-er* ở số nhiều: **et loft → loftet → lofter → lofterne**."
+      },
+      "gr3_s6": {
+        "p": "Có điều gì đặc biệt ở **en mus** khi ở **số nhiều bất định**?",
+        "o": [
+          "Nó đều là 'mus' ở cả số ít và số nhiều: en mus → musen → mus → musene",
+          "Nó là 'muser' ở số nhiều",
+          "Nó là 'muset' ở dạng xác định",
+          "Nó chỉ có thể dùng ở số ít"
+        ],
+        "e": "**en mus → musen → mus → musene** (không thêm đuôi ở số nhiều bất định)."
+      },
+      "gr3_s7": {
+        "p": "Dòng nào cho thấy đầy đủ các dạng biến cách của **en dreng**?",
+        "e": "**en dreng → drengen → drenge → drengene** (từ loại *en* thêm *-e* ở số nhiều)."
+      },
+      "gr3_s8": {
+        "p": "Dạng **số ít bất định** và **số nhiều bất định** của **guldstjernen** là gì?",
+        "e": "Danh từ ghép lấy giống theo phần cuối (*en stjerne*): **en guldstjerne → guldstjernen → guldstjerner → guldstjernerne**."
+      },
+      "gr3_v1": {
+        "p": "**har set** và **har været** thuộc thì nào trên trục thời gian?",
+        "o": [
+          "Thì hiện tại hoàn thành (førnutid) — nhìn lại cuộc đời cho đến HIỆN TẠI",
+          "Thì hiện tại (nutid) — đang xảy ra ngay lúc này",
+          "Thì quá khứ (datid) — không có trợ động từ",
+          "(Thì tương lai)"
+        ],
+        "e": "**har + quá khứ phân từ** (*har set, har været*) là **thì hiện tại hoàn thành (førnutid)**."
+      },
+      "gr3_v2": {
+        "p": "Dạng thì hiện tại của **at hugge** là gì?",
+        "e": "*at hugge* → **hugger** (hiện tại) → **huggede** (quá khứ) → **har hugget** (hiện tại hoàn thành)."
+      },
+      "gr3_a1": {
+        "p": "Trái nghĩa của **mørk** là gì?",
+        "e": "**mørk** (*loftet*) ⟷ **lys** (*forårsgården*)."
+      },
+      "gr3_a2": {
+        "p": "Trái nghĩa của **grim** là gì?",
+        "e": "Sự tương phản trong câu chuyện là **smuk ⟷ grim**."
+      },
+      "gr3_adv1": {
+        "p": "Trái nghĩa của **aldrig** là gì?",
+        "e": "**aldrig** (0%) ⟷ **altid** (100%)."
+      },
+      "gr3_pro1": {
+        "p": "Tại sao ở đây dùng **mig** mà không dùng **jeg**?",
+        "o": [
+          "Vì 'de' là chủ ngữ, còn **træet** là tân ngữ (nhận hành động)",
+          "Vì 'mig' là dạng chủ ngữ",
+          "Vì 'jeg' không thể dùng để nói về **foråret**",
+          "Vì 'mig' là số nhiều"
+        ],
+        "e": "**de** thực hiện hành động (chủ ngữ), còn **mig** nhận hành động (tân ngữ)."
+      },
+      "gr3_pro2": {
+        "p": "Ở câu 1: vai trò ngữ pháp của **der** ở đây là gì?",
+        "o": [
+          "Nó chỉ địa điểm (**loftet**) đóng vai trò chủ ngữ giả",
+          "Nó chỉ **de to drenge**",
+          "Nó là một động từ ở thì quá khứ",
+          "Nó biểu thị thì tương lai"
+        ],
+        "e": "**der** chỉ địa điểm/bối cảnh (**loftet**) như một chủ ngữ giả."
+      },
+      "gr3_conn1": {
+        "p": "Ở câu 5: **Da** và **endelig** cho thấy mối liên kết ngữ pháp gì?",
+        "o": [
+          "Một thời điểm trong quá khứ sau một thời gian dài chờ đợi (1 ──▶ 2)",
+          "Sự lựa chọn giữa hai thứ (⑂)",
+          "Nguyên nhân/lý do (= fordi) (══▶)"
+        ],
+        "e": "**Da** đánh dấu một bước ngoặt duy nhất trong quá khứ (1 ──▶ 2), còn **endelig** đánh dấu sự kết thúc của chờ đợi dài."
+      },
+      "gr3_conn2": {
+        "p": "Ở câu 3: **indtil** có vai trò ngữ pháp gì ở đây?",
+        "o": [
+          "Cho thấy khoảng thời gian kéo dài đến một bước ngoặt (───▶ ●)",
+          "Cho thấy hai thứ gộp lại với nhau (+)",
+          "Cho thấy sự tương phản (⇄)"
+        ],
+        "e": "**indtil** kéo dài khoảng thời gian cho đến một bước ngoặt (───▶ ●)."
+      },
+      "gr3_conn3": {
+        "p": "Ở câu 6: **men** có vai trò ngữ pháp gì ở đây?",
+        "o": [
+          "Chuyển hướng sang sự tương phản / thất vọng (⇄)",
+          "Giải thích nguyên nhân/lý do (══▶)",
+          "Chỉ thêm vào cùng một loại thông tin (+)"
+        ],
+        "e": "Đầu tiên chuyển sang hiện tại (**Nu**), sau đó **men** đảo ngược hướng đi (⇄)."
+      },
+      "gr3_conn4": {
+        "p": "Chọn từ nối thời gian cho một sự kiện đơn lẻ trong quá khứ (1 ──▶ 2):",
+        "e": "Một thời điểm cụ thể trong quá khứ (1 ──▶ 2) → **Da**."
+      },
+      "gr3_conn5": {
+        "p": "Chọn từ nối cho hai hành động xảy ra đồng thời (══):",
+        "e": "Hai hành động xảy ra vào cùng một thời điểm (══) → **mens**."
+      },
+      "gr3_conn6": {
+        "p": "Chọn từ nối cho khoảng thời gian kéo dài đến một bước ngoặt (───▶ ●):",
+        "e": "Khoảng thời gian kéo dài cho đến một bước ngoặt (───▶ ●) → **indtil**."
+      }
+    },
+    "reflection": {
+      "q1": {
+        "q": "Cái cây phớt lờ **solen** và **luften** vì nó luôn muốn nhiều hơn. Bạn có thấy chính mình giống vậy không — hay thực ra muốn nhiều hơn lại là điều tốt?",
+        "labels": [
+          "Góc nhìn của bạn",
+          "Điều gì xảy ra",
+          "Sắc thái / hệ quả",
+          "Ý kết"
+        ],
+        "chips": [
+          [
+            "Tôi có thể đồng cảm với cái cây, vì",
+            "Thực ra tôi hơi không đồng ý với câu chuyện cổ tích, vì",
+            "Trong cuộc sống hằng ngày của tôi thường xảy ra việc",
+            "Một mặt tôi hiểu cái cây, nhưng",
+            "Với tôi đó không chỉ là sự chờ đợi, vì"
+          ],
+          [
+            "tôi nghĩ đến mục tiêu tiếp theo nhiều hơn là hôm nay",
+            "ta cần phải lên kế hoạch cho tương lai",
+            "tôi quên để ý đến những điều nhỏ bé",
+            "ước mơ mang lại năng lượng để học những điều mới",
+            "tôi thường bận rộn với bước tiếp theo"
+          ],
+          [
+            "và rồi thời gian trôi qua mà bạn không hề nhận ra",
+            "nhưng không có mục tiêu thì bạn cũng chỉ đứng yên một chỗ",
+            "dù cuộc sống hằng ngày thực ra đã đủ tốt rồi",
+            "nên có lẽ quan trọng nhất vẫn là sự cân bằng",
+            "và bạn hiếm khi cảm thấy hoàn toàn hài lòng"
+          ],
+          [
+            "— đặc biệt là khi bạn đang bận rộn.",
+            "dù nói thì dễ hơn làm.",
+            "trong một xã hội mà bạn luôn phải tiến về phía trước.",
+            "và thật khó để dừng lại một chút.",
+            "(không thêm)"
+          ]
+        ]
+      },
+      "q2": {
+        "q": "Vào đêm Giáng Sinh mọi người đều ngưỡng mộ **træet** — nhưng đến mùa xuân chính cậu bé đó lại gọi nó là »det grimme, gamle juletræ«. Chúng ta để người khác quyết định giá trị của mình đến mức nào?",
+        "labels": [
+          "Góc nhìn của bạn",
+          "Điều gì xảy ra",
+          "Sắc thái / hệ quả",
+          "Ý kết"
+        ],
+        "chips": [
+          [
+            "Tôi nghĩ rằng hầu hết mọi người",
+            "Thật khó để không bận tâm khi",
+            "Ngày nay ta thấy điều này rất rõ, vì",
+            "Với tôi điều quan trọng là phải nhớ rằng",
+            "Thật lòng mà nói, chính tôi cũng cảm thấy rằng"
+          ],
+          [
+            "bị ảnh hưởng mạnh bởi lời khen và lời chê",
+            "người khác đánh giá chúng ta qua ngoại hình, quần áo hay địa vị",
+            "sự nổi tiếng và chú ý cũng biến mất nhanh không kém",
+            "chúng ta thường so sánh mình với người khác trên mạng xã hội",
+            "bạn bị đo đếm bằng những gì bạn thể hiện được ngay lúc này"
+          ],
+          [
+            "và rồi bạn quên mất mình thực sự là ai",
+            "nhưng chúng ta cũng cần được người khác nhìn nhận",
+            "dù vẻ hào nhoáng bên ngoài nhanh chóng mất giá trị",
+            "nên giá trị bản thân không thể chỉ dựa vào ý kiến người khác",
+            "và điều đó tạo ra rất nhiều áp lực trong đời sống hằng ngày"
+          ],
+          [
+            "nếu bạn không cẩn thận.",
+            "đặc biệt là khi bạn mới đến một nơi nào đó.",
+            "nhưng cần có thời gian để học được điều đó.",
+            "giống như với **træet** ngoài sân vậy.",
+            "(không thêm)"
+          ]
+        ]
+      },
+      "q3": {
+        "q": "Chỉ khi kể cho **musene** về quá khứ, nó mới nghĩ: »Ja, det var faktisk dejlige tider.« Tại sao chúng ta thường chỉ thấy giá trị của một giai đoạn khi nó đã qua đi?",
+        "labels": [
+          "Góc nhìn của bạn",
+          "Lý do / cơ chế",
+          "Sắc thái / quan điểm",
+          "Ý kết"
+        ],
+        "chips": [
+          [
+            "Tôi nghĩ điều đó xảy ra vì",
+            "Khi bạn đang ở giữa một giai đoạn,",
+            "Điều rất đỗi con người là",
+            "Trong cuộc sống của riêng mình tôi đã trải nghiệm rằng",
+            "Chỉ khi có điều gì đó thay đổi,"
+          ],
+          [
+            "bạn coi cuộc sống bình yên hằng ngày là điều hiển nhiên",
+            "bạn chủ yếu chỉ chú ý đến những gì còn thiếu",
+            "bạn quá bận rộn để thực sự cảm nhận nó",
+            "sau này bạn mới có thứ để so sánh",
+            "bạn chỉ nhìn thấy toàn cảnh khi kể lại câu chuyện"
+          ],
+          [
+            "và sau đó bạn thường nhớ rõ hơn những phần tốt đẹp",
+            "dù khoảng thời gian đó có thể cũng từng khó khăn khi nó diễn ra",
+            "nên nỗi nhớ khiến quá khứ trở nên rõ ràng hơn",
+            "và điều đó thực sự có thể giúp ta nhìn rõ hiện tại hơn",
+            "nhưng bạn cũng không thể lúc nào cũng chỉ nghĩ về nó"
+          ],
+          [
+            "khi nhìn lại.",
+            "khi một chương mới bắt đầu.",
+            "và hầu như ai cũng biết cảm giác đó.",
+            "giống như **træet** trên gác mái vậy.",
+            "(không thêm)"
+          ]
+        ]
+      },
+      "q4": {
+        "q": "Cuối cùng **karlen** chặt **træet** thành từng mảnh, và nó thở dài: »Forbi, forbi!« Tại sao H.C. Andersen lại kết thúc câu chuyện phũ phàng như vậy — liệu nó có hiệu quả hơn một cái kết có hậu không?",
+        "labels": [
+          "Quan điểm của bạn",
+          "Lý do",
+          "Bài học rút ra",
+          "Ý kết"
+        ],
+        "chips": [
+          [
+            "Tôi nghĩ cái kết phũ phàng tạo ấn tượng mạnh, vì",
+            "Tôi không thực sự thích cái kết này, nhưng",
+            "Một cái kết có hậu sẽ không hợp ở đây, vì",
+            "H.C. Andersen làm cái kết lạnh lùng như vậy, vì",
+            "Với tôi cái kết không chỉ buồn, vì"
+          ],
+          [
+            "sau đó bạn nhớ câu chuyện lâu hơn nhiều",
+            "cuộc sống không phải lúc nào cũng kết thúc đẹp đẽ và công bằng",
+            "nó cho thấy thời gian đã lãng phí sẽ không quay lại",
+            "nó buộc người đọc phải tiếp tục suy ngẫm",
+            "nó phá vỡ khuôn mẫu truyện cổ tích ngọt ngào thông thường"
+          ],
+          [
+            "và vì thế câu chuyện vẫn luôn mang tính thời sự",
+            "dù tôi vẫn mong cái cây có một cơ hội mới",
+            "để bạn mang theo sự nghiêm túc ấy ra khỏi trang sách",
+            "và điều đó khiến toàn bộ câu chuyện chân thực hơn",
+            "nhưng nó cũng để lại một cảm giác lạnh lẽo"
+          ],
+          [
+            "thay vì một bài học đạo đức dễ dãi.",
+            "cả với độc giả trưởng thành ngày nay.",
+            "mà bạn thực sự không thể quên.",
+            "và có lẽ đó chính là dụng ý của tác giả.",
+            "(không thêm)"
+          ]
+        ]
+      }
+    }
+  },
+  "th": {
+    "ui": {
+      "tag": "TH",
+      "supportOn": "ตัวช่วย: เปิด",
+      "daOnly": "ภาษาเดนมาร์กเท่านั้น",
+      "tasksTitle": "แบบฝึกหัดประจำฉาก & นักสืบ",
+      "tasksSubtitle": "ฝึกคำศัพท์และส่วนประกอบของประโยคจากฉากนี้:",
+      "inTextAbove": "ในข้อความด้านบน:",
+      "reflTitle": "คำถามชวนคิด",
+      "reflIntro": "ใช้การกระทำและความคิดของต้นสนเพื่อสะท้อนถึงวิถีชีวิตของคุณเอง คลิกข้อความใน 4 กล่อง — หรือเขียนคำตอบของคุณเองลงบนเส้นด้านล่าง",
+      "reflWritePrompt": "บรรทัดของคุณเอง — เขียนคำตอบส่วนตัวเป็นภาษาเดนมาร์กที่นี่ (บันทึกอัตโนมัติ)",
+      "reflDrawerLabel": "คำถามชวนคิด · 4 ข้อคิด"
+    },
+    "diagrams": {
+      "d0": "จบลงแล้วในอดีต — กาลหลักที่ใช้เล่าเรื่อง (var, havde, fortalte, sagde, red)",
+      "d1": "เกิดขึ้นก่อนหน้านี้ แต่ยังเกี่ยวข้องกับปัจจุบัน (har sagt)",
+      "d2": "กำลังเกิดขึ้นตอนนี้ — ใช้ในคำพูดโดยตรง (tager, taler, vinder, er, får)",
+      "d3": "แผนหรือความตั้งใจในอนาคต — ภาษาเดนมาร์กใช้ \"skal\" หรือ \"vil\" (skal finde, vil)",
+      "d4": "ใช้เมื่อสิ่งนั้นเป็นสิ่งใหม่ในเรื่อง หรือเป็นหนึ่งในหลายสิ่ง — คำนำหน้านามอยู่ข้างหน้า (en gård, en hest, en ged, et slot)",
+      "d5": "ใช้เมื่อเรารู้จักสิ่งของ/บุคคลนั้นแล้ว — คำนำหน้านามย้ายไปอยู่ท้ายคำ (gården, geden, slottet, Kongen, Faren, vejen)",
+      "d6": "ผู้กระทำ — มักอยู่หน้าคำกริยาหรือติดกับคำกริยา (Jeg taler, Han red, Hun vil, Du får, De lo)",
+      "d7": "ผู้ถูกกระทำ — อยู่หลังคำกริยาหรือคำบุพบท (giv mig, lo af ham, vinder hende, fortalte dem)",
+      "d8": "อธิบาย 1 คนหรือ 1 สิ่งในรูปเอกพจน์ไม่ชี้เฉพาะ (en gammel gård, jeg er klog, altid glad, god)",
+      "d9": "คำคุณศัพท์เติม -e ในรูปพหูพจน์ (tre kloge sønner, store ting, fine heste) หรือรูปชี้เฉพาะ (den gamle far)",
+      "d10": "เปรียบเทียบระดับ: ขั้นปกติ (god), ขั้นกว่า (bedre), ขั้นสูงสุด (bedst — \"Den, som taler bedst\")",
+      "d11": "ตอบคำถาม ที่ไหน หรือ ไปที่ไหน (Ude på landet, der, trådte frem, red af sted)",
+      "d12": "ตอบคำถาม เมื่อไร หรือ บ่อยแค่ไหน (Da trådte mellembror frem, altid glad)",
+      "d13": "ตอบคำถาม มากแค่ไหน หรือ อย่างไร (så kloge, meget klog, sagde stolt, lo højt)",
+      "d14": "คำวิเศษณ์สั้นๆ ที่ใช้ปฏิเสธหรือเพิ่มน้ำเสียง/ทัศนคติ (ikke, også, alligevel)",
+      "d15": "บอกเวลาว่าเกิดเมื่อไร เกิดอะไรต่อไป หรือเกิดพร้อมกัน (da, nu, så, før, efter, pludselig, indtil, mens, endelig)",
+      "d16": "พลิกทิศทาง (men: ขัดแย้ง ⇄) หรือแสดงทางเลือกระหว่างสองอย่าง (eller: ทางแยก ⑂)",
+      "d17": "อธิบายเหตุผลว่าทำไมจึงเกิด (for, for at) หรือผลลัพธ์ของบางสิ่ง (så)",
+      "d18": "เชื่อมคำหรือการกระทำที่เท่าเทียมกันสองอย่างในระดับเดียวกัน (og: +)"
+    },
+    "catDescs": {
+      "s1_detektiv": "ดูภาพวาดป่าทั้งสามช่วงเวลา แล้วตอบเป็นภาษาเดนมาร์ก:",
+      "s1_substantiver": "ข้อ 1–4 ฝึกเหตุผลว่าทำไมข้อความจึงใช้รูปชี้เฉพาะหรือไม่ชี้เฉพาะ ข้อ 5–8 ฝึกการผันคำนาม:",
+      "s1_verber": "ใช้เส้นเวลาด้านบนเพื่อฝึกอดีตกาล ปัจจุบันกาลสมบูรณ์ ปัจจุบันกาล ประโยคคำสั่ง และรูปถูกกระทำในฉากที่ 1:",
+      "s1_adjektiver": "ใช้แผนภาพคำคุณศัพท์ด้านบนเพื่อฝึกรูปเดิม, -t, -e และการเปรียบเทียบในฉากที่ 1:",
+      "s1_adverbier": "ใช้แผนภาพ 4 บทบาทด้านบน (สถานที่, เวลา, ระดับและลักษณะ, คำเล็กๆ) ในฉากที่ 1:",
+      "s1_pronominer": "ฝึกประธานเทียบกับกรรม, den เทียบกับ det และสรรพนามสะท้อนในฉากที่ 1 และประโยคใหม่:",
+      "s2_detektiv": "ดูภาพห้องนั่งเล่นคืนวันคริสต์มาสอีฟ แล้วตอบเป็นภาษาเดนมาร์ก:",
+      "s2_substantiver": "ข้อ 1–4 ฝึกเหตุผลว่าทำไมข้อความในฉากที่ 2 จึงใช้รูปชี้เฉพาะหรือไม่ชี้เฉพาะ ข้อ 5–8 ฝึกการผันคำนาม:",
+      "s2_verber": "ใช้เส้นเวลาด้านบนเพื่อฝึกอดีตกาล (←), อนาคตกาล และรูปถูกกระทำในฉากที่ 2:",
+      "s2_adjektiver": "ใช้แผนภาพคำคุณศัพท์ด้านบนเพื่อฝึกพหูพจน์ (-e), lille/små และการเปรียบเทียบในฉากที่ 2:",
+      "s2_adverbier": "ใช้แผนภาพ 4 บทบาทด้านบน (สถานที่, เวลา, ระดับและลักษณะ, คำเล็กๆ) ในฉากที่ 2:",
+      "s2_pronominer": "ฝึกสรรพนามประธานและกรรมในฉากที่ 2 และประโยคชีวิตประจำวันใหม่:",
+      "s3_detektiv": "ดูห้องใต้หลังคามืด (ซ้าย) และลานบ้านฤดูใบไม้ผลิที่สว่างสดใส (ขวา) แล้วตอบเป็นภาษาเดนมาร์ก:",
+      "s3_substantiver": "ข้อ 1–4 ฝึกเหตุผลว่าทำไมข้อความในฉากที่ 3 จึงใช้รูปชี้เฉพาะหรือไม่ชี้เฉพาะ ข้อ 5–8 ฝึกการผันคำนาม:",
+      "s3_verber": "ฝึกอดีตกาล ปัจจุบันกาลสมบูรณ์ และปัจจุบันกาลในฉากที่ 3:",
+      "s3_adjektiver": "ฝึกคำตรงข้ามในฉากที่ 3 (**mørk ⟷ lys**, **smuk ⟷ grim**):",
+      "s3_adverbier": "ฝึกคำวิเศษณ์บอกเวลา (**aldrig**, **endelig**, **igen**) ในฉากที่ 3:",
+      "s3_pronominer": "ฝึกสรรพนามประธานและกรรม (**de / mig / du / han**) ในฉากที่ 3:"
+    },
+    "questions": {
+      "gr1_d1": {
+        "p": "เด็กๆ มีอะไรอยู่ในตะกร้าข้างต้นสนน้อย?",
+        "e": "ในฤดูร้อน เด็กๆ นั่งข้างต้นสนน้อยพร้อมตะกร้าที่เต็มไปด้วยผลเบอร์รี"
+      },
+      "gr1_d2": {
+        "p": "ต้นสนเปลี่ยนแปลงอย่างไรจากกรอบซ้ายไปกรอบขวา?",
+        "e": "ภาพทั้งสามกรอบแสดงเวลาที่ผ่านไป จากต้นไม้สูงเท่าหัวเข่าในฤดูร้อนกลายเป็นต้นสนสูงใหญ่สง่างามในเดือนธันวาคม"
+      },
+      "gr1_d3": {
+        "p": "กระต่ายป่าน้อยสีน้ำตาลกำลังทำอะไรในหิมะ?",
+        "e": "กระต่ายกระโดดข้ามยอดต้นสนน้อยไปเลย — ซึ่งทำให้ต้นไม้โกรธมาก!"
+      },
+      "gr1_d4": {
+        "p": "ใครนั่งอยู่บนกิ่งไม้และเล่าเรื่องห้องนั่งเล่นที่ตกแต่งสวยงาม?",
+        "e": "นกกระจอกน้อยส่งเสียงเจื้อยแจ้วและเล่าเรื่องห้องนั่งเล่นที่อบอุ่นและตกแต่งอย่างสวยงาม"
+      },
+      "gr1_d5": {
+        "p": "ชายสองคนที่ถือขวานกำลังทำอะไรใกล้เกวียนเทียมม้า?",
+        "e": "ในวันเดือนธันวาคมที่หนาวเย็น ชายเหล่านั้นโค่นต้นสนหนุ่มแล้วขนขึ้นเกวียน"
+      },
+      "gr1_s1": {
+        "p": "ทำไมประโยคแรกสุดจึงใช้ **รูปชี้เฉพาะ** (*skoven*) ทั้งที่ยังไม่เคยกล่าวถึงมาก่อน?",
+        "o": [
+          "เป็นกลวิธีทางวรรณกรรม: ผู้เขียนดึงเราเข้าสู่ฉากทันทีเพราะทุกคนรู้จัก **en skov**",
+          "เพราะคำนี้ในภาษาเดนมาร์กต้องอยู่ในรูปชี้เฉพาะเสมอ",
+          "เพราะมี **skove** หลายแห่งในประโยค",
+          "เพราะ 'skoven' เป็นคำประเภท *et*"
+        ],
+        "e": "การใช้ **รูปชี้เฉพาะ** (*skoven*) ตั้งแต่แรกเป็นเทคนิคการเล่าเรื่องสุดคลาสสิก: ทุกคนรู้จัก **en skov** จึงดึงผู้อ่านเข้าสู่ฉากได้ทันที"
+      },
+      "gr1_s2": {
+        "p": "ทำไมผู้เขียนจึงเปลี่ยนไปใช้ **รูปไม่ชี้เฉพาะ** (*et lille, smukt grantræ*) ทันทีหลัง *Ude i skoven*?",
+        "o": [
+          "เพราะ **grantræet** เป็นสิ่งใหม่สำหรับผู้อ่าน — เราพบมันเป็นครั้งแรก",
+          "เพราะเรารู้จัก **grantræet** ดีอยู่แล้ว",
+          "เพราะมี **grantræer** หลายต้นยืนอยู่ด้วยกัน",
+          "เพราะ 'grantræ' ไม่สามารถอยู่ในรูปชี้เฉพาะได้"
+        ],
+        "e": "เมื่อแนะนำตัวละครหรือสิ่งของใหม่เป็นครั้งแรก ภาษาเดนมาร์กใช้ **รูปไม่ชี้เฉพาะ** (*et lille, smukt grantræ*)"
+      },
+      "gr1_s3": {
+        "p": "ทำไม *et lille grantræ* ในประโยคที่ 1 จึงเปลี่ยนเป็น **grantræet** ในประโยคที่ 5?",
+        "o": [
+          "เพราะตอนนี้เรารู้จัก **træet** จากเรื่องแล้ว (รู้จักแล้ว → รูปชี้เฉพาะ)",
+          "เพราะจู่ๆ มี **grantræer** หลายต้น",
+          "เพราะ 'grantræet' เป็นคำกริยาในอดีตกาล",
+          "เพราะ 'grantræ' ต้องเติม -et เสมอ"
+        ],
+        "e": "สิ่งใหม่ใช้ **รูปไม่ชี้เฉพาะ** (*et grantræ*) เมื่อเป็นที่รู้จักในเรื่องแล้ว ภาษาเดนมาร์กจะเปลี่ยนเป็น **รูปชี้เฉพาะ** (*grantræet*)"
+      },
+      "gr1_s4": {
+        "p": "ทำไม *sneen* จึงอยู่ใน **รูปชี้เฉพาะ** ขณะที่ *en lille hare* อยู่ใน **รูปไม่ชี้เฉพาะ** ในประโยคที่ 6?",
+        "o": [
+          "**Sneen** เป็นส่วนหนึ่งตามธรรมชาติของ **vinteren** (รู้จักแล้ว → ชี้เฉพาะ) ส่วน **haren** เพิ่งปรากฏใหม่ในฉาก (ไม่ชี้เฉพาะ)",
+          "เพราะ 'sne' เป็นพหูพจน์ และ 'hare' เป็นเอกพจน์",
+          "เพราะ 'hare' เป็นคำประเภท *et*",
+          "เพราะ **haren** ถูกกล่าวถึงแล้วในประโยคที่ 1"
+        ],
+        "e": "**sneen** เป็นส่วนที่คุ้นเคยของฤดูหนาว (**ชี้เฉพาะ**) ส่วน **en lille hare** เข้ามาในฉากในฐานะสิ่งใหม่ (**ไม่ชี้เฉพาะ**)"
+      },
+      "gr1_s5": {
+        "p": "รูป **เอกพจน์ชี้เฉพาะ** ของ **et grantræ** คืออะไร?",
+        "e": "**et grantræ** เป็นคำนามเพศกลาง (คำประเภท *et*) ดังนั้นจึงเติม **-et** ต่อท้าย: **grantræet**"
+      },
+      "gr1_s6": {
+        "p": "แถวใดแสดงการผันรูปที่ครบถ้วนของ **et år** (เอกพจน์ → เอกพจน์ชี้เฉพาะ → พหูพจน์ → พหูพจน์ชี้เฉพาะ)?",
+        "e": "คำนามเพศกลางสั้นๆ อย่าง **et år** และ **et bær** ไม่เติมส่วนท้ายในรูปพหูพจน์ไม่ชี้เฉพาะ: *et år → tre år → årene*"
+      },
+      "gr1_s7": {
+        "p": "รูป **เอกพจน์ไม่ชี้เฉพาะ** ของพหูพจน์อปกติ **børn** และ **mænd** คืออะไร?",
+        "e": "ทั้ง **et barn → børn** และ **en mand → mænd** เป็นพหูพจน์อปกติที่เปลี่ยนสระ"
+      },
+      "gr1_s8": {
+        "p": "แถวใดแสดงการผันรูปที่ครบถ้วนของ **en hare**?",
+        "e": "คำประเภท *en* ที่ลงท้ายด้วย *-e* ผันตามกฎปกติ: **en hare → haren → harer → harerne**"
+      },
+      "gr1_v1": {
+        "p": "**stod**, **havde** และ **voksede** อยู่ในกาลใดบนเส้นเวลา — และทำไม?",
+        "o": [
+          "อดีตกาล (datid) — เพราะเรื่องราวถูกเล่าในฐานะสิ่งที่จบลงแล้วในอดีต",
+          "ปัจจุบันกาล (nutid) — เพราะกำลังเกิดขึ้นตอนนี้",
+          "ปัจจุบันกาลสมบูรณ์ (førnutid) — เพราะมี 'har' อยู่ข้างหน้า",
+          "(อนาคตกาล) — เพราะจะเกิดขึ้นทีหลัง"
+        ],
+        "e": "**stod**, **havde** และ **voksede** คือ **อดีตกาล (datid)** — กาลสำหรับเล่าเรื่องทางด้านซ้ายของเส้นเวลา"
+      },
+      "gr1_v2": {
+        "p": "ทำไมข้อความจึงเปลี่ยนจาก **sagde** เป็น **er**?",
+        "o": [
+          "ผู้เล่าเรื่องบรรยายด้วยอดีตกาล (**sagde**) ส่วนผู้พูดพูดถึงปัจจุบันของตนเองด้วยปัจจุบันกาล (**er**)",
+          "ทั้งสองคำอยู่ในอดีตกาล",
+          "'er' ใช้สำหรับอนาคตกาลในภาษาเดนมาร์ก",
+          "'sagde' เป็นปัจจุบันกาล และ 'er' เป็นอดีตกาล"
+        ],
+        "e": "ผู้เล่าเรื่องใช้ **อดีตกาล** (*sagde*) ส่วนคำพูดในเครื่องหมายคำพูดใช้ **ปัจจุบันกาล** (*er*) เพราะกำลังเกิดขึ้นตอนนั้นสำหรับผู้พูด"
+      },
+      "gr1_v3": {
+        "p": "**har set** (ปัจจุบันกาลสมบูรณ์) สื่อถึงอะไรในที่นี้?",
+        "o": [
+          "ประสบการณ์จากก่อนหน้านี้ที่ยังคงเป็นจริงในตอนนี้",
+          "สิ่งที่พวกเขาจะทำในวันพรุ่งนี้เท่านั้น",
+          "การกระทำในปัจจุบันกาลที่ไม่มีกริยาช่วย",
+          "คำสั่ง (ประโยคคำสั่ง)"
+        ],
+        "e": "**ปัจจุบันกาลสมบูรณ์** (*har set*) สร้างสะพานเชื่อมจากอดีตมาจนถึง **ปัจจุบัน**"
+      },
+      "gr1_v4": {
+        "p": "**Glæd** เป็นรูปกริยาแบบใด และสร้างขึ้นอย่างไร?",
+        "o": [
+          "รูปคำสั่ง/เชิญชวน (imperative) — ตัด -e ท้ายคำออกจาก 'at glæde'",
+          "อดีตกาล — เพราะเกิดขึ้นเมื่อวาน",
+          "ปัจจุบันกาลสมบูรณ์ — เพราะไม่มี 'har'",
+          "คำนามเอกพจน์"
+        ],
+        "e": "**รูปคำสั่ง** ในภาษาเดนมาร์กสร้างโดยตัด *-e* ออกจากกริยารูปพื้นฐาน: *at glæde → **Glæd** dig!*"
+      },
+      "gr1_v5": {
+        "p": "รูปถูกกระทำ **bliver fældet** และ **pyntet** เน้นที่อะไร?",
+        "o": [
+          "เน้นที่สิ่งที่เกิดขึ้นกับ **træerne** — โดยไม่บอกว่าใครเป็นคนทำ",
+          "เน้นว่า **mændene** คือใคร",
+          "เน้นว่า **træerne** ทำสิ่งนั้นให้กันและกัน",
+          "เน้นว่าเกิดขึ้นในอดีตกาล"
+        ],
+        "e": "**bliver + กริยาช่อง 3** (*bliver fældet*) คือ **รูปถูกกระทำ (passive)** — เน้นสิ่งที่เกิดขึ้นกับ **træerne**"
+      },
+      "gr1_v6": {
+        "p": "รูปปัจจุบันกาลของ **lagde** (*at lægge*) คืออะไร?",
+        "e": "*at lægge* (การวาง) → **lægger** (ปัจจุบัน) → **lagde** (อดีต) → **har lagt** (ปัจจุบันสมบูรณ์) (ตรงข้ามกับ *at ligge → ligger → lå*)"
+      },
+      "gr1_a1": {
+        "p": "ทำไม **smukt** และ **stort** จึงเติม **-t** แต่ **god** ใน *en god plads* ไม่เติม?",
+        "o": [
+          "เพราะ 'et grantræ' และ 'et træ' เป็นคำประเภท *et* (เพศกลาง) ส่วน 'en plads' เป็นคำประเภท *en*",
+          "เพราะ 'smukt' และ 'stort' เป็นพหูพจน์",
+          "เพราะอยู่หลัง 'den'",
+          "เพราะเป็นขั้นสูงสุด"
+        ],
+        "e": "ในเอกพจน์ไม่ชี้เฉพาะ คำคุณศัพท์เติม **-t** หน้าคำนามเพศกลาง (*et*) (*et smukt grantræ*) แต่ไม่เติมหน้าคำนามประเภท *en* (*en god plads*)"
+      },
+      "gr1_a2": {
+        "p": "ทำไม **varme**, **friske** และ **unge** ต่างลงท้ายด้วย **-e** หลัง *den / det*?",
+        "o": [
+          "เพราะคำคุณศัพท์ในรูปชี้เฉพาะหลัง 'den / det / de' ต้องเติม -e เสมอ",
+          "เพราะมี **sol** มากกว่าหนึ่งดวง",
+          "เพราะเป็นขั้นกว่า",
+          "เพราะคำเหล่านี้เป็นคำกริยา"
+        ],
+        "e": "หลัง *den / det / de* คำคุณศัพท์จะใช้ **ส่วนท้ายชี้เฉพาะ -e** เสมอ ไม่ว่าคำนามจะเป็นเพศใด"
+      },
+      "gr1_a3": {
+        "p": "ทำไม **skarpe** และ **fulde** จึงลงท้ายด้วย **-e** ในที่นี้?",
+        "o": [
+          "เพราะ 'økser' และ 'kurve' เป็นพหูพจน์ (คำคุณศัพท์เติม -e ในรูปพหูพจน์)",
+          "เพราะเป็นคำประเภท *et* เอกพจน์",
+          "เพราะเป็นกริยาอปกติ",
+          "เพราะเป็นอดีตกาล"
+        ],
+        "e": "ใน **พหูพจน์** คำคุณศัพท์ภาษาเดนมาร์กเติม **-e**: *en skarp økse → skarpe økser*"
+      },
+      "gr1_a4": {
+        "p": "คำคุณศัพท์อปกติ **stor** ผันขั้นเปรียบเทียบอย่างไร?",
+        "e": "*Stor* เป็นคำอปกติที่เปลี่ยนสระ: **stor – større – størst**"
+      },
+      "gr1_a5": {
+        "p": "**dejligste** ใน *de dejligste ting* เป็นขั้นเปรียบเทียบระดับใด?",
+        "o": [
+          "ขั้นสูงสุด (superlative) เติม -e ในรูปชี้เฉพาะหลัง 'de'",
+          "ขั้นปกติ (positive)",
+          "ขั้นกว่า (comparative)",
+          "อดีตกาล"
+        ],
+        "e": "*dejlig – dejligere – dejligst* → หลัง *de* ขั้นสูงสุดจะเติม **-e**: *de **dejligste** ting*"
+      },
+      "gr1_a6": {
+        "p": "คำคุณศัพท์ตรงข้ามของ **ung** คืออะไร?",
+        "e": "สำหรับสิ่งมีชีวิต คู่ตรงข้ามคือ **ung ⟷ gammel** (เทียบกับ *ungdom ⟷ alderdom*)"
+      },
+      "gr1_adv1": {
+        "p": "ความแตกต่างระหว่าง **ind** และ **inde** ในภาษาเดนมาร์กคืออะไร?",
+        "o": [
+          "'ind' แสดงการเคลื่อนที่เข้าไปข้างใน (ไปไหน?) ส่วน 'inde' แสดงว่าอยู่ข้างในแล้ว (อยู่ที่ไหน?)",
+          "'ind' เป็นอดีตกาล และ 'inde' เป็นปัจจุบันกาล",
+          "'inde' ใช้เฉพาะในฤดูหนาว",
+          "ไม่มีความแตกต่างระหว่าง 'ind' และ 'inde'"
+        ],
+        "e": "ภาษาเดนมาร์กแยกการเคลื่อนที่ (**ind / ud / op / ned**) ออกจากตำแหน่งนิ่ง (**inde / ude / oppe / nede**)"
+      },
+      "gr1_adv2": {
+        "p": "**hen over** ตอบคำถามใดในแผนภาพ?",
+        "o": [
+          "ไปที่ไหน? (สถานที่ / ทิศทาง)",
+          "เมื่อไร? (เวลา)",
+          "มากแค่ไหน? (ระดับ)",
+          "การปฏิเสธ (คำเล็กๆ)"
+        ],
+        "e": "**hen over** แสดงทิศทางของการเคลื่อนที่ — ช่อง **สถานที่** ในแผนภาพ"
+      },
+      "gr1_adv3": {
+        "p": "**ofte** อยู่ตรงไหนบนมาตรวัดความถี่ระหว่าง *aldrig* (0%) และ *altid* (100%)?",
+        "o": [
+          "หลายครั้ง แต่ไม่ใช่ทุกครั้ง (ใกล้กับ 'altid')",
+          "0% ของเวลา (เหมือน 'aldrig')",
+          "100% ของเวลา (เหมือน 'altid')",
+          "เพียงครั้งเดียวเท่านั้น"
+        ],
+        "e": "มาตรวัดความถี่: *aldrig (0%) → sjældent → nogle gange → **ofte** → altid (100%)*"
+      },
+      "gr1_adv4": {
+        "p": "**så** และ **helt** มีบทบาทอะไรเมื่ออยู่หน้าคำคุณศัพท์?",
+        "o": [
+          "ระดับและลักษณะ — ใช้เน้นความเข้มข้นของคำคุณศัพท์ (มากแค่ไหน?)",
+          "เวลา — บอกว่าเกิดเมื่อไร",
+          "สถานที่ — บอกว่า **træet** ยืนอยู่ที่ไหน",
+          "คำเล็กๆ — ใช้ปฏิเสธประโยค"
+        ],
+        "e": "**så** และ **helt** อยู่หน้าคำคุณศัพท์เพื่อเพิ่มระดับความเข้มข้น (**ระดับและลักษณะ**)"
+      },
+      "gr1_adv5": {
+        "p": "**slet** เพิ่มความหมายอะไรหน้า *ikke* ใน *slet ikke*?",
+        "o": [
+          "เน้นการปฏิเสธให้หนักขึ้น — 0% (ปฏิเสธอย่างหนักแน่น)",
+          "ทำให้ประโยคเป็นบอกเล่า",
+          "แสดงความไม่แน่นอนเกี่ยวกับอนาคต",
+          "บอกสถานที่ใน **skoven**"
+        ],
+        "e": "**slet ikke** เป็นการปฏิเสธอย่างหนักแน่น — 0% (คำเล็กๆ ในแผนภาพ)"
+      },
+      "gr1_adv6": {
+        "p": "**spændt** มีบทบาทใดใน *spurgte spændt*?",
+        "o": [
+          "ระดับและลักษณะ — อธิบายว่า **grantræet** ถามอย่างไร",
+          "เวลา — ถามเมื่อไร",
+          "สถานที่ — ยืนอยู่ที่ไหน",
+          "คำเล็กๆ — การปฏิเสธ"
+        ],
+        "e": "**spændt** อธิบาย *ลักษณะ* ของการกระทำ → **ระดับและลักษณะ**"
+      },
+      "gr1_pro1": {
+        "p": "สำหรับ *et grantræ* (คำประเภท *et*) ข้อความใช้ **Det** แล้วสำหรับ *en hare* (คำประเภท *en*) เราใช้อะไร?",
+        "e": "คำนามเพศกลาง (*et*) ใช้ **det** (*et grantræ → det*); คำนามเพศร่วม (*en*) ใช้ **den** (*en hare → den*)"
+      },
+      "gr1_pro2": {
+        "p": "ใน *Børnene satte sig ved træet* คำว่า **sig** อ้างถึงใคร?",
+        "o": [
+          "ตัว **Børnene** เอง (ประธานของประโยค)",
+          "**Grantræet**",
+          "**De to skovhuggere**",
+          "**Gråspurvene**"
+        ],
+        "e": "**sig** เป็นสรรพนามสะท้อนบุรุษที่ 3 — จะย้อนกลับไปอ้างถึงประธานเสมอ (*Børnene*)"
+      },
+      "gr1_pro3": {
+        "p": "ทำไมข้อความจึงใช้ **dig** แทน **du** ในที่นี้?",
+        "o": [
+          "เพราะ 'dig' อยู่ในตำแหน่งกรรมหลังคำกริยา 'glæd'",
+          "เพราะ 'dig' เป็นรูปประธาน",
+          "เพราะ 'du' ใช้ในรูปพหูพจน์เท่านั้น",
+          "เพราะ 'dig' ใช้ในอดีตกาลเท่านั้น"
+        ],
+        "e": "ในตำแหน่งกรรมหลังคำกริยา ภาษาเดนมาร์กใช้ **dig** ไม่ใช่รูปประธาน *du*"
+      },
+      "gr1_pro4": {
+        "p": "เลือกสรรพนามที่ถูกต้องสำหรับช่องว่าง:",
+        "e": "**Gråspurvene** เป็นประธาน — จึงใช้รูปประธาน **vi** (ไม่ใช่ *os*)"
+      },
+      "gr1_pro5": {
+        "p": "เลือกสรรพนามที่ถูกต้องสำหรับช่องว่างในประโยคใหม่นี้:",
+        "e": "*Grantræet* เป็นประธาน และ **børnene** เป็นกรรมหลัง *hørte* — จึงใช้ **dem** (ไม่ใช่ *de*)"
+      },
+      "gr1_pro6": {
+        "p": "เลือกสรรพนามประธานและกรรมที่ถูกต้องสำหรับสองช่องว่าง:",
+        "e": "ช่องแรกเป็นรูปกรรมหลัง *mødte* (**mig**) ช่องสองเป็นรูปประธานหน้า *gik* (**vi**)"
+      },
+      "gr1_conn1": {
+        "p": "ในประโยคที่ 8: **men** มีบทบาททางไวยากรณ์อะไรในที่นี้?",
+        "o": [
+          "แสดงความขัดแย้ง (⇄): ทิศทางพลิกกลับ",
+          "แสดงเหตุผล (══▶): อธิบายว่าทำไม",
+          "แค่รวมสองสิ่งที่เท่าเทียมกัน (+)"
+        ],
+        "e": "**men** พลิกทิศทาง (⇄): ความขัดแย้งระหว่างสองอนุประโยค"
+      },
+      "gr1_conn2": {
+        "p": "ในประโยคที่ 5: **for** มีบทบาททางไวยากรณ์อะไรในที่นี้?",
+        "o": [
+          "เหตุผล/สาเหตุ (══▶): อธิบายว่าทำไม (= fordi)",
+          "ทางเลือก (⑂): สองตัวเลือก",
+          "เวลา (──▶): สิ่งที่เกิดขึ้นตามมา"
+        ],
+        "e": "**for** นำเข้าสู่เหตุผล/สาเหตุ (══▶)"
+      },
+      "gr1_conn3": {
+        "p": "ในประโยคที่ 3: **eller** มีบทบาททางไวยากรณ์อะไรในที่นี้?",
+        "o": [
+          "ทางเลือก / สองตัวเลือก (⑂)",
+          "เหตุผล/สาเหตุ (══▶)",
+          "จุดเวลาในอดีต (──▶)"
+        ],
+        "e": "**eller** แสดงทางแยกระหว่างสองตัวเลือก (⑂)"
+      },
+      "gr1_conn4": {
+        "p": "เลือกคำเชื่อมที่เหมาะกับความขัดแย้งนี้ (⇄):",
+        "e": "มีความขัดแย้ง (⇄) ระหว่างสองอนุประโยค → **men**"
+      },
+      "gr1_conn5": {
+        "p": "เลือกคำเชื่อมที่นำเข้าสู่เหตุผล (══▶):",
+        "e": "ประโยคนี้ให้เหตุผล/สาเหตุ (══▶) → **for**"
+      },
+      "gr1_conn6": {
+        "p": "เลือกคำเชื่อมที่แสดงทางเลือก (⑂):",
+        "e": "ทางเลือกระหว่างสองตัวเลือก (⑂) → **eller**"
+      },
+      "gr2_d1": {
+        "p": "ต้นคริสต์มาสตั้งอยู่ในอะไรบนพรม?",
+        "e": "ต้นสนตั้งอยู่ในถังไม้ใบใหญ่ที่เต็มไปด้วยทรายบนพรม"
+      },
+      "gr2_d2": {
+        "p": "มีอะไรวางอยู่ที่เท้าของผู้หญิงสองคนทางด้านซ้าย?",
+        "e": "ผู้หญิงสองคนนำตะกร้าหวายใบใหญ่ที่เต็มไปด้วยของประดับเข้ามาตกแต่งกิ่งไม้"
+      },
+      "gr2_d3": {
+        "p": "มีอะไรวางอยู่บนยอดสูงสุดของต้นคริสต์มาส?",
+        "e": "ดาวสีทองดวงใหญ่ส่องประกายอยู่บนยอดสูงสุดเหนือเทียนทั้งหมด"
+      },
+      "gr2_d4": {
+        "p": "เกิดอะไรขึ้นที่กิ่งล่างซ้ายกิ่งหนึ่งของต้นไม้?",
+        "e": "ต้นไม้สั่นเล็กน้อยด้วยความตื่นเต้น เทียนจึงลนกิ่งไม้เล็กน้อย — จะเห็นควันลอยขึ้นมาบางๆ"
+      },
+      "gr2_d5": {
+        "p": "เด็กๆ ทำอะไรเมื่อประตูบานคู่สูงใหญ่เปิดออก?",
+        "e": "กลุ่มเด็กๆ ที่มีความสุขวิ่งเข้ามาทางประตูอย่างร่าเริงและจับมือกันเต้นรำรอบต้นไม้"
+      },
+      "gr2_s1": {
+        "p": "ทำไม *en stor, varm stue* ในประโยคที่ 1 จึงเปลี่ยนเป็น **stuen** ในประโยคที่ 6?",
+        "o": [
+          "ในประโยคที่ 1 **stuen** เป็นสถานที่ใหม่ (ไม่ชี้เฉพาะ); ในประโยคที่ 6 เรารู้จัก **stuen** แล้ว (ชี้เฉพาะ)",
+          "เพราะจู่ๆ มี **stuer** หลายห้อง",
+          "เพราะ 'stue' เป็นคำประเภท *et*",
+          "เพราะ 'stuen' เป็นคำกริยา"
+        ],
+        "e": "เมื่อแนะนำครั้งแรก ภาษาเดนมาร์กใช้ **รูปไม่ชี้เฉพาะ** (*en stue*) เมื่อรู้จักแล้วจึงเปลี่ยนเป็น **รูปชี้เฉพาะ** (*stuen*)"
+      },
+      "gr2_s2": {
+        "p": "ทำไม **væggene** จึงอยู่ใน **รูปชี้เฉพาะ** ตั้งแต่ประโยคที่ 1 ทั้งที่ยังไม่เคยกล่าวถึงมาก่อน?",
+        "o": [
+          "เพราะทุก **stue** ย่อมมี **vægge** — พอพูดถึง **stuen** เราก็รู้จัก **vægge** ของมันทันที",
+          "เพราะ 'væg' ไม่สามารถอยู่ในรูปไม่ชี้เฉพาะได้เลย",
+          "เพราะมี **væg** เพียงด้านเดียวใน **stuen**",
+          "เพราะ 'væggene' เป็นเอกพจน์"
+        ],
+        "e": "เมื่อแนะนำห้อง (*en stue*) แล้ว ส่วนประกอบตามธรรมชาติของห้อง (*væggene*) ก็เป็นที่รู้จักโดยอัตโนมัติ → **รูปชี้เฉพาะ**"
+      },
+      "gr2_s3": {
+        "p": "ทำไม **toppen** เป็นรูปชี้เฉพาะ ขณะที่ **en stor guldstjerne** เป็นรูปไม่ชี้เฉพาะในประโยคที่ 4?",
+        "o": [
+          "**Træet** มี **top** เพียงยอดเดียว (รู้จักแล้ว → ชี้เฉพาะ) ส่วน **guldstjernen** ถูกกล่าวถึงครั้งแรก (ใหม่ → ไม่ชี้เฉพาะ)",
+          "เพราะมี **toppe** หลายยอดบน **træet**",
+          "เพราะ 'guldstjerne' เป็นคำประเภท *et*",
+          "เพราะ **guldstjernen** ถูกกล่าวถึงแล้วในประโยคที่ 1"
+        ],
+        "e": "**Træet** มี **top** เดียว (**toppen** = **ชี้เฉพาะ**) ส่วน **en stor guldstjerne** ถูกแนะนำเป็นครั้งแรก (**ไม่ชี้เฉพาะ**)"
+      },
+      "gr2_s4": {
+        "p": "ทำไม *en flok glade børn* ในประโยคที่ 6 จึงเปลี่ยนเป็น **Børnene** ในประโยคที่ 7?",
+        "o": [
+          "ตอนแรก **børnene** เพิ่งปรากฏใหม่ในฉาก (ไม่ชี้เฉพาะ); หลังจากนั้นเรารู้ชัดเจนว่าเป็น **børn** กลุ่มไหน (พหูพจน์ชี้เฉพาะ)",
+          "เพราะในประโยคที่ 7 เหลือ **barn** เพียงคนเดียว",
+          "เพราะ 'børn' ไม่มีรูปไม่ชี้เฉพาะ",
+          "เพราะเป็นคำคุณศัพท์"
+        ],
+        "e": "ตอนแรกกลุ่มนี้เป็นสิ่งใหม่ (*børn* = **พหูพจน์ไม่ชี้เฉพาะ**); ประโยคถัดมา **Børnene** (**พหูพจน์ชี้เฉพาะ**) อ้างกลับไปยังกลุ่มที่รู้จักแล้ว"
+      },
+      "gr2_s5": {
+        "p": "แถวใดแสดงการผันรูปที่ครบถ้วนของ **en balje**?",
+        "e": "คำประเภท *en* ที่ลงท้ายด้วย *-e* ผันตามกฎปกติ: **en balje → baljen → baljer → baljerne**"
+      },
+      "gr2_s6": {
+        "p": "แถวใดแสดงการผันรูปที่ครบถ้วนของ **en gren**?",
+        "e": "**en gren → grenen → grene → grenene** (คำประเภท *en* ที่เติม *-e* ในรูปพหูพจน์)"
+      },
+      "gr2_s7": {
+        "p": "แถวใดแสดงการผันรูปที่ครบถ้วนของ **et lys**?",
+        "e": "**et lys** เป็นคำนามเพศกลางสั้นๆ ที่ไม่เติมส่วนท้ายในพหูพจน์ไม่ชี้เฉพาะ: *et lys → hundrede lys → lysene*"
+      },
+      "gr2_s8": {
+        "p": "แถวใดแสดงการผันรูปที่ครบถ้วนของ **en dør**?",
+        "e": "**en dør → døren → døre → dørene** (คำประเภท *en* ที่เติม *-e* ในรูปพหูพจน์)"
+      },
+      "gr2_v1": {
+        "p": "ส่วนท้าย **-te** ใน **hængte**, **tændte** และ **brændte** แสดงกาลใดบนเส้นเวลา?",
+        "o": [
+          "อดีตกาล (datid) — จบลงแล้วในอดีต (←)",
+          "ปัจจุบันกาล (nutid) — กำลังเกิดขึ้นตอนนี้",
+          "ปัจจุบันกาลสมบูรณ์ (førnutid) — ใช้กริยาช่วย 'har'",
+          "(อนาคตกาล)"
+        ],
+        "e": "ส่วนท้าย **-te** (และ *-ede* เช่นใน *vågnede, dansede*) แสดง **อดีตกาล (datid)** ทางด้านซ้ายของเส้นเวลา"
+      },
+      "gr2_v2": {
+        "p": "**skal + stråle** แสดงอะไรเกี่ยวกับเวลา?",
+        "o": [
+          "แผนหรือความคาดหวังในอนาคต (อนาคตกาล)",
+          "สิ่งที่เกิดขึ้นเมื่อสัปดาห์ที่แล้ว",
+          "สิ่งที่จบลงไปแล้ว",
+          "อดีตกาล"
+        ],
+        "e": "ภาษาเดนมาร์กใช้ **skal + กริยารูปพื้นฐาน** เพื่อชี้ไปข้างหน้ายังเหตุการณ์ในอนาคตที่วางแผนไว้"
+      },
+      "gr2_v3": {
+        "p": "รูปปัจจุบันกาลของ **gjorde** (*at gøre*) คืออะไร?",
+        "e": "*at gøre* มีรูปปัจจุบันสั้นๆ คือ **gør** (ปัจจุบัน) → **gjorde** (อดีต) → **har gjort** (ปัจจุบันสมบูรณ์)"
+      },
+      "gr2_v4": {
+        "p": "รูปกริยาพื้นฐาน (*at + ...*) ของกริยาอดีตอปกติ **gik** และ **løb** คืออะไร?",
+        "e": "*at gå → går → **gik*** และ *at løbe → løber → **løb*** เป็นกริยาอปกติที่สำคัญที่สุดสองคำในภาษาเดนมาร์ก"
+      },
+      "gr2_v5": {
+        "p": "รูปปัจจุบันกาลของ **sang** และ **tog** คืออะไร?",
+        "e": "*at synge → **synger** → sang* และ *at tage → **tager** → tog*"
+      },
+      "gr2_v6": {
+        "p": "ทำไมจึงใช้รูปถูกกระทำ (**bliver pyntet**)?",
+        "o": [
+          "เพราะ **træet** ไม่ได้ตกแต่งตัวเอง — คนอื่นเป็นคนทำให้ **træet**",
+          "เพราะ **træet** ทำการกระทำนั้นด้วย **æbler** เอง",
+          "เพราะ 'bliver pyntet' เป็นอดีตกาล",
+          "เพราะเกิดขึ้นเมื่อวานแล้ว"
+        ],
+        "e": "**bliver + กริยาช่อง 3** (*bliver pyntet*) แสดงรูปถูกกระทำ: การกระทำเกิดขึ้น *กับ* **træet**"
+      },
+      "gr2_a1": {
+        "p": "ทำไม **bløde**, **fine** และ **røde** ต่างลงท้ายด้วย **-e**?",
+        "o": [
+          "เพราะขยายคำนามพหูพจน์ (คำคุณศัพท์เติม -e ในรูปพหูพจน์)",
+          "เพราะขยายคำประเภท *et* เอกพจน์",
+          "เพราะเป็นอดีตกาล",
+          "เพราะเป็นขั้นสูงสุด"
+        ],
+        "e": "ในรูปพหูพจน์ คำคุณศัพท์ภาษาเดนมาร์กเติม **-e**: *et rødt æble → røde æbler*, *et blødt tæppe → bløde tæpper*"
+      },
+      "gr2_a2": {
+        "p": "รูปเอกพจน์ของคำคุณศัพท์พหูพจน์อปกติ **små** คืออะไร?",
+        "e": "**lille** เปลี่ยนรูปทั้งหมดในพหูพจน์: *et **lille** lys* (เอกพจน์) → *mange **små** lys* (พหูพจน์)"
+      },
+      "gr2_a3": {
+        "p": "ทำไม **stor** จึงเติม **-e** ใน *de store døre*?",
+        "o": [
+          "เพราะเป็นทั้งพหูพจน์และรูปชี้เฉพาะหลัง 'de'",
+          "เพราะ 'dør' เป็นคำประเภท *et*",
+          "เพราะเป็นขั้นกว่า",
+          "เพราะเป็นคำกริยา"
+        ],
+        "e": "ทั้งพหูพจน์และรูปชี้เฉพาะ (*den/det/de*) ต้องเติม **-e**: *en stor dør → de **store** døre*"
+      },
+      "gr2_a4": {
+        "p": "**fin** ผันขั้นเปรียบเทียบอย่างไร?",
+        "e": "*Fin* ผันตามกฎปกติด้วย **-ere** และ **-est**: **fin – finere – finest**"
+      },
+      "gr2_a5": {
+        "p": "คำคุณศัพท์ตรงข้ามของ **blød** คืออะไร?",
+        "e": "คำตรงข้ามของ **blød** (*et blødt tæppe*) คือ **hård** (*et hårdt gulv*)"
+      },
+      "gr2_a6": {
+        "p": "คำคุณศัพท์ตรงข้ามของ **varm** คำใดที่เหมาะกับช่องว่าง?",
+        "e": "**varm** ⟷ **kold** (เติม *-e* หลัง *den*: *den **kolde** decemberdag*)"
+      },
+      "gr2_adv1": {
+        "p": "คำวิเศษณ์บอกสถานที่ตรงข้ามของ **oppe** คืออะไร?",
+        "e": "**oppe** (*i toppen*) ⟷ **nede** (*ved gulvet / baljen*)"
+      },
+      "gr2_adv2": {
+        "p": "ทำไม **inde** และ **ind** จึงต่างกันในที่นี้?",
+        "o": [
+          "'inde' = อยู่ในสถานที่นั้นแล้ว (อยู่ที่ไหน?); 'ind' = เคลื่อนที่เข้าไปในห้อง (ไปไหน?)",
+          "'ind' ใช้กับ **piger** เท่านั้น และ 'inde' ใช้กับ **træer** เท่านั้น",
+          "'inde' เป็นพหูพจน์ของ 'ind'",
+          "ไม่มีความแตกต่าง"
+        ],
+        "e": "รูปสั้น (**ind / op / ned**) = การเคลื่อนที่; รูปยาว (**inde / oppe / nede**) = ตำแหน่งนิ่ง"
+      },
+      "gr2_adv3": {
+        "p": "**stille** และ **højt** มีบทบาทใดในแผนภาพ?",
+        "o": [
+          "ระดับและลักษณะ — อธิบายว่า **børnene** ทำตัวอย่างไร",
+          "เวลา — เกิดขึ้นเมื่อไร",
+          "สถานที่ — ยืนอยู่ที่ไหน",
+          "คำเล็กๆ — การปฏิเสธ"
+        ],
+        "e": "ทั้ง **stille** และ **højt** ตอบคำถาม *อย่างไร?* → **ระดับและลักษณะ**"
+      },
+      "gr2_adv4": {
+        "p": "**helt** ทำหน้าที่อะไรใน *helt overvældet* และ *helt stille*?",
+        "o": [
+          "เพิ่มระดับความเข้มข้นเป็น 100% (ระดับและลักษณะ)",
+          "ปฏิเสธประโยค",
+          "บอกว่าบางอย่างเกิดขึ้นเมื่อวาน",
+          "แสดงทิศทางลงด้านล่าง"
+        ],
+        "e": "**helt** เป็นคำวิเศษณ์บอกระดับที่สื่อความเข้มข้น 100% (**ระดับและลักษณะ**)"
+      },
+      "gr2_adv5": {
+        "p": "**pludselig** สื่ออะไรเกี่ยวกับเวลาในที่นี้?",
+        "o": [
+          "อย่างไม่คาดคิดและในชั่วพริบตา",
+          "อย่างช้าๆ ตลอดหลายชั่วโมง",
+          "ทุกๆ วัน",
+          "ไม่เคยเลย"
+        ],
+        "e": "**pludselig** หมายถึงช่วงเวลาที่เกิดขึ้นกะทันหันโดยไม่คาดคิด"
+      },
+      "gr2_adv6": {
+        "p": "**måske** สื่อถึงอะไรในที่นี้?",
+        "o": [
+          "ความไม่แน่นอน / ความเป็นไปได้ (คำเล็กๆ)",
+          "ความแน่นอน 100%",
+          "การปฏิเสธ",
+          "สถานที่ใน **stuen**"
+        ],
+        "e": "**måske** แสดงความเป็นไปได้หรือความหวัง (คำเล็กๆ / ทัศนคติในแผนภาพ)"
+      },
+      "gr2_pro1": {
+        "p": "เลือกสรรพนามที่ถูกต้องสำหรับช่องว่าง:",
+        "e": "**Pigerne** เป็นผู้กระทำ (ประธาน) — จึงใช้รูปประธาน **De** (ไม่ใช่ *Dem*)"
+      },
+      "gr2_pro2": {
+        "p": "ทำไมประโยคที่ 2 ใช้ **Det** ไม่ใช่ *Den*?",
+        "o": [
+          "เพราะ 'et grantræ' เป็นคำประเภท *et* (เพศกลาง)",
+          "เพราะ 'balje' เป็นคำประเภท *et*",
+          "เพราะเป็นพหูพจน์",
+          "เพราะ 'den' ใช้กับคนเท่านั้น"
+        ],
+        "e": "**et grantræ** เป็นคำนามเพศกลาง (*et*) → แทนที่ด้วย **det**"
+      },
+      "gr2_pro3": {
+        "p": "เลือกสรรพนามที่ถูกต้องสำหรับช่องว่าง:",
+        "e": "**Grantræet** เป็นประธาน — จึงใช้รูปประธาน **jeg** (ไม่ใช่รูปกรรม *mig*)"
+      },
+      "gr2_pro4": {
+        "p": "เลือกสรรพนามที่ถูกต้องสำหรับช่องว่างในประโยคใหม่นี้:",
+        "e": "หลังคำบุพบท *til* (ตำแหน่งกรรม) ภาษาเดนมาร์กใช้รูปกรรม **dem** (ไม่ใช่ *de*)"
+      },
+      "gr2_pro5": {
+        "p": "เลือกสรรพนามประธานและกรรมที่ถูกต้องสำหรับสองช่องว่าง:",
+        "e": "ช่องแรกเป็นประธาน (**De** หน้า *tændte*) ช่องสองเป็นกรรมหลังกริยา (หลัง *gav*: **dem**)"
+      },
+      "gr2_pro6": {
+        "p": "เลือกสรรพนามกรรมและประธานที่ถูกต้องสำหรับสองช่องว่าง:",
+        "e": "กรรมหลัง *pyntede* (**mig**); ประธานหน้า *strålede* (**jeg**)"
+      },
+      "gr2_pro7": {
+        "p": "เลือกสรรพนามที่อ้างกลับถึง *en stor guldstjerne*:",
+        "e": "**en guldstjerne** เป็นคำนามเพศร่วม (*en*) → อ้างกลับด้วย **den**"
+      },
+      "gr2_pro8": {
+        "p": "ในประโยคที่ 5 มี **de** ปรากฏสองครั้ง **de** ทั้งสองคำหมายถึงอะไร?",
+        "o": [
+          "1. **de to piger** · 2. **de små lys**",
+          "ทั้งสองคำหมายถึง **grantræet**",
+          "1. **de små lys** · 2. **de to piger**",
+          "ทั้งสองคำหมายถึง **børnene**"
+        ],
+        "e": "**de** คำแรก (*sagde de*) หมายถึง **de to piger**; **de** คำที่สอง (*alle de små lys*) ชี้ไปที่ **lysene**"
+      },
+      "gr2_pro9": {
+        "p": "เลือกสรรพนามอ้างอิงที่ถูกต้องสำหรับ *en stor balje*, *et lille grantræ* และ *mange små lys*:",
+        "e": "**คำนาม en → den** (*balje*), **คำนาม et → det** (*grantræ*), **พหูพจน์ → de** (*lys*)"
+      },
+      "gr2_conn1": {
+        "p": "ในประโยคที่ 3: **Så** มีบทบาททางไวยากรณ์อะไรในที่นี้?",
+        "o": [
+          "แสดงขั้นตอนถัดไปในลำดับ (1 ──▶ 2)",
+          "แสดงความขัดแย้ง (⇄)",
+          "แสดงทางเลือกระหว่างสองอย่าง (⑂)"
+        ],
+        "e": "**Så** ขยับลำดับไปยังขั้นตอนถัดไป (1 ──▶ 2)"
+      },
+      "gr2_conn2": {
+        "p": "ในประโยคที่ 5: **så** มีบทบาททางไวยากรณ์อะไรในที่นี้?",
+        "o": [
+          "ผลลัพธ์ / ผลที่ตามมา (══▶)",
+          "ความขัดแย้ง (⇄)",
+          "ทางเลือก (⑂)"
+        ],
+        "e": "ในที่นี้ **så** นำเข้าสู่ผลลัพธ์/ผลที่ตามมา (══▶)"
+      },
+      "gr2_conn3": {
+        "p": "ในประโยคที่ 6: **Pludselig** และ **før** สร้างความเชื่อมโยงทางไวยากรณ์แบบใด?",
+        "o": [
+          "เวลาและลำดับ (──▶): การเปลี่ยนแปลงกะทันหัน + สิ่งที่เกิดขึ้นหลังจากนั้น",
+          "เหตุและผล (══▶)",
+          "ทางเลือกระหว่างสองอย่าง (⑂)"
+        ],
+        "e": "**Pludselig** แสดงการเปลี่ยนเวลาอย่างกะทันหัน และ **før** กำหนดลำดับ (1 ──▶ 2)"
+      },
+      "gr2_conn4": {
+        "p": "เลือกคำเชื่อมที่แสดงลำดับทีละขั้น (1 ──▶ 2):",
+        "e": "**Først … så …** แสดงลำดับทีละขั้นตอน (1 ──▶ 2)"
+      },
+      "gr2_conn5": {
+        "p": "เลือกคำเชื่อมเวลาสำหรับขั้นที่ 1 ──▶ ขั้นที่ 2:",
+        "e": "การกระทำที่ 1 เกิดขึ้นก่อนการกระทำที่ 2 (1 ──▶ 2) → **før**"
+      },
+      "gr2_conn6": {
+        "p": "เลือกคำเชื่อมที่รวมสองสิ่งที่เท่าเทียมกัน (A + B):",
+        "e": "สองสิ่งที่เท่าเทียมกันรวมเข้าด้วยกัน (A + B) → **og**"
+      },
+      "gr3_d1": {
+        "p": "ใครนั่งอยู่บนพื้นในห้องใต้หลังคามืดเพื่อฟังต้นสนเล่าเรื่อง?",
+        "e": "ในห้องใต้หลังคามืด หนูสีเทาตัวน้อยๆ ออกมาและตั้งใจฟังเรื่องราวของต้นสนอย่างกระตือรือร้น"
+      },
+      "gr3_d2": {
+        "p": "กิ่งของต้นสนมีลักษณะอย่างไรเมื่ออยู่กลางลานบ้านฤดูใบไม้ผลิที่สว่างสดใส?",
+        "e": "หลังจากผ่านฤดูหนาวบนห้องใต้หลังคา กิ่งทั้งหมดก็กลายเป็นสีเหลืองและเหี่ยวแห้ง"
+      },
+      "gr3_d3": {
+        "p": "เด็กชายตัวน้อยดึงอะไรออกจากยอดต้นไม้?",
+        "e": "เด็กชายวิ่งเข้ามาแล้วดึงดาวสีทองที่ส่องประกายออกจากยอดต้นไม้"
+      },
+      "gr3_s1": {
+        "p": "ทำไม *et mørkt loft* ในประโยคที่ 1 จึงเปลี่ยนเป็น **på loftet** ในประโยคที่ 3?",
+        "o": [
+          "ในประโยคที่ 1 **loftet** เป็นสิ่งใหม่และยังไม่รู้จัก (ไม่ชี้เฉพาะ); ในประโยคที่ 3 เรารู้จัก **loftet** แล้ว (ชี้เฉพาะ)",
+          "เพราะจู่ๆ มี **lofter** หลายแห่ง",
+          "เพราะ 'loft' เป็นคำประเภท *en*",
+          "เพราะ 'loftet' เป็นพหูพจน์"
+        ],
+        "e": "การกล่าวถึงครั้งแรกใช้ **รูปไม่ชี้เฉพาะ** (*et mørkt loft*) เมื่อรู้จักแล้ว ภาษาเดนมาร์กจะเปลี่ยนเป็น **รูปชี้เฉพาะ** (*loftet*)"
+      },
+      "gr3_s2": {
+        "p": "ทำไมประโยคที่ 1 จึงใช้ **รูปชี้เฉพาะ** (*trappen*) ทั้งที่ยังไม่เคยกล่าวถึงมาก่อน?",
+        "o": [
+          "เพราะบ้านทั่วไปมักมี **trappe** ที่รู้จักกันดีทอดขึ้นไปสู่ **loftet** — เราเข้าใจได้ทันทีจากบริบท",
+          "เพราะ 'trappe' ไม่มีรูปไม่ชี้เฉพาะ",
+          "เพราะมี **trapper** หลายแห่งในประโยค",
+          "เพราะ 'trappen' เป็นคำประเภท *et*"
+        ],
+        "e": "จากบริบทของฉากที่ 2 **trappen** เป็นที่เข้าใจโดยธรรมชาติว่าเป็นส่วนเฉพาะที่รู้จักแล้ว → **รูปชี้เฉพาะ** (*trappen*)"
+      },
+      "gr3_s3": {
+        "p": "ทำไม *en lille mus* ในประโยคที่ 3 จึงเปลี่ยนเป็น **musene** ในประโยคที่ 4?",
+        "o": [
+          "ตอนแรก **musen** เพิ่งปรากฏใหม่ในฉาก (เอกพจน์ไม่ชี้เฉพาะ); ต่อมาเรารู้จักเหล่า **mus** ที่กำลังฟังอยู่ (พหูพจน์ชี้เฉพาะ)",
+          "เพราะ 'musene' เป็นเอกพจน์ไม่ชี้เฉพาะ",
+          "เพราะ 'mus' เป็นคำประเภท *et*",
+          "เพราะ **musene** หายไปในประโยคที่ 4"
+        ],
+        "e": "**en lille mus** คือ **เอกพจน์ไม่ชี้เฉพาะ** (ผู้มาใหม่) ส่วน **musene** คือ **พหูพจน์ชี้เฉพาะ** (กลุ่มผู้ฟังที่รู้จักแล้ว)"
+      },
+      "gr3_s4": {
+        "p": "ทำไม **nogle mænd** จึงอยู่ใน **รูปไม่ชี้เฉพาะ** ขณะที่ *loftsdøren* อยู่ใน **รูปชี้เฉพาะ** ในประโยคที่ 5?",
+        "o": [
+          "เพราะ **mændene** เป็นคนที่ไม่รู้จัก/เพิ่งเข้ามาในฉาก (ไม่ชี้เฉพาะ) ส่วน **loftsdøren** เป็นของ **loft** ที่รู้จักแล้ว (ชี้เฉพาะ)",
+          "เพราะ 'mænd' เป็นเอกพจน์",
+          "เพราะ 'loftsdør' เป็นคำประเภท *et*",
+          "เพราะเรารู้ชื่อของ **mændene** อยู่แล้ว"
+        ],
+        "e": "**nogle mænd** เป็นผู้มาใหม่ที่ไม่ได้ระบุตัว (**พหูพจน์ไม่ชี้เฉพาะ**) ส่วน **loftsdøren** เป็นส่วนหนึ่งของ **loft** ที่รู้จักแล้ว (**ชี้เฉพาะ**)"
+      },
+      "gr3_s5": {
+        "p": "แถวใดแสดงการผันรูปที่ครบถ้วนของ **et loft**?",
+        "e": "**et loft** เป็นคำนามเพศกลาง (คำประเภท *et*) ที่เติม *-er* ในพหูพจน์: **et loft → loftet → lofter → lofterne**"
+      },
+      "gr3_s6": {
+        "p": "**en mus** มีความพิเศษอย่างไรในรูป **พหูพจน์ไม่ชี้เฉพาะ**?",
+        "o": [
+          "ใช้รูป 'mus' ทั้งเอกพจน์และพหูพจน์: en mus → musen → mus → musene",
+          "ในรูปพหูพจน์คือ 'muser'",
+          "ในรูปชี้เฉพาะคือ 'muset'",
+          "ใช้ได้เฉพาะในรูปเอกพจน์เท่านั้น"
+        ],
+        "e": "**en mus → musen → mus → musene** (ไม่เติมส่วนท้ายในพหูพจน์ไม่ชี้เฉพาะ)"
+      },
+      "gr3_s7": {
+        "p": "แถวใดแสดงการผันรูปที่ครบถ้วนของ **en dreng**?",
+        "e": "**en dreng → drengen → drenge → drengene** (คำประเภท *en* ที่เติม *-e* ในพหูพจน์)"
+      },
+      "gr3_s8": {
+        "p": "รูป **เอกพจน์ไม่ชี้เฉพาะ** และ **พหูพจน์ไม่ชี้เฉพาะ** ของ **guldstjernen** คืออะไร?",
+        "e": "คำประสมใช้เพศตามคำส่วนท้าย (*en stjerne*): **en guldstjerne → guldstjernen → guldstjerner → guldstjernerne**"
+      },
+      "gr3_v1": {
+        "p": "**har set** และ **har været** อยู่ในกาลใดบนเส้นเวลา?",
+        "o": [
+          "ปัจจุบันกาลสมบูรณ์ (førnutid) — มองย้อนกลับไปยังชีวิตจนถึงปัจจุบัน",
+          "ปัจจุบันกาล (nutid) — กำลังเกิดขึ้นตอนนี้",
+          "อดีตกาล (datid) — ไม่มีกริยาช่วย",
+          "(อนาคตกาล)"
+        ],
+        "e": "**har + กริยาช่อง 3** (*har set, har været*) คือ **ปัจจุบันกาลสมบูรณ์ (førnutid)**"
+      },
+      "gr3_v2": {
+        "p": "รูปปัจจุบันกาลของ **at hugge** คืออะไร?",
+        "e": "*at hugge* → **hugger** (ปัจจุบัน) → **huggede** (อดีต) → **har hugget** (ปัจจุบันสมบูรณ์)"
+      },
+      "gr3_a1": {
+        "p": "คำตรงข้ามของ **mørk** คืออะไร?",
+        "e": "**mørk** (*loftet*) ⟷ **lys** (*forårsgården*)"
+      },
+      "gr3_a2": {
+        "p": "คำตรงข้ามของ **grim** คืออะไร?",
+        "e": "คู่ตรงข้ามในเรื่องคือ **smuk ⟷ grim**"
+      },
+      "gr3_adv1": {
+        "p": "คำตรงข้ามของ **aldrig** คืออะไร?",
+        "e": "**aldrig** (0%) ⟷ **altid** (100%)"
+      },
+      "gr3_pro1": {
+        "p": "ทำไมจึงใช้ **mig** แทน **jeg**?",
+        "o": [
+          "เพราะ 'de' เป็นประธาน และ **træet** เป็นกรรม (ผู้ถูกกระทำ)",
+          "เพราะ 'mig' เป็นรูปประธาน",
+          "เพราะ 'jeg' ไม่สามารถใช้พูดถึง **foråret** ได้",
+          "เพราะ 'mig' เป็นพหูพจน์"
+        ],
+        "e": "**de** เป็นผู้กระทำ (ประธาน) และ **mig** เป็นผู้รับการกระทำ (กรรม)"
+      },
+      "gr3_pro2": {
+        "p": "ในประโยคที่ 1: บทบาททางไวยากรณ์ของ **der** ในที่นี้คืออะไร?",
+        "o": [
+          "อ้างถึงสถานที่ (**loftet**) ในฐานะประธานเทียม",
+          "อ้างถึง **de to drenge**",
+          "เป็นคำกริยาในอดีตกาล",
+          "แสดงอนาคตกาล"
+        ],
+        "e": "**der** ชี้ไปยังสถานที่/ฉาก (**loftet**) ในฐานะประธานเทียม"
+      },
+      "gr3_conn1": {
+        "p": "ในประโยคที่ 5: **Da** และ **endelig** แสดงความเชื่อมโยงทางไวยากรณ์แบบใด?",
+        "o": [
+          "จุดเวลาในอดีตหลังจากการรอคอยอันยาวนาน (1 ──▶ 2)",
+          "ทางเลือกระหว่างสองอย่าง (⑂)",
+          "เหตุผล/สาเหตุ (= fordi) (══▶)"
+        ],
+        "e": "**Da** ชี้จุดเปลี่ยนครั้งเดียวในอดีต (1 ──▶ 2) และ **endelig** ชี้จุดสิ้นสุดของการรอคอยอันยาวนาน"
+      },
+      "gr3_conn2": {
+        "p": "ในประโยคที่ 3: **indtil** มีบทบาททางไวยากรณ์อะไรในที่นี้?",
+        "o": [
+          "แสดงระยะเวลาที่ยาวต่อเนื่องจนถึงจุดเปลี่ยน (───▶ ●)",
+          "แสดงการรวมสองสิ่งเข้าด้วยกัน (+)",
+          "แสดงความขัดแย้ง (⇄)"
+        ],
+        "e": "**indtil** ขยายระยะเวลาต่อเนื่องไปจนถึงจุดเปลี่ยน (───▶ ●)"
+      },
+      "gr3_conn3": {
+        "p": "ในประโยคที่ 6: **men** มีบทบาททางไวยากรณ์อะไรในที่นี้?",
+        "o": [
+          "พลิกทิศทางเป็นความขัดแย้ง / ความผิดหวัง (⇄)",
+          "อธิบายเหตุผล/สาเหตุ (══▶)",
+          "แค่เพิ่มสิ่งเดิมเข้าไปอีก (+)"
+        ],
+        "e": "เริ่มจากการเปลี่ยนมาสู่ปัจจุบัน (**Nu**) แล้ว **men** พลิกทิศทาง (⇄)"
+      },
+      "gr3_conn4": {
+        "p": "เลือกคำเชื่อมเวลาสำหรับเหตุการณ์เดียวในอดีต (1 ──▶ 2):",
+        "e": "ช่วงเวลาเฉพาะเจาะจงหนึ่งในอดีต (1 ──▶ 2) → **Da**"
+      },
+      "gr3_conn5": {
+        "p": "เลือกคำเชื่อมสำหรับการกระทำสองอย่างที่เกิดขึ้นพร้อมกัน (══):",
+        "e": "สองการกระทำที่เกิดขึ้นในเวลาเดียวกันพอดี (══) → **mens**"
+      },
+      "gr3_conn6": {
+        "p": "เลือกคำเชื่อมสำหรับระยะเวลาที่ต่อเนื่องจนถึงจุดเปลี่ยน (───▶ ●):",
+        "e": "ระยะเวลาที่ดำเนินไปจนถึงจุดเปลี่ยน (───▶ ●) → **indtil**"
+      }
+    },
+    "reflection": {
+      "q1": {
+        "q": "ต้นไม้ไม่สนใจ **solen** และ **luften** เพราะมันอยากได้มากขึ้นเสมอ คุณรู้สึกคุ้นเคยกับสิ่งนี้ในตัวเองไหม — หรือจริงๆ แล้วการอยากได้มากขึ้นเป็นเรื่องดี?",
+        "labels": [
+          "มุมมองของคุณ",
+          "สิ่งที่เกิดขึ้น",
+          "รายละเอียด / ผลที่ตามมา",
+          "ข้อคิดส่งท้าย"
+        ],
+        "chips": [
+          [
+            "ฉันเข้าใจความรู้สึกของต้นไม้ เพราะว่า",
+            "จริงๆ แล้วฉันไม่ค่อยเห็นด้วยกับนิทานเรื่องนี้นัก เพราะว่า",
+            "ในชีวิตประจำวันของฉันมักเกิดขึ้นว่า",
+            "ในด้านหนึ่งฉันก็เข้าใจต้นไม้ แต่",
+            "สำหรับฉันมันไม่ใช่แค่เรื่องของการรอคอย เพราะว่า"
+          ],
+          [
+            "ฉันคิดถึงเป้าหมายถัดไปมากกว่าวันนี้",
+            "คนเราต้องวางแผนเพื่ออนาคต",
+            "ฉันลืมสังเกตสิ่งเล็กๆ น้อยๆ",
+            "ความฝันให้พลังในการเรียนรู้สิ่งใหม่ๆ",
+            "ฉันมักจะยุ่งอยู่กับก้าวต่อไป"
+          ],
+          [
+            "แล้วเวลาก็ผ่านไปโดยไม่ทันรู้ตัว",
+            "แต่ถ้าไม่มีเป้าหมาย คนเราก็จะย่ำอยู่กับที่",
+            "แม้ว่าชีวิตประจำวันจริงๆ จะดีพออยู่แล้วก็ตาม",
+            "ดังนั้นมันคงเป็นเรื่องของความสมดุลเป็นหลัก",
+            "และคนเราก็แทบไม่เคยรู้สึกพอใจอย่างแท้จริง"
+          ],
+          [
+            "— โดยเฉพาะเวลาที่ยุ่งมาก",
+            "แม้ว่าพูดจะง่ายกว่าทำก็ตาม",
+            "ในสังคมที่เราต้องก้าวไปข้างหน้าอยู่เสมอ",
+            "และมันก็ยากที่จะหยุดพัก",
+            "(ไม่เพิ่มเติม)"
+          ]
+        ]
+      },
+      "q2": {
+        "q": "ในคืนวันคริสต์มาสอีฟทุกคนต่างชื่นชม **træet** — แต่พอถึงฤดูใบไม้ผลิ เด็กชายคนเดิมกลับเรียกมันว่า »det grimme, gamle juletræ« เราปล่อยให้คนอื่นตัดสินคุณค่าของเรามากแค่ไหน?",
+        "labels": [
+          "มุมมองของคุณ",
+          "สิ่งที่เกิดขึ้น",
+          "รายละเอียด / ผลที่ตามมา",
+          "ข้อคิดส่งท้าย"
+        ],
+        "chips": [
+          [
+            "ฉันคิดว่าคนส่วนใหญ่",
+            "มันยากที่จะไม่ใส่ใจเมื่อ",
+            "ทุกวันนี้เราเห็นเรื่องนี้ได้ชัดเจน เพราะว่า",
+            "สำหรับฉันสิ่งสำคัญคือต้องจำไว้ว่า",
+            "พูดตามตรง ฉันเองก็รู้สึกได้เหมือนกันว่า"
+          ],
+          [
+            "ได้รับผลกระทบอย่างมากจากคำชมและคำวิจารณ์",
+            "คนอื่นตัดสินเราจากรูปลักษณ์ เสื้อผ้า หรือสถานะ",
+            "ความนิยมและความสนใจก็หายไปเร็วพอๆ กัน",
+            "เรามักเปรียบเทียบตัวเองกับคนอื่นบนโซเชียลมีเดีย",
+            "คุณถูกวัดค่าจากสิ่งที่ทำได้ในตอนนี้เท่านั้น"
+          ],
+          [
+            "แล้วคุณก็ลืมไปว่าจริงๆ แล้วตัวเองเป็นใคร",
+            "แต่เราก็ต้องการให้คนอื่นมองเห็นเช่นกัน",
+            "แม้ว่าความเปล่งประกายภายนอกจะหมดคุณค่าอย่างรวดเร็ว",
+            "ดังนั้นคุณค่าในตัวเองจึงไม่อาจขึ้นอยู่กับความเห็นคนอื่นเท่านั้น",
+            "และมันสร้างความกดดันอย่างมากในชีวิตประจำวัน"
+          ],
+          [
+            "ถ้าคุณไม่ระวังให้ดี",
+            "โดยเฉพาะเมื่อคุณเป็นคนใหม่ในที่ใดที่หนึ่ง",
+            "แต่มันต้องใช้เวลาในการเรียนรู้",
+            "เหมือนกับ **træet** ที่ลานบ้านนั่นแหละ",
+            "(ไม่เพิ่มเติม)"
+          ]
+        ]
+      },
+      "q3": {
+        "q": "จนกระทั่งเล่าเรื่องอดีตให้ **musene** ฟัง มันจึงเพิ่งคิดได้ว่า »Ja, det var faktisk dejlige tider.« ทำไมเรามักเห็นคุณค่าของช่วงเวลาหนึ่งก็ต่อเมื่อมันผ่านไปแล้ว?",
+        "labels": [
+          "มุมมองของคุณ",
+          "เหตุผล / กลไก",
+          "รายละเอียด / มุมมอง",
+          "ข้อคิดส่งท้าย"
+        ],
+        "chips": [
+          [
+            "ฉันคิดว่ามันเกิดขึ้นเพราะว่า",
+            "เมื่อคุณอยู่ท่ามกลางช่วงเวลาหนึ่ง",
+            "เป็นเรื่องธรรมดาของมนุษย์มากที่",
+            "ในชีวิตของฉันเอง ฉันเคยสัมผัสว่า",
+            "ต่อเมื่อมีบางอย่างเปลี่ยนแปลงไป"
+          ],
+          [
+            "คุณมองว่าชีวิตประจำวันและความปลอดภัยเป็นของตาย",
+            "คุณมักสังเกตเห็นแต่สิ่งที่ขาดหายไป",
+            "คุณยุ่งเกินกว่าจะรู้สึกถึงมันจริงๆ",
+            "คุณเพิ่งมีสิ่งให้เปรียบเทียบในภายหลัง",
+            "คุณเพิ่งเห็นภาพรวมทั้งหมดตอนที่เล่าเรื่องนั้นออกมา"
+          ],
+          [
+            "และหลังจากนั้นคุณมักจำช่วงเวลาดีๆ ได้ชัดเจนกว่า",
+            "แม้ว่าช่วงเวลานั้นอาจเคยยากลำบากในตอนที่เกิดขึ้น",
+            "ดังนั้นความคิดถึงจึงทำให้อดีตชัดเจนขึ้น",
+            "และมันอาจช่วยให้เรามองเห็นปัจจุบันได้ชัดขึ้นจริงๆ",
+            "แต่คนเราก็ไม่อาจมัวแต่คิดถึงมันตลอดเวลาได้เช่นกัน"
+          ],
+          [
+            "เมื่อมองย้อนกลับไป",
+            "เมื่อบทใหม่ของชีวิตเริ่มต้นขึ้น",
+            "และแทบทุกคนก็รู้จักความรู้สึกนั้นดี",
+            "เหมือนกับ **træet** บนห้องใต้หลังคานั่นแหละ",
+            "(ไม่เพิ่มเติม)"
+          ]
+        ]
+      },
+      "q4": {
+        "q": "ในตอนท้าย **karlen** สับ **træet** เป็นชิ้นๆ และมันถอนหายใจว่า »Forbi, forbi!« ทำไม H.C. Andersen จึงจบเรื่องอย่างโหดร้ายเช่นนี้ — มันทรงพลังกว่าตอนจบที่มีความสุขหรือไม่?",
+        "labels": [
+          "ความเห็นของคุณ",
+          "เหตุผล",
+          "ข้อคิดที่ได้",
+          "ข้อคิดส่งท้าย"
+        ],
+        "chips": [
+          [
+            "ฉันคิดว่าตอนจบที่โหดร้ายทรงพลังมาก เพราะว่า",
+            "ฉันไม่ได้ชอบตอนจบนี้เท่าไร แต่",
+            "ตอนจบที่มีความสุขคงไม่เหมาะกับเรื่องนี้ เพราะว่า",
+            "H.C. Andersen ทำให้ตอนจบเย็นชาเช่นนี้ เพราะว่า",
+            "สำหรับฉันตอนจบไม่ได้แค่เศร้าอย่างเดียว เพราะว่า"
+          ],
+          [
+            "หลังจากนั้นคุณจะจำเรื่องราวได้ดีขึ้นมาก",
+            "ชีวิตไม่ได้จบลงอย่างสวยงามและยุติธรรมเสมอไป",
+            "มันแสดงให้เห็นว่าเวลาที่สูญเปล่าไม่ย้อนกลับมา",
+            "มันบังคับให้ผู้อ่านต้องคิดต่อไป",
+            "มันฉีกกรอบนิทานแสนหวานแบบทั่วไป"
+          ],
+          [
+            "และด้วยเหตุนี้เรื่องราวจึงยังคงทันสมัยอยู่เสมอ",
+            "แม้ฉันจะอยากให้ต้นไม้ได้รับโอกาสอีกครั้งก็ตาม",
+            "ทำให้คุณพกพาความจริงจังนั้นออกมานอกตัวหนังสือ",
+            "และมันทำให้เรื่องราวทั้งหมดดูจริงใจมากขึ้น",
+            "แต่มันก็ทิ้งความรู้สึกเย็นเยียบเอาไว้เช่นกัน"
+          ],
+          [
+            "แทนที่จะเป็นคติสอนใจแบบง่ายๆ",
+            "รวมถึงสำหรับผู้อ่านวัยผู้ใหญ่ในปัจจุบันด้วย",
+            "ที่คุณจะไม่มีวันลืมจริงๆ",
+            "และนั่นอาจเป็นจุดประสงค์ที่แท้จริงของเรื่อง",
+            "(ไม่เพิ่มเติม)"
+          ]
+        ]
+      }
+    }
+  },
+  "ne": {
+    "ui": {
+      "tag": "NE",
+      "supportOn": "सहायता: चालु",
+      "daOnly": "डेनिस मात्र",
+      "tasksTitle": "दृश्य अभ्यास र जासुस",
+      "tasksSubtitle": "यस दृश्यका शब्द र वाक्यका भागहरूको अभ्यास गर्नुहोस्:",
+      "inTextAbove": "माथिको पाठमा:",
+      "reflTitle": "सोच्नुपर्ने प्रश्नहरू",
+      "reflIntro": "आफ्नो जीवनशैलीबारे सोच्न सल्लोको रूखका काम र विचारहरू प्रयोग गर्नुहोस्। ४ वटा बाकसमा रहेका टुक्राहरूमा क्लिक गर्नुहोस् — वा तलका रेखाहरूमा आफ्नै उत्तर लेख्नुहोस्।",
+      "reflWritePrompt": "तपाईंका आफ्नै रेखाहरू — यहाँ डेनिस भाषामा आफ्नो व्यक्तिगत उत्तर लेख्नुहोस् (स्वतः सुरक्षित हुन्छ)।",
+      "reflDrawerLabel": "सोच्नुपर्ने प्रश्नहरू · ४ चिन्तन"
+    },
+    "diagrams": {
+      "d0": "भूतकालमा समाप्त भएको — कथा सुनाउने मुख्य काल (var, havde, fortalte, sagde, red)।",
+      "d1": "पहिले घटेको, तर अहिले पनि सान्दर्भिक (har sagt)।",
+      "d2": "अहिले भर्खरै भइरहेको — प्रत्यक्ष कथनमा प्रयोग हुन्छ (tager, taler, vinder, er, får)।",
+      "d3": "अगाडिको योजना वा इरादा — डेनिसमा \"skal\" वा \"vil\" प्रयोग हुन्छ (skal finde, vil)।",
+      "d4": "कथामा कुनै कुरा नयाँ हुँदा वा धेरैमध्ये एउटा हुँदा प्रयोग हुन्छ — आर्टिकल अगाडि आउँछ (en gård, en hest, en ged, et slot)।",
+      "d5": "हामीले त्यो वस्तु/व्यक्ति चिनिसकेपछि प्रयोग हुन्छ — आर्टिकल शब्दको अन्त्यमा जान्छ (gården, geden, slottet, Kongen, Faren, vejen)।",
+      "d6": "काम गर्ने कर्ता — सामान्यतया क्रियाको अगाडि वा छेउमा आउँछ (Jeg taler, Han red, Hun vil, Du får, De lo)।",
+      "d7": "कामको असर पाउने कर्म — क्रिया वा नामयोगी पछाडि आउँछ (giv mig, lo af ham, vinder hende, fortalte dem)।",
+      "d8": "अनिश्चित एकवचनमा १ व्यक्ति वा वस्तुको वर्णन गर्छ (en gammel gård, jeg er klog, altid glad, god)।",
+      "d9": "विशेषणमा बहुवचन (tre kloge sønner, store ting, fine heste) वा निश्चित रूप (den gamle far) मा -e थपिन्छ।",
+      "d10": "तुलनाको स्तर: पहिलो स्तर (god), दोस्रो स्तर (bedre), उच्चतम स्तर (bedst — \"Den, som taler bedst\")।",
+      "d11": "कहाँ वा कता भन्ने प्रश्नको उत्तर दिन्छ (Ude på landet, der, trådte frem, red af sted)।",
+      "d12": "कहिले वा कति पटक भन्ने प्रश्नको उत्तर दिन्छ (Da trådte mellembror frem, altid glad)।",
+      "d13": "कति वा कसरी भन्ने प्रश्नको उत्तर दिन्छ (så kloge, meget klog, sagde stolt, lo højt)।",
+      "d14": "नकारात्मक बनाउने वा भाव/दृष्टिकोण थप्ने साना क्रियाविशेषणहरू (ikke, også, alligevel)।",
+      "d15": "कुनै कुरा कहिले हुन्छ, त्यसपछि के हुन्छ, वा एकैसाथ के हुन्छ भन्ने देखाउँछ (da, nu, så, før, efter, pludselig, indtil, mens, endelig)।",
+      "d16": "दिशा उल्टाउँछ (men: विपरीत ⇄) वा दुई विकल्पमध्ये छनोट देखाउँछ (eller: विकल्प ⑂)।",
+      "d17": "कुनै कुरा किन हुन्छ (for, for at) वा त्यसको परिणाम (så) व्याख्या गर्छ।",
+      "d18": "एउटै स्तरका दुई समान शब्द वा कामलाई जोड्छ (og: +)।"
+    },
+    "catDescs": {
+      "s1_detektiv": "जङ्गलको चित्रमा भएका तीनवटा समय खण्डहरू हेर्नुहोस् र डेनिसमा उत्तर दिनुहोस्:",
+      "s1_substantiver": "प्रश्न १–४ ले पाठमा किन निश्चित वा अनिश्चित रूप प्रयोग गरियो भन्ने अभ्यास गराउँछ। प्रश्न ५–८ ले नामको रूपान्तरण अभ्यास गराउँछ:",
+      "s1_verber": "दृश्य १ मा भूतकाल, पूर्ण वर्तमान, वर्तमान, आज्ञार्थक र कर्मवाच्य अभ्यास गर्न माथिको समयरेखा प्रयोग गर्नुहोस्:",
+      "s1_adjektiver": "दृश्य १ मा मूल रूप, -t, -e र तुलना अभ्यास गर्न माथिको विशेषण चित्र प्रयोग गर्नुहोस्:",
+      "s1_adverbier": "दृश्य १ मा माथिको ४-भूमिका चित्र (स्थान, समय, मात्रा र तरिका, साना शब्द) प्रयोग गर्नुहोस्:",
+      "s1_pronominer": "दृश्य १ र नयाँ वाक्यहरूमा कर्ता बनाम कर्म, den बनाम det र निजवाचक सर्वनाम अभ्यास गर्नुहोस्:",
+      "s2_detektiv": "क्रिसमसको अघिल्लो साँझको बैठक कोठाको चित्र हेर्नुहोस् र डेनिसमा उत्तर दिनुहोस्:",
+      "s2_substantiver": "प्रश्न १–४ ले दृश्य २ मा किन निश्चित वा अनिश्चित रूप प्रयोग गरियो भन्ने अभ्यास गराउँछ। प्रश्न ५–८ ले नामको रूपान्तरण अभ्यास गराउँछ:",
+      "s2_verber": "दृश्य २ मा भूतकाल (←), भविष्यत् काल र कर्मवाच्य अभ्यास गर्न माथिको समयरेखा प्रयोग गर्नुहोस्:",
+      "s2_adjektiver": "दृश्य २ मा बहुवचन (-e), lille/små र तुलना अभ्यास गर्न माथिको विशेषण चित्र प्रयोग गर्नुहोस्:",
+      "s2_adverbier": "दृश्य २ मा माथिको ४-भूमिका चित्र (स्थान, समय, मात्रा र तरिका, साना शब्द) प्रयोग गर्नुहोस्:",
+      "s2_pronominer": "दृश्य २ र नयाँ दैनिक वाक्यहरूमा कर्ता र कर्म सर्वनाम अभ्यास गर्नुहोस्:",
+      "s3_detektiv": "अँध्यारो बुइँगल (बायाँ) र उज्यालो वसन्तको आँगन (दायाँ) हेर्नुहोस् र डेनिसमा उत्तर दिनुहोस्:",
+      "s3_substantiver": "प्रश्न १–४ ले दृश्य ३ मा किन निश्चित वा अनिश्चित रूप प्रयोग गरियो भन्ने अभ्यास गराउँछ। प्रश्न ५–८ ले नामको रूपान्तरण अभ्यास गराउँछ:",
+      "s3_verber": "दृश्य ३ मा भूतकाल, पूर्ण वर्तमान र वर्तमान काल अभ्यास गर्नुहोस्:",
+      "s3_adjektiver": "दृश्य ३ मा विपरीत अर्थका जोडीहरू (**mørk ⟷ lys**, **smuk ⟷ grim**) अभ्यास गर्नुहोस्:",
+      "s3_adverbier": "दृश्य ३ मा समयवाचक क्रियाविशेषणहरू (**aldrig**, **endelig**, **igen**) अभ्यास गर्नुहोस्:",
+      "s3_pronominer": "दृश्य ३ मा कर्ता र कर्म सर्वनामहरू (**de / mig / du / han**) अभ्यास गर्नुहोस्:"
+    },
+    "questions": {
+      "gr1_d1": {
+        "p": "सानो सल्लोको रूखको छेउमा बालबालिकाहरूको टोकरीमा के छ?",
+        "e": "गर्मीमा बालबालिकाहरू बेरीले भरिएका टोकरीहरू लिएर सानो सल्लोको रूखको छेउमा बस्छन्।"
+      },
+      "gr1_d2": {
+        "p": "बायाँ खण्डदेखि दायाँ खण्डसम्म पुग्दा सल्लोको रूख कसरी बदलिन्छ?",
+        "e": "तीनवटा खण्डले समय बितेको देखाउँछन्: गर्मीमा घुँडासम्म अग्लो सानो रूखबाट डिसेम्बरमा अग्लो र भव्य सल्लोको रूख बन्छ।"
+      },
+      "gr1_d3": {
+        "p": "सानो खैरो खरायो हिउँमा के गर्दैछ?",
+        "e": "खरायो सानो रूखको टुप्पोमाथिबाटै उफ्रन्छ — जसले रूखलाई रिस उठाउँछ!"
+      },
+      "gr1_d4": {
+        "p": "हाँगामा बसेर सजाइएका बैठक कोठाहरूबारे कसले सुनाइरहेको छ?",
+        "e": "साना भँगेराहरू चिरबिर गर्दै न्यानो र सजाइएका बैठक कोठाहरूबारे सुनाउँछन्।"
+      },
+      "gr1_d5": {
+        "p": "घोडागाडी नजिक बन्चरो बोकेका दुई पुरुषहरूले के गर्दैछन्?",
+        "e": "डिसेम्बरको चिसो दिनमा ती पुरुषहरूले जवान सल्लोको रूख काट्छन् र गाडीमा लोड गर्छन्।"
+      },
+      "gr1_s1": {
+        "p": "पहिले उल्लेख नगरिएको भए पनि पहिलो वाक्यमै किन **निश्चित रूप** (*skoven*) प्रयोग गरिएको छ?",
+        "o": [
+          "यो एउटा साहित्यिक शैली हो: लेखकले हामीलाई सीधै दृश्यभित्र तान्छन् किनभने सबैले **en skov** चिन्छन्",
+          "किनभने डेनिस भाषामा यो शब्द सधैँ निश्चित रूपमै हुनुपर्छ",
+          "किनभने वाक्यमा धेरै **skove** छन्",
+          "किनभने 'skoven' एउटा *et*-शब्द हो"
+        ],
+        "e": "सुरुमै **निश्चित रूप** (*skoven*) प्रयोग गर्नु कथा भन्ने क्लासिक तरिका हो: सबैले **en skov** चिन्छन्, जसले पाठकलाई सीधै दृश्यमा ल्याउँछ।"
+      },
+      "gr1_s2": {
+        "p": "लेखकले *Ude i skoven* पछि तुरुन्तै किन **अनिश्चित रूप** (*et lille, smukt grantræ*) प्रयोग गरे?",
+        "o": [
+          "किनभने पाठकका लागि **grantræet** नयाँ छ — हामी यसलाई पहिलो पटक भेट्दैछौँ",
+          "किनभने हामी **grantræet** लाई पहिल्यै राम्ररी चिन्छौँ",
+          "किनभने त्यहाँ धेरै **grantræer** सँगै उभिएका छन्",
+          "किनभने 'grantræ' निश्चित रूपमा आउन सक्दैन"
+        ],
+        "e": "जब नयाँ पात्र वा वस्तु पहिलो पटक परिचय गराइन्छ, डेनिसमा **अनिश्चित रूप** (*et lille, smukt grantræ*) प्रयोग हुन्छ।"
+      },
+      "gr1_s3": {
+        "p": "वाक्य १ को *et lille grantræ* वाक्य ५ मा किन **grantræet** मा बदलियो?",
+        "o": [
+          "किनभने अब हामी कथाबाट **træet** लाई चिन्छौँ (चिनिएको → निश्चित रूप)",
+          "किनभने अचानक धेरै **grantræer** भए",
+          "किनभने 'grantræet' भूतकालको क्रिया हो",
+          "किनभने 'grantræ' मा सधैँ -et लाग्नुपर्छ"
+        ],
+        "e": "नयाँ कुरामा **अनिश्चित रूप** (*et grantræ*) लाग्छ। कथामा चिनिसकेपछि डेनिसमा **निश्चित रूप** (*grantræet*) प्रयोग हुन्छ।"
+      },
+      "gr1_s4": {
+        "p": "वाक्य ६ मा *sneen* किन **निश्चित रूप** मा छ जबकि *en lille hare* **अनिश्चित रूप** मा छ?",
+        "o": [
+          "**Sneen** स्वाभाविक रूपमा **vinteren** सँग सम्बन्धित छ (चिनिएको → निश्चित), जबकि **haren** दृश्यमा नयाँ छ (अनिश्चित)",
+          "किनभने 'sne' बहुवचन हो र 'hare' एकवचन हो",
+          "किनभने 'hare' एउटा *et*-शब्द हो",
+          "किनभने **haren** वाक्य १ मै उल्लेख भइसकेको थियो"
+        ],
+        "e": "**sneen** जाडो मौसमको परिचित भाग हो (**निश्चित**), जबकि **en lille hare** दृश्यमा नयाँ कुराको रूपमा प्रवेश गर्छ (**अनिश्चित**)।"
+      },
+      "gr1_s5": {
+        "p": "**et grantræ** को **निश्चित एकवचन** रूप के हो?",
+        "e": "**et grantræ** नपुंसकलिङ्गी नाम (*et*-शब्द) हो, त्यसैले अन्त्यमा **-et** जोडिन्छ: **grantræet**।"
+      },
+      "gr1_s6": {
+        "p": "कुन पङ्क्तिले **et år** को पूर्ण रूपान्तरण (एकवचन → निश्चित → बहुवचन → निश्चित बहुवचन) देखाउँछ?",
+        "e": "**et år** र **et bær** जस्ता छोटा नपुंसकलिङ्गी नाममा अनिश्चित बहुवचनमा कुनै प्रत्यय लाग्दैन: *et år → tre år → årene*।"
+      },
+      "gr1_s7": {
+        "p": "अनियमित बहुवचन **børn** र **mænd** का **अनिश्चित एकवचन** रूप के हुन्?",
+        "e": "**et barn → børn** र **en mand → mænd** दुवैमा स्वर परिवर्तन हुने अनियमित बहुवचन हुन्छ।"
+      },
+      "gr1_s8": {
+        "p": "कुन पङ्क्तिले **en hare** को पूर्ण रूपान्तरण देखाउँछ?",
+        "e": "*-e* मा टुङ्गिने *en*-शब्दहरू नियमित रूपमा रूपान्तरण हुन्छन्: **en hare → haren → harer → harerne**।"
+      },
+      "gr1_v1": {
+        "p": "समयरेखामा **stod**, **havde**, र **voksede** कुन कालमा छन् — र किन?",
+        "o": [
+          "भूतकाल (datid) — किनभने कथा विगतमा पूरा भएको घटनाको रूपमा भनिएको छ",
+          "वर्तमान काल (nutid) — किनभने यो अहिले भइरहेको छ",
+          "पूर्ण वर्तमान (førnutid) — किनभने अगाडि 'har' छ",
+          "(भविष्यत् काल) — किनभने यो पछि मात्र हुन्छ"
+        ],
+        "e": "**stod**, **havde**, र **voksede** **भूतकाल (datid)** हुन् — समयरेखाको बायाँतर्फ रहने कथा वाचनको काल।"
+      },
+      "gr1_v2": {
+        "p": "पाठ किन **sagde** बाट **er** मा बदलियो?",
+        "o": [
+          "कथावाचकले भूतकालमा सुनाउँछन् (**sagde**), जबकि वक्ताहरू आफ्नो वर्तमानबारे वर्तमान कालमा बोल्छन् (**er**)",
+          "दुवै शब्द भूतकालमा छन्",
+          "डेनिसमा 'er' भविष्यत् कालका लागि प्रयोग हुन्छ",
+          "'sagde' वर्तमान काल हो, र 'er' भूतकाल हो"
+        ],
+        "e": "कथावाचकले **भूतकाल** (*sagde*) प्रयोग गर्छन्, जबकि उद्धरणमा **वर्तमान काल** (*er*) प्रयोग हुन्छ किनभने वक्ताका लागि त्यो त्यही बेला भइरहेको हुन्छ।"
+      },
+      "gr1_v3": {
+        "p": "यहाँ **har set** (पूर्ण वर्तमान) ले के व्यक्त गर्छ?",
+        "o": [
+          "पहिलेको अनुभव जुन अहिले पनि लागू हुन्छ",
+          "उनीहरूले भोलि मात्र गर्ने कुरा",
+          "सहायक क्रिया बिना वर्तमान कालमा भइरहेको काम",
+          "आदेश (आज्ञार्थक)"
+        ],
+        "e": "**पूर्ण वर्तमान** (*har set*) ले विगतदेखि **अहिले** सम्म पुल बनाउँछ।"
+      },
+      "gr1_v4": {
+        "p": "**Glæd** कुन क्रिया रूप हो र यो कसरी बन्छ?",
+        "o": [
+          "आज्ञार्थक (प्रोत्साहन/आदेश) — 'at glæde' बाट -e हटाएर",
+          "भूतकाल — किनभने यो हिजो भयो",
+          "पूर्ण वर्तमान — किनभने 'har' छुटेको छ",
+          "एकवचन नाम"
+        ],
+        "e": "डेनिसमा **आज्ञार्थक** रूप क्रियाको मूल रूपबाट *-e* हटाएर बनाइन्छ: *at glæde → **Glæd** dig!*"
+      },
+      "gr1_v5": {
+        "p": "कर्मवाच्य रूप **bliver fældet** र **pyntet** ले केमा जोड दिन्छ?",
+        "o": [
+          "**træerne** माथि के हुन्छ भन्नेमा — कसले गर्‍यो भन्ने उल्लेख नगरी",
+          "**mændene** को हुन् भन्नेमा",
+          "**træerne** ले एकअर्कालाई यो काम गर्छन् भन्नेमा",
+          "यो भूतकालमा भयो भन्नेमा"
+        ],
+        "e": "**bliver + भूत कृदन्त** (*bliver fældet*) **कर्मवाच्य** हो — जसले **træerne** माथि हुने काममा ध्यान केन्द्रित गर्छ।"
+      },
+      "gr1_v6": {
+        "p": "**lagde** (*at lægge*) को वर्तमान काल के हो?",
+        "e": "*at lægge* (राख्ने चाल) → **lægger** (वर्तमान) → **lagde** (भूत) → **har lagt** (पूर्ण वर्तमान)। (*at ligge → ligger → lå* को विपरीत।)"
+      },
+      "gr1_a1": {
+        "p": "**smukt** र **stort** मा किन **-t** लाग्छ, जबकि *en god plads* को **god** मा लाग्दैन?",
+        "o": [
+          "किनभने 'et grantræ' र 'et træ' *et*-शब्द (नपुंसकलिङ्गी) हुन्, जबकि 'en plads' *en*-शब्द हो",
+          "किनभने 'smukt' र 'stort' बहुवचन हुन्",
+          "किनभने यी 'den' पछि आउँछन्",
+          "किनभने यी उच्चतम तुलना हुन्"
+        ],
+        "e": "अनिश्चित एकवचनमा नपुंसकलिङ्गी (*et*) नामअघि विशेषणमा **-t** थपिन्छ (*et smukt grantræ*), तर *en*-नामअघि केही थपिँदैन (*en god plads*)।"
+      },
+      "gr1_a2": {
+        "p": "*den / det* पछि **varme**, **friske**, र **unge** सबै किन **-e** मा टुङ्गिन्छन्?",
+        "o": [
+          "किनभने 'den / det / de' पछिको निश्चित रूपमा विशेषणमा सधैँ -e लाग्छ",
+          "किनभने त्यहाँ एकभन्दा बढी **sol** छन्",
+          "किनभने यो तुलनात्मक रूप हो",
+          "किनभने यी शब्दहरू क्रिया हुन्"
+        ],
+        "e": "*den / det / de* पछि लिङ्ग जे भए पनि विशेषणमा सधैँ **निश्चित -e प्रत्यय** लाग्छ।"
+      },
+      "gr1_a3": {
+        "p": "यहाँ **skarpe** र **fulde** किन **-e** मा टुङ्गिन्छन्?",
+        "o": [
+          "किनभने 'økser' र 'kurve' बहुवचन हुन् (बहुवचनमा विशेषणमा -e लाग्छ)",
+          "किनभने यी एकवचन *et*-शब्द हुन्",
+          "किनभने यी अनियमित क्रिया हुन्",
+          "किनभने यो भूतकाल हो"
+        ],
+        "e": "**बहुवचन** मा डेनिस विशेषणमा **-e** लाग्छ: *en skarp økse → skarpe økser*।"
+      },
+      "gr1_a4": {
+        "p": "अनियमित विशेषण **stor** को तुलना कसरी गरिन्छ?",
+        "e": "*Stor* स्वर परिवर्तन हुने अनियमित विशेषण हो: **stor – større – størst**।"
+      },
+      "gr1_a5": {
+        "p": "*de dejligste ting* मा **dejligste** तुलनाको कुन स्तर हो?",
+        "o": [
+          "'de' पछिको निश्चित रूपमा -e सहितको उच्चतम स्तर (superlative)",
+          "मूल रूप (positive)",
+          "तुलनात्मक रूप (दोस्रो स्तर)",
+          "भूतकाल"
+        ],
+        "e": "*dejlig – dejligere – dejligst* → *de* पछि उच्चतम स्तरमा **-e** थपिन्छ: *de **dejligste** ting*।"
+      },
+      "gr1_a6": {
+        "p": "**ung** को विपरीत अर्थ दिने विशेषण के हो?",
+        "e": "जीवित प्राणीका लागि विपरीत जोडी **ung ⟷ gammel** हो (जस्तै *ungdom ⟷ alderdom*)।"
+      },
+      "gr1_adv1": {
+        "p": "डेनिसमा **ind** र **inde** बीच के फरक छ?",
+        "o": [
+          "'ind' ले भित्रतिरको चाल देखाउँछ (कता?), जबकि 'inde' ले पहिले नै भित्र रहेको देखाउँछ (कहाँ?)",
+          "'ind' भूतकाल हो, र 'inde' वर्तमान काल हो",
+          "'inde' जाडोमा मात्र प्रयोग हुन्छ",
+          "'ind' र 'inde' बीच कुनै फरक छैन"
+        ],
+        "e": "डेनिसले चाल (**ind / ud / op / ned**) र स्थिर स्थान (**inde / ude / oppe / nede**) बीच भिन्नता छुट्याउँछ।"
+      },
+      "gr1_adv2": {
+        "p": "चित्रमा **hen over** ले कुन प्रश्नको उत्तर दिन्छ?",
+        "o": [
+          "कता? (स्थान / दिशा)",
+          "कहिले? (समय)",
+          "कति? (मात्रा)",
+          "नकारात्मकता (साना शब्द)"
+        ],
+        "e": "**hen over** ले चालको दिशा देखाउँछ — चित्रको **स्थान** बाकस।"
+      },
+      "gr1_adv3": {
+        "p": "*aldrig* (0%) र *altid* (100%) बीचको आवृत्ति मापनमा **ofte** कहाँ पर्छ?",
+        "o": [
+          "धेरै पटक, तर सधैँ होइन ('altid' नजिक)",
+          "0% समय ('aldrig' जस्तै)",
+          "100% समय ('altid' जस्तै)",
+          "केवल एक पटक"
+        ],
+        "e": "आवृत्ति मापन: *aldrig (0%) → sjældent → nogle gange → **ofte** → altid (100%)*।"
+      },
+      "gr1_adv4": {
+        "p": "विशेषणको अगाडि **så** र **helt** को भूमिका के हुन्छ?",
+        "o": [
+          "मात्रा र तरिका — यिनले विशेषणको तीव्रता बढाउँछन् (कति?)",
+          "समय — कहिले भयो भन्ने बताउँछन्",
+          "स्थान — **træet** कहाँ उभिएको छ भन्ने बताउँछन्",
+          "साना शब्द — वाक्यलाई नकारात्मक बनाउँछन्"
+        ],
+        "e": "**så** र **helt** विशेषणको अगाडि बसेर तीव्रता बढाउँछन् (**मात्रा र तरिका**)।"
+      },
+      "gr1_adv5": {
+        "p": "*slet ikke* मा *ikke* को अगाडि **slet** ले के अर्थ थप्छ?",
+        "o": [
+          "यसले नकारात्मकतालाई बलियो बनाउँछ — 0% (जोरदार अस्वीकार)",
+          "यसले वाक्यलाई सकारात्मक बनाउँछ",
+          "यसले भविष्यबारे अनिश्चितता जनाउँछ",
+          "यसले **skoven** भित्रको स्थान देखाउँछ"
+        ],
+        "e": "**slet ikke** जोरदार अस्वीकार हो — 0% (चित्रमा साना शब्द)।"
+      },
+      "gr1_adv6": {
+        "p": "*spurgte spændt* मा **spændt** को भूमिका के हो?",
+        "o": [
+          "मात्रा र तरिका — **grantræet** ले कसरी सोध्यो भन्ने वर्णन गर्छ",
+          "समय — कहिले सोध्यो",
+          "स्थान — कहाँ उभिएको थियो",
+          "साना शब्द — नकारात्मकता"
+        ],
+        "e": "**spændt** ले काम *कसरी* भयो भन्ने वर्णन गर्छ → **मात्रा र तरिका**।"
+      },
+      "gr1_pro1": {
+        "p": "*et grantræ* (*et*-शब्द) का लागि पाठमा **Det** प्रयोग गरिएको छ। *en hare* (*en*-शब्द) का लागि हामी के प्रयोग गर्छौँ?",
+        "e": "नपुंसकलिङ्गी (*et*) नाममा **det** (*et grantræ → det*); सामान्य लिङ्गी (*en*) नाममा **den** (*en hare → den*) प्रयोग हुन्छ।"
+      },
+      "gr1_pro2": {
+        "p": "*Børnene satte sig ved træet* मा **sig** ले कसलाई जनाउँछ?",
+        "o": [
+          "**Børnene** आफैँलाई (वाक्यको कर्ता)",
+          "**Grantræet**",
+          "**De to skovhuggere**",
+          "**Gråspurvene**"
+        ],
+        "e": "**sig** तृतीय पुरुष निजवाचक सर्वनाम हो — यसले सधैँ वाक्यको कर्ता (*Børnene*) लाई जनाउँछ।"
+      },
+      "gr1_pro3": {
+        "p": "यहाँ पाठले किन **du** नभई **dig** प्रयोग गरेको छ?",
+        "o": [
+          "किनभने 'dig' क्रिया 'glæd' पछि कर्मको स्थानमा छ",
+          "किनभने 'dig' कर्ता रूप हो",
+          "किनभने 'du' बहुवचनमा मात्र प्रयोग हुन्छ",
+          "किनभने 'dig' भूतकालमा मात्र प्रयोग हुन्छ"
+        ],
+        "e": "क्रियापछिको कर्म स्थानमा डेनिसमा कर्ता रूप *du* नभई **dig** प्रयोग हुन्छ।"
+      },
+      "gr1_pro4": {
+        "p": "खाली ठाउँका लागि सही सर्वनाम छान्नुहोस्:",
+        "e": "**Gråspurvene** कर्ता हुन् — त्यसैले हामी कर्ता रूप **vi** प्रयोग गर्छौँ (*os* होइन)।"
+      },
+      "gr1_pro5": {
+        "p": "यो नयाँ वाक्यको खाली ठाउँका लागि सही सर्वनाम छान्नुहोस्:",
+        "e": "*Grantræet* कर्ता हो र **børnene** *hørte* पछिको कर्म हो — त्यसैले **dem** (*de* होइन)।"
+      },
+      "gr1_pro6": {
+        "p": "दुईवटा खाली ठाउँका लागि सही कर्ता र कर्म सर्वनाम छान्नुहोस्:",
+        "e": "पहिले *mødte* पछि कर्म रूप (**mig**), अनि *gik* अघि कर्ता रूप (**vi**)।"
+      },
+      "gr1_conn1": {
+        "p": "वाक्य ८ मा: यहाँ **men** को व्याकरणिक भूमिका के हो?",
+        "o": [
+          "विपरीतता देखाउँछ (⇄): दिशा उल्टिन्छ",
+          "कारण देखाउँछ (══▶): किन भन्ने व्याख्या गर्छ",
+          "केवल दुई समान कुरालाई जोड्छ (+)"
+        ],
+        "e": "**men** ले दिशा उल्टाउँछ (⇄): दुई उपवाक्यबीचको विपरीतता।"
+      },
+      "gr1_conn2": {
+        "p": "वाक्य ५ मा: यहाँ **for** को व्याकरणिक भूमिका के हो?",
+        "o": [
+          "कारण (══▶): किन भन्ने व्याख्या गर्छ (= fordi)",
+          "विकल्प (⑂): दुई विकल्प",
+          "समय (──▶): त्यसपछि हुने कुरा"
+        ],
+        "e": "**for** ले कारणको परिचय दिन्छ (══▶)।"
+      },
+      "gr1_conn3": {
+        "p": "वाक्य ३ मा: यहाँ **eller** को व्याकरणिक भूमिका के हो?",
+        "o": [
+          "छनोट / दुई विकल्प (⑂)",
+          "कारण (══▶)",
+          "विगतको समय बिन्दु (──▶)"
+        ],
+        "e": "**eller** ले दुई विकल्पबीचको छनोट देखाउँछ (⑂)।"
+      },
+      "gr1_conn4": {
+        "p": "यस विपरीतता (⇄) का लागि मिल्ने संयोजक छान्नुहोस्:",
+        "e": "दुई उपवाक्यबीच विपरीतता (⇄) छ → **men**।"
+      },
+      "gr1_conn5": {
+        "p": "कारण (══▶) जनाउने संयोजक छान्नुहोस्:",
+        "e": "यहाँ कारण दिइएको छ (══▶) → **for**।"
+      },
+      "gr1_conn6": {
+        "p": "विकल्प (⑂) देखाउने संयोजक छान्नुहोस्:",
+        "e": "दुई विकल्पबीचको छनोट (⑂) → **eller**।"
+      },
+      "gr2_d1": {
+        "p": "गलैँचामा क्रिसमस रूख केमा उभ्याइएको छ?",
+        "e": "सल्लोको रूख गलैँचामा बालुवाले भरिएको ठूलो काठको बाटामा उभिएको छ।"
+      },
+      "gr2_d2": {
+        "p": "बायाँतिरका दुई महिलाको खुट्टानेर के राखिएको छ?",
+        "e": "ती दुई महिलाले हाँगाहरू सजाउन सजावटका सामानले भरिएका ठूला बेतका टोकरीहरू ल्याएका छन्।"
+      },
+      "gr2_d3": {
+        "p": "क्रिसमस रूखको सबैभन्दा टुप्पोमा के राखिएको छ?",
+        "e": "सबै मैनबत्तीहरूभन्दा माथि सबैभन्दा टुप्पोमा एउटा ठूलो सुनौलो तारा चम्किरहेको छ।"
+      },
+      "gr2_d4": {
+        "p": "रूखको तल्लो बायाँपट्टिको एउटा हाँगामा के हुन्छ?",
+        "e": "भावनाले रूख अलिकति काँप्छ, जसले गर्दा एउटा मैनबत्तीले सानो हाँगा पोल्छ — धुवाँको पातलो धर्सो देखिन्छ।"
+      },
+      "gr2_d5": {
+        "p": "अग्लो दोहोरो ढोका खुल्दा बालबालिकाहरूले के गर्छन्?",
+        "e": "खुसी बालबालिकाहरूको समूह ढोकाबाट रमाउँदै भित्र दौडिन्छ र हात समातेर रूखको वरिपरि नाच्छ।"
+      },
+      "gr2_s1": {
+        "p": "वाक्य १ को *en stor, varm stue* वाक्य ६ मा किन **stuen** मा बदलियो?",
+        "o": [
+          "वाक्य १ मा **stuen** नयाँ ठाउँ हो (अनिश्चित); वाक्य ६ मा हामी **stuen** लाई चिन्छौँ (निश्चित)",
+          "किनभने अचानक धेरै **stuer** भए",
+          "किनभने 'stue' *et*-शब्द हो",
+          "किनभने 'stuen' क्रिया हो"
+        ],
+        "e": "पहिलो पटक परिचय गराउँदा डेनिसमा **अनिश्चित रूप** (*en stue*) प्रयोग हुन्छ। चिनिसकेपछि **निश्चित रूप** (*stuen*) मा बदलिन्छ।"
+      },
+      "gr2_s2": {
+        "p": "पहिले उल्लेख नभए पनि वाक्य १ मै **væggene** किन **निश्चित रूप** मा छ?",
+        "o": [
+          "किनभने हरेक **stue** का **vægge** हुन्छन् — **stuen** उल्लेख हुनासाथ हामी त्यसका **vægge** चिन्छौँ",
+          "किनभने 'væg' कहिल्यै अनिश्चित रूपमा आउन सक्दैन",
+          "किनभने **stuen** मा एउटा मात्र **væg** छ",
+          "किनभने 'væggene' एकवचन हो"
+        ],
+        "e": "कुनै कोठा (*en stue*) परिचय गराएपछि त्यसका स्वाभाविक भागहरू (*væggene*) स्वतः चिनिएका हुन्छन् → **निश्चित रूप**।"
+      },
+      "gr2_s3": {
+        "p": "वाक्य ४ मा **toppen** किन निश्चित छ जबकि **en stor guldstjerne** अनिश्चित छ?",
+        "o": [
+          "**Træet** को एउटै मात्र **top** हुन्छ (चिनिएको → निश्चित), जबकि **guldstjernen** पहिलो पटक उल्लेख भएको छ (नयाँ → अनिश्चित)",
+          "किनभने **træet** मा धेरै **toppe** छन्",
+          "किनभने 'guldstjerne' *et*-शब्द हो",
+          "किनभने **guldstjernen** वाक्य १ मै उल्लेख भइसकेको थियो"
+        ],
+        "e": "**Træet** को एउटा मात्र **top** हुन्छ (**toppen** = **निश्चित**), जबकि **en stor guldstjerne** पहिलो पटक परिचय गराइएको हो (**अनिश्चित**)।"
+      },
+      "gr2_s4": {
+        "p": "वाक्य ६ को *en flok glade børn* वाक्य ७ मा किन **Børnene** मा बदलियो?",
+        "o": [
+          "पहिले **børnene** दृश्यमा नयाँ थिए (अनिश्चित); पछि ती कुन **børn** हुन् भन्ने हामीलाई ठ्याक्कै थाहा हुन्छ (निश्चित बहुवचन)",
+          "किनभने वाक्य ७ मा एउटा मात्र **barn** बाँकी छ",
+          "किनभने 'børn' अनिश्चित रूपमा हुँदैन",
+          "किनभने यो विशेषण हो"
+        ],
+        "e": "पहिले त्यो समूह नयाँ हुन्छ (*børn* = **अनिश्चित बहुवचन**); अर्को वाक्यमा **Børnene** (**निश्चित बहुवचन**) ले त्यही चिनिएको समूहलाई जनाउँछ।"
+      },
+      "gr2_s5": {
+        "p": "कुन पङ्क्तिले **en balje** को पूर्ण रूपान्तरण देखाउँछ?",
+        "e": "*-e* मा टुङ्गिने *en*-शब्दहरू नियमित रूपमा रूपान्तरण हुन्छन्: **en balje → baljen → baljer → baljerne**।"
+      },
+      "gr2_s6": {
+        "p": "कुन पङ्क्तिले **en gren** को पूर्ण रूपान्तरण देखाउँछ?",
+        "e": "**en gren → grenen → grene → grenene** (बहुवचनमा *-e* लिने *en*-शब्द)।"
+      },
+      "gr2_s7": {
+        "p": "कुन पङ्क्तिले **et lys** को पूर्ण रूपान्तरण देखाउँछ?",
+        "e": "**et lys** अनिश्चित बहुवचनमा प्रत्यय नलिने छोटो नपुंसकलिङ्गी नाम हो: *et lys → hundrede lys → lysene*।"
+      },
+      "gr2_s8": {
+        "p": "कुन पङ्क्तिले **en dør** को पूर्ण रूपान्तरण देखाउँछ?",
+        "e": "**en dør → døren → døre → dørene** (बहुवचनमा *-e* लिने *en*-शब्द)।"
+      },
+      "gr2_v1": {
+        "p": "**hængte**, **tændte**, र **brændte** मा रहेको प्रत्यय **-te** ले समयरेखामा कुन काल देखाउँछ?",
+        "o": [
+          "भूतकाल (datid) — विगतमा पूरा भएको (←)",
+          "वर्तमान काल (nutid) — अहिले भइरहेको",
+          "पूर्ण वर्तमान (førnutid) — सहायक क्रिया 'har' सहित",
+          "(भविष्यत् काल)"
+        ],
+        "e": "प्रत्यय **-te** (र *vågnede, dansede* मा जस्तै *-ede*) ले समयरेखाको बायाँतर्फको **भूतकाल (datid)** जनाउँछ।"
+      },
+      "gr2_v2": {
+        "p": "**skal + stråle** ले समयबारे के देखाउँछ?",
+        "o": [
+          "अगाडिको समयको योजना वा अपेक्षा (भविष्यत्)",
+          "गत हप्ता घटेको कुरा",
+          "पहिले नै सकिइसकेको कुरा",
+          "भूतकाल"
+        ],
+        "e": "डेनिसमा योजनाबद्ध भविष्यको घटनातर्फ सङ्केत गर्न **skal + मूल क्रिया** प्रयोग हुन्छ।"
+      },
+      "gr2_v3": {
+        "p": "**gjorde** (*at gøre*) को वर्तमान काल रूप के हो?",
+        "e": "*at gøre* को छोटो वर्तमान काल हुन्छ: **gør** (वर्तमान) → **gjorde** (भूत) → **har gjort** (पूर्ण वर्तमान)।"
+      },
+      "gr2_v4": {
+        "p": "अनियमित भूतकाल क्रिया **gik** र **løb** का मूल रूप (*at + ...*) के हुन्?",
+        "e": "*at gå → går → **gik*** र *at løbe → løber → **løb*** डेनिसका सबैभन्दा महत्त्वपूर्ण दुई अनियमित क्रिया हुन्।"
+      },
+      "gr2_v5": {
+        "p": "**sang** र **tog** का वर्तमान काल रूप के हुन्?",
+        "e": "*at synge → **synger** → sang* र *at tage → **tager** → tog*।"
+      },
+      "gr2_v6": {
+        "p": "यहाँ किन कर्मवाच्य (**bliver pyntet**) प्रयोग गरिएको छ?",
+        "o": [
+          "किनभने **træet** ले आफैँलाई सजाउँदैन — अरू कसैले **træet** लाई सजाउँछ",
+          "किनभने **træet** आफैँले **æbler** सँग काम गर्छ",
+          "किनभने 'bliver pyntet' भूतकाल हो",
+          "किनभने यो हिजो नै भइसकेको थियो"
+        ],
+        "e": "**bliver + भूत कृदन्त** (*bliver pyntet*) ले कर्मवाच्य देखाउँछ: काम **træet** *माथि* हुन्छ।"
+      },
+      "gr2_a1": {
+        "p": "**bløde**, **fine**, र **røde** सबै किन **-e** मा टुङ्गिन्छन्?",
+        "o": [
+          "किनभने यिनले बहुवचन नामको वर्णन गर्छन् (बहुवचनमा विशेषणमा -e लाग्छ)",
+          "किनभने यिनले एकवचन *et*-शब्दको वर्णन गर्छन्",
+          "किनभने यी भूतकाल हुन्",
+          "किनभने यी उच्चतम तुलना हुन्"
+        ],
+        "e": "बहुवचनमा डेनिस विशेषणमा **-e** लाग्छ: *et rødt æble → røde æbler*, *et blødt tæppe → bløde tæpper*।"
+      },
+      "gr2_a2": {
+        "p": "अनियमित बहुवचन विशेषण **små** को एकवचन रूप के हो?",
+        "e": "**lille** बहुवचनमा पूरै बदलिन्छ: *et **lille** lys* (एकवचन) → *mange **små** lys* (बहुवचन)।"
+      },
+      "gr2_a3": {
+        "p": "*de store døre* मा **stor** ले किन **-e** लिन्छ?",
+        "o": [
+          "किनभने यो बहुवचन पनि हो र 'de' पछिको निश्चित रूप पनि हो",
+          "किनभने 'dør' *et*-शब्द हो",
+          "किनभने यो तुलनात्मक रूप हो",
+          "किनभने यो क्रिया हो"
+        ],
+        "e": "बहुवचन र निश्चित रूप (*den/det/de*) दुवैमा **-e** लाग्छ: *en stor dør → de **store** døre*।"
+      },
+      "gr2_a4": {
+        "p": "**fin** को तुलना कसरी गरिन्छ?",
+        "e": "*Fin* नियमित रूपमा **-ere** र **-est** सँग तुलना हुन्छ: **fin – finere – finest**।"
+      },
+      "gr2_a5": {
+        "p": "**blød** को विपरीत अर्थ दिने विशेषण के हो?",
+        "e": "**blød** (*et blødt tæppe*) को विपरीत **hård** (*et hårdt gulv*) हो।"
+      },
+      "gr2_a6": {
+        "p": "खाली ठाउँमा **varm** को कुन विपरीत विशेषण मिल्छ?",
+        "e": "**varm** ⟷ **kold** (*den* पछि *-e* लाग्दा: *den **kolde** decemberdag*)।"
+      },
+      "gr2_adv1": {
+        "p": "स्थानवाचक क्रियाविशेषण **oppe** को विपरीत के हो?",
+        "e": "**oppe** (*i toppen*) ⟷ **nede** (*ved gulvet / baljen*)।"
+      },
+      "gr2_adv2": {
+        "p": "यहाँ **inde** र **ind** बीच किन फरक छ?",
+        "o": [
+          "'inde' = पहिले नै त्यहाँ रहेको (कहाँ?); 'ind' = कोठाभित्र जाने चाल (कता?)",
+          "'ind' **piger** का लागि मात्र प्रयोग हुन्छ, र 'inde' **træer** का लागि मात्र",
+          "'inde' 'ind' को बहुवचन हो",
+          "कुनै फरक छैन"
+        ],
+        "e": "छोटो रूप (**ind / op / ned**) = चाल; लामो रूप (**inde / oppe / nede**) = स्थिर स्थान।"
+      },
+      "gr2_adv3": {
+        "p": "चित्रमा **stille** र **højt** को भूमिका के हो?",
+        "o": [
+          "मात्रा र तरिका — यिनले **børnene** ले कस्तो व्यवहार गरे भन्ने वर्णन गर्छन्",
+          "समय — कहिले भयो",
+          "स्थान — कहाँ उभिएका थिए",
+          "साना शब्द — नकारात्मकता"
+        ],
+        "e": "**stille** र **højt** दुवैले *कसरी?* भन्ने उत्तर दिन्छन् → **मात्रा र तरिका**।"
+      },
+      "gr2_adv4": {
+        "p": "*helt overvældet* र *helt stille* मा **helt** ले के गर्छ?",
+        "o": [
+          "तीव्रतालाई 100% सम्म बढाउँछ (मात्रा र तरिका)",
+          "वाक्यलाई नकारात्मक बनाउँछ",
+          "हिजो केही भएको थियो भन्ने देखाउँछ",
+          "तलतिरको दिशा देखाउँछ"
+        ],
+        "e": "**helt** 100% तीव्रता जनाउने परिमाणवाचक क्रियाविशेषण हो (**मात्रा र तरिका**)।"
+      },
+      "gr2_adv5": {
+        "p": "यहाँ **pludselig** ले समयबारे के जनाउँछ?",
+        "o": [
+          "अप्रत्याशित रूपमा र एकै छिनमा",
+          "धेरै घण्टासम्म एकदम बिस्तारै",
+          "हरेक दिन",
+          "कहिल्यै होइन"
+        ],
+        "e": "**pludselig** ले समयमा अचानक, अप्रत्याशित क्षणलाई जनाउँछ।"
+      },
+      "gr2_adv6": {
+        "p": "यहाँ **måske** ले के व्यक्त गर्छ?",
+        "o": [
+          "अनिश्चितता / सम्भावना (साना शब्द)",
+          "100% निश्चितता",
+          "नकारात्मकता",
+          "**stuen** भित्रको स्थान"
+        ],
+        "e": "**måske** ले सम्भावना वा आशा व्यक्त गर्छ (चित्रमा साना शब्द / दृष्टिकोण)।"
+      },
+      "gr2_pro1": {
+        "p": "खाली ठाउँका लागि सही सर्वनाम छान्नुहोस्:",
+        "e": "**Pigerne** ले काम गर्छन् (कर्ता) — त्यसैले हामी कर्ता रूप **De** प्रयोग गर्छौँ (*Dem* होइन)।"
+      },
+      "gr2_pro2": {
+        "p": "वाक्य २ मा किन *Den* नभई **Det** प्रयोग गरिएको छ?",
+        "o": [
+          "किनभने 'et grantræ' एउटा *et*-शब्द (नपुंसकलिङ्गी) हो",
+          "किनभने 'balje' एउटा *et*-शब्द हो",
+          "किनभने यो बहुवचन हो",
+          "किनभने 'den' मान्छेका लागि मात्र प्रयोग हुन्छ"
+        ],
+        "e": "**et grantræ** नपुंसकलिङ्गी (*et*) नाम हो → **det** ले प्रतिस्थापन हुन्छ।"
+      },
+      "gr2_pro3": {
+        "p": "खाली ठाउँका लागि सही सर्वनाम छान्नुहोस्:",
+        "e": "**Grantræet** कर्ता हो — त्यसैले हामी कर्ता रूप **jeg** प्रयोग गर्छौँ (कर्म रूप *mig* होइन)।"
+      },
+      "gr2_pro4": {
+        "p": "यो नयाँ वाक्यको खाली ठाउँका लागि सही सर्वनाम छान्नुहोस्:",
+        "e": "नामयोगी *til* पछि (कर्म स्थान), डेनिसमा कर्म रूप **dem** प्रयोग हुन्छ (*de* होइन)।"
+      },
+      "gr2_pro5": {
+        "p": "दुईवटा खाली ठाउँका लागि सही कर्ता र कर्म सर्वनाम छान्नुहोस्:",
+        "e": "पहिले कर्ता (*tændte* अघि **De**), अनि क्रियापछिको कर्म (*gav* पछि: **dem**)।"
+      },
+      "gr2_pro6": {
+        "p": "दुईवटा खाली ठाउँका लागि सही कर्म र कर्ता सर्वनाम छान्नुहोस्:",
+        "e": "*pyntede* पछि कर्म (**mig**); *strålede* अघि कर्ता (**jeg**)।"
+      },
+      "gr2_pro7": {
+        "p": "*en stor guldstjerne* लाई जनाउने सर्वनाम छान्नुहोस्:",
+        "e": "**en guldstjerne** सामान्य लिङ्गी (*en*) नाम हो → **den** ले जनाइन्छ।"
+      },
+      "gr2_pro8": {
+        "p": "वाक्य ५ मा **de** दुई पटक आएको छ। ती दुई **de** ले केलाई जनाउँछन्?",
+        "o": [
+          "1. **de to piger** · 2. **de små lys**",
+          "दुवैले **grantræet** लाई जनाउँछन्",
+          "1. **de små lys** · 2. **de to piger**",
+          "दुवैले **børnene** लाई जनाउँछन्"
+        ],
+        "e": "पहिलो **de** (*sagde de*) ले **de to piger** लाई जनाउँछ; दोस्रो **de** (*alle de små lys*) ले **lysene** तर्फ सङ्केत गर्छ।"
+      },
+      "gr2_pro9": {
+        "p": "*en stor balje*, *et lille grantræ*, र *mange små lys* का लागि सही सन्दर्भ सर्वनाम छान्नुहोस्:",
+        "e": "**en-नाम → den** (*balje*), **et-नाम → det** (*grantræ*), **बहुवचन → de** (*lys*)।"
+      },
+      "gr2_conn1": {
+        "p": "वाक्य ३ मा: यहाँ **Så** को व्याकरणिक भूमिका के हो?",
+        "o": [
+          "क्रममा अर्को चरण देखाउँछ (1 ──▶ 2)",
+          "विपरीतता देखाउँछ (⇄)",
+          "दुई कुराबीचको छनोट देखाउँछ (⑂)"
+        ],
+        "e": "**Så** ले क्रमलाई अर्को चरणमा लैजान्छ (1 ──▶ 2)।"
+      },
+      "gr2_conn2": {
+        "p": "वाक्य ५ मा: यहाँ **så** को व्याकरणिक भूमिका के हो?",
+        "o": [
+          "परिणाम / नतिजा (══▶)",
+          "विपरीतता (⇄)",
+          "विकल्प (⑂)"
+        ],
+        "e": "यहाँ **så** ले परिणाम/नतिजाको परिचय दिन्छ (══▶)।"
+      },
+      "gr2_conn3": {
+        "p": "वाक्य ६ मा: **Pludselig** र **før** ले कस्तो व्याकरणिक सम्बन्ध बनाउँछन्?",
+        "o": [
+          "समय र क्रम (──▶): अचानकको मोड + त्यसपछि के हुन्छ",
+          "कारण र तर्क (══▶)",
+          "दुई कुराबीचको छनोट (⑂)"
+        ],
+        "e": "**Pludselig** ले समयमा अचानकको मोड जनाउँछ, र **før** ले क्रम निर्धारण गर्छ (1 ──▶ 2)।"
+      },
+      "gr2_conn4": {
+        "p": "चरणबद्ध क्रम (1 ──▶ 2) देखाउने संयोजक छान्नुहोस्:",
+        "e": "**Først … så …** ले चरणबद्ध क्रम व्यक्त गर्छ (1 ──▶ 2)।"
+      },
+      "gr2_conn5": {
+        "p": "चरण १ ──▶ चरण २ का लागि समय संयोजक छान्नुहोस्:",
+        "e": "काम १ काम २ भन्दा पहिले हुन्छ (1 ──▶ 2) → **før**।"
+      },
+      "gr2_conn6": {
+        "p": "दुई समान कुरालाई जोड्ने (A + B) संयोजक छान्नुहोस्:",
+        "e": "दुई समान कुरा एकसाथ जोडिएका छन् (A + B) → **og**।"
+      },
+      "gr3_d1": {
+        "p": "अँध्यारो बुइँगलको भुइँमा बसेर सल्लोको रूखको कुरा कसले सुनिरहेको छ?",
+        "e": "अँध्यारो बुइँगलमा साना खैरा मुसाहरू बाहिर आउँछन् र उत्सुकतापूर्वक सल्लोको रूखका कथाहरू सुन्छन्।"
+      },
+      "gr3_d2": {
+        "p": "उज्यालो वसन्तको आँगनमा सल्लोको रूखका हाँगाहरू कस्ता देखिन्छन्?",
+        "e": "बुइँगलमा जाडो बिताएपछि सबै हाँगाहरू पहेँला र सुकेका भएका छन्।"
+      },
+      "gr3_d3": {
+        "p": "सानो केटाले रूखको टुप्पोबाट के थुतेर निकाल्छ?",
+        "e": "केटो दौडिँदै आउँछ र टुप्पोबाट चम्किलो सुनौलो तारा थुतेर निकाल्छ।"
+      },
+      "gr3_s1": {
+        "p": "वाक्य १ को *et mørkt loft* वाक्य ३ मा किन **på loftet** मा बदलियो?",
+        "o": [
+          "वाक्य १ मा **loftet** नयाँ र अपरिचित छ (अनिश्चित); वाक्य ३ मा हामी **loftet** लाई पहिल्यै चिन्छौँ (निश्चित)",
+          "किनभने अचानक धेरै **lofter** भए",
+          "किनभने 'loft' *en*-शब्द हो",
+          "किनभने 'loftet' बहुवचन हो"
+        ],
+        "e": "पहिलो उल्लेखमा **अनिश्चित रूप** (*et mørkt loft*) लाग्छ। चिनिसकेपछि डेनिसमा **निश्चित रूप** (*loftet*) प्रयोग हुन्छ।"
+      },
+      "gr3_s2": {
+        "p": "पहिले उल्लेख नभए पनि वाक्य १ मा किन **निश्चित रूप** (*trappen*) प्रयोग गरिएको छ?",
+        "o": [
+          "किनभने घरमा सामान्यतया **loftet** जाने एउटा चिनिएको **trappe** हुन्छ — हामी सन्दर्भबाटै त्यसलाई तुरुन्तै चिन्छौँ",
+          "किनभने 'trappe' को अनिश्चित रूप हुँदैन",
+          "किनभने वाक्यमा धेरै **trapper** छन्",
+          "किनभने 'trappen' *et*-शब्द हो"
+        ],
+        "e": "दृश्य २ को सन्दर्भबाट **trappen** स्वाभाविक रूपमा एउटा चिनिएको भागको रूपमा बुझिन्छ → **निश्चित रूप** (*trappen*)।"
+      },
+      "gr3_s3": {
+        "p": "वाक्य ३ को *en lille mus* वाक्य ४ मा किन **musene** मा बदलियो?",
+        "o": [
+          "पहिले **musen** दृश्यमा नयाँ छ (अनिश्चित एकवचन); पछि हामी सुनिरहेका **mus** लाई चिन्छौँ (निश्चित बहुवचन)",
+          "किनभने 'musene' अनिश्चित एकवचन हो",
+          "किनभने 'mus' *et*-शब्द हो",
+          "किनभने वाक्य ४ मा **musene** हराए"
+        ],
+        "e": "**en lille mus** **अनिश्चित एकवचन** (नयाँ आगमन) हो, जबकि **musene** **निश्चित बहुवचन** (सुनिरहेको चिनिएको समूह) हो।"
+      },
+      "gr3_s4": {
+        "p": "वाक्य ५ मा **nogle mænd** किन **अनिश्चित रूप** मा छ जबकि *loftsdøren* **निश्चित रूप** मा छ?",
+        "o": [
+          "किनभने **mændene** दृश्यमा अपरिचित/नयाँ छन् (अनिश्चित), जबकि **loftsdøren** चिनिएको **loft** को भाग हो (निश्चित)",
+          "किनभने 'mænd' एकवचन हो",
+          "किनभने 'loftsdør' *et*-शब्द हो",
+          "किनभने हामीलाई **mændene** का नाम पहिल्यै थाहा छ"
+        ],
+        "e": "**nogle mænd** नचिनिएका नयाँ व्यक्ति हुन् (**अनिश्चित बहुवचन**), जबकि **loftsdøren** चिनिएको **loft** को भाग हो (**निश्चित**)।"
+      },
+      "gr3_s5": {
+        "p": "कुन पङ्क्तिले **et loft** को पूर्ण रूपान्तरण देखाउँछ?",
+        "e": "**et loft** बहुवचनमा *-er* लिने नपुंसकलिङ्गी नाम (*et*-शब्द) हो: **et loft → loftet → lofter → lofterne**।"
+      },
+      "gr3_s6": {
+        "p": "**अनिश्चित बहुवचन** मा **en mus** को विशेष कुरा के हो?",
+        "o": [
+          "यो एकवचन र बहुवचन दुवैमा 'mus' नै हुन्छ: en mus → musen → mus → musene",
+          "यो बहुवचनमा 'muser' हुन्छ",
+          "यो निश्चित रूपमा 'muset' हुन्छ",
+          "यो एकवचनमा मात्र प्रयोग गर्न सकिन्छ"
+        ],
+        "e": "**en mus → musen → mus → musene** (अनिश्चित बहुवचनमा कुनै प्रत्यय लाग्दैन)।"
+      },
+      "gr3_s7": {
+        "p": "कुन पङ्क्तिले **en dreng** को पूर्ण रूपान्तरण देखाउँछ?",
+        "e": "**en dreng → drengen → drenge → drengene** (बहुवचनमा *-e* लिने *en*-शब्द)।"
+      },
+      "gr3_s8": {
+        "p": "**guldstjernen** का **अनिश्चित एकवचन** र **अनिश्चित बहुवचन** रूप के हुन्?",
+        "e": "संयुक्त नामले अन्तिम भाग (*en stjerne*) अनुसार लिङ्ग लिन्छ: **en guldstjerne → guldstjernen → guldstjerner → guldstjernerne**।"
+      },
+      "gr3_v1": {
+        "p": "समयरेखामा **har set** र **har været** कुन कालमा छन्?",
+        "o": [
+          "पूर्ण वर्तमान (førnutid) — अहिलेसम्मको जीवनलाई फर्केर हेर्दै",
+          "वर्तमान काल (nutid) — अहिले भइरहेको",
+          "भूतकाल (datid) — सहायक क्रिया बिना",
+          "(भविष्यत् काल)"
+        ],
+        "e": "**har + भूत कृदन्त** (*har set, har været*) **पूर्ण वर्तमान (førnutid)** हो।"
+      },
+      "gr3_v2": {
+        "p": "**at hugge** को वर्तमान काल रूप के हो?",
+        "e": "*at hugge* → **hugger** (वर्तमान) → **huggede** (भूत) → **har hugget** (पूर्ण वर्तमान)।"
+      },
+      "gr3_a1": {
+        "p": "**mørk** को विपरीत के हो?",
+        "e": "**mørk** (*loftet*) ⟷ **lys** (*forårsgården*)।"
+      },
+      "gr3_a2": {
+        "p": "**grim** को विपरीत के हो?",
+        "e": "कथामा रहेको विपरीत जोडी **smuk ⟷ grim** हो।"
+      },
+      "gr3_adv1": {
+        "p": "**aldrig** को विपरीत के हो?",
+        "e": "**aldrig** (0%) ⟷ **altid** (100%)।"
+      },
+      "gr3_pro1": {
+        "p": "यहाँ किन **jeg** नभई **mig** प्रयोग गरिएको छ?",
+        "o": [
+          "किनभने 'de' कर्ता हो, र **træet** कर्म (कामको असर पाउने) हो",
+          "किनभने 'mig' कर्ता रूप हो",
+          "किनभने **foråret** बारे बोल्दा 'jeg' प्रयोग गर्न मिल्दैन",
+          "किनभने 'mig' बहुवचन हो"
+        ],
+        "e": "**de** ले काम गर्छ (कर्ता), र **mig** ले कामको असर पाउँछ (कर्म)।"
+      },
+      "gr3_pro2": {
+        "p": "वाक्य १ मा: यहाँ **der** को व्याकरणिक भूमिका के हो?",
+        "o": [
+          "यसले स्थान (**loftet**) लाई औपचारिक कर्ता (dummy subject) को रूपमा जनाउँछ",
+          "यसले **de to drenge** लाई जनाउँछ",
+          "यो भूतकालको क्रिया हो",
+          "यसले भविष्यत् काल देखाउँछ"
+        ],
+        "e": "**der** ले स्थान/दृश्य (**loftet**) तर्फ औपचारिक कर्ताको रूपमा सङ्केत गर्छ।"
+      },
+      "gr3_conn1": {
+        "p": "वाक्य ५ मा: **Da** र **endelig** ले कस्तो व्याकरणिक सम्बन्ध देखाउँछन्?",
+        "o": [
+          "लामो प्रतीक्षापछि विगतको एउटा समय बिन्दु (1 ──▶ 2)",
+          "दुई कुराबीचको छनोट (⑂)",
+          "कारण (= fordi) (══▶)"
+        ],
+        "e": "**Da** ले विगतको एउटा मोड जनाउँछ (1 ──▶ 2), र **endelig** ले लामो प्रतीक्षाको अन्त्य जनाउँछ।"
+      },
+      "gr3_conn2": {
+        "p": "वाक्य ३ मा: यहाँ **indtil** को व्याकरणिक भूमिका के हो?",
+        "o": [
+          "कुनै मोड नआउन्जेलको अवधि देखाउँछ (───▶ ●)",
+          "दुई कुरालाई एकसाथ जोडिएको देखाउँछ (+)",
+          "विपरीतता देखाउँछ (⇄)"
+        ],
+        "e": "**indtil** ले कुनै मोड नआउन्जेलको अवधिलाई तन्काउँछ (───▶ ●)।"
+      },
+      "gr3_conn3": {
+        "p": "वाक्य ६ मा: यहाँ **men** को व्याकरणिक भूमिका के हो?",
+        "o": [
+          "दिशालाई विपरीतता / निराशातर्फ मोड्दछ (⇄)",
+          "कारण व्याख्या गर्छ (══▶)",
+          "केवल उस्तै कुरा थप्छ (+)"
+        ],
+        "e": "पहिले वर्तमानतर्फ मोड (**Nu**), अनि **men** ले दिशा उल्टाउँछ (⇄)।"
+      },
+      "gr3_conn4": {
+        "p": "विगतको एउटा एकल घटना (1 ──▶ 2) का लागि समय संयोजक छान्नुहोस्:",
+        "e": "विगतको एउटा निश्चित क्षण (1 ──▶ 2) → **Da**।"
+      },
+      "gr3_conn5": {
+        "p": "एकैसाथ हुने दुई काम (══) का लागि संयोजक छान्नुहोस्:",
+        "e": "ठ्याक्कै एउटै समयमा भइरहेका दुई काम (══) → **mens**।"
+      },
+      "gr3_conn6": {
+        "p": "कुनै मोड नआउन्जेल चल्ने अवधि (───▶ ●) का लागि संयोजक छान्नुहोस्:",
+        "e": "कुनै मोड नआउन्जेल चल्ने अवधि (───▶ ●) → **indtil**।"
+      }
+    },
+    "reflection": {
+      "q1": {
+        "q": "रूखले **solen** र **luften** लाई बेवास्ता गर्छ किनभने ऊ सधैँ अझ बढी चाहन्छ। के तपाईं आफैँमा पनि यस्तो पाउनुहुन्छ — वा अझ बढी चाहनु वास्तवमा राम्रो कुरा हो?",
+        "labels": [
+          "तपाईंको दृष्टिकोण",
+          "के हुन्छ",
+          "सूक्ष्म पक्ष / परिणाम",
+          "अन्तिम विचार"
+        ],
+        "chips": [
+          [
+            "म रूखसँग आफूलाई जोड्न सक्छु, किनभने",
+            "वास्तवमा म यो कथासँग अलि असहमत छु, किनभने",
+            "मेरो दैनिक जीवनमा प्रायः यस्तो हुन्छ कि",
+            "एकातिर म रूखलाई बुझ्छु, तर",
+            "मेरा लागि यो केवल पर्खाइको कुरा मात्र होइन, किनभने"
+          ],
+          [
+            "म आजभन्दा अर्को लक्ष्यबारे बढी सोच्छु",
+            "भविष्यका लागि योजना बनाउनु पर्छ",
+            "म साना कुराहरू याद गर्न बिर्सन्छु",
+            "सपनाहरूले नयाँ कुरा सिक्ने ऊर्जा दिन्छन्",
+            "म प्रायः अर्को कदममा व्यस्त हुन्छु"
+          ],
+          [
+            "अनि समय थाहै नपाई बितेर जान्छ",
+            "तर लक्ष्यबिना मान्छे एकै ठाउँमा अड्किन्छ",
+            "दैनिक जीवन वास्तवमा पर्याप्त राम्रो भए तापनि",
+            "त्यसैले सायद मुख्य कुरा सन्तुलन नै हो",
+            "र मान्छे विरलै पूर्ण रूपमा सन्तुष्ट हुन्छ"
+          ],
+          [
+            "— विशेष गरी व्यस्त हुँदा।",
+            "भन्न सजिलो तर गर्न गाह्रो भए पनि।",
+            "जहाँ सधैँ अगाडि बढिरहनुपर्ने समाज छ।",
+            "र एकछिन रोकिन गाह्रो हुन सक्छ।",
+            "(थप केही छैन)"
+          ]
+        ]
+      },
+      "q2": {
+        "q": "क्रिसमसको अघिल्लो साँझ सबैले **træet** को प्रशंसा गर्छन् — तर वसन्तमा त्यही केटाले यसलाई »det grimme, gamle juletræ« भन्छ। हामी आफ्नो मूल्य कति हदसम्म अरूलाई तय गर्न दिन्छौँ?",
+        "labels": [
+          "तपाईंको दृष्टिकोण",
+          "के हुन्छ",
+          "सूक्ष्म पक्ष / परिणाम",
+          "अन्तिम विचार"
+        ],
+        "chips": [
+          [
+            "मलाई लाग्छ कि धेरैजसो मानिसहरू",
+            "वास्ता नगर्न गाह्रो हुन्छ जब",
+            "आज यो कुरा स्पष्ट देखिन्छ, किनभने",
+            "मेरा लागि यो सम्झनु महत्त्वपूर्ण छ कि",
+            "साँचो भन्नुपर्दा म आफैँ पनि महसुस गर्छु कि"
+          ],
+          [
+            "प्रशंसा र आलोचनाबाट निकै प्रभावित हुन्छन्",
+            "अरूले हामीलाई रूप, लुगा वा हैसियतका आधारमा मूल्याङ्कन गर्छन्",
+            "लोकप्रियता र ध्यान त्यत्तिकै छिटो हराउँछ",
+            "हामी प्रायः सामाजिक सञ्जालमा अरूसँग आफूलाई तुलना गर्छौँ",
+            "तपाईं अहिले के गर्न सक्नुहुन्छ भन्ने आधारमा नापिनुहुन्छ"
+          ],
+          [
+            "अनि तपाईं आफू वास्तवमा को हो भन्ने बिर्सनुहुन्छ",
+            "तर हामीलाई अरूले देखून् भन्ने आवश्यकता पनि हुन्छ",
+            "बाहिरी चमकको मूल्य छिट्टै हराउने भए तापनि",
+            "त्यसैले आत्ममूल्य अरूको विचारमा मात्र भर पर्नु हुँदैन",
+            "र यसले दैनिक जीवनमा धेरै दबाब सिर्जना गर्छ"
+          ],
+          [
+            "यदि तपाईं सचेत हुनुभएन भने।",
+            "विशेष गरी कतै नयाँ हुँदा।",
+            "तर यो सिक्न समय लाग्छ।",
+            "आँगनको **træet** जस्तै।",
+            "(थप केही छैन)"
+          ]
+        ]
+      },
+      "q3": {
+        "q": "**musene** लाई विगतबारे सुनाउँदा मात्र उसले सोच्छ: »Ja, det var faktisk dejlige tider.« हामी किन प्रायः कुनै समय बितेपछि मात्र त्यसको मूल्य देख्छौँ?",
+        "labels": [
+          "तपाईंको दृष्टिकोण",
+          "कारण / प्रक्रिया",
+          "सूक्ष्म पक्ष / दृष्टि",
+          "अन्तिम विचार"
+        ],
+        "chips": [
+          [
+            "मलाई लाग्छ यस्तो हुन्छ किनभने",
+            "जब तपाईं कुनै समयको बीचमा हुनुहुन्छ,",
+            "यो एकदमै मानवीय कुरा हो कि",
+            "मेरो आफ्नै जीवनमा मैले अनुभव गरेको छु कि",
+            "केही कुरा बदलिएपछि मात्र,"
+          ],
+          [
+            "तपाईं दैनिक जीवन र सुरक्षालाई सामान्य मान्नुहुन्छ",
+            "तपाईं प्रायः के कमी छ भन्ने मात्र देख्नुहुन्छ",
+            "तपाईं साँच्चै महसुस गर्न नसक्ने गरी व्यस्त हुनुहुन्छ",
+            "पछि मात्र तुलना गर्ने आधार मिल्छ",
+            "कथा सुनाउँदा मात्र पूरा तस्वीर देखिन्छ"
+          ],
+          [
+            "र पछि राम्रा पक्षहरू अझ स्पष्ट सम्झिइन्छन्",
+            "त्यो समय चलिरहँदा गाह्रो पनि भएको हुन सक्छ",
+            "त्यसैले सम्झनाले विगतलाई अझ स्पष्ट बनाउँछ",
+            "र यसले हामीलाई वर्तमान अझ राम्ररी देख्न मद्दत गर्न सक्छ",
+            "तर सधैँ त्यसैबारे सोचिरहेर पनि हुँदैन"
+          ],
+          [
+            "पछाडि फर्केर हेर्दा।",
+            "जब नयाँ अध्याय सुरु हुन्छ।",
+            "र लगभग सबैले त्यो भावना चिन्छन्।",
+            "बुइँगलको **træet** जस्तै।",
+            "(थप केही छैन)"
+          ]
+        ]
+      },
+      "q4": {
+        "q": "अन्त्यमा **karlen** ले **træet** लाई टुक्राटुक्रा पारेर काट्छ, र उसले सुस्केरा हाल्छ: »Forbi, forbi!« H.C. Andersen ले कथाको अन्त्य यति कठोर किन बनाए — के यो सुखद अन्त्यभन्दा बढी प्रभावकारी छ?",
+        "labels": [
+          "तपाईंको विचार",
+          "कारण",
+          "निष्कर्ष",
+          "अन्तिम विचार"
+        ],
+        "chips": [
+          [
+            "मलाई लाग्छ कठोर अन्त्य निकै प्रभावशाली छ, किनभने",
+            "मलाई यो अन्त्य खासै मन परेन, तर",
+            "यहाँ सुखद अन्त्य सुहाउँदैनथ्यो, किनभने",
+            "H.C. Andersen ले अन्त्य यति कठोर बनाए, किनभने",
+            "मेरा लागि यो अन्त्य केवल दुःखद मात्र होइन, किनभने"
+          ],
+          [
+            "त्यसपछि कथा धेरै राम्ररी याद रहन्छ",
+            "जीवन सधैँ सुन्दर र न्यायपूर्ण रूपमा टुङ्गिँदैन",
+            "यसले खेर गएको समय फर्कँदैन भन्ने देखाउँछ",
+            "यसले पाठकलाई अझ सोच्न बाध्य पार्छ",
+            "यसले परम्परागत मीठो दन्त्यकथाको ढाँचा तोड्छ"
+          ],
+          [
+            "र त्यसैले कथा सधैँ सान्दर्भिक लागिरहन्छ",
+            "यद्यपि म रूखले अर्को मौका पाओस् भन्ने चाहन्थेँ",
+            "ताकि तपाईं त्यो गम्भीरता पाठबाहिर पनि बोकेर जानुहोस्",
+            "र यसले सम्पूर्ण कथालाई अझ इमानदार बनाउँछ",
+            "तर यसले चिसो अनुभूति पनि छोड्छ"
+          ],
+          [
+            "सजिलो नैतिक शिक्षाको सट्टा।",
+            "आजका वयस्क पाठकहरूका लागि पनि।",
+            "जसलाई तपाईं साँच्चै बिर्सन सक्नुहुन्न।",
+            "र सायद मुख्य उद्देश्य नै त्यही हो।",
+            "(थप केही छैन)"
+          ]
+        ]
+      }
+    }
+  }
+};

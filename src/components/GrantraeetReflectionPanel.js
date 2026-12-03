@@ -6,6 +6,9 @@
  * i mindre skrift under den danske tekst — uden oplæsning.
  */
 
+import { getLang } from '../utils/i18n.js';
+import { getGrantraeetUi, getGrantraeetReflection } from '../utils/grantraeet_translations.js';
+
 const REFLECTION_QUESTIONS = [
     {
         num: 1,
@@ -654,7 +657,11 @@ export function renderGrantraeetReflectionPanel(container, { isEn = false } = {}
     }
 
     function render() {
+        const appLang = getLang();
+        const grUi = getGrantraeetUi(appLang);
         const q = REFLECTION_QUESTIONS[activeIdx];
+        const locRefl = getGrantraeetReflection(q.num, appLang);
+        const qSupport = (locRefl && locRefl.q) ? locRefl.q : q.qEn;
         const picked = selections[activeIdx];
         const noteKey = `q${q.num}`;
         const currentNote = savedNotes[noteKey] || '';
@@ -665,14 +672,14 @@ export function renderGrantraeetReflectionPanel(container, { isEn = false } = {}
                 <div>
                     <h3 class="hc-refl-title">Spørgsmål du kan tænke over</h3>
                     <p class="hc-refl-sub">Brug træets handlinger og tanker som afsæt for dine egne refleksioner. Klik på brikkerne i de 4 bokse — eller skriv dit eget svar på linjerne nedenfor.</p>
-                    <div class="hc-refl-support">
-                        <span class="hc-support-lang-tag">EN</span>
-                        <span>Use the tree’s actions and thoughts to reflect on your own way of living. Click the pieces in the 4 boxes — or write your own answer on the lines below.</span>
+                    <div class="hc-refl-support" dir="${grUi.dir}">
+                        <span class="hc-support-lang-tag">${grUi.tag}</span>
+                        <span>${grUi.reflIntro}</span>
                     </div>
                 </div>
-                <button type="button" class="hc-support-toggle-btn ${showSupportLang ? 'active' : ''}" title="Slå støttesprog i mindre skrift til/fra">
-                    <span class="hc-support-lang-tag">EN</span>
-                    <span>${showSupportLang ? 'Støtte: Til' : 'Kun dansk'}</span>
+                <button type="button" class="hc-support-toggle-btn ${showSupportLang ? 'active' : ''}" dir="${grUi.dir}" title="${grUi.supportTitle}">
+                    <span class="hc-support-lang-tag">${grUi.tag}</span>
+                    <span>${showSupportLang ? grUi.supportOn : grUi.daOnly}</span>
                 </button>
             </div>
 
@@ -687,7 +694,7 @@ export function renderGrantraeetReflectionPanel(container, { isEn = false } = {}
             <div class="hc-refl-qcard">
                 <div class="hc-refl-theme">${q.theme}</div>
                 <p class="hc-refl-q-da">${q.q}</p>
-                ${q.qEn ? `<div class="hc-refl-support"><span class="hc-support-lang-tag">EN</span><span>${fmtMiniMd(q.qEn)}</span></div>` : ''}
+                ${qSupport ? `<div class="hc-refl-support" dir="${grUi.dir}"><span class="hc-support-lang-tag">${grUi.tag}</span><span>${fmtMiniMd(qSupport)}</span></div>` : ''}
 
                 <div class="hc-refl-preview">
                     <div class="hc-refl-preview-head">
@@ -698,31 +705,38 @@ export function renderGrantraeetReflectionPanel(container, { isEn = false } = {}
                 </div>
 
                 <div class="hc-refl-slots">
-                    ${q.slots.map((slot, slotIdx) => `
+                    ${q.slots.map((slot, slotIdx) => {
+                        const slotLabelSup = (locRefl && Array.isArray(locRefl.labels) && locRefl.labels[slotIdx]) ? locRefl.labels[slotIdx] : slot.labelEn;
+                        const locChips = (locRefl && Array.isArray(locRefl.chips) && Array.isArray(locRefl.chips[slotIdx])) ? locRefl.chips[slotIdx] : null;
+                        return `
                         <div class="hc-refl-slot" data-color="${slot.color}">
                             <div class="hc-refl-slot-title">
                                 ${slot.label}
-                                ${slot.labelEn ? `<span class="hc-refl-slot-en">${slot.labelEn}</span>` : ''}
+                                ${slotLabelSup ? `<span class="hc-refl-slot-en" dir="${grUi.dir}">${slotLabelSup}</span>` : ''}
                             </div>
                             <div class="hc-refl-chips">
-                                ${slot.chips.map((chip, chipIdx) => `
+                                ${slot.chips.map((chip, chipIdx) => {
+                                    const chipSup = (locChips && locChips[chipIdx]) ? locChips[chipIdx] : chip.en;
+                                    return `
                                     <button type="button" class="hc-refl-chip ${picked[slotIdx] === chipIdx ? 'is-selected' : ''}" data-slot="${slotIdx}" data-chip="${chipIdx}">
                                         <span>${chip.da}</span>
-                                        ${chip.en ? `<span class="hc-refl-chip-en">${fmtMiniMd(chip.en)}</span>` : ''}
+                                        ${chipSup ? `<span class="hc-refl-chip-en" dir="${grUi.dir}">${fmtMiniMd(chipSup)}</span>` : ''}
                                     </button>
-                                `).join('')}
+                                `;
+                                }).join('')}
                             </div>
                         </div>
-                    `).join('')}
+                    `;
+                    }).join('')}
                 </div>
 
                 <div class="hc-refl-write-box">
                     <div class="hc-refl-write-head">
                         <div>
                             <div class="hc-refl-write-label">Dine egne linjer — skriv dit svar her:</div>
-                            <div class="hc-refl-support" style="margin-top: 0.18rem;">
-                                <span class="hc-support-lang-tag">EN</span>
-                                <span>Your own lines — write your personal answer in Danish here (saved automatically).</span>
+                            <div class="hc-refl-support" dir="${grUi.dir}" style="margin-top: 0.18rem;">
+                                <span class="hc-support-lang-tag">${grUi.tag}</span>
+                                <span>${grUi.reflWritePrompt}</span>
                             </div>
                         </div>
                         <span class="hc-refl-saved-hint">${currentNote.trim() ? 'Gemt lokalt' : ''}</span>

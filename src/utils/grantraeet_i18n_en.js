@@ -1,5 +1,3 @@
-// Master English template for Grantræet (18-language scaffolding)
-// STRICT @andersen RULE: Never translate Danish story quotes or referenced Danish words.
 export const grantraeetEn = {
   "ui": {
     "tag": "EN",
@@ -821,6 +819,166 @@ export const grantraeetEn = {
     "gr3_conn6": {
       "p": "Choose the connector for duration up to a turning point (───▶ ●):",
       "e": "Duration lasting up to a turning point (───▶ ●) → **indtil**."
+    },
+    "gr3_d4": {
+      "p": "Who drags **grantræet** up **trappen** to the dark attic the next morning?",
+      "e": "The next morning **tjenestefolkene** come into **stuen**, take **træet**, and drag it up to **et mørkt loft**."
+    },
+    "gr3_d5": {
+      "p": "What does **karlen** finally do with **det gamle grantræ** in sentence 8?",
+      "e": "In the end **karlen** comes and chops **træet** into **små stykker** — the ending of the fairy tale.",
+      "o": [
+        "He chops **træet** into small pieces",
+        "He plants **træet** in **haven**",
+        "He puts **træet** back into **stuen**",
+        "He gives **træet** a new **guldstjerne**"
+      ]
+    },
+    "gr3_v3": {
+      "p": "In sentence 1: what is the present tense form of **tog**?",
+      "e": "*at tage* is irregular: **tager** (present) → **tog** (past) → **har taget** (present perfect)."
+    },
+    "gr3_v4": {
+      "p": "In sentence 2: why does Danish use the **present tense** (*planter*) here to talk about the future?",
+      "e": "In Danish, a **time expression + present tense** (*til foråret planter de*) very often expresses the future.",
+      "o": [
+        "In Danish, present tense is often used together with a time expression (*til foråret*) for the future",
+        "Because 'planter' is past tense",
+        "Because it already happened yesterday",
+        "Because Danish has no time expressions"
+      ]
+    },
+    "gr3_v5": {
+      "p": "In sentence 5: what are the present and present perfect forms of **trak**?",
+      "e": "*at trække* is irregular with a vowel change: **trækker** (present) → **trak** (past) → **har trukket** (present perfect)."
+    },
+    "gr3_v6": {
+      "p": "In sentence 8: what does **havde + glædet** express in »Havde jeg bare glædet mig«?",
+      "e": "**Havde jeg bare + past participle** (*havde jeg bare glædet mig*) expresses regret about the past.",
+      "o": [
+        "A late wish / regret about something in the past that is now over",
+        "Something happening right now in **stuen**",
+        "A plan for next Christmas",
+        "A command to **karlen**"
+      ]
+    },
+    "gr3_a3": {
+      "p": "Why does **mørkt** take **-t** in *et mørkt loft*?",
+      "e": "With an indefinite singular *et*-word, the adjective takes **-t**: *en mørk stue* → **et mørkt loft**.",
+      "o": [
+        "Because 'et loft' is an *et*-word (neuter) in the indefinite singular",
+        "Because 'et loft' is plural",
+        "Because 'mørkt' is in the definite form",
+        "Because 'et loft' is an *en*-word"
+      ]
+    },
+    "gr3_a4": {
+      "p": "In sentence 4: why does **dejlige** end in **-e** in *dejlige tider*?",
+      "e": "In the plural, adjectives take **-e**: *en dejlig tid* → **dejlige tider** (and *gule og visne grene*).",
+      "o": [
+        "Because 'tider' is plural — in the plural, adjectives take *-e*",
+        "Because 'tid' is an *et*-word",
+        "Because 'dejlige' is superlative",
+        "Because it comes after 'et'"
+      ]
+    },
+    "gr3_a5": {
+      "p": "Why do **gamle** and **grimme** end in **-e** after *det*?",
+      "e": "After **den / det / de**, Danish adjectives always take the **-e form**: *det gamle grantræ*, *den grønne skov*, *den lyse gård*.",
+      "o": [
+        "Because adjectives in the definite form (after *den / det / de*) always take *-e*",
+        "Because 'juletræ' is plural",
+        "Because they are verbs in past tense",
+        "Because 'gamle' is an *en*-word"
+      ]
+    },
+    "gr3_a6": {
+      "p": "What is the plural form of **lille**?",
+      "e": "**lille** is irregular and changes completely in the plural: *en lille dreng* → **små drenge**, **små stykker**."
+    },
+    "gr3_adv2": {
+      "p": "What is the difference between **op** and **oppe** in Danish?",
+      "e": "Short form = movement (**op** ad trappen, **ned** i gården). Long form with *-e* = location (**oppe** på loftet, **nede** i gården).",
+      "o": [
+        "'op' shows upward movement (where to?), while 'oppe' shows you are already up there (where?)",
+        "'oppe' shows movement, and 'op' shows staying in place",
+        "'op' is only used in winter",
+        "There is no difference between 'op' and 'oppe'"
+      ]
+    },
+    "gr3_adv3": {
+      "p": "Which pair shows opposite directions of movement in Scene 3?",
+      "e": "**op** (up to *loftet*) ⟷ **ned** (down into *gården*) are directional adverbs (short form for movement)."
+    },
+    "gr3_adv4": {
+      "p": "In sentence 2: what do the particles **nok** and **sikkert** show about **grantræet**'s thoughts?",
+      "e": "**nok** and **sikkert** are modal particles showing assumption, guessing, and hope.",
+      "o": [
+        "That **træet** is guessing and hoping — not 100% certain knowledge",
+        "That **træet** is saying no to **foråret**",
+        "That it already happened last week",
+        "That **træet** is giving an order"
+      ]
+    },
+    "gr3_adv5": {
+      "p": "In sentence 4: what nuance does **faktisk** add to »Ja, det var faktisk dejlige tider«?",
+      "e": "**faktisk** signals a genuine realization — only now does **træet** see how good those times really were.",
+      "o": [
+        "A realization: looking back, it turns out to be genuinely true (even if **træet** did not notice back then)",
+        "That it was not true at all",
+        "That it will only happen next year",
+        "That it happened on **trappen**"
+      ]
+    },
+    "gr3_adv6": {
+      "p": "In sentence 8: which question does the adverb **stille** answer?",
+      "e": "**stille** is a manner adverb describing **how** the action happens (*sukkede stille*).",
+      "o": [
+        "HOW? (the manner in which **træet** sighed)",
+        "WHERE TO? (movement)",
+        "WHO? (person)",
+        "HOW MANY? (number)"
+      ]
+    },
+    "gr3_pro3": {
+      "p": "In sentence 3: when do we use the question word **hvem** in Danish?",
+      "e": "**Hvem** asks about a person/character, while **hvor** in the next sentence (*Hvor kommer du fra?*) asks about a place.",
+      "o": [
+        "When asking about a person or living character (who?)",
+        "When asking about a place (where?)",
+        "When asking about time (when?)",
+        "When asking about a reason (why?)"
+      ]
+    },
+    "gr3_pro4": {
+      "p": "In sentence 6: who does **sig selv** refer back to in »da det så på sig selv«?",
+      "e": "**sig (selv)** is a reflexive pronoun that always refers back to the subject of the clause (*det* = **grantræet**).",
+      "o": [
+        "**Grantræet** itself (the subject 'det')",
+        "The men from **loftet**",
+        "**Den lille mus**",
+        "**Drengen** in **gården**"
+      ]
+    },
+    "gr3_pro5": {
+      "p": "In sentence 6: why does it say **dets** grene and not **dens** grene?",
+      "e": "The possessive matches the owner's gender: **et træ** → **det** → **dets** grene (while *en skov* → *den* → *dens*).",
+      "o": [
+        "Because 'et grantræ' is an *et*-word (neuter) → *det / dets*",
+        "Because 'grene' is an *et*-word",
+        "Because 'dets' means **de to drenge**",
+        "Because 'dets' is only used in the present tense"
+      ]
+    },
+    "gr3_pro6": {
+      "p": "In sentence 7: why does it use **han** (and not *ham*)?",
+      "e": "**Han** is the **subject form** (the doer). The object form is *ham* (the receiver).",
+      "o": [
+        "Because **drengen** is the subject performing the action (*rev guldstjernen af*)",
+        "Because 'han' is an object form",
+        "Because 'han' is plural",
+        "Because 'han' refers to **guldstjernen**"
+      ]
     }
   },
   "reflection": {

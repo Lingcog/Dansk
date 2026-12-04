@@ -19,7 +19,8 @@ import {
     getGrantraeetUi,
     getGrantraeetDiagramDesc,
     getGrantraeetTaskSupport,
-    getGrantraeetCatDesc
+    getGrantraeetCatDesc,
+    getHCReadingFlowUi
 } from '../utils/grantraeet_translations.js';
 
 const IRREGULAR_DATID_DA = new Set([
@@ -2773,13 +2774,15 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 navBar.className = 'hc-flow-nav-bar';
 
                 if (revealedCount < totalLines) {
+                    const rfUi = getHCReadingFlowUi(getLang());
                     const nextBtn = document.createElement('button');
                     nextBtn.type = 'button';
                     nextBtn.className = 'hc-next-sentence-btn';
+                    nextBtn.dir = rfUi.dir;
                     nextBtn.disabled = hasUnsolvedChallenge;
                     nextBtn.innerHTML = `
-                        <span>${isEn ? 'I understand this sentence – Next' : 'Jeg forstår sætningen – Næste sætning'}</span>
-                        <span>→</span>
+                        <span>${rfUi.nextSentenceBtn}</span>
+                        <span>${rfUi.arrow}</span>
                     `;
                     nextBtn.onclick = () => {
                         nextBtn.classList.remove('glow-yellow');
@@ -2790,9 +2793,10 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
 
                     const hintText = document.createElement('div');
                     hintText.className = 'hc-next-sentence-hint';
+                    hintText.dir = rfUi.dir;
                     hintText.textContent = hasUnsolvedChallenge 
                         ? (isEn ? 'Solve the challenge above to unlock the next sentence!' : 'Løs udfordringen ovenfor for at låse op for næste sætning!')
-                        : (isEn ? 'Press when you have understood the sentence and want to continue' : 'Tryk når du har forstået sætningen og er klar til at gå videre i handlingen.');
+                        : rfUi.nextSentenceHint;
 
                     navBar.appendChild(nextBtn);
                     navBar.appendChild(hintText);
@@ -2987,13 +2991,14 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             }
 
         // 2. Render text heading & text body (lige under vrimlebilledet)
+        const rfHeadingUi = getHCReadingFlowUi(getLang());
         const textHeading = document.createElement('div');
         textHeading.className = 'hc-text-heading';
         textHeading.innerHTML = `
             <div class="hc-text-badge-row">
                 <h4 class="hc-text-title">${section.chapter}</h4>
             </div>
-            <p class="hc-text-hint">${isEn ? 'Read the dialogue sentence by sentence and tap the words you do not understand.' : 'Læs replikkerne sætning for sætning og tryk på de ord du ikke forstår.'}</p>
+            <p class="hc-text-hint" dir="${rfHeadingUi.dir}">${rfHeadingUi.readHint}</p>
         `;
         card.appendChild(textHeading);
 

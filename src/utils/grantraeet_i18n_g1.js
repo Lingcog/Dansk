@@ -1,7 +1,7 @@
 // Grantræet i18n group 1: German (de), Spanish (es), Portuguese (pt), Turkish (tr)
 // STRICT @andersen RULE: Never translate Danish story quotes or referenced Danish words.
 export const grantraeetG1 = {
-  de: {
+  "de": {
     "ui": {
       "tag": "DE",
       "supportOn": "Hilfe: An",
@@ -822,6 +822,166 @@ export const grantraeetG1 = {
       "gr3_conn6": {
         "p": "Wähle das Bindewort für eine Dauer bis zu einem Wendepunkt (───▶ ●):",
         "e": "Eine Dauer, die bis zu einem Wendepunkt anhält (───▶ ●) → **indtil**."
+      },
+      "gr3_d4": {
+        "p": "Wer schleppt **grantræet** am nächsten Morgen **trappen** hinauf auf den dunklen Dachboden?",
+        "e": "Am nächsten Morgen kommen **tjenestefolkene** in **stuen**, nehmen **træet** und schleppen es hinauf auf **et mørkt loft**."
+      },
+      "gr3_d5": {
+        "p": "Was macht **karlen** in Satz 8 schließlich mit **det gamle grantræ**?",
+        "e": "Am Ende kommt **karlen** und hackt **træet** in **små stykker** — das Ende des Märchens.",
+        "o": [
+          "Er hackt **træet** in kleine Stücke",
+          "Er pflanzt **træet** in **haven**",
+          "Er stellt **træet** zurück in **stuen**",
+          "Er gibt **træet** eine neue **guldstjerne**"
+        ]
+      },
+      "gr3_v3": {
+        "p": "In Satz 1: Wie lautet die Präsensform von **tog**?",
+        "e": "*at tage* ist unregelmäßig: **tager** (Präsens) → **tog** (Präteritum) → **har taget** (Perfekt)."
+      },
+      "gr3_v4": {
+        "p": "In Satz 2: Warum verwendet das Dänische hier das **Präsens** (*planter*), um über die Zukunft zu sprechen?",
+        "e": "Im Dänischen drückt ein **Zeitausdruck + Präsens** (*til foråret planter de*) sehr oft die Zukunft aus.",
+        "o": [
+          "Im Dänischen wird das Präsens oft zusammen mit einem Zeitausdruck (*til foråret*) für die Zukunft verwendet",
+          "Weil 'planter' im Präteritum steht",
+          "Weil es schon gestern passiert ist",
+          "Weil das Dänische keine Zeitausdrücke hat"
+        ]
+      },
+      "gr3_v5": {
+        "p": "In Satz 5: Wie lauten die Präsens- und die Perfektform von **trak**?",
+        "e": "*at trække* ist unregelmäßig mit Vokalwechsel: **trækker** (Präsens) → **trak** (Präteritum) → **har trukket** (Perfekt)."
+      },
+      "gr3_v6": {
+        "p": "In Satz 8: Was drückt **havde + glædet** in »Havde jeg bare glædet mig« aus?",
+        "e": "**Havde jeg bare + Partizip Perfekt** (*havde jeg bare glædet mig*) drückt Bedauern über die Vergangenheit aus.",
+        "o": [
+          "Einen späten Wunsch / Bedauern über etwas in der Vergangenheit, das nun vorbei ist",
+          "Etwas, das genau jetzt in **stuen** passiert",
+          "Einen Plan für das nächste Weihnachtsfest",
+          "Einen Befehl an **karlen**"
+        ]
+      },
+      "gr3_a3": {
+        "p": "Warum bekommt **mørkt** ein **-t** in *et mørkt loft*?",
+        "e": "Bei einem unbestimmten Singular-*et*-Wort bekommt das Adjektiv **-t**: *en mørk stue* → **et mørkt loft**.",
+        "o": [
+          "Weil 'et loft' ein *et*-Wort (Neutrum) im unbestimmten Singular ist",
+          "Weil 'et loft' Plural ist",
+          "Weil 'mørkt' in der bestimmten Form steht",
+          "Weil 'et loft' ein *en*-Wort ist"
+        ]
+      },
+      "gr3_a4": {
+        "p": "In Satz 4: Warum endet **dejlige** auf **-e** in *dejlige tider*?",
+        "e": "Im Plural bekommen Adjektive **-e**: *en dejlig tid* → **dejlige tider** (und *gule og visne grene*).",
+        "o": [
+          "Weil 'tider' Plural ist — im Plural bekommen Adjektive *-e*",
+          "Weil 'tid' ein *et*-Wort ist",
+          "Weil 'dejlige' im Superlativ steht",
+          "Weil es nach 'et' steht"
+        ]
+      },
+      "gr3_a5": {
+        "p": "Warum enden **gamle** und **grimme** nach *det* auf **-e**?",
+        "e": "Nach **den / det / de** nehmen dänische Adjektive immer die **-e-Form** an: *det gamle grantræ*, *den grønne skov*, *den lyse gård*.",
+        "o": [
+          "Weil Adjektive in der bestimmten Form (nach *den / det / de*) immer *-e* bekommen",
+          "Weil 'juletræ' Plural ist",
+          "Weil es Verben im Präteritum sind",
+          "Weil 'gamle' ein *en*-Wort ist"
+        ]
+      },
+      "gr3_a6": {
+        "p": "Wie lautet die Pluralform von **lille**?",
+        "e": "**lille** ist unregelmäßig und verändert sich im Plural komplett: *en lille dreng* → **små drenge**, **små stykker**."
+      },
+      "gr3_adv2": {
+        "p": "Was ist der Unterschied zwischen **op** und **oppe** im Dänischen?",
+        "e": "Kurze Form = Bewegung (**op** ad trappen, **ned** i gården). Lange Form mit *-e* = Ort/Ruhe (**oppe** på loftet, **nede** i gården).",
+        "o": [
+          "'op' zeigt Bewegung nach oben (wohin?), während 'oppe' zeigt, dass man schon oben ist (wo?)",
+          "'oppe' zeigt Bewegung, und 'op' zeigt Bleiben an einem Ort",
+          "'op' wird nur im Winter verwendet",
+          "Es gibt keinen Unterschied zwischen 'op' und 'oppe'"
+        ]
+      },
+      "gr3_adv3": {
+        "p": "Welches Paar zeigt entgegengesetzte Bewegungsrichtungen in Szene 3?",
+        "e": "**op** (hinauf zu *loftet*) ⟷ **ned** (hinunter in *gården*) sind Richtungsadverbien (kurze Form für Bewegung)."
+      },
+      "gr3_adv4": {
+        "p": "In Satz 2: Was zeigen die Partikeln **nok** und **sikkert** über die Gedanken von **grantræet**?",
+        "e": "**nok** und **sikkert** sind Modalpartikeln, die Vermutung, Raten und Hoffnung ausdrücken.",
+        "o": [
+          "Dass **træet** vermutet und hofft — kein 100 % sicheres Wissen",
+          "Dass **træet** Nein zu **foråret** sagt",
+          "Dass es schon letzte Woche passiert ist",
+          "Dass **træet** einen Befehl gibt"
+        ]
+      },
+      "gr3_adv5": {
+        "p": "In Satz 4: Welche Nuance fügt **faktisk** zu »Ja, det var faktisk dejlige tider« hinzu?",
+        "e": "**faktisk** signalisiert eine echte Erkenntnis — erst jetzt sieht **træet**, wie schön jene Zeiten wirklich waren.",
+        "o": [
+          "Eine Erkenntnis: Im Rückblick stellt es sich als wirklich wahr heraus (auch wenn **træet** es damals nicht merkte)",
+          "Dass es überhaupt nicht wahr war",
+          "Dass es erst nächstes Jahr passieren wird",
+          "Dass es auf **trappen** passiert ist"
+        ]
+      },
+      "gr3_adv6": {
+        "p": "In Satz 8: Welche Frage beantwortet das Adverb **stille**?",
+        "e": "**stille** ist ein Adverb der Art und Weise, das beschreibt, **wie** die Handlung geschieht (*sukkede stille*).",
+        "o": [
+          "WIE? (die Art und Weise, wie **træet** seufzte)",
+          "WOHIN? (Bewegung)",
+          "WER? (Person)",
+          "WIE VIELE? (Anzahl)"
+        ]
+      },
+      "gr3_pro3": {
+        "p": "In Satz 3: Wann verwendet man im Dänischen das Fragewort **hvem**?",
+        "e": "**Hvem** fragt nach einer Person/Figur, während **hvor** im nächsten Satz (*Hvor kommer du fra?*) nach einem Ort fragt.",
+        "o": [
+          "Wenn man nach einer Person oder einem Lebewesen fragt (wer?)",
+          "Wenn man nach einem Ort fragt (wo?)",
+          "Wenn man nach einer Zeit fragt (wann?)",
+          "Wenn man nach einem Grund fragt (warum?)"
+        ]
+      },
+      "gr3_pro4": {
+        "p": "In Satz 6: Auf wen verweist **sig selv** in »da det så på sig selv« zurück?",
+        "e": "**sig (selv)** ist ein Reflexivpronomen, das immer auf das Subjekt des Satzes zurückverweist (*det* = **grantræet**).",
+        "o": [
+          "**Grantræet** selbst (das Subjekt 'det')",
+          "Die Männer von **loftet**",
+          "**Den lille mus**",
+          "**Drengen** in **gården**"
+        ]
+      },
+      "gr3_pro5": {
+        "p": "In Satz 6: Warum heißt es **dets** grene und nicht **dens** grene?",
+        "e": "Das Possessivpronomen richtet sich nach dem Geschlecht des Besitzers: **et træ** → **det** → **dets** grene (während *en skov* → *den* → *dens*).",
+        "o": [
+          "Weil 'et grantræ' ein *et*-Wort (Neutrum) ist → *det / dets*",
+          "Weil 'grene' ein *et*-Wort ist",
+          "Weil 'dets' **de to drenge** bedeutet",
+          "Weil 'dets' nur im Präsens verwendet wird"
+        ]
+      },
+      "gr3_pro6": {
+        "p": "In Satz 7: Warum steht hier **han** (und nicht *ham*)?",
+        "e": "**Han** ist die **Subjektform** (der Handelnde). Die Objektform ist *ham* (der Empfänger).",
+        "o": [
+          "Weil **drengen** das Subjekt ist, das die Handlung ausführt (*rev guldstjernen af*)",
+          "Weil 'han' eine Objektform ist",
+          "Weil 'han' Plural ist",
+          "Weil 'han' auf **guldstjernen** verweist"
+        ]
       }
     },
     "reflection": {
@@ -983,7 +1143,7 @@ export const grantraeetG1 = {
       }
     }
   },
-  es: {
+  "es": {
     "ui": {
       "tag": "ES",
       "supportOn": "Apoyo: Sí",
@@ -1804,6 +1964,166 @@ export const grantraeetG1 = {
       "gr3_conn6": {
         "p": "Elige el conector para una duración hasta un punto de inflexión (───▶ ●):",
         "e": "Duración que se mantiene hasta un punto de inflexión (───▶ ●) → **indtil**."
+      },
+      "gr3_d4": {
+        "p": "¿Quién arrastra **grantræet** subiendo **trappen** hasta el desván oscuro a la mañana siguiente?",
+        "e": "A la mañana siguiente **tjenestefolkene** entran en **stuen**, cogen **træet** y lo arrastran hasta **et mørkt loft**."
+      },
+      "gr3_d5": {
+        "p": "¿Qué hace finalmente **karlen** con **det gamle grantræ** en la oración 8?",
+        "e": "Al final llega **karlen** y corta **træet** en **små stykker** — el final del cuento.",
+        "o": [
+          "Corta **træet** en trozos pequeños",
+          "Planta **træet** en **haven**",
+          "Vuelve a poner **træet** en **stuen**",
+          "Le da a **træet** una nueva **guldstjerne**"
+        ]
+      },
+      "gr3_v3": {
+        "p": "En la oración 1: ¿cuál es la forma de presente de **tog**?",
+        "e": "*at tage* es irregular: **tager** (presente) → **tog** (pasado) → **har taget** (pretérito perfecto)."
+      },
+      "gr3_v4": {
+        "p": "En la oración 2: ¿por qué el danés usa aquí el **presente** (*planter*) para hablar del futuro?",
+        "e": "En danés, una **expresión de tiempo + presente** (*til foråret planter de*) expresa muy a menudo el futuro.",
+        "o": [
+          "En danés, el presente se usa a menudo junto con una expresión de tiempo (*til foråret*) para el futuro",
+          "Porque 'planter' está en pasado",
+          "Porque ya ocurrió ayer",
+          "Porque el danés no tiene expresiones de tiempo"
+        ]
+      },
+      "gr3_v5": {
+        "p": "En la oración 5: ¿cuáles son las formas de presente y pretérito perfecto de **trak**?",
+        "e": "*at trække* es irregular con cambio de vocal: **trækker** (presente) → **trak** (pasado) → **har trukket** (pretérito perfecto)."
+      },
+      "gr3_v6": {
+        "p": "En la oración 8: ¿qué expresa **havde + glædet** en »Havde jeg bare glædet mig«?",
+        "e": "**Havde jeg bare + participio pasado** (*havde jeg bare glædet mig*) expresa arrepentimiento por el pasado.",
+        "o": [
+          "Un deseo tardío / arrepentimiento por algo del pasado que ya terminó",
+          "Algo que está ocurriendo ahora mismo en **stuen**",
+          "Un plan para la próxima Navidad",
+          "Una orden para **karlen**"
+        ]
+      },
+      "gr3_a3": {
+        "p": "¿Por qué **mørkt** lleva **-t** en *et mørkt loft*?",
+        "e": "Con una palabra con *et* en singular indefinido, el adjetivo lleva **-t**: *en mørk stue* → **et mørkt loft**.",
+        "o": [
+          "Porque 'et loft' es una palabra con *et* (neutro) en singular indefinido",
+          "Porque 'et loft' es plural",
+          "Porque 'mørkt' está en forma definida",
+          "Porque 'et loft' es una palabra con *en*"
+        ]
+      },
+      "gr3_a4": {
+        "p": "En la oración 4: ¿por qué **dejlige** termina en **-e** en *dejlige tider*?",
+        "e": "En plural, los adjetivos llevan **-e**: *en dejlig tid* → **dejlige tider** (y *gule og visne grene*).",
+        "o": [
+          "Porque 'tider' es plural — en plural, los adjetivos llevan *-e*",
+          "Porque 'tid' es una palabra con *et*",
+          "Porque 'dejlige' es superlativo",
+          "Porque va después de 'et'"
+        ]
+      },
+      "gr3_a5": {
+        "p": "¿Por qué **gamle** y **grimme** terminan en **-e** después de *det*?",
+        "e": "Después de **den / det / de**, los adjetivos daneses siempre llevan la **forma en -e**: *det gamle grantræ*, *den grønne skov*, *den lyse gård*.",
+        "o": [
+          "Porque los adjetivos en forma definida (después de *den / det / de*) siempre llevan *-e*",
+          "Porque 'juletræ' es plural",
+          "Porque son verbos en pasado",
+          "Porque 'gamle' es una palabra con *en*"
+        ]
+      },
+      "gr3_a6": {
+        "p": "¿Cuál es la forma de plural de **lille**?",
+        "e": "**lille** es irregular y cambia completamente en plural: *en lille dreng* → **små drenge**, **små stykker**."
+      },
+      "gr3_adv2": {
+        "p": "¿Cuál es la diferencia entre **op** y **oppe** en danés?",
+        "e": "Forma corta = movimiento (**op** ad trappen, **ned** i gården). Forma larga con *-e* = ubicación (**oppe** på loftet, **nede** i gården).",
+        "o": [
+          "'op' indica movimiento hacia arriba (¿adónde?), mientras que 'oppe' indica que ya estás arriba (¿dónde?)",
+          "'oppe' indica movimiento y 'op' indica quedarse en el sitio",
+          "'op' solo se usa en invierno",
+          "No hay ninguna diferencia entre 'op' y 'oppe'"
+        ]
+      },
+      "gr3_adv3": {
+        "p": "¿Qué par muestra direcciones opuestas de movimiento en la Escena 3?",
+        "e": "**op** (hacia arriba a *loftet*) ⟷ **ned** (hacia abajo a *gården*) son adverbios de dirección (forma corta para movimiento)."
+      },
+      "gr3_adv4": {
+        "p": "En la oración 2: ¿qué muestran las partículas **nok** y **sikkert** sobre los pensamientos de **grantræet**?",
+        "e": "**nok** y **sikkert** son partículas modales que expresan suposición, conjetura y esperanza.",
+        "o": [
+          "Que **træet** está suponiendo y esperando — no es un conocimiento 100 % seguro",
+          "Que **træet** le está diciendo que no a **foråret**",
+          "Que ya ocurrió la semana pasada",
+          "Que **træet** está dando una orden"
+        ]
+      },
+      "gr3_adv5": {
+        "p": "En la oración 4: ¿qué matiz añade **faktisk** a »Ja, det var faktisk dejlige tider«?",
+        "e": "**faktisk** señala una toma de conciencia sincera — solo ahora ve **træet** lo buenos que fueron realmente aquellos tiempos.",
+        "o": [
+          "Una toma de conciencia: mirando atrás, resulta ser realmente cierto (aunque **træet** no se diera cuenta entonces)",
+          "Que no era cierto en absoluto",
+          "Que solo ocurrirá el año que viene",
+          "Que ocurrió en **trappen**"
+        ]
+      },
+      "gr3_adv6": {
+        "p": "En la oración 8: ¿a qué pregunta responde el adverbio **stille**?",
+        "e": "**stille** es un adverbio de modo que describe **cómo** ocurre la acción (*sukkede stille*).",
+        "o": [
+          "¿CÓMO? (la manera en que suspiró **træet**)",
+          "¿ADÓNDE? (movimiento)",
+          "¿QUIÉN? (persona)",
+          "¿CUÁNTOS? (cantidad)"
+        ]
+      },
+      "gr3_pro3": {
+        "p": "En la oración 3: ¿cuándo usamos la palabra interrogativa **hvem** en danés?",
+        "e": "**Hvem** pregunta por una persona/personaje, mientras que **hvor** en la oración siguiente (*Hvor kommer du fra?*) pregunta por un lugar.",
+        "o": [
+          "Cuando preguntamos por una persona o personaje vivo (¿quién?)",
+          "Cuando preguntamos por un lugar (¿dónde?)",
+          "Cuando preguntamos por el tiempo (¿cuándo?)",
+          "Cuando preguntamos por una razón (¿por qué?)"
+        ]
+      },
+      "gr3_pro4": {
+        "p": "En la oración 6: ¿a quién remite **sig selv** en »da det så på sig selv«?",
+        "e": "**sig (selv)** es un pronombre reflexivo que siempre remite al sujeto de la oración (*det* = **grantræet**).",
+        "o": [
+          "Al propio **Grantræet** (el sujeto 'det')",
+          "A los hombres de **loftet**",
+          "A **Den lille mus**",
+          "A **Drengen** en **gården**"
+        ]
+      },
+      "gr3_pro5": {
+        "p": "En la oración 6: ¿por qué dice **dets** grene y no **dens** grene?",
+        "e": "El posesivo concuerda con el género del poseedor: **et træ** → **det** → **dets** grene (mientras que *en skov* → *den* → *dens*).",
+        "o": [
+          "Porque 'et grantræ' es una palabra con *et* (neutro) → *det / dets*",
+          "Porque 'grene' es una palabra con *et*",
+          "Porque 'dets' significa **de to drenge**",
+          "Porque 'dets' solo se usa en presente"
+        ]
+      },
+      "gr3_pro6": {
+        "p": "En la oración 7: ¿por qué se usa **han** (y no *ham*)?",
+        "e": "**Han** es la **forma de sujeto** (quien realiza la acción). La forma de objeto es *ham* (quien la recibe).",
+        "o": [
+          "Porque **drengen** es el sujeto que realiza la acción (*rev guldstjernen af*)",
+          "Porque 'han' es una forma de objeto",
+          "Porque 'han' es plural",
+          "Porque 'han' se refiere a **guldstjernen**"
+        ]
       }
     },
     "reflection": {
@@ -1965,7 +2285,7 @@ export const grantraeetG1 = {
       }
     }
   },
-  pt: {
+  "pt": {
     "ui": {
       "tag": "PT",
       "supportOn": "Apoio: Sim",
@@ -2786,6 +3106,166 @@ export const grantraeetG1 = {
       "gr3_conn6": {
         "p": "Escolha o conector para duração até um ponto de virada (───▶ ●):",
         "e": "Duração que continua até um ponto de virada (───▶ ●) → **indtil**."
+      },
+      "gr3_d4": {
+        "p": "Quem arrasta **grantræet** subindo **trappen** até o sótão escuro na manhã seguinte?",
+        "e": "Na manhã seguinte, **tjenestefolkene** entram em **stuen**, pegam **træet** e o arrastam para **et mørkt loft**."
+      },
+      "gr3_d5": {
+        "p": "O que **karlen** finalmente faz com **det gamle grantræ** na frase 8?",
+        "e": "No final, **karlen** chega e corta **træet** em **små stykker** — o desfecho do conto de fadas.",
+        "o": [
+          "Ele corta **træet** em pedaços pequenos",
+          "Ele planta **træet** em **haven**",
+          "Ele coloca **træet** de volta em **stuen**",
+          "Ele dá a **træet** uma nova **guldstjerne**"
+        ]
+      },
+      "gr3_v3": {
+        "p": "Na frase 1: qual é a forma de presente de **tog**?",
+        "e": "*at tage* é irregular: **tager** (presente) → **tog** (passado) → **har taget** (pretérito perfeito)."
+      },
+      "gr3_v4": {
+        "p": "Na frase 2: por que o dinamarquês usa o **presente** (*planter*) aqui para falar do futuro?",
+        "e": "Em dinamarquês, uma **expressão de tempo + presente** (*til foråret planter de*) expressa com muita frequência o futuro.",
+        "o": [
+          "Em dinamarquês, o presente é frequentemente usado junto com uma expressão de tempo (*til foråret*) para o futuro",
+          "Porque 'planter' está no passado",
+          "Porque já aconteceu ontem",
+          "Porque o dinamarquês não tem expressões de tempo"
+        ]
+      },
+      "gr3_v5": {
+        "p": "Na frase 5: quais são as formas de presente e de pretérito perfeito de **trak**?",
+        "e": "*at trække* é irregular com mudança de vogal: **trækker** (presente) → **trak** (passado) → **har trukket** (pretérito perfeito)."
+      },
+      "gr3_v6": {
+        "p": "Na frase 8: o que **havde + glædet** expressa em »Havde jeg bare glædet mig«?",
+        "e": "**Havde jeg bare + particípio passado** (*havde jeg bare glædet mig*) expressa arrependimento em relação ao passado.",
+        "o": [
+          "Um desejo tardio / arrependimento por algo do passado que já acabou",
+          "Algo acontecendo agora mesmo em **stuen**",
+          "Um plano para o próximo Natal",
+          "Uma ordem para **karlen**"
+        ]
+      },
+      "gr3_a3": {
+        "p": "Por que **mørkt** leva **-t** em *et mørkt loft*?",
+        "e": "Com uma palavra com *et* no singular indefinido, o adjetivo leva **-t**: *en mørk stue* → **et mørkt loft**.",
+        "o": [
+          "Porque 'et loft' é uma palavra com *et* (neutro) no singular indefinido",
+          "Porque 'et loft' está no plural",
+          "Porque 'mørkt' está na forma definida",
+          "Porque 'et loft' é uma palavra com *en*"
+        ]
+      },
+      "gr3_a4": {
+        "p": "Na frase 4: por que **dejlige** termina em **-e** em *dejlige tider*?",
+        "e": "No plural, os adjetivos levam **-e**: *en dejlig tid* → **dejlige tider** (e *gule og visne grene*).",
+        "o": [
+          "Porque 'tider' é plural — no plural, os adjetivos levam *-e*",
+          "Porque 'tid' é uma palavra com *et*",
+          "Porque 'dejlige' está no superlativo",
+          "Porque vem depois de 'et'"
+        ]
+      },
+      "gr3_a5": {
+        "p": "Por que **gamle** e **grimme** terminam em **-e** depois de *det*?",
+        "e": "Depois de **den / det / de**, os adjetivos dinamarqueses sempre levam a **forma em -e**: *det gamle grantræ*, *den grønne skov*, *den lyse gård*.",
+        "o": [
+          "Porque adjetivos na forma definida (depois de *den / det / de*) sempre levam *-e*",
+          "Porque 'juletræ' é plural",
+          "Porque são verbos no passado",
+          "Porque 'gamle' é uma palavra com *en*"
+        ]
+      },
+      "gr3_a6": {
+        "p": "Qual é a forma de plural de **lille**?",
+        "e": "**lille** é irregular e muda completamente no plural: *en lille dreng* → **små drenge**, **små stykker**."
+      },
+      "gr3_adv2": {
+        "p": "Qual é a diferença entre **op** e **oppe** em dinamarquês?",
+        "e": "Forma curta = movimento (**op** ad trappen, **ned** i gården). Forma longa com *-e* = localização (**oppe** på loftet, **nede** i gården).",
+        "o": [
+          "'op' indica movimento para cima (para onde?), enquanto 'oppe' indica que já se está lá em cima (onde?)",
+          "'oppe' indica movimento e 'op' indica ficar parado no lugar",
+          "'op' só é usado no inverno",
+          "Não há diferença entre 'op' e 'oppe'"
+        ]
+      },
+      "gr3_adv3": {
+        "p": "Qual par mostra direções opostas de movimento na Cena 3?",
+        "e": "**op** (para cima até *loftet*) ⟷ **ned** (para baixo até *gården*) são advérbios de direção (forma curta para movimento)."
+      },
+      "gr3_adv4": {
+        "p": "Na frase 2: o que as partículas **nok** e **sikkert** mostram sobre os pensamentos de **grantræet**?",
+        "e": "**nok** e **sikkert** são partículas modais que mostram suposição, palpite e esperança.",
+        "o": [
+          "Que **træet** está supondo e tendo esperança — não é uma certeza de 100%",
+          "Que **træet** está dizendo não a **foråret**",
+          "Que isso já aconteceu na semana passada",
+          "Que **træet** está dando uma ordem"
+        ]
+      },
+      "gr3_adv5": {
+        "p": "Na frase 4: que nuance **faktisk** acrescenta a »Ja, det var faktisk dejlige tider«?",
+        "e": "**faktisk** sinaliza uma percepção sincera — só agora **træet** percebe como aqueles tempos foram realmente bons.",
+        "o": [
+          "Uma percepção: olhando para trás, revela-se genuinamente verdade (mesmo que **træet** não tenha notado na época)",
+          "Que não era verdade de forma alguma",
+          "Que só vai acontecer no ano que vem",
+          "Que aconteceu em **trappen**"
+        ]
+      },
+      "gr3_adv6": {
+        "p": "Na frase 8: a qual pergunta o advérbio **stille** responde?",
+        "e": "**stille** é um advérbio de modo que descreve **como** a ação acontece (*sukkede stille*).",
+        "o": [
+          "COMO? (o modo como **træet** suspirou)",
+          "PARA ONDE? (movimento)",
+          "QUEM? (pessoa)",
+          "QUANTOS? (número)"
+        ]
+      },
+      "gr3_pro3": {
+        "p": "Na frase 3: quando usamos a palavra interrogativa **hvem** em dinamarquês?",
+        "e": "**Hvem** pergunta sobre uma pessoa/personagem, enquanto **hvor** na frase seguinte (*Hvor kommer du fra?*) pergunta sobre um lugar.",
+        "o": [
+          "Quando perguntamos sobre uma pessoa ou personagem vivo (quem?)",
+          "Quando perguntamos sobre um lugar (onde?)",
+          "Quando perguntamos sobre tempo (quando?)",
+          "Quando perguntamos sobre um motivo (por quê?)"
+        ]
+      },
+      "gr3_pro4": {
+        "p": "Na frase 6: a quem **sig selv** se refere de volta em »da det så på sig selv«?",
+        "e": "**sig (selv)** é um pronome reflexivo que sempre se refere de volta ao sujeito da oração (*det* = **grantræet**).",
+        "o": [
+          "Ao próprio **Grantræet** (o sujeito 'det')",
+          "Aos homens de **loftet**",
+          "A **Den lille mus**",
+          "A **Drengen** em **gården**"
+        ]
+      },
+      "gr3_pro5": {
+        "p": "Na frase 6: por que se diz **dets** grene e não **dens** grene?",
+        "e": "O possessivo concorda com o gênero do possuidor: **et træ** → **det** → **dets** grene (enquanto *en skov* → *den* → *dens*).",
+        "o": [
+          "Porque 'et grantræ' é uma palavra com *et* (neutro) → *det / dets*",
+          "Porque 'grene' é uma palavra com *et*",
+          "Porque 'dets' significa **de to drenge**",
+          "Porque 'dets' só é usado no presente"
+        ]
+      },
+      "gr3_pro6": {
+        "p": "Na frase 7: por que se usa **han** (e não *ham*)?",
+        "e": "**Han** é a **forma de sujeito** (quem faz a ação). A forma de objeto é *ham* (quem a recebe).",
+        "o": [
+          "Porque **drengen** é o sujeito que realiza a ação (*rev guldstjernen af*)",
+          "Porque 'han' é uma forma de objeto",
+          "Porque 'han' é plural",
+          "Porque 'han' se refere a **guldstjernen**"
+        ]
       }
     },
     "reflection": {
@@ -2947,7 +3427,7 @@ export const grantraeetG1 = {
       }
     }
   },
-  tr: {
+  "tr": {
     "ui": {
       "tag": "TR",
       "supportOn": "Destek: Açık",
@@ -3768,6 +4248,166 @@ export const grantraeetG1 = {
       "gr3_conn6": {
         "p": "Bir dönüm noktasına kadar süren zaman için bağlacı seç (───▶ ●):",
         "e": "Bir dönüm noktasına kadar devam eden süre (───▶ ●) → **indtil**."
+      },
+      "gr3_d4": {
+        "p": "Ertesi sabah **grantræet** ağacını **trappen** merdivenlerinden yukarı, karanlık tavan arasına kim sürükler?",
+        "e": "Ertesi sabah **tjenestefolkene** **stuen** odasına gelir, **træet** ağacını alır ve onu **et mørkt loft** içine sürüklerler."
+      },
+      "gr3_d5": {
+        "p": "8. cümlede **karlen** sonunda **det gamle grantræ** ile ne yapar?",
+        "e": "Sonunda **karlen** gelir ve **træet** ağacını **små stykker** hâline doğrar — masalın sonu.",
+        "o": [
+          "**træet** ağacını küçük parçalara doğrar",
+          "**træet** ağacını **haven** içine diker",
+          "**træet** ağacını tekrar **stuen** odasına koyar",
+          "**træet** ağacına yeni bir **guldstjerne** verir"
+        ]
+      },
+      "gr3_v3": {
+        "p": "1. cümlede: **tog** fiilinin şimdiki zaman biçimi nedir?",
+        "e": "*at tage* düzensizdir: **tager** (şimdiki zaman) → **tog** (geçmiş zaman) → **har taget** (yakın geçmiş zaman)."
+      },
+      "gr3_v4": {
+        "p": "2. cümlede: Danca burada gelecekten söz etmek için neden **şimdiki zaman** (*planter*) kullanır?",
+        "e": "Dancada **zaman ifadesi + şimdiki zaman** (*til foråret planter de*) çok sık gelecek zamanı ifade eder.",
+        "o": [
+          "Dancada şimdiki zaman gelecek için sıkça bir zaman ifadesiyle (*til foråret*) birlikte kullanılır",
+          "Çünkü 'planter' geçmiş zamandır",
+          "Çünkü dün zaten olmuştur",
+          "Çünkü Dancada zaman ifadesi yoktur"
+        ]
+      },
+      "gr3_v5": {
+        "p": "5. cümlede: **trak** fiilinin şimdiki zaman ve yakın geçmiş zaman biçimleri nelerdir?",
+        "e": "*at trække* ünlü değişimli düzensiz bir fiildir: **trækker** (şimdiki zaman) → **trak** (geçmiş zaman) → **har trukket** (yakın geçmiş zaman)."
+      },
+      "gr3_v6": {
+        "p": "8. cümlede: »Havde jeg bare glædet mig« ifadesindeki **havde + glædet** neyi anlatır?",
+        "e": "**Havde jeg bare + geçmiş zaman ortacı** (*havde jeg bare glædet mig*) geçmişe dair pişmanlık ifade eder.",
+        "o": [
+          "Artık geçmişte kalmış bir şey hakkında geç kalmış bir dilek / pişmanlık",
+          "Şu anda **stuen** odasında olan bir şey",
+          "Gelecek Noel için bir plan",
+          "**karlen** için bir emir"
+        ]
+      },
+      "gr3_a3": {
+        "p": "*et mørkt loft* ifadesinde **mørkt** neden **-t** eki alır?",
+        "e": "Belirsiz tekil bir *et*-kelimesiyle sıfat **-t** eki alır: *en mørk stue* → **et mørkt loft**.",
+        "o": [
+          "Çünkü 'et loft' belirsiz tekil bir *et*-kelimesidir (nötr)",
+          "Çünkü 'et loft' çoğuldur",
+          "Çünkü 'mørkt' belirli biçimdedir",
+          "Çünkü 'et loft' bir *en*-kelimesidir"
+        ]
+      },
+      "gr3_a4": {
+        "p": "4. cümlede: *dejlige tider* ifadesinde **dejlige** neden **-e** ile biter?",
+        "e": "Çoğulda sıfatlar **-e** eki alır: *en dejlig tid* → **dejlige tider** (ve *gule og visne grene*).",
+        "o": [
+          "Çünkü 'tider' çoğuldur — çoğulda sıfatlar *-e* eki alır",
+          "Çünkü 'tid' bir *et*-kelimesidir",
+          "Çünkü 'dejlige' üstünlük derecesindedir (superlativ)",
+          "Çünkü 'et' kelimesinden sonra gelir"
+        ]
+      },
+      "gr3_a5": {
+        "p": "*det* kelimesinden sonra **gamle** ve **grimme** neden **-e** ile biter?",
+        "e": "**den / det / de** sonrasında Danca sıfatlar her zaman **-e biçimini** alır: *det gamle grantræ*, *den grønne skov*, *den lyse gård*.",
+        "o": [
+          "Çünkü belirli biçimdeki sıfatlar (*den / det / de* sonrasında) her zaman *-e* eki alır",
+          "Çünkü 'juletræ' çoğuldur",
+          "Çünkü bunlar geçmiş zamanlı fiillerdir",
+          "Çünkü 'gamle' bir *en*-kelimesidir"
+        ]
+      },
+      "gr3_a6": {
+        "p": "**lille** sıfatının çoğul biçimi nedir?",
+        "e": "**lille** düzensizdir ve çoğulda tamamen değişir: *en lille dreng* → **små drenge**, **små stykker**."
+      },
+      "gr3_adv2": {
+        "p": "Dancada **op** ile **oppe** arasındaki fark nedir?",
+        "e": "Kısa biçim = hareket (**op** ad trappen, **ned** i gården). *-e* ekli uzun biçim = konum (**oppe** på loftet, **nede** i gården).",
+        "o": [
+          "'op' yukarı doğru hareketi (nereye?), 'oppe' ise zaten yukarıda olmayı (nerede?) gösterir",
+          "'oppe' hareketi, 'op' ise aynı yerde kalmayı gösterir",
+          "'op' yalnızca kışın kullanılır",
+          "'op' ile 'oppe' arasında fark yoktur"
+        ]
+      },
+      "gr3_adv3": {
+        "p": "Sahne 3'te hangi ikili zıt hareket yönlerini gösterir?",
+        "e": "**op** (*loftet* yönüne yukarı) ⟷ **ned** (*gården* yönüne aşağı) yön belirteçleridir (hareket için kısa biçim)."
+      },
+      "gr3_adv4": {
+        "p": "2. cümlede: **nok** ve **sikkert** edatları **grantræet** ağacının düşünceleri hakkında ne gösterir?",
+        "e": "**nok** ve **sikkert**, varsayım, tahmin ve umut gösteren kip edatlarıdır.",
+        "o": [
+          "**træet** ağacının tahmin ettiğini ve umutlandığını — %100 kesin bir bilgi olmadığını",
+          "**træet** ağacının **foråret** mevsimine hayır dediğini",
+          "Bunun geçen hafta zaten gerçekleştiğini",
+          "**træet** ağacının bir emir verdiğini"
+        ]
+      },
+      "gr3_adv5": {
+        "p": "4. cümlede: **faktisk** kelimesi »Ja, det var faktisk dejlige tider« cümlesine nasıl bir nüans katar?",
+        "e": "**faktisk** içten bir farkına varışı işaret eder — **træet** ancak şimdi o zamanların gerçekten ne kadar güzel olduğunu görür.",
+        "o": [
+          "Bir farkına varış: geriye dönüp bakınca bunun gerçekten doğru olduğu anlaşılır (**træet** o zaman fark etmemiş olsa bile)",
+          "Bunun hiç doğru olmadığını",
+          "Bunun ancak gelecek yıl olacağını",
+          "Bunun **trappen** üzerinde olduğunu"
+        ]
+      },
+      "gr3_adv6": {
+        "p": "8. cümlede: **stille** belirteci hangi soruya yanıt verir?",
+        "e": "**stille**, eylemin **nasıl** gerçekleştiğini betimleyen bir durum belirtecidir (*sukkede stille*).",
+        "o": [
+          "NASIL? (**træet** ağacının iç çekme biçimi)",
+          "NEREYE? (hareket)",
+          "KİM? (kişi)",
+          "KAÇ TANE? (sayı)"
+        ]
+      },
+      "gr3_pro3": {
+        "p": "3. cümlede: Dancada **hvem** soru kelimesini ne zaman kullanırız?",
+        "e": "**Hvem** bir kişiyi/karakteri sorar; bir sonraki cümledeki **hvor** (*Hvor kommer du fra?*) ise bir yeri sorar.",
+        "o": [
+          "Bir kişi veya canlı bir karakter hakkında sorarken (kim?)",
+          "Bir yer hakkında sorarken (nerede?)",
+          "Zaman hakkında sorarken (ne zaman?)",
+          "Bir neden hakkında sorarken (neden?)"
+        ]
+      },
+      "gr3_pro4": {
+        "p": "6. cümlede: »da det så på sig selv« ifadesindeki **sig selv** kime geri gönderme yapar?",
+        "e": "**sig (selv)**, her zaman cümlenin öznesine geri gönderme yapan bir dönüşlü zamirdir (*det* = **grantræet**).",
+        "o": [
+          "**Grantræet** ağacının kendisine ('det' öznesi)",
+          "**loftet** içindeki adamlara",
+          "**Den lille mus** faresine",
+          "**gården** içindeki **Drengen** çocuğuna"
+        ]
+      },
+      "gr3_pro5": {
+        "p": "6. cümlede: neden **dens** grene değil de **dets** grene deniyor?",
+        "e": "İyelik zamiri sahibin cinsiyetine uyar: **et træ** → **det** → **dets** grene (oysa *en skov* → *den* → *dens*).",
+        "o": [
+          "Çünkü 'et grantræ' bir *et*-kelimesidir (nötr) → *det / dets*",
+          "Çünkü 'grene' bir *et*-kelimesidir",
+          "Çünkü 'dets', **de to drenge** anlamına gelir",
+          "Çünkü 'dets' yalnızca şimdiki zamanda kullanılır"
+        ]
+      },
+      "gr3_pro6": {
+        "p": "7. cümlede: neden *ham* değil de **han** kullanılıyor?",
+        "e": "**Han** **özne biçimidir** (eylemi yapan). Nesne biçimi *ham* şeklindedir (eylemden etkilenen).",
+        "o": [
+          "Çünkü **drengen** eylemi gerçekleştiren öznedir (*rev guldstjernen af*)",
+          "Çünkü 'han' bir nesne biçimidir",
+          "Çünkü 'han' çoğuldur",
+          "Çünkü 'han', **guldstjernen** kelimesine gönderme yapar"
+        ]
       }
     },
     "reflection": {

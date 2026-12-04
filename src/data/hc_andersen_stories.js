@@ -14745,6 +14745,44 @@ export const hcAndersenStories = [
                                 "correct": 0,
                                 "explanation": "Drengen løber hen og river den skinnende guldstjerne af toppen.",
                                 "explanationEn": "The boy runs over and pulls the shining golden star off the top."
+                            },
+                            {
+                                "id": "gr3_d4",
+                                "line": 1,
+                                "badge": "På vej op ad trappen",
+                                "prompt": "Hvem slæber grantræet op ad trappen til det mørke loft næste morgen?",
+                                "promptEn": "Who drags **grantræet** up **trappen** to the dark attic the next morning?",
+                                "options": [
+                                    "Tjenestefolkene",
+                                    "Børnene fra juleaften",
+                                    "De to skovhuggere",
+                                    "Musene fra loftet"
+                                ],
+                                "correct": 0,
+                                "explanation": "Næste morgen kommer **tjenestefolkene** ind i stuen, tager træet og slæber det op til et mørkt loft.",
+                                "explanationEn": "The next morning **tjenestefolkene** come into **stuen**, take **træet**, and drag it up to **et mørkt loft**."
+                            },
+                            {
+                                "id": "gr3_d5",
+                                "line": 8,
+                                "badge": "Slutningen i gården",
+                                "prompt": "Hvad gør karlen til sidst med det gamle grantræ i sætning 8?",
+                                "promptEn": "What does **karlen** finally do with **det gamle grantræ** in sentence 8?",
+                                "options": [
+                                    "Han hugger træet i små stykker",
+                                    "Han planter træet i haven",
+                                    "Han sætter træet tilbage i stuen",
+                                    "Han giver træet en ny guldstjerne"
+                                ],
+                                "optionsEn": [
+                                    "He chops **træet** into small pieces",
+                                    "He plants **træet** in **haven**",
+                                    "He puts **træet** back into **stuen**",
+                                    "He gives **træet** a new **guldstjerne**"
+                                ],
+                                "correct": 0,
+                                "explanation": "Til sidst kommer **karlen** og **hugger træet i små stykker** — det er slutningen på eventyret.",
+                                "explanationEn": "In the end **karlen** comes and chops **træet** into **små stykker** — the ending of the fairy tale."
                             }
                         ]
                     },
@@ -14967,6 +15005,84 @@ export const hcAndersenStories = [
                                 "correct": 0,
                                 "explanation": "*at hugge* → **hugger** (nutid) → **huggede** (datid) → **har hugget** (førnutid).",
                                 "explanationEn": "*at hugge* → **hugger** (present) → **huggede** (past) → **har hugget** (present perfect)."
+                            },
+                            {
+                                "id": "gr3_v3",
+                                "line": 1,
+                                "visualAnchor": "gr_s3_slaebte_op_loft",
+                                "badge": "Uregelmæssig datid",
+                                "prompt": "I sætning 1 står der: »tjenestefolkene **kom** ind, **tog** træet og **slæbte** det op«. Hvad er nutidsformen af **tog**?",
+                                "promptEn": "In sentence 1: what is the present tense form of **tog**?",
+                                "options": [
+                                    "tager",
+                                    "togede",
+                                    "har taget",
+                                    "tage"
+                                ],
+                                "correct": 0,
+                                "explanation": "*at tage* er uregelmæssigt: **tager** (nutid) → **tog** (datid) → **har taget** (førnutid).",
+                                "explanationEn": "*at tage* is irregular: **tager** (present) → **tog** (past) → **har taget** (present perfect)."
+                            },
+                            {
+                                "id": "gr3_v4",
+                                "line": 2,
+                                "badge": "Nutid om fremtid (planter)",
+                                "prompt": "I sætning 2 tænker træet: »Til foråret **planter** de mig sikkert ude igen.« Hvorfor bruges **nutid** (*planter*) her om noget i fremtiden?",
+                                "promptEn": "In sentence 2: why does Danish use the **present tense** (*planter*) here to talk about the future?",
+                                "options": [
+                                    "På dansk bruges nutid ofte sammen med et tidsudtryk (til foråret) om fremtiden",
+                                    "Fordi 'planter' er datid",
+                                    "Fordi det allerede skete i går",
+                                    "Fordi dansk ikke har tidsudtryk"
+                                ],
+                                "optionsEn": [
+                                    "In Danish, present tense is often used together with a time expression (*til foråret*) for the future",
+                                    "Because 'planter' is past tense",
+                                    "Because it already happened yesterday",
+                                    "Because Danish has no time expressions"
+                                ],
+                                "correct": 0,
+                                "explanation": "På dansk viser **tidsudtryk + nutid** (*til foråret planter de*) meget ofte fremtid.",
+                                "explanationEn": "In Danish, a **time expression + present tense** (*til foråret planter de*) very often expresses the future."
+                            },
+                            {
+                                "id": "gr3_v5",
+                                "line": 5,
+                                "visualAnchor": "gr_s3_lyse_gaard",
+                                "badge": "Uregelmæssig datid (trak)",
+                                "prompt": "I sætning 5 står der: »nogle mænd åbnede loftsdøren og **trak** det gamle grantræ ned«. Hvad er nutid og førnutid af **trak**?",
+                                "promptEn": "In sentence 5: what are the present and present perfect forms of **trak**?",
+                                "options": [
+                                    "trækker → har trukket",
+                                    "trakker → har trakket",
+                                    "trække → har trække",
+                                    "træk → har trækket"
+                                ],
+                                "correct": 0,
+                                "explanation": "*at trække* er uregelmæssigt med vokalskifte: **trækker** (nutid) → **trak** (datid) → **har trukket** (førnutid).",
+                                "explanationEn": "*at trække* is irregular with a vowel change: **trækker** (present) → **trak** (past) → **har trukket** (present perfect)."
+                            },
+                            {
+                                "id": "gr3_v6",
+                                "line": 8,
+                                "badge": "Førdatid: et ønske (Havde jeg bare...)",
+                                "prompt": "I sætning 8 sukker træet: »**Havde** jeg bare **glædet** mig, mens jeg kunne.« Hvad udtrykker **havde + glædet** her?",
+                                "promptEn": "In sentence 8: what does **havde + glædet** express in »Havde jeg bare glædet mig«?",
+                                "options": [
+                                    "Et sent ønske / fortrydelse over noget i fortiden, som nu er forbi",
+                                    "Noget der sker lige nu i stuen",
+                                    "En plan for næste jul",
+                                    "En kommando til karlen"
+                                ],
+                                "optionsEn": [
+                                    "A late wish / regret about something in the past that is now over",
+                                    "Something happening right now in **stuen**",
+                                    "A plan for next Christmas",
+                                    "A command to **karlen**"
+                                ],
+                                "correct": 0,
+                                "explanation": "**Havde jeg bare + kort tillægsform** (*havde jeg bare glædet mig*) bruges om fortrydelse over fortiden.",
+                                "explanationEn": "**Havde jeg bare + past participle** (*havde jeg bare glædet mig*) expresses regret about the past."
                             }
                         ]
                     },
@@ -15008,6 +15124,89 @@ export const hcAndersenStories = [
                                 "correct": 0,
                                 "explanation": "I skoven var træet **smukt** — nu kalder drengen det **grimt** (*smuk ⟷ grim*).",
                                 "explanationEn": "The contrast in the story is **smuk ⟷ grim**."
+                            },
+                            {
+                                "id": "gr3_a3",
+                                "line": 1,
+                                "visualAnchor": "gr_s3_paa_loftet",
+                                "badge": "Intetkøn (-t): et mørkt loft",
+                                "prompt": "I sætning 1 står der »et **mørkt** loft«, men i sætning 5 »den **lyse** gård«. Hvorfor har **mørkt** fået **-t**?",
+                                "promptEn": "Why does **mørkt** take **-t** in *et mørkt loft*?",
+                                "options": [
+                                    "Fordi 'et loft' er et et-ord (intetkøn) i ubestemt ental",
+                                    "Fordi 'et loft' er i flertal",
+                                    "Fordi 'mørkt' står i bestemt form",
+                                    "Fordi 'et loft' er et en-ord"
+                                ],
+                                "optionsEn": [
+                                    "Because 'et loft' is an *et*-word (neuter) in the indefinite singular",
+                                    "Because 'et loft' is plural",
+                                    "Because 'mørkt' is in the definite form",
+                                    "Because 'et loft' is an *en*-word"
+                                ],
+                                "correct": 0,
+                                "explanation": "Ved ubestemt ental med **et-ord** får adjektivet **-t**: *en mørk stue* → **et mørkt loft**.",
+                                "explanationEn": "With an indefinite singular *et*-word, the adjective takes **-t**: *en mørk stue* → **et mørkt loft**."
+                            },
+                            {
+                                "id": "gr3_a4",
+                                "line": 4,
+                                "badge": "Flertal (-e): dejlige tider",
+                                "prompt": "I sætning 4 tænker grantræet: »Ja, det var faktisk **dejlige** tider.« Hvorfor ender **dejlige** på **-e**?",
+                                "promptEn": "In sentence 4: why does **dejlige** end in **-e** in *dejlige tider*?",
+                                "options": [
+                                    "Fordi 'tider' er i flertal — i flertal får adjektiver -e",
+                                    "Fordi 'tid' er et et-ord",
+                                    "Fordi 'dejlige' er i superlativ",
+                                    "Fordi det står efter 'et'"
+                                ],
+                                "optionsEn": [
+                                    "Because 'tider' is plural — in the plural, adjectives take *-e*",
+                                    "Because 'tid' is an *et*-word",
+                                    "Because 'dejlige' is superlative",
+                                    "Because it comes after 'et'"
+                                ],
+                                "correct": 0,
+                                "explanation": "I flertal får adjektivet altid **-e**: *en dejlig tid* → **dejlige tider** (og også *gule og visne grene*, *små stykker*).",
+                                "explanationEn": "In the plural, adjectives take **-e**: *en dejlig tid* → **dejlige tider** (and *gule og visne grene*)."
+                            },
+                            {
+                                "id": "gr3_a5",
+                                "line": 5,
+                                "badge": "Bestemt form (-e): det gamle grantræ",
+                                "prompt": "I sætning 5 står der »det **gamle** grantræ«, og i sætning 7 »det **grimme**, **gamle** juletræ«. Hvorfor slutter adjektiverne på **-e** efter *det*?",
+                                "promptEn": "Why do **gamle** and **grimme** end in **-e** after *det*?",
+                                "options": [
+                                    "Fordi adjektiver i bestemt form (efter den / det / de) altid får -e",
+                                    "Fordi 'juletræ' er i flertal",
+                                    "Fordi de er verber i datid",
+                                    "Fordi 'gamle' er et en-ord"
+                                ],
+                                "optionsEn": [
+                                    "Because adjectives in the definite form (after *den / det / de*) always take *-e*",
+                                    "Because 'juletræ' is plural",
+                                    "Because they are verbs in past tense",
+                                    "Because 'gamle' is an *en*-word"
+                                ],
+                                "correct": 0,
+                                "explanation": "Efter **den / det / de** står adjektivet altid i **e-form**: *det gamle grantræ*, *den grønne skov*, *den lyse gård*.",
+                                "explanationEn": "After **den / det / de**, Danish adjectives always take the **-e form**: *det gamle grantræ*, *den grønne skov*, *den lyse gård*."
+                            },
+                            {
+                                "id": "gr3_a6",
+                                "line": 7,
+                                "badge": "Uregelmæssigt flertal: lille → små",
+                                "prompt": "I sætning 3 står der »en **lille** mus«, men i sætning 7 »de **små** drenge« og i sætning 8 »**små** stykker«. Hvad er flertalsformen af **lille**?",
+                                "promptEn": "What is the plural form of **lille**?",
+                                "options": [
+                                    "små",
+                                    "liller",
+                                    "lillet",
+                                    "lillede"
+                                ],
+                                "correct": 0,
+                                "explanation": "**lille** skifter helt ord i flertal: *en lille dreng / et lille stykke* → **små drenge / små stykker**.",
+                                "explanationEn": "**lille** is irregular and changes completely in the plural: *en lille dreng* → **små drenge**, **små stykker**."
                             }
                         ]
                     },
@@ -15033,6 +15232,112 @@ export const hcAndersenStories = [
                                 "correct": 0,
                                 "explanation": "**aldrig** (0 %) ⟷ **altid** (100 %).",
                                 "explanationEn": "**aldrig** (0%) ⟷ **altid** (100%)."
+                            },
+                            {
+                                "id": "gr3_adv2",
+                                "line": 1,
+                                "visualAnchor": "gr_s3_slaebte_op_loft",
+                                "badge": "Bevægelse vs. sted: op / oppe",
+                                "prompt": "I sætning 1 slæber de træet **op** ad trappen til loftet (og så står det **oppe** på loftet). Hvad er forskellen på **op** og **oppe**?",
+                                "promptEn": "What is the difference between **op** and **oppe** in Danish?",
+                                "options": [
+                                    "'op' viser bevægelse opad (hvorhen?), mens 'oppe' viser, at man allerede er der (hvor?)",
+                                    "'oppe' viser bevægelse, og 'op' viser stilstand",
+                                    "'op' bruges kun om vinteren",
+                                    "Der er ingen forskel på 'op' og 'oppe'"
+                                ],
+                                "optionsEn": [
+                                    "'op' shows upward movement (where to?), while 'oppe' shows you are already up there (where?)",
+                                    "'oppe' shows movement, and 'op' shows staying in place",
+                                    "'op' is only used in winter",
+                                    "There is no difference between 'op' and 'oppe'"
+                                ],
+                                "correct": 0,
+                                "explanation": "Kort form = bevægelse (**op** ad trappen, **ned** i gården). Lang form med *-e* = stilstand (**oppe** på loftet, **nede** i gården).",
+                                "explanationEn": "Short form = movement (**op** ad trappen, **ned** i gården). Long form with *-e* = location (**oppe** på loftet, **nede** i gården)."
+                            },
+                            {
+                                "id": "gr3_adv3",
+                                "line": 5,
+                                "visualAnchor": "gr_s3_lyse_gaard",
+                                "badge": "Retning: op ⟷ ned",
+                                "prompt": "I sætning 1 slæbte de træet **op** på loftet. I sætning 5 trak mændene det **ned** i gården. Hvilket par viser modsat retning?",
+                                "promptEn": "Which pair shows opposite directions of movement in Scene 3?",
+                                "options": [
+                                    "op ⟷ ned",
+                                    "aldrig ⟷ endelig",
+                                    "stille ⟷ glad",
+                                    "nok ⟷ sikkert"
+                                ],
+                                "correct": 0,
+                                "explanation": "**op** (til loftet) ⟷ **ned** (i gården) er retningsadverbier (kort form for bevægelse).",
+                                "explanationEn": "**op** (up to *loftet*) ⟷ **ned** (down into *gården*) are directional adverbs (short form for movement)."
+                            },
+                            {
+                                "id": "gr3_adv4",
+                                "line": 2,
+                                "badge": "Småord: nok & sikkert",
+                                "prompt": "I sætning 2 tænker grantræet: »Det er **nok** vinter — til foråret planter de mig **sikkert** ude igen.« Hvad viser småordene **nok** og **sikkert**?",
+                                "promptEn": "In sentence 2: what do the particles **nok** and **sikkert** show about **grantræet**'s thoughts?",
+                                "options": [
+                                    "At træet gætter og håber — det er ikke 100 % sikker viden",
+                                    "At træet siger nej til foråret",
+                                    "At det allerede skete i sidste uge",
+                                    "At træet giver en ordre"
+                                ],
+                                "optionsEn": [
+                                    "That **træet** is guessing and hoping — not 100% certain knowledge",
+                                    "That **træet** is saying no to **foråret**",
+                                    "That it already happened last week",
+                                    "That **træet** is giving an order"
+                                ],
+                                "correct": 0,
+                                "explanation": "**nok** og **sikkert** er holdningsadverbier (småord), der viser gæt, formodning og håb.",
+                                "explanationEn": "**nok** and **sikkert** are modal particles showing assumption, guessing, and hope."
+                            },
+                            {
+                                "id": "gr3_adv5",
+                                "line": 4,
+                                "badge": "Holdningsadverbium: faktisk",
+                                "prompt": "I sætning 4 tænker træet: »Ja, det var **faktisk** dejlige tider.« Hvad tilføjer ordet **faktisk** til sætningen?",
+                                "promptEn": "In sentence 4: what nuance does **faktisk** add to »Ja, det var faktisk dejlige tider«?",
+                                "options": [
+                                    "En erkendelse: det viser sig overraskende nok at være sandt, når træet ser tilbage",
+                                    "At det slet ikke var sandt",
+                                    "At det først sker næste år",
+                                    "At det skete ude på trappen"
+                                ],
+                                "optionsEn": [
+                                    "A realization: looking back, it turns out to be genuinely true (even if **træet** did not notice back then)",
+                                    "That it was not true at all",
+                                    "That it will only happen next year",
+                                    "That it happened on **trappen**"
+                                ],
+                                "correct": 0,
+                                "explanation": "**faktisk** markerer en ny, ærlig erkendelse — træet indser først nu, hvor gode tiderne egentlig var.",
+                                "explanationEn": "**faktisk** signals a genuine realization — only now does **træet** see how good those times really were."
+                            },
+                            {
+                                "id": "gr3_adv6",
+                                "line": 8,
+                                "badge": "Mådesadverbium: stille",
+                                "prompt": "I sætning 8 står der: »Da sukkede grantræet **stille** i forårssolen.« Hvilket spørgsmål besvarer adverbiet **stille**?",
+                                "promptEn": "In sentence 8: which question does the adverb **stille** answer?",
+                                "options": [
+                                    "HVORDAN? (måden træet sukkede på)",
+                                    "HVORHEN? (bevægelse)",
+                                    "HVEM? (person)",
+                                    "HVOR MANGE? (antal)"
+                                ],
+                                "optionsEn": [
+                                    "HOW? (the manner in which **træet** sighed)",
+                                    "WHERE TO? (movement)",
+                                    "WHO? (person)",
+                                    "HOW MANY? (number)"
+                                ],
+                                "correct": 0,
+                                "explanation": "**stille** er et mådesadverbium, der beskriver **hvordan** handlingen sker (*sukkede stille*).",
+                                "explanationEn": "**stille** is a manner adverb describing **how** the action happens (*sukkede stille*)."
                             }
                         ]
                     },
@@ -15087,6 +15392,94 @@ export const hcAndersenStories = [
                                 "correct": 0,
                                 "explanation": "**der** peger på scenen/stedet (det mørke loft) og indleder eksistens: *hvor der aldrig kom sollys*.",
                                 "explanationEn": "**der** points to the place/scene (**loftet**) as a dummy subject."
+                            },
+                            {
+                                "id": "gr3_pro3",
+                                "line": 3,
+                                "badge": "Spørgepronomen: Hvem",
+                                "prompt": "I sætning 3 spørger den lille mus: »**Hvem** er du?« Hvornår bruger man spørgeordet **hvem** på dansk?",
+                                "promptEn": "In sentence 3: when do we use the question word **hvem** in Danish?",
+                                "options": [
+                                    "Når man spørger om en person eller levende figur (hvem?)",
+                                    "Når man spørger om et sted (hvor?)",
+                                    "Når man spørger om tid (hvornår?)",
+                                    "Når man spørger om en grund (hvorfor?)"
+                                ],
+                                "optionsEn": [
+                                    "When asking about a person or living character (who?)",
+                                    "When asking about a place (where?)",
+                                    "When asking about time (when?)",
+                                    "When asking about a reason (why?)"
+                                ],
+                                "correct": 0,
+                                "explanation": "**Hvem** spørger om en person/figur, mens **hvor** i næste sætning (*Hvor kommer du fra?*) spørger om et sted.",
+                                "explanationEn": "**Hvem** asks about a person/character, while **hvor** in the next sentence (*Hvor kommer du fra?*) asks about a place."
+                            },
+                            {
+                                "id": "gr3_pro4",
+                                "line": 6,
+                                "badge": "Refleksivt pronomen: sig selv",
+                                "prompt": "I sætning 6 står der: »men da det så på **sig selv**, var alle dets grene blevet gule og visne.« Hvem peger **sig selv** tilbage på?",
+                                "promptEn": "In sentence 6: who does **sig selv** refer back to in »da det så på sig selv«?",
+                                "options": [
+                                    "Grantræet selv (subjektet 'det')",
+                                    "De to mænd fra loftet",
+                                    "Den lille mus",
+                                    "Drengen i gården"
+                                ],
+                                "optionsEn": [
+                                    "**Grantræet** itself (the subject 'det')",
+                                    "The men from **loftet**",
+                                    "**Den lille mus**",
+                                    "**Drengen** in **gården**"
+                                ],
+                                "correct": 0,
+                                "explanation": "**sig (selv)** er et refleksivt pronomen, der altid peger tilbage på sætningens subjekt (*det* = grantræet).",
+                                "explanationEn": "**sig (selv)** is a reflexive pronoun that always refers back to the subject of the clause (*det* = **grantræet**)."
+                            },
+                            {
+                                "id": "gr3_pro5",
+                                "line": 6,
+                                "badge": "Ejestedord: dets grene",
+                                "prompt": "I sætning 6 står der: »var alle **dets** grene blevet gule og visne.« Hvorfor står der **dets** og ikke **dens**?",
+                                "promptEn": "In sentence 6: why does it say **dets** grene and not **dens** grene?",
+                                "options": [
+                                    "Fordi 'et grantræ' er et et-ord (intetkøn) → det / dets",
+                                    "Fordi 'grene' er et et-ord",
+                                    "Fordi 'dets' betyder 'de to drenge'",
+                                    "Fordi 'dets' kun bruges i nutid"
+                                ],
+                                "optionsEn": [
+                                    "Because 'et grantræ' is an *et*-word (neuter) → *det / dets*",
+                                    "Because 'grene' is an *et*-word",
+                                    "Because 'dets' means **de to drenge**",
+                                    "Because 'dets' is only used in the present tense"
+                                ],
+                                "correct": 0,
+                                "explanation": "Ejestedordet retter sig efter ejeren: **et træ** → **det** → **dets** grene (mens *en skov* → *den* → *dens*).",
+                                "explanationEn": "The possessive matches the owner's gender: **et træ** → **det** → **dets** grene (while *en skov* → *den* → *dens*)."
+                            },
+                            {
+                                "id": "gr3_pro6",
+                                "line": 7,
+                                "badge": "Personligt pronomen: Han",
+                                "prompt": "I sætning 7 står der: »En af de små drenge … løb hen til grantræet. **Han** rev guldstjernen af toppen.« Hvorfor bruges **han** (og ikke *ham*)?",
+                                "promptEn": "In sentence 7: why does it use **han** (and not *ham*)?",
+                                "options": [
+                                    "Fordi drengen er subjektet, der udfører handlingen (rev guldstjernen af)",
+                                    "Fordi 'han' er objektform",
+                                    "Fordi 'han' er flertal",
+                                    "Fordi 'han' peger på guldstjernen"
+                                ],
+                                "optionsEn": [
+                                    "Because **drengen** is the subject performing the action (*rev guldstjernen af*)",
+                                    "Because 'han' is an object form",
+                                    "Because 'han' is plural",
+                                    "Because 'han' refers to **guldstjernen**"
+                                ],
+                                "correct": 0,
+                                "explanation": "**Han** er **subjektform** (den der handler). Objektformen er *ham* (den der modtager handlingen).",
+                                "explanationEn": "**Han** is the **subject form** (the doer). The object form is *ham* (the receiver)."
                             }
                         ]
                     },

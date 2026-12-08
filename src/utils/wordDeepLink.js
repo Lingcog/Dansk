@@ -128,6 +128,8 @@ export function extractTargetWordFromExtra(extraData = {}) {
             lower.startsWith('del') ||
             lower.startsWith('scene') ||
             lower.includes('/') ||
+            lower.includes('_') ||
+            lower.length <= 1 ||
             /^\d+$/.test(lower);
         if (!isReservedSubPath && lower.length > 0 && lower.length <= 40) {
             return normalizeDanishWord(sp);

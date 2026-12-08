@@ -211,10 +211,10 @@ export function navigate(viewTarget, extraData = {}, skipHashUpdate = false) {
     history.pushState(null, '', hash);
   }
 
-  // Hvis subPath er et målord (fx "ord/aldrig"), fjern det fra subPath før viewet renderes,
-  // så views der bruger subPath som fane-navn (fx AdverbierTidView) altid åbner på Fane 1!
+  // Hvis subPath er et eksplicit målord (fx "ord/aldrig"), fjern det fra subPath før viewet renderes,
+  // så views der bruger subPath som under-rute (fx pronomen/p, artikler_menu, der_er_det_er) ikke mister deres subPath!
   const deepLinkWord = extractTargetWordFromExtra(extraData);
-  if (deepLinkWord && extraData.subPath && (String(extraData.subPath).startsWith('ord/') || !String(extraData.subPath).startsWith('tab_'))) {
+  if (deepLinkWord && extraData.subPath && String(extraData.subPath).startsWith('ord/')) {
     extraData = { ...extraData, focusWord: deepLinkWord };
     delete extraData.subPath;
   }

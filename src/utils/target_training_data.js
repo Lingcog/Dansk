@@ -41,7 +41,7 @@ export const targetTrainingTracks = [
           "Hvor",
           "Hvordan",
           "Hvor meget",
-          "Hvad"
+          "Hvornår"
         ],
         "correct": "Hvor meget",
         "explanationKey": "hv_exp_2",
@@ -79,7 +79,7 @@ export const targetTrainingTracks = [
         ],
         "options": [
           "Hvordan",
-          "Hvad tid",
+          "Hvad",
           "Hvornår",
           "Hvilken"
         ],

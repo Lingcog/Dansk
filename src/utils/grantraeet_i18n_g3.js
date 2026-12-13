@@ -40,7 +40,7 @@ export const grantraeetG3 = {
       "s1_substantiver": "په ۱ صحنه کې اسمونه تمرین کړئ — له جنس او ګردان څخه تر مرکبو اسمونو، بې‌اداته اسمونو او معلومې بڼې پورې:",
       "s1_verber": "پورتنۍ زماني کرښه وکاروئ ترڅو په ۱ صحنه کې اوسنۍ زمانه، تېره زمانه، مرستندوی (موډال) فعلونه، نږدې تېره زمانه، مجهول او هیلې تمرین کړئ:",
       "s1_adjektiver": "پورتنی د صفتونو ډیاګرام وکاروئ ترڅو په ۱ صحنه کې اصلي بڼه، -t، -e، پرتله او ځانګړي جوړښتونه تمرین کړئ:",
-      "s1_adverbier": "پورتنی د ۴ رولونو ډیاګرام وکاروئ (ځای، وخت، درجه او طریقه، کوچنۍ کلمې) په ۱ صحنه کې:",
+      "s1_adverbier": "پورتنی د ۴ رولونو ډیاګرام وکاروئ ترڅو په ۱ صحنه کې ځای، وخت، درجه او طریقه، کوچنۍ کلمې او د کلمو ترتیب تمرین کړئ:",
       "s1_pronominer": "په ۱ صحنه او نویو جملو کې فاعلي او مفعولي ضمیرونه، den او det، او انعکاسي ضمیرونه تمرین کړئ:",
       "s2_detektiv": "د کرسمس د شپې د خونې انځور ته وګورئ او په ډنمارکي ځواب ورکړئ:",
       "s2_substantiver": "پوښتنې ۱–۴ تمرین کوي چې ولې متن په ۲ صحنه کې معلومه یا نامعلومه بڼه کاروي. پوښتنې ۵–۸ د اسمونو ګردان تمرین کوي:",
@@ -395,6 +395,46 @@ export const grantraeetG3 = {
           "کوچنۍ کلمې — نفي"
         ],
         "e": "**spændt** بیانوي چې عمل *څنګه* پېښېږي → **درجه او طریقه**."
+      },
+      "gr1_adv7": {
+        "p": "په ۸ جمله کې: د **ikke** کلمه په »men grantræet lyttede ikke« کې څه کوي؟",
+        "o": [
+          "دا عمل نفي کوي — **grantræet** غوږ ونه نیو",
+          "دا په **skoven** کې یو ځای ښيي",
+          "دا وایي چې کله پېښ شو",
+          "دا فعل اوسنۍ زمانې ته اړوي"
+        ],
+        "e": "**ikke** په ډنمارکي کې اساسي نفي ده (په ډیاګرام کې کوچنۍ کلمې) او عمل په برعکس اړوي."
+      },
+      "gr1_adv8": {
+        "p": "په ۶ او ۷ جملو کې: **lige** (په *lige hen over* کې) او **lidt** (په *lidt højere* کې) کومه باریکي زیاتوي؟",
+        "o": [
+          "'lige' لوری تیز/دقیق کوي (نېغ/سم له پاسه)، خو 'lidt' پرتله‌ييزه بڼه نرموي (لږ څه لوړ)",
+          "دواړه کلمې د *aldrig* مانا لري",
+          "'lidt' د *meget mere* مانا لري",
+          "'lige' راتلونکې زمانه ښيي"
+        ],
+        "e": "**lige** د لوري مخکې د *نېغ/سم* مانا لري (*lige hen over*)، خو **lidt** د پرتله‌ييزې بڼې مخکې درجه نرموي (*lidt højere*، د *meget højere* برعکس)."
+      },
+      "gr1_adv9": {
+        "p": "په ۵ او ۹ جملو کې (»Det kunne grantræet slet ikke lide« او »mere har vi ikke set«): مرکزي قید (*ikke / slet ikke*) په یوه اصلي جمله کې چې معکوس ترتیب او دوه فعلونه ولري، چېرته راځي؟",
+        "o": [
+          "د صرف شوي فعل او فاعل وروسته — خو د اصلي فعل (*lide / set*) مخکې",
+          "بالکل په پای کې د اصلي فعل وروسته",
+          "بالکل په پیل کې په ۱ مقام کې د فعل مخکې",
+          "د ۱ مقام او صرف شوي فعل ترمنځ"
+        ],
+        "e": "په ډنمارکي اصلي جمله کې مرکزي قید (**ikke / slet ikke**) د صرف شوي فعل وروسته (او په معکوس ترتیب کې د فاعل وروسته)، خو د اصلي فعل **مخکې** راځي: *Det kunne grantræet **slet ikke** lide*."
+      },
+      "gr1_adv10": {
+        "p": "په ۱ صحنه کې **så** درې بېلابېل رولونه لري: (۱) *så travlt / så vredt*، (۲) *Så kunne jeg se…*، (۳) *Hvad sker der så?* **så** په (۲) او (۳) کې څه څرګندوي؟",
+        "o": [
+          "په (۲) کې پایله (= په هغه صورت کې، چې V2 معکوس ترتیب رامنځته کوي) او په (۳) کې وخت (= وروسته / بل)",
+          "په دواړو جملو کې 'så' هماغه د *meget* مانا لري",
+          "په (۲) کې 'så' د *at se* فعل تېره زمانه ده",
+          "په (۳) کې 'så' یوه نفي ده"
+        ],
+        "e": "**så** یوه مهمه ډنمارکي کلمه ده چې څو رولونه لري: **درجه** (*så vredt*)، په ۱ مقام کې له V2 سره **پایله** (*Så kunne jeg se*)، او **وخت** (*Hvad sker der så?* = وروسته/بل)."
       },
       "gr1_pro1": {
         "p": "د *et grantræ* (*et*-کلمه) لپاره متن **Det** کاروي. د *en hare* (*en*-کلمه) لپاره موږ څه کاروو؟",
@@ -1284,7 +1324,7 @@ export const grantraeetG3 = {
       "s1_substantiver": "Тренируйте существительные в Сцене 1 — от рода и словоизменения до сложных существительных, существительных без артикля и определённости:",
       "s1_verber": "Используйте временную шкалу выше, чтобы потренировать настоящее время, прошедшее время, модальные глаголы, перфект, пассив и желания в Сцене 1:",
       "s1_adjektiver": "Используйте диаграмму прилагательных выше, чтобы потренировать начальную форму, -t, -e, степени сравнения и особые модели в Сцене 1:",
-      "s1_adverbier": "Используйте диаграмму из 4 ролей выше (Место, Время, Степень и образ действия, Маленькие слова) в Сцене 1:",
+      "s1_adverbier": "Используйте диаграмму из 4 ролей выше, чтобы попрактиковать Место, Время, Степень и образ действия, Маленькие слова и порядок слов в Сцене 1:",
       "s1_pronominer": "Потренируйте субъектные и объектные местоимения, den и det, а также возвратные местоимения в Сцене 1 и новых предложениях:",
       "s2_detektiv": "Посмотрите на иллюстрацию гостиной в сочельник и ответьте по-датски:",
       "s2_substantiver": "Вопросы 1–4 тренируют, ПОЧЕМУ в тексте используется определённая или неопределённая форма в Сцене 2. Вопросы 5–8 тренируют словоизменение существительных:",
@@ -1639,6 +1679,46 @@ export const grantraeetG3 = {
           "Маленькие слова — отрицание"
         ],
         "e": "**spændt** описывает, *как* происходит действие → **Степень и образ действия**."
+      },
+      "gr1_adv7": {
+        "p": "В предложении 8: что делает слово **ikke** в »men grantræet lyttede ikke«?",
+        "o": [
+          "Оно отрицает действие — **grantræet** не слушало",
+          "Оно показывает место в **skoven**",
+          "Оно говорит, когда это произошло",
+          "Оно переводит глагол в настоящее время"
+        ],
+        "e": "**ikke** — базовое датское отрицание (Маленькие слова на диаграмме), которое меняет действие на противоположное."
+      },
+      "gr1_adv8": {
+        "p": "В предложениях 6 и 7: какой оттенок значения добавляют **lige** (в *lige hen over*) и **lidt** (в *lidt højere*)?",
+        "o": [
+          "'lige' уточняет направление (прямо над), а 'lidt' смягчает сравнительную степень (немного выше)",
+          "Оба слова означают *aldrig*",
+          "'lidt' означает *meget mere*",
+          "'lige' указывает на будущее время"
+        ],
+        "e": "**lige** перед направлением означает *прямо* (*lige hen over*), а **lidt** перед сравнительной степенью смягчает степень (*lidt højere*, в отличие от *meget højere*)."
+      },
+      "gr1_adv9": {
+        "p": "В предложениях 5 и 9 (»Det kunne grantræet slet ikke lide« и »mere har vi ikke set«): где стоит центральное наречие (*ikke / slet ikke*) в главном предложении с инверсией и двумя глаголами?",
+        "o": [
+          "После спрягаемого глагола и подлежащего — но ПЕРЕД основным глаголом (*lide / set*)",
+          "В самом конце после основного глагола",
+          "В самом начале на позиции 1 перед глаголом",
+          "Между позицией 1 и спрягаемым глаголом"
+        ],
+        "e": "В датском главном предложении центральное наречие (**ikke / slet ikke**) стоит после спрягаемого глагола (и после подлежащего при инверсии), но **перед** основным глаголом: *Det kunne grantræet **slet ikke** lide*."
+      },
+      "gr1_adv10": {
+        "p": "В Сцене 1 слово **så** играет три разные роли: (1) *så travlt / så vredt*, (2) *Så kunne jeg se…*, (3) *Hvad sker der så?* Что выражает **så** в (2) и (3)?",
+        "o": [
+          "В (2) следствие (= тогда / в таком случае, вызывает инверсию V2), а в (3) время (= потом / дальше)",
+          "В обоих предложениях 'så' означает то же, что и *meget*",
+          "В (2) 'så' — это прошедшее время глагола *at se*",
+          "В (3) 'så' — это отрицание"
+        ],
+        "e": "**så** — ключевое датское слово с несколькими ролями: **степень** (*så vredt*), **следствие** на позиции 1 с V2 (*Så kunne jeg se*) и **время** (*Hvad sker der så?* = дальше/потом)."
       },
       "gr1_pro1": {
         "p": "Для *et grantræ* (слово с *et*) в тексте используется **Det**. Что мы используем для *en hare* (слово с *en*)?",
@@ -2528,7 +2608,7 @@ export const grantraeetG3 = {
       "s1_substantiver": "Тренуйте іменники у Сцені 1 — від роду та відмінювання до складних іменників, іменників без артикля та означеності:",
       "s1_verber": "Використовуйте часову шкалу вище, щоб потренувати теперішній час, минулий час, модальні дієслова, перфект, пасив і побажання в Сцені 1:",
       "s1_adjektiver": "Скористайтеся діаграмою прикметників вище, щоб потренувати початкову форму, -t, -e, ступені порівняння та особливі моделі у Сцені 1:",
-      "s1_adverbier": "Скористайтеся діаграмою з 4 ролей вище (Місце, Час, Ступінь і спосіб дії, Маленькі слова) у Сцені 1:",
+      "s1_adverbier": "Використовуйте діаграму з 4 ролей вище, щоб попрактикувати Місце, Час, Ступінь і спосіб дії, Маленькі слова та порядок слів у Сцені 1:",
       "s1_pronominer": "Потренуйте суб'єктні та об'єктні займенники, den і det, а також зворотні займенники у Сцені 1 та нових реченнях:",
       "s2_detektiv": "Подивіться на ілюстрацію вітальні на Святвечір і дайте відповідь данською:",
       "s2_substantiver": "Запитання 1–4 тренують, ЧОМУ в тексті вжито означену чи неозначену форму у Сцені 2. Запитання 5–8 тренують відмінювання іменників:",
@@ -2883,6 +2963,46 @@ export const grantraeetG3 = {
           "Маленькі слова — заперечення"
         ],
         "e": "**spændt** описує, *як* відбувається дія → **Ступінь і спосіб дії**."
+      },
+      "gr1_adv7": {
+        "p": "У реченні 8: що робить слово **ikke** у »men grantræet lyttede ikke«?",
+        "o": [
+          "Воно заперечує дію — **grantræet** не слухало",
+          "Воно показує місце в **skoven**",
+          "Воно каже, коли це сталося",
+          "Воно переводить дієслово в теперішній час"
+        ],
+        "e": "**ikke** — базове данське заперечення (Маленькі слова на діаграмі), яке змінює дію на протилежну."
+      },
+      "gr1_adv8": {
+        "p": "У реченнях 6 і 7: який відтінок значення додають **lige** (у *lige hen over*) та **lidt** (у *lidt højere*)?",
+        "o": [
+          "'lige' уточнює напрямок (прямо над), а 'lidt' пом'якшує вищий ступінь порівняння (трохи вище)",
+          "Обидва слова означають *aldrig*",
+          "'lidt' означає *meget mere*",
+          "'lige' вказує на майбутній час"
+        ],
+        "e": "**lige** перед напрямком означає *прямо* (*lige hen over*), тоді як **lidt** перед вищим ступенем порівняння пом'якшує ступінь (*lidt højere*, на відміну від *meget højere*)."
+      },
+      "gr1_adv9": {
+        "p": "У реченнях 5 і 9 (»Det kunne grantræet slet ikke lide« і »mere har vi ikke set«): де стоїть центральний прислівник (*ikke / slet ikke*) у головному реченні з інверсією та двома дієсловами?",
+        "o": [
+          "Після відмінюваного дієслова та підмета — але ПЕРЕД основним дієсловом (*lide / set*)",
+          "У самому кінці після основного дієслова",
+          "На самому початку на позиції 1 перед дієсловом",
+          "Між позицією 1 і відмінюваним дієсловом"
+        ],
+        "e": "У данському головному реченні центральний прислівник (**ikke / slet ikke**) стоїть після відмінюваного дієслова (і після підмета при інверсії), але **перед** основним дієсловом: *Det kunne grantræet **slet ikke** lide*."
+      },
+      "gr1_adv10": {
+        "p": "У Сцені 1 слово **så** відіграє три різні ролі: (1) *så travlt / så vredt*, (2) *Så kunne jeg se…*, (3) *Hvad sker der så?* Що виражає **så** у (2) і (3)?",
+        "o": [
+          "У (2) наслідок (= тоді / у такому разі, викликає інверсію V2), а в (3) час (= потім / далі)",
+          "В обох реченнях 'så' означає те саме, що *meget*",
+          "У (2) 'så' — це минулий час дієслова *at se*",
+          "У (3) 'så' — це заперечення"
+        ],
+        "e": "**så** — ключове данське слово з кількома ролями: **ступінь** (*så vredt*), **наслідок** на позиції 1 із V2 (*Så kunne jeg se*) і **час** (*Hvad sker der så?* = далі/потім)."
       },
       "gr1_pro1": {
         "p": "Для *et grantræ* (слово з *et*) у тексті вжито **Det**. Що ми вживаємо для *en hare* (слово з *en*)?",
@@ -3772,7 +3892,7 @@ export const grantraeetG3 = {
       "s1_substantiver": "Praktiko emrat në Skenën 1 — nga gjinia dhe lakimi te emrat e përbërë, emrat pa nyjë dhe shquarsia:",
       "s1_verber": "Përdorni vijën kohore më sipër për të praktikuar të tashmen, të shkuarën, foljet modale, të kryerën, pësoren dhe dëshirat në Skenën 1:",
       "s1_adjektiver": "Përdorni diagramin e mbiemrave më sipër për të praktikuar formën bazë, -t, -e, shkallët e krahasimit dhe modele të veçanta në Skenën 1:",
-      "s1_adverbier": "Përdorni diagramin me 4 role më sipër (Vendi, Koha, Shkalla dhe mënyra, Fjalët e vogla) në Skenën 1:",
+      "s1_adverbier": "Përdorni diagramin me 4 role më sipër për të praktikuar Vendin, Kohën, Shkallën dhe mënyrën, Fjalët e vogla dhe rendin e fjalëve në Skenën 1:",
       "s1_pronominer": "Praktikoni përemrat kryefjalorë kundrejt kundrinorëve, den kundrejt det dhe përemrat vetvetorë në Skenën 1 dhe në fjali të reja:",
       "s2_detektiv": "Shikoni ilustrimin e dhomës në vigjilje të Krishtlindjeve dhe përgjigjuni në danisht:",
       "s2_substantiver": "Pyetjet 1–4 praktikojnë PSE teksti përdor trajtën e shquar ose të pashquar në Skenën 2. Pyetjet 5–8 praktikojnë lakimin e emrave:",
@@ -4127,6 +4247,46 @@ export const grantraeetG3 = {
           "Fjalët e vogla — mohim"
         ],
         "e": "**spændt** përshkruan *si* ndodh veprimi → **Shkalla dhe mënyra**."
+      },
+      "gr1_adv7": {
+        "p": "Në fjalinë 8: çfarë bën fjala **ikke** te »men grantræet lyttede ikke«?",
+        "o": [
+          "E mohon veprimin — **grantræet** nuk dëgjoi",
+          "Tregon një vend në **skoven**",
+          "Tregon kur ndodhi",
+          "E kthen foljen në kohën e tashme"
+        ],
+        "e": "**ikke** është mohimi bazë në danisht (Fjalët e vogla në diagram) dhe e kthen veprimin në të kundërtën."
+      },
+      "gr1_adv8": {
+        "p": "Në fjalitë 6 dhe 7: çfarë nuance shtojnë **lige** (te *lige hen over*) dhe **lidt** (te *lidt højere*)?",
+        "o": [
+          "'lige' e mpreh drejtimin (drejt e sipër), ndërsa 'lidt' e zbut shkallën krahasore (pak më e lartë)",
+          "Të dyja fjalët kanë kuptimin *aldrig*",
+          "'lidt' ka kuptimin *meget mere*",
+          "'lige' tregon kohën e ardhme"
+        ],
+        "e": "**lige** para një drejtimi do të thotë *drejt e / pikërisht* (*lige hen over*), ndërsa **lidt** para shkallës krahasore e zbut shkallën (*lidt højere*, ndryshe nga *meget højere*)."
+      },
+      "gr1_adv9": {
+        "p": "Në fjalitë 5 dhe 9 (»Det kunne grantræet slet ikke lide« dhe »mere har vi ikke set«): ku vendoset ndajfolja qendrore (*ikke / slet ikke*) në një fjali kryesore me përmbysje (inversion) dhe dy folje?",
+        "o": [
+          "Pas foljes së zgjedhuar dhe kryefjalës — por PARA foljes kryesore (*lide / set*)",
+          "Fare në fund pas foljes kryesore",
+          "Fare në fillim në pozicionin 1 para foljes",
+          "Midis pozicionit 1 dhe foljes së zgjedhuar"
+        ],
+        "e": "Në një fjali kryesore danisht, ndajfolja qendrore (**ikke / slet ikke**) vjen pas foljes së zgjedhuar (dhe pas kryefjalës kur ka inversion), por **para** foljes kryesore: *Det kunne grantræet **slet ikke** lide*."
+      },
+      "gr1_adv10": {
+        "p": "Në Skenën 1, **så** luan tri role të ndryshme: (1) *så travlt / så vredt*, (2) *Så kunne jeg se…*, (3) *Hvad sker der så?* Çfarë shpreh **så** te (2) dhe (3)?",
+        "o": [
+          "Te (2) pasojë (= në atë rast, duke shkaktuar inversion V2) dhe te (3) kohë (= pastaj / më pas)",
+          "Në të dyja fjalitë 'så' ka të njëjtin kuptim si *meget*",
+          "Te (2) 'så' është koha e shkuar e foljes *at se*",
+          "Te (3) 'så' është një mohim"
+        ],
+        "e": "**så** është një fjalë kyçe në danisht me disa role: **shkallë** (*så vredt*), **pasojë** në pozicionin 1 me V2 (*Så kunne jeg se*), dhe **kohë** (*Hvad sker der så?* = pastaj/më pas)."
       },
       "gr1_pro1": {
         "p": "Për *et grantræ* (fjalë me *et*) teksti përdor **Det**. Çfarë përdorim për *en hare* (fjalë me *en*)?",

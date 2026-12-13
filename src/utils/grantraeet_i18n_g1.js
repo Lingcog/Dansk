@@ -40,7 +40,7 @@ export const grantraeetG1 = {
       "s1_substantiver": "Übe Substantive von Genus und Beugung bis hin zu zusammengesetzten Substantiven, artikellosen Substantiven und Bestimmtheit in Szene 1:",
       "s1_verber": "Nutze die Zeitlinie oben, um Präsens, Präteritum, Modalverben, Perfekt, Passiv und Wünsche in Szene 1 zu üben:",
       "s1_adjektiver": "Nutze das Adjektiv-Diagramm oben, um Grundform, -t, -e, Steigerung und besondere Muster in Szene 1 zu üben:",
-      "s1_adverbier": "Nutze das 4-Rollen-Diagramm oben (Ort, Zeit, Grad & Art, Kleine Wörter) in Szene 1:",
+      "s1_adverbier": "Nutze das 4-Rollen-Diagramm oben, um Ort, Zeit, Grad & Art, Kleine Wörter und Wortstellung in Szene 1 zu üben:",
       "s1_pronominer": "Übe Subjekt vs. Objekt, den vs. det und Reflexivpronomen in Szene 1 und neuen Sätzen:",
       "s2_detektiv": "Schau dir die Illustration der Heiligabend-Stube an und antworte auf Dänisch:",
       "s2_substantiver": "Fragen 1–4 üben, WARUM der Text in Szene 2 die bestimmte oder unbestimmte Form nutzt. Fragen 5–8 üben Substantivbeugungen:",
@@ -395,6 +395,46 @@ export const grantraeetG1 = {
           "Kleine Wörter — Verneinung"
         ],
         "e": "**spændt** beschreibt, *wie* die Handlung geschieht → **Grad & Art**."
+      },
+      "gr1_adv7": {
+        "p": "In Satz 8: Was macht das Wort **ikke** in »men grantræet lyttede ikke«?",
+        "o": [
+          "Es verneint die Handlung — **grantræet** hörte nicht zu",
+          "Es zeigt einen Ort in **skoven**",
+          "Es sagt, wann es geschah",
+          "Es setzt das Verb ins Präsens"
+        ],
+        "e": "**ikke** ist die dänische Grundverneinung (Kleine Wörter im Diagramm) und kehrt die Handlung ins Gegenteil um."
+      },
+      "gr1_adv8": {
+        "p": "In Satz 6 und 7: Welche Nuance fügen **lige** (in *lige hen over*) und **lidt** (in *lidt højere*) hinzu?",
+        "o": [
+          "'lige' schärft die Richtung (direkt/genau hinüber), während 'lidt' den Komparativ abschwächt (ein bisschen höher)",
+          "Beide Wörter bedeuten *aldrig*",
+          "'lidt' bedeutet *meget mere*",
+          "'lige' zeigt die Zukunft"
+        ],
+        "e": "**lige** vor einer Richtung bedeutet *direkt/genau* (*lige hen over*), während **lidt** vor einem Komparativ den Grad abschwächt (*lidt højere*, im Gegensatz zu *meget højere*)."
+      },
+      "gr1_adv9": {
+        "p": "In Satz 5 und 9 (»Det kunne grantræet slet ikke lide« und »mere har vi ikke set«): Wo steht das Satzadverb (*ikke / slet ikke*) in einem Hauptsatz mit Inversion und zwei Verben?",
+        "o": [
+          "Nach dem finiten Verb und dem Subjekt — aber VOR dem Vollverb (*lide / set*)",
+          "Ganz am Ende nach dem Vollverb",
+          "Ganz am Anfang an Position 1 vor dem Verb",
+          "Zwischen Position 1 und dem finiten Verb"
+        ],
+        "e": "In einem dänischen Hauptsatz steht das Satzadverb (**ikke / slet ikke**) nach dem finiten Verb (und bei Inversion nach dem Subjekt), aber **vor** dem Vollverb: *Det kunne grantræet **slet ikke** lide*."
+      },
+      "gr1_adv10": {
+        "p": "In Szene 1 hat **så** drei verschiedene Rollen: (1) *så travlt / så vredt*, (2) *Så kunne jeg se…*, (3) *Hvad sker der så?* Was drückt **så** in (2) und (3) aus?",
+        "o": [
+          "In (2) Folge (= dann / in diesem Fall, mit V2-Inversion) und in (3) Zeit (= danach / als Nächstes)",
+          "In beiden Sätzen bedeutet 'så' dasselbe wie *meget*",
+          "In (2) ist 'så' das Präteritum des Verbs *at se*",
+          "In (3) ist 'så' eine Verneinung"
+        ],
+        "e": "**så** ist ein dänisches Schlüsselwort mit mehreren Rollen: **Grad** (*så vredt*), **Folge** an Position 1 mit V2 (*Så kunne jeg se*) und **Zeit** (*Hvad sker der så?* = als Nächstes)."
       },
       "gr1_pro1": {
         "p": "Für *et grantræ* (*et*-Wort) verwendet der Text **Det**. Was verwenden wir für *en hare* (*en*-Wort)?",
@@ -1284,7 +1324,7 @@ export const grantraeetG1 = {
       "s1_substantiver": "Practica los sustantivos desde el género y la flexión hasta los sustantivos compuestos, los sustantivos sin artículo y la definitud en la Escena 1:",
       "s1_verber": "Usa la línea temporal de arriba para practicar presente, pasado, verbos modales, pretérito perfecto, pasiva y deseos en la Escena 1:",
       "s1_adjektiver": "Usa el diagrama de adjetivos de arriba para practicar forma base, -t, -e, comparación y patrones especiales en la Escena 1:",
-      "s1_adverbier": "Usa el diagrama de 4 roles de arriba (Lugar, Tiempo, Grado y modo, Palabras pequeñas) en la Escena 1:",
+      "s1_adverbier": "Usa el diagrama de 4 roles de arriba para practicar Lugar, Tiempo, Grado y modo, Palabras pequeñas y el orden de las palabras en la Escena 1:",
       "s1_pronominer": "Practica sujeto frente a objeto, den frente a det y pronombres reflexivos en la Escena 1 y en oraciones nuevas:",
       "s2_detektiv": "Observa la ilustración del salón de Nochebuena y responde en danés:",
       "s2_substantiver": "Las preguntas 1–4 practican POR QUÉ el texto usa forma definida o indefinida en la Escena 2. Las preguntas 5–8 practican flexiones de sustantivos:",
@@ -1639,6 +1679,46 @@ export const grantraeetG1 = {
           "Palabras pequeñas — negación"
         ],
         "e": "**spændt** describe *cómo* ocurre la acción → **Grado y modo**."
+      },
+      "gr1_adv7": {
+        "p": "En la oración 8: ¿qué hace la palabra **ikke** en »men grantræet lyttede ikke«?",
+        "o": [
+          "Niega la acción — **grantræet** no escuchó",
+          "Muestra un lugar en **skoven**",
+          "Dice cuándo ocurrió",
+          "Cambia el verbo al presente"
+        ],
+        "e": "**ikke** es la negación básica en danés (Palabras pequeñas en el diagrama) y convierte la acción en su opuesto."
+      },
+      "gr1_adv8": {
+        "p": "En las oraciones 6 y 7: ¿qué matiz añaden **lige** (en *lige hen over*) y **lidt** (en *lidt højere*)?",
+        "o": [
+          "'lige' precisa la dirección (justo/directamente por encima), mientras que 'lidt' suaviza el comparativo (un poco más alto)",
+          "Ambas palabras significan *aldrig*",
+          "'lidt' significa *meget mere*",
+          "'lige' indica tiempo futuro"
+        ],
+        "e": "**lige** delante de una dirección significa *directamente/justo* (*lige hen over*), mientras que **lidt** delante de un comparativo suaviza el grado (*lidt højere*, a diferencia de *meget højere*)."
+      },
+      "gr1_adv9": {
+        "p": "En las oraciones 5 y 9 (»Det kunne grantræet slet ikke lide« y »mere har vi ikke set«): ¿dónde se coloca el adverbio central (*ikke / slet ikke*) en una oración principal con inversión y dos verbos?",
+        "o": [
+          "Después del verbo conjugado y del sujeto — pero ANTES del verbo principal (*lide / set*)",
+          "Al final del todo, después del verbo principal",
+          "Al principio del todo, en la posición 1 antes del verbo",
+          "Entre la posición 1 y el verbo conjugado"
+        ],
+        "e": "En una oración principal en danés, el adverbio central (**ikke / slet ikke**) va después del verbo conjugado (y después del sujeto cuando hay inversión), pero **antes** del verbo principal: *Det kunne grantræet **slet ikke** lide*."
+      },
+      "gr1_adv10": {
+        "p": "En la Escena 1, **så** cumple tres funciones diferentes: (1) *så travlt / så vredt*, (2) *Så kunne jeg se…*, (3) *Hvad sker der så?* ¿Qué expresa **så** en (2) y (3)?",
+        "o": [
+          "En (2) consecuencia (= entonces / en ese caso, activando la inversión V2) y en (3) tiempo (= después / a continuación)",
+          "En ambas oraciones 'så' significa lo mismo que *meget*",
+          "En (2) 'så' es el pasado del verbo *at se*",
+          "En (3) 'så' es una negación"
+        ],
+        "e": "**så** es una palabra clave en danés con múltiples funciones: **grado** (*så vredt*), **consecuencia** en la posición 1 con V2 (*Så kunne jeg se*) y **tiempo** (*Hvad sker der så?* = después / a continuación)."
       },
       "gr1_pro1": {
         "p": "Para *et grantræ* (palabra con *et*) el texto usa **Det**. ¿Qué usamos para *en hare* (palabra con *en*)?",
@@ -2528,7 +2608,7 @@ export const grantraeetG1 = {
       "s1_substantiver": "Pratique substantivos desde gênero e flexão até substantivos compostos, substantivos sem artigo e definitude na Cena 1:",
       "s1_verber": "Use a linha do tempo acima para praticar presente, passado, verbos modais, pretérito perfeito, voz passiva e desejos na Cena 1:",
       "s1_adjektiver": "Use o diagrama de adjetivos acima para praticar forma base, -t, -e, comparação e padrões especiais na Cena 1:",
-      "s1_adverbier": "Use o diagrama de 4 papéis acima (Lugar, Tempo, Grau e modo, Palavras pequenas) na Cena 1:",
+      "s1_adverbier": "Use o diagrama de 4 papéis acima para praticar Lugar, Tempo, Grau e modo, Palavras pequenas e a ordem das palavras na Cena 1:",
       "s1_pronominer": "Pratique sujeito vs. objeto, den vs. det e pronomes reflexivos na Cena 1 e em novas frases:",
       "s2_detektiv": "Observe a ilustração da sala da véspera de Natal e responda em dinamarquês:",
       "s2_substantiver": "As perguntas 1–4 praticam POR QUE o texto usa forma definida ou indefinida na Cena 2. As perguntas 5–8 praticam flexões de substantivos:",
@@ -2883,6 +2963,46 @@ export const grantraeetG1 = {
           "Palavras pequenas — negação"
         ],
         "e": "**spændt** descreve *como* a ação acontece → **Grau e modo**."
+      },
+      "gr1_adv7": {
+        "p": "Na frase 8: o que a palavra **ikke** faz em »men grantræet lyttede ikke«?",
+        "o": [
+          "Nega a ação — **grantræet** não escutou",
+          "Mostra um lugar em **skoven**",
+          "Diz quando aconteceu",
+          "Coloca o verbo no presente"
+        ],
+        "e": "**ikke** é a negação básica em dinamarquês (Palavras pequenas no diagrama) e transforma a ação no seu oposto."
+      },
+      "gr1_adv8": {
+        "p": "Nas frases 6 e 7: que nuance **lige** (em *lige hen over*) e **lidt** (em *lidt højere*) acrescentam?",
+        "o": [
+          "'lige' precisa a direção (diretamente/bem por cima), enquanto 'lidt' suaviza o comparativo (um pouco mais alto)",
+          "Ambas as palavras significam *aldrig*",
+          "'lidt' significa *meget mere*",
+          "'lige' indica tempo futuro"
+        ],
+        "e": "**lige** antes de uma direção significa *diretamente/bem* (*lige hen over*), enquanto **lidt** antes de um comparativo suaviza o grau (*lidt højere*, ao contrário de *meget højere*)."
+      },
+      "gr1_adv9": {
+        "p": "Nas frases 5 e 9 (»Det kunne grantræet slet ikke lide« e »mere har vi ikke set«): onde fica o advérbio central (*ikke / slet ikke*) em uma oração principal com inversão e dois verbos?",
+        "o": [
+          "Depois do verbo conjugado e do sujeito — mas ANTES do verbo principal (*lide / set*)",
+          "Bem no final, depois do verbo principal",
+          "Bem no início, na posição 1 antes do verbo",
+          "Entre a posição 1 e o verbo conjugado"
+        ],
+        "e": "Em uma oração principal em dinamarquês, o advérbio central (**ikke / slet ikke**) vem depois do verbo conjugado (e depois do sujeito com inversão), mas **antes** do verbo principal: *Det kunne grantræet **slet ikke** lide*."
+      },
+      "gr1_adv10": {
+        "p": "Na Cena 1, **så** desempenha três papéis diferentes: (1) *så travlt / så vredt*, (2) *Så kunne jeg se…*, (3) *Hvad sker der så?* O que **så** expressa em (2) e (3)?",
+        "o": [
+          "Em (2) consequência (= então / nesse caso, gerando inversão V2) e em (3) tempo (= depois / em seguida)",
+          "Em ambas as frases 'så' significa o mesmo que *meget*",
+          "Em (2) 'så' é o passado do verbo *at se*",
+          "Em (3) 'så' é uma negação"
+        ],
+        "e": "**så** é uma palavra-chave em dinamarquês com vários papéis: **grau** (*så vredt*), **consequência** na posição 1 com V2 (*Så kunne jeg se*) e **tempo** (*Hvad sker der så?* = em seguida)."
       },
       "gr1_pro1": {
         "p": "Para *et grantræ* (palavra com *et*) o texto usa **Det**. O que usamos para *en hare* (palavra com *en*)?",
@@ -3772,7 +3892,7 @@ export const grantraeetG1 = {
       "s1_substantiver": "Sahne 1'de cinsiyet ve çekimden bileşik isimlere, artikelsiz isimlere ve belirliliğe kadar isimleri çalış:",
       "s1_verber": "Sahne 1'de şimdiki zaman, geçmiş zaman, kip fiilleri, yakın geçmiş zaman, edilgen çatı ve dilekleri çalışmak için yukarıdaki zaman çizelgesini kullan:",
       "s1_adjektiver": "Sahne 1'de yalın biçim, -t, -e, karşılaştırma ve özel kalıpları çalışmak için yukarıdaki sıfat şemasını kullan:",
-      "s1_adverbier": "Sahne 1'de yukarıdaki 4 rollü şemayı (Yer, Zaman, Derece ve biçim, Küçük kelimeler) kullan:",
+      "s1_adverbier": "Sahne 1'de Yer, Zaman, Derece ve biçim, Küçük kelimeler ve sözcük dizimini pratik etmek için yukarıdaki 4 rollü şemayı kullan:",
       "s1_pronominer": "Sahne 1'de ve yeni cümlelerde özne-nesne, den-det ve dönüşlü zamirleri çalış:",
       "s2_detektiv": "Noel Arifesi salonu çizimine bak ve Danca cevapla:",
       "s2_substantiver": "1–4. sorular Sahne 2'de metnin NEDEN belirli veya belirsiz biçim kullandığını çalıştırır. 5–8. sorular isim çekimlerini çalıştırır:",
@@ -4127,6 +4247,46 @@ export const grantraeetG1 = {
           "Küçük kelimeler — olumsuzluk"
         ],
         "e": "**spændt** eylemin *nasıl* gerçekleştiğini anlatır → **Derece ve biçim**."
+      },
+      "gr1_adv7": {
+        "p": "8. cümlede: »men grantræet lyttede ikke« ifadesinde **ikke** kelimesi ne iş yapar?",
+        "o": [
+          "Eylemi olumsuz yapar — **grantræet** dinlemedi",
+          "**skoven** içinde bir yer gösterir",
+          "Ne zaman olduğunu söyler",
+          "Fiili şimdiki zamana çevirir"
+        ],
+        "e": "**ikke** Dancadaki temel olumsuzluk kelimesidir (şemada Küçük kelimeler) ve eylemi tersine çevirir."
+      },
+      "gr1_adv8": {
+        "p": "6. ve 7. cümlelerde: **lige** (*lige hen over* içinde) ve **lidt** (*lidt højere* içinde) nasıl bir nüans katar?",
+        "o": [
+          "'lige' yönü keskinleştirir (dosdoğru/tam üzerinden), 'lidt' ise karşılaştırmayı yumuşatır (biraz daha yüksek)",
+          "Her iki kelime de *aldrig* anlamına gelir",
+          "'lidt', *meget mere* anlamına gelir",
+          "'lige' gelecek zamanı gösterir"
+        ],
+        "e": "Bir yönün önündeki **lige** *dosdoğru/tam* (*lige hen over*) anlamına gelirken, karşılaştırmalı bir sıfatın önündeki **lidt** dereceyi yumuşatır (*lidt højere*, *meget højere* ifadesinden farklı olarak)."
+      },
+      "gr1_adv9": {
+        "p": "5. ve 9. cümlelerde (»Det kunne grantræet slet ikke lide« ve »mere har vi ikke set«): devrik yapılı ve iki fiilli bir ana cümlede merkez zarf (*ikke / slet ikke*) nereye gelir?",
+        "o": [
+          "Çekimli fiilden ve özneden sonra — ama ana fiilden (*lide / set*) ÖNCE",
+          "En sonda, ana fiilden sonra",
+          "En başta, fiilden önce 1. konumda",
+          "1. konum ile çekimli fiil arasında"
+        ],
+        "e": "Danca bir ana cümlede merkez zarf (**ikke / slet ikke**), çekimli fiilden (ve devrik cümlede özneden) sonra, ancak ana fiilden **önce** gelir: *Det kunne grantræet **slet ikke** lide*."
+      },
+      "gr1_adv10": {
+        "p": "Sahne 1'de **så** üç farklı rol oynar: (1) *så travlt / så vredt*, (2) *Så kunne jeg se…*, (3) *Hvad sker der så?* **så**, (2) ve (3)'te ne ifade eder?",
+        "o": [
+          "(2)'de sonuç (= o zaman / bu durumda, V2 devrikliğini tetikler) ve (3)'te zaman (= sonra / ardından)",
+          "Her iki cümlede de 'så', *meget* ile aynı anlama gelir",
+          "(2)'de 'så', *at se* fiilinin geçmiş zamanıdır",
+          "(3)'te 'så' bir olumsuzluktur"
+        ],
+        "e": "**så** birden fazla role sahip temel bir Danca kelimedir: **derece** (*så vredt*), 1. konumda V2 ile **sonuç** (*Så kunne jeg se*) ve **zaman** (*Hvad sker der så?* = sonra)."
       },
       "gr1_pro1": {
         "p": "*et grantræ* (*et*-kelimesi) için metin **Det** kullanıyor. *en hare* (*en*-kelimesi) için ne kullanırız?",

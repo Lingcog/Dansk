@@ -40,7 +40,7 @@ export const grantraeetG4 = {
       "s1_substantiver": "在场景 1 中练习名词，从词性与变格到复合名词、无冠词名词与定指形式：",
       "s1_verber": "使用上方的时间轴，练习场景 1 中的现在时、过去时、情态动词、现在完成时、被动语态和愿望表达：",
       "s1_adjektiver": "使用上方的形容词图表，练习场景 1 中的原形、-t、-e、比较级和特殊模式：",
-      "s1_adverbier": "使用上方的 4 种功能图表（地点、时间、程度与方式、小词）练习场景 1：",
+      "s1_adverbier": "使用上方的 4 种功能图表，在场景 1 中练习地点、时间、程度与方式、小词以及词序：",
       "s1_pronominer": "在场景 1 和新句子中练习主格与宾格、den 与 det 以及反身代词：",
       "s2_detektiv": "观察平安夜客厅插图，并用丹麦语回答：",
       "s2_substantiver": "第 1–4 题练习为什么场景 2 的文本使用定指或不定形式。第 5–8 题练习名词变格：",
@@ -395,6 +395,46 @@ export const grantraeetG4 = {
           "小词——否定"
         ],
         "e": "**spændt** 描述动作发生的*方式* → **程度与方式**。"
+      },
+      "gr1_adv7": {
+        "p": "在第 8 句中，**ikke** 这个词在 »men grantræet lyttede ikke« 中起什么作用？",
+        "o": [
+          "它否定动作——**grantræet** 没有听",
+          "它表示 **skoven** 中的一个地点",
+          "它说明这件事发生的时间",
+          "它把动词变成现在时"
+        ],
+        "e": "**ikke** 是丹麦语中最基本的否定词（图表中的小词），将动作变为相反的意思。"
+      },
+      "gr1_adv8": {
+        "p": "在第 6 句和第 7 句中，**lige**（在 *lige hen over* 中）和 **lidt**（在 *lidt højere* 中）增添了什么细微差别？",
+        "o": [
+          "'lige' 强化了方向（直接/正好越过），而 'lidt' 缓和了比较级（稍微高一点）",
+          "两个词的意思都是 *aldrig*",
+          "'lidt' 的意思是 *meget mere*",
+          "'lige' 表示将来时"
+        ],
+        "e": "方向前的 **lige** 表示*直接/正好* (*lige hen over*)，而比较级前的 **lidt** 用来缓和程度 (*lidt højere*，不同于 *meget højere*)。"
+      },
+      "gr1_adv9": {
+        "p": "在第 5 句和第 9 句（»Det kunne grantræet slet ikke lide« 和 »mere har vi ikke set«）中，在带有倒装和两个动词的主句里，句中副词 (*ikke / slet ikke*) 放在哪里？",
+        "o": [
+          "在限定动词和主语之后——但在主动词 (*lide / set*) 之前",
+          "在最末尾、主动词之后",
+          "在最开头、动词前的第 1 位",
+          "在第 1 位和限定动词之间"
+        ],
+        "e": "在丹麦语主句中，句中副词 (**ikke / slet ikke**) 位于限定动词之后（倒装时位于主语之后），但位于主动词**之前**：*Det kunne grantræet **slet ikke** lide*。"
+      },
+      "gr1_adv10": {
+        "p": "在场景 1 中，**så** 扮演了三种不同的角色：(1) *så travlt / så vredt*，(2) *Så kunne jeg se…*，(3) *Hvad sker der så?* **så** 在 (2) 和 (3) 中分别表达什么？",
+        "o": [
+          "在 (2) 中表示结果（= 那样的话，触发 V2 倒装），在 (3) 中表示时间（= 之后 / 接着）",
+          "在两个句子中 'så' 的意思都和 *meget* 相同",
+          "在 (2) 中 'så' 是动词 *at se* 的过去时",
+          "在 (3) 中 'så' 是否定词"
+        ],
+        "e": "**så** 是丹麦语中一个身兼多职的关键小词：**程度** (*så vredt*)、位于第 1 位并触发 V2 倒装的**结果** (*Så kunne jeg se*)，以及**时间** (*Hvad sker der så?* = 接着)。"
       },
       "gr1_pro1": {
         "p": "对于 *et grantræ*（*et* 类词），文本用 **Det**。那么对于 *en hare*（*en* 类词），我们用什么？",
@@ -1284,7 +1324,7 @@ export const grantraeetG4 = {
       "s1_substantiver": "Luyện tập danh từ trong Cảnh 1 từ giống và biến cách đến danh từ ghép, danh từ không mạo từ và dạng xác định:",
       "s1_verber": "Dùng trục thời gian phía trên để luyện thì hiện tại, quá khứ, động từ khuyết thiếu, hiện tại hoàn thành, bị động và câu ước trong Cảnh 1:",
       "s1_adjektiver": "Dùng sơ đồ tính từ phía trên để luyện dạng nguyên thể, -t, -e, so sánh và các mẫu đặc biệt trong Cảnh 1:",
-      "s1_adverbier": "Dùng sơ đồ 4 vai trò phía trên (Nơi chốn, Thời gian, Mức độ & cách thức, Từ nhỏ) trong Cảnh 1:",
+      "s1_adverbier": "Dùng sơ đồ 4 vai trò phía trên để luyện tập Nơi chốn, Thời gian, Mức độ & cách thức, Từ nhỏ và trật tự từ trong Cảnh 1:",
       "s1_pronominer": "Luyện chủ ngữ vs. tân ngữ, den vs. det và đại từ phản thân trong Cảnh 1 và các câu mới:",
       "s2_detektiv": "Hãy nhìn vào bức tranh phòng khách đêm Giáng Sinh và trả lời bằng tiếng Đan Mạch:",
       "s2_substantiver": "Câu 1–4 luyện TẠI SAO văn bản dùng dạng xác định hay bất định trong Cảnh 2. Câu 5–8 luyện biến cách danh từ:",
@@ -1639,6 +1679,46 @@ export const grantraeetG4 = {
           "Từ nhỏ — phủ định"
         ],
         "e": "**spændt** mô tả hành động diễn ra *như thế nào* → **Mức độ & cách thức**."
+      },
+      "gr1_adv7": {
+        "p": "Trong câu 8: từ **ikke** có tác dụng gì trong »men grantræet lyttede ikke«?",
+        "o": [
+          "Nó phủ định hành động — **grantræet** đã không lắng nghe",
+          "Nó chỉ một địa điểm trong **skoven**",
+          "Nó cho biết sự việc xảy ra khi nào",
+          "Nó chuyển động từ sang thì hiện tại"
+        ],
+        "e": "**ikke** là từ phủ định cơ bản trong tiếng Đan Mạch (Từ nhỏ trong sơ đồ) và đảo ngược hành động sang nghĩa trái ngược."
+      },
+      "gr1_adv8": {
+        "p": "Trong câu 6 và 7: **lige** (trong *lige hen over*) và **lidt** (trong *lidt højere*) thêm sắc thái gì?",
+        "o": [
+          "'lige' làm sắc nét hướng di chuyển (ngay thẳng / sát qua), còn 'lidt' làm dịu mức so sánh hơn (cao hơn một chút)",
+          "Cả hai từ đều có nghĩa là *aldrig*",
+          "'lidt' có nghĩa là *meget mere*",
+          "'lige' biểu thị thì tương lai"
+        ],
+        "e": "**lige** trước hướng di chuyển có nghĩa là *trực tiếp/ngay sát* (*lige hen over*), còn **lidt** trước dạng so sánh hơn giúp làm dịu mức độ (*lidt højere*, khác với *meget højere*)."
+      },
+      "gr1_adv9": {
+        "p": "Trong câu 5 và 9 (»Det kunne grantræet slet ikke lide« và »mere har vi ikke set«): trạng từ trung tâm (*ikke / slet ikke*) đứng ở đâu trong mệnh đề chính có đảo ngữ và hai động từ?",
+        "o": [
+          "Sau động từ chia thì và chủ ngữ — nhưng TRƯỚC động từ chính (*lide / set*)",
+          "Ở tận cuối câu sau động từ chính",
+          "Ở tận đầu câu tại vị trí 1 trước động từ",
+          "Giữa vị trí 1 và động từ chia thì"
+        ],
+        "e": "Trong mệnh đề chính tiếng Đan Mạch, trạng từ trung tâm (**ikke / slet ikke**) đứng sau động từ chia thì (và sau chủ ngữ khi có đảo ngữ), nhưng đứng **trước** động từ chính: *Det kunne grantræet **slet ikke** lide*."
+      },
+      "gr1_adv10": {
+        "p": "Trong Cảnh 1, **så** đóng ba vai trò khác nhau: (1) *så travlt / så vredt*, (2) *Så kunne jeg se…*, (3) *Hvad sker der så?* **så** diễn đạt điều gì trong (2) và (3)?",
+        "o": [
+          "Trong (2) là hệ quả (= nếu vậy thì, kích hoạt đảo ngữ V2) và trong (3) là thời gian (= sau đó / tiếp theo)",
+          "Trong cả hai câu 'så' có nghĩa giống như *meget*",
+          "Trong (2) 'så' là thì quá khứ của động từ *at se*",
+          "Trong (3) 'så' là một từ phủ định"
+        ],
+        "e": "**så** là một từ khóa quan trọng trong tiếng Đan Mạch với nhiều vai trò: **mức độ** (*så vredt*), **hệ quả** ở vị trí 1 kèm V2 (*Så kunne jeg se*), và **thời gian** (*Hvad sker der så?* = tiếp theo)."
       },
       "gr1_pro1": {
         "p": "Với *et grantræ* (từ loại *et*), văn bản dùng **Det**. Vậy với *en hare* (từ loại *en*), ta dùng từ nào?",
@@ -2528,7 +2608,7 @@ export const grantraeetG4 = {
       "s1_substantiver": "ฝึกคำนามในฉากที่ 1 ตั้งแต่เพศและการผันรูป ไปจนถึงคำนามประสม คำนามไม่ใช้คำนำหน้า และรูปชี้เฉพาะ:",
       "s1_verber": "ใช้เส้นเวลาด้านบนเพื่อฝึกปัจจุบันกาล อดีตกาล กริยาช่วย ปัจจุบันกาลสมบูรณ์ รูปถูกกระทำ และประโยคแสดงความปรารถนาในฉากที่ 1:",
       "s1_adjektiver": "ใช้แผนภาพคำคุณศัพท์ด้านบนเพื่อฝึกรูปเดิม, -t, -e, การเปรียบเทียบ และรูปแบบพิเศษในฉากที่ 1:",
-      "s1_adverbier": "ใช้แผนภาพ 4 บทบาทด้านบน (สถานที่, เวลา, ระดับและลักษณะ, คำเล็กๆ) ในฉากที่ 1:",
+      "s1_adverbier": "ใช้แผนภาพ 4 บทบาทด้านบนเพื่อฝึกสถานที่ เวลา ระดับและลักษณะ คำเล็กๆ และการเรียงลำดับคำในฉากที่ 1:",
       "s1_pronominer": "ฝึกประธานเทียบกับกรรม, den เทียบกับ det และสรรพนามสะท้อนในฉากที่ 1 และประโยคใหม่:",
       "s2_detektiv": "ดูภาพห้องนั่งเล่นคืนวันคริสต์มาสอีฟ แล้วตอบเป็นภาษาเดนมาร์ก:",
       "s2_substantiver": "ข้อ 1–4 ฝึกเหตุผลว่าทำไมข้อความในฉากที่ 2 จึงใช้รูปชี้เฉพาะหรือไม่ชี้เฉพาะ ข้อ 5–8 ฝึกการผันคำนาม:",
@@ -2883,6 +2963,46 @@ export const grantraeetG4 = {
           "คำเล็กๆ — การปฏิเสธ"
         ],
         "e": "**spændt** อธิบาย *ลักษณะ* ของการกระทำ → **ระดับและลักษณะ**"
+      },
+      "gr1_adv7": {
+        "p": "ในประโยคที่ 8: คำว่า **ikke** ทำหน้าที่อะไรใน »men grantræet lyttede ikke«?",
+        "o": [
+          "ปฏิเสธการกระทำ — **grantræet** ไม่ได้ฟัง",
+          "บอกสถานที่ใน **skoven**",
+          "บอกว่าเกิดขึ้นเมื่อไร",
+          "เปลี่ยนกริยาให้เป็นปัจจุบันกาล"
+        ],
+        "e": "**ikke** เป็นคำปฏิเสธพื้นฐานในภาษาเดนมาร์ก (คำเล็กๆ ในแผนภาพ) และเปลี่ยนการกระทำให้เป็นความหมายตรงกันข้าม"
+      },
+      "gr1_adv8": {
+        "p": "ในประโยคที่ 6 และ 7: **lige** (ใน *lige hen over*) และ **lidt** (ใน *lidt højere*) เพิ่มความหมายแฝงอย่างไร?",
+        "o": [
+          "'lige' เน้นทิศทางให้ชัดเจนขึ้น (ตรงข้ามไปเลย/พ้นยอดพอดี) ส่วน 'lidt' ลดระดับขั้นกว่าให้นุ่มนวลลง (สูงขึ้นอีกนิด)",
+          "ทั้งสองคำมีความหมายว่า *aldrig*",
+          "'lidt' มีความหมายว่า *meget mere*",
+          "'lige' แสดงอนาคตกาล"
+        ],
+        "e": "**lige** หน้าทิศทางหมายถึง *ตรงๆ/พอดี* (*lige hen over*) ขณะที่ **lidt** หน้าขั้นกว่าช่วยลดระดับความเข้มข้น (*lidt højere* ต่างจาก *meget højere*)"
+      },
+      "gr1_adv9": {
+        "p": "ในประโยคที่ 5 และ 9 (»Det kunne grantræet slet ikke lide« และ »mere har vi ikke set«): กริยาวิเศษณ์กลางประโยค (*ikke / slet ikke*) อยู่ตรงไหนในประโยคหลักที่มีการสลับตำแหน่งและมีกริยาสองตัว?",
+        "o": [
+          "หลังกริยาแท้และประธาน — แต่ก่อนกริยาหลัก (*lide / set*)",
+          "ท้ายสุดหลังกริยาหลัก",
+          "ต้นสุดในตำแหน่งที่ 1 ก่อนกริยา",
+          "ระหว่างตำแหน่งที่ 1 กับกริยาแท้"
+        ],
+        "e": "ในประโยคหลักภาษาเดนมาร์ก กริยาวิเศษณ์กลางประโยค (**ikke / slet ikke**) จะอยู่หลังกริยาแท้ (และหลังประธานเมื่อมีการสลับตำแหน่ง) แต่**ก่อน**กริยาหลัก: *Det kunne grantræet **slet ikke** lide*"
+      },
+      "gr1_adv10": {
+        "p": "ในฉากที่ 1 **så** ทำหน้าที่ 3 บทบาทต่างกัน: (1) *så travlt / så vredt*, (2) *Så kunne jeg se…*, (3) *Hvad sker der så?* คำว่า **så** ใน (2) และ (3) สื่อความหมายอะไร?",
+        "o": [
+          "ใน (2) สื่อถึงผลลัพธ์ (= ถ้าอย่างนั้น ซึ่งทำให้เกิดการสลับตำแหน่ง V2) และใน (3) สื่อถึงเวลา (= หลังจากนั้น / ต่อไป)",
+          "ในทั้งสองประโยค 'så' มีความหมายเหมือน *meget*",
+          "ใน (2) 'så' เป็นรูปอดีตกาลของกริยา *at se*",
+          "ใน (3) 'så' เป็นคำปฏิเสธ"
+        ],
+        "e": "**så** เป็นคำสำคัญในภาษาเดนมาร์กที่มีหลายบทบาท: **ระดับ** (*så vredt*), **ผลลัพธ์** ในตำแหน่งที่ 1 ร่วมกับ V2 (*Så kunne jeg se*) และ **เวลา** (*Hvad sker der så?* = ต่อไป)"
       },
       "gr1_pro1": {
         "p": "สำหรับ *et grantræ* (คำประเภท *et*) ข้อความใช้ **Det** แล้วสำหรับ *en hare* (คำประเภท *en*) เราใช้อะไร?",
@@ -3772,7 +3892,7 @@ export const grantraeetG4 = {
       "s1_substantiver": "दृश्य १ मा लिङ्ग र रूपान्तरणदेखि संयुक्त नाम, आर्टिकलबिनाका नाम र निश्चित रूपसम्म नामहरूको अभ्यास गर्नुहोस्:",
       "s1_verber": "दृश्य १ मा वर्तमान काल, भूतकाल, सहायक क्रिया (modal verbs), पूर्ण वर्तमान, कर्मवाच्य र इच्छा अभिव्यक्ति अभ्यास गर्न माथिको समयरेखा प्रयोग गर्नुहोस्:",
       "s1_adjektiver": "दृश्य १ मा मूल रूप, -t, -e, तुलना र विशेष ढाँचाहरू अभ्यास गर्न माथिको विशेषण चित्र प्रयोग गर्नुहोस्:",
-      "s1_adverbier": "दृश्य १ मा माथिको ४-भूमिका चित्र (स्थान, समय, मात्रा र तरिका, साना शब्द) प्रयोग गर्नुहोस्:",
+      "s1_adverbier": "दृश्य १ मा स्थान, समय, मात्रा र तरिका, साना शब्द र पदक्रम अभ्यास गर्न माथिको ४-भूमिका चित्र प्रयोग गर्नुहोस्:",
       "s1_pronominer": "दृश्य १ र नयाँ वाक्यहरूमा कर्ता बनाम कर्म, den बनाम det र निजवाचक सर्वनाम अभ्यास गर्नुहोस्:",
       "s2_detektiv": "क्रिसमसको अघिल्लो साँझको बैठक कोठाको चित्र हेर्नुहोस् र डेनिसमा उत्तर दिनुहोस्:",
       "s2_substantiver": "प्रश्न १–४ ले दृश्य २ मा किन निश्चित वा अनिश्चित रूप प्रयोग गरियो भन्ने अभ्यास गराउँछ। प्रश्न ५–८ ले नामको रूपान्तरण अभ्यास गराउँछ:",
@@ -4127,6 +4247,46 @@ export const grantraeetG4 = {
           "साना शब्द — नकारात्मकता"
         ],
         "e": "**spændt** ले काम *कसरी* भयो भन्ने वर्णन गर्छ → **मात्रा र तरिका**।"
+      },
+      "gr1_adv7": {
+        "p": "वाक्य ८ मा: »men grantræet lyttede ikke« मा **ikke** शब्दले के काम गर्छ?",
+        "o": [
+          "यसले कार्यलाई नकारात्मक बनाउँछ — **grantræet** ले सुनेन",
+          "यसले **skoven** मा रहेको स्थान देखाउँछ",
+          "यसले यो कहिले भयो भन्ने बताउँछ",
+          "यसले क्रियालाई वर्तमान कालमा बदल्छ"
+        ],
+        "e": "**ikke** डेनिसको आधारभूत नकारात्मक शब्द हो (चित्रमा साना शब्द) र यसले कार्यलाई विपरीत अर्थमा बदल्छ।"
+      },
+      "gr1_adv8": {
+        "p": "वाक्य ६ र ७ मा: **lige** (*lige hen over* मा) र **lidt** (*lidt højere* मा) ले कस्तो सूक्ष्म अर्थ थप्छन्?",
+        "o": [
+          "'lige' ले दिशालाई अझ स्पष्ट बनाउँछ (सिधै / ठ्याक्कै माथिबाट), जबकि 'lidt' ले तुलनात्मक रूपलाई हल्का बनाउँछ (अलि अग्लो)",
+          "दुवै शब्दको अर्थ *aldrig* हो",
+          "'lidt' को अर्थ *meget mere* हो",
+          "'lige' ले भविष्यत् काल देखाउँछ"
+        ],
+        "e": "दिशाको अगाडि **lige** को अर्थ *सिधै/ठ्याक्कै* (*lige hen over*) हुन्छ, जबकि तुलनात्मक रूपको अगाडि **lidt** ले तीव्रता कम गर्छ (*lidt højere*, *meget højere* भन्दा फरक)।"
+      },
+      "gr1_adv9": {
+        "p": "वाक्य ५ र ९ मा (»Det kunne grantræet slet ikke lide« र »mere har vi ikke set«): उल्टो पदक्रम (inversion) र दुईवटा क्रिया भएको मुख्य उपवाक्यमा केन्द्रीय क्रियाविशेषण (*ikke / slet ikke*) कहाँ आउँछ?",
+        "o": [
+          "सहायक/कालयुक्त क्रिया र कर्ताको पछाडि — तर मुख्य क्रिया (*lide / set*) को अगाडि",
+          "मुख्य क्रियाको पछाडि सबैभन्दा अन्त्यमा",
+          "क्रियाको अगाडि स्थान १ मा सबैभन्दा सुरुमा",
+          "स्थान १ र कालयुक्त क्रियाको बीचमा"
+        ],
+        "e": "डेनिसको मुख्य उपवाक्यमा केन्द्रीय क्रियाविशेषण (**ikke / slet ikke**) कालयुक्त क्रियाको पछाडि (र उल्टो पदक्रम हुँदा कर्ताको पछाडि), तर मुख्य क्रियाको **अगाडि** आउँछ: *Det kunne grantræet **slet ikke** lide*।"
+      },
+      "gr1_adv10": {
+        "p": "दृश्य १ मा **så** ले तीन फरक भूमिका खेल्छ: (1) *så travlt / så vredt*, (2) *Så kunne jeg se…*, (3) *Hvad sker der så?* (2) र (3) मा **så** ले के व्यक्त गर्छ?",
+        "o": [
+          "(2) मा परिणाम (= त्यसो भए, जसले V2 उल्टो पदक्रम ल्याउँछ) र (3) मा समय (= त्यसपछि / अर्को)",
+          "दुवै वाक्यमा 'så' को अर्थ *meget* जस्तै हो",
+          "(2) मा 'så' क्रिया *at se* को भूतकाल हो",
+          "(3) मा 'så' नकारात्मक शब्द हो"
+        ],
+        "e": "**så** धेरै भूमिका भएको प्रमुख डेनिस शब्द हो: **मात्रा** (*så vredt*), V2 सहित स्थान १ मा **परिणाम** (*Så kunne jeg se*), र **समय** (*Hvad sker der så?* = त्यसपछि)।"
       },
       "gr1_pro1": {
         "p": "*et grantræ* (*et*-शब्द) का लागि पाठमा **Det** प्रयोग गरिएको छ। *en hare* (*en*-शब्द) का लागि हामी के प्रयोग गर्छौँ?",

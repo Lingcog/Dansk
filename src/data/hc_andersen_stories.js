@@ -10027,58 +10027,35 @@ export const hcAndersenStories = [
                         "title": "Adverbier: 4 roller i sætningen",
                         "badge": "Adverbiernes 4 roller",
                         "icon": "",
-                        "desc": "Brug diagrammet med de 4 roller (Sted, Tid, Grad & måde, Småord) i Scene 1:",
-                        "descEn": "Use the 4-role diagram above (Place, Time, Degree & manner, Small words) in Scene 1:",
+                        "desc": "Brug diagrammet ovenfor til at træne Sted, Tid, Grad & måde, Småord og placering i Scene 1:",
+                        "descEn": "Use the 4-role diagram above to practice Place, Time, Degree & manner, Small words, and word order in Scene 1:",
                         "questions": [
                             {
-                                "id": "gr1_adv1",
-                                "line": 9,
-                                "visualAnchor": "gr_s1_ind_varm_stue",
-                                "badge": "Sted: ind vs. inde",
-                                "prompt": "Træet bliver sat **ind** i en varm stue (og står så **inde** i stuen). Hvad er forskellen på **ind** og **inde**?",
-                                "promptEn": "What is the difference between **ind** and **inde** in Danish?",
+                                "id": "gr1_adv7",
+                                "line": 8,
+                                "badge": "1/10 · Nægtelse med 'ikke'",
+                                "prompt": "I sætning 8 står der: »men grantræet lyttede **ikke**.« Hvad gør ordet **ikke** i sætningen?",
+                                "promptEn": "In sentence 8: what does the word **ikke** do in »men grantræet lyttede ikke«?",
                                 "options": [
-                                    "'ind' viser bevægelse indad (hvorhen?), mens 'inde' viser, at man allerede er der (hvor?)",
-                                    "'ind' er datid, og 'inde' er nutid",
-                                    "'inde' bruges kun om vinteren",
-                                    "Der er ingen forskel på 'ind' og 'inde'"
+                                    "Det nægter handlingen — grantræet lod være med at lytte",
+                                    "Det viser et sted i skoven",
+                                    "Det fortæller hvornår det skete",
+                                    "Det gør verbet til nutid"
                                 ],
                                 "optionsEn": [
-                                    "'ind' shows movement inward (where to?), while 'inde' shows you are already there (where?)",
-                                    "'ind' is past tense, and 'inde' is present tense",
-                                    "'inde' is only used in winter",
-                                    "There is no difference between 'ind' and 'inde'"
+                                    "It negates the action — **grantræet** did not listen",
+                                    "It shows a place in **skoven**",
+                                    "It tells when it happened",
+                                    "It turns the verb into present tense"
                                 ],
                                 "correct": 0,
-                                "explanation": "Dansk skelner skarpt mellem bevægelse (**ind / ud / op / ned**) og sted (**inde / ude / oppe / nede**).",
-                                "explanationEn": "Danish distinguishes motion (**ind / ud / op / ned**) from static location (**inde / ude / oppe / nede**)."
-                            },
-                            {
-                                "id": "gr1_adv2",
-                                "line": 6,
-                                "badge": "Sted & retning (over)",
-                                "prompt": "Haren sprang lige **hen over** det lille træ. Hvilket spørgsmål besvarer **hen over**?",
-                                "promptEn": "Which question does **hen over** answer in the diagram?",
-                                "options": [
-                                    "Hvorhen? (Sted / retning)",
-                                    "Hvornår? (Tid)",
-                                    "Hvor meget? (Grad)",
-                                    "Nægtelse (Småord)"
-                                ],
-                                "optionsEn": [
-                                    "Where to? (Place / direction)",
-                                    "When? (Time)",
-                                    "How much? (Degree)",
-                                    "Negation (Small words)"
-                                ],
-                                "correct": 0,
-                                "explanation": "**hen over** viser retningen for harens spring — **Sted**-boksen i diagrammet.",
-                                "explanationEn": "**hen over** shows the direction of the movement — the **Place** box in the diagram."
+                                "explanation": "**ikke** er dansk grundnægtelse (Småord i diagrammet) og vender handlingen om til det modsatte.",
+                                "explanationEn": "**ikke** is the basic Danish negation (Small words in the diagram) and turns the action into the opposite."
                             },
                             {
                                 "id": "gr1_adv3",
                                 "line": 6,
-                                "badge": "Tid (frekvens: ofte)",
+                                "badge": "2/10 · Tid (frekvens: ofte)",
                                 "prompt": "Om vinteren kom **ofte** en lille hare. Hvor ligger **ofte** på tidsskalaen mellem *aldrig* og *altid*?",
                                 "promptEn": "Where does **ofte** sit on the frequency scale between *aldrig* (0%) and *altid* (100%)?",
                                 "options": [
@@ -10098,9 +10075,31 @@ export const hcAndersenStories = [
                                 "explanationEn": "Frequency scale: *aldrig (0%) → sjældent → nogle gange → **ofte** → altid (100%)*."
                             },
                             {
+                                "id": "gr1_adv2",
+                                "line": 6,
+                                "badge": "3/10 · Sted & retning (hen over)",
+                                "prompt": "Haren sprang lige **hen over** det lille træ. Hvilket spørgsmål besvarer **hen over**?",
+                                "promptEn": "Which question does **hen over** answer in the diagram?",
+                                "options": [
+                                    "Hvorhen? (Sted / retning)",
+                                    "Hvornår? (Tid)",
+                                    "Hvor meget? (Grad)",
+                                    "Nægtelse (Småord)"
+                                ],
+                                "optionsEn": [
+                                    "Where to? (Place / direction)",
+                                    "When? (Time)",
+                                    "How much? (Degree)",
+                                    "Negation (Small words)"
+                                ],
+                                "correct": 0,
+                                "explanation": "**hen over** viser retningen for harens spring — **Sted**-boksen i diagrammet.",
+                                "explanationEn": "**hen over** shows the direction of the movement — the **Place** box in the diagram."
+                            },
+                            {
                                 "id": "gr1_adv4",
                                 "line": 3,
-                                "badge": "Grad foran adjektiv (så / helt)",
+                                "badge": "4/10 · Grad foran adjektiv (så / helt)",
                                 "prompt": "I teksten står der »**så** travlt«, »**så** vredt« og »**helt** vidunderligt«. Hvilken rolle har **så** og **helt**?",
                                 "promptEn": "What role do **så** and **helt** have in front of adjectives?",
                                 "options": [
@@ -10120,9 +10119,31 @@ export const hcAndersenStories = [
                                 "explanationEn": "**så** and **helt** stand before adjectives to turn up the intensity (**Degree & manner**)."
                             },
                             {
+                                "id": "gr1_adv6",
+                                "line": 9,
+                                "badge": "5/10 · Måde (hvordan?)",
+                                "prompt": "Grantræet spurgte **spændt**: »Hvad sker der så?« Hvilken rolle har **spændt** her?",
+                                "promptEn": "Which role does **spændt** have in *spurgte spændt*?",
+                                "options": [
+                                    "Grad & måde — det beskriver HVORDAN grantræet spurgte",
+                                    "Tid — hvornår det spurgte",
+                                    "Sted — hvor det stod",
+                                    "Småord — nægtelse"
+                                ],
+                                "optionsEn": [
+                                    "Degree & manner — it describes HOW **grantræet** asked",
+                                    "Time — when it asked",
+                                    "Place — where it stood",
+                                    "Small words — negation"
+                                ],
+                                "correct": 0,
+                                "explanation": "**spændt** beskriver måden handlingen sker på (*hvordan spurgte det?*) → **Grad & måde**.",
+                                "explanationEn": "**spændt** describes *how* the action happens → **Degree & manner**."
+                            },
+                            {
                                 "id": "gr1_adv5",
                                 "line": 3,
-                                "badge": "Småord: slet ikke",
+                                "badge": "6/10 · Småord: slet ikke",
                                 "prompt": "Grantræet tænkte »**slet ikke** på den varme sol«. Hvad tilføjer **slet** foran *ikke*?",
                                 "promptEn": "What does **slet** add in front of *ikke* in *slet ikke*?",
                                 "options": [
@@ -10142,26 +10163,94 @@ export const hcAndersenStories = [
                                 "explanationEn": "**slet ikke** is an emphatic negation — 0 % (Small words in the diagram)."
                             },
                             {
-                                "id": "gr1_adv6",
+                                "id": "gr1_adv1",
                                 "line": 9,
-                                "badge": "Måde (hvordan?)",
-                                "prompt": "Grantræet spurgte **spændt**: »Hvad sker der så?« Hvilken rolle har **spændt** her?",
-                                "promptEn": "Which role does **spændt** have in *spurgte spændt*?",
+                                "visualAnchor": "gr_s1_ind_varm_stue",
+                                "badge": "7/10 · Sted: ind vs. inde",
+                                "prompt": "Træet bliver sat **ind** i en varm stue (og står så **inde** i stuen). Hvad er forskellen på **ind** og **inde**?",
+                                "promptEn": "What is the difference between **ind** and **inde** in Danish?",
                                 "options": [
-                                    "Grad & måde — det beskriver HVORDAN grantræet spurgte",
-                                    "Tid — hvornår det spurgte",
-                                    "Sted — hvor det stod",
-                                    "Småord — nægtelse"
+                                    "'ind' viser bevægelse indad (hvorhen?), mens 'inde' viser, at man allerede er der (hvor?)",
+                                    "'ind' er datid, og 'inde' er nutid",
+                                    "'inde' bruges kun om vinteren",
+                                    "Der er ingen forskel på 'ind' og 'inde'"
                                 ],
                                 "optionsEn": [
-                                    "Degree & manner — it describes HOW **grantræet** asked",
-                                    "Time — when it asked",
-                                    "Place — where it stood",
-                                    "Small words — negation"
+                                    "'ind' shows movement inward (where to?), while 'inde' shows you are already there (where?)",
+                                    "'ind' is past tense, and 'inde' is present tense",
+                                    "'inde' is only used in winter",
+                                    "There is no difference between 'ind' and 'inde'"
                                 ],
                                 "correct": 0,
-                                "explanation": "**spændt** beskriver måden handlingen sker på (*hvordan spurgte det?*) → **Grad & måde**.",
-                                "explanationEn": "**spændt** describes *how* the action happens → **Degree & manner**."
+                                "explanation": "Dansk skelner skarpt mellem bevægelse (**ind / ud / op / ned**) og sted (**inde / ude / oppe / nede**).",
+                                "explanationEn": "Danish distinguishes motion (**ind / ud / op / ned**) from static location (**inde / ude / oppe / nede**)."
+                            },
+                            {
+                                "id": "gr1_adv8",
+                                "line": 7,
+                                "visualAnchor": "gr_s1_hvert_aar_voksede",
+                                "badge": "8/10 · Nuancering: lige & lidt",
+                                "prompt": "I sætning 6 og 7 står der »sprang **lige** hen over det lille træ« og »voksede grantræet **lidt** højere«. Hvad gør **lige** og **lidt** her?",
+                                "promptEn": "In sentences 6 and 7: what nuance do **lige** (in *lige hen over*) and **lidt** (in *lidt højere*) add?",
+                                "options": [
+                                    "'lige' præciserer retningen (direkte/præcis hen over), mens 'lidt' dæmper graden foran komparativ (en smule højere)",
+                                    "Begge ord betyder 'aldrig'",
+                                    "'lidt' betyder 'meget mere'",
+                                    "'lige' viser fremtid"
+                                ],
+                                "optionsEn": [
+                                    "'lige' sharpens the direction (directly/right over), while 'lidt' tones down the comparative (a little taller)",
+                                    "Both words mean *aldrig*",
+                                    "'lidt' means *meget mere*",
+                                    "'lige' shows future tense"
+                                ],
+                                "correct": 0,
+                                "explanation": "**lige** foran sted/retning betyder *præcis/direkte* (*lige hen over*), mens **lidt** foran komparativ nedtoner graden (*lidt højere*, modsat *meget højere*).",
+                                "explanationEn": "**lige** before a direction means *directly/right* (*lige hen over*), while **lidt** before a comparative softens the degree (*lidt højere*, unlike *meget højere*)."
+                            },
+                            {
+                                "id": "gr1_adv9",
+                                "line": 5,
+                                "badge": "9/10 · Placering af 'ikke' (inversion & 2 verber)",
+                                "prompt": "Se på placeringen af *ikke / slet ikke* i sætning 5 og 9: »Det **kunne** grantræet **slet ikke lide**« og »mere **har** vi **ikke set**«. Hvor står centraladverbiet i en hovedsætning med 2 verber og inversion?",
+                                "promptEn": "In sentences 5 and 9 (»Det kunne grantræet slet ikke lide« and »mere har vi ikke set«): where does the central adverb (*ikke / slet ikke*) go in a main clause with inversion and two verbs?",
+                                "options": [
+                                    "Efter det bøjede verbum og subjektet — men FORAN hovedverbet (lide / set)",
+                                    "Helt til sidst i sætningen efter hovedverbet",
+                                    "Helt først på plads 1 før verbet",
+                                    "Mellem plads 1 og det bøjede verbum"
+                                ],
+                                "optionsEn": [
+                                    "After the finite verb and the subject — but BEFORE the main verb (*lide / set*)",
+                                    "At the very end after the main verb",
+                                    "At the very beginning in position 1 before the verb",
+                                    "Between position 1 and the finite verb"
+                                ],
+                                "correct": 0,
+                                "explanation": "I en dansk hovedsætning står centraladverbiet (**ikke / slet ikke**) efter det bøjede verbum (og efter subjektet ved inversion), men **foran** hovedverbet: *Det kunne grantræet **slet ikke** lide*.",
+                                "explanationEn": "In a Danish main clause, the central adverb (**ikke / slet ikke**) comes after the finite verb (and after the subject with inversion), but **before** the main verb: *Det kunne grantræet **slet ikke** lide*."
+                            },
+                            {
+                                "id": "gr1_adv10",
+                                "line": 7,
+                                "badge": "10/10 · Flerfunktionelt 'så' (grad, konsekvens & tid)",
+                                "prompt": "Ordet **så** bruges i 3 roller i Scene 1: (1) »**så** travlt / **så** vredt«, (2) »**Så** kunne jeg se ud over hele verden«, (3) »Hvad sker der **så**?« Hvad viser **så** i (2) og (3)?",
+                                "promptEn": "In Scene 1, **så** plays three different roles: (1) *så travlt / så vredt*, (2) *Så kunne jeg se…*, (3) *Hvad sker der så?* What does **så** express in (2) and (3)?",
+                                "options": [
+                                    "I (2) konsekvens (= i så fald, med V2-inversion) og i (3) tid (= derefter / bagefter)",
+                                    "I begge sætninger betyder 'så' det samme som 'meget'",
+                                    "I (2) er 'så' datid af verbet 'at se'",
+                                    "I (3) er 'så' en nægtelse"
+                                ],
+                                "optionsEn": [
+                                    "In (2) consequence (= in that case, triggering V2 inversion) and in (3) time (= afterwards / next)",
+                                    "In both sentences 'så' means the same as *meget*",
+                                    "In (2) 'så' is the past tense of the verb *at se*",
+                                    "In (3) 'så' is a negation"
+                                ],
+                                "correct": 0,
+                                "explanation": "**så** er et dansk nøgleord med flere roller: **grad** (*så vredt*), **konsekvens** på plads 1 med V2 (*Så kunne jeg se*) og **tid** (*Hvad sker der så?* = derefter).",
+                                "explanationEn": "**så** is a key Danish word with multiple roles: **degree** (*så vredt*), **consequence** in position 1 with V2 (*Så kunne jeg se*), and **time** (*Hvad sker der så?* = next)."
                             }
                         ]
                     },

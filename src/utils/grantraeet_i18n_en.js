@@ -37,7 +37,7 @@ export const grantraeetEn = {
     "s1_substantiver": "Practice nouns from gender and inflection to compound nouns, bare nouns, and definiteness in Scene 1:",
     "s1_verber": "Use the timeline above to practice present, past, modal verbs, present perfect, passive, and wishes in Scene 1:",
     "s1_adjektiver": "Use the adjective diagram above to practice base form, -t, -e, comparison, and special patterns in Scene 1:",
-    "s1_adverbier": "Use the 4-role diagram above (Place, Time, Degree & manner, Small words) in Scene 1:",
+    "s1_adverbier": "Use the 4-role diagram above to practice Place, Time, Degree & manner, Small words, and word order in Scene 1:",
     "s1_pronominer": "Practice subject vs. object, den vs. det, and reflexive pronouns in Scene 1 and new sentences:",
     "s2_detektiv": "Look at the Christmas Eve parlor illustration and answer in Danish:",
     "s2_substantiver": "Questions 1–4 practice WHY the text uses definite or indefinite form in Scene 2. Questions 5–8 practice noun inflections:",
@@ -1080,6 +1080,46 @@ export const grantraeetEn = {
         "Because 'verden' cannot take the definite form",
         "Because 'hele' is a verb in past tense",
         "Because 'verden' is plural"
+      ]
+    },
+    "gr1_adv7": {
+      "p": "In sentence 8: what does the word **ikke** do in »men grantræet lyttede ikke«?",
+      "e": "**ikke** is the basic Danish negation (Small words in the diagram) and turns the action into the opposite.",
+      "o": [
+        "It negates the action — **grantræet** did not listen",
+        "It shows a place in **skoven**",
+        "It tells when it happened",
+        "It turns the verb into present tense"
+      ]
+    },
+    "gr1_adv8": {
+      "p": "In sentences 6 and 7: what nuance do **lige** (in *lige hen over*) and **lidt** (in *lidt højere*) add?",
+      "e": "**lige** before a direction means *directly/right* (*lige hen over*), while **lidt** before a comparative softens the degree (*lidt højere*, unlike *meget højere*).",
+      "o": [
+        "'lige' sharpens the direction (directly/right over), while 'lidt' tones down the comparative (a little taller)",
+        "Both words mean *aldrig*",
+        "'lidt' means *meget mere*",
+        "'lige' shows future tense"
+      ]
+    },
+    "gr1_adv9": {
+      "p": "In sentences 5 and 9 (»Det kunne grantræet slet ikke lide« and »mere har vi ikke set«): where does the central adverb (*ikke / slet ikke*) go in a main clause with inversion and two verbs?",
+      "e": "In a Danish main clause, the central adverb (**ikke / slet ikke**) comes after the finite verb (and after the subject with inversion), but **before** the main verb: *Det kunne grantræet **slet ikke** lide*.",
+      "o": [
+        "After the finite verb and the subject — but BEFORE the main verb (*lide / set*)",
+        "At the very end after the main verb",
+        "At the very beginning in position 1 before the verb",
+        "Between position 1 and the finite verb"
+      ]
+    },
+    "gr1_adv10": {
+      "p": "In Scene 1, **så** plays three different roles: (1) *så travlt / så vredt*, (2) *Så kunne jeg se…*, (3) *Hvad sker der så?* What does **så** express in (2) and (3)?",
+      "e": "**så** is a key Danish word with multiple roles: **degree** (*så vredt*), **consequence** in position 1 with V2 (*Så kunne jeg se*), and **time** (*Hvad sker der så?* = next).",
+      "o": [
+        "In (2) consequence (= in that case, triggering V2 inversion) and in (3) time (= afterwards / next)",
+        "In both sentences 'så' means the same as *meget*",
+        "In (2) 'så' is the past tense of the verb *at se*",
+        "In (3) 'så' is a negation"
       ]
     }
   },

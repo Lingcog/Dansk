@@ -627,8 +627,8 @@ const GRANTRAEET_PARTS_BY_SCENE = {
         },
         {
             key: 'sted_tid',
-            label: 'Sted & Tid (V2)',
-            subLabel: 'Adverbial + verbum',
+            label: 'Inversion: Tid & Sted (V2)',
+            subLabel: 'Tid/sted først → verbum på plads 2',
             tasks: [
                 {
                     id: 'gr2_st_1',
@@ -665,6 +665,30 @@ const GRANTRAEET_PARTS_BY_SCENE = {
                     ],
                     feedbackOk: 'Rigtigt: »I morgen bliver jeg pyntet igen!« — »bliver« står på plads 2.',
                     feedbackNo: 'Husk V2: »bliver« skal stå lige efter »I morgen«.'
+                },
+                {
+                    id: 'gr2_st_4',
+                    kind: 'v2_flip',
+                    instruction: 'Flyt »Pludselig« forrest (sætning 6) — hvad sker der med verbet »gik«?',
+                    baseChunks: ['De store døre', 'gik', 'op', 'pludselig'],
+                    choices: [
+                        { label: 'Pludselig gik de store døre op.', isCorrect: true },
+                        { label: 'Pludselig de store døre gik op.', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt (inversion): »Pludselig gik de store døre op.« — verbet »gik« står på plads 2.',
+                    feedbackNo: 'Husk V2: når »Pludselig« står på plads 1, skal verbet »gik« stå før »de store døre«.'
+                },
+                {
+                    id: 'gr2_st_5',
+                    kind: 'v2_flip',
+                    instruction: 'Flyt »Så« forrest (sætning 3) — hvilken ordstilling er dansk V2?',
+                    baseChunks: ['To piger', 'kom', 'ind med store kurve', 'så'],
+                    choices: [
+                        { label: 'Så kom to piger ind med store kurve.', isCorrect: true },
+                        { label: 'Så to piger kom ind med store kurve.', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt (V2): »Så kom to piger ind med store kurve.« — »kom« står fast på plads 2.',
+                    feedbackNo: 'Husk V2: verbet »kom« skal komme lige efter »Så«.'
                 }
             ]
         },

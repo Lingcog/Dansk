@@ -9579,6 +9579,7 @@ export const hcAndersenStories = [
             "questions": [
               {
                 "id": "gr1_v7",
+                "diagramFocus": "nutid",
                 "line": 9,
                 "badge": "1/10 · Nutid (-r / er)",
                 "prompt": "I børnenes replik står der: »Nej, hvor **er** det lille og sødt!« (nutid — lige nu). Hvilket af disse verber fra scenen står også i **nutid**?",
@@ -9595,6 +9596,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_v8",
+                "diagramFocus": "datid",
                 "line": 2,
                 "badge": "2/10 · Regelmæssig datid (-ede)",
                 "prompt": "I scenen møder vi regelmæssige verber som **sukkede**, **lyttede** og **fældede**. Hvad er datid af *at vokse*?",
@@ -9611,6 +9613,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_v9",
+                "diagramFocus": "datid_nutid",
                 "line": 5,
                 "badge": "3/10 · Modalverbum + infinitiv",
                 "prompt": "I sætning 5 står der: »Det **kunne** grantræet slet ikke **lide** … for det **ville være** stort.« Der bruges altid infinitiv (*at lide*, men uden »at«) efter et modalverbum (*kan/kunne, vil/ville, skal/skulle*). Hvordan skal den første sætning være i **nutid**?",
@@ -9627,6 +9630,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_v1",
+                "diagramFocus": "datid",
                 "line": 1,
                 "badge": "4/10 · Tid: Datid (← fortid)",
                 "prompt": "Eventyr fortælles normalt i **datid** (noget afsluttet i fortiden, fx *voksede, kom, sagde*). Her står sætningen i nutid: »Ude i skoven **står** der et lille grantræ, og det **har** en god plads.« Hvordan skal sætningen stå i **datid**?",
@@ -9643,6 +9647,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_v4",
+                "diagramFocus": "nutid",
                 "line": 8,
                 "badge": "5/10 · Bydeform (imperativ)",
                 "prompt": "Når man giver en opfordring (bydeform), fjerner man *-e* fra navnemåden (*at glæde → **Glæd** dig!*). Hvordan opfordrer solstrålerne træet med **at lytte** og **at høre**?",
@@ -9659,6 +9664,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_v2",
+                "diagramFocus": "datid_nutid",
                 "line": 4,
                 "badge": "6/10 · Datid vs. nutid i replik",
                 "prompt": "I eventyr bruger fortælleren **datid** (*sagde*), men inde i replikkerne bruger personerne **nutid** om deres eget NU (*»Hvor er det sødt!«*). Hvilke former passer i denne nye sætning? »Børnene ___ ved træet og sagde: 'Se, hvor smukt det ___!'«",
@@ -9675,6 +9681,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_v3",
+                "diagramFocus": "foernutid",
                 "line": 9,
                 "visualAnchor": "gr_s1_graaspurve_trae",
                 "badge": "7/10 · Tid: Førnutid (bro til NU)",
@@ -9692,6 +9699,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_v6",
+                "diagramFocus": "datid",
                 "line": 10,
                 "badge": "8/10 · Stilstand vs. handling (lå / lagde)",
                 "prompt": "*at ligge* (**lå**) beskriver stilstand (noget ligger der allerede), mens *at lægge* (**lagde**) beskriver en aktiv bevægelse (nogen lægger noget et sted). Hvilke former passer? »Om vinteren ___ sneen kold i skoven, og i december ___ mændene træet på en vogn.«",
@@ -9708,6 +9716,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_v5",
+                "diagramFocus": "nutid",
                 "line": 9,
                 "visualAnchor": "gr_s1_bliver_faeldet",
                 "badge": "9/10 · Passiv med 'bliver'",
@@ -9725,6 +9734,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_v10",
+                "diagramFocus": "datid",
                 "line": 7,
                 "visualAnchor": "gr_s1_hvert_aar_voksede",
                 "badge": "10/10 · Hypotetisk datid (uvirkeligt ønske)",
@@ -9751,6 +9761,7 @@ export const hcAndersenStories = [
             "questions": [
               {
                 "id": "gr1_a6",
+                "diagramFocus": "grundform",
                 "line": 8,
                 "badge": "1/10 · Kontrast (ung ⟷ gammel)",
                 "prompt": "Solstrålerne taler om træets **ungdom** (*det **unge** grantræ*). Hvad er det modsatte adjektiv af **ung**?",
@@ -9767,6 +9778,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_a7",
+                "diagramFocus": "grundform",
                 "line": 10,
                 "badge": "2/10 · Grundform ved en-ord",
                 "prompt": "Ved ubestemt **en-ord** står adjektivet i grundform uden endelse (*en **god** plads*, *en **varm** stue*). Hvilken form er rigtig ved *en vogn* og *en decemberdag*?",
@@ -9783,6 +9795,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_a1",
+                "diagramFocus": "grundform",
                 "line": 1,
                 "badge": "3/10 · Et-ord (-t) vs. en-ord",
                 "prompt": "Ved ubestemt **et-ord** får adjektivet endelsen **-t** (*et **smukt** grantræ*), mens **en-ord** står i grundform (*en **god** plads*). Hvilken form er rigtig ved *et træ* og *et år*?",
@@ -9799,6 +9812,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_a3",
+                "diagramFocus": "e_form",
                 "line": 10,
                 "badge": "4/10 · Flertal (-e)",
                 "prompt": "I **flertal** får danske adjektiver endelsen **-e** (*en skarp økse → **skarpe** økser*). Hvilke former passer i denne sætning? »I skoven stod mange ___ graner og ___ kurve.«",
@@ -9815,6 +9829,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_a2",
+                "diagramFocus": "e_form",
                 "line": 3,
                 "badge": "5/10 · Bestemt form (-e)",
                 "prompt": "Efter *den / det / de* står adjektivet i bestemt form og får altid **-e** (*den **varme** sol*, *den **friske** luft*). Hvilke former passer? »Mændene fældede det ___ grantræ og lagde det på den ___ vogn.«",
@@ -9831,6 +9846,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_a8",
+                "diagramFocus": "e_form",
                 "line": 9,
                 "badge": "6/10 · Uregelmæssige former (lille → små, gammel → gamle)",
                 "prompt": "Regelmæssige adjektiver får **-e** i flertal (*en skarp økse → **skarpe** økser*). Hvad hedder de to uregelmæssige adjektiver **lille** og **gammel** i flertal?",
@@ -9847,6 +9863,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_a4",
+                "diagramFocus": "grad",
                 "line": 2,
                 "badge": "7/10 · Uregelmæssig gradbøjning",
                 "prompt": "I sætning 7 gradbøjes *høj* regelmæssigt (*høj – **højere** – højest*). Hvordan gradbøjes det uregelmæssige adjektiv **stor**?",
@@ -9863,6 +9880,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_a5",
+                "diagramFocus": "grad",
                 "line": 9,
                 "badge": "8/10 · Superlativ i bestemt form",
                 "prompt": "Efter *de / det / den* får superlativ endelsen **-e** (*dejligst → de **dejligste** ting*). Hvilke former af *smuk* og *høj* passer? »I stuen hang de ___ lys på det ___ træ.«",
@@ -9879,6 +9897,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_a9",
+                "diagramFocus": "grundform",
                 "line": 6,
                 "visualAnchor": "gr_s1_hare_sprang_over",
                 "badge": "9/10 · Prædikativ bøjning (efter verbet)",
@@ -9896,6 +9915,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_a10",
+                "diagramFocus": "e_form",
                 "line": 7,
                 "visualAnchor": "gr_s1_hvert_aar_voksede",
                 "badge": "10/10 · Særkonstruktion: hele verden",
@@ -9922,6 +9942,7 @@ export const hcAndersenStories = [
             "questions": [
               {
                 "id": "gr1_adv7",
+                "diagramFocus": "smaaord",
                 "line": 8,
                 "badge": "1/10 · Nægtelse med 'ikke'",
                 "prompt": "I en almindelig hovedsætning står **ikke** lige efter verbet (*Det tænkte **ikke** på solen*). Hvordan gør du denne sætning nægtende? »Grantræet lyttede til vinden.«",
@@ -9938,6 +9959,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_adv3",
+                "diagramFocus": "tid",
                 "line": 6,
                 "badge": "2/10 · Tid (frekvens: ofte)",
                 "prompt": "Haren kom mange gange om vinteren — men ikke hver eneste dag. Hvilket tidsord passer i sætningen? »Om vinteren kom der ___ en lille hare.«",
@@ -9954,6 +9976,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_adv2",
+                "diagramFocus": "sted",
                 "line": 6,
                 "badge": "3/10 · Sted & retning (hen over)",
                 "prompt": "Haren sprang fra den ene side af det lille grantræ til den anden side. Hvilket retningsudtryk passer? »Haren sprang lige ___ det lille træ.«",
@@ -9970,6 +9993,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_adv4",
+                "diagramFocus": "grad_maade",
                 "line": 3,
                 "badge": "4/10 · Grad foran adjektiv (så / helt)",
                 "prompt": "Gradsord som **meget** og **ret** skruer op for styrken foran et adjektiv (*meget stort*). Hvilke to ord fra scenen passer i sætningen? »Det var ___ vidunderligt i stuen, og træet blev ___ vredt over haren.«",
@@ -9986,6 +10010,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_adv6",
+                "diagramFocus": "grad_maade",
                 "line": 9,
                 "badge": "5/10 · Måde (hvordan?)",
                 "prompt": "Grantræet ville meget gerne høre, hvad der skete med træerne i stuen. Hvilket ord beskriver *hvordan* det spurgte? »Grantræet spurgte ___: 'Hvad sker der så?'«",
@@ -10002,6 +10027,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_adv5",
+                "diagramFocus": "smaaord",
                 "line": 3,
                 "badge": "6/10 · Småord: slet ikke",
                 "prompt": "Grantræet tænkte overhovedet ikke (0 %) på solen. Hvilket udtryk forstærker nægtelsen? »Det tænkte ___ på den varme sol.«",
@@ -10018,6 +10044,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_adv1",
+                "diagramFocus": "sted",
                 "line": 9,
                 "visualAnchor": "gr_s1_ind_varm_stue",
                 "badge": "7/10 · Sted: ind vs. inde",
@@ -10035,6 +10062,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_adv8",
+                "diagramFocus": "sted_grad",
                 "line": 7,
                 "visualAnchor": "gr_s1_hvert_aar_voksede",
                 "badge": "8/10 · Nuancering: lige & lidt",
@@ -10052,6 +10080,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_adv9",
+                "diagramFocus": "smaaord",
                 "line": 5,
                 "badge": "9/10 · Placering af 'ikke' (inversion & 2 verber)",
                 "prompt": "I en hovedsætning med 2 verber og inversion står nægtelsen efter det bøjede verbum og subjektet — men **foran** sidste verbum (*»mere **har** vi **ikke** set«*). Hvilken sætning med *slet ikke* har rigtig ordstilling?",
@@ -10068,6 +10097,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_adv10",
+                "diagramFocus": "tid",
                 "line": 7,
                 "badge": "10/10 · Flerfunktionelt 'så' (grad, konsekvens & tid)",
                 "prompt": "Når **Så** starter sætningen som følge (= i så fald), skal verbet stå på **plads 2** (inversion). Fuldfør træets tanke: »Åh, bare jeg var et stort træ! ___«",
@@ -10093,6 +10123,7 @@ export const hcAndersenStories = [
             "questions": [
               {
                 "id": "gr1_pro4",
+                "diagramFocus": "subjekt",
                 "line": 9,
                 "badge": "1/10 · Subjektform (vi)",
                 "prompt": "Vælg det rigtige pronomen: »Ja, mere har ___ ikke set, svarede gråspurvene.«",
@@ -10109,6 +10140,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_pro1",
+                "diagramFocus": "subjekt",
                 "line": 2,
                 "badge": "2/10 · Køn: det vs. den",
                 "prompt": "Om *et grantræ* siger teksten »**Det** havde en god plads«. Hvad siger man om *en hare* (en-ord)?",
@@ -10125,6 +10157,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_pro3",
+                "diagramFocus": "subjekt_objekt",
                 "line": 8,
                 "badge": "3/10 · Objektform (dig)",
                 "prompt": "Før verbet bruger dansk subjektform (*du*), og efter verbet objektform (*dig*). Udfyld sætningen fra solstrålerne: »___ skal glæde ___ over din ungdom!«",
@@ -10141,6 +10174,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_pro5",
+                "diagramFocus": "objekt",
                 "line": 4,
                 "badge": "4/10 · Transfer: subjekt vs. objekt",
                 "prompt": "Ny sætning: »Børnene fandt mange bær. Grantræet hørte ___ tale ved rødderne.«",
@@ -10157,6 +10191,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_pro6",
+                "diagramFocus": "subjekt_objekt",
                 "line": 8,
                 "badge": "5/10 · Transfer: mig & vi",
                 "prompt": "Ny sætning: »Min ven mødte ___ i skoven i går, og ___ gik en lang tur sammen.«",
@@ -10173,6 +10208,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_pro7",
+                "diagramFocus": "subjekt",
                 "line": 7,
                 "visualAnchor": "gr_s1_hvert_aar_voksede",
                 "badge": "6/10 · Køn: hver/hvert & din/dit",
@@ -10190,6 +10226,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_pro2",
+                "diagramFocus": "subjekt_objekt",
                 "line": 4,
                 "badge": "7/10 · Refleksivt pronomen (sig)",
                 "prompt": "**sig** peger tilbage på subjektet selv, mens **dem** peger på andre. Udfyld sætningen: »Børnene satte ___ ved træet, og træet kiggede på ___.«",
@@ -10206,6 +10243,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_pro8",
+                "diagramFocus": "subjekt",
                 "line": 10,
                 "visualAnchor": "gr_s1_decemberdag_vogn",
                 "badge": "8/10 · Ubestemt pronomen: nogle vs. nogen",
@@ -10223,6 +10261,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_pro9",
+                "diagramFocus": "subjekt",
                 "line": 1,
                 "visualAnchor": "gr_s1_stod_der_grantrae",
                 "badge": "9/10 · Foreløbigt subjekt (der)",
@@ -10240,6 +10279,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_pro10",
+                "diagramFocus": "subjekt_objekt",
                 "line": 5,
                 "badge": "10/10 · Sætnings-henvisende 'det'",
                 "prompt": "Sammenlign **Det** i sætning 2 (»**Det** havde en god plads«) med sætning 5 (»**Det** kunne grantræet slet ikke lide at høre«) og sætning 6 (»**det** gjorde træet så vredt!«). Hvad peger **det** tilbage på i sætning 5 og 6?",
@@ -10267,6 +10307,7 @@ export const hcAndersenStories = [
             "questions": [
               {
                 "id": "gr1_conn6",
+                "diagramFocus": "modsaetning",
                 "line": 3,
                 "connFunction": "modsaetning",
                 "badge": "1/10 · Vælg ordet: Valg (⑂)",
@@ -10283,6 +10324,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_conn4",
+                "diagramFocus": "modsaetning",
                 "line": 8,
                 "connFunction": "modsaetning",
                 "badge": "2/10 · Vælg ordet: Modsætning (⇄)",
@@ -10299,6 +10341,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_conn5",
+                "diagramFocus": "aarsag",
                 "line": 5,
                 "connFunction": "aarsag",
                 "badge": "3/10 · Vælg ordet: Årsag (══▶)",
@@ -10315,6 +10358,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_conn3",
+                "diagramFocus": "modsaetning",
                 "line": 3,
                 "connFunction": "modsaetning",
                 "badge": "4/10 · Funktion i scenen: eller (⑂)",
@@ -10331,6 +10375,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_conn1",
+                "diagramFocus": "modsaetning",
                 "line": 8,
                 "connFunction": "modsaetning",
                 "badge": "5/10 · Funktion i scenen: men (⇄)",
@@ -10347,6 +10392,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_conn2",
+                "diagramFocus": "aarsag",
                 "line": 5,
                 "connFunction": "aarsag",
                 "badge": "6/10 · Funktion i scenen: for (══▶)",
@@ -10363,6 +10409,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_conn7",
+                "diagramFocus": "tilfoejelse",
                 "line": 5,
                 "connFunction": "tilfoejelse",
                 "badge": "7/10 · Sammenligning: ligesom",
@@ -10380,6 +10427,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_conn8",
+                "diagramFocus": "aarsag",
                 "line": 9,
                 "connFunction": "aarsag",
                 "visualAnchor": "gr_s1_bliver_faeldet",
@@ -10398,6 +10446,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_conn9",
+                "diagramFocus": "tilfoejelse",
                 "line": 9,
                 "connFunction": "tilfoejelse",
                 "visualAnchor": "gr_s1_graaspurve_trae",
@@ -10416,6 +10465,7 @@ export const hcAndersenStories = [
               },
               {
                 "id": "gr1_conn10",
+                "diagramFocus": "aarsag",
                 "line": 5,
                 "connFunction": "aarsag",
                 "badge": "10/10 · Sideordning (for) vs. underordning (fordi)",

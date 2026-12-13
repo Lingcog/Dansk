@@ -1064,8 +1064,32 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             tasksWrap.appendChild(layer2Wrap);
         }
 
-        function renderVerbTenseDiagram() {
+        function renderVerbTenseDiagram(activeQ = null) {
             const parentCard = tasksWrap.closest('.hc-section-card');
+            const focusZone = (activeQ && activeQ.diagramFocus) ? activeQ.diagramFocus : null;
+            const buildVerbFocusRingSvg = (zone) => {
+                if (!zone) return '';
+                const ringStyle = 'fill="rgba(251, 191, 36, 0.09)" stroke="#fbbf24" stroke-width="2.4" class="hc-diagram-focus-ring"';
+                if (zone === 'datid') {
+                    return `<rect x="52" y="34" width="88" height="58" rx="12" ${ringStyle}/>`;
+                }
+                if (zone === 'foernutid') {
+                    return `<rect x="174" y="18" width="190" height="74" rx="12" ${ringStyle}/>`;
+                }
+                if (zone === 'nutid') {
+                    return `<rect x="322" y="4" width="76" height="88" rx="12" ${ringStyle}/>`;
+                }
+                if (zone === 'fremtid') {
+                    return `<rect x="434" y="34" width="94" height="58" rx="12" ${ringStyle}/>`;
+                }
+                if (zone === 'datid_nutid') {
+                    return `
+                        <rect x="52" y="34" width="88" height="58" rx="12" ${ringStyle}/>
+                        <rect x="322" y="4" width="76" height="88" rx="12" ${ringStyle}/>
+                    `;
+                }
+                return '';
+            };
             const tenses = [
                 {
                     id: 'datid',
@@ -1135,6 +1159,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     <line x1="374" y1="54" x2="478" y2="54" stroke="${activeVerbTense === 'fremtid' ? '#ef4444' : '#475569'}" stroke-width="${activeVerbTense === 'fremtid' ? 3.5 : 2.5}" stroke-dasharray="6,4"/>
                     <circle cx="486" cy="54" r="${activeVerbTense === 'fremtid' ? 10 : 7.5}" fill="${activeVerbTense === 'fremtid' ? '#ef4444' : 'none'}" stroke="${activeVerbTense === 'fremtid' ? '#fca5a5' : '#64748b'}" stroke-width="2.5"/>
                     <text x="480" y="84" text-anchor="middle" fill="${activeVerbTense === 'fremtid' ? '#fca5a5' : '#94a3b8'}" font-size="11" font-weight="700">(Fremtid)</text>
+                    ${buildVerbFocusRingSvg(focusZone)}
                 </svg>
                 <div class="hc-tense-btns">
                     ${tenses.map(t => `
@@ -1319,8 +1344,29 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             return box;
         }
 
-        function renderPronounCaseDiagram() {
+        function renderPronounCaseDiagram(activeQ = null) {
             const parentCard = tasksWrap.closest('.hc-section-card');
+            const focusZone = (activeQ && activeQ.diagramFocus) ? activeQ.diagramFocus : null;
+            const buildPronounFocusRingSvg = (zone) => {
+                if (!zone) return '';
+                const ringStyle = 'fill="rgba(251, 191, 36, 0.09)" stroke="#fbbf24" stroke-width="2.4" class="hc-diagram-focus-ring"';
+                if (zone === 'subjekt') {
+                    return `<rect x="4" y="4" width="226" height="124" rx="13" ${ringStyle}/>`;
+                }
+                if (zone === 'objekt') {
+                    return `<rect x="330" y="4" width="226" height="124" rx="13" ${ringStyle}/>`;
+                }
+                if (zone === 'subjekt_objekt') {
+                    return `
+                        <rect x="4" y="4" width="226" height="124" rx="13" ${ringStyle}/>
+                        <rect x="330" y="4" width="226" height="124" rx="13" ${ringStyle}/>
+                    `;
+                }
+                if (zone === 'verbum_pil') {
+                    return `<rect x="230" y="36" width="100" height="54" rx="12" ${ringStyle}/>`;
+                }
+                return '';
+            };
             const cases = [
                 {
                     id: 'subjekt',
@@ -1405,6 +1451,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     <text x="394" y="111" text-anchor="middle" fill="#94a3b8" font-size="10.5">... ser / lo af</text>
                     <rect x="446" y="98" width="52" height="19" rx="5" fill="${isObj ? '#ec4899' : '#1e293b'}" stroke="${isObj ? '#fbcfe8' : '#ec4899'}" stroke-width="1.2"/>
                     <text x="472" y="111" text-anchor="middle" fill="${isObj ? '#ffffff' : '#f9a8d4'}" font-size="10.5" font-weight="800">ham</text>
+                    ${buildPronounFocusRingSvg(focusZone)}
                 </svg>
                 <div class="hc-tense-btns">
                     ${cases.map(c => `
@@ -1435,8 +1482,29 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             return box;
         }
 
-        function renderAdjectiveDiagram() {
+        function renderAdjectiveDiagram(activeQ = null) {
             const parentCard = tasksWrap.closest('.hc-section-card');
+            const focusZone = (activeQ && activeQ.diagramFocus) ? activeQ.diagramFocus : null;
+            const buildAdjectiveFocusRingSvg = (zone) => {
+                if (!zone) return '';
+                const ringStyle = 'fill="rgba(251, 191, 36, 0.09)" stroke="#fbbf24" stroke-width="2.4" class="hc-diagram-focus-ring"';
+                if (zone === 'grundform') {
+                    return `<rect x="4" y="4" width="178" height="116" rx="13" ${ringStyle}/>`;
+                }
+                if (zone === 'e_form') {
+                    return `<rect x="191" y="4" width="178" height="116" rx="13" ${ringStyle}/>`;
+                }
+                if (zone === 'grad') {
+                    return `<rect x="378" y="4" width="178" height="116" rx="13" ${ringStyle}/>`;
+                }
+                if (zone === 'grund_e') {
+                    return `
+                        <rect x="4" y="4" width="178" height="116" rx="13" ${ringStyle}/>
+                        <rect x="191" y="4" width="178" height="116" rx="13" ${ringStyle}/>
+                    `;
+                }
+                return '';
+            };
             const forms = [
                 {
                     id: 'grundform',
@@ -1521,6 +1589,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     <text x="421" y="101" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-weight="700">god</text>
                     <text x="467" y="101" text-anchor="middle" fill="#cbd5e1" font-size="9.5" font-weight="700">bedre</text>
                     <text x="515" y="101" text-anchor="middle" fill="${isGrad ? '#fed7aa' : '#fb923c'}" font-size="10" font-weight="800">bedst</text>
+                    ${buildAdjectiveFocusRingSvg(focusZone)}
                 </svg>
                 <div class="hc-tense-btns">
                     ${forms.map(f => `
@@ -1551,8 +1620,32 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             return box;
         }
 
-        function renderAdverbDiagram() {
+        function renderAdverbDiagram(activeQ = null) {
             const parentCard = tasksWrap.closest('.hc-section-card');
+            const focusZone = (activeQ && activeQ.diagramFocus) ? activeQ.diagramFocus : null;
+            const buildAdverbFocusRingSvg = (zone) => {
+                if (!zone) return '';
+                const ringStyle = 'fill="rgba(251, 191, 36, 0.09)" stroke="#fbbf24" stroke-width="2.4" class="hc-diagram-focus-ring"';
+                if (zone === 'sted') {
+                    return `<rect x="2" y="4" width="136" height="116" rx="13" ${ringStyle}/>`;
+                }
+                if (zone === 'tid') {
+                    return `<rect x="142" y="4" width="136" height="116" rx="13" ${ringStyle}/>`;
+                }
+                if (zone === 'grad_maade') {
+                    return `<rect x="282" y="4" width="136" height="116" rx="13" ${ringStyle}/>`;
+                }
+                if (zone === 'smaaord') {
+                    return `<rect x="422" y="4" width="136" height="116" rx="13" ${ringStyle}/>`;
+                }
+                if (zone === 'sted_grad') {
+                    return `
+                        <rect x="2" y="4" width="136" height="116" rx="13" ${ringStyle}/>
+                        <rect x="282" y="4" width="136" height="116" rx="13" ${ringStyle}/>
+                    `;
+                }
+                return '';
+            };
             const types = [
                 {
                     id: 'sted',
@@ -1651,6 +1744,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     <text x="490" y="80" text-anchor="middle" fill="#94a3b8" font-size="9">Nægtelse / nuance</text>
                     <text x="490" y="95" text-anchor="middle" fill="#7dd3fc" font-size="9.5" font-weight="700">ikke · også · alligevel</text>
                     <text x="490" y="109" text-anchor="middle" fill="#64748b" font-size="8.2">alligevel = trods alt</text>
+                    ${buildAdverbFocusRingSvg(focusZone)}
                 </svg>
                 <div class="hc-tense-btns">
                     ${types.map(t => `
@@ -1681,8 +1775,26 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             return box;
         }
 
-        function renderConnectorDiagram() {
+        function renderConnectorDiagram(activeQ = null) {
             const parentCard = tasksWrap.closest('.hc-section-card');
+            const focusZone = (activeQ && activeQ.diagramFocus) ? activeQ.diagramFocus : null;
+            const buildConnectorFocusRingSvg = (zone) => {
+                if (!zone) return '';
+                const ringStyle = 'fill="rgba(251, 191, 36, 0.09)" stroke="#fbbf24" stroke-width="2.4" class="hc-diagram-focus-ring"';
+                if (zone === 'tid') {
+                    return `<rect x="2" y="4" width="136" height="120" rx="13" ${ringStyle}/>`;
+                }
+                if (zone === 'modsaetning') {
+                    return `<rect x="142" y="4" width="136" height="120" rx="13" ${ringStyle}/>`;
+                }
+                if (zone === 'aarsag') {
+                    return `<rect x="282" y="4" width="136" height="120" rx="13" ${ringStyle}/>`;
+                }
+                if (zone === 'tilfoejelse') {
+                    return `<rect x="422" y="4" width="136" height="120" rx="13" ${ringStyle}/>`;
+                }
+                return '';
+            };
             const types = [
                 {
                     id: 'tid',
@@ -1810,6 +1922,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                         <text x="490" y="96" text-anchor="middle" fill="#d8b4fe" font-size="9.5" font-weight="700">og</text>
                         <text x="490" y="110" text-anchor="middle" fill="#64748b" font-size="8">ting A + ting B</text>
                     </g>
+                    ${buildConnectorFocusRingSvg(focusZone)}
                 </svg>
                 <div class="hc-tense-btns">
                     ${types.map(t => `
@@ -1933,15 +2046,15 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             if (activeCatKey === 'substantiver') {
                 panelHolder.appendChild(renderNounDefinitenessDiagram(activeQ));
             } else if (activeCatKey === 'verber') {
-                panelHolder.appendChild(renderVerbTenseDiagram());
+                panelHolder.appendChild(renderVerbTenseDiagram(activeQ));
             } else if (activeCatKey === 'adjektiver') {
-                panelHolder.appendChild(renderAdjectiveDiagram());
+                panelHolder.appendChild(renderAdjectiveDiagram(activeQ));
             } else if (activeCatKey === 'adverbier') {
-                panelHolder.appendChild(renderAdverbDiagram());
+                panelHolder.appendChild(renderAdverbDiagram(activeQ));
             } else if (activeCatKey === 'pronominer') {
-                panelHolder.appendChild(renderPronounCaseDiagram());
+                panelHolder.appendChild(renderPronounCaseDiagram(activeQ));
             } else if (activeCatKey === 'sammenhaeng') {
-                panelHolder.appendChild(renderConnectorDiagram());
+                panelHolder.appendChild(renderConnectorDiagram(activeQ));
             }
 
             const panel = document.createElement('div');

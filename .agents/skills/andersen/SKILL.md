@@ -145,12 +145,14 @@ Inde i `.hc-tasks-drawer` → `.hc-section-tasks` møder kursisten først omskif
 
 ### 7.2 Lag 1 (`1. Ord`) — Interaktive grammatikdiagrammer, Hjælpe-spejl & Billed-ankre
 - **Faner:** *Visuel detektiv* (korte, konkrete spørgsmål uden teksttunge blokke) + 5 ordklasse-faner (*Substantiver, Verber, Adjektiver, Adverbier, Pronominer*).
-- **Interaktive SVG-diagrammer (1:1 med spørgsmålene):**
+- **Interaktive SVG-diagrammer (1:1 med spørgsmålene) + varm-gul fokus-ring (`diagramFocus`):**
   - *Substantiver:* Ubestemt (`en/et`) vs. Bestemt (`-en/-et`) + flertalsrække (`-er/-e` → `-erne/-ene`).
   - *Verber:* Tidslinje (*Datid · Førnutid · Nutid · (Fremtid)*).
   - *Adjektiver:* 3-delt diagram (*Grundform · Flertal/Bestemt -e · Gradbøjning -ere/-est*).
   - *Adverbier:* 4-rolle diagram (*Sted · Tid · Grad & måde · Småord*) med indbyggede kontrast-huskeord (`ude ⟷ inde`, `altid ⟷ aldrig`, `meget ≠ mange`, `alligevel = trods alt`).
   - *Pronominer:* Subjektform vs. Objektform.
+  - *Sammenhængsord:* 4 funktioner (*Tid & rækkefølge · Modsætning & valg · Årsag & følge · Tilføjelse*).
+  - **Aktiv varm-gul fokus-ring (`.hc-diagram-focus-ring`, `#fbbf24`):** Hvert grammatikspørgsmål har en `diagramFocus`-værdi, der lægger en rolig varm-gul fokus-ring om den relevante del af diagrammet (fx `bestemt`, `datid_nutid`, `grad`, `subjekt_objekt`, `aarsag`), så diagrammet aktivt hjælper kursisten med at fokusere på reglen uden at afsløre svaret.
 - **Diagrammet som "hjælpe-spejl" ved fejl (`activateDiagramMirror`):**
   - Ved forkert svar fremhæver diagrammet ovenfor automatisk den rigtige boks/tid/form med puls-animation (`.hc-diagram-mirror-pulse`), fremhæver matchende ord i teksten ovenfor og viser `↑ Se reglen fremhævet i diagrammet ovenfor`.
 - **Lille billed-anker fra forklaringsboksen (`.hc-task-visual-anchor`):**

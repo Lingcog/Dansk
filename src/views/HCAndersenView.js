@@ -2131,14 +2131,23 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             `;
             panel.appendChild(headerRow);
 
+            const useModelB = (storyId === 'grantraeet' && index === 0 && activeCatKey === 'substantiver');
+
             if ((catData.desc || catData.descEn) && qIdx === 0) {
                 const descP = document.createElement('div');
                 descP.className = 'hc-task-cat-desc';
                 const localizedCatDesc = getGrantraeetCatDesc(index, activeCatKey, catData.descEn, appLang);
-                descP.innerHTML = `
-                    <div>${catData.desc || localizedCatDesc}</div>
-                    ${localizedCatDesc ? `<div class="hc-task-prompt-support" dir="${grUi.dir}" style="margin-top:0.25rem;"><span class="hc-support-lang-tag">${grUi.tag}</span><span>${localizedCatDesc}</span></div>` : ''}
-                `;
+                if (useModelB && localizedCatDesc) {
+                    descP.innerHTML = `
+                        <div class="hc-model-b-da">${catData.desc || localizedCatDesc}</div>
+                        <div class="hc-model-b-l1" dir="${grUi.dir}"><span class="hc-support-lang-tag">${grUi.tag}</span><span>${localizedCatDesc}</span></div>
+                    `;
+                } else {
+                    descP.innerHTML = `
+                        <div>${catData.desc || localizedCatDesc}</div>
+                        ${localizedCatDesc ? `<div class="hc-task-prompt-support" dir="${grUi.dir}" style="margin-top:0.25rem;"><span class="hc-support-lang-tag">${grUi.tag}</span><span>${localizedCatDesc}</span></div>` : ''}
+                    `;
+                }
                 panel.appendChild(descP);
             }
 
@@ -2209,7 +2218,6 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 .replace(/\*(.*?)\*/g, '<em>$1</em>');
 
             const taskSupport = getGrantraeetTaskSupport(currentQ, appLang);
-            const useModelB = (storyId === 'grantraeet' && index === 0 && activeCatKey === 'substantiver');
             const promptBox = document.createElement('div');
             promptBox.className = 'hc-task-prompt-box';
             const promptSupportHtml = taskSupport.promptSupport

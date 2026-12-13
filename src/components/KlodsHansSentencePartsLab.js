@@ -784,8 +784,8 @@ const GRANTRAEET_PARTS_BY_SCENE = {
         },
         {
             key: 'sted_tid',
-            label: 'Sted & Tid (V2)',
-            subLabel: 'Adverbial + verbum',
+            label: 'Inversion: Tid & Sted (V2)',
+            subLabel: 'Tid/sted først → verbum på plads 2',
             tasks: [
                 {
                     id: 'gr3_st_1',
@@ -798,6 +798,54 @@ const GRANTRAEET_PARTS_BY_SCENE = {
                     ],
                     feedbackOk: 'Rigtigt (V2): verbet »kom« bliver på plads 2 lige efter »Næste morgen«.',
                     feedbackNo: 'Husk V2: »kom« skal komme før »tjenestefolkene«.'
+                },
+                {
+                    id: 'gr3_st_2',
+                    kind: 'v2_flip',
+                    instruction: 'Flyt »Til foråret« forrest (sætning 2) — hvor står verbet »planter«?',
+                    baseChunks: ['De', 'planter', 'mig ude igen', 'til foråret'],
+                    choices: [
+                        { label: 'Til foråret de planter mig ude igen.', isCorrect: false },
+                        { label: 'Til foråret planter de mig ude igen.', isCorrect: true }
+                    ],
+                    feedbackOk: 'Rigtigt (V2): »Til foråret planter de mig ude igen.« — »planter« står på plads 2.',
+                    feedbackNo: 'Husk V2: verbet »planter« skal stå før »de«, når »Til foråret« åbner sætningen.'
+                },
+                {
+                    id: 'gr3_st_3',
+                    kind: 'v2_flip',
+                    instruction: 'Flyt »Nu« forrest (sætning 6) — hvilken ordstilling er dansk V2?',
+                    baseChunks: ['Livet', 'begynder', 'igen', 'nu'],
+                    choices: [
+                        { label: 'Nu begynder livet igen!', isCorrect: true },
+                        { label: 'Nu livet begynder igen!', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt: »Nu begynder livet igen!« — verbet »begynder« står fast på plads 2.',
+                    feedbackNo: 'Husk V2: »begynder« skal komme lige efter »Nu«.'
+                },
+                {
+                    id: 'gr3_st_4',
+                    kind: 'v2_flip',
+                    instruction: 'Flyt »Da« forrest (sætning 8) — hvad sker der med verbet »sukkede«?',
+                    baseChunks: ['Grantræet', 'sukkede', 'stille i forårssolen', 'da'],
+                    choices: [
+                        { label: 'Da grantræet sukkede stille i forårssolen.', isCorrect: false },
+                        { label: 'Da sukkede grantræet stille i forårssolen.', isCorrect: true }
+                    ],
+                    feedbackOk: 'Rigtigt (inversion): »Da sukkede grantræet stille i forårssolen.« — her betyder »Da« »på det tidspunkt«, og verbet står på plads 2.',
+                    feedbackNo: 'Husk V2: når tidsordet »Da« (= så / på det tidspunkt) står på plads 1, skal »sukkede« stå før »grantræet«.'
+                },
+                {
+                    id: 'gr3_st_5',
+                    kind: 'v2_flip',
+                    instruction: 'Flyt hele tidsbisætningen »Da foråret endelig kom« forrest (sætning 5) — hvor står hovedsætningens verbum?',
+                    baseChunks: ['Nogle mænd', 'åbnede', 'loftsdøren', 'da foråret endelig kom'],
+                    choices: [
+                        { label: 'Da foråret endelig kom, åbnede nogle mænd loftsdøren.', isCorrect: true },
+                        { label: 'Da foråret endelig kom, nogle mænd åbnede loftsdøren.', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt: hele bisætningen er plads 1, så »åbnede« står på plads 2 lige efter kommaet.',
+                    feedbackNo: 'Husk V2: hele »Da foråret endelig kom« tæller som plads 1 — derfor kommer »åbnede« før »nogle mænd«.'
                 }
             ]
         },

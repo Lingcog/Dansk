@@ -440,151 +440,88 @@ export const grantraeetEn = {
       "e": "The boy runs over and pulls the shining golden star off the top."
     },
     "gr3_s1": {
-      "p": "Why does *et mørkt loft* in sentence 1 change to **på loftet** in sentence 3?",
-      "o": [
-        "In sentence 1 **loftet** is new and unknown (indefinite); in sentence 3 we already know **loftet** (definite)",
-        "Because there are suddenly many **lofter**",
-        "Because 'loft' is an *en*-word",
-        "Because 'loftet' is plural"
-      ],
-      "e": "First mention takes the **indefinite form** (*et mørkt loft*). Once known, Danish switches to the **definite form** (*loftet*)."
+      "p": "First mention uses the indefinite form (*en stue*); the next time the definite form (*stuen*). Fill in the two blanks.",
+      "e": "First mention is new (**et** mørkt loft); after that it is known (**loftet**)."
     },
     "gr3_s2": {
-      "p": "Why does sentence 1 use the **definite form** (*trappen*) even though it has not been mentioned before?",
-      "o": [
-        "Because a house typically has one known **trappe** up to **loftet** — we recognize it immediately from the context",
-        "Because 'trappe' does not exist in the indefinite form",
-        "Because there are many **trapper** in the sentence",
-        "Because 'trappen' is an *et*-word"
-      ],
-      "e": "From the context of Scene 2, **trappen** is naturally understood as a specific known part → **definite form** (*trappen*)."
+      "p": "Things known from the situation take the definite form even when not mentioned before (in a house: *døren, køkkenet*). Complete sentence 1.",
+      "e": "A house has a known staircase up to the attic, so Danish uses the definite form: **trappen**."
     },
     "gr3_s3": {
-      "p": "Why does *en lille mus* in sentence 3 shift to **musene** in sentence 4?",
-      "o": [
-        "First **musen** is new in the scene (indefinite singular); afterwards we know the **mus** listening (definite plural)",
-        "Because 'musene' is indefinite singular",
-        "Because 'mus' is an *et*-word",
-        "Because **musene** disappeared in sentence 4"
-      ],
-      "e": "**en lille mus** is **indefinite singular** (new arrival), while **musene** is **definite plural** (the known group listening)."
+      "p": "First a character is new (*en hare*); later, when we know several of them, the definite plural is used (*harerne*). Fill in the two blanks.",
+      "e": "First the mouse is new (**en lille mus**); afterwards we refer to the known mice in the plural (**musene**)."
     },
     "gr3_s4": {
-      "p": "Why is **nogle mænd** in the **indefinite form** while *loftsdøren* is in the **definite form** in sentence 5?",
-      "o": [
-        "Because **mændene** are unknown/new in the scene (indefinite), while **loftsdøren** belongs to the known **loft** (definite)",
-        "Because 'mænd' is singular",
-        "Because 'loftsdør' is an *et*-word",
-        "Because we already know the names of **mændene**"
-      ],
-      "e": "**nogle mænd** are unspecified newcomers (**indefinite plural**), whereas **loftsdøren** belongs to the known **loft** (**definite**)."
+      "p": "A compound noun takes the gender of its **last part** (*en jul + et træ → et juletræ*). What gender are *loftsdør* and *forårssol*?",
+      "e": "The last part decides: *et loft + en dør → **en loftsdør***, *et forår + en sol → **en forårssol***."
     },
     "gr3_s5": {
-      "p": "Which row shows the complete inflection of **et loft**?",
-      "e": "**et loft** is a neuter noun (*et*-word) taking *-er* in the plural: **et loft → loftet → lofter → lofterne**."
+      "p": "Many *et*-words take **-er** in the plural (*et punkt → punktet → punkter → punkterne*). Which row shows the full inflection of *et loft*?",
+      "e": "The full pattern is: **et loft → loftet → lofter → lofterne**."
     },
     "gr3_s6": {
-      "p": "What is special about **en mus** in the **indefinite plural**?",
-      "o": [
-        "It is 'mus' in both singular and plural: en mus → musen → mus → musene",
-        "It is 'muser' in the plural",
-        "It is 'muset' in the definite form",
-        "It can only be used in the singular"
-      ],
-      "e": "**en mus → musen → mus → musene** (no ending in the indefinite plural)."
+      "p": "Some *en*-words have **no ending** in the indefinite plural (*en sko → skoen → sko → skoene*). Which row shows the inflection of *en mus*?",
+      "e": "*En mus* has a zero plural ending: **en mus → musen → mus → musene**."
     },
     "gr3_s7": {
-      "p": "Which row shows the complete inflection of **en dreng**?",
-      "e": "**en dreng → drengen → drenge → drengene** (*en*-word taking *-e* in the plural)."
+      "p": "Several short *en*-words take **-e** in the plural (*en hest → hesten → heste → hestene*). Which row shows the full inflection of *en dreng*?",
+      "e": "*En dreng* takes **-e** in the plural: **en dreng → drengen → drenge → drengene**."
     },
     "gr3_s8": {
-      "p": "What are the **indefinite singular** and **indefinite plural** forms of **guldstjernen**?",
-      "e": "Compound nouns take gender from the final part (*en stjerne*): **en guldstjerne → guldstjernen → guldstjerner → guldstjernerne**."
+      "p": "With an adjective in front, Danish uses **den/det/de + adjective in -e + noun without ending** (*den lyse gård*). Which line is correct?",
+      "e": "Danish does not mark definiteness twice: **det grimme, gamle juletræ** (*et*-word → *det*, noun without *-et*)."
     },
     "gr3_v1": {
-      "p": "Which tense on the timeline are **har set** and **har været**?",
-      "o": [
-        "Present perfect (førnutid) — looking back on life up to NOW",
-        "Present tense (nutid) — happening right now",
-        "Past tense (datid) — without an auxiliary verb",
-        "(Future)"
-      ],
-      "e": "**har + past participle** (*har set, har været*) is **present perfect (førnutid)**."
+      "p": "Looking back on a life up to NOW, Danish uses **har + past participle** (*Du har oplevet meget!*). Complete the mice's line with *at se* and *at være*.",
+      "e": "The past participle of *at se* is **set**, and of *at være* is **været**."
     },
     "gr3_v2": {
-      "p": "What is the present tense form of **at hugge**?",
-      "e": "*at hugge* → **hugger** (present) → **huggede** (past) → **har hugget** (present perfect)."
+      "p": "An action in the past can be moved to the present (*De slæbte træet → De slæber træet*). How does »Karlen huggede træet« sound in the **present tense**?",
+      "e": "*At hugge → **hugger** (present) → huggede (past) → har hugget (present perfect)*."
     },
     "gr3_a1": {
-      "p": "What is the opposite of **mørk**?",
-      "e": "**mørk** (*loftet*) ⟷ **lys** (*forårsgården*)."
+      "p": "Adjectives form opposites (*stor ⟷ lille, ung ⟷ gammel*). What is the opposite of *mørk* (*et mørkt loft*)?",
+      "e": "The opposite of **mørk** (dark) is **lys** (light/bright)."
     },
     "gr3_a2": {
-      "p": "What is the opposite of **grim**?",
-      "e": "The contrast in the story is **smuk ⟷ grim**."
+      "p": "With indefinite **en-words**, the adjective stays in the base form (*en lys gård, en grøn skov*). Fill in with *mørk* and *ensom*.",
+      "e": "*En krog* and *en mus* are indefinite singular *en*-words → base form: **mørk … ensom**."
     },
     "gr3_adv1": {
-      "p": "What is the opposite of **aldrig**?",
-      "e": "**aldrig** (0%) ⟷ **altid** (100%)."
+      "p": "Time adverbs form opposites (*tit ⟷ sjældent, nu ⟷ senere*). What is the opposite of *aldrig*?",
+      "e": "The opposite of **aldrig** (never) is **altid** (always)."
     },
     "gr3_pro1": {
-      "p": "Why does it use **mig** and not **jeg**?",
-      "o": [
-        "Because 'de' is the subject, and **træet** is the object (receiving the action)",
-        "Because 'mig' is a subject form",
-        "Because 'jeg' cannot be used about **foråret**",
-        "Because 'mig' is plural"
-      ],
-      "e": "**de** performs the action (subject), and **mig** receives the action (object)."
+      "p": "The one affected by the action takes the object form (*De bar ham ud*). Complete the tree's thought.",
+      "e": "*De* is the subject; the tree is planted → object form **mig**."
     },
     "gr3_pro2": {
-      "p": "In sentence 1: what is the grammatical role of **der** here?",
-      "o": [
-        "It refers to the place (**loftet**) as a dummy subject",
-        "It refers to **de to drenge**",
-        "It is a verb in past tense",
-        "It shows future tense"
-      ],
-      "e": "**der** points to the place/scene (**loftet**) as a dummy subject."
+      "p": "When the real subject is new, indefinite and comes later in the sentence, Danish inserts a small placeholder subject. Fill in.",
+      "e": "**der** is the placeholder subject; the real subject (*sollys*) comes after the verb."
     },
     "gr3_conn1": {
-      "p": "In sentence 5: what grammatical connection do **Da** and **endelig** show?",
-      "o": [
-        "A point in time in the past after a long wait (1 ──▶ 2)",
-        "A choice between two things (⑂)",
-        "A cause/reason (= fordi) (══▶)"
-      ],
-      "e": "**Da** marks a single turning point in the past (1 ──▶ 2), and **endelig** marks the end of a long wait."
+      "p": "For **one specific time in the past**, Danish uses one time word; for **repeated times or the future**, another (*Hver vinter, når det sner …*). Fill in.",
+      "e": "Spring came once, at a specific time in the past → **Da**."
     },
     "gr3_conn2": {
-      "p": "In sentence 3: what grammatical role does **indtil** have here?",
-      "o": [
-        "Shows duration up to a turning point (───▶ ●)",
-        "Shows two things added together (+)",
-        "Shows a contrast (⇄)"
-      ],
-      "e": "**indtil** stretches duration up to a turning point (───▶ ●)."
+      "p": "The loneliness lasted up to a turning point. Complete sentence 3.",
+      "e": "**indtil** marks the turning point: the loneliness ended when the mouse came."
     },
     "gr3_conn3": {
-      "p": "In sentence 6: what grammatical role does **men** have here?",
-      "o": [
-        "Turns the direction into contrast / disappointment (⇄)",
-        "Explains the cause/reason (══▶)",
-        "Simply adds more of the same (+)"
-      ],
-      "e": "First a shift to the present (**Nu**), then **men** reverses the direction (⇄)."
+      "p": "When joy turns into disappointment (⇄), Danish uses a contrast word. Fill in.",
+      "e": "**men** (but) flips the direction: joy ⇄ disappointment."
     },
     "gr3_conn4": {
-      "p": "Choose the time connector for a single past event (1 ──▶ 2):",
-      "e": "One specific moment in the past (1 ──▶ 2) → **Da**."
+      "p": "A point in time in the past is introduced with a time word at the start. Fill in.",
+      "e": "**Da** = at the time when (once in the past)."
     },
     "gr3_conn5": {
-      "p": "Choose the connector for two simultaneous actions (══):",
-      "e": "Two actions happening at the exact same time (══) → **mens**."
+      "p": "When two things happen at the same time, a simultaneity word is used. Fill in.",
+      "e": "**mens** = while / at the same time as."
     },
     "gr3_conn6": {
-      "p": "Choose the connector for duration up to a turning point (───▶ ●):",
-      "e": "Duration lasting up to a turning point (───▶ ●) → **indtil**."
+      "p": "When something lasts up to a turning point (───▶ ●), a special time word is used. Fill in.",
+      "e": "**indtil** (until) shows duration up to a turning point."
     },
     "gr3_d4": {
       "p": "Who drags **grantræet** up **trappen** to the dark attic the next morning?",
@@ -601,150 +538,72 @@ export const grantraeetEn = {
       ]
     },
     "gr3_v3": {
-      "p": "In sentence 1: what is the present tense form of **tog**?",
-      "e": "*at tage* is irregular: **tager** (present) → **tog** (past) → **har taget** (present perfect)."
+      "p": "Irregular verbs change form in the past tense (*at gå → gik, at stå → stod*). Complete sentence 1 with *at komme* and *at tage*.",
+      "e": "*At komme → **kom*** and *at tage → **tog*** are irregular in the past tense."
     },
     "gr3_v4": {
-      "p": "In sentence 2: why does Danish use the **present tense** (*planter*) here to talk about the future?",
-      "e": "In Danish, a **time expression + present tense** (*til foråret planter de*) very often expresses the future.",
-      "o": [
-        "In Danish, present tense is often used together with a time expression (*til foråret*) for the future",
-        "Because 'planter' is past tense",
-        "Because it already happened yesterday",
-        "Because Danish has no time expressions"
-      ]
+      "p": "Dialogue is often in the present tense — questions too (*»Hvad betyder det her?«*). Complete the mouse's question with *at være* and *at komme*.",
+      "e": "The mouse asks about NOW: **er** (*at være*) and **kommer** (*at komme*). In questions the verb comes before the subject."
     },
     "gr3_v5": {
-      "p": "In sentence 5: what are the present and present perfect forms of **trak**?",
-      "e": "*at trække* is irregular with a vowel change: **trækker** (present) → **trak** (past) → **har trukket** (present perfect)."
+      "p": "When something had happened BEFORE a point in the past, Danish uses **havde/var + past participle** (past perfect). The verb *at blive* uses *var*. Fill in the two blanks.",
+      "e": "The branches had withered before the tree noticed: **var blevet** (*blive* takes *være* as auxiliary)."
     },
     "gr3_v6": {
-      "p": "In sentence 8: what does **havde + glædet** express in »Havde jeg bare glædet mig«?",
-      "e": "**Havde jeg bare + past participle** (*havde jeg bare glædet mig*) expresses regret about the past.",
-      "o": [
-        "A late wish / regret about something in the past that is now over",
-        "Something happening right now in **stuen**",
-        "A plan for next Christmas",
-        "A command to **karlen**"
-      ]
+      "p": "The past perfect with **havde + past participle** shows that something happened even earlier (*De havde pyntet træet før juleaften*). Complete with *at danse*.",
+      "e": "The dancing happened at Christmas — before spring in the yard: **havde danset**."
     },
     "gr3_a3": {
-      "p": "Why does **mørkt** take **-t** in *et mørkt loft*?",
-      "e": "With an indefinite singular *et*-word, the adjective takes **-t**: *en mørk stue* → **et mørkt loft**.",
-      "o": [
-        "Because 'et loft' is an *et*-word (neuter) in the indefinite singular",
-        "Because 'et loft' is plural",
-        "Because 'mørkt' is in the definite form",
-        "Because 'et loft' is an *en*-word"
-      ]
+      "p": "With indefinite **et-words**, the adjective adds **-t** (*et stort træ, et grønt blad*). Fill in with *mørk* and *kold*.",
+      "e": "*Et loft* and *et hjørne* are *et*-words → **mørkt … koldt**."
     },
     "gr3_a4": {
-      "p": "In sentence 4: why does **dejlige** end in **-e** in *dejlige tider*?",
-      "e": "In the plural, adjectives take **-e**: *en dejlig tid* → **dejlige tider** (and *gule og visne grene*).",
-      "o": [
-        "Because 'tider' is plural — in the plural, adjectives take *-e*",
-        "Because 'tid' is an *et*-word",
-        "Because 'dejlige' is superlative",
-        "Because it comes after 'et'"
-      ]
+      "p": "In the plural, adjectives add **-e** (*en gul gren → gule grene*). Fill in with *dejlig* and *glad*.",
+      "e": "*Tider* and *musene* are plural → **dejlige … glade**."
     },
     "gr3_a5": {
-      "p": "Why do **gamle** and **grimme** end in **-e** after *det*?",
-      "e": "After **den / det / de**, Danish adjectives always take the **-e form**: *det gamle grantræ*, *den grønne skov*, *den lyse gård*.",
-      "o": [
-        "Because adjectives in the definite form (after *den / det / de*) always take *-e*",
-        "Because 'juletræ' is plural",
-        "Because they are verbs in past tense",
-        "Because 'gamle' is an *en*-word"
-      ]
+      "p": "After *den / det / de*, the adjective takes **-e** (*den grønne skov*). Fill in with *gammel* and *mørk*.",
+      "e": "After **det**, both take **-e**: **det gamle grantræ**, **det mørke hjørne**. *Gammel* drops its inner *-e-*: *gamle*."
     },
     "gr3_a6": {
-      "p": "What is the plural form of **lille**?",
-      "e": "**lille** is irregular and changes completely in the plural: *en lille dreng* → **små drenge**, **små stykker**."
+      "p": "Most adjectives just add **-e** in the plural (*gul → gule*), but one very common adjective changes word completely. Fill in the two blanks.",
+      "e": "Singular: **lille** (*en lille dreng*). Plural: **små** (*to små drenge*)."
     },
     "gr3_adv2": {
-      "p": "What is the difference between **op** and **oppe** in Danish?",
-      "e": "Short form = movement (**op** ad trappen, **ned** i gården). Long form with *-e* = location (**oppe** på loftet, **nede** i gården).",
-      "o": [
-        "'op' shows upward movement (where to?), while 'oppe' shows you are already up there (where?)",
-        "'oppe' shows movement, and 'op' shows staying in place",
-        "'op' is only used in winter",
-        "There is no difference between 'op' and 'oppe'"
-      ]
+      "p": "The short form shows **movement** (*ud, ind*), the long form with **-e** shows **location** (*ude, inde*). Fill in the two blanks.",
+      "e": "First upward movement (**op**), then the tree stays up there (**oppe**)."
     },
     "gr3_adv3": {
-      "p": "Which pair shows opposite directions of movement in Scene 3?",
-      "e": "**op** (up to *loftet*) ⟷ **ned** (down into *gården*) are directional adverbs (short form for movement)."
+      "p": "Direction adverbs show movement (*ind ⟷ ud, frem ⟷ tilbage*). In sentence 1 they dragged the tree up to the attic. Complete sentence 5.",
+      "e": "The movement goes downward from the attic: **ned** (short form = movement)."
     },
     "gr3_adv4": {
-      "p": "In sentence 2: what do the particles **nok** and **sikkert** show about **grantræet**'s thoughts?",
-      "e": "**nok** and **sikkert** are modal particles showing assumption, guessing, and hope.",
-      "o": [
-        "That **træet** is guessing and hoping — not 100% certain knowledge",
-        "That **træet** is saying no to **foråret**",
-        "That it already happened last week",
-        "That **træet** is giving an order"
-      ]
+      "p": "Small words can show that the speaker is guessing or hoping, not 100% sure (*måske, vist*). Fill in the tree's thought.",
+      "e": "**nok** and **sikkert** show that the tree is guessing and hoping."
     },
     "gr3_adv5": {
-      "p": "In sentence 4: what nuance does **faktisk** add to »Ja, det var faktisk dejlige tider«?",
-      "e": "**faktisk** signals a genuine realization — only now does **træet** see how good those times really were.",
-      "o": [
-        "A realization: looking back, it turns out to be genuinely true (even if **træet** did not notice back then)",
-        "That it was not true at all",
-        "That it will only happen next year",
-        "That it happened on **trappen**"
-      ]
+      "p": "Some small words show that you suddenly realise something is true (*Det var jo sjovt*). Fill in.",
+      "e": "**faktisk** = actually — the tree only now realises the times were lovely."
     },
     "gr3_adv6": {
-      "p": "In sentence 8: which question does the adverb **stille** answer?",
-      "e": "**stille** is a manner adverb describing **how** the action happens (*sukkede stille*).",
-      "o": [
-        "HOW? (the manner in which **træet** sighed)",
-        "WHERE TO? (movement)",
-        "WHO? (person)",
-        "HOW MANY? (number)"
-      ]
+      "p": "Manner adverbs tell *how* something happens (*jublede glad, råbte højt*). Which word means *without sound*?",
+      "e": "**stille** describes the manner: the tree sighed quietly."
     },
     "gr3_pro3": {
-      "p": "In sentence 3: when do we use the question word **hvem** in Danish?",
-      "e": "**Hvem** asks about a person/character, while **hvor** in the next sentence (*Hvor kommer du fra?*) asks about a place.",
-      "o": [
-        "When asking about a person or living character (who?)",
-        "When asking about a place (where?)",
-        "When asking about time (when?)",
-        "When asking about a reason (why?)"
-      ]
+      "p": "The one who is or does something takes the subject form (*jeg, han, vi, de*). Complete the mouse's question to the tree.",
+      "e": "The tree is the subject of the question → **du**."
     },
     "gr3_pro4": {
-      "p": "In sentence 6: who does **sig selv** refer back to in »da det så på sig selv«?",
-      "e": "**sig (selv)** is a reflexive pronoun that always refers back to the subject of the clause (*det* = **grantræet**).",
-      "o": [
-        "**Grantræet** itself (the subject 'det')",
-        "The men from **loftet**",
-        "**Den lille mus**",
-        "**Drengen** in **gården**"
-      ]
+      "p": "In the 3rd person, Danish uses a special reflexive pronoun when the action affects the subject itself (not *ham, hende, det*). Fill in.",
+      "e": "The tree looks at itself → **sig** (points back to the subject *det*)."
     },
     "gr3_pro5": {
-      "p": "In sentence 6: why does it say **dets** grene and not **dens** grene?",
-      "e": "The possessive matches the owner's gender: **et træ** → **det** → **dets** grene (while *en skov* → *den* → *dens*).",
-      "o": [
-        "Because 'et grantræ' is an *et*-word (neuter) → *det / dets*",
-        "Because 'grene' is an *et*-word",
-        "Because 'dets' means **de to drenge**",
-        "Because 'dets' is only used in the present tense"
-      ]
+      "p": "Possessives in the 3rd person follow the owner's gender (*en mus → dens hale*). Fill in for *et grantræ*.",
+      "e": "The owner is *et grantræ* (*et*-word) → **dets**. *Sine* cannot be used because the branches themselves are the subject."
     },
     "gr3_pro6": {
-      "p": "In sentence 7: why does it use **han** (and not *ham*)?",
-      "e": "**Han** is the **subject form** (the doer). The object form is *ham* (the receiver).",
-      "o": [
-        "Because **drengen** is the subject performing the action (*rev guldstjernen af*)",
-        "Because 'han' is an object form",
-        "Because 'han' is plural",
-        "Because 'han' refers to **guldstjernen**"
-      ]
+      "p": "The subject form is used before the verb (*Jeg, Du, Hun, Vi, De*). Fill in for the boy.",
+      "e": "The boy performs the action → subject form **Han**."
     },
     "gr1_s9": {
       "p": "Which of these nouns from Scene 1 is an *et*-word (neuter)?",
@@ -929,6 +788,94 @@ export const grantraeetEn = {
     "gr2_conn10": {
       "p": "When a *da* time clause comes first, the whole clause counts as position 1 and the main clause starts immediately with the verb (*Da dørene gik op, **løb** børnene ind*). Which sentence follows the same pattern?",
       "e": "Inside the *da*-clause there is normal order (*pigerne tændte*), and right after the comma comes the main verb (**strålede**) in position 2."
+    },
+    "gr3_s9": {
+      "p": "Indefinite singular uses **en** or **et** (*en trappe, et loft*). Which articles fit *___ hjørne* and *___ mus*?",
+      "e": "It is **et hjørne** (*et*-word) and **en mus** (*en*-word)."
+    },
+    "gr3_s10": {
+      "p": "In the definite singular, the article moves to the end (*en trappe → trappen, et loft → loftet*). What is the definite form of *en gård* and *et hjørne*?",
+      "e": "*En gård → **gården***. When the word already ends in *-e*, only **-t** is added: *et hjørne → **hjørnet***."
+    },
+    "gr3_v7": {
+      "p": "In the present tense, Danish verbs normally add **-r** (*at juble → jubler, at se → ser*). Complete in the present tense with *at begynde*.",
+      "e": "The present tense of *at begynde* is **begynder**."
+    },
+    "gr3_v8": {
+      "p": "Many regular verbs add **-ede** in the past tense (*at danse → dansede, at sukke → sukkede*). What is the past tense of *at kigge* and *at åbne*?",
+      "e": "Both verbs take **-ede**: **kiggede** and **åbnede**."
+    },
+    "gr3_v9": {
+      "p": "Danish often uses the **present tense + a time expression** about the future (*I morgen rejser vi*). Complete the tree's thought with *at plante*.",
+      "e": "*Til foråret* points ahead, and the verb is in the present tense: **planter**."
+    },
+    "gr3_v10": {
+      "p": "An unreal wish about the past can start with **Havde + subject + bare + past participle** (*Havde jeg bare lyttet!*). Which sentence is correct?",
+      "e": "**Havde jeg bare glædet mig** = a wish that the past had been different. *Glædet* is the past participle of *at glæde*."
+    },
+    "gr3_a7": {
+      "p": "Even after *være / blive*, the adjective agrees in number (*Grenen er grøn → Grenene er grønne*). Fill in with *gul* and *vissen*.",
+      "e": "*Grenene* is plural → **gule**. *Vissen* becomes **visne** in the plural (like *gammel → gamle*)."
+    },
+    "gr3_a8": {
+      "p": "After *være*, *et*-words take **-t** (*Loftet var mørkt*). Fill in with *grim* and *gammel*.",
+      "e": "*Et juletræ* is an *et*-word → **grimt … gammelt**."
+    },
+    "gr3_a9": {
+      "p": "Some adjectives compare irregularly (*god – bedre – bedst, stor – større – størst*). How does *gammel* compare?",
+      "e": "*Gammel* is irregular: **gammel – ældre – ældst**."
+    },
+    "gr3_a10": {
+      "p": "After *den / det / de*, the superlative takes **-e** (*det højeste træ*). Fill in with *smuk*.",
+      "e": "*Smuk – smukkere – smukkest* (double *k*), and after **den** the superlative takes **-e**: **den smukkeste**."
+    },
+    "gr3_adv7": {
+      "p": "When something happens after a long wait, Danish uses a special time adverb. Complete sentence 5.",
+      "e": "**endelig** = at last, after a long wait (the tree had waited all winter)."
+    },
+    "gr3_adv8": {
+      "p": "Direction adverbs show exact movement (*løb ud i gården, tog gaven ned fra grenen*). Fill in the two blanks.",
+      "e": "**hen til** = movement towards something; **rev af** = tore off from the top."
+    },
+    "gr3_adv9": {
+      "p": "In a subordinate clause, short adverbs like *ikke* and *aldrig* stand **before** the verb (*…, fordi han ikke kom*). Which sentence is correct?",
+      "e": "After *hvor* it is a subordinate clause: subject (**der**) + **aldrig** + verb (**kom**)."
+    },
+    "gr3_adv10": {
+      "p": "When a time phrase comes first, the subject follows the verb, and a short object pronoun stands **before** the small adverb (*I morgen ser jeg dig nok*). Which sentence is correct?",
+      "e": "Position 1: *Til foråret* · position 2: **planter** · subject **de** · pronoun **mig** · adverb **sikkert**."
+    },
+    "gr3_pro7": {
+      "p": "The pronoun follows the noun's gender (*en mus → den*). Fill in for the fir tree.",
+      "e": "*Et grantræ* is an *et*-word → **det**."
+    },
+    "gr3_pro8": {
+      "p": "A plural subject stands before the verb, and an object after a preposition follows the noun's gender (*Pigerne så på stjernen, og de pegede på den*). Fill in the two blanks.",
+      "e": "The mice are the subject → **De**. The tree (*et*-word) is the object after *til* → **det**."
+    },
+    "gr3_pro9": {
+      "p": "*der* can only be the **subject** of a relative clause, while *som* can be both subject and **object**. Fill in the two blanks.",
+      "e": "First clause: the boy is the subject → **der**. Second: the gold star is the object → **som**."
+    },
+    "gr3_pro10": {
+      "p": "When *hvem* or *hvad* is the subject of an indirect question, Danish inserts *der* (*Jeg ved, hvem der kommer*). Which line is correct?",
+      "e": "*hvad* is the subject of *sidder* → **hvad der sidder**."
+    },
+    "gr3_conn7": {
+      "p": "When several actions are listed, an addition word links the last one. Complete sentence 1.",
+      "e": "**og** links the last action in the series: kom + tog + slæbte."
+    },
+    "gr3_conn8": {
+      "p": "When the second part explains *why* (result ◀══ cause), Danish uses a cause word. Fill in.",
+      "e": "**fordi** (because) gives the reason: no sunlight ever came."
+    },
+    "gr3_conn10": {
+      "p": "When the second part is the *result* of the first (cause ══▶ result), Danish uses a result word. Fill in.",
+      "e": "**så** shows the result: the tree was withered ══▶ the farmhand chopped it."
+    },
+    "gr3_conn9": {
+      "p": "In the main clause, *ikke* comes after the verb and a short pronoun (*Han vaskede sig ikke*); in a *mens* clause the subject comes before the verb (*mens han spiste*). Which sentence is correct?",
+      "e": "Main clause: **glædede sig ikke**. Subordinate clause: **mens det stod** (subject before verb)."
     }
   },
   "reflection": {

@@ -128,20 +128,20 @@ Reference-implementering: `src/components/KlodsHansVisualSentence1Lab.js` (*»fa
 
 ## 7. Opgaver til scenen — Rumligt Scenediagram + To-lags struktur (`1. Ord` & `2. Sætningsdele`)
 
+### 7.0 Tre pædagogiske kerneprincipper ved generering af *Opgaver til scenen* (OBLIGATORISK)
+1. **Naturlig progression (A1 → B2 uden niveau-mærkater):** Opgaverne i hver grammatikkategori vokser glidende i sværhedsgrad fra **A1 (DU1, modul 3)** i de første tre opgaver til **B-niveau (DU3, modul 4)** til sidst — uden synlige niveau-mærkater på opgavekortene.
+2. **Mønstret i spørgsmålet, aldrig svaret:** Spørgsmålet viser mønstret eller reglen med andre eksempler fra scenen, men selve svaret må aldrig stå i spørgsmålet.
+3. **Aktiv grammatikbrug frem for fagudtryk:** Opgaverne skal træne kursisten i selv at bruge grammatikken i konkrete danske sætninger og former — ikke være en gættekonkurrence i grammatiske fagudtryk (svarmulighederne er derfor som hovedregel rene danske sætninger/former uden `optionsEn`).
+
 Inde i `.hc-tasks-drawer` → `.hc-section-tasks` møder kursisten først omskifteren **`1. Ord` / `2. Sætningsdele`** og lige under den et **rumligt Scenediagram** (nøglesætningsbro), som følger det aktive lag:
 
 ### 7.1 Rumligt Scenediagram / Nøglesætningsbro (`src/components/KlodsHansKeySentenceBridge.js`)
-- Placerer **én central nøglesætning** fra scenen rumligt på en **perspektiv-teaterscene (SVG)** i stedet for en flad lineær række (reference i Del 1: *»En dag fortalte den gamle far dem …«*):
-  - **Bagtæppe (plads 1):** *Tid* (`En dag`)
-  - **Venstre scene (plads 3):** *Person* (`den gamle far` — i `1. Ord` opdelt i 3 klikbare del-brikker: *Bestemmer* · *Beskrivelse* · *Person*)
-  - **Midtscene i spotlys (V2):** *Aktivitet* (`fortalte`) med handlingspile `Person → Aktivitet → Modtager`
-  - **Højre scene (plads 4):** *Modtager* (`dem`)
-  - **Scenekant nederst:** Viser overgangen fra den mentale scene til dansk V2-rækkefølge (`1. En dag → 2. fortalte → 3. den gamle far → 4. dem`).
+- **Default skjult (`collapsed = true`):** Scenediagrammet starter altid sammenfoldet (`Vis scene`), så opgaveområdet forbliver roligt, indtil brugeren selv folder det ud.
+- Placerer **én central nøglesætning** fra scenen rumligt på en **perspektiv-teaterscene (SVG)** med tydelig kontrast mellem ligefrem ordstilling i Lag 1 og inversion i Lag 2:
+  - **I `1. Ord` (normal, ligefrem ordstilling — SVO):** `1. Subjekt → 2. Verbum → 3. Objekt → 4. Tid` (fx `1. Mændene → 2. fældede → 3. det unge grantræ → 4. en decemberdag`). Ordene står på rent dansk; klik på et element hopper direkte til ordklasse-fanen.
+  - **I `2. Sætningsdele` (inversion — Tid/Sted først → V2):** `1. Tid → 2. Verbum (V2) → 3. Subjekt → 4. Objekt` (fx `1. En decemberdag → 2. fældede → 3. mændene → 4. det unge grantræ`). Samme sætning vises som 4 samlede sætningsled med oversatte blokke på brugerens sprog, og klik på et felt farvelægger den tilhørende ordklasse i eventyrteksten ovenfor.
 - **De 6 kognitive funktioner på brugerens sprog (18 sprog inkl. RTL):** *Tid · Aktivitet · Bestemmer · Beskrivelse · Person · Modtager* (på engelsk: *Time · Action · Determiner · Description · Person · Receiver*).
-- **To tilstande:**
-  - I **`1. Ord`**: Ordene står på rent dansk; klik på et element på scenen hopper direkte til ordklasse-fanen.
-  - I **`2. Sætningsdele`**: Samme sætning vises som 4 samlede sætningsled med oversatte blokke på brugerens sprog, og klik på et felt på scenen farvelægger den tilhørende ordklasse i eventyrteksten ovenfor.
-- Kan foldes sammen med `Skjul` / `Vis scene`.
+- Kan foldes ud og sammen med `Vis scene` / `Skjul`.
 
 ### 7.2 Lag 1 (`1. Ord`) — Interaktive grammatikdiagrammer, Hjælpe-spejl & Billed-ankre
 - **Faner:** *Visuel detektiv* (korte, konkrete spørgsmål uden teksttunge blokke) + 5 ordklasse-faner (*Substantiver, Verber, Adjektiver, Adverbier, Pronominer*).
@@ -162,8 +162,8 @@ Inde i `.hc-tasks-drawer` → `.hc-section-tasks` møder kursisten først omskif
 - 4 populært navngivne kategorier:
   1. **Hvem & Handling** *(Subjekt & Verbal)*
   2. **Navne-pakker** *(Adjektiv + navneord)*
-  3. **Sted & Tid** *(Præpositionsfraser & V2)*
-  4. **Uddybninger (`som`/`der`)** *(Relativsætninger)*
+  3. **Inversion: Tid & Sted (V2)** *(Tid/sted først → verbum låst på plads 2 — skal altid indeholde flere `v2_flip`-inversionsopgaver for scenen)*
+  4. **Uddybninger (`som`/`der`/`for`/`at`)** *(Relativ- & ledsætninger)*
 - **Aktiv tekst-farvelægning ovenfor:**
   - Skift af underfane farvelægger de tilhørende ordklasser sammensat i eventyrteksten (`parts_hvem_handling`, `parts_navne_pakker`, `parts_sted_tid`, `parts_uddybninger`).
   - Klik på en konkret opgaveklods (fx `den gamle far`, `fortalte`, `En dag`, `, som havde tre sønner`) fremhæver desuden **den præcise frase/ordene** oppe i eventyrteksten i rollens farve (`.hc-parts-phrase-match`).

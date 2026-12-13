@@ -9397,7 +9397,8 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "**et grantræ** er et **et-ord** (intetkøn). De andre er **en-ord**: *en vogn*, *en stue* og *en sol*.",
-                "explanationEn": "**et grantræ** is a neuter noun (*et*-word). The others are *en*-words: *en vogn*, *en stue*, and *en sol*."
+                "explanationEn": "**et grantræ** is a neuter noun (*et*-word). The others are *en*-words: *en vogn*, *en stue*, and *en sol*.",
+                "diagramFocus": "et_ord"
               },
               {
                 "id": "gr1_s5",
@@ -9414,7 +9415,8 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "**et grantræ** er et **et-ord** (intetkøn). I bestemt form flytter **-et** bag på ordet: **grantræet**.",
-                "explanationEn": "**et grantræ** is a neuter noun (*et*-word), so **-et** attaches to the end: **grantræet**."
+                "explanationEn": "**et grantræ** is a neuter noun (*et*-word), so **-et** attaches to the end: **grantræet**.",
+                "diagramFocus": "move_et"
               },
               {
                 "id": "gr1_s3",
@@ -9431,7 +9433,8 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Når vi allerede kender figuren (*en hare*), skifter dansk til bestemt form (**Haren** — fordi *hare* er et en-ord).",
-                "explanationEn": "Once the character (*en hare*) is known, Danish switches to the definite form (**Haren** — since *hare* is an *en*-word)."
+                "explanationEn": "Once the character (*en hare*) is known, Danish switches to the definite form (**Haren** — since *hare* is an *en*-word).",
+                "diagramFocus": "ny_til_kendt"
               },
               {
                 "id": "gr1_s8",
@@ -9448,7 +9451,8 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "En-ord der ender på -e bøjes regelmæssigt: **en hare → haren → harer → harerne**.",
-                "explanationEn": "*En*-words ending in *-e* inflect regularly: **en hare → haren → harer → harerne**."
+                "explanationEn": "*En*-words ending in *-e* inflect regularly: **en hare → haren → harer → harerne**.",
+                "diagramFocus": "flertal"
               },
               {
                 "id": "gr1_s7",
@@ -9465,7 +9469,8 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Både **et barn → børn** og **en mand → mænd** har uregelmæssigt flertal med vokalskifte.",
-                "explanationEn": "Both **et barn → børn** and **en mand → mænd** have irregular vowel-change plurals."
+                "explanationEn": "Both **et barn → børn** and **en mand → mænd** have irregular vowel-change plurals.",
+                "diagramFocus": "flertal"
               },
               {
                 "id": "gr1_s6",
@@ -9482,7 +9487,8 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Korte et-ord som **et år** og **et bær** får ingen endelse i ubestemt flertal: *et år → tre år → årene*.",
-                "explanationEn": "Short neuter nouns like **et år** and **et bær** take no ending in the indefinite plural: *et år → tre år → årene*."
+                "explanationEn": "Short neuter nouns like **et år** and **et bær** take no ending in the indefinite plural: *et år → tre år → årene*.",
+                "diagramFocus": "flertal"
               },
               {
                 "id": "gr1_s10",
@@ -9499,7 +9505,8 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "*et træ* giver **et fyrretræ**, og *en stråle* giver **en solstråle** — det er altid sidste led, der styrer kønnet.",
-                "explanationEn": "*et træ* gives **et fyrretræ**, and *en stråle* gives **en solstråle** — the final part always decides the gender."
+                "explanationEn": "*et træ* gives **et fyrretræ**, and *en stråle* gives **en solstråle** — the final part always decides the gender.",
+                "diagramFocus": "et_ord"
               },
               {
                 "id": "gr1_s11",
@@ -9516,7 +9523,8 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "**solskin** og **luft** er utællelige stofnavne, og **børn** og **bær** står i ubestemt flertal — alle fire står uden *en / et*.",
-                "explanationEn": "**solskin** and **luft** are uncountable mass nouns, and **børn** and **bær** are indefinite plurals — all four take no *en / et*."
+                "explanationEn": "**solskin** and **luft** are uncountable mass nouns, and **børn** and **bær** are indefinite plurals — all four take no *en / et*.",
+                "diagramFocus": "ubestemt"
               },
               {
                 "id": "gr1_s12",
@@ -9533,7 +9541,8 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Dansk undgår dobbeltbestemthed: *skoven* → **den mørke skov**, og *træerne* → **de gamle træer**.",
-                "explanationEn": "Danish avoids double definiteness: *skoven* → **den mørke skov**, and *træerne* → **de gamle træer**."
+                "explanationEn": "Danish avoids double definiteness: *skoven* → **den mørke skov**, and *træerne* → **de gamle træer**.",
+                "diagramFocus": "bestemt"
               },
               {
                 "id": "gr1_s1",
@@ -9556,7 +9565,8 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Mod forventning bruges **bestemt form** (*skoven*) allerede i første sætning — et klassisk fortællegreb, fordi alle kender en skov, så vi straks føler os midt i eventyret.",
-                "explanationEn": "Using the **definite form** (*skoven*) right away is a classic storytelling trick: everyone knows **en skov**, pulling the reader straight into the scene."
+                "explanationEn": "Using the **definite form** (*skoven*) right away is a classic storytelling trick: everyone knows **en skov**, pulling the reader straight into the scene.",
+                "diagramFocus": "bestemt"
               }
             ]
           },

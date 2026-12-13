@@ -1165,8 +1165,35 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             return box;
         }
 
-        function renderNounDefinitenessDiagram() {
+        function renderNounDefinitenessDiagram(activeQ = null) {
             const parentCard = tasksWrap.closest('.hc-section-card');
+            const focusZone = (activeQ && activeQ.diagramFocus) ? activeQ.diagramFocus : null;
+            const buildNounFocusRingSvg = (zone) => {
+                if (!zone) return '';
+                const ringStyle = 'fill="rgba(251, 191, 36, 0.09)" stroke="#fbbf24" stroke-width="2.4" class="hc-diagram-focus-ring"';
+                if (zone === 'et_ord') {
+                    return `<rect x="26" y="86" width="198" height="31" rx="10" ${ringStyle}/>`;
+                }
+                if (zone === 'move_et') {
+                    return `
+                        <rect x="247" y="42" width="66" height="50" rx="10" ${ringStyle}/>
+                        <rect x="434" y="86" width="80" height="31" rx="10" ${ringStyle}/>
+                    `;
+                }
+                if (zone === 'ny_til_kendt') {
+                    return `<rect x="246" y="40" width="68" height="54" rx="12" ${ringStyle}/>`;
+                }
+                if (zone === 'flertal') {
+                    return `<rect x="24" y="114" width="512" height="23" rx="9" ${ringStyle}/>`;
+                }
+                if (zone === 'ubestemt') {
+                    return `<rect x="6" y="4" width="242" height="138" rx="13" ${ringStyle}/>`;
+                }
+                if (zone === 'bestemt') {
+                    return `<rect x="312" y="4" width="242" height="138" rx="13" ${ringStyle}/>`;
+                }
+                return '';
+            };
             const forms = [
                 {
                     id: 'ubestemt',
@@ -1261,6 +1288,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     <rect x="476" y="92" width="32" height="20" rx="5" fill="${isBestemt ? '#22c55e' : '#1e293b'}" stroke="${isBestemt ? '#86efac' : '#22c55e'}" stroke-width="1.2"/>
                     <text x="492" y="106" text-anchor="middle" fill="${isBestemt ? '#052e16' : '#86efac'}" font-size="11" font-weight="800">-et</text>
                     <text x="433" y="129" text-anchor="middle" fill="#86efac" font-size="9.5" font-weight="700">${isEn ? 'Plural: hestene · gederne' : 'Flertal: hestene · gederne'}</text>
+                    ${buildNounFocusRingSvg(focusZone)}
                 </svg>
                 <div class="hc-tense-btns">
                     ${forms.map(f => `
@@ -1897,8 +1925,13 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             const catData = section.tasks[activeCatKey];
             if (!catData || !catData.questions || catData.questions.length === 0) return;
 
+            const unlocked = getUnlockedQuestions(activeCatKey);
+            const totalQ = catData.questions.length;
+            const qIdx = currentQuestionIdx[activeCatKey];
+            const activeQ = (qIdx < unlocked.length) ? unlocked[qIdx] : null;
+
             if (activeCatKey === 'substantiver') {
-                panelHolder.appendChild(renderNounDefinitenessDiagram());
+                panelHolder.appendChild(renderNounDefinitenessDiagram(activeQ));
             } else if (activeCatKey === 'verber') {
                 panelHolder.appendChild(renderVerbTenseDiagram());
             } else if (activeCatKey === 'adjektiver') {
@@ -1910,10 +1943,6 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             } else if (activeCatKey === 'sammenhaeng') {
                 panelHolder.appendChild(renderConnectorDiagram());
             }
-
-            const unlocked = getUnlockedQuestions(activeCatKey);
-            const totalQ = catData.questions.length;
-            const qIdx = currentQuestionIdx[activeCatKey];
 
             const panel = document.createElement('div');
             panel.className = 'hc-task-panel';
@@ -5045,6 +5074,10 @@ function injectStyles() {
         }
         .hc-diagram-mirror-pulse {
             animation: hcDiagramMirrorPulse 0.7s ease;
+        }
+        .hc-diagram-focus-ring {
+            pointer-events: none;
+            filter: drop-shadow(0 0 6px rgba(251, 191, 36, 0.45));
         }
         @keyframes hcDiagramMirrorPulse {
             0% { box-shadow: 0 0 0 0 rgba(126, 196, 206, 0.55); }

@@ -322,7 +322,7 @@ const GRANTRAEET_SCENES = {
  */
 export function createKeySentenceBridge({ storyId = 'klods_hans', sceneIndex = 0, lang = 'da', supportOn = true, onPickCategory = null, onPickPart = null, onSwitchLayer = null } = {}) {
     let mode = 'ord';
-    let collapsed = false;
+    let collapsed = true;
     let activePartKey = null;
     // Følger brugerens valgte app-sprog (eller 'en' ved dansk som støttesprog), når støttesprog er slået til i Opgaver til scenen.
     const userLang = (lang && STAGE_I18N[lang] && lang !== 'da') ? lang : 'en';
@@ -346,11 +346,28 @@ export function createKeySentenceBridge({ storyId = 'klods_hans', sceneIndex = 0
         const isRtl = RTL_LANGS.has(displayLang);
         const dirAttr = isRtl ? 'rtl' : 'ltr';
 
-        const daBackdrop = grScene ? grScene.da.backdrop : (isS2 ? 'Så' : 'En dag');
-        const daActor = grScene ? grScene.da.actor : (isS2 ? 'han (dem)' : 'den gamle far');
+        const daBackdropInv = grScene ? grScene.da.backdrop : (isS2 ? 'Så' : 'En dag');
+        const daActorInv = grScene ? grScene.da.actor : (isS2 ? 'han (dem)' : 'den gamle far');
         const daAction = grScene ? grScene.da.action : (isS2 ? 'viste' : 'fortalte');
         const daReceiver = grScene ? grScene.da.receiver : (isS2 ? 'en død krage' : 'dem');
         const rightChips = grScene ? grScene.da.chips : ['en', 'død', 'krage'];
+
+        // I Lag 1 (1. Ord): normal, ligefrem ordstilling (1. Subjekt -> 2. Verbum -> 3. Objekt -> 4. Tid)
+        // I Lag 2 (2. Sætningsdele): inversion med tid først (1. Tid -> 2. Verbum (V2) -> 3. Subjekt -> 4. Objekt)
+        const capFirst = (s) => s ? s.charAt(0).toUpperCase() + s.slice(1) : s;
+        const lowFirst = (s) => s ? s.charAt(0).toLowerCase() + s.slice(1) : s;
+        const daBackdrop = isParts ? daBackdropInv : lowFirst(daBackdropInv);
+        const daActor = isParts ? daActorInv : capFirst(daActorInv);
+
+        const posBackdrop = isParts ? '1' : '4';
+        const posActor = isParts ? '3' : '1';
+        const posAction = isParts ? 'V2' : '2';
+        const posReceiver = isParts ? '4' : '3';
+
+        const orderSlot1 = isParts ? { text: `1. ${daBackdrop}  →`, color: '#7dd3fc' } : { text: `1. ${daActor}  →`, color: '#86efac' };
+        const orderSlot2 = { text: `2. ${daAction}  →`, color: '#fca5a5' };
+        const orderSlot3 = isParts ? { text: `3. ${daActor}  →`, color: '#86efac' } : { text: `3. ${daReceiver}  →`, color: isRightPackage ? '#86efac' : '#f9a8d4' };
+        const orderSlot4 = isParts ? { text: `4. ${daReceiver}`, color: isRightPackage ? '#86efac' : '#f9a8d4' } : { text: `4. ${daBackdrop}`, color: '#7dd3fc' };
 
         const trBackdrop = grScene ? grScene.en.backdrop : (isS2 ? s2b.backdrop : t.backdrop.block);
         const trActor = grScene ? grScene.en.actor : (isS2 ? s2b.actor : t.actor.block);
@@ -412,9 +429,9 @@ export function createKeySentenceBridge({ storyId = 'klods_hans', sceneIndex = 0
                             <!-- Lille ur-ikon -->
                             <circle cx="164" cy="45" r="10" fill="none" stroke="#7dd3fc" stroke-width="1.5"/>
                             <path d="M 164 39 L 164 45 L 169 47" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round"/>
-                            <!-- Plads-badge 1 -->
+                            <!-- Plads-badge (Tid: 4 i 1. Ord / 1 i 2. Sætningsdele) -->
                             <circle cx="484" cy="30" r="9" fill="rgba(56,189,248,0.18)" stroke="#38bdf8" stroke-width="1"/>
-                            <text x="484" y="33.5" text-anchor="middle" fill="#bae6fd" font-size="9.5" font-weight="800">1</text>
+                            <text x="484" y="33.5" text-anchor="middle" fill="#bae6fd" font-size="9.5" font-weight="800">${posBackdrop}</text>
 
                             <text x="320" y="30" text-anchor="middle" fill="#7dd3fc" font-size="9.8" font-weight="800" letter-spacing="0.04em">${t.backdrop.q}  ·  ${t.backdrop.fn}</text>
                             <text x="320" y="${isParts && isNonDa ? 50 : 55}" text-anchor="middle" fill="#f8fafc" font-size="16" font-weight="800">${daBackdrop}</text>
@@ -427,9 +444,9 @@ export function createKeySentenceBridge({ storyId = 'klods_hans', sceneIndex = 0
                             <!-- Minimalistisk person-silhuet -->
                             <circle cx="54" cy="121" r="4.8" fill="none" stroke="#4ade80" stroke-width="1.5"/>
                             <path d="M 46 134 C 46 129, 62 129, 62 134" fill="none" stroke="#4ade80" stroke-width="1.5" stroke-linecap="round"/>
-                            <!-- Plads-badge 3 -->
+                            <!-- Plads-badge (Subjekt: 1 i 1. Ord / 3 i 2. Sætningsdele) -->
                             <circle cx="212" cy="118" r="9" fill="rgba(74,222,128,0.16)" stroke="#4ade80" stroke-width="1"/>
-                            <text x="212" y="121.5" text-anchor="middle" fill="#bbf7d0" font-size="9.5" font-weight="800">3</text>
+                            <text x="212" y="121.5" text-anchor="middle" fill="#bbf7d0" font-size="9.5" font-weight="800">${posActor}</text>
 
                             <text x="131" y="121" text-anchor="middle" fill="#86efac" font-size="9.2" font-weight="800" letter-spacing="0.03em">${t.actor.q}</text>
                             <text x="131" y="135" text-anchor="middle" fill="#cbd5e1" font-size="9.5" font-weight="700">${t.actor.fn}</text>
@@ -463,9 +480,9 @@ export function createKeySentenceBridge({ storyId = 'klods_hans', sceneIndex = 0
                         <!-- 3. MIDTSCENE I SPOTLYS: AKTIVITET (V2) -->
                         <g class="hc-stage-slot slot-vrb" data-tab-key="verber" tabindex="0" role="button">
                             <rect x="254" y="96" width="144" height="114" rx="12" fill="#21161a" stroke="#f87171" stroke-width="2"/>
-                            <!-- Plads-badge 2 (V2) -->
+                            <!-- Plads-badge (Verbum: 2 i 1. Ord / V2 i 2. Sætningsdele) -->
                             <rect x="366" y="104" width="24" height="17" rx="5" fill="rgba(248,113,113,0.22)" stroke="#f87171" stroke-width="1"/>
-                            <text x="378" y="116" text-anchor="middle" fill="#fecaca" font-size="9" font-weight="800">V2</text>
+                            <text x="378" y="116" text-anchor="middle" fill="#fecaca" font-size="9" font-weight="800">${posAction}</text>
 
                             <text x="326" y="121" text-anchor="middle" fill="#fca5a5" font-size="8.8" font-weight="800" letter-spacing="0.03em">${t.action.q}</text>
                             <text x="326" y="136" text-anchor="middle" fill="#e2e8f0" font-size="9.8" font-weight="700">${t.action.fn}</text>
@@ -479,9 +496,9 @@ export function createKeySentenceBridge({ storyId = 'klods_hans', sceneIndex = 0
                         <!-- 4. HØJRE SCENE: MODTAGER / TING -->
                         <g class="hc-stage-slot slot-pro" data-tab-key="${rightTab}" tabindex="0" role="button">
                             <rect x="428" y="102" width="184" height="106" rx="11" fill="#211622" stroke="${isRightPackage ? '#4ade80' : '#f472b6'}" stroke-width="1.5" stroke-opacity="0.72"/>
-                            <!-- Plads-badge 4 -->
+                            <!-- Plads-badge (Objekt: 3 i 1. Ord / 4 i 2. Sætningsdele) -->
                             <circle cx="596" cy="118" r="9" fill="${isRightPackage ? 'rgba(74,222,128,0.16)' : 'rgba(244,114,182,0.16)'}" stroke="${isRightPackage ? '#4ade80' : '#f472b6'}" stroke-width="1"/>
-                            <text x="596" y="121.5" text-anchor="middle" fill="${isRightPackage ? '#bbf7d0' : '#fbcfe8'}" font-size="9.5" font-weight="800">4</text>
+                            <text x="596" y="121.5" text-anchor="middle" fill="${isRightPackage ? '#bbf7d0' : '#fbcfe8'}" font-size="9.5" font-weight="800">${posReceiver}</text>
 
                             <text x="520" y="121" text-anchor="middle" fill="${isRightPackage ? '#86efac' : '#f9a8d4'}" font-size="9.2" font-weight="800" letter-spacing="0.03em">${rightQ}</text>
                             <text x="520" y="135" text-anchor="middle" fill="#cbd5e1" font-size="9.5" font-weight="700">${rightFn}</text>
@@ -509,13 +526,13 @@ export function createKeySentenceBridge({ storyId = 'klods_hans', sceneIndex = 0
                             `}
                         </g>
 
-                        <!-- SCENEKANT: Dansk V2-rækkefølge (fra rumlig scene til dansk sætning) -->
+                        <!-- SCENEKANT: Dansk ordstilling (normal i 1. Ord · inversion V2 i 2. Sætningsdele) -->
                         <rect x="6" y="236" width="628" height="36" rx="9" fill="#131922" stroke="rgba(203,213,225,0.12)" stroke-width="1"/>
-                        <text x="20" y="258" fill="#94a3b8" font-size="10" font-weight="700">${t.orderLabel}</text>
-                        <text x="192" y="258" fill="#7dd3fc" font-size="10.5" font-weight="700">1. ${daBackdrop}  →</text>
-                        <text x="318" y="258" fill="#fca5a5" font-size="11" font-weight="800">2. ${daAction}  →</text>
-                        <text x="424" y="258" fill="#86efac" font-size="10.5" font-weight="700">3. ${daActor}  →</text>
-                        <text x="522" y="258" fill="${isRightPackage ? '#86efac' : '#f9a8d4'}" font-size="10.5" font-weight="700">4. ${daReceiver}</text>
+                        <text x="18" y="258" fill="#94a3b8" font-size="9.6" font-weight="700">${t.orderLabel}</text>
+                        <text x="172" y="258" fill="${orderSlot1.color}" font-size="10.2" font-weight="700">${orderSlot1.text}</text>
+                        <text x="292" y="258" fill="${orderSlot2.color}" font-size="10.6" font-weight="800">${orderSlot2.text}</text>
+                        <text x="388" y="258" fill="${orderSlot3.color}" font-size="10.2" font-weight="700">${orderSlot3.text}</text>
+                        <text x="518" y="258" fill="${orderSlot4.color}" font-size="10.2" font-weight="700">${orderSlot4.text}</text>
                     </svg>
                 </div>
 

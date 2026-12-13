@@ -428,8 +428,8 @@ const GRANTRAEET_PARTS_BY_SCENE = {
         },
         {
             key: 'sted_tid',
-            label: 'Sted & Tid (V2)',
-            subLabel: 'Adverbial + verbum',
+            label: 'Inversion: Tid & Sted (V2)',
+            subLabel: 'Tid/sted først → verbum på plads 2',
             tasks: [
                 {
                     id: 'gr1_st_1',
@@ -466,6 +466,32 @@ const GRANTRAEET_PARTS_BY_SCENE = {
                     ],
                     feedbackOk: 'Rigtigt: »En kold decemberdag fældede mændene det unge grantræ.« — verbet er låst på plads 2.',
                     feedbackNo: 'Husk V2: »fældede« skal komme lige efter »En kold decemberdag«.'
+                },
+                {
+                    id: 'gr1_st_4',
+                    kind: 'v2_flip',
+                    instruction: 'Flyt tidsleddet »Hvert år« forrest i sætningen (inversion):',
+                    baseChunks: ['Grantræet', 'voksede', 'lidt højere', 'hvert år'],
+                    choices: [
+                        { label: 'Hvert år voksede grantræet lidt højere.', isCorrect: true },
+                        { label: 'Hvert år grantræet voksede lidt højere.', isCorrect: false },
+                        { label: 'Hvert år voksede lidt højere grantræet.', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt: »Hvert år voksede grantræet lidt højere.« — tid på plads 1, verbet på plads 2 og subjektet på plads 3.',
+                    feedbackNo: 'Husk inversion: først »Hvert år« (1), så verbet »voksede« (2), så subjektet »grantræet« (3).'
+                },
+                {
+                    id: 'gr1_st_5',
+                    kind: 'v2_flip',
+                    instruction: 'Flyt tidsleddet »Om vinteren« forrest i sætningen (inversion):',
+                    baseChunks: ['Sneen', 'lå', 'hvid og kold i skoven', 'om vinteren'],
+                    choices: [
+                        { label: 'Om vinteren lå sneen hvid og kold i skoven.', isCorrect: true },
+                        { label: 'Om vinteren sneen lå hvid og kold i skoven.', isCorrect: false },
+                        { label: 'Om vinteren lå hvid og kold sneen i skoven.', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt: »Om vinteren lå sneen hvid og kold i skoven.« — verbet »lå« står fast på plads 2.',
+                    feedbackNo: 'Husk inversion: verbet (»lå«) skal stå på plads 2 lige efter »Om vinteren«, og subjektet (»sneen«) på plads 3.'
                 }
             ]
         },

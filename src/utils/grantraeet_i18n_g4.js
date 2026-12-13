@@ -41,7 +41,7 @@ export const grantraeetG4 = {
       "s1_verber": "使用上方的时间轴，练习场景 1 中的现在时、过去时、情态动词、现在完成时、被动语态和愿望表达：",
       "s1_adjektiver": "使用上方的形容词图表，练习场景 1 中的原形、-t、-e、比较级和特殊模式：",
       "s1_adverbier": "使用上方的 4 种功能图表，在场景 1 中练习地点、时间、程度与方式、小词以及词序：",
-      "s1_pronominer": "在场景 1 和新句子中练习主格与宾格、den 与 det 以及反身代词：",
+      "s1_pronominer": "在场景 1 中练习主格、宾格、词性、反身代词、'der' 以及语篇衔接：",
       "s2_detektiv": "观察平安夜客厅插图，并用丹麦语回答：",
       "s2_substantiver": "第 1–4 题练习为什么场景 2 的文本使用定指或不定形式。第 5–8 题练习名词变格：",
       "s2_verber": "使用上方的时间轴，练习场景 2 中的过去时 (←)、将来时和被动语态：",
@@ -471,6 +471,46 @@ export const grantraeetG4 = {
       "gr1_pro6": {
         "p": "为两个空格选择正确的主格和宾格代词：",
         "e": "先是 *mødte* 后的宾格形式 (**mig**)，然后是 *gik* 前的主格形式 (**vi**)。"
+      },
+      "gr1_pro7": {
+        "p": "在第 7 句和第 8 句中：为什么丹麦语在 *år* 前用 **hvert**，而在 *vinter* 前用 **hver**、在 *ungdom* 前用 **din**？",
+        "o": [
+          "因为 'et år' 是 *et* 类词（*-t*：*hvert år, dit år*），而 'en vinter' 和 'en ungdom' 是 *en* 类词（*hver vinter, din ungdom*）",
+          "因为 'år' 是复数",
+          "因为 'hvert' 只用于过去时",
+          "因为 'din' 只用来指代树木"
+        ],
+        "e": "*hver/hvert* 和 *din/dit* 都需要与名词的词性保持一致：*en* 类词 → *hver vinter, din ungdom*；*et* 类词 → *hvert år, dit liv*。"
+      },
+      "gr1_pro8": {
+        "p": "在第 9 句和第 10 句中（*nogle træer*，*nogle mænd*）：书面丹麦语什么时候用 **nogle** 而不是 **nogen**？",
+        "o": [
+          "'nogle' 用于不确定的复数数量（一些/几个），而 'nogen' 用于疑问句、否定句和单数",
+          "'nogle' 只用于单数",
+          "'nogen' 只用来指代动物",
+          "书面丹麦语中对 'nogle' 和 'nogen' 没有规则"
+        ],
+        "e": "在书面丹麦语中：**nogle** = 复数中的“几个/一些”（*nogle træer, nogle mænd*）；**nogen** = 用于疑问句、否定句或表示“任何人/任何”（*Kom der nogen?*）。"
+      },
+      "gr1_pro9": {
+        "p": "在第 1、4 和 9 句中（*stod der et lille, smukt grantræ*，*kom der børn*，*Hvad sker der så?*）：**der** 的语法作用是什么？",
+        "o": [
+          "它是一个形式主语（虚主语），用来引出句子后面出现的新的、不定的主语",
+          "它总是特指某一个人",
+          "它是一个表示原因的连词",
+          "它是一个复数形容词"
+        ],
+        "e": "丹麦语使用形式主语 **der** 来引出新的、不定的事物（*stod **der** et grantræ*，*kom **der** børn*），并在 *Hvad sker **der**?* 中充当形式主语。"
+      },
+      "gr1_pro10": {
+        "p": "比较第 2 句中的 **Det**（»Det havde en god plads«）与第 5 句（»Det kunne grantræet slet ikke lide at høre«）和第 6 句（»det gjorde træet så vredt!«）。在第 5 句和第 6 句中，**det** 回指什么？",
+        "o": [
+          "整句引语或整个事件（**børnene** 说的话 / **haren** 从它上方跳过这件事）——而不仅仅是一个名词",
+          "在所有三个句子中都指 **Grantræet** 本身",
+          "在所有三个句子中都指 **En lille hare**",
+          "装着 **bær** 的 **Kurvene**"
+        ],
+        "e": "在第 2 句中，**Det** 指代一个名词（*et grantræ*）；而在第 5 句和第 6 句中，**det** 回指**整句引语或整个事件**——这是丹麦语中重要的语篇衔接手段。"
       },
       "gr1_conn1": {
         "p": "在第 8 句中：**men** 在这里起什么语法作用？",
@@ -1325,7 +1365,7 @@ export const grantraeetG4 = {
       "s1_verber": "Dùng trục thời gian phía trên để luyện thì hiện tại, quá khứ, động từ khuyết thiếu, hiện tại hoàn thành, bị động và câu ước trong Cảnh 1:",
       "s1_adjektiver": "Dùng sơ đồ tính từ phía trên để luyện dạng nguyên thể, -t, -e, so sánh và các mẫu đặc biệt trong Cảnh 1:",
       "s1_adverbier": "Dùng sơ đồ 4 vai trò phía trên để luyện tập Nơi chốn, Thời gian, Mức độ & cách thức, Từ nhỏ và trật tự từ trong Cảnh 1:",
-      "s1_pronominer": "Luyện chủ ngữ vs. tân ngữ, den vs. det và đại từ phản thân trong Cảnh 1 và các câu mới:",
+      "s1_pronominer": "Luyện đại từ chủ ngữ, tân ngữ, giống danh từ, đại từ phản thân, 'der' và liên kết văn bản trong Cảnh 1:",
       "s2_detektiv": "Hãy nhìn vào bức tranh phòng khách đêm Giáng Sinh và trả lời bằng tiếng Đan Mạch:",
       "s2_substantiver": "Câu 1–4 luyện TẠI SAO văn bản dùng dạng xác định hay bất định trong Cảnh 2. Câu 5–8 luyện biến cách danh từ:",
       "s2_verber": "Dùng trục thời gian phía trên để luyện thì quá khứ (←), tương lai và bị động trong Cảnh 2:",
@@ -1755,6 +1795,46 @@ export const grantraeetG4 = {
       "gr1_pro6": {
         "p": "Chọn đại từ chủ ngữ và tân ngữ đúng cho hai chỗ trống:",
         "e": "Đầu tiên là dạng tân ngữ sau *mødte* (**mig**), sau đó là dạng chủ ngữ trước *gik* (**vi**)."
+      },
+      "gr1_pro7": {
+        "p": "Trong câu 7 và 8: tại sao tiếng Đan Mạch dùng **hvert** với *år*, nhưng lại dùng **hver** với *vinter* và **din** với *ungdom*?",
+        "o": [
+          "Vì 'et år' là từ loại *et* (*-t*: *hvert år, dit år*), còn 'en vinter' và 'en ungdom' là từ loại *en* (*hver vinter, din ungdom*)",
+          "Vì 'år' là số nhiều",
+          "Vì 'hvert' chỉ dùng ở thì quá khứ",
+          "Vì 'din' chỉ dùng khi nói về cây cối"
+        ],
+        "e": "Cả *hver/hvert* và *din/dit* đều phải hợp giống với danh từ: từ loại *en* → *hver vinter, din ungdom*; từ loại *et* → *hvert år, dit liv*."
+      },
+      "gr1_pro8": {
+        "p": "Trong câu 9 và 10 (*nogle træer*, *nogle mænd*): khi nào tiếng Đan Mạch viết dùng **nogle** thay vì **nogen**?",
+        "o": [
+          "'nogle' dùng cho số lượng số nhiều không xác định (một vài/một số), còn 'nogen' dùng trong câu hỏi, câu phủ định và số ít",
+          "'nogle' chỉ dùng ở số ít",
+          "'nogen' chỉ dùng khi nói về động vật",
+          "Không có quy tắc nào cho 'nogle' và 'nogen' trong tiếng Đan Mạch viết"
+        ],
+        "e": "Trong tiếng Đan Mạch viết: **nogle** = một vài/một số ở số nhiều (*nogle træer, nogle mænd*); **nogen** = dùng trong câu hỏi, câu phủ định, hoặc mang nghĩa *bất kỳ ai/bất kỳ* (*Kom der nogen?*)."
+      },
+      "gr1_pro9": {
+        "p": "Trong câu 1, 4 và 9 (*stod der et lille, smukt grantræ*, *kom der børn*, *Hvad sker der så?*): vai trò ngữ pháp của **der** là gì?",
+        "o": [
+          "Nó là chủ ngữ giả (hình thức) dùng để giới thiệu một chủ ngữ mới, không xác định xuất hiện sau đó trong câu",
+          "Nó luôn chỉ một người cụ thể",
+          "Nó là một liên từ chỉ nguyên nhân",
+          "Nó là một tính từ số nhiều"
+        ],
+        "e": "Tiếng Đan Mạch dùng chủ ngữ giả **der** để giới thiệu một đối tượng mới và không xác định (*stod **der** et grantræ*, *kom **der** børn*) và làm chủ ngữ hình thức trong *Hvad sker **der**?*"
+      },
+      "gr1_pro10": {
+        "p": "So sánh **Det** trong câu 2 (»Det havde en god plads«) với câu 5 (»Det kunne grantræet slet ikke lide at høre«) và câu 6 (»det gjorde træet så vredt!«). Trong câu 5 và 6, **det** quy chiếu lại điều gì?",
+        "o": [
+          "Cả một câu trích dẫn hoặc sự việc (điều **børnene** nói / việc **haren** nhảy qua nó) — không chỉ một danh từ đơn lẻ",
+          "Chính **Grantræet** trong cả ba câu",
+          "**En lille hare** trong cả ba câu",
+          "**Kurvene** đựng **bær**"
+        ],
+        "e": "Trong câu 2, **Det** chỉ một danh từ (*et grantræ*), còn trong câu 5 và 6, **det** quy chiếu lại **cả một câu trích dẫn hoặc sự việc** — một phương tiện liên kết văn bản quan trọng trong tiếng Đan Mạch."
       },
       "gr1_conn1": {
         "p": "Ở câu 8: từ **men** có vai trò ngữ pháp gì ở đây?",
@@ -2609,7 +2689,7 @@ export const grantraeetG4 = {
       "s1_verber": "ใช้เส้นเวลาด้านบนเพื่อฝึกปัจจุบันกาล อดีตกาล กริยาช่วย ปัจจุบันกาลสมบูรณ์ รูปถูกกระทำ และประโยคแสดงความปรารถนาในฉากที่ 1:",
       "s1_adjektiver": "ใช้แผนภาพคำคุณศัพท์ด้านบนเพื่อฝึกรูปเดิม, -t, -e, การเปรียบเทียบ และรูปแบบพิเศษในฉากที่ 1:",
       "s1_adverbier": "ใช้แผนภาพ 4 บทบาทด้านบนเพื่อฝึกสถานที่ เวลา ระดับและลักษณะ คำเล็กๆ และการเรียงลำดับคำในฉากที่ 1:",
-      "s1_pronominer": "ฝึกประธานเทียบกับกรรม, den เทียบกับ det และสรรพนามสะท้อนในฉากที่ 1 และประโยคใหม่:",
+      "s1_pronominer": "ฝึกสรรพนามประธาน, กรรม, เพศของคำนาม, สรรพนามสะท้อน, 'der' และความเชื่อมโยงของข้อความในฉากที่ 1:",
       "s2_detektiv": "ดูภาพห้องนั่งเล่นคืนวันคริสต์มาสอีฟ แล้วตอบเป็นภาษาเดนมาร์ก:",
       "s2_substantiver": "ข้อ 1–4 ฝึกเหตุผลว่าทำไมข้อความในฉากที่ 2 จึงใช้รูปชี้เฉพาะหรือไม่ชี้เฉพาะ ข้อ 5–8 ฝึกการผันคำนาม:",
       "s2_verber": "ใช้เส้นเวลาด้านบนเพื่อฝึกอดีตกาล (←), อนาคตกาล และรูปถูกกระทำในฉากที่ 2:",
@@ -3039,6 +3119,46 @@ export const grantraeetG4 = {
       "gr1_pro6": {
         "p": "เลือกสรรพนามประธานและกรรมที่ถูกต้องสำหรับสองช่องว่าง:",
         "e": "ช่องแรกเป็นรูปกรรมหลัง *mødte* (**mig**) ช่องสองเป็นรูปประธานหน้า *gik* (**vi**)"
+      },
+      "gr1_pro7": {
+        "p": "ในประโยคที่ 7 และ 8: ทำไมภาษาเดนมาร์กใช้ **hvert** กับ *år* แต่ใช้ **hver** กับ *vinter* และ **din** กับ *ungdom*?",
+        "o": [
+          "เพราะ 'et år' เป็นคำประเภท *et* (*-t*: *hvert år, dit år*) ส่วน 'en vinter' และ 'en ungdom' เป็นคำประเภท *en* (*hver vinter, din ungdom*)",
+          "เพราะ 'år' เป็นพหูพจน์",
+          "เพราะ 'hvert' ใช้ในอดีตกาลเท่านั้น",
+          "เพราะ 'din' ใช้กับต้นไม้เท่านั้น"
+        ],
+        "e": "ทั้ง *hver/hvert* และ *din/dit* ต้องผันตามเพศของคำนาม: คำประเภท *en* → *hver vinter, din ungdom*; คำประเภท *et* → *hvert år, dit liv*"
+      },
+      "gr1_pro8": {
+        "p": "ในประโยคที่ 9 และ 10 (*nogle træer*, *nogle mænd*): ภาษาเดนมาร์กเขียนใช้ **nogle** แทน **nogen** เมื่อใด?",
+        "o": [
+          "'nogle' ใช้กับจำนวนพหูพจน์ที่ไม่ระบุแน่ชัด (บางส่วน/หลายอัน) ส่วน 'nogen' ใช้ในประโยคคำถาม ประโยคปฏิเสธ และเอกพจน์",
+          "'nogle' ใช้ในรูปเอกพจน์เท่านั้น",
+          "'nogen' ใช้กับสัตว์เท่านั้น",
+          "ไม่มีกฎสำหรับ 'nogle' และ 'nogen' ในภาษาเดนมาร์กเขียน"
+        ],
+        "e": "ในภาษาเดนมาร์กเขียน: **nogle** = หลาย/บางส่วนในรูปพหูพจน์ (*nogle træer, nogle mænd*); **nogen** = ใช้ในประโยคคำถาม ประโยคปฏิเสธ หรือแปลว่า *ใครสักคน/ใดๆ* (*Kom der nogen?*)"
+      },
+      "gr1_pro9": {
+        "p": "ในประโยคที่ 1, 4 และ 9 (*stod der et lille, smukt grantræ*, *kom der børn*, *Hvad sker der så?*): **der** มีหน้าที่ทางไวยากรณ์อย่างไร?",
+        "o": [
+          "เป็นประธานหลอก (ประธานเชิงรูปแบบ) เพื่อแนะนำประธานใหม่ที่ไม่ชี้เฉพาะซึ่งตามมาภายหลังในประโยค",
+          "ชี้ไปยังบุคคลใดบุคคลหนึ่งโดยเฉพาะเสมอ",
+          "เป็นคำสันธานบอกสาเหตุ",
+          "เป็นคำคุณศัพท์รูปพหูพจน์"
+        ],
+        "e": "ภาษาเดนมาร์กใช้ประธานหลอก **der** เพื่อแนะนำสิ่งใหม่ที่ไม่ชี้เฉพาะ (*stod **der** et grantræ*, *kom **der** børn*) และเป็นประธานเชิงรูปแบบใน *Hvad sker **der**?*"
+      },
+      "gr1_pro10": {
+        "p": "เปรียบเทียบ **Det** ในประโยคที่ 2 (»Det havde en god plads«) กับประโยคที่ 5 (»Det kunne grantræet slet ikke lide at høre«) และประโยคที่ 6 (»det gjorde træet så vredt!«) ในประโยคที่ 5 และ 6 **det** ย้อนกลับไปอ้างถึงอะไร?",
+        "o": [
+          "คำพูดหรือเหตุการณ์ทั้งหมด (สิ่งที่ **børnene** พูด / การที่ **haren** กระโดดข้ามมัน) — ไม่ใช่แค่คำนามคำเดียว",
+          "ตัว **Grantræet** เองในทั้งสามประโยค",
+          "**En lille hare** ในทั้งสามประโยค",
+          "**Kurvene** ที่มี **bær**"
+        ],
+        "e": "ในประโยคที่ 2 **Det** อ้างถึงคำนาม (*et grantræ*) ส่วนในประโยคที่ 5 และ 6 **det** ย้อนกลับไปอ้างถึง **คำพูดหรือเหตุการณ์ทั้งหมด** — ซึ่งเป็นเครื่องมือเชื่อมโยงข้อความสำคัญในภาษาเดนมาร์ก"
       },
       "gr1_conn1": {
         "p": "ในประโยคที่ 8: **men** มีบทบาททางไวยากรณ์อะไรในที่นี้?",
@@ -3893,7 +4013,7 @@ export const grantraeetG4 = {
       "s1_verber": "दृश्य १ मा वर्तमान काल, भूतकाल, सहायक क्रिया (modal verbs), पूर्ण वर्तमान, कर्मवाच्य र इच्छा अभिव्यक्ति अभ्यास गर्न माथिको समयरेखा प्रयोग गर्नुहोस्:",
       "s1_adjektiver": "दृश्य १ मा मूल रूप, -t, -e, तुलना र विशेष ढाँचाहरू अभ्यास गर्न माथिको विशेषण चित्र प्रयोग गर्नुहोस्:",
       "s1_adverbier": "दृश्य १ मा स्थान, समय, मात्रा र तरिका, साना शब्द र पदक्रम अभ्यास गर्न माथिको ४-भूमिका चित्र प्रयोग गर्नुहोस्:",
-      "s1_pronominer": "दृश्य १ र नयाँ वाक्यहरूमा कर्ता बनाम कर्म, den बनाम det र निजवाचक सर्वनाम अभ्यास गर्नुहोस्:",
+      "s1_pronominer": "दृश्य १ मा कर्ता, कर्म, लिङ्ग, निजवाचक सर्वनाम, 'der' र पाठको सङ्गति (cohesion) अभ्यास गर्नुहोस्:",
       "s2_detektiv": "क्रिसमसको अघिल्लो साँझको बैठक कोठाको चित्र हेर्नुहोस् र डेनिसमा उत्तर दिनुहोस्:",
       "s2_substantiver": "प्रश्न १–४ ले दृश्य २ मा किन निश्चित वा अनिश्चित रूप प्रयोग गरियो भन्ने अभ्यास गराउँछ। प्रश्न ५–८ ले नामको रूपान्तरण अभ्यास गराउँछ:",
       "s2_verber": "दृश्य २ मा भूतकाल (←), भविष्यत् काल र कर्मवाच्य अभ्यास गर्न माथिको समयरेखा प्रयोग गर्नुहोस्:",
@@ -4323,6 +4443,46 @@ export const grantraeetG4 = {
       "gr1_pro6": {
         "p": "दुईवटा खाली ठाउँका लागि सही कर्ता र कर्म सर्वनाम छान्नुहोस्:",
         "e": "पहिले *mødte* पछि कर्म रूप (**mig**), अनि *gik* अघि कर्ता रूप (**vi**)।"
+      },
+      "gr1_pro7": {
+        "p": "वाक्य ७ र ८ मा: डेनिस भाषामा किन *år* सँग **hvert**, तर *vinter* सँग **hver** र *ungdom* सँग **din** प्रयोग गरिन्छ?",
+        "o": [
+          "किनभने 'et år' एउटा *et*-शब्द हो (*-t*: *hvert år, dit år*), जबकि 'en vinter' र 'en ungdom' *en*-शब्द हुन् (*hver vinter, din ungdom*)",
+          "किनभने 'år' बहुवचन हो",
+          "किनभने 'hvert' भूतकालमा मात्र प्रयोग हुन्छ",
+          "किनभने 'din' रूखहरूका बारेमा मात्र प्रयोग हुन्छ"
+        ],
+        "e": "*hver/hvert* र *din/dit* दुवै नामको लिङ्गअनुसार मिल्छन्: *en*-शब्द → *hver vinter, din ungdom*; *et*-शब्द → *hvert år, dit liv*।"
+      },
+      "gr1_pro8": {
+        "p": "वाक्य ९ र १० मा (*nogle træer*, *nogle mænd*): लिखित डेनिसमा **nogen** को सट्टा **nogle** कहिले प्रयोग गरिन्छ?",
+        "o": [
+          "'nogle' अनिश्चित बहुवचन सङ्ख्या (केही/धेरै) का लागि प्रयोग हुन्छ, जबकि 'nogen' प्रश्न, नकारात्मक वाक्य र एकवचनमा प्रयोग हुन्छ",
+          "'nogle' एकवचनमा मात्र प्रयोग हुन्छ",
+          "'nogen' जनावरहरूका बारेमा मात्र प्रयोग हुन्छ",
+          "लिखित डेनिसमा 'nogle' र 'nogen' का लागि कुनै नियम छैन"
+        ],
+        "e": "लिखित डेनिसमा: **nogle** = बहुवचनमा धेरै/केही (*nogle træer, nogle mænd*); **nogen** = प्रश्न, नकारात्मक वाक्य, वा *कोही/कुनै* (*Kom der nogen?*)।"
+      },
+      "gr1_pro9": {
+        "p": "वाक्य १, ४ र ९ मा (*stod der et lille, smukt grantræ*, *kom der børn*, *Hvad sker der så?*): **der** को व्याकरणिक भूमिका के हो?",
+        "o": [
+          "यो औपचारिक (dummy) कर्ता हो जसले वाक्यमा पछि आउने नयाँ, अनिश्चित कर्तालाई चिनाउँछ",
+          "यसले सधैँ कुनै निश्चित व्यक्तिलाई इङ्गित गर्छ",
+          "यो कारण देखाउने संयोजक हो",
+          "यो बहुवचन विशेषण हो"
+        ],
+        "e": "डेनिसमा कुनै नयाँ र अनिश्चित कुरा चिनाउन औपचारिक (dummy) कर्ता **der** प्रयोग गरिन्छ (*stod **der** et grantræ*, *kom **der** børn*) र *Hvad sker **der**?* मा औपचारिक कर्ताको रूपमा आउँछ।"
+      },
+      "gr1_pro10": {
+        "p": "वाक्य २ (»Det havde en god plads«) को **Det** लाई वाक्य ५ (»Det kunne grantræet slet ikke lide at høre«) र वाक्य ६ (»det gjorde træet så vredt!«) सँग तुलना गर्नुहोस्। वाक्य ५ र ६ मा **det** ले पछाडि केलाई जनाउँछ?",
+        "o": [
+          "सम्पूर्ण उद्धरण वा घटना (**børnene** ले भनेको कुरा / **haren** त्यसमाथि हाम फालेको घटना) — केवल एउटा नाम होइन",
+          "तीनवटै वाक्यमा **Grantræet** आफैँलाई",
+          "तीनवटै वाक्यमा **En lille hare** लाई",
+          "**bær** भरिएका **Kurvene** लाई"
+        ],
+        "e": "वाक्य २ मा **Det** ले एउटा नाम (*et grantræ*) लाई जनाउँछ, जबकि वाक्य ५ र ६ मा **det** ले **सम्पूर्ण उद्धरण वा घटना**लाई जनाउँछ — जुन डेनिस भाषामा पाठको सङ्गति जोड्ने मुख्य माध्यम हो।"
       },
       "gr1_conn1": {
         "p": "वाक्य ८ मा: यहाँ **men** को व्याकरणिक भूमिका के हो?",

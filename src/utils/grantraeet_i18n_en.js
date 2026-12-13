@@ -38,7 +38,7 @@ export const grantraeetEn = {
     "s1_verber": "Use the timeline above to practice present, past, modal verbs, present perfect, passive, and wishes in Scene 1:",
     "s1_adjektiver": "Use the adjective diagram above to practice base form, -t, -e, comparison, and special patterns in Scene 1:",
     "s1_adverbier": "Use the 4-role diagram above to practice Place, Time, Degree & manner, Small words, and word order in Scene 1:",
-    "s1_pronominer": "Practice subject vs. object, den vs. det, and reflexive pronouns in Scene 1 and new sentences:",
+    "s1_pronominer": "Practice subject, object, gender, reflexive pronouns, 'der', and text cohesion in Scene 1:",
     "s2_detektiv": "Look at the Christmas Eve parlor illustration and answer in Danish:",
     "s2_substantiver": "Questions 1–4 practice WHY the text uses definite or indefinite form in Scene 2. Questions 5–8 practice noun inflections:",
     "s2_verber": "Use the timeline above to practice past tense (←), future, and passive in Scene 2:",
@@ -1120,6 +1120,46 @@ export const grantraeetEn = {
         "In both sentences 'så' means the same as *meget*",
         "In (2) 'så' is the past tense of the verb *at se*",
         "In (3) 'så' is a negation"
+      ]
+    },
+    "gr1_pro7": {
+      "p": "In sentences 7 and 8: why does Danish use **hvert** with *år*, but **hver** with *vinter* and **din** with *ungdom*?",
+      "e": "Both *hver/hvert* and *din/dit* match the noun's gender: *en*-words → *hver vinter, din ungdom*; *et*-words → *hvert år, dit liv*.",
+      "o": [
+        "Because 'et år' is an *et*-word (*-t*: *hvert år, dit år*), while 'en vinter' and 'en ungdom' are *en*-words (*hver vinter, din ungdom*)",
+        "Because 'år' is plural",
+        "Because 'hvert' is only used in past tense",
+        "Because 'din' is only used about trees"
+      ]
+    },
+    "gr1_pro8": {
+      "p": "In sentences 9 and 10 (*nogle træer*, *nogle mænd*): when does written Danish use **nogle** rather than **nogen**?",
+      "e": "In written Danish: **nogle** = several/some in the plural (*nogle træer, nogle mænd*); **nogen** = questions, negations, or *anyone/any* (*Kom der nogen?*).",
+      "o": [
+        "'nogle' is used for an unspecified plural number (some/several), while 'nogen' is used in questions, negations, and singular",
+        "'nogle' is only used in the singular",
+        "'nogen' is only used about animals",
+        "There is no rule for 'nogle' and 'nogen' in written Danish"
+      ]
+    },
+    "gr1_pro9": {
+      "p": "In sentences 1, 4, and 9 (*stod der et lille, smukt grantræ*, *kom der børn*, *Hvad sker der så?*): what is the grammatical role of **der**?",
+      "e": "Danish uses the dummy subject **der** to introduce something new and indefinite (*stod **der** et grantræ*, *kom **der** børn*) and as formal subject in *Hvad sker **der**?*",
+      "o": [
+        "It is a dummy (formal) subject introducing a new, indefinite subject later in the sentence",
+        "It always points to a specific person",
+        "It is a conjunction showing cause",
+        "It is a plural adjective"
+      ]
+    },
+    "gr1_pro10": {
+      "p": "Compare **Det** in sentence 2 (»Det havde en god plads«) with sentences 5 (»Det kunne grantræet slet ikke lide at høre«) and 6 (»det gjorde træet så vredt!«). What does **det** refer back to in sentences 5 and 6?",
+      "e": "In sentence 2 **Det** refers to a noun (*et grantræ*), whereas in sentences 5 and 6 **det** refers back to an **entire quote or event** — a key cohesion device in Danish.",
+      "o": [
+        "An entire quote or event (what **børnene** said / that **haren** jumped over it) — not just a single noun",
+        "**Grantræet** itself in all three sentences",
+        "**En lille hare** in all three sentences",
+        "**Kurvene** with **bær**"
       ]
     }
   },

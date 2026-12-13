@@ -41,7 +41,7 @@ export const grantraeetG1 = {
       "s1_verber": "Nutze die Zeitlinie oben, um Präsens, Präteritum, Modalverben, Perfekt, Passiv und Wünsche in Szene 1 zu üben:",
       "s1_adjektiver": "Nutze das Adjektiv-Diagramm oben, um Grundform, -t, -e, Steigerung und besondere Muster in Szene 1 zu üben:",
       "s1_adverbier": "Nutze das 4-Rollen-Diagramm oben, um Ort, Zeit, Grad & Art, Kleine Wörter und Wortstellung in Szene 1 zu üben:",
-      "s1_pronominer": "Übe Subjekt vs. Objekt, den vs. det und Reflexivpronomen in Szene 1 und neuen Sätzen:",
+      "s1_pronominer": "Übe Subjekt, Objekt, Genus, Reflexivpronomen, 'der' und Textkohäsion in Szene 1:",
       "s2_detektiv": "Schau dir die Illustration der Heiligabend-Stube an und antworte auf Dänisch:",
       "s2_substantiver": "Fragen 1–4 üben, WARUM der Text in Szene 2 die bestimmte oder unbestimmte Form nutzt. Fragen 5–8 üben Substantivbeugungen:",
       "s2_verber": "Nutze die Zeitlinie oben, um Präteritum (←), Zukunft und Passiv in Szene 2 zu üben:",
@@ -471,6 +471,46 @@ export const grantraeetG1 = {
       "gr1_pro6": {
         "p": "Wähle das richtige Subjekt- und Objektpronomen für die beiden Lücken:",
         "e": "Zuerst die Objektform nach *mødte* (**mig**), dann die Subjektform vor *gik* (**vi**)."
+      },
+      "gr1_pro7": {
+        "p": "In den Sätzen 7 und 8: Warum verwendet das Dänische **hvert** bei *år*, aber **hver** bei *vinter* und **din** bei *ungdom*?",
+        "e": "Sowohl *hver/hvert* als auch *din/dit* richten sich nach dem Genus des Substantivs: *en*-Wörter → *hver vinter, din ungdom*; *et*-Wörter → *hvert år, dit liv*.",
+        "o": [
+          "Weil 'et år' ein *et*-Wort ist (*-t*: *hvert år, dit år*), während 'en vinter' und 'en ungdom' *en*-Wörter sind (*hver vinter, din ungdom*)",
+          "Weil 'år' im Plural steht",
+          "Weil 'hvert' nur im Präteritum verwendet wird",
+          "Weil 'din' nur für Bäume verwendet wird"
+        ]
+      },
+      "gr1_pro8": {
+        "p": "In den Sätzen 9 und 10 (*nogle træer*, *nogle mænd*): Wann verwendet das geschriebene Dänisch **nogle** statt **nogen**?",
+        "e": "Im geschriebenen Dänisch: **nogle** = mehrere/einige im Plural (*nogle træer, nogle mænd*); **nogen** = Fragen, Verneinungen oder *jemand/irgendwelche* (*Kom der nogen?*).",
+        "o": [
+          "'nogle' wird für eine unbestimmte Anzahl im Plural verwendet (einige/mehrere), während 'nogen' in Fragen, Verneinungen und im Singular verwendet wird",
+          "'nogle' wird nur im Singular verwendet",
+          "'nogen' wird nur für Tiere verwendet",
+          "Es gibt im geschriebenen Dänisch keine Regel für 'nogle' und 'nogen'"
+        ]
+      },
+      "gr1_pro9": {
+        "p": "In den Sätzen 1, 4 und 9 (*stod der et lille, smukt grantræ*, *kom der børn*, *Hvad sker der så?*): Welche grammatische Rolle hat **der**?",
+        "e": "Das Dänische verwendet das formale Subjekt (Platzhalter-Subjekt) **der**, um etwas Neues und Unbestimmtes einzuführen (*stod **der** et grantræ*, *kom **der** børn*), sowie als formales Subjekt in *Hvad sker **der**?*",
+        "o": [
+          "Es ist ein formales Subjekt (Platzhalter-Subjekt), das ein neues, unbestimmtes Subjekt später im Satz einführt",
+          "Es verweist immer auf eine bestimmte Person",
+          "Es ist eine Konjunktion, die eine Ursache angibt",
+          "Es ist ein Adjektiv im Plural"
+        ]
+      },
+      "gr1_pro10": {
+        "p": "Vergleiche **Det** in Satz 2 (»Det havde en god plads«) mit Satz 5 (»Det kunne grantræet slet ikke lide at høre«) und Satz 6 (»det gjorde træet så vredt!«). Worauf verweist **det** in den Sätzen 5 und 6 zurück?",
+        "e": "In Satz 2 verweist **Det** auf ein Substantiv (*et grantræ*), während **det** in den Sätzen 5 und 6 auf ein **ganzes Zitat oder Ereignis** zurückverweist — ein zentrales Mittel für Textkohäsion im Dänischen.",
+        "o": [
+          "Auf ein ganzes Zitat oder Ereignis (was **børnene** sagten / dass **haren** über es sprang) — nicht nur auf ein einzelnes Substantiv",
+          "Auf **Grantræet** selbst in allen drei Sätzen",
+          "Auf **En lille hare** in allen drei Sätzen",
+          "Auf **Kurvene** mit **bær**"
+        ]
       },
       "gr1_conn1": {
         "p": "In Satz 8: Welche grammatische Rolle hat **men** hier?",
@@ -1325,7 +1365,7 @@ export const grantraeetG1 = {
       "s1_verber": "Usa la línea temporal de arriba para practicar presente, pasado, verbos modales, pretérito perfecto, pasiva y deseos en la Escena 1:",
       "s1_adjektiver": "Usa el diagrama de adjetivos de arriba para practicar forma base, -t, -e, comparación y patrones especiales en la Escena 1:",
       "s1_adverbier": "Usa el diagrama de 4 roles de arriba para practicar Lugar, Tiempo, Grado y modo, Palabras pequeñas y el orden de las palabras en la Escena 1:",
-      "s1_pronominer": "Practica sujeto frente a objeto, den frente a det y pronombres reflexivos en la Escena 1 y en oraciones nuevas:",
+      "s1_pronominer": "Practica sujeto, objeto, género, pronombres reflexivos, 'der' y cohesión textual en la Escena 1:",
       "s2_detektiv": "Observa la ilustración del salón de Nochebuena y responde en danés:",
       "s2_substantiver": "Las preguntas 1–4 practican POR QUÉ el texto usa forma definida o indefinida en la Escena 2. Las preguntas 5–8 practican flexiones de sustantivos:",
       "s2_verber": "Usa la línea temporal de arriba para practicar pasado (←), futuro y pasiva en la Escena 2:",
@@ -1755,6 +1795,46 @@ export const grantraeetG1 = {
       "gr1_pro6": {
         "p": "Elige los pronombres de sujeto y objeto correctos para los dos huecos:",
         "e": "Primero la forma de objeto después de *mødte* (**mig**), luego la forma de sujeto antes de *gik* (**vi**)."
+      },
+      "gr1_pro7": {
+        "p": "En las oraciones 7 y 8: ¿por qué el danés usa **hvert** con *år*, pero **hver** con *vinter* y **din** con *ungdom*?",
+        "e": "Tanto *hver/hvert* como *din/dit* concuerdan con el género del sustantivo: palabras con *en* → *hver vinter, din ungdom*; palabras con *et* → *hvert år, dit liv*.",
+        "o": [
+          "Porque 'et år' es una palabra con *et* (*-t*: *hvert år, dit år*), mientras que 'en vinter' y 'en ungdom' son palabras con *en* (*hver vinter, din ungdom*)",
+          "Porque 'år' está en plural",
+          "Porque 'hvert' solo se usa en pasado",
+          "Porque 'din' solo se usa para árboles"
+        ]
+      },
+      "gr1_pro8": {
+        "p": "En las oraciones 9 y 10 (*nogle træer*, *nogle mænd*): ¿cuándo usa el danés escrito **nogle** en lugar de **nogen**?",
+        "e": "En danés escrito: **nogle** = varios/algunos en plural (*nogle træer, nogle mænd*); **nogen** = preguntas, negaciones o *alguien/algún* (*Kom der nogen?*).",
+        "o": [
+          "'nogle' se usa para una cantidad plural indeterminada (algunos/varios), mientras que 'nogen' se usa en preguntas, negaciones y singular",
+          "'nogle' solo se usa en singular",
+          "'nogen' solo se usa para animales",
+          "No hay ninguna regla para 'nogle' y 'nogen' en danés escrito"
+        ]
+      },
+      "gr1_pro9": {
+        "p": "En las oraciones 1, 4 y 9 (*stod der et lille, smukt grantræ*, *kom der børn*, *Hvad sker der så?*): ¿cuál es la función gramatical de **der**?",
+        "e": "El danés usa el sujeto formal (expletivo) **der** para introducir algo nuevo e indefinido (*stod **der** et grantræ*, *kom **der** børn*) y como sujeto formal en *Hvad sker **der**?*",
+        "o": [
+          "Es un sujeto formal (expletivo) que introduce un sujeto nuevo e indefinido más adelante en la oración",
+          "Siempre señala a una persona específica",
+          "Es una conjunción que indica causa",
+          "Es un adjetivo en plural"
+        ]
+      },
+      "gr1_pro10": {
+        "p": "Compara **Det** en la oración 2 (»Det havde en god plads«) con las oraciones 5 (»Det kunne grantræet slet ikke lide at høre«) y 6 (»det gjorde træet så vredt!«). ¿A qué se refiere **det** en las oraciones 5 y 6?",
+        "e": "En la oración 2, **Det** se refiere a un sustantivo (*et grantræ*), mientras que en las oraciones 5 y 6 **det** remite a una **cita completa o un acontecimiento** — un recurso clave de cohesión en danés.",
+        "o": [
+          "A una cita completa o un acontecimiento (lo que dijeron **børnene** / que **haren** saltó por encima) — no solo a un sustantivo aislado",
+          "Al propio **Grantræet** en las tres oraciones",
+          "A **En lille hare** en las tres oraciones",
+          "A **Kurvene** con **bær**"
+        ]
       },
       "gr1_conn1": {
         "p": "En la oración 8: ¿qué función gramatical tiene **men** aquí?",
@@ -2609,7 +2689,7 @@ export const grantraeetG1 = {
       "s1_verber": "Use a linha do tempo acima para praticar presente, passado, verbos modais, pretérito perfeito, voz passiva e desejos na Cena 1:",
       "s1_adjektiver": "Use o diagrama de adjetivos acima para praticar forma base, -t, -e, comparação e padrões especiais na Cena 1:",
       "s1_adverbier": "Use o diagrama de 4 papéis acima para praticar Lugar, Tempo, Grau e modo, Palavras pequenas e a ordem das palavras na Cena 1:",
-      "s1_pronominer": "Pratique sujeito vs. objeto, den vs. det e pronomes reflexivos na Cena 1 e em novas frases:",
+      "s1_pronominer": "Pratique sujeito, objeto, gênero, pronomes reflexivos, 'der' e coesão textual na Cena 1:",
       "s2_detektiv": "Observe a ilustração da sala da véspera de Natal e responda em dinamarquês:",
       "s2_substantiver": "As perguntas 1–4 praticam POR QUE o texto usa forma definida ou indefinida na Cena 2. As perguntas 5–8 praticam flexões de substantivos:",
       "s2_verber": "Use a linha do tempo acima para praticar passado (←), futuro e voz passiva na Cena 2:",
@@ -3039,6 +3119,46 @@ export const grantraeetG1 = {
       "gr1_pro6": {
         "p": "Escolha os pronomes de sujeito e objeto certos para as duas lacunas:",
         "e": "Primeiro a forma de objeto depois de *mødte* (**mig**), depois a forma de sujeito antes de *gik* (**vi**)."
+      },
+      "gr1_pro7": {
+        "p": "Nas frases 7 e 8: por que o dinamarquês usa **hvert** com *år*, mas **hver** com *vinter* e **din** com *ungdom*?",
+        "e": "Tanto *hver/hvert* quanto *din/dit* concordam com o gênero do substantivo: palavras com *en* → *hver vinter, din ungdom*; palavras com *et* → *hvert år, dit liv*.",
+        "o": [
+          "Porque 'et år' é uma palavra com *et* (*-t*: *hvert år, dit år*), enquanto 'en vinter' e 'en ungdom' são palavras com *en* (*hver vinter, din ungdom*)",
+          "Porque 'år' está no plural",
+          "Porque 'hvert' só é usado no passado",
+          "Porque 'din' só é usado para árvores"
+        ]
+      },
+      "gr1_pro8": {
+        "p": "Nas frases 9 e 10 (*nogle træer*, *nogle mænd*): quando o dinamarquês escrito usa **nogle** em vez de **nogen**?",
+        "e": "No dinamarquês escrito: **nogle** = vários/alguns no plural (*nogle træer, nogle mænd*); **nogen** = perguntas, negações ou *alguém/algum* (*Kom der nogen?*).",
+        "o": [
+          "'nogle' é usado para uma quantidade plural indeterminada (alguns/vários), enquanto 'nogen' é usado em perguntas, negações e no singular",
+          "'nogle' só é usado no singular",
+          "'nogen' só é usado para animais",
+          "Não há regra para 'nogle' e 'nogen' no dinamarquês escrito"
+        ]
+      },
+      "gr1_pro9": {
+        "p": "Nas frases 1, 4 e 9 (*stod der et lille, smukt grantræ*, *kom der børn*, *Hvad sker der så?*): qual é a função gramatical de **der**?",
+        "e": "O dinamarquês usa o sujeito formal (expletivo) **der** para introduzir algo novo e indefinido (*stod **der** et grantræ*, *kom **der** børn*) e como sujeito formal em *Hvad sker **der**?*",
+        "o": [
+          "É um sujeito formal (expletivo) que introduz um sujeito novo e indefinido mais adiante na frase",
+          "Aponta sempre para uma pessoa específica",
+          "É uma conjunção que indica causa",
+          "É um adjetivo no plural"
+        ]
+      },
+      "gr1_pro10": {
+        "p": "Compare **Det** na frase 2 (»Det havde en god plads«) com as frases 5 (»Det kunne grantræet slet ikke lide at høre«) e 6 (»det gjorde træet så vredt!«). A que **det** se refere nas frases 5 e 6?",
+        "e": "Na frase 2, **Det** se refere a um substantivo (*et grantræ*), ao passo que nas frases 5 e 6 **det** remete a uma **citação inteira ou a um acontecimento** — um recurso essencial de coesão em dinamarquês.",
+        "o": [
+          "A uma citação inteira ou a um acontecimento (o que **børnene** disseram / o fato de **haren** ter pulado por cima) — não apenas a um substantivo isolado",
+          "Ao próprio **Grantræet** nas três frases",
+          "A **En lille hare** nas três frases",
+          "A **Kurvene** com **bær**"
+        ]
       },
       "gr1_conn1": {
         "p": "Na frase 8: qual papel gramatical **men** tem aqui?",
@@ -3893,7 +4013,7 @@ export const grantraeetG1 = {
       "s1_verber": "Sahne 1'de şimdiki zaman, geçmiş zaman, kip fiilleri, yakın geçmiş zaman, edilgen çatı ve dilekleri çalışmak için yukarıdaki zaman çizelgesini kullan:",
       "s1_adjektiver": "Sahne 1'de yalın biçim, -t, -e, karşılaştırma ve özel kalıpları çalışmak için yukarıdaki sıfat şemasını kullan:",
       "s1_adverbier": "Sahne 1'de Yer, Zaman, Derece ve biçim, Küçük kelimeler ve sözcük dizimini pratik etmek için yukarıdaki 4 rollü şemayı kullan:",
-      "s1_pronominer": "Sahne 1'de ve yeni cümlelerde özne-nesne, den-det ve dönüşlü zamirleri çalış:",
+      "s1_pronominer": "Sahne 1'de özne, nesne, cinsiyet, dönüşlü zamirler, 'der' ve metin tutarlılığını çalış:",
       "s2_detektiv": "Noel Arifesi salonu çizimine bak ve Danca cevapla:",
       "s2_substantiver": "1–4. sorular Sahne 2'de metnin NEDEN belirli veya belirsiz biçim kullandığını çalıştırır. 5–8. sorular isim çekimlerini çalıştırır:",
       "s2_verber": "Sahne 2'de geçmiş zaman (←), gelecek zaman ve edilgen çatıyı çalışmak için yukarıdaki zaman çizelgesini kullan:",
@@ -4323,6 +4443,46 @@ export const grantraeetG1 = {
       "gr1_pro6": {
         "p": "İki boşluk için doğru özne ve nesne zamirlerini seç:",
         "e": "Önce *mødte* fiilinden sonra nesne biçimi (**mig**), sonra *gik* fiilinden önce özne biçimi (**vi**)."
+      },
+      "gr1_pro7": {
+        "p": "7. ve 8. cümlelerde: Danca neden *år* ile **hvert** kullanırken *vinter* ile **hver** ve *ungdom* ile **din** kullanır?",
+        "e": "Hem *hver/hvert* hem de *din/dit* ismin cinsiyetine uyar: *en*-kelimeleri → *hver vinter, din ungdom*; *et*-kelimeleri → *hvert år, dit liv*.",
+        "o": [
+          "Çünkü 'et år' bir *et*-kelimesidir (*-t*: *hvert år, dit år*), oysa 'en vinter' ve 'en ungdom' *en*-kelimeleridir (*hver vinter, din ungdom*)",
+          "Çünkü 'år' çoğuldur",
+          "Çünkü 'hvert' yalnızca geçmiş zamanda kullanılır",
+          "Çünkü 'din' yalnızca ağaçlar için kullanılır"
+        ]
+      },
+      "gr1_pro8": {
+        "p": "9. ve 10. cümlelerde (*nogle træer*, *nogle mænd*): yazılı Danca **nogen** yerine ne zaman **nogle** kullanır?",
+        "e": "Yazılı Dancada: **nogle** = çoğulda birkaç/bazı (*nogle træer, nogle mænd*); **nogen** = sorular, olumsuzluklar veya *herhangi biri/herhangi bir* (*Kom der nogen?*).",
+        "o": [
+          "'nogle' çoğulda belirsiz bir sayı (bazı/birkaç) için kullanılır; 'nogen' ise sorularda, olumsuzluklarda ve tekilde kullanılır",
+          "'nogle' yalnızca tekilde kullanılır",
+          "'nogen' yalnızca hayvanlar için kullanılır",
+          "Yazılı Dancada 'nogle' ve 'nogen' için bir kural yoktur"
+        ]
+      },
+      "gr1_pro9": {
+        "p": "1., 4. ve 9. cümlelerde (*stod der et lille, smukt grantræ*, *kom der børn*, *Hvad sker der så?*): **der** sözcüğünün dilbilgisel görevi nedir?",
+        "e": "Danca, yeni ve belirsiz bir şeyi tanıtmak için biçimsel (yer tutucu) özne **der** kullanır (*stod **der** et grantræ*, *kom **der** børn*) ve *Hvad sker **der**?* sorusunda da biçimsel özne olarak yer alır.",
+        "o": [
+          "Cümlenin ilerleyen kısmında gelen yeni ve belirsiz bir özneyi tanıtan biçimsel (yer tutucu) bir öznedir",
+          "Her zaman belirli bir kişiyi gösterir",
+          "Neden bildiren bir bağlaçtır",
+          "Çoğul bir sıfattır"
+        ]
+      },
+      "gr1_pro10": {
+        "p": "2. cümledeki **Det** (»Det havde en god plads«) ile 5. (»Det kunne grantræet slet ikke lide at høre«) ve 6. (»det gjorde træet så vredt!«) cümleleri karşılaştır. 5. ve 6. cümlelerde **det** neye geri gönderme yapar?",
+        "e": "2. cümlede **Det** bir isme (*et grantræ*) gönderme yaparken, 5. ve 6. cümlelerde **det** **bütün bir alıntıya veya olaya** geri gönderme yapar — bu, Dancada önemli bir metin tutarlılığı aracıdır.",
+        "o": [
+          "Bütün bir alıntıya veya olaya (**børnene**'nin söylediklerine / **haren**'in üzerinden atlamasına) — yalnızca tek bir isme değil",
+          "Her üç cümlede de **Grantræet**'in kendisine",
+          "Her üç cümlede de **En lille hare**'ye",
+          "**bær** dolu **Kurvene**'ye"
+        ]
       },
       "gr1_conn1": {
         "p": "8. cümlede: burada **men** kelimesinin dilbilgisel rolü nedir?",

@@ -41,7 +41,7 @@ export const grantraeetG2 = {
       "s1_verber": "استخدم الخط الزمني أعلاه للتدرب على المضارع، والماضي، والأفعال الناقصة (modalverber)، والماضي القريب، والمبني للمجهول، والتمنّي في المشهد 1:",
       "s1_adjektiver": "استخدم مخطط الصفات أعلاه للتدرب على الصيغة الأساسية، و -t، و -e، والمقارنة، والأنماط الخاصة في المشهد 1:",
       "s1_adverbier": "استخدم مخطط الأدوار الأربعة أعلاه للتدرب على المكان، والزمان، والدرجة والكيفية، والكلمات الصغيرة، وترتيب الكلمات في المشهد 1:",
-      "s1_pronominer": "تدرّب على الفاعل مقابل المفعول به، و den مقابل det، والضمائر الانعكاسية في المشهد 1 وفي جمل جديدة:",
+      "s1_pronominer": "تدرّب على الفاعل، والمفعول به، والجنس النحوي، والضمائر الانعكاسية، و 'der'، وترابط النص في المشهد 1:",
       "s2_detektiv": "انظر إلى رسم غرفة الجلوس في ليلة عيد الميلاد وأجب بالدنماركية:",
       "s2_substantiver": "الأسئلة 1–4 تدرّب على سبب استخدام النص لصيغة المعرفة أو النكرة في المشهد 2. الأسئلة 5–8 تدرّب على تصريف الأسماء:",
       "s2_verber": "استخدم الخط الزمني أعلاه للتدرب على الماضي (←)، والمستقبل، والمبني للمجهول في المشهد 2:",
@@ -471,6 +471,46 @@ export const grantraeetG2 = {
       "gr1_pro6": {
         "p": "اختر ضميري الفاعل والمفعول به الصحيحين للفراغين:",
         "e": "أولاً صيغة المفعول به بعد *mødte* (**mig**)، ثم صيغة الفاعل قبل *gik* (**vi**)."
+      },
+      "gr1_pro7": {
+        "p": "في الجملتين 7 و8: لماذا تستخدم الدنماركية **hvert** مع *år*، ولكن **hver** مع *vinter* و **din** مع *ungdom*؟",
+        "e": "يتطابق كل من *hver/hvert* و *din/dit* مع جنس الاسم: كلمات *en* ← *hver vinter, din ungdom*؛ وكلمات *et* ← *hvert år, dit liv*.",
+        "o": [
+          "لأن 'et år' كلمة من نوع *et* (*-t*: *hvert år, dit år*)، بينما 'en vinter' و 'en ungdom' كلمتان من نوع *en* (*hver vinter, din ungdom*)",
+          "لأن 'år' في صيغة الجمع",
+          "لأن 'hvert' تُستخدم في الماضي فقط",
+          "لأن 'din' تُستخدم للأشجار فقط"
+        ]
+      },
+      "gr1_pro8": {
+        "p": "في الجملتين 9 و10 (*nogle træer*، *nogle mænd*): متى تستخدم الدنماركية المكتوبة **nogle** بدلاً من **nogen**؟",
+        "e": "في الدنماركية المكتوبة: **nogle** = عدة/بعض في الجمع (*nogle træer, nogle mænd*)؛ و **nogen** = في الأسئلة، أو النفي، أو بمعنى *أيّ/أحد* (*Kom der nogen?*).",
+        "o": [
+          "تُستخدم 'nogle' لعدد غير محدد في الجمع (بعض/عدة)، بينما تُستخدم 'nogen' في الأسئلة والنفي والمفرد",
+          "تُستخدم 'nogle' في المفرد فقط",
+          "تُستخدم 'nogen' للحيوانات فقط",
+          "لا توجد قاعدة لـ 'nogle' و 'nogen' في الدنماركية المكتوبة"
+        ]
+      },
+      "gr1_pro9": {
+        "p": "في الجمل 1 و4 و9 (*stod der et lille, smukt grantræ*، *kom der børn*، *Hvad sker der så?*): ما هو الدور النحوي لكلمة **der**؟",
+        "e": "تستخدم الدنماركية الفاعل الشكلي **der** لتقديم شيء جديد ونكرة (*stod **der** et grantræ*، *kom **der** børn*) وكفاعل شكلي في *Hvad sker **der**?*",
+        "o": [
+          "إنها فاعل شكلي (تمهيدي) يقدّم فاعلاً جديداً ونكرة في وقت لاحق من الجملة",
+          "إنها تشير دائماً إلى شخص محدد",
+          "إنها أداة ربط تدل على السبب",
+          "إنها صفة في صيغة الجمع"
+        ]
+      },
+      "gr1_pro10": {
+        "p": "قارن بين **Det** في الجملة 2 (»Det havde en god plads«) وبين الجملتين 5 (»Det kunne grantræet slet ikke lide at høre«) و6 (»det gjorde træet så vredt!«). على ماذا يعود **det** في الجملتين 5 و6؟",
+        "e": "في الجملة 2 يعود **Det** على اسم (*et grantræ*)، بينما في الجملتين 5 و6 يعود **det** على **اقتباس كامل أو حدث كامل** — وهي وسيلة أساسية لترابط النص في الدنماركية.",
+        "o": [
+          "اقتباس كامل أو حدث كامل (ما قاله **børnene** / أن **haren** قفز فوقها) — وليس مجرد اسم واحد",
+          "**Grantræet** نفسها في الجمل الثلاث جميعها",
+          "**En lille hare** في الجمل الثلاث جميعها",
+          "**Kurvene** مع **bær**"
+        ]
       },
       "gr1_conn1": {
         "p": "في الجملة 8: ما الدور النحوي الذي تؤديه **men** هنا؟",
@@ -1325,7 +1365,7 @@ export const grantraeetG2 = {
       "s1_verber": "از خط زمان بالا برای تمرین حال، گذشته، افعال وجهی (modalverber)، ماضی نقلی، مجهول و آرزوها در صحنه ۱ استفاده کنید:",
       "s1_adjektiver": "از نمودار صفت بالا برای تمرین صورت پایه، -t، -e، مقایسه و الگوهای ویژه در صحنه ۱ استفاده کنید:",
       "s1_adverbier": "از نمودار ۴ نقشی بالا برای تمرین مکان، زمان، درجه و چگونگی، واژه‌های کوچک و ترتیب واژگان در صحنه ۱ استفاده کنید:",
-      "s1_pronominer": "فاعل در برابر مفعول، den در برابر det و ضمایر انعکاسی را در صحنه ۱ و جمله‌های تازه تمرین کنید:",
+      "s1_pronominer": "فاعل، مفعول، جنس دستوری، ضمایر انعکاسی، 'der' و انسجام متن را در صحنه ۱ تمرین کنید:",
       "s2_detektiv": "به تصویر اتاق نشیمن در شب کریسمس نگاه کنید و به دانمارکی پاسخ دهید:",
       "s2_substantiver": "پرسش‌های ۱ تا ۴ تمرین می‌کنند چرا متن در صحنه ۲ از حالت معرفه یا نکره استفاده می‌کند. پرسش‌های ۵ تا ۸ صرف اسم‌ها را تمرین می‌کنند:",
       "s2_verber": "از خط زمان بالا برای تمرین گذشته (←)، آینده و مجهول در صحنه ۲ استفاده کنید:",
@@ -1755,6 +1795,46 @@ export const grantraeetG2 = {
       "gr1_pro6": {
         "p": "ضمایر فاعلی و مفعولی درست را برای دو جای خالی انتخاب کنید:",
         "e": "نخست صورت مفعولی پس از *mødte* (**mig**)، سپس صورت فاعلی پیش از *gik* (**vi**)."
+      },
+      "gr1_pro7": {
+        "p": "در جمله‌های ۷ و ۸: چرا زبان دانمارکی با *år* از **hvert** استفاده می‌کند، اما با *vinter* از **hver** و با *ungdom* از **din**؟",
+        "e": "هر دو جفت *hver/hvert* و *din/dit* با جنس اسم هماهنگ می‌شوند: واژه‌های *en* ← *hver vinter, din ungdom*؛ واژه‌های *et* ← *hvert år, dit liv*.",
+        "o": [
+          "چون 'et år' یک واژهٔ *et* است (*-t*: *hvert år, dit år*)، در حالی که 'en vinter' و 'en ungdom' واژه‌های *en* هستند (*hver vinter, din ungdom*)",
+          "چون 'år' جمع است",
+          "چون 'hvert' فقط در زمان گذشته به کار می‌رود",
+          "چون 'din' فقط برای درخت‌ها به کار می‌رود"
+        ]
+      },
+      "gr1_pro8": {
+        "p": "در جمله‌های ۹ و ۱۰ (*nogle træer*، *nogle mænd*): زبان دانمارکی نوشتاری چه زمانی به جای **nogen** از **nogle** استفاده می‌کند؟",
+        "e": "در دانمارکی نوشتاری: **nogle** = چند/برخی در جمع (*nogle træer, nogle mænd*)؛ **nogen** = در پرسش‌ها، جمله‌های منفی یا به معنای *کسی/هیچ* (*Kom der nogen?*).",
+        "o": [
+          "'nogle' برای شمار نامعین جمع (برخی/چند) به کار می‌رود، در حالی که 'nogen' در پرسش‌ها، نفی و مفرد به کار می‌رود",
+          "'nogle' فقط در مفرد به کار می‌رود",
+          "'nogen' فقط برای حیوانات به کار می‌رود",
+          "هیچ قاعده‌ای برای 'nogle' و 'nogen' در دانمارکی نوشتاری وجود ندارد"
+        ]
+      },
+      "gr1_pro9": {
+        "p": "در جمله‌های ۱، ۴ و ۹ (*stod der et lille, smukt grantræ*، *kom der børn*، *Hvad sker der så?*): نقش دستوری **der** چیست؟",
+        "e": "دانمارکی از فاعل صوری **der** برای معرفی چیز تازه و نکره (*stod **der** et grantræ*، *kom **der** børn*) و به عنوان فاعل صوری در *Hvad sker **der**?* استفاده می‌کند.",
+        "o": [
+          "یک فاعل صوری (ظاهری) است که یک فاعل تازه و نکره را در ادامهٔ جمله معرفی می‌کند",
+          "همیشه به یک شخص مشخص اشاره دارد",
+          "یک حرف ربط است که علت را نشان می‌دهد",
+          "یک صفت جمع است"
+        ]
+      },
+      "gr1_pro10": {
+        "p": "**Det** را در جملهٔ ۲ (»Det havde en god plads«) با جمله‌های ۵ (»Det kunne grantræet slet ikke lide at høre«) و ۶ (»det gjorde træet så vredt!«) مقایسه کنید. **det** در جمله‌های ۵ و ۶ به چه چیزی برمی‌گردد؟",
+        "e": "در جملهٔ ۲ **Det** به یک اسم (*et grantræ*) برمی‌گردد، در حالی که در جمله‌های ۵ و ۶ **det** به **یک نقل‌قول یا رویداد کامل** برمی‌گردد — یکی از ابزارهای کلیدی انسجام متن در دانمارکی.",
+        "o": [
+          "یک نقل‌قول یا رویداد کامل (آنچه **børnene** گفتند / این‌که **haren** از رویش پرید) — نه فقط یک اسم تنها",
+          "خود **Grantræet** در هر سه جمله",
+          "**En lille hare** در هر سه جمله",
+          "**Kurvene** با **bær**"
+        ]
       },
       "gr1_conn1": {
         "p": "در جمله ۸: **men** اینجا چه نقش دستوری دارد؟",
@@ -2609,7 +2689,7 @@ export const grantraeetG2 = {
       "s1_verber": "Xêza demê ya jorîn bi kar bîne da ku dema niha, dema borî, lêkerên modal, dema borî ya têkildar, tebatî û daxwazan di Dîmena 1 de pratîk bikî:",
       "s1_adjektiver": "Diyagrama rengdêran a jorîn bi kar bîne da ku forma bingehîn, -t, -e, berawirdkirin û qalibên taybet di Dîmena 1 de pratîk bikî:",
       "s1_adverbier": "Diyagrama 4-rolî ya jorîn bi kar bîne da ku Cih, Dem, Pile û şêwaz, Peyvên biçûk û rêza peyvan di Dîmena 1 de pratîk bikî:",
-      "s1_pronominer": "Kirde li hember bireser, den li hember det û cînavkên vegerok di Dîmena 1 û hevokên nû de pratîk bike:",
+      "s1_pronominer": "Kirde, bireser, zayenda rêzimanî, cînavkên vegerok, 'der' û hevgirtina nivîsê di Dîmena 1 de pratîk bike:",
       "s2_detektiv": "Li wêneyê odeya rûniştinê ya şeva Noelê binêre û bi Danîmarkî bersiv bide:",
       "s2_substantiver": "Pirsên 1–4 pratîk dikin ÇIMA nivîs di Dîmena 2 de forma diyar an nediyar bi kar tîne. Pirsên 5–8 tewandina navdêran pratîk dikin:",
       "s2_verber": "Xêza demê ya jorîn bi kar bîne da ku dema borî (←), pêşeroj û tebatî di Dîmena 2 de pratîk bikî:",
@@ -3039,6 +3119,46 @@ export const grantraeetG2 = {
       "gr1_pro6": {
         "p": "Cînavkên kirde û bireser ên rast ji bo her du valahiyan hilbijêre:",
         "e": "Pêşî forma bireserê piştî *mødte* (**mig**), paşê forma kirdeyê berî *gik* (**vi**)."
+      },
+      "gr1_pro7": {
+        "p": "Di hevokên 7 û 8 de: çima Danîmarkî bi *år* re **hvert** bi kar tîne, lê bi *vinter* re **hver** û bi *ungdom* re **din** bi kar tîne?",
+        "e": "Her du *hver/hvert* û *din/dit* li gorî zayenda navdêrê diguherin: peyvên *en* → *hver vinter, din ungdom*; peyvên *et* → *hvert år, dit liv*.",
+        "o": [
+          "Ji ber ku 'et år' peyveke *et* e (*-t*: *hvert år, dit år*), lê 'en vinter' û 'en ungdom' peyvên *en* in (*hver vinter, din ungdom*)",
+          "Ji ber ku 'år' pirjimar e",
+          "Ji ber ku 'hvert' tenê di dema borî de tê bikaranîn",
+          "Ji ber ku 'din' tenê ji bo daran tê bikaranîn"
+        ]
+      },
+      "gr1_pro8": {
+        "p": "Di hevokên 9 û 10 de (*nogle træer*, *nogle mænd*): di Danîmarkiya nivîskî de kengî li şûna **nogen**, **nogle** tê bikaranîn?",
+        "e": "Di Danîmarkiya nivîskî de: **nogle** = çend/hin di pirjimarê de (*nogle træer, nogle mænd*); **nogen** = di pirsan de, di neyîniyê de, yan bi wateya *kesek/tu* (*Kom der nogen?*).",
+        "o": [
+          "'nogle' ji bo hejmareke nediyar a pirjimar (hin/çend) tê bikaranîn, lê 'nogen' di pirsan, neyîniyê û yekjimarê de tê bikaranîn",
+          "'nogle' tenê di yekjimarê de tê bikaranîn",
+          "'nogen' tenê ji bo ajalan tê bikaranîn",
+          "Di Danîmarkiya nivîskî de ji bo 'nogle' û 'nogen' tu rêzik tune"
+        ]
+      },
+      "gr1_pro9": {
+        "p": "Di hevokên 1, 4 û 9 de (*stod der et lille, smukt grantræ*, *kom der børn*, *Hvad sker der så?*): rola rêzimanî ya **der** çi ye?",
+        "e": "Danîmarkî kirdeya şêweyî **der** bi kar tîne da ku tiştekî nû û nediyar bide nasîn (*stod **der** et grantræ*, *kom **der** børn*) û wekî kirdeya fermî di *Hvad sker **der**?* de.",
+        "o": [
+          "Ew kirdeyeke şêweyî (fermî) ye ku kirdeyeke nû û nediyar di dûmahîka hevokê de dide nasîn",
+          "Ew her tim kesekî diyarkirî nîşan dide",
+          "Ew gihanekek e ku sedemê nîşan dide",
+          "Ew rengdêreke pirjimar e"
+        ]
+      },
+      "gr1_pro10": {
+        "p": "**Det** di hevoka 2 de (»Det havde en god plads«) bi hevokên 5 (»Det kunne grantræet slet ikke lide at høre«) û 6 (»det gjorde træet så vredt!«) re bide ber hev. Di hevokên 5 û 6 de **det** vedigere ser çi?",
+        "e": "Di hevoka 2 de **Det** vedigere ser navdêrekê (*et grantræ*), lê di hevokên 5 û 6 de **det** vedigere ser **gotinek an bûyereke tevahî** — amûreke sereke ya hevgirtina nivîsê di Danîmarkî de.",
+        "o": [
+          "Gotinek an bûyereke tevahî (tiştê ku **børnene** gotin / ku **haren** di ser re baz da) — ne tenê navdêreke yekane",
+          "**Grantræet** bi xwe di her sê hevokan de",
+          "**En lille hare** di her sê hevokan de",
+          "**Kurvene** bi **bær** re"
+        ]
       },
       "gr1_conn1": {
         "p": "Di hevoka 8 de: rola rêzimanî ya **men** li vir çi ye?",
@@ -3893,7 +4013,7 @@ export const grantraeetG2 = {
       "s1_verber": "منظر 1 میں حال، ماضی، امدادی/موڈل افعال، ماضی قریب، مجہول اور خواہشات کی مشق کے لیے اوپر کی ٹائم لائن استعمال کریں:",
       "s1_adjektiver": "منظر 1 میں بنیادی صورت، -t، -e، موازنہ اور خاص نمونوں کی مشق کے لیے اوپر کا صفات کا خاکہ استعمال کریں:",
       "s1_adverbier": "منظر 1 میں مقام، زمانہ، درجہ اور طریقہ، چھوٹے الفاظ، اور الفاظ کی ترتیب کی مشق کے لیے اوپر کا 4-کردار والا خاکہ استعمال کریں:",
-      "s1_pronominer": "منظر 1 اور نئے جملوں میں فاعل بمقابلہ مفعول، den بمقابلہ det اور انعکاسی ضمائر کی مشق کریں:",
+      "s1_pronominer": "منظر 1 میں فاعل، مفعول، جنس، انعکاسی ضمائر، 'der' اور متن کے ربط کی مشق کریں:",
       "s2_detektiv": "کرسمس کی شام کے کمرے کی تصویر دیکھیں اور ڈینش میں جواب دیں:",
       "s2_substantiver": "سوالات 1–4 اس بات کی مشق کراتے ہیں کہ منظر 2 میں متن معرفہ یا نکرہ صورت کیوں استعمال کرتا ہے۔ سوالات 5–8 اسماء کی گردان کی مشق کراتے ہیں:",
       "s2_verber": "منظر 2 میں ماضی (←)، مستقبل اور مجہول کی مشق کے لیے اوپر کی ٹائم لائن استعمال کریں:",
@@ -4323,6 +4443,46 @@ export const grantraeetG2 = {
       "gr1_pro6": {
         "p": "دونوں خالی جگہوں کے لیے درست فاعلی اور مفعولی ضمائر منتخب کریں:",
         "e": "پہلے *mødte* کے بعد مفعولی صورت (**mig**)، پھر *gik* سے پہلے فاعلی صورت (**vi**)۔"
+      },
+      "gr1_pro7": {
+        "p": "جملہ 7 اور 8 میں: ڈینش *år* کے ساتھ **hvert** کیوں استعمال کرتی ہے، لیکن *vinter* کے ساتھ **hver** اور *ungdom* کے ساتھ **din** کیوں؟",
+        "e": "*hver/hvert* اور *din/dit* دونوں اسم کی جنس کے مطابق بدلتے ہیں: *en* الفاظ → *hver vinter, din ungdom*؛ *et* الفاظ → *hvert år, dit liv*۔",
+        "o": [
+          "کیونکہ 'et år' ایک *et* لفظ ہے (*-t*: *hvert år, dit år*)، جبکہ 'en vinter' اور 'en ungdom' *en* الفاظ ہیں (*hver vinter, din ungdom*)",
+          "کیونکہ 'år' جمع ہے",
+          "کیونکہ 'hvert' صرف ماضی میں استعمال ہوتا ہے",
+          "کیونکہ 'din' صرف درختوں کے لیے استعمال ہوتا ہے"
+        ]
+      },
+      "gr1_pro8": {
+        "p": "جملہ 9 اور 10 (*nogle træer*، *nogle mænd*) میں: تحریری ڈینش **nogen** کی بجائے **nogle** کب استعمال کرتی ہے؟",
+        "e": "تحریری ڈینش میں: **nogle** = جمع میں چند/کچھ (*nogle træer, nogle mænd*)؛ **nogen** = سوالات، نفی یا *کوئی* کے معنی میں (*Kom der nogen?*)۔",
+        "o": [
+          "'nogle' جمع کی غیر متعین تعداد (کچھ/چند) کے لیے استعمال ہوتا ہے، جبکہ 'nogen' سوالات، نفی اور واحد میں استعمال ہوتا ہے",
+          "'nogle' صرف واحد میں استعمال ہوتا ہے",
+          "'nogen' صرف جانوروں کے لیے استعمال ہوتا ہے",
+          "تحریری ڈینش میں 'nogle' اور 'nogen' کا کوئی اصول نہیں ہے"
+        ]
+      },
+      "gr1_pro9": {
+        "p": "جملہ 1، 4 اور 9 (*stod der et lille, smukt grantræ*، *kom der børn*، *Hvad sker der så?*) میں: **der** کا گرامر میں کیا کردار ہے؟",
+        "e": "ڈینش نئی اور نکرہ چیز متعارف کرانے کے لیے رسمی (ڈمی) فاعل **der** استعمال کرتی ہے (*stod **der** et grantræ*، *kom **der** børn*) اور *Hvad sker **der**?* میں رسمی فاعل کے طور پر۔",
+        "o": [
+          "یہ ایک رسمی (ڈمی) فاعل ہے جو جملے میں بعد میں آنے والے نئے اور نکرہ فاعل کو متعارف کراتا ہے",
+          "یہ ہمیشہ کسی خاص شخص کی طرف اشارہ کرتا ہے",
+          "یہ ایک حرفِ عطف ہے جو وجہ ظاہر کرتا ہے",
+          "یہ ایک جمع صفت ہے"
+        ]
+      },
+      "gr1_pro10": {
+        "p": "جملہ 2 (»Det havde en god plads«) میں **Det** کا موازنہ جملہ 5 (»Det kunne grantræet slet ikke lide at høre«) اور جملہ 6 (»det gjorde træet så vredt!«) سے کریں۔ جملہ 5 اور 6 میں **det** کس کی طرف اشارہ کرتا ہے؟",
+        "e": "جملہ 2 میں **Det** ایک اسم (*et grantræ*) کی طرف اشارہ کرتا ہے، جبکہ جملہ 5 اور 6 میں **det** **پوری بات یا پورے واقعے** کی طرف لوٹتا ہے — جو ڈینش میں متن کے ربط کا ایک اہم ذریعہ ہے۔",
+        "o": [
+          "پوری بات یا پورا واقعہ (جو **børnene** نے کہا / کہ **haren** اس کے اوپر سے کود گیا) — صرف ایک اکیلا اسم نہیں",
+          "تینوں جملوں میں خود **Grantræet**",
+          "تینوں جملوں میں **En lille hare**",
+          "**bær** کے ساتھ **Kurvene**"
+        ]
       },
       "gr1_conn1": {
         "p": "جملہ 8 میں: یہاں **men** کا گرامر کا کردار کیا ہے؟",

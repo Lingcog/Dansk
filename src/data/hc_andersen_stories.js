@@ -10258,13 +10258,29 @@ export const hcAndersenStories = [
                         "title": "Pronominer: Subjekt, objekt & køn",
                         "badge": "Subjekt & objekt",
                         "icon": "",
-                        "desc": "Træn subjekt vs. objekt, den vs. det og refleksive pronominer i Scene 1 og nye sætninger:",
-                        "descEn": "Practice subject vs. object, den vs. det, and reflexive pronouns in Scene 1 and new sentences:",
+                        "desc": "Træn subjekt, objekt, køn, refleksive pronominer, 'der' og tekstsammenhæng i Scene 1:",
+                        "descEn": "Practice subject, object, gender, reflexive pronouns, 'der', and text cohesion in Scene 1:",
                         "questions": [
+                            {
+                                "id": "gr1_pro4",
+                                "line": 9,
+                                "badge": "1/10 · Subjektform (vi)",
+                                "prompt": "Vælg det rigtige pronomen: »Ja, mere har ___ ikke set, svarede gråspurvene.«",
+                                "promptEn": "Choose the right pronoun for the blank:",
+                                "options": [
+                                    "vi",
+                                    "os",
+                                    "vores",
+                                    "dem"
+                                ],
+                                "correct": 0,
+                                "explanation": "Gråspurvene er subjektet (dem der har set) — derfor subjektformen **vi** (ikke *os*).",
+                                "explanationEn": "**Gråspurvene** are the subject — so we use the subject form **vi** (not *os*)."
+                            },
                             {
                                 "id": "gr1_pro1",
                                 "line": 2,
-                                "badge": "Køn: det vs. den",
+                                "badge": "2/10 · Køn: det vs. den",
                                 "prompt": "Om *et grantræ* siger teksten »**Det** havde en god plads«. Hvad siger man om *en hare* (en-ord)?",
                                 "promptEn": "For *et grantræ* (*et*-word) the text uses **Det**. What do we use for *en hare* (*en*-word)?",
                                 "options": [
@@ -10278,31 +10294,9 @@ export const hcAndersenStories = [
                                 "explanationEn": "Neuter (*et*) nouns take **det** (*et grantræ → det*); common-gender (*en*) nouns take **den** (*en hare → den*)."
                             },
                             {
-                                "id": "gr1_pro2",
-                                "line": 4,
-                                "badge": "Refleksivt pronomen (sig)",
-                                "prompt": "I sætning 4 står der: »Børnene satte **sig** ved træet.« Hvem peger **sig** tilbage på?",
-                                "promptEn": "In *Børnene satte sig ved træet*, who does **sig** refer back to?",
-                                "options": [
-                                    "Børnene selv (subjektet i sætningen)",
-                                    "Grantræet",
-                                    "De to skovhuggere",
-                                    "Gråspurvene"
-                                ],
-                                "optionsEn": [
-                                    "**Børnene** themselves (the subject of the sentence)",
-                                    "**Grantræet**",
-                                    "**De to skovhuggere**",
-                                    "**Gråspurvene**"
-                                ],
-                                "correct": 0,
-                                "explanation": "**sig** er det refleksive pronomen i 3. person — det peger altid tilbage på subjektet (*Børnene*).",
-                                "explanationEn": "**sig** is the 3rd-person reflexive pronoun — it always refers back to the subject (*Børnene*)."
-                            },
-                            {
                                 "id": "gr1_pro3",
                                 "line": 8,
-                                "badge": "Objektform (dig)",
+                                "badge": "3/10 · Objektform (dig)",
                                 "prompt": "Solstrålerne sagde: »Glæd **dig** over din ungdom!« Hvorfor hedder det **dig** og ikke **du**?",
                                 "promptEn": "Why does the text use **dig** and not **du** here?",
                                 "options": [
@@ -10322,25 +10316,9 @@ export const hcAndersenStories = [
                                 "explanationEn": "In object position after the verb, Danish uses **dig**, not the subject form *du*."
                             },
                             {
-                                "id": "gr1_pro4",
-                                "line": 9,
-                                "badge": "Subjektform (vi)",
-                                "prompt": "Vælg det rigtige pronomen: »Ja, mere har ___ ikke set, svarede gråspurvene.«",
-                                "promptEn": "Choose the right pronoun for the blank:",
-                                "options": [
-                                    "vi",
-                                    "os",
-                                    "vores",
-                                    "dem"
-                                ],
-                                "correct": 0,
-                                "explanation": "Gråspurvene er subjektet (dem der har set) — derfor subjektformen **vi** (ikke *os*).",
-                                "explanationEn": "**Gråspurvene** are the subject — so we use the subject form **vi** (not *os*)."
-                            },
-                            {
                                 "id": "gr1_pro5",
                                 "line": 4,
-                                "badge": "Transfer: subjekt vs. objekt",
+                                "badge": "4/10 · Transfer: subjekt vs. objekt",
                                 "prompt": "Ny sætning: »Børnene fandt mange bær. Grantræet hørte ___ tale ved rødderne.«",
                                 "promptEn": "Choose the right pronoun for the blank in this new sentence:",
                                 "options": [
@@ -10356,7 +10334,7 @@ export const hcAndersenStories = [
                             {
                                 "id": "gr1_pro6",
                                 "line": 8,
-                                "badge": "Transfer: mig & vi",
+                                "badge": "5/10 · Transfer: mig & vi",
                                 "prompt": "Ny sætning: »Min ven mødte ___ i skoven i går, og ___ gik en lang tur sammen.«",
                                 "promptEn": "Choose the right subject and object pronouns for the two blanks:",
                                 "options": [
@@ -10368,6 +10346,119 @@ export const hcAndersenStories = [
                                 "correct": 0,
                                 "explanation": "Først objektform efter *mødte* (**mig**), derefter subjektform før *gik* (**vi**).",
                                 "explanationEn": "First object form after *mødte* (**mig**), then subject form before *gik* (**vi**)."
+                            },
+                            {
+                                "id": "gr1_pro7",
+                                "line": 7,
+                                "visualAnchor": "gr_s1_hvert_aar_voksede",
+                                "badge": "6/10 · Køn: hver/hvert & din/dit",
+                                "prompt": "I sætning 7 og 8 står der »**Hvert** år«, »**hver** vinter« og »**din** ungdom«. Hvorfor hedder det *hvert* ved *år*, men *hver* ved *vinter* og *din* ved *ungdom*?",
+                                "promptEn": "In sentences 7 and 8: why does Danish use **hvert** with *år*, but **hver** with *vinter* and **din** with *ungdom*?",
+                                "options": [
+                                    "Fordi 'et år' er et et-ord (-t: hvert år, dit år), mens 'en vinter' og 'en ungdom' er en-ord (hver vinter, din ungdom)",
+                                    "Fordi 'år' er i flertal",
+                                    "Fordi 'hvert' kun bruges i datid",
+                                    "Fordi 'din' kun bruges om træer"
+                                ],
+                                "optionsEn": [
+                                    "Because 'et år' is an *et*-word (*-t*: *hvert år, dit år*), while 'en vinter' and 'en ungdom' are *en*-words (*hver vinter, din ungdom*)",
+                                    "Because 'år' is plural",
+                                    "Because 'hvert' is only used in past tense",
+                                    "Because 'din' is only used about trees"
+                                ],
+                                "correct": 0,
+                                "explanation": "Både *hver/hvert* og *din/dit* retter sig efter navneordets køn: **en-ord** → *hver vinter, din ungdom*; **et-ord** → *hvert år, dit liv*.",
+                                "explanationEn": "Both *hver/hvert* and *din/dit* match the noun's gender: *en*-words → *hver vinter, din ungdom*; *et*-words → *hvert år, dit liv*."
+                            },
+                            {
+                                "id": "gr1_pro2",
+                                "line": 4,
+                                "badge": "7/10 · Refleksivt pronomen (sig)",
+                                "prompt": "I sætning 4 står der: »Børnene satte **sig** ved træet.« Hvem peger **sig** tilbage på?",
+                                "promptEn": "In *Børnene satte sig ved træet*, who does **sig** refer back to?",
+                                "options": [
+                                    "Børnene selv (subjektet i sætningen)",
+                                    "Grantræet",
+                                    "De to skovhuggere",
+                                    "Gråspurvene"
+                                ],
+                                "optionsEn": [
+                                    "**Børnene** themselves (the subject of the sentence)",
+                                    "**Grantræet**",
+                                    "**De to skovhuggere**",
+                                    "**Gråspurvene**"
+                                ],
+                                "correct": 0,
+                                "explanation": "**sig** er det refleksive pronomen i 3. person — det peger altid tilbage på subjektet (*Børnene*).",
+                                "explanationEn": "**sig** is the 3rd-person reflexive pronoun — it always refers back to the subject (*Børnene*)."
+                            },
+                            {
+                                "id": "gr1_pro8",
+                                "line": 10,
+                                "visualAnchor": "gr_s1_decemberdag_vogn",
+                                "badge": "8/10 · Ubestemt pronomen: nogle vs. nogen",
+                                "prompt": "I sætning 9 og 10 står der »**nogle** træer bliver fældet« og »kom **nogle** mænd med skarpe økser«. Hvornår bruger man **nogle** frem for **nogen** i skriftsprog?",
+                                "promptEn": "In sentences 9 and 10 (*nogle træer*, *nogle mænd*): when does written Danish use **nogle** rather than **nogen**?",
+                                "options": [
+                                    "'nogle' bruges om et ubestemt antal i flertal (et par / flere), mens 'nogen' bruges i spørgsmål, nægtelser og ental",
+                                    "'nogle' bruges kun i ental",
+                                    "'nogen' bruges kun om dyr",
+                                    "Der er ingen regel for 'nogle' og 'nogen' i skriftsprog"
+                                ],
+                                "optionsEn": [
+                                    "'nogle' is used for an unspecified plural number (some/several), while 'nogen' is used in questions, negations, and singular",
+                                    "'nogle' is only used in the singular",
+                                    "'nogen' is only used about animals",
+                                    "There is no rule for 'nogle' and 'nogen' in written Danish"
+                                ],
+                                "correct": 0,
+                                "explanation": "I skriftsprog: **nogle** = flere/et par i flertal (*nogle træer, nogle mænd*); **nogen** = spørgsmål, nægtelse eller *overhovedet én* (*Kom der nogen?* / *Der kom ikke nogen*).",
+                                "explanationEn": "In written Danish: **nogle** = several/some in the plural (*nogle træer, nogle mænd*); **nogen** = questions, negations, or *anyone/any* (*Kom der nogen?*)."
+                            },
+                            {
+                                "id": "gr1_pro9",
+                                "line": 1,
+                                "visualAnchor": "gr_s1_stod_der_grantrae",
+                                "badge": "9/10 · Foreløbigt subjekt (der)",
+                                "prompt": "I sætning 1, 4 og 9 står der: »stod **der** et lille, smukt grantræ«, »kom **der** børn ind i skoven« og »Hvad sker **der** så?« Hvad er funktionen af **der** i disse sætninger?",
+                                "promptEn": "In sentences 1, 4, and 9 (*stod der et lille, smukt grantræ*, *kom der børn*, *Hvad sker der så?*): what is the grammatical role of **der**?",
+                                "options": [
+                                    "Det er et foreløbigt (formelt) subjekt, der præsenterer et nyt, ubestemt subjekt senere i sætningen",
+                                    "Det peger altid på et bestemt menneske",
+                                    "Det er et bindeord der viser årsag",
+                                    "Det er et adjektiv i flertal"
+                                ],
+                                "optionsEn": [
+                                    "It is a dummy (formal) subject introducing a new, indefinite subject later in the sentence",
+                                    "It always points to a specific person",
+                                    "It is a conjunction showing cause",
+                                    "It is a plural adjective"
+                                ],
+                                "correct": 0,
+                                "explanation": "Dansk bruger det foreløbige subjekt **der** til at introducere noget nyt og ubestemt (*stod **der** et grantræ*, *kom **der** børn*) og som formelt subjekt i *Hvad sker **der**?*",
+                                "explanationEn": "Danish uses the dummy subject **der** to introduce something new and indefinite (*stod **der** et grantræ*, *kom **der** børn*) and as formal subject in *Hvad sker **der**?*"
+                            },
+                            {
+                                "id": "gr1_pro10",
+                                "line": 5,
+                                "badge": "10/10 · Sætnings-henvisende 'det'",
+                                "prompt": "Sammenlign **Det** i sætning 2 (»**Det** havde en god plads«) med sætning 5 (»**Det** kunne grantræet slet ikke lide at høre«) og sætning 6 (»**det** gjorde træet så vredt!«). Hvad peger **det** tilbage på i sætning 5 og 6?",
+                                "promptEn": "Compare **Det** in sentence 2 (»Det havde en god plads«) with sentences 5 (»Det kunne grantræet slet ikke lide at høre«) and 6 (»det gjorde træet så vredt!«). What does **det** refer back to in sentences 5 and 6?",
+                                "options": [
+                                    "En hel replik eller hændelse (hvad børnene sagde / at haren sprang over det) — ikke bare et enkelt navneord",
+                                    "Selve grantræet i alle tre sætninger",
+                                    "En lille hare i alle tre sætninger",
+                                    "Kurvene med bær"
+                                ],
+                                "optionsEn": [
+                                    "An entire quote or event (what **børnene** said / that **haren** jumped over it) — not just a single noun",
+                                    "**Grantræet** itself in all three sentences",
+                                    "**En lille hare** in all three sentences",
+                                    "**Kurvene** with **bær**"
+                                ],
+                                "correct": 0,
+                                "explanation": "I sætning 2 peger **Det** på et navneord (*et grantræ*), men i sætning 5 og 6 peger **det** tilbage på en **hel replik eller begivenhed** — et vigtigt tekstsammenhængs-greb på dansk.",
+                                "explanationEn": "In sentence 2 **Det** refers to a noun (*et grantræ*), whereas in sentences 5 and 6 **det** refers back to an **entire quote or event** — a key cohesion device in Danish."
                             }
                         ]
                     },

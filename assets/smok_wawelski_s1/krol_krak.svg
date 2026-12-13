@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+  <defs>
+    <linearGradient id="kkSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c9e2ec"/>
+      <stop offset="100%" stop-color="#f3e6cb"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" fill="url(#kkSky)"/>
+  <!-- Castle arch behind King Krak -->
+  <path d="M68 360 L68 62 Q240 16 412 62 L412 360 Z" fill="#e6d6b8" stroke="#1e242b" stroke-width="2.5"/>
+  <path d="M108 360 L108 92 Q240 54 372 92 L372 360 Z" fill="#c9e2ec" stroke="#1e242b" stroke-width="2.2"/>
+  <!-- King Krak -->
+  <g stroke="#1e242b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Red Royal Cloak -->
+    <path d="M168 310 L188 188 L292 188 L312 310 Z" fill="#b91c1c"/>
+    <path d="M214 188 L266 188 L272 310 L208 310 Z" fill="#fef3c7"/>
+    <!-- Fur collar -->
+    <ellipse cx="240" cy="192" rx="56" ry="16" fill="#f8fafc"/>
+    <!-- Face & wise grey beard -->
+    <circle cx="240" cy="142" r="34" fill="#f7d5b5"/>
+    <path d="M208 148 Q240 202 272 148 Q258 176 240 178 Q222 176 208 148 Z" fill="#e2e8f0"/>
+    <!-- Concerned eyes & brows -->
+    <circle cx="228" cy="136" r="3" fill="#1e242b" stroke="none"/>
+    <circle cx="252" cy="136" r="3" fill="#1e242b" stroke="none"/>
+    <path d="M219 128 L234 125 M246 125 L261 128" stroke="#475569" stroke-width="2.4"/>
+    <!-- Golden Crown -->
+    <polygon points="206,118 212,84 226,104 240,76 254,104 268,84 274,118" fill="#facc15"/>
+    <circle cx="240" cy="108" r="4" fill="#dc2626"/>
+    <!-- Outstretched speaking hand -->
+    <path d="M290 218 L346 196" stroke="#b91c1c" stroke-width="18"/>
+    <path d="M290 218 L346 196" stroke="#1e242b" stroke-width="2.5"/>
+    <circle cx="352" cy="194" r="11" fill="#f7d5b5"/>
+  </g>
+  <!-- Stone balcony railing -->
+  <rect x="60" y="294" width="360" height="66" fill="#c7b28e" stroke="#1e242b" stroke-width="2.5"/>
+  <rect x="52" y="282" width="376" height="18" fill="#dfd0b2" stroke="#1e242b" stroke-width="2.4"/>
+</svg>

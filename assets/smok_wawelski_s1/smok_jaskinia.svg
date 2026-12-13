@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+  <defs>
+    <linearGradient id="sjSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c9e2ec"/>
+      <stop offset="100%" stop-color="#ece5cf"/>
+    </linearGradient>
+    <linearGradient id="sjFire" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="45%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" fill="url(#sjSky)"/>
+  <rect y="278" width="480" height="82" fill="#6d9354" stroke="#23311f" stroke-width="2"/>
+  <!-- Deep dark rocky cave -->
+  <path d="M168 290 L212 88 Q325 32 456 96 L480 290 Z" fill="#7c756b" stroke="#1e242b" stroke-width="2.5"/>
+  <path d="M222 290 C226 146 286 112 348 116 C406 120 442 168 446 290 Z" fill="#14181e" stroke="#1e242b" stroke-width="2.4"/>
+  <!-- Green Dragon emerging -->
+  <g stroke="#162818" stroke-width="2.5" stroke-linejoin="round">
+    <!-- Wing -->
+    <path d="M326 186 C360 98 430 82 464 114 C434 146 418 174 410 202 Z" fill="#3a7a3e"/>
+    <!-- Body & tail -->
+    <path d="M372 252 C420 278 456 266 472 232 C452 288 416 308 362 282 Z" fill="#448642"/>
+    <ellipse cx="322" cy="242" rx="64" ry="42" fill="#4f9448"/>
+    <path d="M276 250 Q314 282 362 256 Q320 266 276 250 Z" fill="#d9e59a" stroke="none"/>
+    <!-- Neck & Head -->
+    <path d="M274 222 C254 198 252 166 268 148 C288 134 316 148 320 174 C324 198 308 218 292 228 Z" fill="#4f9448"/>
+    <path d="M274 146 L210 138 L216 162 L268 170 Z" fill="#4c9145"/>
+    <path d="M268 170 L214 184 L222 200 L278 188 Z" fill="#3b7a3f"/>
+    <!-- Sharp teeth -->
+    <polygon points="222,162 227,174 233,164" fill="#ffffff" stroke-width="1.4"/>
+    <polygon points="238,165 243,177 249,166" fill="#ffffff" stroke-width="1.4"/>
+    <polygon points="226,181 231,170 236,180" fill="#ffffff" stroke-width="1.4"/>
+    <polygon points="244,178 249,168 254,177" fill="#ffffff" stroke-width="1.4"/>
+    <!-- Eye & horn -->
+    <circle cx="262" cy="152" r="6" fill="#facc15"/>
+    <circle cx="260" cy="152" r="2.4" fill="#111827" stroke="none"/>
+    <polygon points="282,142 298,120 296,146" fill="#d97706"/>
+    <!-- Hot Fire Breath -->
+    <path d="M212 168 C164 130 98 124 38 152 C74 166 64 180 28 194 C88 218 164 212 214 182 Z" fill="url(#sjFire)" stroke="#9a3412" stroke-width="2.2"/>
+    <path d="M204 170 C166 150 124 154 88 172 C126 190 166 192 204 176 Z" fill="#fef08a" stroke="none"/>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+  <rect width="480" height="360" fill="#d3e7ee"/>
+  <circle cx="72" cy="58" r="26" fill="#fef08a"/>
+  <!-- Green meadow -->
+  <path d="M0 175 Q180 142 350 165 Q430 175 480 160 L480 360 L0 360 Z" fill="#85b460" stroke="#23311f" stroke-width="2.2"/>
+  <!-- Dragon peeking hungrily from left rocks -->
+  <g stroke="#162818" stroke-width="2.3" stroke-linejoin="round">
+    <path d="M0 245 L0 124 Q64 114 96 170 L114 245 Z" fill="#7c756b"/>
+    <path d="M62 152 C88 122 142 126 164 152 L116 174 L162 184 C142 204 88 206 62 182 Z" fill="#4f9448"/>
+    <circle cx="116" cy="146" r="5.5" fill="#facc15"/>
+    <circle cx="118" cy="146" r="2.2" fill="#111827" stroke="none"/>
+    <polygon points="134,158 138,167 142,158" fill="#ffffff" stroke-width="1.2"/>
+    <polygon points="148,156 152,165 156,156" fill="#ffffff" stroke-width="1.2"/>
+  </g>
+  <!-- White fluffy sheep on the green field -->
+  <g stroke="#1e242b" stroke-width="2.2" stroke-linejoin="round">
+    <g transform="translate(268, 232)">
+      <line x1="-18" y1="18" x2="-20" y2="42" stroke-width="3.5"/>
+      <line x1="16" y1="18" x2="18" y2="42" stroke-width="3.5"/>
+      <circle cx="-16" cy="0" r="18" fill="#ffffff"/>
+      <circle cx="2" cy="-8" r="20" fill="#ffffff"/>
+      <circle cx="20" cy="2" r="17" fill="#ffffff"/>
+      <circle cx="2" cy="12" r="18" fill="#ffffff"/>
+      <ellipse cx="36" cy="-4" rx="12" ry="9" fill="#334155"/>
+      <circle cx="40" cy="-6" r="2.2" fill="#ffffff" stroke="none"/>
+    </g>
+    <g transform="translate(382, 268) scale(0.92)">
+      <line x1="-18" y1="18" x2="-20" y2="40" stroke-width="3.5"/>
+      <line x1="16" y1="18" x2="18" y2="40" stroke-width="3.5"/>
+      <circle cx="-16" cy="0" r="18" fill="#ffffff"/>
+      <circle cx="2" cy="-8" r="20" fill="#ffffff"/>
+      <circle cx="20" cy="2" r="17" fill="#ffffff"/>
+      <circle cx="2" cy="12" r="18" fill="#ffffff"/>
+      <ellipse cx="36" cy="-4" rx="12" ry="9" fill="#334155"/>
+      <circle cx="40" cy="-6" r="2.2" fill="#ffffff" stroke="none"/>
+    </g>
+  </g>
+</svg>

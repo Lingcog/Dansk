@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+  <rect width="480" height="360" fill="#d3e5ec"/>
+  <!-- Cobblestone street -->
+  <rect y="256" width="480" height="104" fill="#d4c7ae" stroke="#1e242b" stroke-width="2"/>
+  <!-- Historic Polish Houses -->
+  <g stroke="#1e242b" stroke-width="2.4" stroke-linejoin="round">
+    <rect x="28" y="128" width="176" height="148" fill="#f5e6c8"/>
+    <polygon points="16,130 116,54 216,130" fill="#b8533b"/>
+    <!-- Heavy wooden door -->
+    <rect x="86" y="182" width="58" height="94" fill="#5c361d"/>
+    <line x1="86" y1="212" x2="144" y2="212" stroke="#2c190c" stroke-width="2.2"/>
+    <line x1="86" y1="244" x2="144" y2="244" stroke="#2c190c" stroke-width="2.2"/>
+    <circle cx="132" cy="228" r="4" fill="#facc15"/>
+    <rect x="44" y="150" width="28" height="30" fill="#bae6fd"/>
+    <rect x="158" y="150" width="28" height="30" fill="#bae6fd"/>
+
+    <rect x="218" y="144" width="150" height="132" fill="#ead4b2"/>
+    <polygon points="208,146 293,78 378,146" fill="#9f432e"/>
+    <rect x="272" y="194" width="46" height="82" fill="#6b4226"/>
+    <circle cx="308" cy="235" r="3.5" fill="#facc15"/>
+  </g>
+  <!-- Townspeople & child running quickly toward the doors -->
+  <g stroke="#1e242b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Parent running left -->
+    <g transform="translate(348, 266)">
+      <circle cx="0" cy="-42" r="14" fill="#f7d5b5"/>
+      <path d="M-12,-26 L12,-26 L18,18 L-18,18 Z" fill="#3b6e8c"/>
+      <path d="M-8,18 L-24,42 M8,18 L24,38" stroke-width="4.5"/>
+      <path d="M-12,-14 L-32,-22 M12,-14 L26,-4" stroke-width="3.6"/>
+    </g>
+    <!-- Child running -->
+    <g transform="translate(416, 286)">
+      <circle cx="0" cy="-30" r="11" fill="#f7d5b5"/>
+      <path d="M-9,-18 L9,-18 L13,14 L-13,14 Z" fill="#d97706"/>
+      <path d="M-6,14 L-18,32 M6,14 L18,30" stroke-width="3.8"/>
+      <path d="M-9,-10 L-22,-18 M9,-10 L20,-16" stroke-width="3"/>
+    </g>
+    <!-- Motion lines behind runners -->
+    <path d="M380 240 L402 240 M438 264 L458 264 M442 278 L462 278" stroke="#64748b" stroke-width="2.2"/>
+  </g>
+</svg>

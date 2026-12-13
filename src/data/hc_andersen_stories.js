@@ -9397,7 +9397,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "**et grantræ** er et **et-ord** (intetkøn). De andre er **en-ord**: *en vogn*, *en stue* og *en sol*.",
-                "explanationEn": "**et grantræ** is a neuter noun (*et*-word). The others are *en*-words: *en vogn*, *en stue*, and *en sol*.",
+                "explanationEn": "**et grantræ** (a fir tree) is a neuter noun (*et-ord*). The others are *en-ord*: *en vogn* (wagon), *en stue* (parlor), and *en sol* (sun).",
                 "diagramFocus": "et_ord"
               },
               {
@@ -9415,7 +9415,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "**et grantræ** er et **et-ord** (intetkøn). I bestemt form flytter **-et** bag på ordet: **grantræet**.",
-                "explanationEn": "**et grantræ** is a neuter noun (*et*-word), so **-et** attaches to the end: **grantræet**.",
+                "explanationEn": "**et grantræ** (a fir tree) is a neuter noun (*et-ord*). In the definite form (*bestemt form*), **-et** moves to the end: **grantræet** (the fir tree).",
                 "diagramFocus": "move_et"
               },
               {
@@ -9433,7 +9433,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Når vi allerede kender figuren (*en hare*), skifter dansk til bestemt form (**Haren** — fordi *hare* er et en-ord).",
-                "explanationEn": "Once the character (*en hare*) is known, Danish switches to the definite form (**Haren** — since *hare* is an *en*-word).",
+                "explanationEn": "Once the character (*en hare* = a hare) is known, Danish switches to the definite form (*bestemt form*): **Haren** (the hare) — since *hare* is an *en-ord*.",
                 "diagramFocus": "ny_til_kendt"
               },
               {
@@ -9451,7 +9451,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "En-ord der ender på -e bøjes regelmæssigt: **en hare → haren → harer → harerne**.",
-                "explanationEn": "*En*-words ending in *-e* inflect regularly: **en hare → haren → harer → harerne**.",
+                "explanationEn": "*En-ord* ending in *-e* inflect regularly: **en hare** (a hare) → **haren** (the hare) → **harer** (hares) → **harerne** (the hares).",
                 "diagramFocus": "flertal"
               },
               {
@@ -9469,7 +9469,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Både **et barn → børn** og **en mand → mænd** har uregelmæssigt flertal med vokalskifte.",
-                "explanationEn": "Both **et barn → børn** and **en mand → mænd** have irregular vowel-change plurals.",
+                "explanationEn": "Both **et barn → børn** (child → children) and **en mand → mænd** (man → men) have irregular plurals (*uregelmæssigt flertal*) with a vowel change.",
                 "diagramFocus": "flertal"
               },
               {
@@ -9487,7 +9487,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Korte et-ord som **et år** og **et bær** får ingen endelse i ubestemt flertal: *et år → tre år → årene*.",
-                "explanationEn": "Short neuter nouns like **et år** and **et bær** take no ending in the indefinite plural: *et år → tre år → årene*.",
+                "explanationEn": "Short *et-ord* like **et år** (a year) and **et bær** (a berry) take no ending in the indefinite plural: *et år → tre år → årene* (the years).",
                 "diagramFocus": "flertal"
               },
               {
@@ -9505,7 +9505,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "*et træ* giver **et fyrretræ**, og *en stråle* giver **en solstråle** — det er altid sidste led, der styrer kønnet.",
-                "explanationEn": "*et træ* gives **et fyrretræ**, and *en stråle* gives **en solstråle** — the final part always decides the gender.",
+                "explanationEn": "*et træ* (tree) gives **et fyrretræ** (a pine tree), and *en stråle* (ray) gives **en solstråle** (a sunbeam) — the last part always decides the gender.",
                 "diagramFocus": "et_ord"
               },
               {
@@ -9523,7 +9523,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "**solskin** og **luft** er utællelige stofnavne, og **børn** og **bær** står i ubestemt flertal — alle fire står uden *en / et*.",
-                "explanationEn": "**solskin** and **luft** are uncountable mass nouns, and **børn** and **bær** are indefinite plurals — all four take no *en / et*.",
+                "explanationEn": "**solskin** (sunshine) and **luft** (air) are uncountable nouns, and **børn** (children) and **bær** (berries) are indefinite plurals — all four take no *en / et*.",
                 "diagramFocus": "ubestemt"
               },
               {
@@ -9541,7 +9541,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Dansk undgår dobbeltbestemthed: *skoven* → **den mørke skov**, og *træerne* → **de gamle træer**.",
-                "explanationEn": "Danish avoids double definiteness: *skoven* → **den mørke skov**, and *træerne* → **de gamle træer**.",
+                "explanationEn": "Danish avoids double definiteness: *skoven* → **den mørke skov** (the dark forest), and *træerne* → **de gamle træer** (the old trees).",
                 "diagramFocus": "bestemt"
               },
               {
@@ -9565,7 +9565,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Mod forventning bruges **bestemt form** (*skoven*) allerede i første sætning — et klassisk fortællegreb, fordi alle kender en skov, så vi straks føler os midt i eventyret.",
-                "explanationEn": "Using the **definite form** (*skoven*) right away is a classic storytelling trick: everyone knows **en skov**, pulling the reader straight into the scene.",
+                "explanationEn": "Using the definite form (**skoven** = the forest) right away is a classic storytelling trick: everyone knows **en skov** (a forest), pulling the reader straight into the scene.",
                 "diagramFocus": "bestemt"
               }
             ]
@@ -9592,7 +9592,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "**sker** (fra *at ske*) ender på **-r** og står i **nutid** — ligesom *er* i børnenes replik. *stod, voksede* og *fældede* er datid.",
-                "explanationEn": "**sker** (from *at ske*) ends in **-r** and is in the **present tense** — just like *er* in the children's quote. *stod, voksede*, and *fældede* are past tense."
+                "explanationEn": "**sker** (happens, from *at ske*) ends in **-r** and is in the **present tense** — just like **er** (is). **stod** (stood), **voksede** (grew), and **fældede** (felled) are past tense."
               },
               {
                 "id": "gr1_v8",
@@ -9609,7 +9609,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Gruppe 1-verber får **-ede** i datid: *at vokse → vokser → **voksede*** (og *sukkede, lyttede, fældede*).",
-                "explanationEn": "Group 1 verbs take **-ede** in the past tense: *at vokse → vokser → **voksede*** (just like *sukkede, lyttede, fældede*)."
+                "explanationEn": "Group 1 verbs take **-ede** in the past tense: *at vokse* (to grow) → **voksede** (grew) — just like **sukkede** (sighed), **lyttede** (listened), and **fældede** (felled)."
               },
               {
                 "id": "gr1_v9",
@@ -9626,7 +9626,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "I nutid bliver *kunne* til **kan**, og efter modalverbet står hovedverbet i infinitiv uden *at*: **Det kan grantræet slet ikke lide**.",
-                "explanationEn": "In the present tense, *kunne* becomes **kan**, followed by the infinitive without *at*: **Det kan grantræet slet ikke lide**."
+                "explanationEn": "In the present tense, *kunne* (can) becomes **kan**, followed by the bare infinitive **lide** (like): **Det kan grantræet slet ikke lide** (the fir tree does not like that at all)."
               },
               {
                 "id": "gr1_v1",
@@ -9643,7 +9643,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "I eventyrets fortælletid (**datid**) bøjes *at stå → **stod*** og *at have → **havde***.",
-                "explanationEn": "In the storytelling **past tense**, *at stå → **stod*** and *at have → **havde***."
+                "explanationEn": "In the storytelling **past tense**, *at stå* (to stand) → **stod** (stood) and *at have* (to have) → **havde** (had)."
               },
               {
                 "id": "gr1_v4",
@@ -9660,7 +9660,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Fjern *-e* fra *at lytte* (enkelt *t* i slutningen → **Lyt!**) og fra *at høre* (**hør!**).",
-                "explanationEn": "Drop *-e* from *at lytte* (single *t* at the end → **Lyt!**) and from *at høre* (**hør!**)."
+                "explanationEn": "Imperatives drop *-e*: *at lytte* (to listen) → **Lyt!** (Listen!), and *at høre* (to hear) → **hør!** (hear!)."
               },
               {
                 "id": "gr1_v2",
@@ -9677,7 +9677,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Fortælleren beretter i datid (**stod**), mens børnenes replik er deres eget NU i nutid (**er**).",
-                "explanationEn": "The narrator reports in the past tense (**stod**), while the quote uses the present tense (**er**) for the speakers' NOW."
+                "explanationEn": "The narrator reports in the past tense (**stod** = stood), while the quote uses the present tense (**er** = is) for the speakers’ NOW."
               },
               {
                 "id": "gr1_v3",
@@ -9695,7 +9695,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Førnutid af *at høre* er **har hørt** (bro fra fortiden op til NU): **Mere har vi aldrig hørt.**",
-                "explanationEn": "The present perfect of *at høre* is **har hørt**: **Mere har vi aldrig hørt.**"
+                "explanationEn": "The present perfect of *at høre* (to hear) is **har hørt** (have heard): **Mere har vi aldrig hørt** (we have never heard more)."
               },
               {
                 "id": "gr1_v6",
@@ -9712,7 +9712,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Sneen lå stille (**lå** — *at ligge*), mens mændene aktivt lagde træet på vognen (**lagde** — *at lægge*).",
-                "explanationEn": "**Sneen** lay still (**lå** — *at ligge*), while **mændene** actively laid **træet** onto the wagon (**lagde** — *at lægge*)."
+                "explanationEn": "**Sneen** (the snow) lay still (**lå** = lay, from *at ligge*), while **mændene** (the men) actively placed **træet** (the tree) onto the wagon (**lagde** = laid/put, from *at lægge*)."
               },
               {
                 "id": "gr1_v5",
@@ -9730,7 +9730,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Passiv med *bliver*: *at fælde → **bliver fældet*** og *at sætte → **sat***: **Træet bliver fældet og sat ind i stuen.**",
-                "explanationEn": "Passive with *bliver*: **Træet bliver fældet og sat ind i stuen.**"
+                "explanationEn": "Passive with *bliver* (gets/is): **Træet bliver fældet** (gets felled) **og sat ind i stuen** (and placed into the parlor)."
               },
               {
                 "id": "gr1_v10",
@@ -9748,7 +9748,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Uvirkeligt ønske på dansk bruger datid i begge led: *Bare jeg **havde** … så **kunne** jeg …*",
-                "explanationEn": "An unreal wish in Danish uses past tense in both clauses: *Bare jeg **havde** … så **kunne** jeg …*"
+                "explanationEn": "An unreal wish in Danish uses past tense in both clauses: *Bare jeg **havde** (had) … så **kunne** (could) jeg …*"
               }
             ]
           },
@@ -9774,7 +9774,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Om levende væsner (træer, mennesker, dyr) er modsætningen **ung ⟷ gammel** (jf. *ungdom ⟷ alderdom*).",
-                "explanationEn": "For living beings, the contrast is **ung ⟷ gammel** (cf. *ungdom ⟷ alderdom*)."
+                "explanationEn": "For living beings, the contrast is **ung** (young) ⟷ **gammel** (old) (cf. *ungdom* = youth ⟷ *alderdom* = old age)."
               },
               {
                 "id": "gr1_a7",
@@ -9791,7 +9791,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Både *en vogn* og *en decemberdag* er **en-ord** → grundform uden endelse: **en stor vogn og en kold decemberdag**.",
-                "explanationEn": "Both *en vogn* and *en decemberdag* are *en*-words → base form with no ending: **en stor vogn og en kold decemberdag**."
+                "explanationEn": "Both *en vogn* (wagon) and *en decemberdag* (December day) are *en*-words → base form with no ending: **stor** (big) and **kold** (cold)."
               },
               {
                 "id": "gr1_a1",
@@ -9808,7 +9808,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "*et træ* og *et år* er **et-ord** (intetkøn) → adjektivet får **-t**: **et højt træ og et langt år**.",
-                "explanationEn": "*et træ* and *et år* are *et*-words (neuter) → the adjective adds **-t**: **et højt træ og et langt år**."
+                "explanationEn": "*et træ* (tree) and *et år* (year) are *et*-words (neuter) → the adjective adds **-t**: **et højt træ** (a tall tree) and **et langt år** (a long year)."
               },
               {
                 "id": "gr1_a3",
@@ -9825,7 +9825,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Både *graner* og *kurve* er i flertal → adjektiverne får **-e**: **høje … fulde**.",
-                "explanationEn": "Both *graner* and *kurve* are plural → the adjectives take **-e**: **høje … fulde**."
+                "explanationEn": "Both *graner* (firs) and *kurve* (baskets) are plural → the adjectives take **-e**: **høje** (tall) … **fulde** (full)."
               },
               {
                 "id": "gr1_a2",
@@ -9842,7 +9842,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Efter *det* og *den* får adjektivet altid **-e** (uanset køn): **det unge grantræ** og **den store vogn**.",
-                "explanationEn": "After *det* and *den*, adjectives always take **-e** regardless of gender: **det unge grantræ** and **den store vogn**."
+                "explanationEn": "After *det* and *den*, adjectives always take **-e** regardless of gender: **det unge grantræ** (the young fir tree) and **den store vogn** (the big wagon)."
               },
               {
                 "id": "gr1_a8",
@@ -9859,7 +9859,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "**lille** ændrer sig aldrig i ental (*et lille træ, det lille træ*), men bliver til **små** i flertal. **gammel** trækker sig sammen til **gamle**.",
-                "explanationEn": "**lille** never changes in the singular (*et lille træ, det lille træ*), but becomes **små** in the plural. **gammel** contracts to **gamle**."
+                "explanationEn": "**lille** (little/small) never changes in the singular, but becomes **små** (small) in the plural. **gammel** (old) contracts to **gamle** (old)."
               },
               {
                 "id": "gr1_a4",
@@ -9876,7 +9876,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "*Stor* gradbøjes uregelmæssigt med vokalskifte: **stor – større – størst**.",
-                "explanationEn": "*Stor* is irregular with a vowel change: **stor – større – størst**."
+                "explanationEn": "*Stor* (big) is irregular with a vowel change: **stor** (big) – **større** (bigger) – **størst** (biggest)."
               },
               {
                 "id": "gr1_a5",
@@ -9893,7 +9893,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Bestemt superlativ efter *de* og *det* ender på **-ste**: **de smukkeste lys** på **det højeste træ**.",
-                "explanationEn": "Definite superlative after *de* and *det* ends in **-ste**: **de smukkeste lys** på **det højeste træ**."
+                "explanationEn": "Definite superlative after *de* and *det* ends in **-ste**: **de smukkeste lys** (the most beautiful candles) on **det højeste træ** (the tallest tree)."
               },
               {
                 "id": "gr1_a9",
@@ -9911,7 +9911,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "*sneen* er et en-ord (**kold**), mens *grantræet* er et et-ord (**vredt**).",
-                "explanationEn": "*sneen* is an *en*-word (**kold**), while *grantræet* is an *et*-word (**vredt**)."
+                "explanationEn": "*sneen* (the snow) is an *en*-word → **kold** (cold), while *grantræet* (the fir tree) is an *et*-word → **vredt** (angry)."
               },
               {
                 "id": "gr1_a10",
@@ -9929,7 +9929,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Mønstret er **hele + bestemt form** uden artikel foran: **hele året** og **hele skoven**.",
-                "explanationEn": "The pattern is **hele + definite noun** with no front article: **hele året** and **hele skoven**."
+                "explanationEn": "The pattern is **hele** (the whole / all) + definite noun with no front article: **hele året** (the whole year) and **hele skoven** (the whole forest)."
               }
             ]
           },
@@ -9955,7 +9955,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "I en ligefrem hovedsætning placeres **ikke** efter det bøjede verbum: **Grantræet lyttede ikke til vinden.**",
-                "explanationEn": "In a straight main clause, **ikke** goes right after the finite verb: **Grantræet lyttede ikke til vinden.**"
+                "explanationEn": "In a straight main clause, **ikke** (not) goes right after the finite verb: **Grantræet lyttede ikke til vinden** (did not listen to the wind)."
               },
               {
                 "id": "gr1_adv3",
@@ -9972,7 +9972,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "**ofte** betyder *mange gange* (mellem *nogle gange* og *altid*).",
-                "explanationEn": "**ofte** means many times (between *nogle gange* and *altid*)."
+                "explanationEn": "**ofte** (often) means many times — between *nogle gange* (sometimes) and *altid* (always)."
               },
               {
                 "id": "gr1_adv2",
@@ -9989,7 +9989,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "**hen over** viser bevægelsen over toppen fra den ene side til den anden.",
-                "explanationEn": "**hen over** shows movement across the top from one side to the other."
+                "explanationEn": "**hen over** (across / right over) shows movement across the top from one side to the other."
               },
               {
                 "id": "gr1_adv4",
@@ -10006,7 +10006,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "**helt vidunderligt** og **så vredt** forstærker begge adjektivet efter dem.",
-                "explanationEn": "**helt vidunderligt** and **så vredt** both intensify the following adjective."
+                "explanationEn": "**helt** (completely) in **helt vidunderligt** (completely wonderful) and **så** (so) in **så vredt** (so angry) both intensify the following adjective."
               },
               {
                 "id": "gr1_adv6",
@@ -10023,7 +10023,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "**spændt** beskriver måden, træet spurgte på (*hvordan?*).",
-                "explanationEn": "**spændt** describes the manner in which it asked (*how?*)."
+                "explanationEn": "**spændt** (eagerly / excitedly) describes the manner in which the tree asked (*how?*)."
               },
               {
                 "id": "gr1_adv5",
@@ -10040,7 +10040,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "**slet ikke** forstærker *ikke* til *overhovedet ikke* (0 %).",
-                "explanationEn": "**slet ikke** intensifies *ikke* to *not at all* (0 %)."
+                "explanationEn": "**slet ikke** (not at all) intensifies *ikke* (not) to 0 %."
               },
               {
                 "id": "gr1_adv1",
@@ -10058,7 +10058,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Først bevægelse (**sat ind** i stuen), derefter stilstand (**står inde** i stuen).",
-                "explanationEn": "First movement (**sat ind** into the parlor), then static location (**står inde** in the parlor)."
+                "explanationEn": "First movement (**sat ind** = placed inside/into the parlor), then static location (**står inde** = stands inside the parlor)."
               },
               {
                 "id": "gr1_adv8",
@@ -10093,7 +10093,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Rækkefølgen er: *Det* (1) + *kunne* (verbum 1) + *grantræet* (subjekt) + **slet ikke** + *lide* (verbum 2).",
-                "explanationEn": "The order is: *Det* (1) + *kunne* (verb 1) + *grantræet* (subject) + **slet ikke** + *lide* (verb 2)."
+                "explanationEn": "The order is: *Det* (1) + *kunne* (could) + *grantræet* (the fir tree) + **slet ikke** (not at all) + *lide* (like)."
               },
               {
                 "id": "gr1_adv10",
@@ -10110,7 +10110,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Med **Så** på plads 1 kommer det bøjede verbum på plads 2: **Så kunne jeg se ud over hele verden.**",
-                "explanationEn": "With **Så** in position 1, the finite verb goes in position 2: **Så kunne jeg se ud over hele verden.**"
+                "explanationEn": "With **Så** (Then / In that case) in position 1, the finite verb goes in position 2: **Så kunne jeg se ud over hele verden** (then I could look out over the whole world)."
               }
             ]
           },
@@ -10136,7 +10136,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Gråspurvene er subjektet (dem der har set) — derfor subjektformen **vi** (ikke *os*).",
-                "explanationEn": "**Gråspurvene** are the subject — so we use the subject form **vi** (not *os*)."
+                "explanationEn": "**Gråspurvene** (the sparrows) are the subject — so we use the subject form **vi** (we), not *os* (us)."
               },
               {
                 "id": "gr1_pro1",
@@ -10153,7 +10153,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "**et-ord** erstattes med **det** (*et grantræ → det*), mens **en-ord** erstattes med **den** (*en hare → den*).",
-                "explanationEn": "Neuter (*et*) nouns take **det** (*et grantræ → det*); common-gender (*en*) nouns take **den** (*en hare → den*)."
+                "explanationEn": "Neuter (*et*) nouns take **det** (it: *et grantræ → det*); common-gender (*en*) nouns take **den** (it: *en hare → den*)."
               },
               {
                 "id": "gr1_pro3",
@@ -10170,7 +10170,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "**Du** er subjekt før verbet, og **dig** er objekt efter verbet: **Du skal glæde dig over din ungdom!**",
-                "explanationEn": "**Du** is the subject before the verb, and **dig** is the object after the verb: **Du skal glæde dig over din ungdom!**"
+                "explanationEn": "**Du** (you — subject) stands before the verb, and **dig** (yourself — object) after it: **Du skal glæde dig over din ungdom!** (You should enjoy your youth!)."
               },
               {
                 "id": "gr1_pro5",
@@ -10187,7 +10187,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Her er *Grantræet* subjektet, og børnene er objektet efter *hørte* — derfor **dem** (ikke *de*).",
-                "explanationEn": "*Grantræet* is the subject and **børnene** are the object after *hørte* — so **dem** (not *de*)."
+                "explanationEn": "*Grantræet* is the subject and **børnene** (the children) are the object after *hørte* (heard) — so **dem** (them), not *de* (they)."
               },
               {
                 "id": "gr1_pro6",
@@ -10204,7 +10204,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Først objektform efter *mødte* (**mig**), derefter subjektform før *gik* (**vi**).",
-                "explanationEn": "First object form after *mødte* (**mig**), then subject form before *gik* (**vi**)."
+                "explanationEn": "First object form after *mødte* (met): **mig** (me), then subject form before *gik* (walked): **vi** (we)."
               },
               {
                 "id": "gr1_pro7",
@@ -10222,7 +10222,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Både *et år* og *et juletræ* er et-ord → begge får **-t**: **Hvert år** og **dit eget store juletræ**.",
-                "explanationEn": "Both *et år* and *et juletræ* are *et*-words → both take **-t**: **Hvert år** and **dit eget store juletræ**."
+                "explanationEn": "Both *et år* (year) and *et juletræ* (Christmas tree) are *et*-words → both take **-t**: **Hvert år** (every year) and **dit eget store juletræ** (your own big Christmas tree)."
               },
               {
                 "id": "gr1_pro2",
@@ -10239,7 +10239,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Børnene satte **sig** selv (subjektet), og træet kiggede på **dem** (børnene = objekt, ikke træet selv).",
-                "explanationEn": "**Børnene** sat themselves down (**sig**), and **træet** looked at **dem** (others, not itself)."
+                "explanationEn": "**Børnene** (the children) sat themselves down (**sig** = themselves), and **træet** looked at **dem** (them — others, not itself)."
               },
               {
                 "id": "gr1_pro8",
@@ -10257,7 +10257,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "I spørgsmålet bruges **nogen** (*Kom der nogen mænd?*), og i den bekræftende flertalssætning **nogle** (*nogle mænd*).",
-                "explanationEn": "The question takes **nogen** (*Kom der nogen mænd?*), and the affirmative plural takes **nogle** (*nogle mænd*)."
+                "explanationEn": "The question takes **nogen** (any: *Kom der nogen mænd?*), and the affirmative plural takes **nogle** (some: *nogle mænd*)."
               },
               {
                 "id": "gr1_pro9",
@@ -10275,7 +10275,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Med *Om sommeren* på plads 1 kommer verbet på plads 2 og det foreløbige subjekt **der** lige efter: **Om sommeren kom der børn ind i skoven.**",
-                "explanationEn": "With *Om sommeren* in position 1, the verb takes position 2 followed by **der**: **Om sommeren kom der børn ind i skoven.**"
+                "explanationEn": "With *Om sommeren* (in summer) in position 1, the verb takes position 2 followed by **der** (there): **Om sommeren kom der børn ind i skoven**."
               },
               {
                 "id": "gr1_pro10",
@@ -10298,7 +10298,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "I sætning 2 peger **Det** på et navneord (*et grantræ*), men i sætning 5 og 6 peger **det** tilbage på en **hel replik eller begivenhed** — et vigtigt tekstsammenhængs-greb på dansk.",
-                "explanationEn": "In sentence 2 **Det** refers to a noun (*et grantræ*), whereas in sentences 5 and 6 **det** refers back to an **entire quote or event** — a key cohesion device in Danish."
+                "explanationEn": "In sentence 2 **Det** (it) refers to *et grantræ*, whereas in sentences 5–6 **det** (that/it) refers back to an **entire quote or event**."
               }
             ]
           },
@@ -10320,7 +10320,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Her er et valg mellem to ting (⑂) → **eller**.",
-                "explanationEn": "A choice between two alternatives (⑂) → **eller**."
+                "explanationEn": "A choice between two alternatives (⑂) → **eller** (or)."
               },
               {
                 "id": "gr1_conn4",
@@ -10337,7 +10337,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Her er en modsætning (⇄) mellem at være træt og skulle på arbejde → **men**.",
-                "explanationEn": "There is a contrast (⇄) between the two clauses → **men**."
+                "explanationEn": "There is a contrast (⇄) between the two clauses → **men** (but)."
               },
               {
                 "id": "gr1_conn5",
@@ -10354,7 +10354,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Det er årsagen (══▶) til at han tager jakke på → **for** (= fordi).",
-                "explanationEn": "This gives the reason/cause (══▶) → **for**."
+                "explanationEn": "This gives the reason/cause (══▶) → **for** (because / for)."
               },
               {
                 "id": "gr1_conn3",
@@ -10371,7 +10371,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "**eller** forbinder to muligheder (⑂): blive i skoven **eller** komme ind i stuen.",
-                "explanationEn": "**eller** connects two alternatives (⑂)."
+                "explanationEn": "**eller** (or) connects two alternatives (⑂)."
               },
               {
                 "id": "gr1_conn1",
@@ -10388,7 +10388,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "**Men** vender retningen om (⇄): solen giver et godt råd, **men** træet gør det modsatte.",
-                "explanationEn": "**Men** reverses the direction (⇄): contrast between the two clauses."
+                "explanationEn": "**Men** (but) reverses the direction (⇄): contrast between the two clauses."
               },
               {
                 "id": "gr1_conn2",
@@ -10405,7 +10405,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "**for** forklarer årsagen (══▶): hvorfor kunne træet ikke lide det? **For** (= fordi) det ville være stort.",
-                "explanationEn": "**for** introduces the reason/cause (══▶)."
+                "explanationEn": "**for** (because / for) introduces the reason/cause (══▶)."
               },
               {
                 "id": "gr1_conn7",
@@ -10423,7 +10423,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "**ligesom** sammenligner træets ønske med de gamle træer i skoven.",
-                "explanationEn": "**ligesom** compares **grantræet**'s wish with **de gamle træer**."
+                "explanationEn": "**ligesom** (just like) compares **grantræet**’s wish with **de gamle træer** (the old trees)."
               },
               {
                 "id": "gr1_conn8",
@@ -10442,7 +10442,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Først formål foran infinitiv (**for at** sætte det i en stue), derefter årsag foran hel sætning (**for** det var næsten jul).",
-                "explanationEn": "First purpose before the infinitive (**for at** sætte), then reason before the full clause (**for** det var næsten jul)."
+                "explanationEn": "First purpose before the infinitive (**for at** = in order to), then reason before the full clause (**for** = because)."
               },
               {
                 "id": "gr1_conn9",
@@ -10461,7 +10461,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "I en underordnet **at**-ledsætning står **ikke** før verbet: **at nogle træer ikke bliver i skoven.**",
-                "explanationEn": "In a subordinate **at**-clause, **ikke** comes before the verb: **at nogle træer ikke bliver i skoven.**"
+                "explanationEn": "In a subordinate **at**-clause (that), **ikke** (not) comes before the verb: **at nogle træer ikke bliver i skoven** (that some trees do not stay in the forest)."
               },
               {
                 "id": "gr1_conn10",
@@ -10485,7 +10485,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "**for** er sideordnende (verbum før *ikke*: *for det ville **ikke**…*), mens **fordi** er underordnende (*ikke* før verbum: *fordi det **ikke** ville…*).",
-                "explanationEn": "**for** is coordinating (verb before *ikke*: *for det ville **ikke**…*), while **fordi** is subordinating (*ikke* before verb: *fordi det **ikke** ville…*)."
+                "explanationEn": "**for** (because — coordinating: verb before *ikke*) vs. **fordi** (because — subordinating: *ikke* before verb)."
               }
             ]
           }
@@ -12178,186 +12178,186 @@ export const hcAndersenStories = [
             "desc": "Spørgsmål 1–4 træner HVORFOR teksten bruger bestemt eller ubestemt form i Scene 2. Spørgsmål 5–8 træner bøjningerne:",
             "descEn": "Questions 1–4 practice WHY the text uses definite or indefinite form in Scene 2. Questions 5–8 practice noun inflections:",
             "questions": [
-                {
-                    "id": "gr2_s9",
-                    "diagramFocus": "ubestemt",
-                    "line": 1,
-                    "visualAnchor": "gr_s2_varm_stue",
-                    "badge": "1/10 · En eller et?",
-                    "prompt": "På dansk bruger ubestemt ental **en** eller **et** (*en stue, en balje, et grantræ*). Hvilke kendeord passer til *___ tæppe* og *___ gave*?",
-                    "promptEn": "In Danish, singular indefinite uses **en** or **et** (*en stue, en balje, et grantræ*). Which articles fit *___ tæppe* and *___ gave*?",
-                    "options": [
-                        "en tæppe · et gave",
-                        "et tæppe · en gave",
-                        "et tæppe · et gave",
-                        "en tæppe · en gave"
-                    ],
-                    "correct": 1,
-                    "explanation": "Det hedder **et tæppe** (et-ord) og **en gave** (en-ord).",
-                    "explanationEn": "It is **et tæppe** (*et*-word) and **en gave** (*en*-word)."
-                },
-                {
-                    "id": "gr2_s10",
-                    "diagramFocus": "move_et",
-                    "line": 2,
-                    "visualAnchor": "gr_s2_balje_sand",
-                    "badge": "2/10 · Bestemt ental (-en / -et)",
-                    "prompt": "I bestemt ental flytter kendeordet bag på ordet (*en stue → **stuen**, et grantræ → **grantræet***). Hvad er bestemt form af *en balje* og *et æble*?",
-                    "promptEn": "In the definite singular, the article moves to the end (*en stue → **stuen**, et grantræ → **grantræet***). What is the definite form of *en balje* and *et æble*?",
-                    "options": [
-                        "baljet · æblen",
-                        "baljeen · æbleet",
-                        "baljen · æblet",
-                        "baljer · æbler"
-                    ],
-                    "correct": 2,
-                    "explanation": "Når et navneord allerede ender på *-e*, tilføjes kun **-n** eller **-t**: *en balje → **baljen***, *et æble → **æblet*** (ikke *-een/-eet*).",
-                    "explanationEn": "When a noun already ends in *-e*, you only add **-n** or **-t**: *en balje → **baljen***, *et æble → **æblet***."
-                },
-                {
-                    "id": "gr2_s5",
-                    "diagramFocus": "flertal",
-                    "line": 2,
-                    "visualAnchor": "gr_s2_balje_sand",
-                    "badge": "3/10 · Hele bøjningen (en balje)",
-                    "prompt": "Regelmæssige en-ord på *-e* bøjes som *en stue → stuen → stuer → stuerne*. Hvilken række viser hele bøjningen af *en balje*?",
-                    "promptEn": "Regular *en*-words ending in *-e* inflect like *en stue → stuen → stuer → stuerne*. Which row shows the full inflection of *en balje*?",
-                    "options": [
-                        "en balje → baljen → baljer → baljerne",
-                        "et balje → baljet → balje → baljene",
-                        "en balje → baljeen → baljer → baljerne",
-                        "en balje → baljen → balje → baljene"
-                    ],
-                    "correct": 0,
-                    "explanation": "Hele rækken er: **en balje → baljen → baljer → baljerne**.",
-                    "explanationEn": "The full pattern is: **en balje → baljen → baljer → baljerne**."
-                },
-                {
-                    "id": "gr2_s1",
-                    "diagramFocus": "ny_til_kendt",
-                    "line": 1,
-                    "visualAnchor": "gr_s2_varm_stue",
-                    "badge": "4/10 · Ny → kendt i sætningen",
-                    "prompt": "Første gang noget nævnes, bruges ubestemt form (*en balje*), og næste gang bruges bestemt form (*baljen*). Udfyld: »Træet vågnede i ___ stor, varm stue. Senere løb børnene ind i ___.«",
-                    "promptEn": "When something is mentioned for the first time, use indefinite (*en balje*); next time, use definite (*baljen*). Fill in: »Træet vågnede i ___ stor, varm stue. Senere løb børnene ind i ___.«",
-                    "options": [
-                        "den … en stue",
-                        "et … stuet",
-                        "stuen … en stue",
-                        "en … stuen"
-                    ],
-                    "correct": 3,
-                    "explanation": "Første gang er rummet nyt (**en** stor, varm stue); bagefter kender vi rummet (**stuen**).",
-                    "explanationEn": "First mention is new (**en** stor, varm stue); once known, it becomes definite (**stuen**)."
-                },
-                {
-                    "id": "gr2_s6",
-                    "diagramFocus": "flertal",
-                    "line": 3,
-                    "visualAnchor": "gr_s2_pynt_detalje",
-                    "badge": "5/10 · Flertal på -e (en gren)",
-                    "prompt": "Flere korte en-ord får **-e** i flertal (*en dør → døren → døre → dørene*). Hvilken række viser hele bøjningen af *en gren*?",
-                    "promptEn": "Several short *en*-words take **-e** in the plural (*en dør → døren → døre → dørene*). Which row shows the full inflection of *en gren*?",
-                    "options": [
-                        "et gren → grenet → gren → grenene",
-                        "en gren → grenen → grene → grenene",
-                        "en gren → grenen → grener → grenerne",
-                        "en gren → grenet → grene → grenene"
-                    ],
-                    "correct": 1,
-                    "explanation": "*En gren* får **-e** i flertal: **en gren → grenen → grene → grenene**.",
-                    "explanationEn": "*En gren* takes **-e** in the plural: **en gren → grenen → grene → grenene**."
-                },
-                {
-                    "id": "gr2_s7",
-                    "diagramFocus": "flertal",
-                    "line": 5,
-                    "visualAnchor": "gr_s2_guldstjerne",
-                    "badge": "6/10 · Et-ord uden flertalsendelse (et lys)",
-                    "prompt": "Mange korte et-ord har **ingen endelse** i ubestemt flertal (*et år → året → år → årene*). Hvilken række viser bøjningen af *et lys*?",
-                    "promptEn": "Many short *et*-words have **no ending** in the indefinite plural (*et år → året → år → årene*). Which row shows the inflection of *et lys*?",
-                    "options": [
-                        "en lys → lysen → lyser → lyserne",
-                        "et lys → lyset → lyse → lysene",
-                        "et lys → lyset → lys → lysene",
-                        "et lys → lysen → lys → lyserne"
-                    ],
-                    "correct": 2,
-                    "explanation": "*Et lys* er et kort et-ord uden flertalsendelse: **et lys → lyset → lys → lysene**.",
-                    "explanationEn": "*Et lys* is a short *et*-word with zero plural ending: **et lys → lyset → lys → lysene**."
-                },
-                {
-                    "id": "gr2_s3",
-                    "diagramFocus": "ny_til_kendt",
-                    "line": 4,
-                    "visualAnchor": "gr_s2_helt_oppe_toppen",
-                    "badge": "7/10 · Kendt del + ny ting",
-                    "prompt": "Når en del allerede hører til træet, bruger dansk bestemt form (*grenene*), mens en ny ting får ubestemt form (*en kurv*). Udfyld sætning 4: »Helt oppe i ___ satte de ___ stor guldstjerne.«",
-                    "promptEn": "When a part already belongs to the tree, Danish uses the definite form (*grenene*), while a new item uses indefinite (*en kurv*). Complete sentence 4: »Helt oppe i ___ satte de ___ stor guldstjerne.«",
-                    "options": [
-                        "toppen … en",
-                        "en top … guldstjernen",
-                        "toppet … et",
-                        "en top … et"
-                    ],
-                    "correct": 0,
-                    "explanation": "Træet har én kendt top (**toppen**), mens guldstjernen nævnes første gang (**en** stor guldstjerne).",
-                    "explanationEn": "The tree has one known top (**toppen**), while the gold star is introduced for the first time (**en** stor guldstjerne)."
-                },
-                {
-                    "id": "gr2_s2",
-                    "diagramFocus": "bestemt",
-                    "line": 1,
-                    "visualAnchor": "gr_s2_malerier",
-                    "badge": "8/10 · Rummet har faste dele",
-                    "prompt": "Når et rum er nævnt (*en stue*), står rummets faste dele i bestemt form (*gulvet, loftet*). Udfyld med bestemt flertal af *en væg*: »Der hang fine malerier på ___.«",
-                    "promptEn": "Once a room is mentioned (*en stue*), its fixed parts use the definite form (*gulvet, loftet*). Fill in the definite plural of *en væg*: »Der hang fine malerier på ___.«",
-                    "options": [
-                        "vægge",
-                        "en væg",
-                        "væggerne",
-                        "væggene"
-                    ],
-                    "correct": 3,
-                    "explanation": "*En væg* får dobbelt **g** og **-ene** i bestemt flertal: **væggene** (fordi stuen allerede er nævnt).",
-                    "explanationEn": "*En væg* doubles the **g** and takes **-ene** in definite plural: **væggene** (because the parlor is already known)."
-                },
-                {
-                    "id": "gr2_s4",
-                    "diagramFocus": "flertal",
-                    "line": 6,
-                    "visualAnchor": "gr_s2_boern_dans",
-                    "badge": "9/10 · Uregelmæssigt flertal (barn → børn)",
-                    "prompt": "Nogle korte navneord skifter vokal i flertal (*en mand → manden → mænd → mændene*). Udfyld med flertal af *et barn* — først som nye i scenen og derefter som kendte: »Pludselig løb en flok glade ___ ind i stuen. ___ dansede rundt om juletræet.«",
-                    "promptEn": "Some short nouns change their vowel in the plural (*en mand → manden → mænd → mændene*). Fill in the plural of *et barn* — first as new, then as known: »Pludselig løb en flok glade ___ ind i stuen. ___ dansede rundt om juletræet.«",
-                    "options": [
-                        "barner … Barnerne",
-                        "børn … Børnene",
-                        "børnene … Børn",
-                        "barn … Barnet"
-                    ],
-                    "correct": 1,
-                    "explanation": "Første gang er de nye (**en flok glade børn**); i næste sætning ved vi præcis hvilke børn (**Børnene**).",
-                    "explanationEn": "First mention is indefinite (**en flok glade børn**); next sentence refers back to those exact children (**Børnene**)."
-                },
-                {
-                    "id": "gr2_s8",
-                    "diagramFocus": "bestemt",
-                    "line": 6,
-                    "visualAnchor": "gr_s2_doere",
-                    "badge": "10/10 · Bestemt flertal med adjektiv",
-                    "prompt": "Uden adjektiv står bestemt flertal med endelse (*dørene*), men med adjektiv bruger dansk **de + -e + ubestemt flertal** (*de gamle træer*). Hvilken sætning er rigtig?",
-                    "promptEn": "Without an adjective, definite plural uses the suffix (*dørene*), but with an adjective Danish uses **de + -e + indefinite plural** (*de gamle træer*). Which sentence is correct?",
-                    "options": [
-                        "Pludselig gik de store dørene op.",
-                        "Pludselig gik store dørene op.",
-                        "Pludselig gik de store døre op.",
-                        "Pludselig gik den store døre op."
-                    ],
-                    "correct": 2,
-                    "explanation": "Dansk bruger ikke dobbelt bestemt form: efter **de store** står navneordet i ubestemt flertal (**døre**).",
-                    "explanationEn": "Danish does not double-mark definiteness: after **de store**, the noun stays in indefinite plural (**døre**)."
-                }
+              {
+                "id": "gr2_s9",
+                "diagramFocus": "ubestemt",
+                "line": 1,
+                "visualAnchor": "gr_s2_varm_stue",
+                "badge": "1/10 · En eller et?",
+                "prompt": "På dansk bruger ubestemt ental **en** eller **et** (*en stue, en balje, et grantræ*). Hvilke kendeord passer til *___ tæppe* og *___ gave*?",
+                "promptEn": "In Danish, singular indefinite uses **en** or **et** (*en stue, en balje, et grantræ*). Which articles fit *___ tæppe* and *___ gave*?",
+                "options": [
+                  "en tæppe · et gave",
+                  "et tæppe · en gave",
+                  "et tæppe · et gave",
+                  "en tæppe · en gave"
+                ],
+                "correct": 1,
+                "explanation": "Det hedder **et tæppe** (et-ord) og **en gave** (en-ord).",
+                "explanationEn": "It is **et tæppe** (a rug — *et*-word) and **en gave** (a gift — *en*-word)."
+              },
+              {
+                "id": "gr2_s10",
+                "diagramFocus": "move_et",
+                "line": 2,
+                "visualAnchor": "gr_s2_balje_sand",
+                "badge": "2/10 · Bestemt ental (-en / -et)",
+                "prompt": "I bestemt ental flytter kendeordet bag på ordet (*en stue → **stuen**, et grantræ → **grantræet***). Hvad er bestemt form af *en balje* og *et æble*?",
+                "promptEn": "In the definite singular, the article moves to the end (*en stue → **stuen**, et grantræ → **grantræet***). What is the definite form of *en balje* and *et æble*?",
+                "options": [
+                  "baljet · æblen",
+                  "baljeen · æbleet",
+                  "baljen · æblet",
+                  "baljer · æbler"
+                ],
+                "correct": 2,
+                "explanation": "Når et navneord allerede ender på *-e*, tilføjes kun **-n** eller **-t**: *en balje → **baljen***, *et æble → **æblet*** (ikke *-een/-eet*).",
+                "explanationEn": "When a noun already ends in *-e*, you only add **-n** or **-t**: *en balje* (tub) → **baljen** (the tub), *et æble* (apple) → **æblet** (the apple)."
+              },
+              {
+                "id": "gr2_s5",
+                "diagramFocus": "flertal",
+                "line": 2,
+                "visualAnchor": "gr_s2_balje_sand",
+                "badge": "3/10 · Hele bøjningen (en balje)",
+                "prompt": "Regelmæssige en-ord på *-e* bøjes som *en stue → stuen → stuer → stuerne*. Hvilken række viser hele bøjningen af *en balje*?",
+                "promptEn": "Regular *en*-words ending in *-e* inflect like *en stue → stuen → stuer → stuerne*. Which row shows the full inflection of *en balje*?",
+                "options": [
+                  "en balje → baljen → baljer → baljerne",
+                  "et balje → baljet → balje → baljene",
+                  "en balje → baljeen → baljer → baljerne",
+                  "en balje → baljen → balje → baljene"
+                ],
+                "correct": 0,
+                "explanation": "Hele rækken er: **en balje → baljen → baljer → baljerne**.",
+                "explanationEn": "The full pattern is: **en balje** (a tub) → **baljen** (the tub) → **baljer** (tubs) → **baljerne** (the tubs)."
+              },
+              {
+                "id": "gr2_s1",
+                "diagramFocus": "ny_til_kendt",
+                "line": 1,
+                "visualAnchor": "gr_s2_varm_stue",
+                "badge": "4/10 · Ny → kendt i sætningen",
+                "prompt": "Første gang noget nævnes, bruges ubestemt form (*en balje*), og næste gang bruges bestemt form (*baljen*). Udfyld: »Træet vågnede i ___ stor, varm stue. Senere løb børnene ind i ___.«",
+                "promptEn": "When something is mentioned for the first time, use indefinite (*en balje*); next time, use definite (*baljen*). Fill in: »Træet vågnede i ___ stor, varm stue. Senere løb børnene ind i ___.«",
+                "options": [
+                  "den … en stue",
+                  "et … stuet",
+                  "stuen … en stue",
+                  "en … stuen"
+                ],
+                "correct": 3,
+                "explanation": "Første gang er rummet nyt (**en** stor, varm stue); bagefter kender vi rummet (**stuen**).",
+                "explanationEn": "First mention is new (**en stor, varm stue** = a big, warm parlor); once known, it becomes definite (**stuen** = the parlor)."
+              },
+              {
+                "id": "gr2_s6",
+                "diagramFocus": "flertal",
+                "line": 3,
+                "visualAnchor": "gr_s2_pynt_detalje",
+                "badge": "5/10 · Flertal på -e (en gren)",
+                "prompt": "Flere korte en-ord får **-e** i flertal (*en dør → døren → døre → dørene*). Hvilken række viser hele bøjningen af *en gren*?",
+                "promptEn": "Several short *en*-words take **-e** in the plural (*en dør → døren → døre → dørene*). Which row shows the full inflection of *en gren*?",
+                "options": [
+                  "et gren → grenet → gren → grenene",
+                  "en gren → grenen → grene → grenene",
+                  "en gren → grenen → grener → grenerne",
+                  "en gren → grenet → grene → grenene"
+                ],
+                "correct": 1,
+                "explanation": "*En gren* får **-e** i flertal: **en gren → grenen → grene → grenene**.",
+                "explanationEn": "*En gren* (a branch) takes **-e** in the plural: **en gren → grenen → grene → grenene** (the branches)."
+              },
+              {
+                "id": "gr2_s7",
+                "diagramFocus": "flertal",
+                "line": 5,
+                "visualAnchor": "gr_s2_guldstjerne",
+                "badge": "6/10 · Et-ord uden flertalsendelse (et lys)",
+                "prompt": "Mange korte et-ord har **ingen endelse** i ubestemt flertal (*et år → året → år → årene*). Hvilken række viser bøjningen af *et lys*?",
+                "promptEn": "Many short *et*-words have **no ending** in the indefinite plural (*et år → året → år → årene*). Which row shows the inflection of *et lys*?",
+                "options": [
+                  "en lys → lysen → lyser → lyserne",
+                  "et lys → lyset → lyse → lysene",
+                  "et lys → lyset → lys → lysene",
+                  "et lys → lysen → lys → lyserne"
+                ],
+                "correct": 2,
+                "explanation": "*Et lys* er et kort et-ord uden flertalsendelse: **et lys → lyset → lys → lysene**.",
+                "explanationEn": "*Et lys* (a candle) is a short *et*-word with zero plural ending: **et lys → lyset → lys → lysene** (the candles)."
+              },
+              {
+                "id": "gr2_s3",
+                "diagramFocus": "ny_til_kendt",
+                "line": 4,
+                "visualAnchor": "gr_s2_helt_oppe_toppen",
+                "badge": "7/10 · Kendt del + ny ting",
+                "prompt": "Når en del allerede hører til træet, bruger dansk bestemt form (*grenene*), mens en ny ting får ubestemt form (*en kurv*). Udfyld sætning 4: »Helt oppe i ___ satte de ___ stor guldstjerne.«",
+                "promptEn": "When a part already belongs to the tree, Danish uses the definite form (*grenene*), while a new item uses indefinite (*en kurv*). Complete sentence 4: »Helt oppe i ___ satte de ___ stor guldstjerne.«",
+                "options": [
+                  "toppen … en",
+                  "en top … guldstjernen",
+                  "toppet … et",
+                  "en top … et"
+                ],
+                "correct": 0,
+                "explanation": "Træet har én kendt top (**toppen**), mens guldstjernen nævnes første gang (**en** stor guldstjerne).",
+                "explanationEn": "The tree has one known top (**toppen** = the top), while the gold star is new (**en stor guldstjerne** = a big gold star)."
+              },
+              {
+                "id": "gr2_s2",
+                "diagramFocus": "bestemt",
+                "line": 1,
+                "visualAnchor": "gr_s2_malerier",
+                "badge": "8/10 · Rummet har faste dele",
+                "prompt": "Når et rum er nævnt (*en stue*), står rummets faste dele i bestemt form (*gulvet, loftet*). Udfyld med bestemt flertal af *en væg*: »Der hang fine malerier på ___.«",
+                "promptEn": "Once a room is mentioned (*en stue*), its fixed parts use the definite form (*gulvet, loftet*). Fill in the definite plural of *en væg*: »Der hang fine malerier på ___.«",
+                "options": [
+                  "vægge",
+                  "en væg",
+                  "væggerne",
+                  "væggene"
+                ],
+                "correct": 3,
+                "explanation": "*En væg* får dobbelt **g** og **-ene** i bestemt flertal: **væggene** (fordi stuen allerede er nævnt).",
+                "explanationEn": "*En væg* (a wall) doubles the **g** and takes **-ene** in definite plural: **væggene** (the walls)."
+              },
+              {
+                "id": "gr2_s4",
+                "diagramFocus": "flertal",
+                "line": 6,
+                "visualAnchor": "gr_s2_boern_dans",
+                "badge": "9/10 · Uregelmæssigt flertal (barn → børn)",
+                "prompt": "Nogle korte navneord skifter vokal i flertal (*en mand → manden → mænd → mændene*). Udfyld med flertal af *et barn* — først som nye i scenen og derefter som kendte: »Pludselig løb en flok glade ___ ind i stuen. ___ dansede rundt om juletræet.«",
+                "promptEn": "Some short nouns change their vowel in the plural (*en mand → manden → mænd → mændene*). Fill in the plural of *et barn* — first as new, then as known: »Pludselig løb en flok glade ___ ind i stuen. ___ dansede rundt om juletræet.«",
+                "options": [
+                  "barner … Barnerne",
+                  "børn … Børnene",
+                  "børnene … Børn",
+                  "barn … Barnet"
+                ],
+                "correct": 1,
+                "explanation": "Første gang er de nye (**en flok glade børn**); i næste sætning ved vi præcis hvilke børn (**Børnene**).",
+                "explanationEn": "First mention is indefinite (**en flok glade børn** = a group of happy children); next sentence refers back to them (**Børnene** = the children)."
+              },
+              {
+                "id": "gr2_s8",
+                "diagramFocus": "bestemt",
+                "line": 6,
+                "visualAnchor": "gr_s2_doere",
+                "badge": "10/10 · Bestemt flertal med adjektiv",
+                "prompt": "Uden adjektiv står bestemt flertal med endelse (*dørene*), men med adjektiv bruger dansk **de + -e + ubestemt flertal** (*de gamle træer*). Hvilken sætning er rigtig?",
+                "promptEn": "Without an adjective, definite plural uses the suffix (*dørene*), but with an adjective Danish uses **de + -e + indefinite plural** (*de gamle træer*). Which sentence is correct?",
+                "options": [
+                  "Pludselig gik de store dørene op.",
+                  "Pludselig gik store dørene op.",
+                  "Pludselig gik de store døre op.",
+                  "Pludselig gik den store døre op."
+                ],
+                "correct": 2,
+                "explanation": "Dansk bruger ikke dobbelt bestemt form: efter **de store** står navneordet i ubestemt flertal (**døre**).",
+                "explanationEn": "Danish avoids double definiteness: after **de store** (the big), the noun stays in indefinite plural (**døre** = doors)."
+              }
             ]
           },
           "verber": {
@@ -12367,176 +12367,176 @@ export const hcAndersenStories = [
             "desc": "Brug tidslinjen ovenfor til at træne datid (←), fremtid og passiv i Scene 2:",
             "descEn": "Use the timeline above to practice past tense (←), future, and passive in Scene 2:",
             "questions": [
-                {
-                    "id": "gr2_v7",
-                    "diagramFocus": "nutid",
-                    "line": 7,
-                    "badge": "1/10 · Nutid (-r)",
-                    "prompt": "I nutid får danske verber normalt **-r** (*at stråle → stråler, at synge → synger*). Udfyld i nutid: »Hver juleaften ___ børnene rundt om træet og ___ højt.« (*at danse, at juble*)",
-                    "promptEn": "In the present tense, Danish verbs normally add **-r** (*at stråle → stråler, at synge → synger*). Complete in the present tense (*at danse, at juble*):",
-                    "options": [
-                        "dansede … jublede",
-                        "danser … jubler",
-                        "danse … juble",
-                        "har danset … har jublet"
-                    ],
-                    "correct": 1,
-                    "explanation": "Nutid af *at danse* og *at juble* er **danser** og **jubler**.",
-                    "explanationEn": "The present tense of *at danse* and *at juble* is **danser** and **jubler**."
-                },
-                {
-                    "id": "gr2_v8",
-                    "diagramFocus": "datid",
-                    "line": 1,
-                    "badge": "2/10 · Regelmæssig datid (-ede)",
-                    "prompt": "Mange regelmæssige verber får **-ede** i datid (*at danse → dansede, at ryste → rystede*). Hvad er datid af *at vågne* og *at pynte*?",
-                    "promptEn": "Many regular verbs add **-ede** in the past tense (*at danse → dansede, at ryste → rystede*). What is the past tense of *at vågne* and *at pynte*?",
-                    "options": [
-                        "vågner … pynter",
-                        "vågnte … pyntte",
-                        "vågnede … pyntede",
-                        "har vågnet … har pyntet"
-                    ],
-                    "correct": 2,
-                    "explanation": "Begge verber hører til gruppe 1 med **-ede** i datid: **vågnede** og **pyntede**.",
-                    "explanationEn": "Both verbs belong to group 1 with **-ede** in the past tense: **vågnede** and **pyntede**."
-                },
-                {
-                    "id": "gr2_v1",
-                    "diagramFocus": "datid",
-                    "line": 4,
-                    "badge": "3/10 · Datid med -te",
-                    "prompt": "Gruppe 2-verber får **-te** i datid (*at begynde → begyndte, at tænke → tænkte*). Sæt *at hænge* og *at tænde* i datid: »Pigerne ___ papirhjerter op og ___ alle de små lys.«",
-                    "promptEn": "Group 2 verbs take **-te** in the past tense (*at begynde → begyndte, at tænke → tænkte*). Put *at hænge* and *at tænde* in the past tense:",
-                    "options": [
-                        "hængte … tændte",
-                        "hænger … tænder",
-                        "hængede … tændede",
-                        "har hængt … har tændt"
-                    ],
-                    "correct": 0,
-                    "explanation": "Datid med *-te*: *at hænge → **hængte*** og *at tænde → **tændte*** (ligesom *brændte*).",
-                    "explanationEn": "Past tense with *-te*: *at hænge → **hængte*** and *at tænde → **tændte***."
-                },
-                {
-                    "id": "gr2_v3",
-                    "diagramFocus": "datid_nutid",
-                    "line": 5,
-                    "badge": "4/10 · Uregelmæssigt verbum (at gøre)",
-                    "prompt": "I sætning 5 råber træet i datid: »Av, det **gjorde** ondt!« Hvordan lyder replikken i **nutid** (lige nu)?",
-                    "promptEn": "In sentence 5 the tree shouts in the past tense: »Av, det **gjorde** ondt!« How does the line sound in the **present tense** (right now)?",
-                    "options": [
-                        "»Av, det gører ondt!«",
-                        "»Av, det gjorde ondt!«",
-                        "»Av, det har gjort ondt!«",
-                        "»Av, det gør ondt!«"
-                    ],
-                    "correct": 3,
-                    "explanation": "*At gøre* er uregelmæssigt: **gør** (nutid) – **gjorde** (datid) – **har gjort** (førnutid).",
-                    "explanationEn": "*At gøre* is irregular: **gør** (present) – **gjorde** (past) – **har gjort** (present perfect)."
-                },
-                {
-                    "id": "gr2_v4",
-                    "diagramFocus": "datid",
-                    "line": 6,
-                    "badge": "5/10 · Fra uregelmæssig datid til navnemåde",
-                    "prompt": "Stærke verber skifter form i datid (*at stå → stod, at komme → kom*). Hvad er navnemåde (*at + ...*) af **gik** og **løb** fra sætning 6?",
-                    "promptEn": "Strong verbs change form in the past tense (*at stå → stod, at komme → kom*). What are the infinitives (*at + ...*) of **gik** and **løb** from sentence 6?",
-                    "options": [
-                        "at gikke og at løbte",
-                        "at gå og at løbe",
-                        "at give og at ligge",
-                        "at gøre og at le"
-                    ],
-                    "correct": 1,
-                    "explanation": "**at gå → går → gik → er gået** og **at løbe → løber → løb → har/er løbet**.",
-                    "explanationEn": "**at gå → går → gik → er gået** and **at løbe → løber → løb → har/er løbet**."
-                },
-                {
-                    "id": "gr2_v5",
-                    "diagramFocus": "datid_nutid",
-                    "line": 7,
-                    "badge": "6/10 · Stærke verber i nutid",
-                    "prompt": "Sætning 7 står i datid: »Børnene **sang** julesange og **tog** gaverne ned.« Hvordan lyder de to verber i **nutid**?",
-                    "promptEn": "Sentence 7 is in the past tense: »Børnene **sang** julesange og **tog** gaverne ned.« How do the two verbs look in the **present tense**?",
-                    "options": [
-                        "sanger og toger",
-                        "sangte og togte",
-                        "synger og tager",
-                        "har sunget og har taget"
-                    ],
-                    "correct": 2,
-                    "explanation": "*At synge → **synger** → sang → har sunget* og *at tage → **tager** → tog → har taget*.",
-                    "explanationEn": "*At synge → **synger** → sang → har sunget* and *at tage → **tager** → tog → har taget*."
-                },
-                {
-                    "id": "gr2_v2",
-                    "diagramFocus": "fremtid",
-                    "line": 5,
-                    "badge": "7/10 · Fremtid med skal + infinitiv",
-                    "prompt": "Planer fremad i tiden dannes på dansk med **skal + infinitiv uden \"at\"** (*I morgen skal børnene danse*). Hvilken replik er grammatisk rigtig?",
-                    "promptEn": "Future plans in Danish use **skal + infinitive without \"at\"** (*I morgen skal børnene danse*). Which line is grammatically correct?",
-                    "options": [
-                        "»I aften skal det stråle!«",
-                        "»I aften skal det at stråle!«",
-                        "»I aften skal det stråler!«",
-                        "»I aften skal det strålede!«"
-                    ],
-                    "correct": 0,
-                    "explanation": "Efter modalverbet **skal** står hovedverbet altid i infinitiv uden *at* (**stråle**).",
-                    "explanationEn": "After the modal verb **skal**, the main verb always stands in the bare infinitive (**stråle**)."
-                },
-                {
-                    "id": "gr2_v9",
-                    "diagramFocus": "foernutid",
-                    "line": 4,
-                    "badge": "8/10 · Førnutid (har + kort tillægsform)",
-                    "prompt": "Når noget lige er sket, og resultatet ses NU, bruger dansk **har + kort tillægsform** (*Pigerne har pyntet træet*). Udfyld med *at sætte* og *at tænde*: »Nu ___ pigerne ___ guldstjernen i toppen og ___ alle lysene.«",
-                    "promptEn": "When something has just happened with a result NOW, Danish uses **har + past participle** (*Pigerne har pyntet træet*). Complete with *at sætte* and *at tænde*:",
-                    "options": [
-                        "har … satte … tændte",
-                        "er … sætte … tænde",
-                        "havde … sætter … tænder",
-                        "har … sat … tændt"
-                    ],
-                    "correct": 3,
-                    "explanation": "Førnutid af *at sætte* og *at tænde* er **har sat** og **(har) tændt**.",
-                    "explanationEn": "The present perfect of *at sætte* and *at tænde* is **har sat** and **(har) tændt**."
-                },
-                {
-                    "id": "gr2_v6",
-                    "diagramFocus": "nutid",
-                    "line": 8,
-                    "badge": "9/10 · Passiv i nutid/fremtid (bliver + kort tillægsform)",
-                    "prompt": "Når fokus er på, hvad andre gør *med* subjektet, bruger dansk **bliver + kort tillægsform** (*Træet bliver fældet*). Udfyld træets tanke om i morgen (*at pynte*): »I morgen ___ jeg ___ igen!«",
-                    "promptEn": "When focusing on what others do *to* the subject, Danish uses **bliver + past participle** (*Træet bliver fældet*). Complete the tree's thought about tomorrow (*at pynte*):",
-                    "options": [
-                        "pynter … sig",
-                        "bliver … pyntet",
-                        "blev … pyntede",
-                        "bliver … at pynte"
-                    ],
-                    "correct": 1,
-                    "explanation": "**I morgen bliver jeg pyntet igen!** — **bliver + pyntet** viser passiv (nogen andre pynter træet).",
-                    "explanationEn": "**I morgen bliver jeg pyntet igen!** — **bliver + pyntet** is passive (someone else decorates the tree)."
-                },
-                {
-                    "id": "gr2_v10",
-                    "diagramFocus": "datid",
-                    "line": 2,
-                    "badge": "10/10 · Passiv i datid (blev + kort tillægsform)",
-                    "prompt": "I datid dannes passiv med **blev + kort tillægsform** (*Det blev sat i en stor balje*) — kort tillægsform bøjes ikke i flertal ved *blive*-passiv. Hvilken sætning om lysene er rigtig?",
-                    "promptEn": "In the past tense, passive uses **blev + past participle** (*Det blev sat i en stor balje*) — the participle does not take plural *-e* with *blive*-passive. Which sentence is correct?",
-                    "options": [
-                        "Alle de små lys blev tændte om aftenen.",
-                        "Alle de små lys bliver tændte om aftenen.",
-                        "Alle de små lys blev tændt om aftenen.",
-                        "Alle de små lys tændtes blev om aftenen."
-                    ],
-                    "correct": 2,
-                    "explanation": "Ved *blive*-passiv i datid bruges altid ubøjet kort tillægsform: **blev tændt** (også i flertal).",
-                    "explanationEn": "With *blive*-passive in the past tense, the past participle stays uninflected: **blev tændt** (even in the plural)."
-                }
+              {
+                "id": "gr2_v7",
+                "diagramFocus": "nutid",
+                "line": 7,
+                "badge": "1/10 · Nutid (-r)",
+                "prompt": "I nutid får danske verber normalt **-r** (*at stråle → stråler, at synge → synger*). Udfyld i nutid: »Hver juleaften ___ børnene rundt om træet og ___ højt.« (*at danse, at juble*)",
+                "promptEn": "In the present tense, Danish verbs normally add **-r** (*at stråle → stråler, at synge → synger*). Complete in the present tense (*at danse, at juble*):",
+                "options": [
+                  "dansede … jublede",
+                  "danser … jubler",
+                  "danse … juble",
+                  "har danset … har jublet"
+                ],
+                "correct": 1,
+                "explanation": "Nutid af *at danse* og *at juble* er **danser** og **jubler**.",
+                "explanationEn": "The present tense of *at danse* (to dance) and *at juble* (to cheer) is **danser** (dance) and **jubler** (cheer)."
+              },
+              {
+                "id": "gr2_v8",
+                "diagramFocus": "datid",
+                "line": 1,
+                "badge": "2/10 · Regelmæssig datid (-ede)",
+                "prompt": "Mange regelmæssige verber får **-ede** i datid (*at danse → dansede, at ryste → rystede*). Hvad er datid af *at vågne* og *at pynte*?",
+                "promptEn": "Many regular verbs add **-ede** in the past tense (*at danse → dansede, at ryste → rystede*). What is the past tense of *at vågne* and *at pynte*?",
+                "options": [
+                  "vågner … pynter",
+                  "vågnte … pyntte",
+                  "vågnede … pyntede",
+                  "har vågnet … har pyntet"
+                ],
+                "correct": 2,
+                "explanation": "Begge verber hører til gruppe 1 med **-ede** i datid: **vågnede** og **pyntede**.",
+                "explanationEn": "Both verbs belong to group 1 with **-ede** in the past tense: **vågnede** (woke up) and **pyntede** (decorated)."
+              },
+              {
+                "id": "gr2_v1",
+                "diagramFocus": "datid",
+                "line": 4,
+                "badge": "3/10 · Datid med -te",
+                "prompt": "Gruppe 2-verber får **-te** i datid (*at begynde → begyndte, at tænke → tænkte*). Sæt *at hænge* og *at tænde* i datid: »Pigerne ___ papirhjerter op og ___ alle de små lys.«",
+                "promptEn": "Group 2 verbs take **-te** in the past tense (*at begynde → begyndte, at tænke → tænkte*). Put *at hænge* and *at tænde* in the past tense:",
+                "options": [
+                  "hængte … tændte",
+                  "hænger … tænder",
+                  "hængede … tændede",
+                  "har hængt … har tændt"
+                ],
+                "correct": 0,
+                "explanation": "Datid med *-te*: *at hænge → **hængte*** og *at tænde → **tændte*** (ligesom *brændte*).",
+                "explanationEn": "Past tense with *-te*: *at hænge* (to hang) → **hængte** (hung) and *at tænde* (to light) → **tændte** (lit)."
+              },
+              {
+                "id": "gr2_v3",
+                "diagramFocus": "datid_nutid",
+                "line": 5,
+                "badge": "4/10 · Uregelmæssigt verbum (at gøre)",
+                "prompt": "I sætning 5 råber træet i datid: »Av, det **gjorde** ondt!« Hvordan lyder replikken i **nutid** (lige nu)?",
+                "promptEn": "In sentence 5 the tree shouts in the past tense: »Av, det **gjorde** ondt!« How does the line sound in the **present tense** (right now)?",
+                "options": [
+                  "»Av, det gører ondt!«",
+                  "»Av, det gjorde ondt!«",
+                  "»Av, det har gjort ondt!«",
+                  "»Av, det gør ondt!«"
+                ],
+                "correct": 3,
+                "explanation": "*At gøre* er uregelmæssigt: **gør** (nutid) – **gjorde** (datid) – **har gjort** (førnutid).",
+                "explanationEn": "*At gøre* (to do) is irregular: **gør** (does) – **gjorde** (did) – **har gjort** (has done)."
+              },
+              {
+                "id": "gr2_v4",
+                "diagramFocus": "datid",
+                "line": 6,
+                "badge": "5/10 · Fra uregelmæssig datid til navnemåde",
+                "prompt": "Stærke verber skifter form i datid (*at stå → stod, at komme → kom*). Hvad er navnemåde (*at + ...*) af **gik** og **løb** fra sætning 6?",
+                "promptEn": "Strong verbs change form in the past tense (*at stå → stod, at komme → kom*). What are the infinitives (*at + ...*) of **gik** and **løb** from sentence 6?",
+                "options": [
+                  "at gikke og at løbte",
+                  "at gå og at løbe",
+                  "at give og at ligge",
+                  "at gøre og at le"
+                ],
+                "correct": 1,
+                "explanation": "**at gå → går → gik → er gået** og **at løbe → løber → løb → har/er løbet**.",
+                "explanationEn": "**at gå** (to walk: *går → gik → er gået*) and **at løbe** (to run: *løber → løb → har/er løbet*)."
+              },
+              {
+                "id": "gr2_v5",
+                "diagramFocus": "datid_nutid",
+                "line": 7,
+                "badge": "6/10 · Stærke verber i nutid",
+                "prompt": "Sætning 7 står i datid: »Børnene **sang** julesange og **tog** gaverne ned.« Hvordan lyder de to verber i **nutid**?",
+                "promptEn": "Sentence 7 is in the past tense: »Børnene **sang** julesange og **tog** gaverne ned.« How do the two verbs look in the **present tense**?",
+                "options": [
+                  "sanger og toger",
+                  "sangte og togte",
+                  "synger og tager",
+                  "har sunget og har taget"
+                ],
+                "correct": 2,
+                "explanation": "*At synge → **synger** → sang → har sunget* og *at tage → **tager** → tog → har taget*.",
+                "explanationEn": "*At synge* (to sing: **synger** → *sang* → *har sunget*) and *at tage* (to take: **tager** → *tog* → *har taget*)."
+              },
+              {
+                "id": "gr2_v2",
+                "diagramFocus": "fremtid",
+                "line": 5,
+                "badge": "7/10 · Fremtid med skal + infinitiv",
+                "prompt": "Planer fremad i tiden dannes på dansk med **skal + infinitiv uden \"at\"** (*I morgen skal børnene danse*). Hvilken replik er grammatisk rigtig?",
+                "promptEn": "Future plans in Danish use **skal + infinitive without \"at\"** (*I morgen skal børnene danse*). Which line is grammatically correct?",
+                "options": [
+                  "»I aften skal det stråle!«",
+                  "»I aften skal det at stråle!«",
+                  "»I aften skal det stråler!«",
+                  "»I aften skal det strålede!«"
+                ],
+                "correct": 0,
+                "explanation": "Efter modalverbet **skal** står hovedverbet altid i infinitiv uden *at* (**stråle**).",
+                "explanationEn": "After the modal verb **skal** (shall / is going to), the main verb stands in the bare infinitive: **stråle** (shine)."
+              },
+              {
+                "id": "gr2_v9",
+                "diagramFocus": "foernutid",
+                "line": 4,
+                "badge": "8/10 · Førnutid (har + kort tillægsform)",
+                "prompt": "Når noget lige er sket, og resultatet ses NU, bruger dansk **har + kort tillægsform** (*Pigerne har pyntet træet*). Udfyld med *at sætte* og *at tænde*: »Nu ___ pigerne ___ guldstjernen i toppen og ___ alle lysene.«",
+                "promptEn": "When something has just happened with a result NOW, Danish uses **har + past participle** (*Pigerne har pyntet træet*). Complete with *at sætte* and *at tænde*:",
+                "options": [
+                  "har … satte … tændte",
+                  "er … sætte … tænde",
+                  "havde … sætter … tænder",
+                  "har … sat … tændt"
+                ],
+                "correct": 3,
+                "explanation": "Førnutid af *at sætte* og *at tænde* er **har sat** og **(har) tændt**.",
+                "explanationEn": "The present perfect of *at sætte* (to place) and *at tænde* (to light) is **har sat** (have placed) and **(har) tændt** (have lit)."
+              },
+              {
+                "id": "gr2_v6",
+                "diagramFocus": "nutid",
+                "line": 8,
+                "badge": "9/10 · Passiv i nutid/fremtid (bliver + kort tillægsform)",
+                "prompt": "Når fokus er på, hvad andre gør *med* subjektet, bruger dansk **bliver + kort tillægsform** (*Træet bliver fældet*). Udfyld træets tanke om i morgen (*at pynte*): »I morgen ___ jeg ___ igen!«",
+                "promptEn": "When focusing on what others do *to* the subject, Danish uses **bliver + past participle** (*Træet bliver fældet*). Complete the tree's thought about tomorrow (*at pynte*):",
+                "options": [
+                  "pynter … sig",
+                  "bliver … pyntet",
+                  "blev … pyntede",
+                  "bliver … at pynte"
+                ],
+                "correct": 1,
+                "explanation": "**I morgen bliver jeg pyntet igen!** — **bliver + pyntet** viser passiv (nogen andre pynter træet).",
+                "explanationEn": "**I morgen bliver jeg pyntet igen!** — **bliver + pyntet** (gets decorated) is passive: someone else decorates the tree."
+              },
+              {
+                "id": "gr2_v10",
+                "diagramFocus": "datid",
+                "line": 2,
+                "badge": "10/10 · Passiv i datid (blev + kort tillægsform)",
+                "prompt": "I datid dannes passiv med **blev + kort tillægsform** (*Det blev sat i en stor balje*) — kort tillægsform bøjes ikke i flertal ved *blive*-passiv. Hvilken sætning om lysene er rigtig?",
+                "promptEn": "In the past tense, passive uses **blev + past participle** (*Det blev sat i en stor balje*) — the participle does not take plural *-e* with *blive*-passive. Which sentence is correct?",
+                "options": [
+                  "Alle de små lys blev tændte om aftenen.",
+                  "Alle de små lys bliver tændte om aftenen.",
+                  "Alle de små lys blev tændt om aftenen.",
+                  "Alle de små lys tændtes blev om aftenen."
+                ],
+                "correct": 2,
+                "explanation": "Ved *blive*-passiv i datid bruges altid ubøjet kort tillægsform: **blev tændt** (også i flertal).",
+                "explanationEn": "With *blive*-passive in the past tense, the participle stays uninflected: **blev tændt** (were lit — even in the plural)."
+              }
             ]
           },
           "adjektiver": {
@@ -12546,178 +12546,178 @@ export const hcAndersenStories = [
             "desc": "Brug adjektiv-diagrammet ovenfor til at træne flertal (-e), lille/små og gradbøjning i Scene 2:",
             "descEn": "Use the adjective diagram above to practice plural (-e), lille/små, and comparison in Scene 2:",
             "questions": [
-                {
-                    "id": "gr2_a5",
-                    "diagramFocus": "grundform",
-                    "line": 1,
-                    "badge": "1/10 · Modsætninger i grundform",
-                    "prompt": "I scenen møder vi modsætninger som *stor ⟷ lille* og *varm ⟷ kold*. Hvad er det modsatte adjektiv af *blød* (*bløde tæpper*)?",
-                    "promptEn": "In the scene we meet opposites like *stor ⟷ lille* and *varm ⟷ kold*. What is the opposite adjective of *blød* (*bløde tæpper*)?",
-                    "options": [
-                        "varm",
-                        "hård",
-                        "rød",
-                        "stolt"
-                    ],
-                    "correct": 1,
-                    "explanation": "Det modsatte af **blød** er **hård** (*et blødt tæppe ⟷ et hårdt gulv*).",
-                    "explanationEn": "The opposite of **blød** (soft) is **hård** (hard)."
-                },
-                {
-                    "id": "gr2_a7",
-                    "diagramFocus": "grundform",
-                    "line": 4,
-                    "badge": "2/10 · Ubestemt en-ord (grundform)",
-                    "prompt": "Ved ubestemt **en-ord** står adjektivet i grundform uden endelse (*en stor balje, en varm stue*). Udfyld: »Pigerne satte en ___ guldstjerne i toppen og pyntede en ___ gren.«",
-                    "promptEn": "With indefinite **en-words**, the adjective stays in the base form (*en stor balje, en varm stue*). Fill in:",
-                    "options": [
-                        "stor … grøn",
-                        "stort … grønt",
-                        "store … grønne",
-                        "større … grønnere"
-                    ],
-                    "correct": 0,
-                    "explanation": "Både *en guldstjerne* og *en gren* er en-ord i ubestemt ental, så adjektiverne står i grundform: **stor … grøn**.",
-                    "explanationEn": "Both *en guldstjerne* and *en gren* are indefinite singular *en*-words, so both adjectives stay in the base form: **stor … grøn**."
-                },
-                {
-                    "id": "gr2_a8",
-                    "diagramFocus": "grundform",
-                    "line": 1,
-                    "badge": "3/10 · En-ord vs. et-ord (-t)",
-                    "prompt": "Ved ubestemt **et-ord** får adjektivet **-t** (*et stort træ, et rødt æble*), mens **en-ord** står uden endelse (*en rød stjerne*). Udfyld med *blød* og *fin*: »På gulvet lå et ___ tæppe og en ___ gave.«",
-                    "promptEn": "With indefinite **et-words**, the adjective adds **-t** (*et stort træ, et rødt æble*), while **en-words** take no ending. Fill in with *blød* and *fin*:",
-                    "options": [
-                        "blød … fint",
-                        "bløde … fine",
-                        "blødt … fin",
-                        "blødt … fint"
-                    ],
-                    "correct": 2,
-                    "explanation": "*Et tæppe* (et-ord) → **blødt**, mens *en gave* (en-ord) → **fin**.",
-                    "explanationEn": "*Et tæppe* (*et*-word) → **blødt**, while *en gave* (*en*-word) → **fin**."
-                },
-                {
-                    "id": "gr2_a1",
-                    "diagramFocus": "e_form",
-                    "line": 1,
-                    "badge": "4/10 · Flertal får -e",
-                    "prompt": "I **flertal** får danske adjektiver endelsen **-e** (*en stor kurv → store kurve*). Sæt *blød, fin* og *rød* i flertal: »I stuen var der ___ tæpper, ___ malerier og ___ æbler.«",
-                    "promptEn": "In the **plural**, Danish adjectives add **-e** (*en stor kurv → store kurve*). Put *blød, fin*, and *rød* in the plural:",
-                    "options": [
-                        "blødt … fint … rødt",
-                        "bløde … fine … røde",
-                        "blød … fin … rød",
-                        "bløder … finer … røder"
-                    ],
-                    "correct": 1,
-                    "explanation": "I flertal får alle tre adjektiver **-e**: **bløde** tæpper, **fine** malerier og **røde** æbler.",
-                    "explanationEn": "In the plural, all three adjectives add **-e**: **bløde** tæpper, **fine** malerier, and **røde** æbler."
-                },
-                {
-                    "id": "gr2_a2",
-                    "diagramFocus": "e_form",
-                    "line": 4,
-                    "badge": "5/10 · Uregelmæssigt flertal (lille → små)",
-                    "prompt": "Regelmæssige adjektiver får *-e* i flertal (*store kurve*), men *lille* skifter helt ord i flertal. Udfyld sætningen: »Et ___ hjerte, men mange ___ papirhjerter.«",
-                    "promptEn": "Regular adjectives add *-e* in the plural (*store kurve*), but *lille* changes word completely in the plural. Complete:",
-                    "options": [
-                        "små … lille",
-                        "lille … liller",
-                        "småt … småe",
-                        "lille … små"
-                    ],
-                    "correct": 3,
-                    "explanation": "Ental er **lille** (*et lille hjerte*), og flertal er **små** (*mange små papirhjerter*).",
-                    "explanationEn": "Singular is **lille** (*et lille hjerte*), and plural is **små** (*mange små papirhjerter*)."
-                },
-                {
-                    "id": "gr2_a6",
-                    "diagramFocus": "e_form",
-                    "line": 1,
-                    "badge": "6/10 · Bestemt form efter den/det/de",
-                    "prompt": "Efter *den / det / de* får adjektivet altid **-e** (*den varme stue*). Udfyld med det modsatte af *varm*: »Træet vågnede i en varm stue — modsat den ___ decemberdag i skoven.«",
-                    "promptEn": "After *den / det / de*, the adjective always takes **-e** (*den varme stue*). Fill in the opposite of *varm*:",
-                    "options": [
-                        "kolde",
-                        "kold",
-                        "koldt",
-                        "koldere"
-                    ],
-                    "correct": 0,
-                    "explanation": "Det modsatte af *varm* er *kold*, og efter **den** skal det have **-e**: **den kolde decemberdag**.",
-                    "explanationEn": "The opposite of *varm* is *kold*, and after **den** it takes **-e**: **den kolde decemberdag**."
-                },
-                {
-                    "id": "gr2_a3",
-                    "diagramFocus": "e_form",
-                    "line": 6,
-                    "visualAnchor": "gr_s2_doere",
-                    "badge": "7/10 · Bestemt flertal i hel sætning",
-                    "prompt": "Efter **de** (bestemt flertal) får adjektivet **-e**, mens navneordet står i ubestemt flertal (*de fine malerier*). Hvilken sætning er bøjet helt rigtigt?",
-                    "promptEn": "After **de** (definite plural), the adjective takes **-e** while the noun stays in indefinite plural (*de fine malerier*). Which sentence is completely correct?",
-                    "options": [
-                        "Pludselig gik de stor døre op for de glad børn.",
-                        "Pludselig gik de stort døre op for de glade børn.",
-                        "Pludselig gik de store døre op for de glade børn.",
-                        "Pludselig gik den store døre op for det glade børn."
-                    ],
-                    "correct": 2,
-                    "explanation": "Efter **de** får begge adjektiver **-e**: **de store døre** og **de glade børn**.",
-                    "explanationEn": "After **de**, both adjectives take **-e**: **de store døre** and **de glade børn**."
-                },
-                {
-                    "id": "gr2_a4",
-                    "diagramFocus": "grad",
-                    "line": 8,
-                    "visualAnchor": "gr_s2_finere",
-                    "badge": "8/10 · Gradbøjning (-ere / -est)",
-                    "prompt": "Regelmæssige adjektiver gradbøjes med **-ere** og **-est** (*varm – varmere – varmest*). Hvordan gradbøjes *fin*?",
-                    "promptEn": "Regular adjectives compare with **-ere** and **-est** (*varm – varmere – varmest*). How does *fin* compare?",
-                    "options": [
-                        "fin – mere fin – mest fin",
-                        "fin – finere – finest",
-                        "fin – fint – fine",
-                        "fin – finre – finst"
-                    ],
-                    "correct": 1,
-                    "explanation": "*Fin* gradbøjes regelmæssigt: **fin – finere – finest**.",
-                    "explanationEn": "*Fin* compares regularly: **fin – finere – finest**."
-                },
-                {
-                    "id": "gr2_a9",
-                    "diagramFocus": "grundform",
-                    "line": 5,
-                    "badge": "9/10 · Adjektiv efter være/blive",
-                    "prompt": "Også **efter verbet** (*være / blive*) bøjes adjektivet efter køn og tal: *et*-ord får **-t** (*»Hvor var det vidunderligt!«*), og flertal får **-e**. Udfyld med *smuk* og *glad*: »Juletræet var ___, og børnene var ___.«",
-                    "promptEn": "Even **after the verb** (*være / blive*), adjectives agree in gender and number: *et*-words take **-t** (*»Hvor var det vidunderligt!«*) and plural takes **-e**. Fill in with *smuk* and *glad*:",
-                    "options": [
-                        "smuk … glad",
-                        "smukke … gladt",
-                        "smukt … glad",
-                        "smukt … glade"
-                    ],
-                    "correct": 3,
-                    "explanation": "*Et juletræ* (et-ord) → **smukt**, og *børnene* (flertal) → **glade**.",
-                    "explanationEn": "*Et juletræ* (*et*-word) → **smukt**, and *børnene* (plural) → **glade**."
-                },
-                {
-                    "id": "gr2_a10",
-                    "diagramFocus": "grad",
-                    "line": 8,
-                    "badge": "10/10 · Forstærket sammenligning (endnu … end)",
-                    "prompt": "Når man forstærker en sammenligning på dansk, bruger man **endnu + komparativ + end** (*endnu varmere end i går*). Udfyld træets tanke med *fin*: »I morgen bliver jeg pyntet — måske endnu ___ ___ i aften!«",
-                    "promptEn": "To intensify a comparison in Danish, use **endnu + comparative + end** (*endnu varmere end i går*). Complete the tree's thought with *fin*:",
-                    "options": [
-                        "finere end",
-                        "finest end",
-                        "mere fin som",
-                        "finere som"
-                    ],
-                    "correct": 0,
-                    "explanation": "Efter *endnu* står komparativ (**finere**), og sammenligningsordet efter komparativ er altid **end** (ikke *som*).",
-                    "explanationEn": "After *endnu* comes the comparative (**finere**), and the comparison word is always **end** (not *som*)."
-                }
+              {
+                "id": "gr2_a5",
+                "diagramFocus": "grundform",
+                "line": 1,
+                "badge": "1/10 · Modsætninger i grundform",
+                "prompt": "I scenen møder vi modsætninger som *stor ⟷ lille* og *varm ⟷ kold*. Hvad er det modsatte adjektiv af *blød* (*bløde tæpper*)?",
+                "promptEn": "In the scene we meet opposites like *stor ⟷ lille* and *varm ⟷ kold*. What is the opposite adjective of *blød* (*bløde tæpper*)?",
+                "options": [
+                  "varm",
+                  "hård",
+                  "rød",
+                  "stolt"
+                ],
+                "correct": 1,
+                "explanation": "Det modsatte af **blød** er **hård** (*et blødt tæppe ⟷ et hårdt gulv*).",
+                "explanationEn": "The opposite of **blød** (soft) is **hård** (hard)."
+              },
+              {
+                "id": "gr2_a7",
+                "diagramFocus": "grundform",
+                "line": 4,
+                "badge": "2/10 · Ubestemt en-ord (grundform)",
+                "prompt": "Ved ubestemt **en-ord** står adjektivet i grundform uden endelse (*en stor balje, en varm stue*). Udfyld: »Pigerne satte en ___ guldstjerne i toppen og pyntede en ___ gren.«",
+                "promptEn": "With indefinite **en-words**, the adjective stays in the base form (*en stor balje, en varm stue*). Fill in:",
+                "options": [
+                  "stor … grøn",
+                  "stort … grønt",
+                  "store … grønne",
+                  "større … grønnere"
+                ],
+                "correct": 0,
+                "explanation": "Både *en guldstjerne* og *en gren* er en-ord i ubestemt ental, så adjektiverne står i grundform: **stor … grøn**.",
+                "explanationEn": "Both *en guldstjerne* (gold star) and *en gren* (branch) are singular *en*-words → base form: **stor** (big) … **grøn** (green)."
+              },
+              {
+                "id": "gr2_a8",
+                "diagramFocus": "grundform",
+                "line": 1,
+                "badge": "3/10 · En-ord vs. et-ord (-t)",
+                "prompt": "Ved ubestemt **et-ord** får adjektivet **-t** (*et stort træ, et rødt æble*), mens **en-ord** står uden endelse (*en rød stjerne*). Udfyld med *blød* og *fin*: »På gulvet lå et ___ tæppe og en ___ gave.«",
+                "promptEn": "With indefinite **et-words**, the adjective adds **-t** (*et stort træ, et rødt æble*), while **en-words** take no ending. Fill in with *blød* and *fin*:",
+                "options": [
+                  "blød … fint",
+                  "bløde … fine",
+                  "blødt … fin",
+                  "blødt … fint"
+                ],
+                "correct": 2,
+                "explanation": "*Et tæppe* (et-ord) → **blødt**, mens *en gave* (en-ord) → **fin**.",
+                "explanationEn": "*Et tæppe* (rug — *et*-word) → **blødt** (soft), while *en gave* (gift — *en*-word) → **fin** (fine/nice)."
+              },
+              {
+                "id": "gr2_a1",
+                "diagramFocus": "e_form",
+                "line": 1,
+                "badge": "4/10 · Flertal får -e",
+                "prompt": "I **flertal** får danske adjektiver endelsen **-e** (*en stor kurv → store kurve*). Sæt *blød, fin* og *rød* i flertal: »I stuen var der ___ tæpper, ___ malerier og ___ æbler.«",
+                "promptEn": "In the **plural**, Danish adjectives add **-e** (*en stor kurv → store kurve*). Put *blød, fin*, and *rød* in the plural:",
+                "options": [
+                  "blødt … fint … rødt",
+                  "bløde … fine … røde",
+                  "blød … fin … rød",
+                  "bløder … finer … røder"
+                ],
+                "correct": 1,
+                "explanation": "I flertal får alle tre adjektiver **-e**: **bløde** tæpper, **fine** malerier og **røde** æbler.",
+                "explanationEn": "In the plural, all three adjectives add **-e**: **bløde** (soft) tæpper, **fine** (fine) malerier, and **røde** (red) æbler."
+              },
+              {
+                "id": "gr2_a2",
+                "diagramFocus": "e_form",
+                "line": 4,
+                "badge": "5/10 · Uregelmæssigt flertal (lille → små)",
+                "prompt": "Regelmæssige adjektiver får *-e* i flertal (*store kurve*), men *lille* skifter helt ord i flertal. Udfyld sætningen: »Et ___ hjerte, men mange ___ papirhjerter.«",
+                "promptEn": "Regular adjectives add *-e* in the plural (*store kurve*), but *lille* changes word completely in the plural. Complete:",
+                "options": [
+                  "små … lille",
+                  "lille … liller",
+                  "småt … småe",
+                  "lille … små"
+                ],
+                "correct": 3,
+                "explanation": "Ental er **lille** (*et lille hjerte*), og flertal er **små** (*mange små papirhjerter*).",
+                "explanationEn": "Singular is **lille** (small: *et lille hjerte*), and plural is **små** (small: *mange små papirhjerter*)."
+              },
+              {
+                "id": "gr2_a6",
+                "diagramFocus": "e_form",
+                "line": 1,
+                "badge": "6/10 · Bestemt form efter den/det/de",
+                "prompt": "Efter *den / det / de* får adjektivet altid **-e** (*den varme stue*). Udfyld med det modsatte af *varm*: »Træet vågnede i en varm stue — modsat den ___ decemberdag i skoven.«",
+                "promptEn": "After *den / det / de*, the adjective always takes **-e** (*den varme stue*). Fill in the opposite of *varm*:",
+                "options": [
+                  "kolde",
+                  "kold",
+                  "koldt",
+                  "koldere"
+                ],
+                "correct": 0,
+                "explanation": "Det modsatte af *varm* er *kold*, og efter **den** skal det have **-e**: **den kolde decemberdag**.",
+                "explanationEn": "The opposite of **varm** (warm) is **kold** (cold), and after **den** it takes **-e**: **den kolde decemberdag** (the cold December day)."
+              },
+              {
+                "id": "gr2_a3",
+                "diagramFocus": "e_form",
+                "line": 6,
+                "visualAnchor": "gr_s2_doere",
+                "badge": "7/10 · Bestemt flertal i hel sætning",
+                "prompt": "Efter **de** (bestemt flertal) får adjektivet **-e**, mens navneordet står i ubestemt flertal (*de fine malerier*). Hvilken sætning er bøjet helt rigtigt?",
+                "promptEn": "After **de** (definite plural), the adjective takes **-e** while the noun stays in indefinite plural (*de fine malerier*). Which sentence is completely correct?",
+                "options": [
+                  "Pludselig gik de stor døre op for de glad børn.",
+                  "Pludselig gik de stort døre op for de glade børn.",
+                  "Pludselig gik de store døre op for de glade børn.",
+                  "Pludselig gik den store døre op for det glade børn."
+                ],
+                "correct": 2,
+                "explanation": "Efter **de** får begge adjektiver **-e**: **de store døre** og **de glade børn**.",
+                "explanationEn": "After **de**, both adjectives take **-e**: **de store døre** (the big doors) and **de glade børn** (the happy children)."
+              },
+              {
+                "id": "gr2_a4",
+                "diagramFocus": "grad",
+                "line": 8,
+                "visualAnchor": "gr_s2_finere",
+                "badge": "8/10 · Gradbøjning (-ere / -est)",
+                "prompt": "Regelmæssige adjektiver gradbøjes med **-ere** og **-est** (*varm – varmere – varmest*). Hvordan gradbøjes *fin*?",
+                "promptEn": "Regular adjectives compare with **-ere** and **-est** (*varm – varmere – varmest*). How does *fin* compare?",
+                "options": [
+                  "fin – mere fin – mest fin",
+                  "fin – finere – finest",
+                  "fin – fint – fine",
+                  "fin – finre – finst"
+                ],
+                "correct": 1,
+                "explanation": "*Fin* gradbøjes regelmæssigt: **fin – finere – finest**.",
+                "explanationEn": "*Fin* (fine/pretty) compares regularly: **fin** (fine) – **finere** (finer) – **finest** (finest)."
+              },
+              {
+                "id": "gr2_a9",
+                "diagramFocus": "grundform",
+                "line": 5,
+                "badge": "9/10 · Adjektiv efter være/blive",
+                "prompt": "Også **efter verbet** (*være / blive*) bøjes adjektivet efter køn og tal: *et*-ord får **-t** (*»Hvor var det vidunderligt!«*), og flertal får **-e**. Udfyld med *smuk* og *glad*: »Juletræet var ___, og børnene var ___.«",
+                "promptEn": "Even **after the verb** (*være / blive*), adjectives agree in gender and number: *et*-words take **-t** (*»Hvor var det vidunderligt!«*) and plural takes **-e**. Fill in with *smuk* and *glad*:",
+                "options": [
+                  "smuk … glad",
+                  "smukke … gladt",
+                  "smukt … glad",
+                  "smukt … glade"
+                ],
+                "correct": 3,
+                "explanation": "*Et juletræ* (et-ord) → **smukt**, og *børnene* (flertal) → **glade**.",
+                "explanationEn": "*Et juletræ* (*et*-word) → **smukt** (beautiful), and *børnene* (plural) → **glade** (happy)."
+              },
+              {
+                "id": "gr2_a10",
+                "diagramFocus": "grad",
+                "line": 8,
+                "badge": "10/10 · Forstærket sammenligning (endnu … end)",
+                "prompt": "Når man forstærker en sammenligning på dansk, bruger man **endnu + komparativ + end** (*endnu varmere end i går*). Udfyld træets tanke med *fin*: »I morgen bliver jeg pyntet — måske endnu ___ ___ i aften!«",
+                "promptEn": "To intensify a comparison in Danish, use **endnu + comparative + end** (*endnu varmere end i går*). Complete the tree's thought with *fin*:",
+                "options": [
+                  "finere end",
+                  "finest end",
+                  "mere fin som",
+                  "finere som"
+                ],
+                "correct": 0,
+                "explanation": "Efter *endnu* står komparativ (**finere**), og sammenligningsordet efter komparativ er altid **end** (ikke *som*).",
+                "explanationEn": "After **endnu** (even) comes the comparative (**finere** = finer), and the comparison word is always **end** (than), not *som*."
+              }
             ]
           },
           "adverbier": {
@@ -12727,176 +12727,176 @@ export const hcAndersenStories = [
             "desc": "Brug diagrammet med de 4 roller (Sted, Tid, Grad & måde, Småord) i Scene 2:",
             "descEn": "Use the 4-role diagram above (Place, Time, Degree & manner, Small words) in Scene 2:",
             "questions": [
-                {
-                    "id": "gr2_adv1",
-                    "diagramFocus": "sted",
-                    "line": 4,
-                    "badge": "1/10 · Modsætninger i sted",
-                    "prompt": "Stedsadverbier danner par som *inde ⟷ ude* og *frem ⟷ tilbage*. Hvad er det modsatte af *oppe* (*helt oppe i toppen*)?",
-                    "promptEn": "Place adverbs form pairs like *inde ⟷ ude* and *frem ⟷ tilbage*. What is the opposite of *oppe* (*helt oppe i toppen*)?",
-                    "options": [
-                        "inde",
-                        "nede",
-                        "igen",
-                        "højt"
-                    ],
-                    "correct": 1,
-                    "explanation": "Det modsatte af **oppe** er **nede** (*oppe i toppen ⟷ nede på gulvet*).",
-                    "explanationEn": "The opposite of **oppe** (up) is **nede** (down)."
-                },
-                {
-                    "id": "gr2_adv7",
-                    "diagramFocus": "tid",
-                    "line": 8,
-                    "badge": "2/10 · Tidsadverbium (hvornår?)",
-                    "prompt": "Tidsadverbier svarer på *hvornår?* (*i går, i aften, snart*). Udfyld træets tanke om den næste dag: »___ bliver jeg pyntet igen!«",
-                    "promptEn": "Time adverbs answer *when?* (*i går, i aften, snart*). Complete the tree's thought about the next day:",
-                    "options": [
-                        "I går",
-                        "Helt stille",
-                        "I morgen",
-                        "Inde i stuen"
-                    ],
-                    "correct": 2,
-                    "explanation": "**I morgen** peger frem på næste dag og udløser V2-inversion (*I morgen bliver jeg ...*).",
-                    "explanationEn": "**I morgen** (tomorrow) points to the next day and triggers V2 inversion (*I morgen bliver jeg ...*)."
-                },
-                {
-                    "id": "gr2_adv5",
-                    "diagramFocus": "tid",
-                    "line": 6,
-                    "badge": "3/10 · Pludseligt skift i tiden",
-                    "prompt": "Når noget sker helt uventet og på et øjeblik, bruger dansk et tidsadverbium forrest i sætningen. Hvilket ord passer i sætning 6? »___ gik de store døre op, og børnene løb ind!«",
-                    "promptEn": "When something happens unexpectedly in an instant, Danish puts a time adverb first. Which word fits sentence 6?",
-                    "options": [
-                        "Pludselig",
-                        "Langsomt",
-                        "Aldrig",
-                        "Nede"
-                    ],
-                    "correct": 0,
-                    "explanation": "**Pludselig** betyder *helt uventet og på et øjeblik* — og udløser V2 (*Pludselig gik de store døre op*).",
-                    "explanationEn": "**Pludselig** means *suddenly / unexpectedly in an instant* — and triggers V2."
-                },
-                {
-                    "id": "gr2_adv2",
-                    "diagramFocus": "sted",
-                    "line": 1,
-                    "badge": "4/10 · Stilstand vs. bevægelse (inde / ind)",
-                    "prompt": "På dansk viser kort form **bevægelse** (*ud, op*), mens lang form med **-e** viser **stilstand** (*ude, oppe*). Udfyld med *ind* og *inde*: »Træet vågnede ___ i stuen, og så kom to piger ___ med store kurve.«",
-                    "promptEn": "In Danish, the short form shows **movement** (*ud, op*), while the long form with **-e** shows **location** (*ude, oppe*). Fill in *ind* and *inde*:",
-                    "options": [
-                        "ind … inde",
-                        "inde … inde",
-                        "ind … ind",
-                        "inde … ind"
-                    ],
-                    "correct": 3,
-                    "explanation": "Træet ER allerede i stuen (**inde** — stilstand), mens pigerne bevæger sig ind i rummet (**ind** — bevægelse).",
-                    "explanationEn": "The tree is already in the room (**inde** — static), while the girls move into the room (**ind** — movement)."
-                },
-                {
-                    "id": "gr2_adv3",
-                    "diagramFocus": "grad_maade",
-                    "line": 6,
-                    "badge": "5/10 · Mådesadverbier (hvordan?)",
-                    "prompt": "Mådesadverbier beskriver *hvordan* noget sker (*tænkte stolt, rystede lidt*). Udfyld sætning 6 med de to kontraster: »Børnene stod helt ___ et øjeblik, før de jublede ___.«",
-                    "promptEn": "Manner adverbs describe *how* something happens (*tænkte stolt, rystede lidt*). Fill in sentence 6 with the two contrasts:",
-                    "options": [
-                        "højt … stille",
-                        "stille … højt",
-                        "i morgen … i aften",
-                        "inde … oppe"
-                    ],
-                    "correct": 1,
-                    "explanation": "Først stod børnene helt **stille** (uden lyd/bevægelse), og bagefter jublede de **højt** (med masser af lyd).",
-                    "explanationEn": "First the children stood completely **stille** (still/quiet), and then they cheered **højt** (loudly)."
-                },
-                {
-                    "id": "gr2_adv4",
-                    "diagramFocus": "grad_maade",
-                    "line": 5,
-                    "badge": "6/10 · Gradsadverbium (100 %)",
-                    "prompt": "Gradsadverbier skruer op eller ned for styrken (*lidt bange, meget varm*). Hvilket gradsord forstærker til 100 % begge steder? »Træet blev ___ overvældet, og børnene stod ___ stille.«",
-                    "promptEn": "Degree adverbs turn intensity up or down (*lidt bange, meget varm*). Which word intensifies to 100% in both blanks?",
-                    "options": [
-                        "lidt",
-                        "ikke",
-                        "helt",
-                        "måske"
-                    ],
-                    "correct": 2,
-                    "explanation": "**helt** (= 100 % / fuldstændig) forstærker både *overvældet* og *stille*.",
-                    "explanationEn": "**helt** (= 100% / completely) intensifies both *overvældet* and *stille*."
-                },
-                {
-                    "id": "gr2_adv6",
-                    "diagramFocus": "smaaord",
-                    "line": 8,
-                    "badge": "7/10 · Småord for usikkerhed",
-                    "prompt": "Småord viser talerens holdning — fx usikkerhed eller mulighed (modsat *helt sikkert*). Udfyld træets tanke: »I morgen bliver jeg pyntet igen — ___ endnu finere!«",
-                    "promptEn": "Small modal adverbs show the speaker's attitude — such as uncertainty or possibility (unlike *helt sikkert*). Complete the tree's thought:",
-                    "options": [
-                        "måske",
-                        "aldrig",
-                        "ikke",
-                        "oppe"
-                    ],
-                    "correct": 0,
-                    "explanation": "**måske** er et småord, der udtrykker håb og usikkerhed (= muligvis).",
-                    "explanationEn": "**måske** (maybe/perhaps) expresses hope and uncertainty."
-                },
-                {
-                    "id": "gr2_adv8",
-                    "diagramFocus": "sted",
-                    "line": 7,
-                    "badge": "8/10 · Bevægelsesadverbier i sætning 7",
-                    "prompt": "Danske bevægelsesadverbier viser præcis retning (*ind i stuen, op i toppen*). Udfyld sætning 7: »Børnene dansede ___ om juletræet og tog gaverne ___ fra grenene.«",
-                    "promptEn": "Danish directional adverbs show exact movement (*ind i stuen, op i toppen*). Complete sentence 7:",
-                    "options": [
-                        "ned … rundt",
-                        "oppe … inde",
-                        "nede … ind",
-                        "rundt … ned"
-                    ],
-                    "correct": 3,
-                    "explanation": "**rundt om** viser cirkelbevægelse om træet, og **ned fra** viser bevægelse nedad fra grenene.",
-                    "explanationEn": "**rundt om** shows circular movement around the tree, and **ned fra** shows downward movement from the branches."
-                },
-                {
-                    "id": "gr2_adv9",
-                    "diagramFocus": "tid",
-                    "line": 1,
-                    "badge": "9/10 · Placering af tidsadverbium (først igen)",
-                    "prompt": "I en almindelig hovedsætning (uden inversion) står små tidsadverbier som *først* og *igen* **efter verbet** (*Træet stod altid stille*). Hvilken sætning har rigtig ordstilling?",
-                    "promptEn": "In a normal main clause (without inversion), short time adverbs like *først* and *igen* stand **after the verb** (*Træet stod altid stille*). Which sentence has correct word order?",
-                    "options": [
-                        "Grantræet først vågnede igen inde i en stor, varm stue.",
-                        "Grantræet vågnede først igen inde i en stor, varm stue.",
-                        "Grantræet vågnede inde i en stor, varm stue først igen.",
-                        "Først grantræet vågnede igen inde i en stor, varm stue."
-                    ],
-                    "correct": 1,
-                    "explanation": "I hovedsætning står verbet (**vågnede**) på plads 2 og tidsadverbiet (**først igen**) lige efter.",
-                    "explanationEn": "In a main clause, the verb (**vågnede**) stays in position 2 with the time adverb (**først igen**) right after it."
-                },
-                {
-                    "id": "gr2_adv10",
-                    "diagramFocus": "sted_grad",
-                    "line": 4,
-                    "badge": "10/10 · Grads- + stedsadverbium forrest (V2)",
-                    "prompt": "Et gradsord kan forstærke et stedsord forrest i sætningen (*Helt nede på gulvet stod baljen*), og så skal verbet på **plads 2** (inversion). Hvilken sætning er rigtig?",
-                    "promptEn": "A degree adverb can intensify a place phrase at the front (*Helt nede på gulvet stod baljen*), placing the verb in **position 2** (inversion). Which sentence is correct?",
-                    "options": [
-                        "Helt oppe i toppen de satte en stor guldstjerne.",
-                        "Oppe helt i toppen de satte en stor guldstjerne.",
-                        "Helt oppe i toppen satte de en stor guldstjerne.",
-                        "Helt oppe i toppen satte en stor guldstjerne de."
-                    ],
-                    "correct": 2,
-                    "explanation": "Hele stedspakken **Helt oppe i toppen** er plads 1 — derfor står verbet **satte** på plads 2 lige før subjektet **de**.",
-                    "explanationEn": "The entire place phrase **Helt oppe i toppen** takes position 1 — so the verb **satte** stands in position 2 right before **de**."
-                }
+              {
+                "id": "gr2_adv1",
+                "diagramFocus": "sted",
+                "line": 4,
+                "badge": "1/10 · Modsætninger i sted",
+                "prompt": "Stedsadverbier danner par som *inde ⟷ ude* og *frem ⟷ tilbage*. Hvad er det modsatte af *oppe* (*helt oppe i toppen*)?",
+                "promptEn": "Place adverbs form pairs like *inde ⟷ ude* and *frem ⟷ tilbage*. What is the opposite of *oppe* (*helt oppe i toppen*)?",
+                "options": [
+                  "inde",
+                  "nede",
+                  "igen",
+                  "højt"
+                ],
+                "correct": 1,
+                "explanation": "Det modsatte af **oppe** er **nede** (*oppe i toppen ⟷ nede på gulvet*).",
+                "explanationEn": "The opposite of **oppe** (up) is **nede** (down)."
+              },
+              {
+                "id": "gr2_adv7",
+                "diagramFocus": "tid",
+                "line": 8,
+                "badge": "2/10 · Tidsadverbium (hvornår?)",
+                "prompt": "Tidsadverbier svarer på *hvornår?* (*i går, i aften, snart*). Udfyld træets tanke om den næste dag: »___ bliver jeg pyntet igen!«",
+                "promptEn": "Time adverbs answer *when?* (*i går, i aften, snart*). Complete the tree's thought about the next day:",
+                "options": [
+                  "I går",
+                  "Helt stille",
+                  "I morgen",
+                  "Inde i stuen"
+                ],
+                "correct": 2,
+                "explanation": "**I morgen** peger frem på næste dag og udløser V2-inversion (*I morgen bliver jeg ...*).",
+                "explanationEn": "**I morgen** (tomorrow) points to the next day and triggers V2 inversion (*I morgen bliver jeg …*)."
+              },
+              {
+                "id": "gr2_adv5",
+                "diagramFocus": "tid",
+                "line": 6,
+                "badge": "3/10 · Pludseligt skift i tiden",
+                "prompt": "Når noget sker helt uventet og på et øjeblik, bruger dansk et tidsadverbium forrest i sætningen. Hvilket ord passer i sætning 6? »___ gik de store døre op, og børnene løb ind!«",
+                "promptEn": "When something happens unexpectedly in an instant, Danish puts a time adverb first. Which word fits sentence 6?",
+                "options": [
+                  "Pludselig",
+                  "Langsomt",
+                  "Aldrig",
+                  "Nede"
+                ],
+                "correct": 0,
+                "explanation": "**Pludselig** betyder *helt uventet og på et øjeblik* — og udløser V2 (*Pludselig gik de store døre op*).",
+                "explanationEn": "**Pludselig** (suddenly) means unexpectedly in an instant — and triggers V2."
+              },
+              {
+                "id": "gr2_adv2",
+                "diagramFocus": "sted",
+                "line": 1,
+                "badge": "4/10 · Stilstand vs. bevægelse (inde / ind)",
+                "prompt": "På dansk viser kort form **bevægelse** (*ud, op*), mens lang form med **-e** viser **stilstand** (*ude, oppe*). Udfyld med *ind* og *inde*: »Træet vågnede ___ i stuen, og så kom to piger ___ med store kurve.«",
+                "promptEn": "In Danish, the short form shows **movement** (*ud, op*), while the long form with **-e** shows **location** (*ude, oppe*). Fill in *ind* and *inde*:",
+                "options": [
+                  "ind … inde",
+                  "inde … inde",
+                  "ind … ind",
+                  "inde … ind"
+                ],
+                "correct": 3,
+                "explanation": "Træet ER allerede i stuen (**inde** — stilstand), mens pigerne bevæger sig ind i rummet (**ind** — bevægelse).",
+                "explanationEn": "The tree is already in the room (**inde** = inside, static), while the girls move into the room (**ind** = in/into, movement)."
+              },
+              {
+                "id": "gr2_adv3",
+                "diagramFocus": "grad_maade",
+                "line": 6,
+                "badge": "5/10 · Mådesadverbier (hvordan?)",
+                "prompt": "Mådesadverbier beskriver *hvordan* noget sker (*tænkte stolt, rystede lidt*). Udfyld sætning 6 med de to kontraster: »Børnene stod helt ___ et øjeblik, før de jublede ___.«",
+                "promptEn": "Manner adverbs describe *how* something happens (*tænkte stolt, rystede lidt*). Fill in sentence 6 with the two contrasts:",
+                "options": [
+                  "højt … stille",
+                  "stille … højt",
+                  "i morgen … i aften",
+                  "inde … oppe"
+                ],
+                "correct": 1,
+                "explanation": "Først stod børnene helt **stille** (uden lyd/bevægelse), og bagefter jublede de **højt** (med masser af lyd).",
+                "explanationEn": "First the children stood completely **stille** (still/quiet), and then they cheered **højt** (loudly)."
+              },
+              {
+                "id": "gr2_adv4",
+                "diagramFocus": "grad_maade",
+                "line": 5,
+                "badge": "6/10 · Gradsadverbium (100 %)",
+                "prompt": "Gradsadverbier skruer op eller ned for styrken (*lidt bange, meget varm*). Hvilket gradsord forstærker til 100 % begge steder? »Træet blev ___ overvældet, og børnene stod ___ stille.«",
+                "promptEn": "Degree adverbs turn intensity up or down (*lidt bange, meget varm*). Which word intensifies to 100% in both blanks?",
+                "options": [
+                  "lidt",
+                  "ikke",
+                  "helt",
+                  "måske"
+                ],
+                "correct": 2,
+                "explanation": "**helt** (= 100 % / fuldstændig) forstærker både *overvældet* og *stille*.",
+                "explanationEn": "**helt** (completely / 100 %) intensifies both **overvældet** (overwhelmed) and **stille** (quiet)."
+              },
+              {
+                "id": "gr2_adv6",
+                "diagramFocus": "smaaord",
+                "line": 8,
+                "badge": "7/10 · Småord for usikkerhed",
+                "prompt": "Småord viser talerens holdning — fx usikkerhed eller mulighed (modsat *helt sikkert*). Udfyld træets tanke: »I morgen bliver jeg pyntet igen — ___ endnu finere!«",
+                "promptEn": "Small modal adverbs show the speaker's attitude — such as uncertainty or possibility (unlike *helt sikkert*). Complete the tree's thought:",
+                "options": [
+                  "måske",
+                  "aldrig",
+                  "ikke",
+                  "oppe"
+                ],
+                "correct": 0,
+                "explanation": "**måske** er et småord, der udtrykker håb og usikkerhed (= muligvis).",
+                "explanationEn": "**måske** (maybe / perhaps) expresses hope and uncertainty."
+              },
+              {
+                "id": "gr2_adv8",
+                "diagramFocus": "sted",
+                "line": 7,
+                "badge": "8/10 · Bevægelsesadverbier i sætning 7",
+                "prompt": "Danske bevægelsesadverbier viser præcis retning (*ind i stuen, op i toppen*). Udfyld sætning 7: »Børnene dansede ___ om juletræet og tog gaverne ___ fra grenene.«",
+                "promptEn": "Danish directional adverbs show exact movement (*ind i stuen, op i toppen*). Complete sentence 7:",
+                "options": [
+                  "ned … rundt",
+                  "oppe … inde",
+                  "nede … ind",
+                  "rundt … ned"
+                ],
+                "correct": 3,
+                "explanation": "**rundt om** viser cirkelbevægelse om træet, og **ned fra** viser bevægelse nedad fra grenene.",
+                "explanationEn": "**rundt om** (around) shows circular movement around the tree, and **ned fra** (down from) shows downward movement from the branches."
+              },
+              {
+                "id": "gr2_adv9",
+                "diagramFocus": "tid",
+                "line": 1,
+                "badge": "9/10 · Placering af tidsadverbium (først igen)",
+                "prompt": "I en almindelig hovedsætning (uden inversion) står små tidsadverbier som *først* og *igen* **efter verbet** (*Træet stod altid stille*). Hvilken sætning har rigtig ordstilling?",
+                "promptEn": "In a normal main clause (without inversion), short time adverbs like *først* and *igen* stand **after the verb** (*Træet stod altid stille*). Which sentence has correct word order?",
+                "options": [
+                  "Grantræet først vågnede igen inde i en stor, varm stue.",
+                  "Grantræet vågnede først igen inde i en stor, varm stue.",
+                  "Grantræet vågnede inde i en stor, varm stue først igen.",
+                  "Først grantræet vågnede igen inde i en stor, varm stue."
+                ],
+                "correct": 1,
+                "explanation": "I hovedsætning står verbet (**vågnede**) på plads 2 og tidsadverbiet (**først igen**) lige efter.",
+                "explanationEn": "In a main clause, the verb (**vågnede** = woke up) stays in position 2 with **først igen** (not until again) right after it."
+              },
+              {
+                "id": "gr2_adv10",
+                "diagramFocus": "sted_grad",
+                "line": 4,
+                "badge": "10/10 · Grads- + stedsadverbium forrest (V2)",
+                "prompt": "Et gradsord kan forstærke et stedsord forrest i sætningen (*Helt nede på gulvet stod baljen*), og så skal verbet på **plads 2** (inversion). Hvilken sætning er rigtig?",
+                "promptEn": "A degree adverb can intensify a place phrase at the front (*Helt nede på gulvet stod baljen*), placing the verb in **position 2** (inversion). Which sentence is correct?",
+                "options": [
+                  "Helt oppe i toppen de satte en stor guldstjerne.",
+                  "Oppe helt i toppen de satte en stor guldstjerne.",
+                  "Helt oppe i toppen satte de en stor guldstjerne.",
+                  "Helt oppe i toppen satte en stor guldstjerne de."
+                ],
+                "correct": 2,
+                "explanation": "Hele stedspakken **Helt oppe i toppen** er plads 1 — derfor står verbet **satte** på plads 2 lige før subjektet **de**.",
+                "explanationEn": "The entire place phrase **Helt oppe i toppen** (right up at the top) takes position 1 — so **satte** (placed) stands in position 2 right before **de** (they)."
+              }
             ]
           },
           "pronominer": {
@@ -12906,353 +12906,353 @@ export const hcAndersenStories = [
             "desc": "Træn subjektform og objektform i Scene 2 og nye hverdagssætninger:",
             "descEn": "Practice subject and object pronouns in Scene 2 and new everyday sentences:",
             "questions": [
-                {
-                    "id": "gr2_pro1",
-                    "diagramFocus": "subjekt",
-                    "line": 4,
-                    "badge": "1/10 · Subjekt i flertal (De)",
-                    "prompt": "Foran verbet bruger dansk subjektform (*Jeg, Du, Han, Hun, Vi*). Udfyld om de to piger: »___ hængte små papirhjerter og røde æbler på træet.«",
-                    "promptEn": "Before the verb, Danish uses the subject form (*Jeg, Du, Han, Hun, Vi*). Fill in for the two girls:",
-                    "options": [
-                        "De",
-                        "Dem",
-                        "Deres",
-                        "Hun"
-                    ],
-                    "correct": 0,
-                    "explanation": "Pigerne er subjektet (flertal) og udfører handlingen → subjektformen **De**.",
-                    "explanationEn": "The girls are the plural subject doing the action → subject form **De**."
-                },
-                {
-                    "id": "gr2_pro3",
-                    "diagramFocus": "subjekt",
-                    "line": 8,
-                    "badge": "2/10 · Subjekt i 1. person (jeg)",
-                    "prompt": "Også ved inversion (*I aften skal **vi** danse*) bruger subjektet subjektform. Udfyld træets tanke: »I morgen bliver ___ pyntet igen!«",
-                    "promptEn": "Even with inversion (*I aften skal **vi** danse*), the subject uses the subject form. Complete the tree's thought:",
-                    "options": [
-                        "mig",
-                        "jeg",
-                        "min",
-                        "os"
-                    ],
-                    "correct": 1,
-                    "explanation": "Træet er subjekt i sætningen → **jeg** (*I morgen bliver **jeg** pyntet igen!*).",
-                    "explanationEn": "The tree is the subject → **jeg** (*I morgen bliver **jeg** pyntet igen!*)."
-                },
-                {
-                    "id": "gr2_pro2",
-                    "diagramFocus": "subjekt",
-                    "line": 2,
-                    "badge": "3/10 · Den (en-ord) vs. Det (et-ord)",
-                    "prompt": "Et **en-ord** erstattes med *den* (*en stue → den*), mens et **et-ord** erstattes med *det* (*et æble → det*). Udfyld om *et grantræ* i sætning 2: »___ blev sat i en stor balje med sand.«",
-                    "promptEn": "An **en-word** is replaced by *den* (*en stue → den*), while an **et-word** is replaced by *det* (*et æble → det*). Fill in for *et grantræ*:",
-                    "options": [
-                        "Den",
-                        "De",
-                        "Det",
-                        "Dem"
-                    ],
-                    "correct": 2,
-                    "explanation": "*Et grantræ* er et et-ord, så man bruger **Det**.",
-                    "explanationEn": "*Et grantræ* is an *et*-word, so you use **Det**."
-                },
-                {
-                    "id": "gr2_pro4",
-                    "diagramFocus": "objekt",
-                    "line": 7,
-                    "badge": "4/10 · Objektform efter forholdsord",
-                    "prompt": "Efter forholdsord (*til, med, for, på*) bruger dansk objektform (*mig, dig, ham, hende, os*). Udfyld om børnene: »Børnene sang julesange, og forældrene lyttede glad til ___.«",
-                    "promptEn": "After prepositions (*til, med, for, på*), Danish uses the object form (*mig, dig, ham, hende, os*). Fill in for the children:",
-                    "options": [
-                        "de",
-                        "deres",
-                        "vi",
-                        "dem"
-                    ],
-                    "correct": 3,
-                    "explanation": "Efter forholdsordet **til** bruges altid objektform: **til dem**.",
-                    "explanationEn": "After the preposition **til**, you always use the object form: **til dem**."
-                },
-                {
-                    "id": "gr2_pro7",
-                    "diagramFocus": "subjekt",
-                    "line": 4,
-                    "visualAnchor": "gr_s2_helt_oppe_toppen",
-                    "badge": "5/10 · En-ord → den",
-                    "prompt": "Husk reglen: *en-ord → den*, *et-ord → det*, *flertal → de*. Udfyld om *en stor guldstjerne*: »Pigerne satte en stor guldstjerne i toppen — ___ strålede over hele stuen.«",
-                    "promptEn": "Remember: *en-word → den*, *et-word → det*, *plural → de*. Fill in for *en stor guldstjerne*:",
-                    "options": [
-                        "den",
-                        "det",
-                        "de",
-                        "dem"
-                    ],
-                    "correct": 0,
-                    "explanation": "*En guldstjerne* er et en-ord (fælleskøn), så pronomenet er **den**.",
-                    "explanationEn": "*En guldstjerne* is an *en*-word (common gender), so the pronoun is **den**."
-                },
-                {
-                    "id": "gr2_pro5",
-                    "diagramFocus": "subjekt_objekt",
-                    "line": 5,
-                    "badge": "6/10 · Subjekt + objekt i samme sætning",
-                    "prompt": "Subjektet står foran verbet (*Han*), og objektet står efter verbet (*ham*). Udfyld om pigerne: »___ tændte alle lysene, og børnene gav ___ et stort smil.«",
-                    "promptEn": "The subject stands before the verb (*Han*), and the object after the verb (*ham*). Fill in for the girls:",
-                    "options": [
-                        "Dem … de",
-                        "De … dem",
-                        "De … de",
-                        "Dem … dem"
-                    ],
-                    "correct": 1,
-                    "explanation": "Først subjekt (**De** tændte), og derefter objekt efter *gav* (gav **dem** et smil).",
-                    "explanationEn": "First subject (**De** tændte), then object after *gav* (gav **dem** et smil)."
-                },
-                {
-                    "id": "gr2_pro6",
-                    "diagramFocus": "subjekt_objekt",
-                    "line": 8,
-                    "badge": "7/10 · Objekt (mig) + subjekt (jeg)",
-                    "prompt": "Byt rollerne i to sætninger: efter verbet bruges objektform (*ham*), og foran næste verbum subjektform (*han*). Udfyld fra træets egen synsvinkel: »Pigerne pyntede ___, så ___ strålede hele aftenen.«",
-                    "promptEn": "Switch roles across two clauses: object form (*ham*) after the verb, and subject form (*han*) before the next verb. Fill in from the tree's own point of view:",
-                    "options": [
-                        "jeg … mig",
-                        "mig … mig",
-                        "mig … jeg",
-                        "jeg … jeg"
-                    ],
-                    "correct": 2,
-                    "explanation": "Pigerne pyntede **mig** (objekt efter verbet), så **jeg** strålede (subjekt før verbet).",
-                    "explanationEn": "Pigerne pyntede **mig** (object after verb), så **jeg** strålede (subject before verb)."
-                },
-                {
-                    "id": "gr2_pro9",
-                    "diagramFocus": "subjekt",
-                    "line": 2,
-                    "badge": "8/10 · Påpegende pronominer (den / det / de)",
-                    "prompt": "Påpegende pronominer følger køn og tal: *en-ord → den*, *et-ord → det*, *flertal → de*. Vælg rækken til: *en stor balje · et lille grantræ · mange små lys*.",
-                    "promptEn": "Demonstrative pronouns follow gender and number: *en-word → den*, *et-word → det*, *plural → de*. Pick the row for *en stor balje · et lille grantræ · mange små lys*:",
-                    "options": [
-                        "det · den · de",
-                        "den · de · det",
-                        "de · det · den",
-                        "den · det · de"
-                    ],
-                    "correct": 3,
-                    "explanation": "**den** (en balje) · **det** (et grantræ) · **de** (mange lys).",
-                    "explanationEn": "**den** (*en balje*) · **det** (*et grantræ*) · **de** (*mange lys*)."
-                },
-                {
-                    "id": "gr2_pro8",
-                    "diagramFocus": "subjekt_objekt",
-                    "line": 5,
-                    "visualAnchor": "gr_s2_de_piger",
-                    "badge": "9/10 · \"de\" foran adjektiv vs. \"dem\" som objekt",
-                    "prompt": "Foran et adjektiv i flertal bruger dansk bestemt artikel (*alle de røde æbler*), mens man efter forholdsord bruger objektform (*lyttede til os*). Hvilken sætning er helt rigtig?",
-                    "promptEn": "Before a plural adjective, Danish uses the definite article (*alle de røde æbler*), while after a preposition it uses the object form (*lyttede til os*). Which sentence is completely correct?",
-                    "options": [
-                        "Pigerne tændte alle de små lys, og børnene kiggede på dem.",
-                        "Pigerne tændte alle dem små lys, og børnene kiggede på de.",
-                        "Pigerne tændte alle de små lys, og børnene kiggede på de.",
-                        "Dem tændte alle de små lys, og børnene kiggede på dem."
-                    ],
-                    "correct": 0,
-                    "explanation": "Det hedder **alle de små lys** (bestemt artikel i flertal) og **kiggede på dem** (objektform efter *på*).",
-                    "explanationEn": "It is **alle de små lys** (plural definite article) and **kiggede på dem** (object form after *på*)."
-                },
-                {
-                    "id": "gr2_pro10",
-                    "diagramFocus": "objekt",
-                    "line": 7,
-                    "badge": "10/10 · Den ene … den anden vs. det ene … det andet",
-                    "prompt": "I sætning 7 står der om *en gave* (en-ord): »**den ene** gave efter **den anden**«. Hvordan hedder samme udtryk om *et lys* (et-ord)? »Pigerne tændte ___ lys efter ___.«",
-                    "promptEn": "In sentence 7, for *en gave* (*en*-word), it says »**den ene** gave efter **den anden**«. How does the same expression work for *et lys* (*et*-word)?",
-                    "options": [
-                        "den ene … den anden",
-                        "det ene … det andet",
-                        "det ene … den anden",
-                        "de ene … de andre"
-                    ],
-                    "correct": 1,
-                    "explanation": "Fordi *et lys* er et et-ord, skifter både artikel og *anden* til intetkøn: **det ene** lys efter **det andet**.",
-                    "explanationEn": "Because *et lys* is an *et*-word, both article and *anden* shift to neuter: **det ene** lys efter **det andet**."
-                }
+              {
+                "id": "gr2_pro1",
+                "diagramFocus": "subjekt",
+                "line": 4,
+                "badge": "1/10 · Subjekt i flertal (De)",
+                "prompt": "Foran verbet bruger dansk subjektform (*Jeg, Du, Han, Hun, Vi*). Udfyld om de to piger: »___ hængte små papirhjerter og røde æbler på træet.«",
+                "promptEn": "Before the verb, Danish uses the subject form (*Jeg, Du, Han, Hun, Vi*). Fill in for the two girls:",
+                "options": [
+                  "De",
+                  "Dem",
+                  "Deres",
+                  "Hun"
+                ],
+                "correct": 0,
+                "explanation": "Pigerne er subjektet (flertal) og udfører handlingen → subjektformen **De**.",
+                "explanationEn": "The girls are the plural subject doing the action → subject form **De** (they)."
+              },
+              {
+                "id": "gr2_pro3",
+                "diagramFocus": "subjekt",
+                "line": 8,
+                "badge": "2/10 · Subjekt i 1. person (jeg)",
+                "prompt": "Også ved inversion (*I aften skal **vi** danse*) bruger subjektet subjektform. Udfyld træets tanke: »I morgen bliver ___ pyntet igen!«",
+                "promptEn": "Even with inversion (*I aften skal **vi** danse*), the subject uses the subject form. Complete the tree's thought:",
+                "options": [
+                  "mig",
+                  "jeg",
+                  "min",
+                  "os"
+                ],
+                "correct": 1,
+                "explanation": "Træet er subjekt i sætningen → **jeg** (*I morgen bliver **jeg** pyntet igen!*).",
+                "explanationEn": "The tree is the subject → **jeg** (I: *I morgen bliver **jeg** pyntet igen!*)."
+              },
+              {
+                "id": "gr2_pro2",
+                "diagramFocus": "subjekt",
+                "line": 2,
+                "badge": "3/10 · Den (en-ord) vs. Det (et-ord)",
+                "prompt": "Et **en-ord** erstattes med *den* (*en stue → den*), mens et **et-ord** erstattes med *det* (*et æble → det*). Udfyld om *et grantræ* i sætning 2: »___ blev sat i en stor balje med sand.«",
+                "promptEn": "An **en-word** is replaced by *den* (*en stue → den*), while an **et-word** is replaced by *det* (*et æble → det*). Fill in for *et grantræ*:",
+                "options": [
+                  "Den",
+                  "De",
+                  "Det",
+                  "Dem"
+                ],
+                "correct": 2,
+                "explanation": "*Et grantræ* er et et-ord, så man bruger **Det**.",
+                "explanationEn": "*Et grantræ* (a fir tree) is an *et*-word, so you use **Det** (it)."
+              },
+              {
+                "id": "gr2_pro4",
+                "diagramFocus": "objekt",
+                "line": 7,
+                "badge": "4/10 · Objektform efter forholdsord",
+                "prompt": "Efter forholdsord (*til, med, for, på*) bruger dansk objektform (*mig, dig, ham, hende, os*). Udfyld om børnene: »Børnene sang julesange, og forældrene lyttede glad til ___.«",
+                "promptEn": "After prepositions (*til, med, for, på*), Danish uses the object form (*mig, dig, ham, hende, os*). Fill in for the children:",
+                "options": [
+                  "de",
+                  "deres",
+                  "vi",
+                  "dem"
+                ],
+                "correct": 3,
+                "explanation": "Efter forholdsordet **til** bruges altid objektform: **til dem**.",
+                "explanationEn": "After the preposition **til** (to), you always use the object form: **til dem** (to them)."
+              },
+              {
+                "id": "gr2_pro7",
+                "diagramFocus": "subjekt",
+                "line": 4,
+                "visualAnchor": "gr_s2_helt_oppe_toppen",
+                "badge": "5/10 · En-ord → den",
+                "prompt": "Husk reglen: *en-ord → den*, *et-ord → det*, *flertal → de*. Udfyld om *en stor guldstjerne*: »Pigerne satte en stor guldstjerne i toppen — ___ strålede over hele stuen.«",
+                "promptEn": "Remember: *en-word → den*, *et-word → det*, *plural → de*. Fill in for *en stor guldstjerne*:",
+                "options": [
+                  "den",
+                  "det",
+                  "de",
+                  "dem"
+                ],
+                "correct": 0,
+                "explanation": "*En guldstjerne* er et en-ord (fælleskøn), så pronomenet er **den**.",
+                "explanationEn": "*En guldstjerne* (a gold star) is an *en*-word (common gender), so the pronoun is **den** (it)."
+              },
+              {
+                "id": "gr2_pro5",
+                "diagramFocus": "subjekt_objekt",
+                "line": 5,
+                "badge": "6/10 · Subjekt + objekt i samme sætning",
+                "prompt": "Subjektet står foran verbet (*Han*), og objektet står efter verbet (*ham*). Udfyld om pigerne: »___ tændte alle lysene, og børnene gav ___ et stort smil.«",
+                "promptEn": "The subject stands before the verb (*Han*), and the object after the verb (*ham*). Fill in for the girls:",
+                "options": [
+                  "Dem … de",
+                  "De … dem",
+                  "De … de",
+                  "Dem … dem"
+                ],
+                "correct": 1,
+                "explanation": "Først subjekt (**De** tændte), og derefter objekt efter *gav* (gav **dem** et smil).",
+                "explanationEn": "First subject (**De** = they, before *tændte*), then object after *gav* (gave): **dem** (them)."
+              },
+              {
+                "id": "gr2_pro6",
+                "diagramFocus": "subjekt_objekt",
+                "line": 8,
+                "badge": "7/10 · Objekt (mig) + subjekt (jeg)",
+                "prompt": "Byt rollerne i to sætninger: efter verbet bruges objektform (*ham*), og foran næste verbum subjektform (*han*). Udfyld fra træets egen synsvinkel: »Pigerne pyntede ___, så ___ strålede hele aftenen.«",
+                "promptEn": "Switch roles across two clauses: object form (*ham*) after the verb, and subject form (*han*) before the next verb. Fill in from the tree's own point of view:",
+                "options": [
+                  "jeg … mig",
+                  "mig … mig",
+                  "mig … jeg",
+                  "jeg … jeg"
+                ],
+                "correct": 2,
+                "explanation": "Pigerne pyntede **mig** (objekt efter verbet), så **jeg** strålede (subjekt før verbet).",
+                "explanationEn": "Pigerne pyntede **mig** (me — object after verb), så **jeg** (I — subject before verb) strålede (shone)."
+              },
+              {
+                "id": "gr2_pro9",
+                "diagramFocus": "subjekt",
+                "line": 2,
+                "badge": "8/10 · Påpegende pronominer (den / det / de)",
+                "prompt": "Påpegende pronominer følger køn og tal: *en-ord → den*, *et-ord → det*, *flertal → de*. Vælg rækken til: *en stor balje · et lille grantræ · mange små lys*.",
+                "promptEn": "Demonstrative pronouns follow gender and number: *en-word → den*, *et-word → det*, *plural → de*. Pick the row for *en stor balje · et lille grantræ · mange små lys*:",
+                "options": [
+                  "det · den · de",
+                  "den · de · det",
+                  "de · det · den",
+                  "den · det · de"
+                ],
+                "correct": 3,
+                "explanation": "**den** (en balje) · **det** (et grantræ) · **de** (mange lys).",
+                "explanationEn": "**den** (it — *en balje*), **det** (it — *et grantræ*), and **de** (they — *mange lys*)."
+              },
+              {
+                "id": "gr2_pro8",
+                "diagramFocus": "subjekt_objekt",
+                "line": 5,
+                "visualAnchor": "gr_s2_de_piger",
+                "badge": "9/10 · \"de\" foran adjektiv vs. \"dem\" som objekt",
+                "prompt": "Foran et adjektiv i flertal bruger dansk bestemt artikel (*alle de røde æbler*), mens man efter forholdsord bruger objektform (*lyttede til os*). Hvilken sætning er helt rigtig?",
+                "promptEn": "Before a plural adjective, Danish uses the definite article (*alle de røde æbler*), while after a preposition it uses the object form (*lyttede til os*). Which sentence is completely correct?",
+                "options": [
+                  "Pigerne tændte alle de små lys, og børnene kiggede på dem.",
+                  "Pigerne tændte alle dem små lys, og børnene kiggede på de.",
+                  "Pigerne tændte alle de små lys, og børnene kiggede på de.",
+                  "Dem tændte alle de små lys, og børnene kiggede på dem."
+                ],
+                "correct": 0,
+                "explanation": "Det hedder **alle de små lys** (bestemt artikel i flertal) og **kiggede på dem** (objektform efter *på*).",
+                "explanationEn": "It is **alle de små lys** (all the small candles — definite article **de**) and **kiggede på dem** (looked at **them** — object form after *på*)."
+              },
+              {
+                "id": "gr2_pro10",
+                "diagramFocus": "objekt",
+                "line": 7,
+                "badge": "10/10 · Den ene … den anden vs. det ene … det andet",
+                "prompt": "I sætning 7 står der om *en gave* (en-ord): »**den ene** gave efter **den anden**«. Hvordan hedder samme udtryk om *et lys* (et-ord)? »Pigerne tændte ___ lys efter ___.«",
+                "promptEn": "In sentence 7, for *en gave* (*en*-word), it says »**den ene** gave efter **den anden**«. How does the same expression work for *et lys* (*et*-word)?",
+                "options": [
+                  "den ene … den anden",
+                  "det ene … det andet",
+                  "det ene … den anden",
+                  "de ene … de andre"
+                ],
+                "correct": 1,
+                "explanation": "Fordi *et lys* er et et-ord, skifter både artikel og *anden* til intetkøn: **det ene** lys efter **det andet**.",
+                "explanationEn": "Because *et lys* (candle) is an *et*-word, both article and *anden* shift to neuter: **det ene** lys efter **det andet** (one candle after the other)."
+              }
             ]
           },
           "sammenhaeng": {
             "badge": "Tid · rækkefølge · følge",
             "questions": [
-                {
-                    "id": "gr2_conn6",
-                    "diagramFocus": "tilfoejelse",
-                    "line": 4,
-                    "badge": "1/10 · Tilføjelse (A + B)",
-                    "prompt": "Når man lægger to ting sammen (A + B), bruger man et tilføjelsesord. Udfyld: »Hun køber æbler ___ pærer.«",
-                    "promptEn": "When adding two things together (A + B), use an addition connector. Fill in:",
-                    "options": [
-                        "men",
-                        "og",
-                        "før",
-                        "så"
-                    ],
-                    "correct": 1,
-                    "explanation": "**og** binder to ligestillede ting sammen (æbler + pærer).",
-                    "explanationEn": "**og** (and) connects two equal items (æbler + pærer)."
-                },
-                {
-                    "id": "gr2_conn4",
-                    "diagramFocus": "tid",
-                    "line": 3,
-                    "badge": "2/10 · Rækkefølge i tid (1 → 2)",
-                    "prompt": "Når én handling sker først og en anden bagefter (1 → 2), bruger man et rækkefølgeord. Udfyld: »Først spiser vi aftensmad, ___ ser vi en film.«",
-                    "promptEn": "When one action happens first and another next (1 → 2), use a sequence word. Fill in:",
-                    "options": [
-                        "men",
-                        "eller",
-                        "så",
-                        "for"
-                    ],
-                    "correct": 2,
-                    "explanation": "**så** viser næste skridt i rækkefølgen (først 1, så 2).",
-                    "explanationEn": "**så** (then) shows the next step in sequence (first 1, then 2)."
-                },
-                {
-                    "id": "gr2_conn5",
-                    "diagramFocus": "tid",
-                    "line": 6,
-                    "badge": "3/10 · Tid (inden noget sker)",
-                    "prompt": "Hvilket tidsord viser, at første handling sker *inden* den næste? »Vask dine hænder, ___ du spiser.«",
-                    "promptEn": "Which time word shows that the first action happens *before* the next? »Vask dine hænder, ___ du spiser.«",
-                    "options": [
-                        "før",
-                        "for",
-                        "men",
-                        "eller"
-                    ],
-                    "correct": 0,
-                    "explanation": "**før** viser tid (inden du spiser) — pas på ikke at forveksle med *for* (årsag).",
-                    "explanationEn": "**før** means *before* (time) — don't confuse it with *for* (cause)."
-                },
-                {
-                    "id": "gr2_conn1",
-                    "diagramFocus": "tid",
-                    "line": 3,
-                    "badge": "4/10 · Næste skridt i fortællingen",
-                    "prompt": "I fortællingen binder ét lille ord næste begivenhed på og udløser inversion. Udfyld fra sætning 3: »Træet blev sat i en stor balje. ___ kom to piger ind med store kurve.«",
-                    "promptEn": "In the story, one small word introduces the next event and triggers inversion. Complete from sentence 3:",
-                    "options": [
-                        "Men",
-                        "Eller",
-                        "Fordi",
-                        "Så"
-                    ],
-                    "correct": 3,
-                    "explanation": "**Så** markerer næste skridt i handlingen (1 → 2) og giver V2-inversion (*Så kom to piger ind*).",
-                    "explanationEn": "**Så** (Then) marks the next step in the action (1 → 2) and triggers V2 inversion."
-                },
-                {
-                    "id": "gr2_conn2",
-                    "diagramFocus": "aarsag",
-                    "line": 5,
-                    "badge": "5/10 · Følge / resultat (══▶)",
-                    "prompt": "Når anden del af sætningen er *resultatet* af første del (grund ══▶ resultat), bruger dansk et følgeord. Udfyld sætning 5: »Træet blev helt overvældet af følelser, ___ grenene rystede lidt.«",
-                    "promptEn": "When the second clause is the *result* of the first (cause ══▶ result), Danish uses a result connector. Complete sentence 5:",
-                    "options": [
-                        "men",
-                        "så",
-                        "eller",
-                        "før"
-                    ],
-                    "correct": 1,
-                    "explanation": "**så** (= derfor / med det resultat at) viser følgen: træet blev overvældet ══▶ grenene rystede.",
-                    "explanationEn": "**så** (= so / therefore) shows the result: the tree was overwhelmed ══▶ its branches trembled."
-                },
-                {
-                    "id": "gr2_conn3",
-                    "diagramFocus": "tid",
-                    "line": 6,
-                    "badge": "6/10 · Tidsrækkefølge i scenen",
-                    "prompt": "Børnene var først stille i ét øjeblik, og først derefter begyndte jublen. Udfyld sætning 6: »Børnene stod helt stille et øjeblik, ___ de jublede højt.«",
-                    "promptEn": "First the children stood still for a moment, and only after that did they cheer. Complete sentence 6:",
-                    "options": [
-                        "for",
-                        "eller",
-                        "før",
-                        "men"
-                    ],
-                    "correct": 2,
-                    "explanation": "**før** binder de to begivenheder i tidsrækkefølge: først stille, derefter jubel.",
-                    "explanationEn": "**før** (before) links the two events in time order: first quiet, then cheering."
-                },
-                {
-                    "id": "gr2_conn7",
-                    "diagramFocus": "modsaetning",
-                    "line": 5,
-                    "badge": "7/10 · Modsætning (⇄)",
-                    "prompt": "Når retningen vender fra noget dejligt til et lille uheld (⇄), bruger dansk et modsætningsord. Udfyld: »Alle lysene strålede smukt, ___ et af lysene brændte en kvist.«",
-                    "promptEn": "When the direction turns from something lovely to a small mishap (⇄), Danish uses a contrast word. Fill in:",
-                    "options": [
-                        "men",
-                        "så",
-                        "før",
-                        "eller"
-                    ],
-                    "correct": 0,
-                    "explanation": "**men** vender retningen (⇄): alt var vidunderligt, men ét lys brændte en kvist.",
-                    "explanationEn": "**men** (but) flips the direction (⇄): everything was wonderful, but one candle burned a twig."
-                },
-                {
-                    "id": "gr2_conn8",
-                    "diagramFocus": "aarsag",
-                    "line": 5,
-                    "badge": "8/10 · Årsag (hvorfor?) vs. følge",
-                    "prompt": "Når man bytter rækkefølgen og giver *årsagen* bagefter (*hvorfor* rystede grenene?), skal bindeordet skifte. Udfyld: »Grenene rystede lidt, ___ træet var helt overvældet af følelser.«",
-                    "promptEn": "When you swap the order and give the *reason* second (*why* did the branches tremble?), the connector changes. Fill in:",
-                    "options": [
-                        "så",
-                        "før",
-                        "eller",
-                        "fordi"
-                    ],
-                    "correct": 3,
-                    "explanation": "**fordi** forklarer årsagen (*hvorfor?*), mens *så* viser resultatet.",
-                    "explanationEn": "**fordi** (because) explains the cause (*why?*), while *så* shows the result."
-                },
-                {
-                    "id": "gr2_conn9",
-                    "diagramFocus": "tid",
-                    "line": 6,
-                    "badge": "9/10 · Bisætning med før + ikke",
-                    "prompt": "I en **før**-bisætning står **ikke** FORAN verbet (*før de **ikke** kunne vente længere*). Hvilken sætning følger dansk bisætningsordstilling?",
-                    "promptEn": "In a **før** subordinate clause, **ikke** stands BEFORE the verb (*før de **ikke** kunne vente længere*). Which sentence follows Danish subordinate clause word order?",
-                    "options": [
-                        "Børnene ventede, før de kunne ikke længere stå stille.",
-                        "Børnene ventede, før de ikke længere kunne stå stille.",
-                        "Børnene ventede, før kunne de ikke længere stå stille.",
-                        "Børnene ventede, før de stå kunne ikke længere stille."
-                    ],
-                    "correct": 1,
-                    "explanation": "I en bisætning (efter *før*) står **ikke længere** foran det bøjede verbum (**kunne**).",
-                    "explanationEn": "In a subordinate clause (after *før*), **ikke længere** stands before the finite verb (**kunne**)."
-                },
-                {
-                    "id": "gr2_conn10",
-                    "diagramFocus": "tid",
-                    "line": 6,
-                    "badge": "10/10 · Tidsbisætning forrest → V2-inversion",
-                    "prompt": "Når en tidsbisætning med *da* står forrest i sætningen, tæller hele bisætningen som plads 1, og hovedsætningen starter straks med verbet (*Da dørene gik op, **løb** børnene ind*). Hvilken sætning følger samme mønster?",
-                    "promptEn": "When a *da* time clause comes first, the whole clause counts as position 1 and the main clause starts immediately with the verb (*Da dørene gik op, **løb** børnene ind*). Which sentence follows the same pattern?",
-                    "options": [
-                        "Da pigerne tændte lysene, hele juletræet strålede.",
-                        "Da tændte pigerne lysene, strålede hele juletræet.",
-                        "Da pigerne tændte lysene, strålede hele juletræet.",
-                        "Da pigerne lysene tændte, hele juletræet strålede."
-                    ],
-                    "correct": 2,
-                    "explanation": "Inde i *da*-bisætningen er der normal ordstilling (*pigerne tændte*), og lige efter kommaet kommer hovedsætningens verbum (**strålede**) på plads 2.",
-                    "explanationEn": "Inside the *da*-clause there is normal order (*pigerne tændte*), and right after the comma comes the main verb (**strålede**) in position 2."
-                }
+              {
+                "id": "gr2_conn6",
+                "diagramFocus": "tilfoejelse",
+                "line": 4,
+                "badge": "1/10 · Tilføjelse (A + B)",
+                "prompt": "Når man lægger to ting sammen (A + B), bruger man et tilføjelsesord. Udfyld: »Hun køber æbler ___ pærer.«",
+                "promptEn": "When adding two things together (A + B), use an addition connector. Fill in:",
+                "options": [
+                  "men",
+                  "og",
+                  "før",
+                  "så"
+                ],
+                "correct": 1,
+                "explanation": "**og** binder to ligestillede ting sammen (æbler + pærer).",
+                "explanationEn": "**og** (and) connects two equal items (**æbler** = apples + **pærer** = pears)."
+              },
+              {
+                "id": "gr2_conn4",
+                "diagramFocus": "tid",
+                "line": 3,
+                "badge": "2/10 · Rækkefølge i tid (1 → 2)",
+                "prompt": "Når én handling sker først og en anden bagefter (1 → 2), bruger man et rækkefølgeord. Udfyld: »Først spiser vi aftensmad, ___ ser vi en film.«",
+                "promptEn": "When one action happens first and another next (1 → 2), use a sequence word. Fill in:",
+                "options": [
+                  "men",
+                  "eller",
+                  "så",
+                  "for"
+                ],
+                "correct": 2,
+                "explanation": "**så** viser næste skridt i rækkefølgen (først 1, så 2).",
+                "explanationEn": "**så** (then) shows the next step in sequence (first 1, then 2)."
+              },
+              {
+                "id": "gr2_conn5",
+                "diagramFocus": "tid",
+                "line": 6,
+                "badge": "3/10 · Tid (inden noget sker)",
+                "prompt": "Hvilket tidsord viser, at første handling sker *inden* den næste? »Vask dine hænder, ___ du spiser.«",
+                "promptEn": "Which time word shows that the first action happens *before* the next? »Vask dine hænder, ___ du spiser.«",
+                "options": [
+                  "før",
+                  "for",
+                  "men",
+                  "eller"
+                ],
+                "correct": 0,
+                "explanation": "**før** viser tid (inden du spiser) — pas på ikke at forveksle med *for* (årsag).",
+                "explanationEn": "**før** (before — time) — do not confuse it with **for** (because — cause)."
+              },
+              {
+                "id": "gr2_conn1",
+                "diagramFocus": "tid",
+                "line": 3,
+                "badge": "4/10 · Næste skridt i fortællingen",
+                "prompt": "I fortællingen binder ét lille ord næste begivenhed på og udløser inversion. Udfyld fra sætning 3: »Træet blev sat i en stor balje. ___ kom to piger ind med store kurve.«",
+                "promptEn": "In the story, one small word introduces the next event and triggers inversion. Complete from sentence 3:",
+                "options": [
+                  "Men",
+                  "Eller",
+                  "Fordi",
+                  "Så"
+                ],
+                "correct": 3,
+                "explanation": "**Så** markerer næste skridt i handlingen (1 → 2) og giver V2-inversion (*Så kom to piger ind*).",
+                "explanationEn": "**Så** (then) marks the next step in the action (1 → 2) and triggers V2 inversion."
+              },
+              {
+                "id": "gr2_conn2",
+                "diagramFocus": "aarsag",
+                "line": 5,
+                "badge": "5/10 · Følge / resultat (══▶)",
+                "prompt": "Når anden del af sætningen er *resultatet* af første del (grund ══▶ resultat), bruger dansk et følgeord. Udfyld sætning 5: »Træet blev helt overvældet af følelser, ___ grenene rystede lidt.«",
+                "promptEn": "When the second clause is the *result* of the first (cause ══▶ result), Danish uses a result connector. Complete sentence 5:",
+                "options": [
+                  "men",
+                  "så",
+                  "eller",
+                  "før"
+                ],
+                "correct": 1,
+                "explanation": "**så** (= derfor / med det resultat at) viser følgen: træet blev overvældet ══▶ grenene rystede.",
+                "explanationEn": "**så** (so / so that) shows the result: the tree was overwhelmed ══▶ its branches trembled (**rystede**)."
+              },
+              {
+                "id": "gr2_conn3",
+                "diagramFocus": "tid",
+                "line": 6,
+                "badge": "6/10 · Tidsrækkefølge i scenen",
+                "prompt": "Børnene var først stille i ét øjeblik, og først derefter begyndte jublen. Udfyld sætning 6: »Børnene stod helt stille et øjeblik, ___ de jublede højt.«",
+                "promptEn": "First the children stood still for a moment, and only after that did they cheer. Complete sentence 6:",
+                "options": [
+                  "for",
+                  "eller",
+                  "før",
+                  "men"
+                ],
+                "correct": 2,
+                "explanation": "**før** binder de to begivenheder i tidsrækkefølge: først stille, derefter jubel.",
+                "explanationEn": "**før** (before) links the two events in time order: first quiet (**stille**), then cheering (**jublede**)."
+              },
+              {
+                "id": "gr2_conn7",
+                "diagramFocus": "modsaetning",
+                "line": 5,
+                "badge": "7/10 · Modsætning (⇄)",
+                "prompt": "Når retningen vender fra noget dejligt til et lille uheld (⇄), bruger dansk et modsætningsord. Udfyld: »Alle lysene strålede smukt, ___ et af lysene brændte en kvist.«",
+                "promptEn": "When the direction turns from something lovely to a small mishap (⇄), Danish uses a contrast word. Fill in:",
+                "options": [
+                  "men",
+                  "så",
+                  "før",
+                  "eller"
+                ],
+                "correct": 0,
+                "explanation": "**men** vender retningen (⇄): alt var vidunderligt, men ét lys brændte en kvist.",
+                "explanationEn": "**men** (but) flips the direction (⇄): everything was wonderful, **men** one candle burned a twig."
+              },
+              {
+                "id": "gr2_conn8",
+                "diagramFocus": "aarsag",
+                "line": 5,
+                "badge": "8/10 · Årsag (hvorfor?) vs. følge",
+                "prompt": "Når man bytter rækkefølgen og giver *årsagen* bagefter (*hvorfor* rystede grenene?), skal bindeordet skifte. Udfyld: »Grenene rystede lidt, ___ træet var helt overvældet af følelser.«",
+                "promptEn": "When you swap the order and give the *reason* second (*why* did the branches tremble?), the connector changes. Fill in:",
+                "options": [
+                  "så",
+                  "før",
+                  "eller",
+                  "fordi"
+                ],
+                "correct": 3,
+                "explanation": "**fordi** forklarer årsagen (*hvorfor?*), mens *så* viser resultatet.",
+                "explanationEn": "**fordi** (because) explains the cause (*why?*), while **så** (so) shows the result."
+              },
+              {
+                "id": "gr2_conn9",
+                "diagramFocus": "tid",
+                "line": 6,
+                "badge": "9/10 · Bisætning med før + ikke",
+                "prompt": "I en **før**-bisætning står **ikke** FORAN verbet (*før de **ikke** kunne vente længere*). Hvilken sætning følger dansk bisætningsordstilling?",
+                "promptEn": "In a **før** subordinate clause, **ikke** stands BEFORE the verb (*før de **ikke** kunne vente længere*). Which sentence follows Danish subordinate clause word order?",
+                "options": [
+                  "Børnene ventede, før de kunne ikke længere stå stille.",
+                  "Børnene ventede, før de ikke længere kunne stå stille.",
+                  "Børnene ventede, før kunne de ikke længere stå stille.",
+                  "Børnene ventede, før de stå kunne ikke længere stille."
+                ],
+                "correct": 1,
+                "explanation": "I en bisætning (efter *før*) står **ikke længere** foran det bøjede verbum (**kunne**).",
+                "explanationEn": "In a subordinate clause (after **før** = before), **ikke længere** (no longer) stands before the finite verb (**kunne** = could)."
+              },
+              {
+                "id": "gr2_conn10",
+                "diagramFocus": "tid",
+                "line": 6,
+                "badge": "10/10 · Tidsbisætning forrest → V2-inversion",
+                "prompt": "Når en tidsbisætning med *da* står forrest i sætningen, tæller hele bisætningen som plads 1, og hovedsætningen starter straks med verbet (*Da dørene gik op, **løb** børnene ind*). Hvilken sætning følger samme mønster?",
+                "promptEn": "When a *da* time clause comes first, the whole clause counts as position 1 and the main clause starts immediately with the verb (*Da dørene gik op, **løb** børnene ind*). Which sentence follows the same pattern?",
+                "options": [
+                  "Da pigerne tændte lysene, hele juletræet strålede.",
+                  "Da tændte pigerne lysene, strålede hele juletræet.",
+                  "Da pigerne tændte lysene, strålede hele juletræet.",
+                  "Da pigerne lysene tændte, hele juletræet strålede."
+                ],
+                "correct": 2,
+                "explanation": "Inde i *da*-bisætningen er der normal ordstilling (*pigerne tændte*), og lige efter kommaet kommer hovedsætningens verbum (**strålede**) på plads 2.",
+                "explanationEn": "Inside the **da**-clause (when) there is normal order (*pigerne tændte*), and right after the comma comes **strålede** (shone) in position 2."
+              }
             ]
           }
         }
@@ -15346,185 +15346,185 @@ export const hcAndersenStories = [
             "desc": "Spørgsmål 1–4 træner HVORFOR teksten bruger bestemt eller ubestemt form i Scene 3. Spørgsmål 5–8 træner bøjningerne:",
             "descEn": "Questions 1–4 practice WHY the text uses definite or indefinite form in Scene 3. Questions 5–8 practice noun inflections:",
             "questions": [
-                {
-                    "id": "gr3_s9",
-                    "diagramFocus": "ubestemt",
-                    "line": 1,
-                    "badge": "1/10 · En eller et?",
-                    "prompt": "Ubestemt ental bruger **en** eller **et** (*en trappe, et loft*). Hvilke kendeord passer til *___ hjørne* og *___ mus*?",
-                    "promptEn": "Indefinite singular uses **en** or **et** (*en trappe, et loft*). Which articles fit *___ hjørne* and *___ mus*?",
-                    "options": [
-                        "en hjørne · et mus",
-                        "et hjørne · en mus",
-                        "et hjørne · et mus",
-                        "en hjørne · en mus"
-                    ],
-                    "correct": 1,
-                    "explanation": "Det hedder **et hjørne** (et-ord) og **en mus** (en-ord).",
-                    "explanationEn": "It is **et hjørne** (*et*-word) and **en mus** (*en*-word)."
-                },
-                {
-                    "id": "gr3_s10",
-                    "diagramFocus": "move_et",
-                    "line": 5,
-                    "visualAnchor": "gr_s3_lyse_gaard",
-                    "badge": "2/10 · Bestemt ental (-en / -et)",
-                    "prompt": "I bestemt ental flytter kendeordet bag på ordet (*en trappe → trappen, et loft → loftet*). Hvad er bestemt form af *en gård* og *et hjørne*?",
-                    "promptEn": "In the definite singular, the article moves to the end (*en trappe → trappen, et loft → loftet*). What is the definite form of *en gård* and *et hjørne*?",
-                    "options": [
-                        "gårdet · hjørnen",
-                        "gårde · hjørner",
-                        "gården · hjørneet",
-                        "gården · hjørnet"
-                    ],
-                    "correct": 3,
-                    "explanation": "*En gård → **gården***. Når ordet allerede ender på *-e*, tilføjes kun **-t**: *et hjørne → **hjørnet***.",
-                    "explanationEn": "*En gård → **gården***. When the word already ends in *-e*, only **-t** is added: *et hjørne → **hjørnet***."
-                },
-                {
-                    "id": "gr3_s5",
-                    "diagramFocus": "flertal",
-                    "line": 1,
-                    "visualAnchor": "gr_s3_paa_loftet",
-                    "badge": "3/10 · Hele bøjningen (et loft)",
-                    "prompt": "Mange et-ord får **-er** i flertal (*et punkt → punktet → punkter → punkterne*). Hvilken række viser hele bøjningen af *et loft*?",
-                    "promptEn": "Many *et*-words take **-er** in the plural (*et punkt → punktet → punkter → punkterne*). Which row shows the full inflection of *et loft*?",
-                    "options": [
-                        "en loft → loften → lofter → lofterne",
-                        "et loft → loftet → lofte → loftene",
-                        "et loft → loftet → lofter → lofterne",
-                        "et loft → loftet → loft → loftene"
-                    ],
-                    "correct": 2,
-                    "explanation": "Hele rækken er: **et loft → loftet → lofter → lofterne**.",
-                    "explanationEn": "The full pattern is: **et loft → loftet → lofter → lofterne**."
-                },
-                {
-                    "id": "gr3_s1",
-                    "diagramFocus": "ny_til_kendt",
-                    "line": 3,
-                    "visualAnchor": "gr_s3_paa_loftet",
-                    "badge": "4/10 · Ny → kendt i fortællingen",
-                    "prompt": "Første gang noget nævnes, bruges ubestemt form (*en stue*); næste gang bestemt form (*stuen*). Udfyld: »De slæbte træet op til ___ mørkt loft. Dagene gik, og det blev ensomt på ___.«",
-                    "promptEn": "First mention uses the indefinite form (*en stue*); the next time the definite form (*stuen*). Fill in the two blanks.",
-                    "options": [
-                        "det … et loft",
-                        "loftet … et loft",
-                        "en … loften",
-                        "et … loftet"
-                    ],
-                    "correct": 3,
-                    "explanation": "Første gang er loftet nyt (**et** mørkt loft); bagefter kender vi det (**loftet**).",
-                    "explanationEn": "First mention is new (**et** mørkt loft); after that it is known (**loftet**)."
-                },
-                {
-                    "id": "gr3_s6",
-                    "diagramFocus": "flertal",
-                    "line": 3,
-                    "visualAnchor": "gr_s3_dagene_gik_ensomt",
-                    "badge": "5/10 · Flertal uden endelse (en mus)",
-                    "prompt": "Nogle en-ord har **ingen endelse** i ubestemt flertal (*en sko → skoen → sko → skoene*). Hvilken række viser bøjningen af *en mus*?",
-                    "promptEn": "Some *en*-words have **no ending** in the indefinite plural (*en sko → skoen → sko → skoene*). Which row shows the inflection of *en mus*?",
-                    "options": [
-                        "en mus → musen → muser → muserne",
-                        "en mus → musen → mus → musene",
-                        "et mus → muset → mus → musene",
-                        "en mus → musen → muse → musene"
-                    ],
-                    "correct": 1,
-                    "explanation": "*En mus* har ingen flertalsendelse: **en mus → musen → mus → musene**.",
-                    "explanationEn": "*En mus* has a zero plural ending: **en mus → musen → mus → musene**."
-                },
-                {
-                    "id": "gr3_s7",
-                    "diagramFocus": "flertal",
-                    "line": 7,
-                    "visualAnchor": "gr_s3_drenge_danset_jul",
-                    "badge": "6/10 · Flertal på -e (en dreng)",
-                    "prompt": "Flere korte en-ord får **-e** i flertal (*en hest → hesten → heste → hestene*). Hvilken række viser hele bøjningen af *en dreng*?",
-                    "promptEn": "Several short *en*-words take **-e** in the plural (*en hest → hesten → heste → hestene*). Which row shows the full inflection of *en dreng*?",
-                    "options": [
-                        "en dreng → drengen → drenge → drengene",
-                        "et dreng → drenget → drenge → drengene",
-                        "en dreng → drengen → drenger → drengerne",
-                        "en dreng → drengen → dreng → drengene"
-                    ],
-                    "correct": 0,
-                    "explanation": "*En dreng* får **-e** i flertal: **en dreng → drengen → drenge → drengene**.",
-                    "explanationEn": "*En dreng* takes **-e** in the plural: **en dreng → drengen → drenge → drengene**."
-                },
-                {
-                    "id": "gr3_s3",
-                    "diagramFocus": "ny_til_kendt",
-                    "line": 4,
-                    "visualAnchor": "gr_s3_dagene_gik_ensomt",
-                    "badge": "7/10 · Ny i ental → kendt i flertal",
-                    "prompt": "Først er en figur ny (*en hare*); bagefter, når vi kender flere af dem, bruges bestemt flertal (*harerne*). Udfyld: »En lille ___ kiggede frem. Senere sagde ___: Nej, hvor har du set meget!«",
-                    "promptEn": "First a character is new (*en hare*); later, when we know several of them, the definite plural is used (*harerne*). Fill in the two blanks.",
-                    "options": [
-                        "musen … mus",
-                        "muser … muserne",
-                        "mus … musene",
-                        "mus … musen"
-                    ],
-                    "correct": 2,
-                    "explanation": "Første gang er musen ny (**en lille mus**); bagefter taler vi om de kendte mus i flertal (**musene**).",
-                    "explanationEn": "First the mouse is new (**en lille mus**); afterwards we refer to the known mice in the plural (**musene**)."
-                },
-                {
-                    "id": "gr3_s2",
-                    "diagramFocus": "bestemt",
-                    "line": 1,
-                    "visualAnchor": "gr_s3_slaebte_op_loft",
-                    "badge": "8/10 · Kendt fra situationen",
-                    "prompt": "Ting, man kender fra situationen, står i bestemt form, selv om de ikke er nævnt før (i et hus: *døren, køkkenet*). Udfyld sætning 1: »…og slæbte det op ad ___ til et mørkt loft.«",
-                    "promptEn": "Things known from the situation take the definite form even when not mentioned before (in a house: *døren, køkkenet*). Complete sentence 1.",
-                    "options": [
-                        "en trappe",
-                        "trappen",
-                        "trapper",
-                        "trappet"
-                    ],
-                    "correct": 1,
-                    "explanation": "Et hus har en kendt trappe op til loftet, så dansk bruger bestemt form: **trappen**.",
-                    "explanationEn": "A house has a known staircase up to the attic, so Danish uses the definite form: **trappen**."
-                },
-                {
-                    "id": "gr3_s4",
-                    "diagramFocus": "et_ord",
-                    "line": 5,
-                    "visualAnchor": "gr_s3_lyse_gaard",
-                    "badge": "9/10 · Sammensatte navneord",
-                    "prompt": "Et sammensat navneord får køn efter **sidste led** (*en jul + et træ → et juletræ*). Hvilket køn har *loftsdør* og *forårssol*?",
-                    "promptEn": "A compound noun takes the gender of its **last part** (*en jul + et træ → et juletræ*). What gender are *loftsdør* and *forårssol*?",
-                    "options": [
-                        "et loftsdør · et forårssol",
-                        "et loftsdør · en forårssol",
-                        "en loftsdør · et forårssol",
-                        "en loftsdør · en forårssol"
-                    ],
-                    "correct": 3,
-                    "explanation": "Sidste led bestemmer: *et loft + en dør → **en loftsdør***, *et forår + en sol → **en forårssol***.",
-                    "explanationEn": "The last part decides: *et loft + en dør → **en loftsdør***, *et forår + en sol → **en forårssol***."
-                },
-                {
-                    "id": "gr3_s8",
-                    "diagramFocus": "bestemt",
-                    "line": 7,
-                    "visualAnchor": "gr_s3_rev_stjerne_af",
-                    "badge": "10/10 · Bestemt form med adjektiv",
-                    "prompt": "Med adjektiv foran bruger dansk **den/det/de + adjektiv på -e + navneord uden endelse** (*den lyse gård*). Hvilken replik er rigtig?",
-                    "promptEn": "With an adjective in front, Danish uses **den/det/de + adjective in -e + noun without ending** (*den lyse gård*). Which line is correct?",
-                    "options": [
-                        "»Se, hvad der sidder på det grimme, gamle juletræet!«",
-                        "»Se, hvad der sidder på grimme, gamle juletræet!«",
-                        "»Se, hvad der sidder på det grimme, gamle juletræ!«",
-                        "»Se, hvad der sidder på den grimme, gamle juletræ!«"
-                    ],
-                    "correct": 2,
-                    "explanation": "Dansk markerer ikke bestemthed to gange: **det grimme, gamle juletræ** (et-ord → *det*, navneordet uden *-et*).",
-                    "explanationEn": "Danish does not mark definiteness twice: **det grimme, gamle juletræ** (*et*-word → *det*, noun without *-et*)."
-                }
+              {
+                "id": "gr3_s9",
+                "diagramFocus": "ubestemt",
+                "line": 1,
+                "badge": "1/10 · En eller et?",
+                "prompt": "Ubestemt ental bruger **en** eller **et** (*en trappe, et loft*). Hvilke kendeord passer til *___ hjørne* og *___ mus*?",
+                "promptEn": "Indefinite singular uses **en** or **et** (*en trappe, et loft*). Which articles fit *___ hjørne* and *___ mus*?",
+                "options": [
+                  "en hjørne · et mus",
+                  "et hjørne · en mus",
+                  "et hjørne · et mus",
+                  "en hjørne · en mus"
+                ],
+                "correct": 1,
+                "explanation": "Det hedder **et hjørne** (et-ord) og **en mus** (en-ord).",
+                "explanationEn": "It is **et hjørne** (a corner — *et*-word) and **en mus** (a mouse — *en*-word)."
+              },
+              {
+                "id": "gr3_s10",
+                "diagramFocus": "move_et",
+                "line": 5,
+                "visualAnchor": "gr_s3_lyse_gaard",
+                "badge": "2/10 · Bestemt ental (-en / -et)",
+                "prompt": "I bestemt ental flytter kendeordet bag på ordet (*en trappe → trappen, et loft → loftet*). Hvad er bestemt form af *en gård* og *et hjørne*?",
+                "promptEn": "In the definite singular, the article moves to the end (*en trappe → trappen, et loft → loftet*). What is the definite form of *en gård* and *et hjørne*?",
+                "options": [
+                  "gårdet · hjørnen",
+                  "gårde · hjørner",
+                  "gården · hjørneet",
+                  "gården · hjørnet"
+                ],
+                "correct": 3,
+                "explanation": "*En gård → **gården***. Når ordet allerede ender på *-e*, tilføjes kun **-t**: *et hjørne → **hjørnet***.",
+                "explanationEn": "*En gård* (yard) → **gården** (the yard). When a word already ends in *-e*, only **-t** is added: *et hjørne* → **hjørnet** (the corner)."
+              },
+              {
+                "id": "gr3_s5",
+                "diagramFocus": "flertal",
+                "line": 1,
+                "visualAnchor": "gr_s3_paa_loftet",
+                "badge": "3/10 · Hele bøjningen (et loft)",
+                "prompt": "Mange et-ord får **-er** i flertal (*et punkt → punktet → punkter → punkterne*). Hvilken række viser hele bøjningen af *et loft*?",
+                "promptEn": "Many *et*-words take **-er** in the plural (*et punkt → punktet → punkter → punkterne*). Which row shows the full inflection of *et loft*?",
+                "options": [
+                  "en loft → loften → lofter → lofterne",
+                  "et loft → loftet → lofte → loftene",
+                  "et loft → loftet → lofter → lofterne",
+                  "et loft → loftet → loft → loftene"
+                ],
+                "correct": 2,
+                "explanation": "Hele rækken er: **et loft → loftet → lofter → lofterne**.",
+                "explanationEn": "The full pattern is: **et loft** (an attic) → **loftet** (the attic) → **lofter** (attics) → **lofterne** (the attics)."
+              },
+              {
+                "id": "gr3_s1",
+                "diagramFocus": "ny_til_kendt",
+                "line": 3,
+                "visualAnchor": "gr_s3_paa_loftet",
+                "badge": "4/10 · Ny → kendt i fortællingen",
+                "prompt": "Første gang noget nævnes, bruges ubestemt form (*en stue*); næste gang bestemt form (*stuen*). Udfyld: »De slæbte træet op til ___ mørkt loft. Dagene gik, og det blev ensomt på ___.«",
+                "promptEn": "First mention uses the indefinite form (*en stue*); the next time the definite form (*stuen*). Fill in the two blanks.",
+                "options": [
+                  "det … et loft",
+                  "loftet … et loft",
+                  "en … loften",
+                  "et … loftet"
+                ],
+                "correct": 3,
+                "explanation": "Første gang er loftet nyt (**et** mørkt loft); bagefter kender vi det (**loftet**).",
+                "explanationEn": "First mention is new (**et mørkt loft** = a dark attic); after that it is known (**loftet** = the attic)."
+              },
+              {
+                "id": "gr3_s6",
+                "diagramFocus": "flertal",
+                "line": 3,
+                "visualAnchor": "gr_s3_dagene_gik_ensomt",
+                "badge": "5/10 · Flertal uden endelse (en mus)",
+                "prompt": "Nogle en-ord har **ingen endelse** i ubestemt flertal (*en sko → skoen → sko → skoene*). Hvilken række viser bøjningen af *en mus*?",
+                "promptEn": "Some *en*-words have **no ending** in the indefinite plural (*en sko → skoen → sko → skoene*). Which row shows the inflection of *en mus*?",
+                "options": [
+                  "en mus → musen → muser → muserne",
+                  "en mus → musen → mus → musene",
+                  "et mus → muset → mus → musene",
+                  "en mus → musen → muse → musene"
+                ],
+                "correct": 1,
+                "explanation": "*En mus* har ingen flertalsendelse: **en mus → musen → mus → musene**.",
+                "explanationEn": "*En mus* (a mouse) has a zero plural ending: **en mus → musen → mus → musene** (the mice)."
+              },
+              {
+                "id": "gr3_s7",
+                "diagramFocus": "flertal",
+                "line": 7,
+                "visualAnchor": "gr_s3_drenge_danset_jul",
+                "badge": "6/10 · Flertal på -e (en dreng)",
+                "prompt": "Flere korte en-ord får **-e** i flertal (*en hest → hesten → heste → hestene*). Hvilken række viser hele bøjningen af *en dreng*?",
+                "promptEn": "Several short *en*-words take **-e** in the plural (*en hest → hesten → heste → hestene*). Which row shows the full inflection of *en dreng*?",
+                "options": [
+                  "en dreng → drengen → drenge → drengene",
+                  "et dreng → drenget → drenge → drengene",
+                  "en dreng → drengen → drenger → drengerne",
+                  "en dreng → drengen → dreng → drengene"
+                ],
+                "correct": 0,
+                "explanation": "*En dreng* får **-e** i flertal: **en dreng → drengen → drenge → drengene**.",
+                "explanationEn": "*En dreng* (a boy) takes **-e** in the plural: **en dreng → drengen → drenge → drengene** (the boys)."
+              },
+              {
+                "id": "gr3_s3",
+                "diagramFocus": "ny_til_kendt",
+                "line": 4,
+                "visualAnchor": "gr_s3_dagene_gik_ensomt",
+                "badge": "7/10 · Ny i ental → kendt i flertal",
+                "prompt": "Først er en figur ny (*en hare*); bagefter, når vi kender flere af dem, bruges bestemt flertal (*harerne*). Udfyld: »En lille ___ kiggede frem. Senere sagde ___: Nej, hvor har du set meget!«",
+                "promptEn": "First a character is new (*en hare*); later, when we know several of them, the definite plural is used (*harerne*). Fill in the two blanks.",
+                "options": [
+                  "musen … mus",
+                  "muser … muserne",
+                  "mus … musene",
+                  "mus … musen"
+                ],
+                "correct": 2,
+                "explanation": "Første gang er musen ny (**en lille mus**); bagefter taler vi om de kendte mus i flertal (**musene**).",
+                "explanationEn": "First the mouse is new (**en lille mus** = a little mouse); afterwards we refer to the known mice (**musene** = the mice)."
+              },
+              {
+                "id": "gr3_s2",
+                "diagramFocus": "bestemt",
+                "line": 1,
+                "visualAnchor": "gr_s3_slaebte_op_loft",
+                "badge": "8/10 · Kendt fra situationen",
+                "prompt": "Ting, man kender fra situationen, står i bestemt form, selv om de ikke er nævnt før (i et hus: *døren, køkkenet*). Udfyld sætning 1: »…og slæbte det op ad ___ til et mørkt loft.«",
+                "promptEn": "Things known from the situation take the definite form even when not mentioned before (in a house: *døren, køkkenet*). Complete sentence 1.",
+                "options": [
+                  "en trappe",
+                  "trappen",
+                  "trapper",
+                  "trappet"
+                ],
+                "correct": 1,
+                "explanation": "Et hus har en kendt trappe op til loftet, så dansk bruger bestemt form: **trappen**.",
+                "explanationEn": "A house has one known staircase up to the attic, so Danish uses the definite form: **trappen** (the stairs)."
+              },
+              {
+                "id": "gr3_s4",
+                "diagramFocus": "et_ord",
+                "line": 5,
+                "visualAnchor": "gr_s3_lyse_gaard",
+                "badge": "9/10 · Sammensatte navneord",
+                "prompt": "Et sammensat navneord får køn efter **sidste led** (*en jul + et træ → et juletræ*). Hvilket køn har *loftsdør* og *forårssol*?",
+                "promptEn": "A compound noun takes the gender of its **last part** (*en jul + et træ → et juletræ*). What gender are *loftsdør* and *forårssol*?",
+                "options": [
+                  "et loftsdør · et forårssol",
+                  "et loftsdør · en forårssol",
+                  "en loftsdør · et forårssol",
+                  "en loftsdør · en forårssol"
+                ],
+                "correct": 3,
+                "explanation": "Sidste led bestemmer: *et loft + en dør → **en loftsdør***, *et forår + en sol → **en forårssol***.",
+                "explanationEn": "The last part decides: *et loft + en dør* → **en loftsdør** (an attic door), *et forår + en sol* → **en forårssol** (a spring sun)."
+              },
+              {
+                "id": "gr3_s8",
+                "diagramFocus": "bestemt",
+                "line": 7,
+                "visualAnchor": "gr_s3_rev_stjerne_af",
+                "badge": "10/10 · Bestemt form med adjektiv",
+                "prompt": "Med adjektiv foran bruger dansk **den/det/de + adjektiv på -e + navneord uden endelse** (*den lyse gård*). Hvilken replik er rigtig?",
+                "promptEn": "With an adjective in front, Danish uses **den/det/de + adjective in -e + noun without ending** (*den lyse gård*). Which line is correct?",
+                "options": [
+                  "»Se, hvad der sidder på det grimme, gamle juletræet!«",
+                  "»Se, hvad der sidder på grimme, gamle juletræet!«",
+                  "»Se, hvad der sidder på det grimme, gamle juletræ!«",
+                  "»Se, hvad der sidder på den grimme, gamle juletræ!«"
+                ],
+                "correct": 2,
+                "explanation": "Dansk markerer ikke bestemthed to gange: **det grimme, gamle juletræ** (et-ord → *det*, navneordet uden *-et*).",
+                "explanationEn": "Danish does not mark definiteness twice: **det grimme, gamle juletræ** (the ugly, old Christmas tree — noun without *-et*)."
+              }
             ]
           },
           "verber": {
@@ -15534,179 +15534,179 @@ export const hcAndersenStories = [
             "desc": "Træn datid, førnutid og nutid i Scene 3:",
             "descEn": "Practice past, present perfect, and present tense in Scene 3:",
             "questions": [
-                {
-                    "id": "gr3_v7",
-                    "diagramFocus": "nutid",
-                    "line": 6,
-                    "badge": "1/10 · Nutid (-r)",
-                    "prompt": "I nutid får danske verber normalt **-r** (*at juble → jubler, at se → ser*). Udfyld i nutid med *at begynde*: »Nu ___ livet igen!«",
-                    "promptEn": "In the present tense, Danish verbs normally add **-r** (*at juble → jubler, at se → ser*). Complete in the present tense with *at begynde*.",
-                    "options": [
-                        "begyndte",
-                        "begynde",
-                        "begynder",
-                        "har begyndt"
-                    ],
-                    "correct": 2,
-                    "explanation": "Nutid af *at begynde* er **begynder**.",
-                    "explanationEn": "The present tense of *at begynde* is **begynder**."
-                },
-                {
-                    "id": "gr3_v8",
-                    "diagramFocus": "datid",
-                    "line": 3,
-                    "visualAnchor": "gr_s3_dagene_gik_ensomt",
-                    "badge": "2/10 · Regelmæssig datid (-ede)",
-                    "prompt": "Mange regelmæssige verber får **-ede** i datid (*at danse → dansede, at sukke → sukkede*). Hvad er datid af *at kigge* og *at åbne*?",
-                    "promptEn": "Many regular verbs add **-ede** in the past tense (*at danse → dansede, at sukke → sukkede*). What is the past tense of *at kigge* and *at åbne*?",
-                    "options": [
-                        "kigger … åbner",
-                        "kiggede … åbnede",
-                        "kigte … åbnte",
-                        "har kigget … har åbnet"
-                    ],
-                    "correct": 1,
-                    "explanation": "Begge verber får **-ede**: **kiggede** og **åbnede**.",
-                    "explanationEn": "Both verbs take **-ede**: **kiggede** and **åbnede**."
-                },
-                {
-                    "id": "gr3_v3",
-                    "diagramFocus": "datid",
-                    "line": 1,
-                    "visualAnchor": "gr_s3_slaebte_op_loft",
-                    "badge": "3/10 · Uregelmæssig datid",
-                    "prompt": "Uregelmæssige verber skifter form i datid (*at gå → gik, at stå → stod*). Udfyld sætning 1 med *at komme* og *at tage*: »Næste morgen ___ tjenestefolkene ind og ___ træet.«",
-                    "promptEn": "Irregular verbs change form in the past tense (*at gå → gik, at stå → stod*). Complete sentence 1 with *at komme* and *at tage*.",
-                    "options": [
-                        "kom … tog",
-                        "kommer … tager",
-                        "kommede … tagede",
-                        "har kommet … har taget"
-                    ],
-                    "correct": 0,
-                    "explanation": "*At komme → **kom*** og *at tage → **tog*** er uregelmæssige i datid.",
-                    "explanationEn": "*At komme → **kom*** and *at tage → **tog*** are irregular in the past tense."
-                },
-                {
-                    "id": "gr3_v2",
-                    "diagramFocus": "datid_nutid",
-                    "line": 8,
-                    "badge": "4/10 · Fra datid til nutid",
-                    "prompt": "En handling i datid kan flyttes til nu (*De slæbte træet → De slæber træet*). Hvordan lyder »Karlen huggede træet« i **nutid**?",
-                    "promptEn": "An action in the past can be moved to the present (*De slæbte træet → De slæber træet*). How does »Karlen huggede træet« sound in the **present tense**?",
-                    "options": [
-                        "Karlen hugge træet.",
-                        "Karlen har hugget træet.",
-                        "Karlen huggede træet.",
-                        "Karlen hugger træet."
-                    ],
-                    "correct": 3,
-                    "explanation": "*At hugge → **hugger** (nutid) → huggede (datid) → har hugget (førnutid)*.",
-                    "explanationEn": "*At hugge → **hugger** (present) → huggede (past) → har hugget (present perfect)*."
-                },
-                {
-                    "id": "gr3_v4",
-                    "diagramFocus": "nutid",
-                    "line": 3,
-                    "badge": "5/10 · Spørgsmål i nutid",
-                    "prompt": "Replikker står ofte i nutid — også spørgsmål (*»Hvad betyder det her?«*). Udfyld musens spørgsmål med *at være* og *at komme*: »Hvem ___ du? Og hvor ___ du fra?«",
-                    "promptEn": "Dialogue is often in the present tense — questions too (*»Hvad betyder det her?«*). Complete the mouse's question with *at være* and *at komme*.",
-                    "options": [
-                        "var … kom",
-                        "er … kommer",
-                        "være … komme",
-                        "har været … er kommet"
-                    ],
-                    "correct": 1,
-                    "explanation": "Musen spørger om NU: **er** (af *at være*) og **kommer** (af *at komme*). I spørgsmål står verbet før subjektet.",
-                    "explanationEn": "The mouse asks about NOW: **er** (*at være*) and **kommer** (*at komme*). In questions the verb comes before the subject."
-                },
-                {
-                    "id": "gr3_v9",
-                    "diagramFocus": "fremtid",
-                    "line": 2,
-                    "badge": "6/10 · Nutid om fremtid",
-                    "prompt": "Dansk bruger tit **nutid + et tidsudtryk** om fremtiden (*I morgen rejser vi*). Udfyld træets tanke med *at plante*: »Til foråret ___ de mig sikkert ude igen.«",
-                    "promptEn": "Danish often uses the **present tense + a time expression** about the future (*I morgen rejser vi*). Complete the tree's thought with *at plante*.",
-                    "options": [
-                        "plantede",
-                        "plante",
-                        "planter",
-                        "har plantet"
-                    ],
-                    "correct": 2,
-                    "explanation": "*Til foråret* peger frem, og verbet står i nutid: **planter**.",
-                    "explanationEn": "*Til foråret* points ahead, and the verb is in the present tense: **planter**."
-                },
-                {
-                    "id": "gr3_v1",
-                    "diagramFocus": "foernutid",
-                    "line": 4,
-                    "badge": "7/10 · Førnutid (har + kort tillægsform)",
-                    "prompt": "Når man ser tilbage på et liv op til NU, bruger dansk **har + kort tillægsform** (*Du har oplevet meget!*). Udfyld musenes replik med *at se* og *at være*: »Nej, hvor har du ___ meget! Hvor har du ___ lykkelig!«",
-                    "promptEn": "Looking back on a life up to NOW, Danish uses **har + past participle** (*Du har oplevet meget!*). Complete the mice's line with *at se* and *at være*.",
-                    "options": [
-                        "så … var",
-                        "se … være",
-                        "seet … været",
-                        "set … været"
-                    ],
-                    "correct": 3,
-                    "explanation": "Kort tillægsform af *at se* er **set**, og af *at være* er **været**.",
-                    "explanationEn": "The past participle of *at se* is **set**, and of *at være* is **været**."
-                },
-                {
-                    "id": "gr3_v5",
-                    "diagramFocus": "datid",
-                    "line": 6,
-                    "badge": "8/10 · Førdatid med var + blevet",
-                    "prompt": "Når noget var sket FØR et punkt i fortiden, bruger dansk **havde/var + kort tillægsform** (førdatid). Verbet *at blive* bruger *var*. Udfyld: »Da det så på sig selv, ___ alle dets grene ___ gule og visne.«",
-                    "promptEn": "When something had happened BEFORE a point in the past, Danish uses **havde/var + past participle** (past perfect). The verb *at blive* uses *var*. Fill in the two blanks.",
-                    "options": [
-                        "var … blevet",
-                        "er … blevet",
-                        "blev … blive",
-                        "havde … blevet"
-                    ],
-                    "correct": 0,
-                    "explanation": "Grenene var visnet, før træet så det: **var blevet** (*blive* tager *være* som hjælpeverbum).",
-                    "explanationEn": "The branches had withered before the tree noticed: **var blevet** (*blive* takes *være* as auxiliary)."
-                },
-                {
-                    "id": "gr3_v6",
-                    "diagramFocus": "datid",
-                    "line": 7,
-                    "visualAnchor": "gr_s3_drenge_danset_jul",
-                    "badge": "9/10 · Førdatid med havde",
-                    "prompt": "Førdatid med **havde + kort tillægsform** viser, at noget skete endnu tidligere (*De havde pyntet træet før juleaften*). Udfyld med *at danse*: »En af de små drenge, der ___ ___ rundt om træet til jul, løb hen til grantræet.«",
-                    "promptEn": "The past perfect with **havde + past participle** shows that something happened even earlier (*De havde pyntet træet før juleaften*). Complete with *at danse*.",
-                    "options": [
-                        "har … danset",
-                        "havde … dansede",
-                        "var … danset",
-                        "havde … danset"
-                    ],
-                    "correct": 3,
-                    "explanation": "Dansen skete til jul — før foråret i gården: **havde danset**.",
-                    "explanationEn": "The dancing happened at Christmas — before spring in the yard: **havde danset**."
-                },
-                {
-                    "id": "gr3_v10",
-                    "diagramFocus": "datid",
-                    "line": 8,
-                    "badge": "10/10 · Uvirkeligt ønske om fortiden",
-                    "prompt": "Et uvirkeligt ønske om fortiden kan begynde med **Havde + subjekt + bare + kort tillægsform** (*Havde jeg bare lyttet!*). Hvilken sætning er rigtig?",
-                    "promptEn": "An unreal wish about the past can start with **Havde + subject + bare + past participle** (*Havde jeg bare lyttet!*). Which sentence is correct?",
-                    "options": [
-                        "Havde jeg bare glæder mig, mens jeg kunne.",
-                        "Jeg havde bare glædet mig, mens jeg kan.",
-                        "Havde jeg bare glædet mig, mens jeg kunne.",
-                        "Har jeg bare glædede mig, mens jeg kunne."
-                    ],
-                    "correct": 2,
-                    "explanation": "**Havde jeg bare glædet mig** = et ønske om, at fortiden havde været anderledes. *Glædet* er kort tillægsform af *at glæde*.",
-                    "explanationEn": "**Havde jeg bare glædet mig** = a wish that the past had been different. *Glædet* is the past participle of *at glæde*."
-                }
+              {
+                "id": "gr3_v7",
+                "diagramFocus": "nutid",
+                "line": 6,
+                "badge": "1/10 · Nutid (-r)",
+                "prompt": "I nutid får danske verber normalt **-r** (*at juble → jubler, at se → ser*). Udfyld i nutid med *at begynde*: »Nu ___ livet igen!«",
+                "promptEn": "In the present tense, Danish verbs normally add **-r** (*at juble → jubler, at se → ser*). Complete in the present tense with *at begynde*.",
+                "options": [
+                  "begyndte",
+                  "begynde",
+                  "begynder",
+                  "har begyndt"
+                ],
+                "correct": 2,
+                "explanation": "Nutid af *at begynde* er **begynder**.",
+                "explanationEn": "The present tense of *at begynde* (to begin) is **begynder** (begins)."
+              },
+              {
+                "id": "gr3_v8",
+                "diagramFocus": "datid",
+                "line": 3,
+                "visualAnchor": "gr_s3_dagene_gik_ensomt",
+                "badge": "2/10 · Regelmæssig datid (-ede)",
+                "prompt": "Mange regelmæssige verber får **-ede** i datid (*at danse → dansede, at sukke → sukkede*). Hvad er datid af *at kigge* og *at åbne*?",
+                "promptEn": "Many regular verbs add **-ede** in the past tense (*at danse → dansede, at sukke → sukkede*). What is the past tense of *at kigge* and *at åbne*?",
+                "options": [
+                  "kigger … åbner",
+                  "kiggede … åbnede",
+                  "kigte … åbnte",
+                  "har kigget … har åbnet"
+                ],
+                "correct": 1,
+                "explanation": "Begge verber får **-ede**: **kiggede** og **åbnede**.",
+                "explanationEn": "Both verbs take **-ede** in the past tense: **kiggede** (looked) and **åbnede** (opened)."
+              },
+              {
+                "id": "gr3_v3",
+                "diagramFocus": "datid",
+                "line": 1,
+                "visualAnchor": "gr_s3_slaebte_op_loft",
+                "badge": "3/10 · Uregelmæssig datid",
+                "prompt": "Uregelmæssige verber skifter form i datid (*at gå → gik, at stå → stod*). Udfyld sætning 1 med *at komme* og *at tage*: »Næste morgen ___ tjenestefolkene ind og ___ træet.«",
+                "promptEn": "Irregular verbs change form in the past tense (*at gå → gik, at stå → stod*). Complete sentence 1 with *at komme* and *at tage*.",
+                "options": [
+                  "kom … tog",
+                  "kommer … tager",
+                  "kommede … tagede",
+                  "har kommet … har taget"
+                ],
+                "correct": 0,
+                "explanation": "*At komme → **kom*** og *at tage → **tog*** er uregelmæssige i datid.",
+                "explanationEn": "*At komme* (to come) → **kom** (came) and *at tage* (to take) → **tog** (took) are irregular in the past tense."
+              },
+              {
+                "id": "gr3_v2",
+                "diagramFocus": "datid_nutid",
+                "line": 8,
+                "badge": "4/10 · Fra datid til nutid",
+                "prompt": "En handling i datid kan flyttes til nu (*De slæbte træet → De slæber træet*). Hvordan lyder »Karlen huggede træet« i **nutid**?",
+                "promptEn": "An action in the past can be moved to the present (*De slæbte træet → De slæber træet*). How does »Karlen huggede træet« sound in the **present tense**?",
+                "options": [
+                  "Karlen hugge træet.",
+                  "Karlen har hugget træet.",
+                  "Karlen huggede træet.",
+                  "Karlen hugger træet."
+                ],
+                "correct": 3,
+                "explanation": "*At hugge → **hugger** (nutid) → huggede (datid) → har hugget (førnutid)*.",
+                "explanationEn": "*At hugge* (to chop) → **hugger** (chops) → *huggede* (chopped) → *har hugget* (has chopped)."
+              },
+              {
+                "id": "gr3_v4",
+                "diagramFocus": "nutid",
+                "line": 3,
+                "badge": "5/10 · Spørgsmål i nutid",
+                "prompt": "Replikker står ofte i nutid — også spørgsmål (*»Hvad betyder det her?«*). Udfyld musens spørgsmål med *at være* og *at komme*: »Hvem ___ du? Og hvor ___ du fra?«",
+                "promptEn": "Dialogue is often in the present tense — questions too (*»Hvad betyder det her?«*). Complete the mouse's question with *at være* and *at komme*.",
+                "options": [
+                  "var … kom",
+                  "er … kommer",
+                  "være … komme",
+                  "har været … er kommet"
+                ],
+                "correct": 1,
+                "explanation": "Musen spørger om NU: **er** (af *at være*) og **kommer** (af *at komme*). I spørgsmål står verbet før subjektet.",
+                "explanationEn": "The mouse asks about NOW: **er** (are, *at være*) and **kommer** (come, *at komme*). In questions, the verb comes before the subject."
+              },
+              {
+                "id": "gr3_v9",
+                "diagramFocus": "fremtid",
+                "line": 2,
+                "badge": "6/10 · Nutid om fremtid",
+                "prompt": "Dansk bruger tit **nutid + et tidsudtryk** om fremtiden (*I morgen rejser vi*). Udfyld træets tanke med *at plante*: »Til foråret ___ de mig sikkert ude igen.«",
+                "promptEn": "Danish often uses the **present tense + a time expression** about the future (*I morgen rejser vi*). Complete the tree's thought with *at plante*.",
+                "options": [
+                  "plantede",
+                  "plante",
+                  "planter",
+                  "har plantet"
+                ],
+                "correct": 2,
+                "explanation": "*Til foråret* peger frem, og verbet står i nutid: **planter**.",
+                "explanationEn": "*Til foråret* (next spring) points ahead, and Danish uses the present tense: **planter** (will plant / plant)."
+              },
+              {
+                "id": "gr3_v1",
+                "diagramFocus": "foernutid",
+                "line": 4,
+                "badge": "7/10 · Førnutid (har + kort tillægsform)",
+                "prompt": "Når man ser tilbage på et liv op til NU, bruger dansk **har + kort tillægsform** (*Du har oplevet meget!*). Udfyld musenes replik med *at se* og *at være*: »Nej, hvor har du ___ meget! Hvor har du ___ lykkelig!«",
+                "promptEn": "Looking back on a life up to NOW, Danish uses **har + past participle** (*Du har oplevet meget!*). Complete the mice's line with *at se* and *at være*.",
+                "options": [
+                  "så … var",
+                  "se … være",
+                  "seet … været",
+                  "set … været"
+                ],
+                "correct": 3,
+                "explanation": "Kort tillægsform af *at se* er **set**, og af *at være* er **været**.",
+                "explanationEn": "The past participle of *at se* (to see) is **set** (seen), and of *at være* (to be) is **været** (been)."
+              },
+              {
+                "id": "gr3_v5",
+                "diagramFocus": "datid",
+                "line": 6,
+                "badge": "8/10 · Førdatid med var + blevet",
+                "prompt": "Når noget var sket FØR et punkt i fortiden, bruger dansk **havde/var + kort tillægsform** (førdatid). Verbet *at blive* bruger *var*. Udfyld: »Da det så på sig selv, ___ alle dets grene ___ gule og visne.«",
+                "promptEn": "When something had happened BEFORE a point in the past, Danish uses **havde/var + past participle** (past perfect). The verb *at blive* uses *var*. Fill in the two blanks.",
+                "options": [
+                  "var … blevet",
+                  "er … blevet",
+                  "blev … blive",
+                  "havde … blevet"
+                ],
+                "correct": 0,
+                "explanation": "Grenene var visnet, før træet så det: **var blevet** (*blive* tager *være* som hjælpeverbum).",
+                "explanationEn": "The branches had withered before the tree noticed: **var blevet** (had become — *blive* takes *være* as auxiliary)."
+              },
+              {
+                "id": "gr3_v6",
+                "diagramFocus": "datid",
+                "line": 7,
+                "visualAnchor": "gr_s3_drenge_danset_jul",
+                "badge": "9/10 · Førdatid med havde",
+                "prompt": "Førdatid med **havde + kort tillægsform** viser, at noget skete endnu tidligere (*De havde pyntet træet før juleaften*). Udfyld med *at danse*: »En af de små drenge, der ___ ___ rundt om træet til jul, løb hen til grantræet.«",
+                "promptEn": "The past perfect with **havde + past participle** shows that something happened even earlier (*De havde pyntet træet før juleaften*). Complete with *at danse*.",
+                "options": [
+                  "har … danset",
+                  "havde … dansede",
+                  "var … danset",
+                  "havde … danset"
+                ],
+                "correct": 3,
+                "explanation": "Dansen skete til jul — før foråret i gården: **havde danset**.",
+                "explanationEn": "The dancing happened at Christmas — before spring in the yard: **havde danset** (had danced)."
+              },
+              {
+                "id": "gr3_v10",
+                "diagramFocus": "datid",
+                "line": 8,
+                "badge": "10/10 · Uvirkeligt ønske om fortiden",
+                "prompt": "Et uvirkeligt ønske om fortiden kan begynde med **Havde + subjekt + bare + kort tillægsform** (*Havde jeg bare lyttet!*). Hvilken sætning er rigtig?",
+                "promptEn": "An unreal wish about the past can start with **Havde + subject + bare + past participle** (*Havde jeg bare lyttet!*). Which sentence is correct?",
+                "options": [
+                  "Havde jeg bare glæder mig, mens jeg kunne.",
+                  "Jeg havde bare glædet mig, mens jeg kan.",
+                  "Havde jeg bare glædet mig, mens jeg kunne.",
+                  "Har jeg bare glædede mig, mens jeg kunne."
+                ],
+                "correct": 2,
+                "explanation": "**Havde jeg bare glædet mig** = et ønske om, at fortiden havde været anderledes. *Glædet* er kort tillægsform af *at glæde*.",
+                "explanationEn": "**Havde jeg bare glædet mig** (If only I had been happy / enjoyed it) = a wish that the past had been different."
+              }
             ]
           },
           "adjektiver": {
@@ -15716,179 +15716,179 @@ export const hcAndersenStories = [
             "desc": "Træn kontrasterne i Scene 3 (mørk ⟷ lys, smuk ⟷ grim):",
             "descEn": "Practice the contrasts in Scene 3 (**mørk ⟷ lys**, **smuk ⟷ grim**):",
             "questions": [
-                {
-                    "id": "gr3_a1",
-                    "diagramFocus": "grundform",
-                    "line": 5,
-                    "badge": "1/10 · Modsætninger",
-                    "prompt": "Adjektiver danner modsætninger (*stor ⟷ lille, ung ⟷ gammel*). Hvad er det modsatte af *mørk* (*et mørkt loft*)?",
-                    "promptEn": "Adjectives form opposites (*stor ⟷ lille, ung ⟷ gammel*). What is the opposite of *mørk* (*et mørkt loft*)?",
-                    "options": [
-                        "grim",
-                        "grøn",
-                        "lys",
-                        "stille"
-                    ],
-                    "correct": 2,
-                    "explanation": "Det modsatte af **mørk** er **lys** (*et mørkt loft ⟷ den lyse gård*).",
-                    "explanationEn": "The opposite of **mørk** (dark) is **lys** (light/bright)."
-                },
-                {
-                    "id": "gr3_a2",
-                    "diagramFocus": "grundform",
-                    "line": 3,
-                    "badge": "2/10 · En-ord (grundform)",
-                    "prompt": "Ved ubestemt **en-ord** står adjektivet i grundform (*en lys gård, en grøn skov*). Udfyld med *mørk* og *ensom*: »Loftet var et sted med en ___ krog og en ___ mus.«",
-                    "promptEn": "With indefinite **en-words**, the adjective stays in the base form (*en lys gård, en grøn skov*). Fill in with *mørk* and *ensom*.",
-                    "options": [
-                        "mørk … ensom",
-                        "mørkt … ensomt",
-                        "mørke … ensomme",
-                        "mørkere … ensommere"
-                    ],
-                    "correct": 0,
-                    "explanation": "*En krog* og *en mus* er en-ord i ubestemt ental → grundform: **mørk … ensom**.",
-                    "explanationEn": "*En krog* and *en mus* are indefinite singular *en*-words → base form: **mørk … ensom**."
-                },
-                {
-                    "id": "gr3_a3",
-                    "diagramFocus": "grundform",
-                    "line": 1,
-                    "visualAnchor": "gr_s3_paa_loftet",
-                    "badge": "3/10 · Et-ord får -t",
-                    "prompt": "Ved ubestemt **et-ord** får adjektivet **-t** (*et stort træ, et grønt blad*). Udfyld med *mørk* og *kold*: »De slæbte det op til et ___ loft med et ___ hjørne.«",
-                    "promptEn": "With indefinite **et-words**, the adjective adds **-t** (*et stort træ, et grønt blad*). Fill in with *mørk* and *kold*.",
-                    "options": [
-                        "mørk … kold",
-                        "mørke … kolde",
-                        "mørkt … koldt",
-                        "mørkt … kold"
-                    ],
-                    "correct": 2,
-                    "explanation": "*Et loft* og *et hjørne* er et-ord → **mørkt … koldt**.",
-                    "explanationEn": "*Et loft* and *et hjørne* are *et*-words → **mørkt … koldt**."
-                },
-                {
-                    "id": "gr3_a4",
-                    "diagramFocus": "e_form",
-                    "line": 4,
-                    "badge": "4/10 · Flertal får -e",
-                    "prompt": "I flertal får adjektiver **-e** (*en gul gren → gule grene*). Udfyld med *dejlig* og *glad*: »Det var ___ tider, og musene var ___.«",
-                    "promptEn": "In the plural, adjectives add **-e** (*en gul gren → gule grene*). Fill in with *dejlig* and *glad*.",
-                    "options": [
-                        "dejlig … glad",
-                        "dejlige … glade",
-                        "dejligt … gladt",
-                        "dejligere … gladere"
-                    ],
-                    "correct": 1,
-                    "explanation": "*Tider* og *musene* er flertal → **dejlige … glade**.",
-                    "explanationEn": "*Tider* and *musene* are plural → **dejlige … glade**."
-                },
-                {
-                    "id": "gr3_a6",
-                    "diagramFocus": "e_form",
-                    "line": 7,
-                    "visualAnchor": "gr_s3_drenge_danset_jul",
-                    "badge": "5/10 · Uregelmæssigt flertal",
-                    "prompt": "De fleste adjektiver får bare **-e** i flertal (*gul → gule*), men ét meget brugt adjektiv skifter helt ord. Udfyld: »En ___ dreng og to ___ drenge.«",
-                    "promptEn": "Most adjectives just add **-e** in the plural (*gul → gule*), but one very common adjective changes word completely. Fill in the two blanks.",
-                    "options": [
-                        "små … lille",
-                        "lille … liller",
-                        "lillet … småe",
-                        "lille … små"
-                    ],
-                    "correct": 3,
-                    "explanation": "Ental: **lille** (*en lille dreng*). Flertal: **små** (*to små drenge*).",
-                    "explanationEn": "Singular: **lille** (*en lille dreng*). Plural: **små** (*to små drenge*)."
-                },
-                {
-                    "id": "gr3_a5",
-                    "diagramFocus": "e_form",
-                    "line": 5,
-                    "visualAnchor": "gr_s3_lyse_gaard",
-                    "badge": "6/10 · Bestemt form efter den/det",
-                    "prompt": "Efter *den / det / de* får adjektivet **-e** (*den grønne skov*). Udfyld med *gammel* og *mørk*: »Mændene trak det ___ grantræ ud af det ___ hjørne.«",
-                    "promptEn": "After *den / det / de*, the adjective takes **-e** (*den grønne skov*). Fill in with *gammel* and *mørk*.",
-                    "options": [
-                        "gamle … mørke",
-                        "gammel … mørk",
-                        "gammelt … mørkt",
-                        "gammele … mørket"
-                    ],
-                    "correct": 0,
-                    "explanation": "Efter **det** får begge **-e**: **det gamle grantræ**, **det mørke hjørne**. *Gammel* mister sit *-e-* inde i ordet: *gamle*.",
-                    "explanationEn": "After **det**, both take **-e**: **det gamle grantræ**, **det mørke hjørne**. *Gammel* drops its inner *-e-*: *gamle*."
-                },
-                {
-                    "id": "gr3_a7",
-                    "diagramFocus": "grund_e",
-                    "line": 6,
-                    "badge": "7/10 · Adjektiv efter verbet (flertal)",
-                    "prompt": "Også efter *være / blive* bøjes adjektivet i tal (*Grenen er grøn → Grenene er grønne*). Udfyld med *gul* og *vissen*: »Alle dets grene var blevet ___ og ___.«",
-                    "promptEn": "Even after *være / blive*, the adjective agrees in number (*Grenen er grøn → Grenene er grønne*). Fill in with *gul* and *vissen*.",
-                    "options": [
-                        "gul … vissen",
-                        "gult … vissent",
-                        "gulle … vissene",
-                        "gule … visne"
-                    ],
-                    "correct": 3,
-                    "explanation": "*Grenene* er flertal → **gule**. *Vissen* bliver **visne** i flertal (ligesom *gammel → gamle*).",
-                    "explanationEn": "*Grenene* is plural → **gule**. *Vissen* becomes **visne** in the plural (like *gammel → gamle*)."
-                },
-                {
-                    "id": "gr3_a8",
-                    "diagramFocus": "grund_e",
-                    "line": 7,
-                    "badge": "8/10 · Adjektiv efter verbet (et-ord)",
-                    "prompt": "Efter *være* får et-ord **-t** (*Loftet var mørkt*). Udfyld med *grim* og *gammel*: »Juletræet var nu ___ og ___.«",
-                    "promptEn": "After *være*, *et*-words take **-t** (*Loftet var mørkt*). Fill in with *grim* and *gammel*.",
-                    "options": [
-                        "grim … gammel",
-                        "grimme … gamle",
-                        "grimt … gammelt",
-                        "grimt … gamelt"
-                    ],
-                    "correct": 2,
-                    "explanation": "*Et juletræ* er et-ord → **grimt … gammelt**.",
-                    "explanationEn": "*Et juletræ* is an *et*-word → **grimt … gammelt**."
-                },
-                {
-                    "id": "gr3_a9",
-                    "diagramFocus": "grad",
-                    "line": 4,
-                    "badge": "9/10 · Uregelmæssig gradbøjning",
-                    "prompt": "Nogle adjektiver gradbøjes uregelmæssigt (*god – bedre – bedst, stor – større – størst*). Hvordan gradbøjes *gammel*?",
-                    "promptEn": "Some adjectives compare irregularly (*god – bedre – bedst, stor – større – størst*). How does *gammel* compare?",
-                    "options": [
-                        "gammel – gamlere – gamlest",
-                        "gammel – ældre – ældst",
-                        "gammel – mere gammel – mest gammel",
-                        "gammel – ældere – ældest"
-                    ],
-                    "correct": 1,
-                    "explanation": "*Gammel* er uregelmæssig: **gammel – ældre – ældst**.",
-                    "explanationEn": "*Gammel* is irregular: **gammel – ældre – ældst**."
-                },
-                {
-                    "id": "gr3_a10",
-                    "diagramFocus": "grad",
-                    "line": 4,
-                    "badge": "10/10 · Bestemt superlativ",
-                    "prompt": "Efter *den / det / de* får superlativ **-e** (*det højeste træ*). Udfyld med *smuk*: »Grantræet fortalte om ___ juleaften i sit liv.«",
-                    "promptEn": "After *den / det / de*, the superlative takes **-e** (*det højeste træ*). Fill in with *smuk*.",
-                    "options": [
-                        "den smukkeste",
-                        "den smukkest",
-                        "den smuk",
-                        "den smukeste"
-                    ],
-                    "correct": 0,
-                    "explanation": "*Smuk – smukkere – smukkest* (dobbelt *k*), og efter **den** får superlativen **-e**: **den smukkeste**.",
-                    "explanationEn": "*Smuk – smukkere – smukkest* (double *k*), and after **den** the superlative takes **-e**: **den smukkeste**."
-                }
+              {
+                "id": "gr3_a1",
+                "diagramFocus": "grundform",
+                "line": 5,
+                "badge": "1/10 · Modsætninger",
+                "prompt": "Adjektiver danner modsætninger (*stor ⟷ lille, ung ⟷ gammel*). Hvad er det modsatte af *mørk* (*et mørkt loft*)?",
+                "promptEn": "Adjectives form opposites (*stor ⟷ lille, ung ⟷ gammel*). What is the opposite of *mørk* (*et mørkt loft*)?",
+                "options": [
+                  "grim",
+                  "grøn",
+                  "lys",
+                  "stille"
+                ],
+                "correct": 2,
+                "explanation": "Det modsatte af **mørk** er **lys** (*et mørkt loft ⟷ den lyse gård*).",
+                "explanationEn": "The opposite of **mørk** (dark) is **lys** (light / bright)."
+              },
+              {
+                "id": "gr3_a2",
+                "diagramFocus": "grundform",
+                "line": 3,
+                "badge": "2/10 · En-ord (grundform)",
+                "prompt": "Ved ubestemt **en-ord** står adjektivet i grundform (*en lys gård, en grøn skov*). Udfyld med *mørk* og *ensom*: »Loftet var et sted med en ___ krog og en ___ mus.«",
+                "promptEn": "With indefinite **en-words**, the adjective stays in the base form (*en lys gård, en grøn skov*). Fill in with *mørk* and *ensom*.",
+                "options": [
+                  "mørk … ensom",
+                  "mørkt … ensomt",
+                  "mørke … ensomme",
+                  "mørkere … ensommere"
+                ],
+                "correct": 0,
+                "explanation": "*En krog* og *en mus* er en-ord i ubestemt ental → grundform: **mørk … ensom**.",
+                "explanationEn": "*En krog* (corner) and *en mus* (mouse) are singular *en*-words → base form: **mørk** (dark) … **ensom** (lonely)."
+              },
+              {
+                "id": "gr3_a3",
+                "diagramFocus": "grundform",
+                "line": 1,
+                "visualAnchor": "gr_s3_paa_loftet",
+                "badge": "3/10 · Et-ord får -t",
+                "prompt": "Ved ubestemt **et-ord** får adjektivet **-t** (*et stort træ, et grønt blad*). Udfyld med *mørk* og *kold*: »De slæbte det op til et ___ loft med et ___ hjørne.«",
+                "promptEn": "With indefinite **et-words**, the adjective adds **-t** (*et stort træ, et grønt blad*). Fill in with *mørk* and *kold*.",
+                "options": [
+                  "mørk … kold",
+                  "mørke … kolde",
+                  "mørkt … koldt",
+                  "mørkt … kold"
+                ],
+                "correct": 2,
+                "explanation": "*Et loft* og *et hjørne* er et-ord → **mørkt … koldt**.",
+                "explanationEn": "*Et loft* (attic) and *et hjørne* (corner) are *et*-words → **mørkt** (dark) … **koldt** (cold)."
+              },
+              {
+                "id": "gr3_a4",
+                "diagramFocus": "e_form",
+                "line": 4,
+                "badge": "4/10 · Flertal får -e",
+                "prompt": "I flertal får adjektiver **-e** (*en gul gren → gule grene*). Udfyld med *dejlig* og *glad*: »Det var ___ tider, og musene var ___.«",
+                "promptEn": "In the plural, adjectives add **-e** (*en gul gren → gule grene*). Fill in with *dejlig* and *glad*.",
+                "options": [
+                  "dejlig … glad",
+                  "dejlige … glade",
+                  "dejligt … gladt",
+                  "dejligere … gladere"
+                ],
+                "correct": 1,
+                "explanation": "*Tider* og *musene* er flertal → **dejlige … glade**.",
+                "explanationEn": "*Tider* (times) and *musene* (the mice) are plural → **dejlige** (lovely) … **glade** (happy)."
+              },
+              {
+                "id": "gr3_a6",
+                "diagramFocus": "e_form",
+                "line": 7,
+                "visualAnchor": "gr_s3_drenge_danset_jul",
+                "badge": "5/10 · Uregelmæssigt flertal",
+                "prompt": "De fleste adjektiver får bare **-e** i flertal (*gul → gule*), men ét meget brugt adjektiv skifter helt ord. Udfyld: »En ___ dreng og to ___ drenge.«",
+                "promptEn": "Most adjectives just add **-e** in the plural (*gul → gule*), but one very common adjective changes word completely. Fill in the two blanks.",
+                "options": [
+                  "små … lille",
+                  "lille … liller",
+                  "lillet … småe",
+                  "lille … små"
+                ],
+                "correct": 3,
+                "explanation": "Ental: **lille** (*en lille dreng*). Flertal: **små** (*to små drenge*).",
+                "explanationEn": "Singular: **lille** (little: *en lille dreng*). Plural: **små** (little: *to små drenge*)."
+              },
+              {
+                "id": "gr3_a5",
+                "diagramFocus": "e_form",
+                "line": 5,
+                "visualAnchor": "gr_s3_lyse_gaard",
+                "badge": "6/10 · Bestemt form efter den/det",
+                "prompt": "Efter *den / det / de* får adjektivet **-e** (*den grønne skov*). Udfyld med *gammel* og *mørk*: »Mændene trak det ___ grantræ ud af det ___ hjørne.«",
+                "promptEn": "After *den / det / de*, the adjective takes **-e** (*den grønne skov*). Fill in with *gammel* and *mørk*.",
+                "options": [
+                  "gamle … mørke",
+                  "gammel … mørk",
+                  "gammelt … mørkt",
+                  "gammele … mørket"
+                ],
+                "correct": 0,
+                "explanation": "Efter **det** får begge **-e**: **det gamle grantræ**, **det mørke hjørne**. *Gammel* mister sit *-e-* inde i ordet: *gamle*.",
+                "explanationEn": "After **det**, both take **-e**: **det gamle grantræ** (the old fir tree), **det mørke hjørne** (the dark corner). *Gammel* drops its inner *-e-*: *gamle*."
+              },
+              {
+                "id": "gr3_a7",
+                "diagramFocus": "grund_e",
+                "line": 6,
+                "badge": "7/10 · Adjektiv efter verbet (flertal)",
+                "prompt": "Også efter *være / blive* bøjes adjektivet i tal (*Grenen er grøn → Grenene er grønne*). Udfyld med *gul* og *vissen*: »Alle dets grene var blevet ___ og ___.«",
+                "promptEn": "Even after *være / blive*, the adjective agrees in number (*Grenen er grøn → Grenene er grønne*). Fill in with *gul* and *vissen*.",
+                "options": [
+                  "gul … vissen",
+                  "gult … vissent",
+                  "gulle … vissene",
+                  "gule … visne"
+                ],
+                "correct": 3,
+                "explanation": "*Grenene* er flertal → **gule**. *Vissen* bliver **visne** i flertal (ligesom *gammel → gamle*).",
+                "explanationEn": "*Grenene* (the branches) is plural → **gule** (yellow) and **visne** (withered, from *vissen*)."
+              },
+              {
+                "id": "gr3_a8",
+                "diagramFocus": "grund_e",
+                "line": 7,
+                "badge": "8/10 · Adjektiv efter verbet (et-ord)",
+                "prompt": "Efter *være* får et-ord **-t** (*Loftet var mørkt*). Udfyld med *grim* og *gammel*: »Juletræet var nu ___ og ___.«",
+                "promptEn": "After *være*, *et*-words take **-t** (*Loftet var mørkt*). Fill in with *grim* and *gammel*.",
+                "options": [
+                  "grim … gammel",
+                  "grimme … gamle",
+                  "grimt … gammelt",
+                  "grimt … gamelt"
+                ],
+                "correct": 2,
+                "explanation": "*Et juletræ* er et-ord → **grimt … gammelt**.",
+                "explanationEn": "*Et juletræ* (*et*-word) → **grimt** (ugly) … **gammelt** (old)."
+              },
+              {
+                "id": "gr3_a9",
+                "diagramFocus": "grad",
+                "line": 4,
+                "badge": "9/10 · Uregelmæssig gradbøjning",
+                "prompt": "Nogle adjektiver gradbøjes uregelmæssigt (*god – bedre – bedst, stor – større – størst*). Hvordan gradbøjes *gammel*?",
+                "promptEn": "Some adjectives compare irregularly (*god – bedre – bedst, stor – større – størst*). How does *gammel* compare?",
+                "options": [
+                  "gammel – gamlere – gamlest",
+                  "gammel – ældre – ældst",
+                  "gammel – mere gammel – mest gammel",
+                  "gammel – ældere – ældest"
+                ],
+                "correct": 1,
+                "explanation": "*Gammel* er uregelmæssig: **gammel – ældre – ældst**.",
+                "explanationEn": "*Gammel* (old) is irregular: **gammel** (old) – **ældre** (older) – **ældst** (oldest)."
+              },
+              {
+                "id": "gr3_a10",
+                "diagramFocus": "grad",
+                "line": 4,
+                "badge": "10/10 · Bestemt superlativ",
+                "prompt": "Efter *den / det / de* får superlativ **-e** (*det højeste træ*). Udfyld med *smuk*: »Grantræet fortalte om ___ juleaften i sit liv.«",
+                "promptEn": "After *den / det / de*, the superlative takes **-e** (*det højeste træ*). Fill in with *smuk*.",
+                "options": [
+                  "den smukkeste",
+                  "den smukkest",
+                  "den smuk",
+                  "den smukeste"
+                ],
+                "correct": 0,
+                "explanation": "*Smuk – smukkere – smukkest* (dobbelt *k*), og efter **den** får superlativen **-e**: **den smukkeste**.",
+                "explanationEn": "*Smuk* (beautiful) – *smukkere* – *smukkest* (double *k*), and after **den** the superlative takes **-e**: **den smukkeste** (the most beautiful)."
+              }
             ]
           },
           "adverbier": {
@@ -15898,180 +15898,180 @@ export const hcAndersenStories = [
             "desc": "Træn tidsadverbier (aldrig, endelig, igen) i Scene 3:",
             "descEn": "Practice time adverbs (**aldrig**, **endelig**, **igen**) in Scene 3:",
             "questions": [
-                {
-                    "id": "gr3_adv1",
-                    "diagramFocus": "tid",
-                    "line": 1,
-                    "badge": "1/10 · Modsætninger i tid",
-                    "prompt": "Tidsadverbier danner modsætninger (*tit ⟷ sjældent, nu ⟷ senere*). Hvad er det modsatte af *aldrig*?",
-                    "promptEn": "Time adverbs form opposites (*tit ⟷ sjældent, nu ⟷ senere*). What is the opposite of *aldrig*?",
-                    "options": [
-                        "nu",
-                        "snart",
-                        "altid",
-                        "endelig"
-                    ],
-                    "correct": 2,
-                    "explanation": "Det modsatte af **aldrig** (0 gange) er **altid** (hver gang).",
-                    "explanationEn": "The opposite of **aldrig** (never) is **altid** (always)."
-                },
-                {
-                    "id": "gr3_adv3",
-                    "diagramFocus": "sted",
-                    "line": 5,
-                    "visualAnchor": "gr_s3_lyse_gaard",
-                    "badge": "2/10 · Retning (op ⟷ ned)",
-                    "prompt": "Retningsadverbier viser bevægelse (*ind ⟷ ud, frem ⟷ tilbage*). I sætning 1 slæbte de træet op på loftet. Udfyld sætning 5: »Mændene trak det ___ i den lyse gård.«",
-                    "promptEn": "Direction adverbs show movement (*ind ⟷ ud, frem ⟷ tilbage*). In sentence 1 they dragged the tree up to the attic. Complete sentence 5.",
-                    "options": [
-                        "op",
-                        "ned",
-                        "nede",
-                        "oppe"
-                    ],
-                    "correct": 1,
-                    "explanation": "Bevægelsen går nedad fra loftet: **ned** (kort form = bevægelse).",
-                    "explanationEn": "The movement goes downward from the attic: **ned** (short form = movement)."
-                },
-                {
-                    "id": "gr3_adv7",
-                    "diagramFocus": "tid",
-                    "line": 5,
-                    "badge": "3/10 · Efter lang ventetid",
-                    "prompt": "Når noget sker efter lang ventetid, bruger dansk et særligt tidsadverbium. Udfyld sætning 5: »Da foråret ___ kom, åbnede nogle mænd loftsdøren.«",
-                    "promptEn": "When something happens after a long wait, Danish uses a special time adverb. Complete sentence 5.",
-                    "options": [
-                        "aldrig",
-                        "pludselig",
-                        "stille",
-                        "endelig"
-                    ],
-                    "correct": 3,
-                    "explanation": "**endelig** = til sidst, efter lang ventetid (træet havde ventet hele vinteren).",
-                    "explanationEn": "**endelig** = at last, after a long wait (the tree had waited all winter)."
-                },
-                {
-                    "id": "gr3_adv2",
-                    "diagramFocus": "sted",
-                    "line": 1,
-                    "visualAnchor": "gr_s3_slaebte_op_loft",
-                    "badge": "4/10 · Bevægelse vs. stilstand (op / oppe)",
-                    "prompt": "Kort form viser **bevægelse** (*ud, ind*), lang form med **-e** viser **stilstand** (*ude, inde*). Udfyld: »De slæbte det ___ ad trappen, og nu stod det ___ på loftet.«",
-                    "promptEn": "The short form shows **movement** (*ud, ind*), the long form with **-e** shows **location** (*ude, inde*). Fill in the two blanks.",
-                    "options": [
-                        "op … oppe",
-                        "oppe … op",
-                        "op … op",
-                        "oppe … oppe"
-                    ],
-                    "correct": 0,
-                    "explanation": "Først bevægelse opad (**op**), bagefter står træet stille deroppe (**oppe**).",
-                    "explanationEn": "First upward movement (**op**), then the tree stays up there (**oppe**)."
-                },
-                {
-                    "id": "gr3_adv6",
-                    "diagramFocus": "grad_maade",
-                    "line": 8,
-                    "badge": "5/10 · Mådesadverbium (hvordan?)",
-                    "prompt": "Mådesadverbier fortæller *hvordan* noget sker (*jublede glad, råbte højt*). Hvilket ord betyder *uden lyd*? »Da sukkede grantræet ___ i forårssolen.«",
-                    "promptEn": "Manner adverbs tell *how* something happens (*jublede glad, råbte højt*). Which word means *without sound*?",
-                    "options": [
-                        "højt",
-                        "stille",
-                        "aldrig",
-                        "oppe"
-                    ],
-                    "correct": 1,
-                    "explanation": "**stille** beskriver måden: træet sukkede uden lyd.",
-                    "explanationEn": "**stille** describes the manner: the tree sighed quietly."
-                },
-                {
-                    "id": "gr3_adv4",
-                    "diagramFocus": "smaaord",
-                    "line": 2,
-                    "badge": "6/10 · Småord for gæt og håb",
-                    "prompt": "Småord kan vise, at taleren gætter eller håber og ikke er 100 % sikker (*måske, vist*). Udfyld træets tanke: »Det er ___ vinter — til foråret planter de mig ___ ude igen.«",
-                    "promptEn": "Small words can show that the speaker is guessing or hoping, not 100% sure (*måske, vist*). Fill in the tree's thought.",
-                    "options": [
-                        "ikke … aldrig",
-                        "helt … højt",
-                        "nok … sikkert",
-                        "aldrig … ikke"
-                    ],
-                    "correct": 2,
-                    "explanation": "**nok** og **sikkert** viser, at træet gætter og håber.",
-                    "explanationEn": "**nok** and **sikkert** show that the tree is guessing and hoping."
-                },
-                {
-                    "id": "gr3_adv5",
-                    "diagramFocus": "smaaord",
-                    "line": 4,
-                    "badge": "7/10 · Småord for erkendelse",
-                    "prompt": "Nogle småord viser, at man pludselig erkender, at noget er sandt (*Det var jo sjovt*). Udfyld: »Ja, det var ___ dejlige tider.«",
-                    "promptEn": "Some small words show that you suddenly realise something is true (*Det var jo sjovt*). Fill in.",
-                    "options": [
-                        "aldrig",
-                        "ned",
-                        "snart",
-                        "faktisk"
-                    ],
-                    "correct": 3,
-                    "explanation": "**faktisk** = i virkeligheden — træet opdager først nu, at tiderne var dejlige.",
-                    "explanationEn": "**faktisk** = actually — the tree only now realises the times were lovely."
-                },
-                {
-                    "id": "gr3_adv8",
-                    "diagramFocus": "sted",
-                    "line": 7,
-                    "visualAnchor": "gr_s3_rev_stjerne_af",
-                    "badge": "8/10 · Retning i sætning 7",
-                    "prompt": "Retningsadverbier viser præcis bevægelse (*løb ud i gården, tog gaven ned fra grenen*). Udfyld: »Drengen løb ___ til grantræet og rev guldstjernen ___ toppen.«",
-                    "promptEn": "Direction adverbs show exact movement (*løb ud i gården, tog gaven ned fra grenen*). Fill in the two blanks.",
-                    "options": [
-                        "henne … af",
-                        "hen … af",
-                        "hen … på",
-                        "ude … fra"
-                    ],
-                    "correct": 1,
-                    "explanation": "**hen til** = bevægelse mod noget; **rev af** = rev løs fra toppen.",
-                    "explanationEn": "**hen til** = movement towards something; **rev af** = tore off from the top."
-                },
-                {
-                    "id": "gr3_adv9",
-                    "diagramFocus": "tid",
-                    "line": 1,
-                    "visualAnchor": "gr_s3_der_sted",
-                    "badge": "9/10 · Adverbium i bisætning",
-                    "prompt": "I en bisætning står korte adverbier som *ikke* og *aldrig* **foran** verbet (*…, fordi han ikke kom*). Hvilken sætning er rigtig?",
-                    "promptEn": "In a subordinate clause, short adverbs like *ikke* and *aldrig* stand **before** the verb (*…, fordi han ikke kom*). Which sentence is correct?",
-                    "options": [
-                        "…til et mørkt loft, hvor der kom aldrig sollys.",
-                        "…til et mørkt loft, hvor aldrig der kom sollys.",
-                        "…til et mørkt loft, hvor der aldrig kom sollys.",
-                        "…til et mørkt loft, hvor der kom sollys aldrig."
-                    ],
-                    "correct": 2,
-                    "explanation": "Efter *hvor* er det en bisætning: subjekt (**der**) + **aldrig** + verbum (**kom**).",
-                    "explanationEn": "After *hvor* it is a subordinate clause: subject (**der**) + **aldrig** + verb (**kom**)."
-                },
-                {
-                    "id": "gr3_adv10",
-                    "diagramFocus": "smaaord",
-                    "line": 2,
-                    "badge": "10/10 · Inversion + pronomen + småord",
-                    "prompt": "Når et tidsled står først, kommer subjektet efter verbet, og et lille objekt-pronomen står **før** småordet (*I morgen ser jeg dig nok*). Hvilken sætning er rigtig?",
-                    "promptEn": "When a time phrase comes first, the subject follows the verb, and a short object pronoun stands **before** the small adverb (*I morgen ser jeg dig nok*). Which sentence is correct?",
-                    "options": [
-                        "Til foråret planter sikkert de mig ude igen.",
-                        "Til foråret de planter mig sikkert ude igen.",
-                        "Til foråret sikkert planter de mig ude igen.",
-                        "Til foråret planter de mig sikkert ude igen."
-                    ],
-                    "correct": 3,
-                    "explanation": "Plads 1: *Til foråret* · plads 2: **planter** · subjekt **de** · pronomen **mig** · småord **sikkert**.",
-                    "explanationEn": "Position 1: *Til foråret* · position 2: **planter** · subject **de** · pronoun **mig** · adverb **sikkert**."
-                }
+              {
+                "id": "gr3_adv1",
+                "diagramFocus": "tid",
+                "line": 1,
+                "badge": "1/10 · Modsætninger i tid",
+                "prompt": "Tidsadverbier danner modsætninger (*tit ⟷ sjældent, nu ⟷ senere*). Hvad er det modsatte af *aldrig*?",
+                "promptEn": "Time adverbs form opposites (*tit ⟷ sjældent, nu ⟷ senere*). What is the opposite of *aldrig*?",
+                "options": [
+                  "nu",
+                  "snart",
+                  "altid",
+                  "endelig"
+                ],
+                "correct": 2,
+                "explanation": "Det modsatte af **aldrig** (0 gange) er **altid** (hver gang).",
+                "explanationEn": "The opposite of **aldrig** (never) is **altid** (always)."
+              },
+              {
+                "id": "gr3_adv3",
+                "diagramFocus": "sted",
+                "line": 5,
+                "visualAnchor": "gr_s3_lyse_gaard",
+                "badge": "2/10 · Retning (op ⟷ ned)",
+                "prompt": "Retningsadverbier viser bevægelse (*ind ⟷ ud, frem ⟷ tilbage*). I sætning 1 slæbte de træet op på loftet. Udfyld sætning 5: »Mændene trak det ___ i den lyse gård.«",
+                "promptEn": "Direction adverbs show movement (*ind ⟷ ud, frem ⟷ tilbage*). In sentence 1 they dragged the tree up to the attic. Complete sentence 5.",
+                "options": [
+                  "op",
+                  "ned",
+                  "nede",
+                  "oppe"
+                ],
+                "correct": 1,
+                "explanation": "Bevægelsen går nedad fra loftet: **ned** (kort form = bevægelse).",
+                "explanationEn": "The movement goes downward from the attic: **ned** (down — short form = movement)."
+              },
+              {
+                "id": "gr3_adv7",
+                "diagramFocus": "tid",
+                "line": 5,
+                "badge": "3/10 · Efter lang ventetid",
+                "prompt": "Når noget sker efter lang ventetid, bruger dansk et særligt tidsadverbium. Udfyld sætning 5: »Da foråret ___ kom, åbnede nogle mænd loftsdøren.«",
+                "promptEn": "When something happens after a long wait, Danish uses a special time adverb. Complete sentence 5.",
+                "options": [
+                  "aldrig",
+                  "pludselig",
+                  "stille",
+                  "endelig"
+                ],
+                "correct": 3,
+                "explanation": "**endelig** = til sidst, efter lang ventetid (træet havde ventet hele vinteren).",
+                "explanationEn": "**endelig** (finally / at last) shows relief after a long wait through the whole winter."
+              },
+              {
+                "id": "gr3_adv2",
+                "diagramFocus": "sted",
+                "line": 1,
+                "visualAnchor": "gr_s3_slaebte_op_loft",
+                "badge": "4/10 · Bevægelse vs. stilstand (op / oppe)",
+                "prompt": "Kort form viser **bevægelse** (*ud, ind*), lang form med **-e** viser **stilstand** (*ude, inde*). Udfyld: »De slæbte det ___ ad trappen, og nu stod det ___ på loftet.«",
+                "promptEn": "The short form shows **movement** (*ud, ind*), the long form with **-e** shows **location** (*ude, inde*). Fill in the two blanks.",
+                "options": [
+                  "op … oppe",
+                  "oppe … op",
+                  "op … op",
+                  "oppe … oppe"
+                ],
+                "correct": 0,
+                "explanation": "Først bevægelse opad (**op**), bagefter står træet stille deroppe (**oppe**).",
+                "explanationEn": "First upward movement (**op** = up), then static location (**oppe** = up there)."
+              },
+              {
+                "id": "gr3_adv6",
+                "diagramFocus": "grad_maade",
+                "line": 8,
+                "badge": "5/10 · Mådesadverbium (hvordan?)",
+                "prompt": "Mådesadverbier fortæller *hvordan* noget sker (*jublede glad, råbte højt*). Hvilket ord betyder *uden lyd*? »Da sukkede grantræet ___ i forårssolen.«",
+                "promptEn": "Manner adverbs tell *how* something happens (*jublede glad, råbte højt*). Which word means *without sound*?",
+                "options": [
+                  "højt",
+                  "stille",
+                  "aldrig",
+                  "oppe"
+                ],
+                "correct": 1,
+                "explanation": "**stille** beskriver måden: træet sukkede uden lyd.",
+                "explanationEn": "**stille** (quietly) describes the manner: the tree sighed quietly (**sukkede stille**)."
+              },
+              {
+                "id": "gr3_adv4",
+                "diagramFocus": "smaaord",
+                "line": 2,
+                "badge": "6/10 · Småord for gæt og håb",
+                "prompt": "Småord kan vise, at taleren gætter eller håber og ikke er 100 % sikker (*måske, vist*). Udfyld træets tanke: »Det er ___ vinter — til foråret planter de mig ___ ude igen.«",
+                "promptEn": "Small words can show that the speaker is guessing or hoping, not 100% sure (*måske, vist*). Fill in the tree's thought.",
+                "options": [
+                  "ikke … aldrig",
+                  "helt … højt",
+                  "nok … sikkert",
+                  "aldrig … ikke"
+                ],
+                "correct": 2,
+                "explanation": "**nok** og **sikkert** viser, at træet gætter og håber.",
+                "explanationEn": "**nok** (probably) and **sikkert** (surely / probably) show that the tree is guessing and hoping."
+              },
+              {
+                "id": "gr3_adv5",
+                "diagramFocus": "smaaord",
+                "line": 4,
+                "badge": "7/10 · Småord for erkendelse",
+                "prompt": "Nogle småord viser, at man pludselig erkender, at noget er sandt (*Det var jo sjovt*). Udfyld: »Ja, det var ___ dejlige tider.«",
+                "promptEn": "Some small words show that you suddenly realise something is true (*Det var jo sjovt*). Fill in.",
+                "options": [
+                  "aldrig",
+                  "ned",
+                  "snart",
+                  "faktisk"
+                ],
+                "correct": 3,
+                "explanation": "**faktisk** = i virkeligheden — træet opdager først nu, at tiderne var dejlige.",
+                "explanationEn": "**faktisk** (actually) — the tree only now realises the times were lovely."
+              },
+              {
+                "id": "gr3_adv8",
+                "diagramFocus": "sted",
+                "line": 7,
+                "visualAnchor": "gr_s3_rev_stjerne_af",
+                "badge": "8/10 · Retning i sætning 7",
+                "prompt": "Retningsadverbier viser præcis bevægelse (*løb ud i gården, tog gaven ned fra grenen*). Udfyld: »Drengen løb ___ til grantræet og rev guldstjernen ___ toppen.«",
+                "promptEn": "Direction adverbs show exact movement (*løb ud i gården, tog gaven ned fra grenen*). Fill in the two blanks.",
+                "options": [
+                  "henne … af",
+                  "hen … af",
+                  "hen … på",
+                  "ude … fra"
+                ],
+                "correct": 1,
+                "explanation": "**hen til** = bevægelse mod noget; **rev af** = rev løs fra toppen.",
+                "explanationEn": "**hen til** (over to) = movement towards something; **rev af** (tore off) = detached from the top."
+              },
+              {
+                "id": "gr3_adv9",
+                "diagramFocus": "tid",
+                "line": 1,
+                "visualAnchor": "gr_s3_der_sted",
+                "badge": "9/10 · Adverbium i bisætning",
+                "prompt": "I en bisætning står korte adverbier som *ikke* og *aldrig* **foran** verbet (*…, fordi han ikke kom*). Hvilken sætning er rigtig?",
+                "promptEn": "In a subordinate clause, short adverbs like *ikke* and *aldrig* stand **before** the verb (*…, fordi han ikke kom*). Which sentence is correct?",
+                "options": [
+                  "…til et mørkt loft, hvor der kom aldrig sollys.",
+                  "…til et mørkt loft, hvor aldrig der kom sollys.",
+                  "…til et mørkt loft, hvor der aldrig kom sollys.",
+                  "…til et mørkt loft, hvor der kom sollys aldrig."
+                ],
+                "correct": 2,
+                "explanation": "Efter *hvor* er det en bisætning: subjekt (**der**) + **aldrig** + verbum (**kom**).",
+                "explanationEn": "After **hvor** (where) it is a subordinate clause: subject (**der**) + **aldrig** (never) + verb (**kom** = came)."
+              },
+              {
+                "id": "gr3_adv10",
+                "diagramFocus": "smaaord",
+                "line": 2,
+                "badge": "10/10 · Inversion + pronomen + småord",
+                "prompt": "Når et tidsled står først, kommer subjektet efter verbet, og et lille objekt-pronomen står **før** småordet (*I morgen ser jeg dig nok*). Hvilken sætning er rigtig?",
+                "promptEn": "When a time phrase comes first, the subject follows the verb, and a short object pronoun stands **before** the small adverb (*I morgen ser jeg dig nok*). Which sentence is correct?",
+                "options": [
+                  "Til foråret planter sikkert de mig ude igen.",
+                  "Til foråret de planter mig sikkert ude igen.",
+                  "Til foråret sikkert planter de mig ude igen.",
+                  "Til foråret planter de mig sikkert ude igen."
+                ],
+                "correct": 3,
+                "explanation": "Plads 1: *Til foråret* · plads 2: **planter** · subjekt **de** · pronomen **mig** · småord **sikkert**.",
+                "explanationEn": "Position 1: *Til foråret* (in spring) · position 2: **planter** (plant) · subject **de** · pronoun **mig** · adverb **sikkert** (surely)."
+              }
             ]
           },
           "pronominer": {
@@ -16081,357 +16081,357 @@ export const hcAndersenStories = [
             "desc": "Træn subjekt- og objektform (de / mig / du / han) i Scene 3:",
             "descEn": "Practice subject and object pronouns (**de / mig / du / han**) in Scene 3:",
             "questions": [
-                {
-                    "id": "gr3_pro3",
-                    "diagramFocus": "subjekt",
-                    "line": 3,
-                    "badge": "1/10 · Subjekt (du)",
-                    "prompt": "Den, der er eller gør noget, står i subjektform (*jeg, han, vi, de*). Udfyld musens spørgsmål til træet: »Hvem er ___?«",
-                    "promptEn": "The one who is or does something takes the subject form (*jeg, han, vi, de*). Complete the mouse's question to the tree.",
-                    "options": [
-                        "dig",
-                        "du",
-                        "din",
-                        "dit"
-                    ],
-                    "correct": 1,
-                    "explanation": "Træet er subjekt i spørgsmålet → **du**.",
-                    "explanationEn": "The tree is the subject of the question → **du**."
-                },
-                {
-                    "id": "gr3_pro1",
-                    "diagramFocus": "objekt",
-                    "line": 2,
-                    "badge": "2/10 · Objekt (mig)",
-                    "prompt": "Den, som handlingen rammer, står i objektform (*De bar ham ud*). Udfyld træets tanke: »Til foråret planter de ___ ude igen.«",
-                    "promptEn": "The one affected by the action takes the object form (*De bar ham ud*). Complete the tree's thought.",
-                    "options": [
-                        "jeg",
-                        "min",
-                        "mig",
-                        "mit"
-                    ],
-                    "correct": 2,
-                    "explanation": "*De* er subjekt; træet bliver plantet → objektform **mig**.",
-                    "explanationEn": "*De* is the subject; the tree is planted → object form **mig**."
-                },
-                {
-                    "id": "gr3_pro6",
-                    "diagramFocus": "subjekt",
-                    "line": 7,
-                    "visualAnchor": "gr_s3_rev_stjerne_af",
-                    "badge": "3/10 · Subjekt om en dreng",
-                    "prompt": "Subjektform bruges foran verbet (*Jeg, Du, Hun, Vi, De*). Udfyld om drengen: »___ rev guldstjernen af toppen.«",
-                    "promptEn": "The subject form is used before the verb (*Jeg, Du, Hun, Vi, De*). Fill in for the boy.",
-                    "options": [
-                        "Han",
-                        "Ham",
-                        "Hans",
-                        "Hun"
-                    ],
-                    "correct": 0,
-                    "explanation": "Drengen udfører handlingen → subjektform **Han**.",
-                    "explanationEn": "The boy performs the action → subject form **Han**."
-                },
-                {
-                    "id": "gr3_pro2",
-                    "diagramFocus": "subjekt",
-                    "line": 1,
-                    "visualAnchor": "gr_s3_der_sted",
-                    "badge": "4/10 · Foreløbigt subjekt",
-                    "prompt": "Når det rigtige subjekt er nyt og ubestemt og kommer senere i sætningen, sætter dansk et lille foreløbigt subjekt ind. Udfyld: »…til et mørkt loft, hvor ___ aldrig kom sollys.«",
-                    "promptEn": "When the real subject is new, indefinite and comes later in the sentence, Danish inserts a small placeholder subject. Fill in.",
-                    "options": [
-                        "det",
-                        "den",
-                        "der",
-                        "de"
-                    ],
-                    "correct": 2,
-                    "explanation": "**der** er foreløbigt subjekt; det rigtige subjekt (*sollys*) kommer efter verbet.",
-                    "explanationEn": "**der** is the placeholder subject; the real subject (*sollys*) comes after the verb."
-                },
-                {
-                    "id": "gr3_pro7",
-                    "diagramFocus": "subjekt",
-                    "line": 6,
-                    "badge": "5/10 · Den eller det?",
-                    "prompt": "Pronomenet følger navneordets køn (*en mus → den*). Udfyld om grantræet: »Nu begynder livet igen! jublede træet — men da ___ så på sig selv …«",
-                    "promptEn": "The pronoun follows the noun's gender (*en mus → den*). Fill in for the fir tree.",
-                    "options": [
-                        "den",
-                        "han",
-                        "det",
-                        "de"
-                    ],
-                    "correct": 2,
-                    "explanation": "*Et grantræ* er et-ord → **det**.",
-                    "explanationEn": "*Et grantræ* is an *et*-word → **det**."
-                },
-                {
-                    "id": "gr3_pro4",
-                    "diagramFocus": "subjekt_objekt",
-                    "line": 6,
-                    "badge": "6/10 · Tilbagevisende pronomen",
-                    "prompt": "I 3. person bruger dansk et særligt tilbagevisende pronomen, når handlingen rammer subjektet selv (ikke *ham, hende, det*). Udfyld: »Da det så på ___ selv, var alle dets grene blevet gule.«",
-                    "promptEn": "In the 3rd person, Danish uses a special reflexive pronoun when the action affects the subject itself (not *ham, hende, det*). Fill in.",
-                    "options": [
-                        "det",
-                        "sig",
-                        "dets",
-                        "den"
-                    ],
-                    "correct": 1,
-                    "explanation": "Træet ser på sig selv → **sig** (peger tilbage på subjektet *det*).",
-                    "explanationEn": "The tree looks at itself → **sig** (points back to the subject *det*)."
-                },
-                {
-                    "id": "gr3_pro5",
-                    "diagramFocus": "subjekt",
-                    "line": 6,
-                    "badge": "7/10 · Ejestedord (dens / dets)",
-                    "prompt": "Ejestedord i 3. person følger ejerens køn (*en mus → dens hale*). Udfyld om *et grantræ*: »…var alle ___ grene blevet gule og visne.«",
-                    "promptEn": "Possessives in the 3rd person follow the owner's gender (*en mus → dens hale*). Fill in for *et grantræ*.",
-                    "options": [
-                        "dens",
-                        "sine",
-                        "dets",
-                        "deres"
-                    ],
-                    "correct": 2,
-                    "explanation": "Ejeren er *et grantræ* (et-ord) → **dets**. *Sine* kan ikke bruges, fordi grenene selv er subjekt.",
-                    "explanationEn": "The owner is *et grantræ* (*et*-word) → **dets**. *Sine* cannot be used because the branches themselves are the subject."
-                },
-                {
-                    "id": "gr3_pro8",
-                    "diagramFocus": "subjekt_objekt",
-                    "line": 4,
-                    "badge": "8/10 · Subjekt + objekt i samme sætning",
-                    "prompt": "Subjektet i flertal står foran verbet, og objektet efter et forholdsord følger navneordets køn (*Pigerne så på stjernen, og de pegede på den*). Udfyld: »Grantræet fortalte om skoven, og musene var glade. ___ lyttede til ___.«",
-                    "promptEn": "A plural subject stands before the verb, and an object after a preposition follows the noun's gender (*Pigerne så på stjernen, og de pegede på den*). Fill in the two blanks.",
-                    "options": [
-                        "Dem … det",
-                        "De … den",
-                        "De … det",
-                        "Dem … den"
-                    ],
-                    "correct": 2,
-                    "explanation": "Musene er subjekt → **De**. Træet (et-ord) er objekt efter *til* → **det**.",
-                    "explanationEn": "The mice are the subject → **De**. The tree (*et*-word) is the object after *til* → **det**."
-                },
-                {
-                    "id": "gr3_pro9",
-                    "diagramFocus": "subjekt_objekt",
-                    "line": 7,
-                    "visualAnchor": "gr_s3_drenge_danset_jul",
-                    "badge": "9/10 · Relativt pronomen (der / som)",
-                    "prompt": "*der* kan kun være **subjekt** i en relativsætning, mens *som* kan være både subjekt og **objekt**. Udfyld: »En af drengene, ___ havde danset om træet, løb hen. Guldstjernen, ___ drengen rev af, var flot.«",
-                    "promptEn": "*der* can only be the **subject** of a relative clause, while *som* can be both subject and **object**. Fill in the two blanks.",
-                    "options": [
-                        "der … der",
-                        "som … der",
-                        "der … som",
-                        "hvem … hvad"
-                    ],
-                    "correct": 2,
-                    "explanation": "Første sætning: drengen er subjekt → **der**. Anden: guldstjernen er objekt (drengen rev den af) → **som**.",
-                    "explanationEn": "First clause: the boy is the subject → **der**. Second: the gold star is the object → **som**."
-                },
-                {
-                    "id": "gr3_pro10",
-                    "diagramFocus": "subjekt",
-                    "line": 7,
-                    "visualAnchor": "gr_s3_rev_stjerne_af",
-                    "badge": "10/10 · hvad der / hvem der",
-                    "prompt": "Når *hvem* eller *hvad* er subjekt i en indirekte spørgesætning, skal dansk indsætte *der* (*Jeg ved, hvem der kommer*). Hvilken replik er rigtig?",
-                    "promptEn": "When *hvem* or *hvad* is the subject of an indirect question, Danish inserts *der* (*Jeg ved, hvem der kommer*). Which line is correct?",
-                    "options": [
-                        "»Se, hvad sidder på det grimme, gamle juletræ!«",
-                        "»Se, hvad der sidder på det grimme, gamle juletræ!«",
-                        "»Se, der hvad sidder på det grimme, gamle juletræ!«",
-                        "»Se, hvad det sidder på det grimme, gamle juletræ!«"
-                    ],
-                    "correct": 1,
-                    "explanation": "*hvad* er subjekt for *sidder* → **hvad der sidder**.",
-                    "explanationEn": "*hvad* is the subject of *sidder* → **hvad der sidder**."
-                }
+              {
+                "id": "gr3_pro3",
+                "diagramFocus": "subjekt",
+                "line": 3,
+                "badge": "1/10 · Subjekt (du)",
+                "prompt": "Den, der er eller gør noget, står i subjektform (*jeg, han, vi, de*). Udfyld musens spørgsmål til træet: »Hvem er ___?«",
+                "promptEn": "The one who is or does something takes the subject form (*jeg, han, vi, de*). Complete the mouse's question to the tree.",
+                "options": [
+                  "dig",
+                  "du",
+                  "din",
+                  "dit"
+                ],
+                "correct": 1,
+                "explanation": "Træet er subjekt i spørgsmålet → **du**.",
+                "explanationEn": "The tree is the subject of the question → **du** (you)."
+              },
+              {
+                "id": "gr3_pro1",
+                "diagramFocus": "objekt",
+                "line": 2,
+                "badge": "2/10 · Objekt (mig)",
+                "prompt": "Den, som handlingen rammer, står i objektform (*De bar ham ud*). Udfyld træets tanke: »Til foråret planter de ___ ude igen.«",
+                "promptEn": "The one affected by the action takes the object form (*De bar ham ud*). Complete the tree's thought.",
+                "options": [
+                  "jeg",
+                  "min",
+                  "mig",
+                  "mit"
+                ],
+                "correct": 2,
+                "explanation": "*De* er subjekt; træet bliver plantet → objektform **mig**.",
+                "explanationEn": "*De* (they) is the subject; the tree is planted → object form **mig** (me)."
+              },
+              {
+                "id": "gr3_pro6",
+                "diagramFocus": "subjekt",
+                "line": 7,
+                "visualAnchor": "gr_s3_rev_stjerne_af",
+                "badge": "3/10 · Subjekt om en dreng",
+                "prompt": "Subjektform bruges foran verbet (*Jeg, Du, Hun, Vi, De*). Udfyld om drengen: »___ rev guldstjernen af toppen.«",
+                "promptEn": "The subject form is used before the verb (*Jeg, Du, Hun, Vi, De*). Fill in for the boy.",
+                "options": [
+                  "Han",
+                  "Ham",
+                  "Hans",
+                  "Hun"
+                ],
+                "correct": 0,
+                "explanation": "Drengen udfører handlingen → subjektform **Han**.",
+                "explanationEn": "The boy performs the action → subject form **Han** (he)."
+              },
+              {
+                "id": "gr3_pro2",
+                "diagramFocus": "subjekt",
+                "line": 1,
+                "visualAnchor": "gr_s3_der_sted",
+                "badge": "4/10 · Foreløbigt subjekt",
+                "prompt": "Når det rigtige subjekt er nyt og ubestemt og kommer senere i sætningen, sætter dansk et lille foreløbigt subjekt ind. Udfyld: »…til et mørkt loft, hvor ___ aldrig kom sollys.«",
+                "promptEn": "When the real subject is new, indefinite and comes later in the sentence, Danish inserts a small placeholder subject. Fill in.",
+                "options": [
+                  "det",
+                  "den",
+                  "der",
+                  "de"
+                ],
+                "correct": 2,
+                "explanation": "**der** er foreløbigt subjekt; det rigtige subjekt (*sollys*) kommer efter verbet.",
+                "explanationEn": "**der** (there) is the placeholder subject; the real subject (**sollys** = sunlight) comes after the verb."
+              },
+              {
+                "id": "gr3_pro7",
+                "diagramFocus": "subjekt",
+                "line": 6,
+                "badge": "5/10 · Den eller det?",
+                "prompt": "Pronomenet følger navneordets køn (*en mus → den*). Udfyld om grantræet: »Nu begynder livet igen! jublede træet — men da ___ så på sig selv …«",
+                "promptEn": "The pronoun follows the noun's gender (*en mus → den*). Fill in for the fir tree.",
+                "options": [
+                  "den",
+                  "han",
+                  "det",
+                  "de"
+                ],
+                "correct": 2,
+                "explanation": "*Et grantræ* er et-ord → **det**.",
+                "explanationEn": "*Et grantræ* (a fir tree) is an *et*-word → **det** (it)."
+              },
+              {
+                "id": "gr3_pro4",
+                "diagramFocus": "subjekt_objekt",
+                "line": 6,
+                "badge": "6/10 · Tilbagevisende pronomen",
+                "prompt": "I 3. person bruger dansk et særligt tilbagevisende pronomen, når handlingen rammer subjektet selv (ikke *ham, hende, det*). Udfyld: »Da det så på ___ selv, var alle dets grene blevet gule.«",
+                "promptEn": "In the 3rd person, Danish uses a special reflexive pronoun when the action affects the subject itself (not *ham, hende, det*). Fill in.",
+                "options": [
+                  "det",
+                  "sig",
+                  "dets",
+                  "den"
+                ],
+                "correct": 1,
+                "explanation": "Træet ser på sig selv → **sig** (peger tilbage på subjektet *det*).",
+                "explanationEn": "The tree looks at itself → **sig** (itself, pointing back to the subject *det*)."
+              },
+              {
+                "id": "gr3_pro5",
+                "diagramFocus": "subjekt",
+                "line": 6,
+                "badge": "7/10 · Ejestedord (dens / dets)",
+                "prompt": "Ejestedord i 3. person følger ejerens køn (*en mus → dens hale*). Udfyld om *et grantræ*: »…var alle ___ grene blevet gule og visne.«",
+                "promptEn": "Possessives in the 3rd person follow the owner's gender (*en mus → dens hale*). Fill in for *et grantræ*.",
+                "options": [
+                  "dens",
+                  "sine",
+                  "dets",
+                  "deres"
+                ],
+                "correct": 2,
+                "explanation": "Ejeren er *et grantræ* (et-ord) → **dets**. *Sine* kan ikke bruges, fordi grenene selv er subjekt.",
+                "explanationEn": "The owner is *et grantræ* (*et*-word) → **dets** (its). *Sine* cannot be used because the branches themselves are the subject."
+              },
+              {
+                "id": "gr3_pro8",
+                "diagramFocus": "subjekt_objekt",
+                "line": 4,
+                "badge": "8/10 · Subjekt + objekt i samme sætning",
+                "prompt": "Subjektet i flertal står foran verbet, og objektet efter et forholdsord følger navneordets køn (*Pigerne så på stjernen, og de pegede på den*). Udfyld: »Grantræet fortalte om skoven, og musene var glade. ___ lyttede til ___.«",
+                "promptEn": "A plural subject stands before the verb, and an object after a preposition follows the noun's gender (*Pigerne så på stjernen, og de pegede på den*). Fill in the two blanks.",
+                "options": [
+                  "Dem … det",
+                  "De … den",
+                  "De … det",
+                  "Dem … den"
+                ],
+                "correct": 2,
+                "explanation": "Musene er subjekt → **De**. Træet (et-ord) er objekt efter *til* → **det**.",
+                "explanationEn": "The mice are the subject → **De** (they). The tree (*et*-word) is the object after *til* → **det** (it)."
+              },
+              {
+                "id": "gr3_pro9",
+                "diagramFocus": "subjekt_objekt",
+                "line": 7,
+                "visualAnchor": "gr_s3_drenge_danset_jul",
+                "badge": "9/10 · Relativt pronomen (der / som)",
+                "prompt": "*der* kan kun være **subjekt** i en relativsætning, mens *som* kan være både subjekt og **objekt**. Udfyld: »En af drengene, ___ havde danset om træet, løb hen. Guldstjernen, ___ drengen rev af, var flot.«",
+                "promptEn": "*der* can only be the **subject** of a relative clause, while *som* can be both subject and **object**. Fill in the two blanks.",
+                "options": [
+                  "der … der",
+                  "som … der",
+                  "der … som",
+                  "hvem … hvad"
+                ],
+                "correct": 2,
+                "explanation": "Første sætning: drengen er subjekt → **der**. Anden: guldstjernen er objekt (drengen rev den af) → **som**.",
+                "explanationEn": "First clause: the boy is the subject → **der** (who). Second: the gold star is the object → **som** (which/that)."
+              },
+              {
+                "id": "gr3_pro10",
+                "diagramFocus": "subjekt",
+                "line": 7,
+                "visualAnchor": "gr_s3_rev_stjerne_af",
+                "badge": "10/10 · hvad der / hvem der",
+                "prompt": "Når *hvem* eller *hvad* er subjekt i en indirekte spørgesætning, skal dansk indsætte *der* (*Jeg ved, hvem der kommer*). Hvilken replik er rigtig?",
+                "promptEn": "When *hvem* or *hvad* is the subject of an indirect question, Danish inserts *der* (*Jeg ved, hvem der kommer*). Which line is correct?",
+                "options": [
+                  "»Se, hvad sidder på det grimme, gamle juletræ!«",
+                  "»Se, hvad der sidder på det grimme, gamle juletræ!«",
+                  "»Se, der hvad sidder på det grimme, gamle juletræ!«",
+                  "»Se, hvad det sidder på det grimme, gamle juletræ!«"
+                ],
+                "correct": 1,
+                "explanation": "*hvad* er subjekt for *sidder* → **hvad der sidder**.",
+                "explanationEn": "**hvad** (what) is the subject of **sidder** (sits) → **hvad der sidder** (what is sitting)."
+              }
             ]
           },
           "sammenhaeng": {
             "badge": "Da · indtil · nu · mens",
             "questions": [
-                {
-                    "id": "gr3_conn4",
-                    "diagramFocus": "tid",
-                    "line": 5,
-                    "badge": "1/10 · Tidspunkt i fortiden",
-                    "prompt": "Et tidspunkt i fortiden indledes med et tidsord forrest i sætningen. Udfyld: »___ solen kom frem, blev vi glade.«",
-                    "promptEn": "A point in time in the past is introduced with a time word at the start. Fill in.",
-                    "options": [
-                        "Men",
-                        "Eller",
-                        "Da",
-                        "Og"
-                    ],
-                    "correct": 2,
-                    "explanation": "**Da** = på det tidspunkt, hvor (én gang i fortiden).",
-                    "explanationEn": "**Da** = at the time when (once in the past)."
-                },
-                {
-                    "id": "gr3_conn6",
-                    "diagramFocus": "tid",
-                    "line": 3,
-                    "badge": "2/10 · Varighed frem til et vendepunkt",
-                    "prompt": "Når noget varer frem til et bestemt vendepunkt (───▶ ●), bruger man et særligt tidsord. Udfyld: »Vi ventede på bussen, ___ den kom.«",
-                    "promptEn": "When something lasts up to a turning point (───▶ ●), a special time word is used. Fill in.",
-                    "options": [
-                        "for",
-                        "indtil",
-                        "eller",
-                        "men"
-                    ],
-                    "correct": 1,
-                    "explanation": "**indtil** viser varighed frem til et vendepunkt.",
-                    "explanationEn": "**indtil** (until) shows duration up to a turning point."
-                },
-                {
-                    "id": "gr3_conn5",
-                    "diagramFocus": "tid",
-                    "line": 8,
-                    "badge": "3/10 · To ting på samme tid",
-                    "prompt": "Når to ting sker på samme tid, bruger man et samtidighedsord. Udfyld: »Jeg hører musik, ___ jeg laver mad.«",
-                    "promptEn": "When two things happen at the same time, a simultaneity word is used. Fill in.",
-                    "options": [
-                        "mens",
-                        "indtil",
-                        "men",
-                        "for"
-                    ],
-                    "correct": 0,
-                    "explanation": "**mens** = samtidig med at.",
-                    "explanationEn": "**mens** = while / at the same time as."
-                },
-                {
-                    "id": "gr3_conn7",
-                    "diagramFocus": "tilfoejelse",
-                    "line": 1,
-                    "visualAnchor": "gr_s3_slaebte_op_loft",
-                    "badge": "4/10 · Handlinger i række (A + B + C)",
-                    "prompt": "Når flere handlinger sættes efter hinanden, binder et tilføjelsesord den sidste på. Udfyld sætning 1: »Tjenestefolkene kom ind, tog træet ___ slæbte det op ad trappen.«",
-                    "promptEn": "When several actions are listed, an addition word links the last one. Complete sentence 1.",
-                    "options": [
-                        "men",
-                        "og",
-                        "eller",
-                        "før"
-                    ],
-                    "correct": 1,
-                    "explanation": "**og** binder den sidste handling på rækken: kom + tog + slæbte.",
-                    "explanationEn": "**og** links the last action in the series: kom + tog + slæbte."
-                },
-                {
-                    "id": "gr3_conn2",
-                    "diagramFocus": "tid",
-                    "line": 3,
-                    "visualAnchor": "gr_s3_dagene_gik_ensomt",
-                    "badge": "5/10 · Vendepunkt i scenen",
-                    "prompt": "Ensomheden varede frem til et vendepunkt. Udfyld sætning 3: »Dagene gik, og det blev ensomt på loftet, ___ en lille mus kiggede frem.«",
-                    "promptEn": "The loneliness lasted up to a turning point. Complete sentence 3.",
-                    "options": [
-                        "mens",
-                        "fordi",
-                        "eller",
-                        "indtil"
-                    ],
-                    "correct": 3,
-                    "explanation": "**indtil** markerer vendepunktet: ensomheden sluttede, da musen kom.",
-                    "explanationEn": "**indtil** marks the turning point: the loneliness ended when the mouse came."
-                },
-                {
-                    "id": "gr3_conn1",
-                    "diagramFocus": "tid",
-                    "line": 5,
-                    "badge": "6/10 · Da eller når?",
-                    "prompt": "Om **én bestemt gang i fortiden** bruger dansk ét tidsord; om **gentagne gange eller fremtiden** et andet (*Hver vinter, når det sner …*). Udfyld: »___ foråret endelig kom, åbnede nogle mænd loftsdøren.«",
-                    "promptEn": "For **one specific time in the past**, Danish uses one time word; for **repeated times or the future**, another (*Hver vinter, når det sner …*). Fill in.",
-                    "options": [
-                        "Når",
-                        "Da",
-                        "Hvis",
-                        "Mens"
-                    ],
-                    "correct": 1,
-                    "explanation": "Foråret kom én bestemt gang i fortiden → **Da**.",
-                    "explanationEn": "Spring came once, at a specific time in the past → **Da**."
-                },
-                {
-                    "id": "gr3_conn3",
-                    "diagramFocus": "modsaetning",
-                    "line": 6,
-                    "badge": "7/10 · Modsætning (⇄)",
-                    "prompt": "Når glæde vender til skuffelse (⇄), bruger dansk et modsætningsord. Udfyld: »Nu begynder livet igen! jublede træet — ___ da det så på sig selv, var grenene gule og visne.«",
-                    "promptEn": "When joy turns into disappointment (⇄), Danish uses a contrast word. Fill in.",
-                    "options": [
-                        "og",
-                        "for",
-                        "men",
-                        "så"
-                    ],
-                    "correct": 2,
-                    "explanation": "**men** vender retningen: glæde ⇄ skuffelse.",
-                    "explanationEn": "**men** (but) flips the direction: joy ⇄ disappointment."
-                },
-                {
-                    "id": "gr3_conn8",
-                    "diagramFocus": "aarsag",
-                    "line": 2,
-                    "badge": "8/10 · Årsag (hvorfor?)",
-                    "prompt": "Når anden del forklarer *hvorfor* (resultat ◀══ grund), bruger dansk et årsagsord. Udfyld: »Træet var trist, ___ der aldrig kom sollys på loftet.«",
-                    "promptEn": "When the second part explains *why* (result ◀══ cause), Danish uses a cause word. Fill in.",
-                    "options": [
-                        "så",
-                        "men",
-                        "eller",
-                        "fordi"
-                    ],
-                    "correct": 3,
-                    "explanation": "**fordi** giver årsagen: der kom aldrig sollys.",
-                    "explanationEn": "**fordi** (because) gives the reason: no sunlight ever came."
-                },
-                {
-                    "id": "gr3_conn10",
-                    "diagramFocus": "aarsag",
-                    "line": 8,
-                    "badge": "9/10 · Følge / resultat (══▶)",
-                    "prompt": "Når anden del er *resultatet* af første del (grund ══▶ resultat), bruger dansk et følgeord. Udfyld: »Træet var gammelt og vissent, ___ karlen huggede det i små stykker.«",
-                    "promptEn": "When the second part is the *result* of the first (cause ══▶ result), Danish uses a result word. Fill in.",
-                    "options": [
-                        "så",
-                        "for",
-                        "men",
-                        "eller"
-                    ],
-                    "correct": 0,
-                    "explanation": "**så** viser følgen: træet var vissent ══▶ karlen huggede det.",
-                    "explanationEn": "**så** shows the result: the tree was withered ══▶ the farmhand chopped it."
-                },
-                {
-                    "id": "gr3_conn9",
-                    "diagramFocus": "tid",
-                    "line": 8,
-                    "badge": "10/10 · Hovedsætning + mens-bisætning",
-                    "prompt": "I hovedsætningen står *ikke* efter verbet og et lille pronomen (*Han vaskede sig ikke*); i en *mens*-bisætning står subjektet før verbet (*mens han spiste*). Hvilken sætning er rigtig?",
-                    "promptEn": "In the main clause, *ikke* comes after the verb and a short pronoun (*Han vaskede sig ikke*); in a *mens* clause the subject comes before the verb (*mens han spiste*). Which sentence is correct?",
-                    "options": [
-                        "Træet glædede ikke sig, mens det stod i skoven.",
-                        "Træet ikke glædede sig, mens det stod i skoven.",
-                        "Træet glædede sig ikke, mens stod det i skoven.",
-                        "Træet glædede sig ikke, mens det stod i skoven."
-                    ],
-                    "correct": 3,
-                    "explanation": "Hovedsætning: **glædede sig ikke**. Bisætning: **mens det stod** (subjekt før verbum).",
-                    "explanationEn": "Main clause: **glædede sig ikke**. Subordinate clause: **mens det stod** (subject before verb)."
-                }
+              {
+                "id": "gr3_conn4",
+                "diagramFocus": "tid",
+                "line": 5,
+                "badge": "1/10 · Tidspunkt i fortiden",
+                "prompt": "Et tidspunkt i fortiden indledes med et tidsord forrest i sætningen. Udfyld: »___ solen kom frem, blev vi glade.«",
+                "promptEn": "A point in time in the past is introduced with a time word at the start. Fill in.",
+                "options": [
+                  "Men",
+                  "Eller",
+                  "Da",
+                  "Og"
+                ],
+                "correct": 2,
+                "explanation": "**Da** = på det tidspunkt, hvor (én gang i fortiden).",
+                "explanationEn": "**Da** (when — once in the past) marks a single point in time."
+              },
+              {
+                "id": "gr3_conn6",
+                "diagramFocus": "tid",
+                "line": 3,
+                "badge": "2/10 · Varighed frem til et vendepunkt",
+                "prompt": "Når noget varer frem til et bestemt vendepunkt (───▶ ●), bruger man et særligt tidsord. Udfyld: »Vi ventede på bussen, ___ den kom.«",
+                "promptEn": "When something lasts up to a turning point (───▶ ●), a special time word is used. Fill in.",
+                "options": [
+                  "for",
+                  "indtil",
+                  "eller",
+                  "men"
+                ],
+                "correct": 1,
+                "explanation": "**indtil** viser varighed frem til et vendepunkt.",
+                "explanationEn": "**indtil** (until) shows duration up to a turning point."
+              },
+              {
+                "id": "gr3_conn5",
+                "diagramFocus": "tid",
+                "line": 8,
+                "badge": "3/10 · To ting på samme tid",
+                "prompt": "Når to ting sker på samme tid, bruger man et samtidighedsord. Udfyld: »Jeg hører musik, ___ jeg laver mad.«",
+                "promptEn": "When two things happen at the same time, a simultaneity word is used. Fill in.",
+                "options": [
+                  "mens",
+                  "indtil",
+                  "men",
+                  "for"
+                ],
+                "correct": 0,
+                "explanation": "**mens** = samtidig med at.",
+                "explanationEn": "**mens** (while) shows two things happening at the same time."
+              },
+              {
+                "id": "gr3_conn7",
+                "diagramFocus": "tilfoejelse",
+                "line": 1,
+                "visualAnchor": "gr_s3_slaebte_op_loft",
+                "badge": "4/10 · Handlinger i række (A + B + C)",
+                "prompt": "Når flere handlinger sættes efter hinanden, binder et tilføjelsesord den sidste på. Udfyld sætning 1: »Tjenestefolkene kom ind, tog træet ___ slæbte det op ad trappen.«",
+                "promptEn": "When several actions are listed, an addition word links the last one. Complete sentence 1.",
+                "options": [
+                  "men",
+                  "og",
+                  "eller",
+                  "før"
+                ],
+                "correct": 1,
+                "explanation": "**og** binder den sidste handling på rækken: kom + tog + slæbte.",
+                "explanationEn": "**og** (and) links the last action in the series: **kom** (came) + **tog** (took) + **slæbte** (dragged)."
+              },
+              {
+                "id": "gr3_conn2",
+                "diagramFocus": "tid",
+                "line": 3,
+                "visualAnchor": "gr_s3_dagene_gik_ensomt",
+                "badge": "5/10 · Vendepunkt i scenen",
+                "prompt": "Ensomheden varede frem til et vendepunkt. Udfyld sætning 3: »Dagene gik, og det blev ensomt på loftet, ___ en lille mus kiggede frem.«",
+                "promptEn": "The loneliness lasted up to a turning point. Complete sentence 3.",
+                "options": [
+                  "mens",
+                  "fordi",
+                  "eller",
+                  "indtil"
+                ],
+                "correct": 3,
+                "explanation": "**indtil** markerer vendepunktet: ensomheden sluttede, da musen kom.",
+                "explanationEn": "**indtil** (until) marks the turning point: the loneliness ended when the mouse came."
+              },
+              {
+                "id": "gr3_conn1",
+                "diagramFocus": "tid",
+                "line": 5,
+                "badge": "6/10 · Da eller når?",
+                "prompt": "Om **én bestemt gang i fortiden** bruger dansk ét tidsord; om **gentagne gange eller fremtiden** et andet (*Hver vinter, når det sner …*). Udfyld: »___ foråret endelig kom, åbnede nogle mænd loftsdøren.«",
+                "promptEn": "For **one specific time in the past**, Danish uses one time word; for **repeated times or the future**, another (*Hver vinter, når det sner …*). Fill in.",
+                "options": [
+                  "Når",
+                  "Da",
+                  "Hvis",
+                  "Mens"
+                ],
+                "correct": 1,
+                "explanation": "Foråret kom én bestemt gang i fortiden → **Da**.",
+                "explanationEn": "Spring came once, at a specific time in the past → **Da** (when)."
+              },
+              {
+                "id": "gr3_conn3",
+                "diagramFocus": "modsaetning",
+                "line": 6,
+                "badge": "7/10 · Modsætning (⇄)",
+                "prompt": "Når glæde vender til skuffelse (⇄), bruger dansk et modsætningsord. Udfyld: »Nu begynder livet igen! jublede træet — ___ da det så på sig selv, var grenene gule og visne.«",
+                "promptEn": "When joy turns into disappointment (⇄), Danish uses a contrast word. Fill in.",
+                "options": [
+                  "og",
+                  "for",
+                  "men",
+                  "så"
+                ],
+                "correct": 2,
+                "explanation": "**men** vender retningen: glæde ⇄ skuffelse.",
+                "explanationEn": "**men** (but) flips the direction: joy ⇄ disappointment."
+              },
+              {
+                "id": "gr3_conn8",
+                "diagramFocus": "aarsag",
+                "line": 2,
+                "badge": "8/10 · Årsag (hvorfor?)",
+                "prompt": "Når anden del forklarer *hvorfor* (resultat ◀══ grund), bruger dansk et årsagsord. Udfyld: »Træet var trist, ___ der aldrig kom sollys på loftet.«",
+                "promptEn": "When the second part explains *why* (result ◀══ cause), Danish uses a cause word. Fill in.",
+                "options": [
+                  "så",
+                  "men",
+                  "eller",
+                  "fordi"
+                ],
+                "correct": 3,
+                "explanation": "**fordi** giver årsagen: der kom aldrig sollys.",
+                "explanationEn": "**fordi** (because) gives the reason: no sunlight ever came."
+              },
+              {
+                "id": "gr3_conn10",
+                "diagramFocus": "aarsag",
+                "line": 8,
+                "badge": "9/10 · Følge / resultat (══▶)",
+                "prompt": "Når anden del er *resultatet* af første del (grund ══▶ resultat), bruger dansk et følgeord. Udfyld: »Træet var gammelt og vissent, ___ karlen huggede det i små stykker.«",
+                "promptEn": "When the second part is the *result* of the first (cause ══▶ result), Danish uses a result word. Fill in.",
+                "options": [
+                  "så",
+                  "for",
+                  "men",
+                  "eller"
+                ],
+                "correct": 0,
+                "explanation": "**så** viser følgen: træet var vissent ══▶ karlen huggede det.",
+                "explanationEn": "**så** (so / therefore) shows the result: the tree was withered ══▶ the farmhand chopped it (**huggede**)."
+              },
+              {
+                "id": "gr3_conn9",
+                "diagramFocus": "tid",
+                "line": 8,
+                "badge": "10/10 · Hovedsætning + mens-bisætning",
+                "prompt": "I hovedsætningen står *ikke* efter verbet og et lille pronomen (*Han vaskede sig ikke*); i en *mens*-bisætning står subjektet før verbet (*mens han spiste*). Hvilken sætning er rigtig?",
+                "promptEn": "In the main clause, *ikke* comes after the verb and a short pronoun (*Han vaskede sig ikke*); in a *mens* clause the subject comes before the verb (*mens han spiste*). Which sentence is correct?",
+                "options": [
+                  "Træet glædede ikke sig, mens det stod i skoven.",
+                  "Træet ikke glædede sig, mens det stod i skoven.",
+                  "Træet glædede sig ikke, mens stod det i skoven.",
+                  "Træet glædede sig ikke, mens det stod i skoven."
+                ],
+                "correct": 3,
+                "explanation": "Hovedsætning: **glædede sig ikke**. Bisætning: **mens det stod** (subjekt før verbum).",
+                "explanationEn": "Main clause: **glædede sig ikke** (did not enjoy itself). Subordinate clause: **mens det stod** (while it stood — subject before verb)."
+              }
             ]
           }
         }

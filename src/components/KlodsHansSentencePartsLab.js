@@ -873,6 +873,113 @@ const GRANTRAEET_PARTS_BY_SCENE = {
     ]
 };
 
+const SMOK_WAWELSKI_PARTS_BY_SCENE = {
+    0: [
+        {
+            key: 'hvem_handling',
+            label: 'Hvem & Handling',
+            subLabel: 'Subjekt & verbum på polsk',
+            tasks: [
+                {
+                    id: 'sw1_hh_1',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele »Hvem«-klodsen (subjektet) i sætning 2:',
+                    chunks: [
+                        { text: 'W pięknym zamku', role: 'tid' },
+                        { text: 'mieszkał', role: 'vrb' },
+                        { text: 'mądry król Krak', role: 'sub', isCorrect: true }
+                    ],
+                    feedbackOk: 'Rigtigt: »mądry król Krak« er hele subjektet — derfor ender verbet »mieszkał« på hankønsendelsen -ł.',
+                    feedbackNo: 'Prøv igen — hvem er det, der bor i slottet?'
+                },
+                {
+                    id: 'sw1_hh_2',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på »Hvad«-klodsen (objektet) i sætning 6:',
+                    chunks: [
+                        { text: 'Smok', role: 'sub' },
+                        { text: 'zjadał', role: 'vrb' },
+                        { text: 'białe owce', role: 'np', isCorrect: true }
+                    ],
+                    feedbackOk: 'Rigtigt: »białe owce« er hele objekt-pakken for »zjadał«.',
+                    feedbackNo: 'Prøv igen — hvad spiser dragen?'
+                }
+            ]
+        },
+        {
+            key: 'navne_pakker',
+            label: 'Navne-pakker',
+            subLabel: 'Adjektiv + substantiv (køn)',
+            tasks: [
+                {
+                    id: 'sw1_np_1',
+                    kind: 'puzzle',
+                    instruction: 'Saml navne-pakken i hankøn fra sætning 1:',
+                    pieces: ['zamek', 'wysoki'],
+                    answer: ['wysoki', 'zamek'],
+                    feedbackOk: 'Rigtigt: »wysoki zamek« (adjektiv før substantiv, begge hankøn).',
+                    feedbackNo: 'Prøv igen: først adjektivet »wysoki«, så substantivet »zamek«.'
+                },
+                {
+                    id: 'sw1_np_2',
+                    kind: 'puzzle',
+                    instruction: 'Saml navne-pakken i hunkøn fra sætning 3:',
+                    pieces: ['jaskinia', 'głęboka,', 'ciemna'],
+                    answer: ['głęboka,', 'ciemna', 'jaskinia'],
+                    feedbackOk: 'Rigtigt: »głęboka, ciemna jaskinia« — alle tre ord har hunkønsendelsen -a.',
+                    feedbackNo: 'Prøv igen: »głęboka,« + »ciemna« + »jaskinia«.'
+                },
+                {
+                    id: 'sw1_np_3',
+                    kind: 'puzzle',
+                    instruction: 'Saml navne-pakken i flertal fra sætning 7:',
+                    pieces: ['drzwi', 'ciężkie'],
+                    answer: ['ciężkie', 'drzwi'],
+                    feedbackOk: 'Rigtigt: »ciężkie drzwi« (adjektiv i flertal med -e før substantivet).',
+                    feedbackNo: 'Prøv igen: først »ciężkie«, så »drzwi«.'
+                }
+            ]
+        },
+        {
+            key: 'sted_tid',
+            label: 'Tid & Sted',
+            subLabel: 'Polsk ordstilling uden fast V2',
+            tasks: [
+                {
+                    id: 'sw1_st_1',
+                    kind: 'v2_flip',
+                    instruction: 'På polsk har man IKKE tvungen V2 som på dansk! Hvilken sætning står der i teksten (sætning 5)?',
+                    baseChunks: ['Codziennie rano', 'smok', 'wychodził', 'z ciemnej jaskini'],
+                    choices: [
+                        { label: 'Codziennie rano smok wychodził z ciemnej jaskini.', isCorrect: true },
+                        { label: 'Codziennie rano wychodził z ciemnej jaskini smok zjadał.', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt! Læg mærke til kontrasten til dansk: »Codziennie rano smok wychodził« (Tid + Subjekt + Verbum — polsk tillader SV efter tidsled!).',
+                    feedbackNo: 'Kig på sætning 5 i teksten: »Codziennie rano smok wychodził z ciemnej jaskini.«'
+                }
+            ]
+        },
+        {
+            key: 'uddybninger',
+            label: 'Sammenhæng',
+            subLabel: 'bo / więc / ale / kiedy',
+            tasks: [
+                {
+                    id: 'sw1_ud_1',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele årsags-leddet (indledt med »bo«) i sætning 6:',
+                    chunks: [
+                        { text: 'Był zawsze głodny,', role: 'sub' },
+                        { text: 'bo zjadał białe owce z zielonego pola', role: 'ud', isCorrect: true }
+                    ],
+                    feedbackOk: 'Rigtigt: »bo zjadał białe owce z zielonego pola« forklarer årsagen til, at dragen var sulten.',
+                    feedbackNo: 'Prøv igen — hvilket led begynder med »bo«?'
+                }
+            ]
+        }
+    ]
+};
+
 export function createSentencePartsLab({ storyId = 'klods_hans', sceneIndex = 0, onHighlightParts = null } = {}) {
     if (!document.getElementById('kh-parts-lab-styles')) {
         const st = document.createElement('style');
@@ -1086,7 +1193,9 @@ export function createSentencePartsLab({ storyId = 'klods_hans', sceneIndex = 0,
 
     const activeCategories = storyId === 'grantraeet'
         ? (GRANTRAEET_PARTS_BY_SCENE[sceneIndex] || GRANTRAEET_PARTS_BY_SCENE[0])
-        : (sceneIndex === 1 ? SCENE_2_PARTS_CATEGORIES : PARTS_CATEGORIES);
+        : (storyId === 'smok_wawelski'
+            ? (SMOK_WAWELSKI_PARTS_BY_SCENE[sceneIndex] || SMOK_WAWELSKI_PARTS_BY_SCENE[0])
+            : (sceneIndex === 1 ? SCENE_2_PARTS_CATEGORIES : PARTS_CATEGORIES));
     let activeCatKey = activeCategories[0].key;
     const stateMap = {};
 

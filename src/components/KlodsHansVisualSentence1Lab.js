@@ -12,6 +12,7 @@
  */
 
 import { GRANTRAEET_VISUAL_NODES } from './GrantraeetVisualLab.js';
+import { SMOK_WAWELSKI_VISUAL_NODES } from './SmokWawelskiVisualLab.js';
 
 // ============================================================================
 // MONOKROME SVG-IKONER (Stram, redaktionel stil — nul emojis)
@@ -3304,6 +3305,7 @@ export function createSentence1VisualLab(vrimmelStageEl) {
         const node = SENTENCE_1_VISUAL_NODES.find(n => n.id === activeNodeId)
             || SCENE_2_VISUAL_NODES.find(n => n.id === activeNodeId)
             || GRANTRAEET_VISUAL_NODES.find(n => n.id === activeNodeId)
+            || SMOK_WAWELSKI_VISUAL_NODES.find(n => n.id === activeNodeId)
             || SENTENCE_1_VISUAL_NODES[0];
         updateVrimmelOverlay(node);
 
@@ -3312,7 +3314,7 @@ export function createSentence1VisualLab(vrimmelStageEl) {
             : `
                 <div class="kh-s1-hybrid-stage">
                     <img src="${node.leftImg}" alt="${node.leftTitle}" class="kh-s1-illus-img" />
-                    ${renderHybridOverlaySvg(node.id, 'left')}
+                    ${node.hybridOverlaySvg || renderHybridOverlaySvg(node.id, 'left')}
                 </div>
                 ${node.leftBelowDiagramType ? renderCustomDiagram(node.leftBelowDiagramType) : ''}
             `;

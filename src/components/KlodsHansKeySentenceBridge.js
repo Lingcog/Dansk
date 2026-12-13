@@ -316,6 +316,14 @@ const GRANTRAEET_SCENES = {
     }
 };
 
+// Smok Wawelski (Polsk) nøglesætning for Del 1 med dansk støtte
+const SMOK_WAWELSKI_SCENES = {
+    0: {
+        da: { backdrop: 'Codziennie rano', actor: 'smok', action: 'zjadał', receiver: 'białe owce', chips: ['białe', 'owce'] },
+        en: { backdrop: 'Hver morgen', actor: 'dragen', action: 'spiste', receiver: 'hvide får' }
+    }
+};
+
 /**
  * Opretter Scenediagrammet (Nøglesætningsbroen) til Klods-Hans eller Grantræet.
  * Returnerer et DOM-element med metoden `setMode('ord' | 'saetningsdele')`.
@@ -328,8 +336,9 @@ export function createKeySentenceBridge({ storyId = 'klods_hans', sceneIndex = 0
     const userLang = (lang && STAGE_I18N[lang] && lang !== 'da') ? lang : 'en';
     let displayLang = supportOn ? userLang : 'da';
     const isGrantraeet = storyId === 'grantraeet';
-    const isS2 = !isGrantraeet && sceneIndex === 1;
-    const isRightPackage = isS2 || isGrantraeet;
+    const isSmok = storyId === 'smok_wawelski';
+    const isS2 = !isGrantraeet && !isSmok && sceneIndex === 1;
+    const isRightPackage = isS2 || isGrantraeet || isSmok;
     const spotId = `hcStageSpot_${storyId}_${sceneIndex}`;
     const floorId = `hcFloorGrad_${storyId}_${sceneIndex}`;
     const arrowId = `hcStageArrow_${storyId}_${sceneIndex}`;
@@ -339,10 +348,12 @@ export function createKeySentenceBridge({ storyId = 'klods_hans', sceneIndex = 0
 
     function render() {
         const isParts = mode === 'saetningsdele';
-        const t = STAGE_I18N[displayLang] || STAGE_I18N.en;
-        const s2b = SCENE_2_BLOCKS[displayLang] || SCENE_2_BLOCKS.en;
-        const grScene = isGrantraeet ? (GRANTRAEET_SCENES[sceneIndex] || GRANTRAEET_SCENES[0]) : null;
-        const isNonDa = displayLang !== 'da';
+        const t = isSmok ? (STAGE_I18N.da || STAGE_I18N.en) : (STAGE_I18N[displayLang] || STAGE_I18N.en);
+        const s2b = isSmok ? (SCENE_2_BLOCKS.da || SCENE_2_BLOCKS.en) : (SCENE_2_BLOCKS[displayLang] || SCENE_2_BLOCKS.en);
+        const grScene = isGrantraeet
+            ? (GRANTRAEET_SCENES[sceneIndex] || GRANTRAEET_SCENES[0])
+            : (isSmok ? (SMOK_WAWELSKI_SCENES[sceneIndex] || SMOK_WAWELSKI_SCENES[0]) : null);
+        const isNonDa = isSmok ? (displayLang !== 'da') : (displayLang !== 'da');
         const isRtl = RTL_LANGS.has(displayLang);
         const dirAttr = isRtl ? 'rtl' : 'ltr';
 

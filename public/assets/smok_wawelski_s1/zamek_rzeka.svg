@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+  <defs>
+    <linearGradient id="zrSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c9e2ec"/>
+      <stop offset="100%" stop-color="#f7ecd2"/>
+    </linearGradient>
+    <linearGradient id="zrHill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#85ad6b"/>
+      <stop offset="100%" stop-color="#537944"/>
+    </linearGradient>
+    <linearGradient id="zrRiver" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5b9cc4"/>
+      <stop offset="100%" stop-color="#2d648c"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" fill="url(#zrSky)"/>
+  <circle cx="395" cy="64" r="28" fill="#fef08a"/>
+  <path d="M0 205 Q120 130 245 145 Q360 155 480 210 L480 360 L0 360 Z" fill="url(#zrHill)" stroke="#23311f" stroke-width="2.2"/>
+  <!-- Wide river at bottom -->
+  <path d="M0 265 Q140 240 265 268 Q380 292 480 260 L480 360 L0 360 Z" fill="url(#zrRiver)" stroke="#1e3a52" stroke-width="2.2"/>
+  <g stroke="#bae6fd" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.75">
+    <path d="M52 292 Q86 286 120 293"/>
+    <path d="M210 308 Q250 300 290 308"/>
+    <path d="M350 295 Q388 289 422 296"/>
+  </g>
+  <!-- Wawel Castle on top of hill -->
+  <g stroke="#1e242b" stroke-width="2.2" stroke-linejoin="round">
+    <rect x="128" y="106" width="224" height="68" fill="#efe3c9"/>
+    <polygon points="118,108 362,108 340,78 140,78" fill="#c46b53"/>
+    <rect x="136" y="54" width="42" height="120" fill="#c46b53"/>
+    <polygon points="130,56 157,18 184,56" fill="#7f3222"/>
+    <rect x="304" y="60" width="40" height="114" fill="#efe3c9"/>
+    <polygon points="298,62 324,24 350,62" fill="#2d6a6a"/>
+    <rect x="206" y="62" width="68" height="112" fill="#efe3c9"/>
+    <polygon points="198,64 240,28 282,64" fill="#b8533b"/>
+    <rect x="228" y="130" width="24" height="44" rx="12" fill="#5c361d"/>
+  </g>
+  <!-- Small town roofs below hill -->
+  <g stroke="#1e242b" stroke-width="1.8">
+    <rect x="36" y="218" width="44" height="34" fill="#f5e6c8"/>
+    <polygon points="32,220 58,196 84,220" fill="#b8533b"/>
+    <rect x="394" y="214" width="48" height="36" fill="#ead4b2"/>
+    <polygon points="390,216 418,192 446,216" fill="#9f432e"/>
+  </g>
+</svg>

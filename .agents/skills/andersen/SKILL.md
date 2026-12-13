@@ -16,19 +16,26 @@ Eventyrene bygger på en skarp adskillelse mellem **læseoplevelse/sprogstof** (
 
 | Lag | Sprog | Princip |
 |---|---|---|
-| **Eventyrtekst + billedforklaringer** | **100 % dansk** | Kongstanken: eventyret læses uden oversættelse gennem billeder, kontekst og lyd. |
+| **Eventyrtekst + billedforklaringer** | **100 % dansk (0 % oversættelse)** | Kongstanken: eventyret læses uden oversættelse — helhedsforståelse gennem billeder, diagrammer, kontekst og lyd. |
 | **Rene danske ord-/bøjningssvar & byggeklodser** | **100 % dansk** | Når svarmulighederne er selve sprogstoffet — dvs. danske ord, bøjningsformer eller chunks (fx `lægger / ligger / lagdede / har lagt`, `at gå og at løbe`, eller danske citat-svar i *Visuel detektiv*) — forbliver de **100 % danske uden `optionsEn`**. |
-| **Forklarende svarmuligheder, spørgsmål, grammatiske forklaringer & feedback i *Opgaver til scenen*** | **Altid dansk + støtte på brugerens sprog fra starten** | Når støttesprog er slået til (`EN · Støtte: Til`), skal **selve opgave-spørgsmålet (`promptEn`)**, **alle forklarende svarmuligheder (`optionsEn`)**, **grammatiske forklaringer i diagrammer (`descEn`)** og **feedback (`explanationEn`)** oversættes til brugerens sprog — **undtagen selve citatet fra eventyret og alle de danske ord, der henvises til fra teksten**. Brugeren kan altid skifte mellem **`Støtte: Til`** og **`Kun dansk`** i *Opgaver til scenen*. |
-| **STRENG REGEL: Citater & eksempelord i opgaver og forklaringer** | **ALDRIG oversat (100 % dansk)** | **Ingen eventyrcitater og ingen af de danske ord, der henvises til i teksten i opgaverne eller i de grammatiske forklaringer, må nogensinde oversættes** (hverken i `promptEn`, `optionsEn`, `explanationEn` eller `descEn` — ingen engelske gloser i parentes som `('stood')` eller `('have seen')`). Behold altid de danske ord uoversat, og oversæt udelukkende resten! |
+| **Spørgsmål, forklarende svarmuligheder & diagramforklaringer i *Opgaver til scenen*** | **Dansk + støtte på brugerens sprog (uden oversættelse af målsprogsord)** | Når støttesprog er slået til (`Støtte: Til`), oversættes selve opgave-instruktionen (`promptEn`), forklarende svarmuligheder (`optionsEn`) og diagramforklaringer (`descEn`) til brugerens sprog — **som hovedregel uden oversættelse af eventyrcitater og målsprogsord** (kun undtagelsesvis en kort glose på et rammeord i rene bøjningsopgaver, hvor det er endelsen og ikke ordets betydning, der testes). Brugeren kan altid skifte mellem **`Støtte: Til`** og **`Kun dansk`**. |
+| **Feedback efter svaret (`explanationEn`) — semantisk forankring** | **Støttesprog + kort glose i parentes på fokusordene** | **Efter** brugeren har svaret (og kun når støttesprog er slået til), skal feedbacken (`explanationEn`) **altid indeholde en kort oversættelse i parentes på de centrale fokusord** — især abstrakte/relationelle ordklasser (**verber, adjektiver, adverbier og sammenhængsord**), fx `**stille** (quietly) og **trygt** (safely) beskriver…`. Det skaber det semantiske "aha"-øjeblik og sikrer, at hver løst opgave udvider både ordforståelsen og grammatikken — uden at bryde den oversættelsesfrie læsning. (Ved **`Kun dansk`** forbliver `explanation` 100 % uden oversættelse.) |
 | **Scenediagrammets *Sætningsdele*-spejl** | **Kontrastivt (1 nøglesætning pr. scene)** | Viser transfertanken direkte: mennesker tænker i de samme roller (*Tid · Aktivitet · Bestemmer · Beskrivelse · Person · Modtager*), selv om sprogene ordner brikkerne forskelligt (dansk V2). |
 
-**Konkret reference-eksempel for *Opgaver til scenen* (hvad der oversættes, og hvad der IKKE oversættes):**
+**Den pædagogiske røde tråd (3-trins oversættelsesbalance):**
+1. **Læseflade & forklaringsbokse:** Fortsat **0 % oversættelse** (helhedsforståelse via billeder, diagrammer og lyd).
+2. **Spørgsmålet (`promptEn`):** Som hovedregel **ingen oversættelse** af målsprogsord/citater — kun undtagelsesvis en kort glose på et rammeord i rene bøjningsopgaver, hvor det er endelsen og ikke ordets betydning, der testes.
+3. **Feedbacken (`explanationEn`, efter svaret, når støtte er slået til):** **Altid kort oversættelse i parentes på fokusordene** (især verber, adjektiver, adverbier og sammenhængsord), så hver løst opgave faktisk udvider ordforståelsen — ikke kun grammatikken.
+
+**Konkret reference-eksempel for *Opgaver til scenen* (før vs. efter svaret):**
 - **Dansk spørgsmål (`prompt`):** `Børnene **sagde**: »Nej, hvor **er** det lille og sødt!« Hvorfor skifter teksten fra **sagde** til **er**?`
   - **Citatet** (`Børnene sagde: »Nej, hvor er det lille og sødt!«`) oversættes **IKKE**.
   - **Spørgsmålet (`promptEn`):** `Why does the text switch from **sagde** to **er**?` *(kun spørgsmålet oversættes; `sagde` og `er` forbliver dansk)*.
 - **Forklarende svarmulighed (`options` → `optionsEn`):**
   - Dansk: `'sagde' er nutid, og 'er' er datid`
   - Støttesprog (`optionsEn`): `'sagde' is present tense, and 'er' is past tense` *(`'sagde'` og `'er'` forbliver dansk — resten oversættes)*.
+- **Feedback efter svaret (`explanationEn`):**
+  - `The narrator uses past tense (**sagde** = said), while the children's direct speech uses present tense (**er** = is).` *(fokusordene får kort oversættelse i parentes efter svaret, når støtte er slået til)*.
 - **Teknisk krav:** `optionsEn` skal altid have samme længde som `options` og shuffles i takt med `options` i `getShuffledQuestion` (`src/views/HCAndersenView.js`). Opgaver med rene danske bøjningsformer som svarmuligheder udelader `optionsEn`.
 
 **Prioriteret rækkefølge:**
@@ -174,7 +181,37 @@ Inde i `.hc-tasks-drawer` → `.hc-section-tasks` møder kursisten først omskif
 
 ---
 
-## 8. Arbejdsgang ved næste eventyr (`@andersen [Eventyrnavn]`)
+## 8. Underflade efter sidste del: «Fra eventyr til nutiden» (6-personers transfer-værksted)
+
+Reference-implementering: `src/components/GrantraeetNutidenWorkshop.js` & `src/data/grantraeet_nutiden_data.js` (samt polsk prototype `src/components/SmokWawelskiHverdagWorkshop.js`).
+
+Formålet er **kontekstuel transfer**: at bevare eventyrets **verber, adjektiver, adverbier, pronominer, sammenhængsord og sætningsmønstre**, men udskifte eventyrets substantiver (*grantræ, guldstjerne, drage, slot*) med **hverdagsrelevante substantiver** (bolig, arbejde, transport, indkøb, familie, aften/fritid).
+
+- **Placering & URL:** Egen trin-pille efter sidste del (`Del 1 · Del 2 · Del 3 · Fra eventyr til nutiden`) med direkte deep-link `#/[lang]/hc_andersen_eventyr/[story_id]/nutiden`.
+- **Uden lyd & uden emojis:** 0 TTS/lydknapper, 0 Unicode-emojis — kun nordisk minimalisme (`.hc-theme-nordic`) og monokrome SVG-ikoner.
+- **18-sprogs støtte + RTL:** Fuld støtte på brugerens sprog (`da`, `en`, `de`, `es`, `pt`, `tr`, `ar`, `fa`, `ku`, `ur`, `ps`, `ru`, `uk`, `sq`, `zh`, `vi`, `th`, `ne`; RTL for `ar`, `fa`, `ur`, `ps`) med global toggle (`Støtte: Til` / `Kun dansk`).
+- **«Din ord-rygsæk» (24 hverdags-guldord):** 4 ordklasse-grupper × 6 nøgleord direkte fra eventyret (**Verber · Adjektiver · Adverbier · Sammenhængsord**), som automatisk lyser op som *mestret i nutiden* (`localStorage`), efterhånden som brugeren gennemfører de 6 personer.
+- **9 hverdags-personer (3 pr. del — `Fra Del 1`, `Fra Del 2`, `Fra Del 3`):** Hvert kort har en diskret **`Fra Del X`**-mærkat, moderne 16:9 nutids-illustration (blæk & penselsstrøg uden tekst), fremdrifts-badge (`0/4` → `4/4 Mestret`) og de 5 overførte nøgleord. Øverst over kortene sidder en **filter-række** (`Alle (9)` · `Fra Del 1 (3)` · `Fra Del 2 (3)` · `Fra Del 3 (3)`), så man kan arbejde målrettet efter én del uden at bryde læseflowet inde i selve eventyrdelene.
+- **Indhold pr. person (Intro + 4 stilladserede trin):**
+  1. **Person-intro (3 sætninger i 3. person + moderne nutids-illustration):** Naturlig hverdagsbeskrivelse, der introducerer samtlige nye hverdagsord (**STRENG REGEL:** nul skjulte, uintroducerede ord i øvelserne!).
+  2. **Trin 1 · Skift kulissen (Ordspejlet):** Eventyrsætningen øverst → hverdagssætningen nedenunder med ét præcist hul på det nye hverdagssubstantiv + 4 målsprogs-muligheder + feedback med fokusord-gloser i parentes (ved støtte til).
+  3. **Trin 2 · Byg sætningen (4-chunk stilladseret klods-opgave):**
+     - **4 meningsbærende chunks** (100 % ord-troskab til eventyret + de 3 intro-linjer).
+     - **4 rene rolle-pladser (produktiv fejltagelse):** Pladserne viser kun den grammatiske rolle (`1. Tid + hvem`, `2. Tilstand`, `3. Årsag`, `4. Modsætning`) med matchende ordklasse-farvekanter — **aldrig** målsprogsord i parentes i plads-etiketten (fx ikke `3. Årsag (bo)` eller `4. Modsætning (ale)`) og **aldrig** oversættelser i instruktionen. Brugeren skal tænke selv og må gerne lave fejl; betydningsbekræftelsen kommer først i feedbacken efter svaret.
+     - **Valgfri «Vis betydning»-knap** (on-demand ved støtte til).
+     - **Smart feedback per plads:** Rigtigt placerede brikker låses i grønt med flueben; fejl-hintet peger direkte på den første forkerte plads.
+  4. **Trin 3 · Mini-dialog (5 dialoger pr. person i 1. & 2. person):**
+     - 5 korte 2-linjers hverdagsdialoger med pille-navigering (`Dialog 1`–`Dialog 5` + løst-tæller) og ét nøgle-hul i svaret.
+     - **«Samtale-nøglen» (`Nøgle`):** Diskret funktionelt hint ved støtte til (*fx spørgeord → årsag/sted/modsætning*), uden at røbe svaret.
+     - **Valgfri «Vis spørgsmål»-knap** (on-demand oversættelse af spørgsmålet — aldrig af svarmulighederne), samt **automatisk oversættelse af samtalepartnerens replik i feedbacken efter svaret**.
+     - **4 korte, 100 % hverdagsrelevante svarmuligheder** (nul eventyr-fyld) + glossed feedback efter svaret.
+  5. **Trin 4 · Din egen sætning (personlig forankring):**
+     - Rammesætning om brugerens eget liv med 2 felter + klikbare start-forslag + fri tekst + `localStorage`-gemning.
+     - **Fuld, naturlig oversættelse af brugerens valgte kombination** direkte under `Gemt! Din sætning: …` (ved støtte til), så brugeren får en klar semantisk "aha"-oplevelse.
+
+---
+
+## 9. Arbejdsgang ved næste eventyr (`@andersen [Eventyrnavn]`)
 
 1. **Data (`src/data/hc_andersen_stories.js`):** Omskriv eventyrets 3 scener til `proseFlow: true` med varierede danske fortællemarkører, farvekodede ord-tokens, korte *Visuel detektiv*-spørgsmål, 1:1 diagram-synkroniserede grammatikopgaver med `promptEn`/`explanationEn`/`descEn`, samt `sectionIndex`-taggede forståelsesspørgsmål (1–2 pr. del).
 2. **Grafik:** Generér/indsæt 3 vrimlebilleder i Wimmelbuch-stil (0 tekst) + separate forklaringsbilleder i `public/assets/[eventyr_id]_s[nr]/` i nøjagtig samme stil.

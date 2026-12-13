@@ -1,0 +1,266 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c9e2ec"/>
+      <stop offset="55%" stop-color="#e8f1ea"/>
+      <stop offset="100%" stop-color="#f7ecd2"/>
+    </linearGradient>
+    <linearGradient id="hillBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9ab88a"/>
+      <stop offset="100%" stop-color="#6f9262"/>
+    </linearGradient>
+    <linearGradient id="hillFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7fa865"/>
+      <stop offset="100%" stop-color="#537944"/>
+    </linearGradient>
+    <linearGradient id="riverGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5b9cc4"/>
+      <stop offset="50%" stop-color="#4482ad"/>
+      <stop offset="100%" stop-color="#2d648c"/>
+    </linearGradient>
+    <linearGradient id="castleStone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#efe3c9"/>
+      <stop offset="100%" stop-color="#d2be9a"/>
+    </linearGradient>
+    <linearGradient id="castleBrick" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c46b53"/>
+      <stop offset="100%" stop-color="#9b4934"/>
+    </linearGradient>
+    <linearGradient id="caveRock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8b8378"/>
+      <stop offset="100%" stop-color="#544f48"/>
+    </linearGradient>
+    <linearGradient id="dragonBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5da352"/>
+      <stop offset="100%" stop-color="#2f6630"/>
+    </linearGradient>
+    <linearGradient id="fireGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fff4a3"/>
+      <stop offset="35%" stop-color="#fb923c"/>
+      <stop offset="75%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#b91c1c"/>
+    </linearGradient>
+    <linearGradient id="meadowGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#92bd69"/>
+      <stop offset="100%" stop-color="#659148"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#1e293b" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <!-- Sky & Sun -->
+  <rect width="1200" height="675" fill="url(#skyGrad)"/>
+  <circle cx="965" cy="92" r="44" fill="#fde68a" opacity="0.85"/>
+  <circle cx="965" cy="92" r="32" fill="#fef3c7"/>
+  <!-- Soft storybook clouds -->
+  <g fill="#ffffff" opacity="0.72" stroke="#94a3b8" stroke-width="1.2">
+    <path d="M510 88 Q528 66 555 74 Q578 58 604 76 Q624 74 630 92 Q630 105 612 105 L520 105 Q504 104 510 88 Z"/>
+    <path d="M740 120 Q754 104 776 110 Q794 96 815 112 Q830 112 834 125 Q832 135 816 135 L748 135 Q736 134 740 120 Z"/>
+  </g>
+
+  <!-- Distant Rolling Hills -->
+  <path d="M0 320 Q180 245 390 295 Q610 250 860 305 Q1040 260 1200 290 L1200 675 L0 675 Z" fill="url(#hillBack)" stroke="#2c3a28" stroke-width="2"/>
+
+  <!-- Wawel Hill (Left-Top) -->
+  <path d="M-20 355 Q120 225 275 235 Q435 245 505 365 L505 495 L-20 495 Z" fill="url(#hillFront)" stroke="#23311f" stroke-width="2.5"/>
+
+  <!-- Right Green Meadow (Pole z owcami) -->
+  <path d="M680 355 Q860 315 1030 330 Q1135 338 1220 360 L1220 675 L660 675 Z" fill="url(#meadowGrad)" stroke="#23311f" stroke-width="2.5"/>
+
+  <!-- Winding Vistula River (Szeroka rzeka Wisła) -->
+  <path d="M415 365 C515 380 570 435 535 495 C495 560 555 620 695 675 L425 675 C330 615 335 535 405 480 C445 445 430 400 355 380 Z" fill="url(#riverGrad)" stroke="#1e3a52" stroke-width="2.5"/>
+  <!-- River ripples -->
+  <g stroke="#bae6fd" stroke-width="2.2" fill="none" stroke-linecap="round" opacity="0.72">
+    <path d="M430 422 Q455 416 480 423"/>
+    <path d="M445 470 Q475 462 502 470"/>
+    <path d="M398 525 Q432 517 466 525"/>
+    <path d="M425 585 Q468 577 510 586"/>
+    <path d="M490 638 Q540 630 588 640"/>
+  </g>
+
+  <!-- WAWEL CASTLE (Top-Left, x~210, y~165) -->
+  <g id="wawel-castle" filter="url(#softShadow)" stroke="#1e242b" stroke-width="2.3" stroke-linejoin="round">
+    <!-- Curtain wall -->
+    <rect x="85" y="180" width="295" height="92" fill="url(#castleStone)"/>
+    <!-- Arched windows -->
+    <g fill="#475569">
+      <path d="M112 208 A7 7 0 0 1 126 208 L126 226 L112 226 Z"/>
+      <path d="M148 208 A7 7 0 0 1 162 208 L162 226 L148 226 Z"/>
+      <path d="M292 208 A7 7 0 0 1 306 208 L306 226 L292 226 Z"/>
+      <path d="M328 208 A7 7 0 0 1 342 208 L342 226 L328 226 Z"/>
+    </g>
+    <!-- Main Red Roof -->
+    <polygon points="75,182 390,182 365,146 102,146" fill="url(#castleBrick)"/>
+    <!-- Left Tall Tower -->
+    <rect x="92" y="96" width="54" height="176" fill="url(#castleBrick)"/>
+    <polygon points="84,98 119,46 154,98" fill="#7f3222"/>
+    <line x1="119" y1="46" x2="119" y2="28" stroke="#1e242b" stroke-width="2.2"/>
+    <polygon points="119,28 144,34 119,42" fill="#e11d48"/>
+    <!-- Right Spire Tower -->
+    <rect x="322" y="108" width="50" height="164" fill="url(#castleStone)"/>
+    <polygon points="315,110 347,58 379,110" fill="#2d6a6a"/>
+    <!-- Central Royal Tower + Balcony -->
+    <rect x="188" y="114" width="84" height="158" fill="url(#castleStone)"/>
+    <polygon points="180,116 230,66 280,116" fill="url(#castleBrick)"/>
+    <!-- Balcony -->
+    <rect x="180" y="198" width="100" height="16" fill="#bfa782"/>
+    <line x1="196" y1="198" x2="196" y2="214"/>
+    <line x1="214" y1="198" x2="214" y2="214"/>
+    <line x1="230" y1="198" x2="230" y2="214"/>
+    <line x1="246" y1="198" x2="246" y2="214"/>
+    <line x1="264" y1="198" x2="264" y2="214"/>
+
+    <!-- KING KRAK on the Balcony (x~230, y~175) -->
+    <g id="king-krak">
+      <!-- Royal red cloak -->
+      <path d="M214 198 L219 168 L241 168 L246 198 Z" fill="#b91c1c"/>
+      <path d="M225 168 L235 168 L235 198 L225 198 Z" fill="#fef3c7"/>
+      <!-- Head & Beard -->
+      <circle cx="230" cy="158" r="10" fill="#f7d5b5"/>
+      <path d="M221 161 Q230 174 239 161 Q235 167 230 167 Q225 167 221 161 Z" fill="#e2e8f0"/>
+      <!-- Golden Crown -->
+      <polygon points="220,151 222,141 226,147 230,139 234,147 238,141 240,151" fill="#facc15"/>
+      <!-- Worried raised hand -->
+      <path d="M241 176 L254 168" stroke="#1e242b" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- Trees on Castle Hill -->
+  <g stroke="#1e2a1b" stroke-width="2">
+    <rect x="48" y="286" width="10" height="28" fill="#6b4423"/>
+    <circle cx="53" cy="274" r="22" fill="#4d7c42"/>
+    <rect x="415" y="294" width="10" height="26" fill="#6b4423"/>
+    <circle cx="420" cy="282" r="20" fill="#4d7c42"/>
+  </g>
+
+  <!-- PEACEFUL OLD TOWN KRAKÓW (Bottom-Left, x~40..340, y~410..635) -->
+  <g id="krakow-town" stroke="#1e242b" stroke-width="2.2" stroke-linejoin="round">
+    <!-- Cobblestone ground -->
+    <path d="M0 445 Q185 430 355 470 L380 675 L0 675 Z" fill="#d8cbb2"/>
+    <!-- House 1 -->
+    <rect x="32" y="458" width="96" height="92" fill="#f5e6c8"/>
+    <polygon points="22,460 80,408 138,460" fill="#b8533b"/>
+    <rect x="64" y="498" width="30" height="52" fill="#6b4226"/>
+    <circle cx="88" cy="524" r="2.8" fill="#facc15"/>
+    <rect x="44" y="472" width="18" height="20" fill="#fef08a"/>
+    <rect x="98" y="472" width="18" height="20" fill="#fef08a"/>
+    <!-- House 2 -->
+    <rect x="148" y="476" width="112" height="104" fill="#ead4b2"/>
+    <polygon points="138,478 204,424 270,478" fill="#9f432e"/>
+    <!-- Heavy wooden door (ciężkie drzwi) -->
+    <rect x="184" y="518" width="38" height="62" fill="#5c361d"/>
+    <line x1="184" y1="538" x2="222" y2="538" stroke="#2c190c" stroke-width="2"/>
+    <line x1="184" y1="558" x2="222" y2="558" stroke="#2c190c" stroke-width="2"/>
+    <circle cx="214" cy="548" r="3" fill="#facc15"/>
+    <rect x="158" y="494" width="18" height="20" fill="#bae6fd"/>
+    <rect x="232" y="494" width="18" height="20" fill="#bae6fd"/>
+    <!-- House 3 (background) -->
+    <rect x="268" y="454" width="76" height="84" fill="#e5d5bc"/>
+    <polygon points="260,456 306,416 352,456" fill="#c26348"/>
+    <rect x="294" y="494" width="24" height="44" fill="#6b4226"/>
+
+    <!-- Frightened Townspeople & Children running to doors (ludzie i dzieci) -->
+    <!-- Person 1 running left toward door -->
+    <g transform="translate(242, 576)">
+      <circle cx="0" cy="-24" r="9" fill="#f7d5b5"/>
+      <path d="M-8,-14 L8,-14 L12,12 L-12,12 Z" fill="#3b6e8c"/>
+      <path d="M-6,12 L-14,26 M6,12 L15,24" stroke="#1e242b" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M-8,-8 L-20,-14 M8,-8 L18,-2" stroke="#1e242b" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+    <!-- Child running -->
+    <g transform="translate(286, 594)">
+      <circle cx="0" cy="-18" r="7.5" fill="#f7d5b5"/>
+      <path d="M-6,-10 L6,-10 L9,9 L-9,9 Z" fill="#d97706"/>
+      <path d="M-4,9 L-10,20 M4,9 L11,19" stroke="#1e242b" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M-6,-5 L-15,-12 M6,-5 L14,-11" stroke="#1e242b" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+    <!-- Person closing heavy door -->
+    <g transform="translate(170, 568)">
+      <circle cx="0" cy="-24" r="8.5" fill="#f7d5b5"/>
+      <path d="M-7,-14 L7,-14 L10,12 L-10,12 Z" fill="#7c3f58"/>
+      <path d="M7,-8 L18,-10" stroke="#1e242b" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- ROCKY CAVE (Głęboka, ciemna jaskinia — Right-Center, x~650..870, y~305..525) -->
+  <g id="dragon-cave" stroke="#1e242b" stroke-width="2.6" stroke-linejoin="round">
+    <path d="M595 495 L635 352 Q725 288 835 335 L895 495 Z" fill="url(#caveRock)"/>
+    <!-- Dark deep cave opening -->
+    <path d="M645 495 C648 378 708 345 758 348 C812 350 845 395 850 495 Z" fill="#181c22"/>
+    <path d="M672 495 C676 410 714 380 756 382 C792 384 818 420 822 495 Z" fill="#0d1014" stroke="none"/>
+  </g>
+
+  <!-- THE WAWEL DRAGON (Wielki, zielony smok — Right-Center, x~755, y~445) -->
+  <g id="smok-wawelski" filter="url(#softShadow)" stroke="#162818" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Long scaly tail (długi ogon) -->
+    <path d="M845 486 C905 512 955 485 980 442 C962 498 925 544 838 518 Z" fill="url(#dragonBody)"/>
+    <!-- Spikes on tail -->
+    <polygon points="892,498 902,482 910,496" fill="#d97706"/>
+    <polygon points="932,484 944,468 948,482" fill="#d97706"/>
+    <!-- Big bat-like wings (wielkie skrzydła) -->
+    <path d="M782 406 C815 318 902 288 948 312 C914 342 898 372 894 404 C862 392 835 404 812 426 Z" fill="#3a7a3e"/>
+    <path d="M782 406 L915 322 M792 414 L895 362 M802 420 L862 395" stroke="#162818" stroke-width="2"/>
+    <path d="M760 402 C735 326 675 304 640 326 C670 350 684 378 692 408 C716 398 738 408 754 424 Z" fill="#2d6331"/>
+    <!-- Dragon Body & Belly -->
+    <ellipse cx="786" cy="466" rx="68" ry="44" fill="url(#dragonBody)"/>
+    <path d="M736 472 Q776 508 828 482 Q782 492 736 472 Z" fill="#d9e59a" stroke="none"/>
+    <!-- Legs & Claws -->
+    <path d="M742 496 L728 534 L752 534 L760 502 Z" fill="#3b7a3f"/>
+    <path d="M812 498 L826 534 L848 534 L836 500 Z" fill="#3b7a3f"/>
+    <!-- Neck & Roaring Head -->
+    <path d="M736 445 C714 422 708 394 720 374 C736 356 765 366 774 390 C780 412 770 436 756 448 Z" fill="url(#dragonBody)"/>
+    <!-- Dragon Head & Open Jaws with Sharp Teeth (ostre zęby) -->
+    <path d="M726 372 L674 366 L678 384 L718 392 Z" fill="#4c9145"/>
+    <path d="M722 392 L676 404 L682 418 L730 408 Z" fill="#3b7a3f"/>
+    <!-- Sharp white teeth -->
+    <polygon points="682,384 686,394 691,385" fill="#ffffff" stroke="#162818" stroke-width="1.3"/>
+    <polygon points="695,386 699,396 704,388" fill="#ffffff" stroke="#162818" stroke-width="1.3"/>
+    <polygon points="708,389 712,398 716,390" fill="#ffffff" stroke="#162818" stroke-width="1.3"/>
+    <polygon points="685,402 689,393 693,401" fill="#ffffff" stroke="#162818" stroke-width="1.3"/>
+    <polygon points="700,399 704,391 708,398" fill="#ffffff" stroke="#162818" stroke-width="1.3"/>
+    <!-- Fierce Yellow Eye & Horns -->
+    <circle cx="716" cy="376" r="5.5" fill="#facc15"/>
+    <circle cx="714" cy="376" r="2.2" fill="#111827" stroke="none"/>
+    <polygon points="732,366 746,348 746,370" fill="#d97706"/>
+
+    <!-- HOT ORANGE FIRE BREATH (Gorący ogień — x~555..672, y~365..418) -->
+    <path d="M674 388 C638 358 588 352 542 374 C570 384 562 394 532 404 C578 424 636 420 676 398 Z" fill="url(#fireGrad)" stroke="#9a3412" stroke-width="2"/>
+    <path d="M668 390 C638 374 606 376 576 390 C606 404 638 406 668 394 Z" fill="#fef08a" stroke="none"/>
+  </g>
+
+  <!-- GREEN MEADOW WITH WHITE SHEEP (Białe owce na zielonym polu — Far Right, x~965..1145, y~490..615) -->
+  <g id="white-sheep" stroke="#1e242b" stroke-width="2" stroke-linejoin="round">
+    <!-- Sheep 1 -->
+    <g transform="translate(1035, 530)">
+      <line x1="-14" y1="14" x2="-16" y2="30" stroke="#1e242b" stroke-width="3"/>
+      <line x1="12" y1="14" x2="14" y2="30" stroke="#1e242b" stroke-width="3"/>
+      <circle cx="-12" cy="0" r="14" fill="#ffffff"/>
+      <circle cx="2" cy="-6" r="15" fill="#ffffff"/>
+      <circle cx="15" cy="2" r="13" fill="#ffffff"/>
+      <circle cx="2" cy="8" r="14" fill="#ffffff"/>
+      <ellipse cx="26" cy="-2" rx="9" ry="7" fill="#334155"/>
+      <circle cx="29" cy="-4" r="1.8" fill="#ffffff" stroke="none"/>
+    </g>
+    <!-- Sheep 2 -->
+    <g transform="translate(1115, 575)">
+      <line x1="-12" y1="12" x2="-14" y2="26" stroke="#1e242b" stroke-width="3"/>
+      <line x1="10" y1="12" x2="12" y2="26" stroke="#1e242b" stroke-width="3"/>
+      <circle cx="-10" cy="0" r="12" fill="#ffffff"/>
+      <circle cx="2" cy="-5" r="13" fill="#ffffff"/>
+      <circle cx="13" cy="2" r="11" fill="#ffffff"/>
+      <circle cx="2" cy="7" r="12" fill="#ffffff"/>
+      <ellipse cx="23" cy="-2" rx="8" ry="6" fill="#334155"/>
+      <circle cx="26" cy="-3" r="1.6" fill="#ffffff" stroke="none"/>
+    </g>
+    <!-- Sheep 3 (smaller, further back) -->
+    <g transform="translate(1078, 468) scale(0.82)">
+      <line x1="-12" y1="12" x2="-14" y2="26" stroke="#1e242b" stroke-width="3"/>
+      <line x1="10" y1="12" x2="12" y2="26" stroke="#1e242b" stroke-width="3"/>
+      <circle cx="-10" cy="0" r="12" fill="#ffffff"/>
+      <circle cx="2" cy="-5" r="13" fill="#ffffff"/>
+      <circle cx="13" cy="2" r="11" fill="#ffffff"/>
+      <ellipse cx="22" cy="-1" rx="8" ry="6" fill="#334155"/>
+    </g>
+  </g>
+</svg>

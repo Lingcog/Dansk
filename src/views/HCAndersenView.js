@@ -1,9 +1,14 @@
 import { getTranslation, getLang } from '../utils/i18n.js';
 import { hcAndersenStories } from '../data/hc_andersen_stories.js';
+import { smokWawelskiStory } from '../data/smok_wawelski_story.js';
 import { renderKlodsHansFinaleActivities } from '../components/KlodsHansFinaleActivities.js';
 import { renderGrantraeetReflectionPanel } from '../components/GrantraeetReflectionPanel.js';
 import { createSentence1VisualLab, SENTENCE_1_VISUAL_NODES, SCENE_2_VISUAL_NODES, findVisualNodeForBrotherToken, findSentence2NodeByToken, findDel1VisualNodeByToken, findDel2VisualNodeByToken } from '../components/KlodsHansVisualSentence1Lab.js';
 import { GRANTRAEET_VISUAL_NODES, findGrantraeetVisualNode } from '../components/GrantraeetVisualLab.js';
+import { SMOK_WAWELSKI_VISUAL_NODES, findSmokWawelskiVisualNode } from '../components/SmokWawelskiVisualLab.js';
+import { renderPolishGrammarDiagram } from '../components/SmokWawelskiGrammarDiagrams.js';
+import { renderSmokWawelskiHverdagWorkshop } from '../components/SmokWawelskiHverdagWorkshop.js';
+import { renderGrantraeetNutidenWorkshop } from '../components/GrantraeetNutidenWorkshop.js';
 import { createSentencePartsLab } from '../components/KlodsHansSentencePartsLab.js';
 import { createKeySentenceBridge } from '../components/KlodsHansKeySentenceBridge.js';
 import { allNounsRegistry, wordToNounKey, openNounQuickPeekModal } from '../utils/nounQuickPeekModal.js';
@@ -160,16 +165,21 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
     let completedScenes = {};
     let isInitialHcRender = true;
 
+    const isLocalhostHost = typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
+    const availableStories = isLocalhostHost ? [...hcAndersenStories, smokWawelskiStory] : hcAndersenStories;
+
     const rawSubPath = String(extraData?.subPath || '').trim().toLowerCase();
     if (rawSubPath) {
         const parts = rawSubPath.split('/').filter(Boolean);
         const seg1 = parts[0];
         const seg2 = parts[1] || '';
-        const matchedStory = hcAndersenStories.find(s => s.id === seg1);
+        const matchedStory = availableStories.find(s => s.id === seg1);
         if (matchedStory) {
             activeStoryId = matchedStory.id;
             if (seg2 === 'talemaader') {
                 activeStorySubView = 'talemaader';
+            } else if ((seg2 === 'hverdag' || seg2 === 'nutiden') && (matchedStory.id === 'smok_wawelski' || matchedStory.id === 'grantraeet')) {
+                currentStepIdx = matchedStory.sections?.length || 1;
             } else if (seg2) {
                 const delMatch = seg2.match(/^(?:del[-_]?)?(\d+)$/);
                 if (delMatch) {
@@ -184,8 +194,15 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         const lang = getLang() || 'da';
         let targetHash = `#/${lang}/hc_andersen_eventyr`;
         if (activeStoryId) {
+            const activeStoryObj = availableStories.find(s => s.id === activeStoryId);
+            const isSmokHverdag = activeStoryId === 'smok_wawelski' && currentStepIdx === (activeStoryObj?.sections?.length || 1);
+            const isGrantraeetNutiden = activeStoryId === 'grantraeet' && currentStepIdx === (activeStoryObj?.sections?.length || 3);
             if (activeStorySubView === 'talemaader') {
                 targetHash += `/${activeStoryId}/talemaader`;
+            } else if (isSmokHverdag) {
+                targetHash += `/${activeStoryId}/hverdag`;
+            } else if (isGrantraeetNutiden) {
+                targetHash += `/${activeStoryId}/nutiden`;
             } else {
                 targetHash += `/${activeStoryId}/del-${currentStepIdx + 1}`;
             }
@@ -214,7 +231,8 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
 
         const cleanText = text.replace(/»|«|“|”/g, '').trim();
         const utterance = new SpeechSynthesisUtterance(cleanText);
-        utterance.lang = 'da-DK';
+        const currentStoryObj = availableStories.find(s => s.id === activeStoryId);
+        utterance.lang = currentStoryObj?.speechLang || 'da-DK';
         utterance.rate = 0.88; // lidt roligere læsetempo, optimalt til sproglæring
 
         utterance.onend = () => {
@@ -292,8 +310,6 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         }
     }
 
-    const availableStories = hcAndersenStories;
-
     function renderView() {
         syncHcUrl(!isInitialHcRender);
         isInitialHcRender = false;
@@ -337,13 +353,15 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         const orderedStories = [...availableStories].sort((a, b) => {
             if (a.id === 'grantraeet') return -1;
             if (b.id === 'grantraeet') return 1;
+            if (a.id === 'smok_wawelski') return -1;
+            if (b.id === 'smok_wawelski') return 1;
             return 0;
         });
 
         const lockSvg = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>`;
 
         orderedStories.forEach(story => {
-            const isLockedStory = story.id !== 'grantraeet';
+            const isLockedStory = story.id !== 'grantraeet' && story.id !== 'smok_wawelski';
             const card = document.createElement('div');
             card.className = `hc-story-card${isLockedStory ? ' is-locked' : ''}`;
             card.dataset.storyId = story.id;
@@ -365,7 +383,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     <div class="hc-card-badges">
                         ${isLockedStory
                             ? `<span class="hc-locked-tag">${lockSvg}<span>Kommer senere</span></span>`
-                            : `${story.hasWimmelbilder ? `<span class="hc-wimmel-tag">${isEn ? '3 Wimmelbuch scenes' : '3 Vrimlebilleder'}</span>` : ''}`
+                            : `${story.hasWimmelbilder ? `<span class="hc-wimmel-tag">${story.id === 'smok_wawelski' ? 'Polsk · Del 1 · Localhost' : (isEn ? '3 Wimmelbuch scenes' : '3 Vrimlebilleder')}</span>` : ''}`
                         }
                         <span class="hc-level-tag">${story.level}</span>
                         <span class="hc-time-tag">${story.readingTime}</span>
@@ -427,6 +445,8 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         if (readingMode === 'steps') {
             const hasFinale = false;
             const finaleStepIdx = story.sections.length;
+            const hasHverdagWorkshop = story.id === 'smok_wawelski' || story.id === 'grantraeet';
+            const hverdagStepIdx = story.sections.length;
 
             // Navigation pills for steps
             const stepNav = document.createElement('div');
@@ -443,6 +463,19 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 stepNav.appendChild(stepBtn);
             });
 
+            if (hasHverdagWorkshop) {
+                const hverdagPill = document.createElement('button');
+                hverdagPill.type = 'button';
+                hverdagPill.className = `hc-step-pill ${currentStepIdx === hverdagStepIdx ? 'active' : ''}`;
+                hverdagPill.innerHTML = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px; margin-right:0.35rem;"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>Fra eventyr til nutiden`;
+                hverdagPill.onclick = () => {
+                    stopSpeech();
+                    currentStepIdx = hverdagStepIdx;
+                    renderView();
+                };
+                stepNav.appendChild(hverdagPill);
+            }
+
             if (hasFinale) {
                 const finalePill = document.createElement('button');
                 finalePill.className = `hc-step-pill finale-step ${currentStepIdx === finaleStepIdx ? 'active' : ''}`;
@@ -456,7 +489,16 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             }
             sectionsContainer.appendChild(stepNav);
 
-            if (hasFinale && currentStepIdx === finaleStepIdx) {
+            if (hasHverdagWorkshop && currentStepIdx === hverdagStepIdx) {
+                const workshopHost = document.createElement('div');
+                workshopHost.className = 'hc-hverdag-workshop-host';
+                if (story.id === 'grantraeet') {
+                    renderGrantraeetNutidenWorkshop(workshopHost);
+                } else {
+                    renderSmokWawelskiHverdagWorkshop(workshopHost);
+                }
+                sectionsContainer.appendChild(workshopHost);
+            } else if (hasFinale && currentStepIdx === finaleStepIdx) {
                 // Render Finale Activities
                 const finaleCard = document.createElement('div');
                 finaleCard.className = 'hc-finale-wrapper-card';
@@ -710,7 +752,29 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         if (categories.length === 0) return null;
 
         const appLang = getLang();
-        const grUi = getGrantraeetUi(appLang);
+        const isSmokStory = storyId === 'smok_wawelski';
+        const grUi = isSmokStory
+            ? {
+                tag: 'DA',
+                dir: 'ltr',
+                supportOn: 'Støtte: Til',
+                daOnly: 'Kun polsk',
+                tasksTitle: 'Opgaver til scenen',
+                tasksSubtitle: 'Træn polske ord, ordklasser og sætningsdele fra denne scene:',
+                inTextAbove: 'I teksten ovenfor:'
+            }
+            : getGrantraeetUi(appLang);
+
+        const getTaskSupportForStory = (q) => {
+            if (isSmokStory) {
+                return {
+                    promptSupport: q?.promptEn || '',
+                    optionsSupport: Array.isArray(q?.optionsEn) ? q.optionsEn : null,
+                    explanationSupport: q?.explanationEn || ''
+                };
+            }
+            return getGrantraeetTaskSupport(q, appLang);
+        };
 
         const tasksWrap = document.createElement('div');
         tasksWrap.className = 'hc-section-tasks';
@@ -722,6 +786,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         let activeAdjForm = null; // null | 'grundform' | 'e_form' | 'grad'
         let activeAdvType = null; // null | 'sted' | 'tid' | 'grad_maade' | 'smaaord'
         let activeConnType = null; // null | 'tid' | 'modsaetning' | 'aarsag' | 'tilfoejelse'
+        let activePolishFilter = null; // filter for Polish grammar SVG diagrams
         const currentQuestionIdx = {};
         const catScores = {};
         const userAnswers = {};
@@ -729,7 +794,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
 
         function getShuffledQuestion(catKey, idx, q) {
             const cacheKey = `${catKey}_${idx}`;
-            const taskSupport = getGrantraeetTaskSupport(q, appLang);
+            const taskSupport = getTaskSupportForStory(q);
             const optSupport = taskSupport.optionsSupport;
             if (!shuffledOptionsMap[cacheKey] && Array.isArray(q.options)) {
                 const indices = q.options.map((_, i) => i);
@@ -845,7 +910,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         layer1Wrap.className = 'hc-tasks-layer-1';
         let layer2Wrap = null;
 
-        if (storyId === 'grantraeet' || index === 0 || index === 1) {
+        if (storyId === 'grantraeet' || storyId === 'smok_wawelski' || index === 0 || index === 1) {
             const layerSwitch = document.createElement('div');
             layerSwitch.className = 'hc-task-layer-switch';
             layerSwitch.innerHTML = `
@@ -1043,6 +1108,12 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 if (activeCatKey !== 'sammenhaeng') {
                     activeConnType = null;
                     if (parentCard) delete parentCard.dataset.connTypeFilter;
+                }
+                if (isSmokStory) {
+                    activePolishFilter = null;
+                    if (parentCard) {
+                        parentCard.querySelectorAll('.hc-word-token.hc-pl-diag-match').forEach(el => el.classList.remove('hc-pl-diag-match'));
+                    }
                 }
                 Object.keys(tabButtons).forEach(k => {
                     tabButtons[k].classList.toggle('active', k === activeCatKey);
@@ -2051,7 +2122,32 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             const qIdx = currentQuestionIdx[activeCatKey];
             const activeQ = (qIdx < unlocked.length) ? unlocked[qIdx] : null;
 
-            if (activeCatKey === 'substantiver') {
+            if (isSmokStory && ['substantiver', 'verber', 'adjektiver', 'adverbier', 'sammenhaeng'].includes(activeCatKey)) {
+                const plAttrMap = {
+                    substantiver: 'pl-noun-cat',
+                    verber: 'pl-verb-cat',
+                    adjektiver: 'pl-adj-cat',
+                    adverbier: 'pl-adv-cat',
+                    sammenhaeng: 'pl-conn-cat'
+                };
+                panelHolder.appendChild(renderPolishGrammarDiagram({
+                    catKey: activeCatKey,
+                    activeQ,
+                    activeFilter: activePolishFilter,
+                    getParentCard: () => tasksWrap.closest('.hc-section-card'),
+                    onSelectFilter: (nextVal) => {
+                        activePolishFilter = nextVal;
+                        const parentCard = tasksWrap.closest('.hc-section-card');
+                        if (parentCard) {
+                            parentCard.querySelectorAll('.hc-word-token.hc-pl-diag-match').forEach(el => el.classList.remove('hc-pl-diag-match'));
+                            if (nextVal && plAttrMap[activeCatKey]) {
+                                parentCard.querySelectorAll(`.hc-word-token[data-${plAttrMap[activeCatKey]}="${nextVal}"]`).forEach(el => el.classList.add('hc-pl-diag-match'));
+                            }
+                        }
+                        renderActivePanel();
+                    }
+                }));
+            } else if (activeCatKey === 'substantiver') {
                 panelHolder.appendChild(renderNounDefinitenessDiagram(activeQ));
             } else if (activeCatKey === 'verber') {
                 panelHolder.appendChild(renderVerbTenseDiagram(activeQ));
@@ -2139,12 +2235,14 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             `;
             panel.appendChild(headerRow);
 
-            const useModelB = (storyId === 'grantraeet');
+            const useModelB = (storyId === 'grantraeet' || storyId === 'smok_wawelski');
 
             if ((catData.desc || catData.descEn) && qIdx === 0) {
                 const descP = document.createElement('div');
                 descP.className = 'hc-task-cat-desc';
-                const localizedCatDesc = getGrantraeetCatDesc(index, activeCatKey, catData.descEn, appLang);
+                const localizedCatDesc = isSmokStory
+                    ? (catData.descEn || '')
+                    : getGrantraeetCatDesc(index, activeCatKey, catData.descEn, appLang);
                 if (useModelB && localizedCatDesc) {
                     descP.innerHTML = `
                         <div class="hc-model-b-da">${catData.desc || localizedCatDesc}</div>
@@ -2161,10 +2259,12 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
 
             // Question prompt with audio button (+ støttelinje på brugerens sprog + lille billed-anker fra forklaringsboksen)
             const findVisualAnchorForQuestion = (q, catKey) => {
-                if ((storyId !== 'grantraeet' && index !== 0 && index !== 1) || catKey === 'detektiv' || !q || !q.prompt) return null;
+                if ((storyId !== 'grantraeet' && storyId !== 'smok_wawelski' && index !== 0 && index !== 1) || catKey === 'detektiv' || !q || !q.prompt) return null;
                 const nodePool = storyId === 'grantraeet'
                     ? GRANTRAEET_VISUAL_NODES.filter(n => n.scene === index && n.leftImg)
-                    : (index === 1 ? SCENE_2_VISUAL_NODES : SENTENCE_1_VISUAL_NODES);
+                    : (storyId === 'smok_wawelski'
+                        ? SMOK_WAWELSKI_VISUAL_NODES.filter(n => n.scene === index && n.leftImg)
+                        : (index === 1 ? SCENE_2_VISUAL_NODES : SENTENCE_1_VISUAL_NODES));
                 const STOP_WORDS = new Set([
                     'en', 'et', 'den', 'det', 'de', 'er', 'var', 'og', 'i', 'på', 'til', 'af', 'at',
                     'som', 'der', 'har', 'kan', 'vil', 'skal', 'jeg', 'du', 'han', 'hun', 'vi',
@@ -2225,7 +2325,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
                 .replace(/\*(.*?)\*/g, '<em>$1</em>');
 
-            const taskSupport = getGrantraeetTaskSupport(currentQ, appLang);
+            const taskSupport = getTaskSupportForStory(currentQ);
             const promptBox = document.createElement('div');
             promptBox.className = 'hc-task-prompt-box';
             const promptSupportHtml = taskSupport.promptSupport
@@ -2820,16 +2920,25 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                                 nextWordToken
                             });
                             if (ct) tokenBtn.dataset.connType = ct;
+                            if (token.plNoun) tokenBtn.dataset.plNounCat = token.plNoun;
+                            if (token.plVerb) tokenBtn.dataset.plVerbCat = token.plVerb;
+                            if (token.plAdj) tokenBtn.dataset.plAdjCat = token.plAdj;
+                            if (token.plAdv) tokenBtn.dataset.plAdvCat = token.plAdv;
+                            if (token.plConn) tokenBtn.dataset.plConnCat = token.plConn;
                             tokenBtn.textContent = token.text;
                             const isGrantraeetStory = activeStoryId === 'grantraeet';
-                            const brotherNode = isGrantraeetStory ? null : findVisualNodeForBrotherToken(token);
-                            const del1Node = (!isGrantraeetStory && sectionIndex === 0 && i >= 1 && i <= 8) ? findDel1VisualNodeByToken(i, token) : null;
-                            const del2Node = (!isGrantraeetStory && sectionIndex === 1) ? findDel2VisualNodeByToken(token) : null;
-                            const grNode = isGrantraeetStory ? findGrantraeetVisualNode(sectionIndex, token, i, tokenIdx) : null;
-                            if (isGrantraeetStory && !grNode) {
+                            const isSmokStoryActive = activeStoryId === 'smok_wawelski';
+                            const isCustomVisualOnly = isGrantraeetStory || isSmokStoryActive;
+                            const brotherNode = isCustomVisualOnly ? null : findVisualNodeForBrotherToken(token);
+                            const del1Node = (!isCustomVisualOnly && sectionIndex === 0 && i >= 1 && i <= 8) ? findDel1VisualNodeByToken(i, token) : null;
+                            const del2Node = (!isCustomVisualOnly && sectionIndex === 1) ? findDel2VisualNodeByToken(token) : null;
+                            const grNode = isGrantraeetStory
+                                ? findGrantraeetVisualNode(sectionIndex, token, i, tokenIdx)
+                                : (isSmokStoryActive ? findSmokWawelskiVisualNode(sectionIndex, token, i) : null);
+                            if (isCustomVisualOnly && !grNode) {
                                 tokenBtn.classList.add('hc-token-nonclickable');
                             } else {
-                                tokenBtn.title = (!isGrantraeetStory && sectionIndex === 0 && (i === 0 || del1Node)) || del2Node || grNode || brotherNode
+                                tokenBtn.title = (!isCustomVisualOnly && sectionIndex === 0 && (i === 0 || del1Node)) || del2Node || grNode || brotherNode
                                     ? 'Klik for visuel forklaring'
                                     : `${token.type.toUpperCase()}: Klik for detaljer`;
                                 tokenBtn.onclick = (e) => {
@@ -3844,11 +3953,17 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         quizItems.forEach((qItem, qIdx) => {
             const qBox = document.createElement('div');
             qBox.className = 'quiz-question-box';
+            const fmtQuizMd = (s) => (s || '').replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+            const isPolishQuiz = activeStoryId === 'smok_wawelski';
+            const quizSupportHtml = (isPolishQuiz && qItem.questionEn)
+                ? `<div class="hc-task-prompt-support" style="margin-top:0.35rem; margin-left:2rem;"><span class="hc-support-lang-tag">DA</span><span>${fmtQuizMd(qItem.questionEn)}</span></div>`
+                : '';
             qBox.innerHTML = `
                 <div class="quiz-q-title">
                     <span class="q-num">${qIdx + 1}</span>
                     <span>${qItem.question}</span>
                 </div>
+                ${quizSupportHtml}
                 <div class="quiz-options-list">
                     ${qItem.options.map((opt, optIdx) => `
                         <button class="quiz-opt-btn" data-qidx="${qIdx}" data-optidx="${optIdx}">
@@ -3880,13 +3995,16 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     });
 
                     feedbackRow.style.display = 'block';
+                    const explainSupportHtml = (isPolishQuiz && qItem.explanationEn)
+                        ? `<div style="margin-top:0.35rem; opacity:0.9;"><span class="hc-support-lang-tag">DA</span> ${fmtQuizMd(qItem.explanationEn)}</div>`
+                        : '';
                     if (isCorrect) {
                         score++;
                         feedbackRow.className = 'quiz-feedback-row success';
-                        feedbackRow.innerHTML = `<span style="margin-right:0.35rem;">${SVG_CHECK}</span> <strong>${isEn ? 'Correct!' : 'Rigtigt!'}</strong> ${qItem.explanation}`;
+                        feedbackRow.innerHTML = `<span style="margin-right:0.35rem;">${SVG_CHECK}</span> <strong>${isEn ? 'Correct!' : 'Rigtigt!'}</strong> ${qItem.explanation}${explainSupportHtml}`;
                     } else {
                         feedbackRow.className = 'quiz-feedback-row error';
-                        feedbackRow.innerHTML = `<span style="margin-right:0.35rem;">${SVG_CROSS}</span> <strong>${isEn ? 'Not quite right.' : 'Ikke helt.'}</strong> ${qItem.explanation}`;
+                        feedbackRow.innerHTML = `<span style="margin-right:0.35rem;">${SVG_CROSS}</span> <strong>${isEn ? 'Not quite right.' : 'Ikke helt.'}</strong> ${qItem.explanation}${explainSupportHtml}`;
                     }
 
                     if (answeredQuestions.size === quizItems.length) {
@@ -5740,7 +5858,8 @@ function injectStyles() {
             border-radius: 6px;
         }
         /* Direkte frase-match i teksten når brugeren klikker en klods i Sætningsdele */
-        .hc-word-token.hc-parts-phrase-match {
+        .hc-word-token.hc-parts-phrase-match,
+        .hc-word-token.hc-pl-diag-match {
             color: #ffffff !important;
             background: rgba(126, 196, 206, 0.34) !important;
             border-bottom: 2.5px solid #7ec4ce !important;

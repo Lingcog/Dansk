@@ -2209,6 +2209,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 .replace(/\*(.*?)\*/g, '<em>$1</em>');
 
             const taskSupport = getGrantraeetTaskSupport(currentQ, appLang);
+            const useModelB = (storyId === 'grantraeet' && index === 0 && activeCatKey === 'substantiver');
             const promptBox = document.createElement('div');
             promptBox.className = 'hc-task-prompt-box';
             const promptSupportHtml = taskSupport.promptSupport
@@ -2220,10 +2221,18 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     <span class="hc-task-visual-anchor-cap">${visualAnchorNode.chipLabel || visualAnchorNode.leftTitle || ''}</span>
                 </button>
             ` : '';
-            promptBox.innerHTML = `
-                <div class="hc-task-prompt-col">
+            const promptColInnerHtml = (useModelB && taskSupport.promptSupport)
+                ? `
+                    <div class="hc-task-prompt hc-model-b-da">${fmtMiniMd(currentQ.prompt)}</div>
+                    <div class="hc-task-prompt hc-model-b-l1" dir="${grUi.dir}"><span class="hc-support-lang-tag">${grUi.tag}</span><span>${fmtMiniMd(taskSupport.promptSupport)}</span></div>
+                `
+                : `
                     <div class="hc-task-prompt">${fmtMiniMd(currentQ.prompt)}</div>
                     ${promptSupportHtml}
+                `;
+            promptBox.innerHTML = `
+                <div class="hc-task-prompt-col">
+                    ${promptColInnerHtml}
                 </div>
                 ${visualAnchorHtml}
                 <button type="button" class="hc-task-speak-btn" title="${isEn ? 'Listen to question' : 'Lyt til spørgsmålet'}">${SVG_AUDIO}</button>
@@ -2359,14 +2368,23 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
                     .replace(/\*(.*?)\*/g, '<em>$1</em>');
 
+                const feedbackBodyHtml = (useModelB && taskSupport.explanationSupport)
+                    ? `
+                        <span class="hc-model-b-da"><strong>${isCorrect ? 'Rigtigt!' : 'Ikke helt:'}</strong> ${fmtMiniMd(currentQ.explanation)}</span>
+                        <span class="hc-model-b-l1" dir="${grUi.dir}"><span class="hc-support-lang-tag">${grUi.tag}</span><span><strong>${isCorrect ? (isEn ? 'Correct!' : 'Rigtigt!') : (isEn ? 'Not quite:' : 'Ikke helt:')}</strong> ${fmtMiniMd(taskSupport.explanationSupport)}</span></span>
+                    `
+                    : `
+                        <strong>${isCorrect ? (isEn ? 'Correct!' : 'Rigtigt!') : (isEn ? 'Not quite:' : 'Ikke helt:')}</strong>
+                        <span>${fmtMiniMd(currentQ.explanation)}</span>
+                        ${taskSupport.explanationSupport ? `<div class="hc-task-fb-support" dir="${grUi.dir}"><span class="hc-support-lang-tag">${grUi.tag}</span><span>${fmtMiniMd(taskSupport.explanationSupport)}</span></div>` : ''}
+                    `;
+
                 feedbackWrap.innerHTML = `
                     <div class="hc-task-feedback ${isCorrect ? 'correct' : 'incorrect'}">
                         <div style="display: flex; align-items: flex-start; gap: 0.6rem;">
                             <span style="font-size: 1.2rem; display: inline-flex; align-items: center;">${isCorrect ? SVG_CHECK : SVG_INFO}</span>
                             <div class="hc-task-feedback-text">
-                                <strong>${isCorrect ? (isEn ? 'Correct!' : 'Rigtigt!') : (isEn ? 'Not quite:' : 'Ikke helt:')}</strong>
-                                <span>${fmtMiniMd(currentQ.explanation)}</span>
-                                ${taskSupport.explanationSupport ? `<div class="hc-task-fb-support" dir="${grUi.dir}"><span class="hc-support-lang-tag">${grUi.tag}</span><span>${fmtMiniMd(taskSupport.explanationSupport)}</span></div>` : ''}
+                                ${feedbackBodyHtml}
                                 ${!isCorrect && mirroredDiagram ? `<div class="hc-mirror-cue">↑ ${isEn ? 'See the highlighted rule in the diagram above' : 'Se reglen fremhævet i diagrammet ovenfor'}</div>` : ''}
                             </div>
                         </div>
@@ -5279,8 +5297,21 @@ function injectStyles() {
         .hc-section-tasks[data-support-mode="da-only"] .hc-task-prompt-support,
         .hc-section-tasks[data-support-mode="da-only"] .hc-task-fb-support,
         .hc-section-tasks[data-support-mode="da-only"] .hc-diagram-support,
-        .hc-section-tasks[data-support-mode="da-only"] .hc-option-support {
+        .hc-section-tasks[data-support-mode="da-only"] .hc-option-support,
+        .hc-section-tasks[data-support-mode="da-only"] .hc-model-b-l1 {
             display: none !important;
+        }
+        .hc-section-tasks[data-support-mode="on"] .hc-model-b-da {
+            display: none !important;
+        }
+        .hc-model-b-l1 {
+            display: inline-flex;
+            align-items: baseline;
+            gap: 0.45rem;
+            line-height: 1.5;
+        }
+        .hc-model-b-l1 .hc-support-lang-tag {
+            flex-shrink: 0;
         }
         /* Lille billed-anker fra forklaringsboksen i grammatikopgaverne */
         .hc-task-visual-anchor {

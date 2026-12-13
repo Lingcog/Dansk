@@ -74,14 +74,14 @@ export const grantraeetEn = {
       "e": "On a cold December day, the men fell the young fir tree and load it onto the wagon."
     },
     "gr1_s1": {
-      "p": "Why does the very first sentence use the **definite form** (*skoven*) even though it has not been mentioned before?",
+      "p": "The fairy tale opens with »Ude i **skoven**…« — the very first sentence already uses the **definite form** (*bestemt form*: *skoven*), even though the forest has not been mentioned before. Why?",
       "o": [
         "It is a literary trick: the author pulls us straight into the scene because everyone knows **en skov**",
         "Because the word must always be in the definite form in Danish",
         "Because there are many **skove** in the sentence",
         "Because 'skoven' is an *et*-word"
       ],
-      "e": "Using the **definite form** (*skoven*) right away is a classic storytelling trick: everyone knows **en skov**, pulling the reader straight into the scene."
+      "e": "Using the **definite form** (*bestemt form*: *skoven*) right away is a classic storytelling trick: everyone knows **en skov**, pulling the reader straight into the scene."
     },
     "gr1_s2": {
       "p": "Why does the author switch to the **indefinite form** (*et lille, smukt grantræ*) right after *Ude i skoven*?",
@@ -94,8 +94,8 @@ export const grantraeetEn = {
       "e": "When a new character or object is introduced for the first time, Danish uses the **indefinite form** (*et lille, smukt grantræ*)."
     },
     "gr1_s3": {
-      "p": "The first time we meet a new character, Danish uses the **indefinite form** (*en lille hare*). In the next sentence we know the character and switch to the **definite form**. Which follow-up sentence is correct?",
-      "e": "Once the character (*en hare*) is known, Danish switches to the definite form (**Haren** — since *hare* is an *en*-word)."
+      "p": "The first time we meet a new character, Danish uses the **indefinite form** (*ubestemt form*: *en lille hare*). In the next sentence we know the character and switch to the **definite form** (*bestemt form*). Which follow-up sentence is correct?",
+      "e": "Once the character (*en hare*) is known, Danish switches to the definite form (*bestemt form*): **Haren** — since *hare* is an *en-ord*."
     },
     "gr1_s4": {
       "p": "Why is *sneen* in the **definite form** while *en lille hare* is in the **indefinite form** in sentence 6?",
@@ -108,20 +108,20 @@ export const grantraeetEn = {
       "e": "**sneen** is a familiar part of winter (**definite**), whereas **en lille hare** enters the scene as something new (**indefinite**)."
     },
     "gr1_s5": {
-      "p": "What is the **definite singular** form of **et grantræ**?",
-      "e": "**et grantræ** is a neuter noun (*et*-word), so **-et** attaches to the end: **grantræet**."
+      "p": "How do you inflect **et grantræ** in the **definite singular** (*bestemt form, ental*)?",
+      "e": "**et grantræ** is a neuter noun (*et-ord*). In the definite form (*bestemt form*), **-et** moves to the end: **grantræet**."
     },
     "gr1_s6": {
-      "p": "Which row shows the complete inflection of **et år** (singular → definite → plural → definite plural)?",
-      "e": "Short neuter nouns like **et år** and **et bær** take no ending in the indefinite plural: *et år → tre år → årene*."
+      "p": "Short *et-ord* like **et bær** (sentence 4) stay the same in the indefinite plural (*ubestemt flertal*: *et bær → mange bær*). Which row shows the correct inflection of **et år** (sentence 7)?",
+      "e": "Short *et-ord* like **et år** and **et bær** take no ending in the indefinite plural (*ubestemt flertal*): *et år → tre år → årene*."
     },
     "gr1_s7": {
-      "p": "What are the **indefinite singular** forms of the irregular plurals **børn** and **mænd**?",
-      "e": "Both **et barn → børn** and **en mand → mænd** have irregular vowel-change plurals."
+      "p": "In sentence 4 we meet **børn** and in sentence 10 some **mænd**. What are the **indefinite singular** forms (*ubestemt ental*) of **børn** and **mænd**?",
+      "e": "Both **et barn → børn** and **en mand → mænd** have irregular plurals (*uregelmæssigt flertal*) with a vowel change."
     },
     "gr1_s8": {
-      "p": "Which row shows the complete inflection of **en hare**?",
-      "e": "*En*-words ending in *-e* inflect regularly: **en hare → haren → harer → harerne**."
+      "p": "Which row shows the complete inflection (*bøjning*: *ubestemt → bestemt → flertal → bestemt flertal*) of **en hare**?",
+      "e": "*En-ord* ending in *-e* inflect regularly: **en hare → haren → harer → harerne**."
     },
     "gr1_v1": {
       "p": "Fairy tales are normally told in the **past tense** (completed in the past, e.g. *voksede, kom, sagde*). Here the sentence is in the present tense: »Ude i skoven står der et lille grantræ, og det har en god plads.« How should it be in the **past tense**?",
@@ -606,20 +606,20 @@ export const grantraeetEn = {
       "e": "The boy performs the action → subject form **Han**."
     },
     "gr1_s9": {
-      "p": "Which of these nouns from Scene 1 is an *et*-word (neuter)?",
-      "e": "**et grantræ** is a neuter noun (*et*-word). The others are *en*-words: *en vogn*, *en stue*, and *en sol*."
+      "p": "In Scene 1 we meet **en skov**, **en plads**, and **en hare** (*en-ord*), as well as **et år** (*et-ord*). Which of these words from the scene is also an **et-ord** (*intetkøn*)?",
+      "e": "**et grantræ** is a neuter noun (*et-ord* / *intetkøn*). The others are *en-ord*: *en vogn*, *en stue*, and *en sol*."
     },
     "gr1_s10": {
-      "p": "In Danish compound nouns, the **last part** determines the gender (*et træ → et grantræ*, *en dag → en decemberdag*). Which articles do **fyrretræ** and **solstråle** take?",
-      "e": "*et træ* gives **et fyrretræ**, and *en stråle* gives **en solstråle** — the final part always decides the gender."
+      "p": "In Danish compound nouns (*sammensatte ord*), the **last part** (*sidste led*) decides the gender (*et træ → et grantræ*, *en dag → en decemberdag*). Which articles (*kendeord*) do **fyrretræ** and **solstråle** take?",
+      "e": "*et træ* gives **et fyrretræ**, and *en stråle* gives **en solstråle** — the last part (*sidste led*) always decides the gender."
     },
     "gr1_s11": {
-      "p": "Danish uses no indefinite article (*en / et*) before uncountable nouns (*sne, vand*) or indefinite plurals (*træer, fugle*). Which sentence is correct in Danish?",
-      "e": "**solskin** and **luft** are uncountable mass nouns, and **børn** and **bær** are indefinite plurals — all four take no *en / et*."
+      "p": "Danish uses no indefinite article (*en / et*) before uncountable nouns (*utællelige ord*: *sne, vand*) and indefinite plurals (*ubestemt flertal*: *træer, fugle*). Which sentence about the scene is correct?",
+      "e": "**solskin** and **luft** are uncountable nouns (*utællelige ord*), and **børn** and **bær** are indefinite plurals (*ubestemt flertal*) — all four take no *en / et*."
     },
     "gr1_s12": {
-      "p": "When a definite noun gets an adjective in front, definiteness moves to *den / det / de* and the noun drops its ending (*grantræet → det lille grantræ*). How do you put **mørk** before *skoven* and **gammel** before *træerne*?",
-      "e": "Danish avoids double definiteness: *skoven* → **den mørke skov**, and *træerne* → **de gamle træer**."
+      "p": "When a definite noun (*bestemt navneord*) gets an adjective in front, definiteness moves to *den / det / de* and the noun drops its ending (*grantræet → det lille grantræ*). How do you put **mørk** before *skoven* and **gammel** before *træerne*?",
+      "e": "Danish avoids double definiteness (*dobbeltbestemthed*): *skoven* → **den mørke skov**, and *træerne* → **de gamle træer**."
     },
     "gr1_v7": {
       "p": "Which of these verbs from Scene 1 is in the **present tense** (happening right now)?",

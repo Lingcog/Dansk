@@ -37,7 +37,7 @@ export const grantraeetG3 = {
     },
     "catDescs": {
       "s1_detektiv": "د ځنګل په انځور کې درې زماني تختو ته وګورئ او په ډنمارکي ځواب ورکړئ:",
-      "s1_substantiver": "پوښتنې ۱–۴ تمرین کوي چې ولې متن معلومه یا نامعلومه بڼه کاروي. پوښتنې ۵–۸ د اسمونو ګردان تمرین کوي:",
+      "s1_substantiver": "په ۱ صحنه کې اسمونه تمرین کړئ — له جنس او ګردان څخه تر مرکبو اسمونو، بې‌اداته اسمونو او معلومې بڼې پورې:",
       "s1_verber": "پورتنۍ زماني کرښه وکاروئ ترڅو په ۱ صحنه کې تېره زمانه، نږدې تېره زمانه، اوسنۍ زمانه، امريه او مجهول تمرین کړئ:",
       "s1_adjektiver": "پورتنی د صفتونو ډیاګرام وکاروئ ترڅو په ۱ صحنه کې اصلي بڼه، -t، -e او پرتله تمرین کړئ:",
       "s1_adverbier": "پورتنی د ۴ رولونو ډیاګرام وکاروئ (ځای، وخت، درجه او طریقه، کوچنۍ کلمې) په ۱ صحنه کې:",
@@ -131,6 +131,40 @@ export const grantraeetG3 = {
       "gr1_s8": {
         "p": "کومه کرښه د **en hare** بشپړ ګردان ښيي؟",
         "e": "هغه *en*-کلمې چې په *-e* پای ته رسېږي په منظم ډول ګردانېږي: **en hare → haren → harer → harerne**."
+      },
+      "gr1_s9": {
+        "p": "د ۱ صحنې له دې اسمونو څخه کوم یو یوه *et*-کلمه (خنثی جنس) ده؟",
+        "e": "**et grantræ** یو خنثی اسم (*et*-کلمه) دی. نورې *en*-کلمې دي: *en skov*، *en plads*، او *en hare*."
+      },
+      "gr1_s10": {
+        "p": "په ۱ صحنه کې موږ له مرکبو اسمونو سره مخ کېږو لکه **et grantræ**، **fyrretræer**، **solstrålerne**، او **en decemberdag**. په ډنمارکي کې د یوه مرکب اسم جنس (*en* یا *et*) څه شی ټاکي؟",
+        "o": [
+          "د کلمې وروستۍ برخه (*et træ* → *et grantræ*؛ *en dag* → *en decemberdag*)",
+          "د کلمې لومړۍ برخه",
+          "ټول مرکب اسمونه تل *et*-کلمې دي",
+          "ټول مرکب اسمونه تل *en*-کلمې دي"
+        ],
+        "e": "په ډنمارکي مرکبو اسمونو کې تل **وروستۍ برخه** جنس او ګردان ټاکي: *et træ → et grantræ*، *en dag → en decemberdag*، *en stråle → solstrålerne*."
+      },
+      "gr1_s11": {
+        "p": "ولې په ۲ او ۴ جملو کې د **solskin**، **frisk luft**، **børn**، **kurve**، او **bær** مخکې هېڅ *en* یا *et* نشته؟",
+        "o": [
+          "ځکه نه شمېرل کېدونکي اسمونه (*solskin, luft*) او نامعلومه جمع (*børn, kurve, bær*) په ډنمارکي کې نامعلوم تعریف کوونکی نه اخلي",
+          "ځکه دا ټول په معلومه بڼه کې دي",
+          "ځکه 'solskin' او 'luft' فعلونه دي",
+          "ځکه له *med* وروسته هېڅکله *en* یا *et* نه کارول کېږي"
+        ],
+        "e": "ډنمارکي د **نه شمېرل کېدونکو اسمونو** (*solskin, luft, sne*) یا **نامعلومې جمعې** (*børn, kurve, bær*) مخکې هېڅ نامعلوم تعریف کوونکی نه کاروي."
+      },
+      "gr1_s12": {
+        "p": "ولې په **det lille grantræ** کې *-et* پایله ورکېږي (او په **den varme sol** کې *-en*، په **de gamle træer** کې *-ene*)؟",
+        "o": [
+          "کله چې یو صفت مخکې راشي، معلوموالی مخکې *den/det/de* ته ځي، او اسم په نامعلومه بڼه کې پاتې کېږي",
+          "ځکه 'det lille grantræ' نامعلوم دی",
+          "ځکه 'grantræ' نه شي کولای *-et* پایله واخلي",
+          "ځکه 'det' یوازې په جمع کې کارول کېږي"
+        ],
+        "e": "ډنمارکي له دوه‌ګوني معلوموالي څخه ډډه کوي: **grantræet** → **det lille grantræ**، **solen** → **den varme sol**، **træerne** → **de gamle træer**."
       },
       "gr1_v1": {
         "p": "**stod**، **havde** او **voksede** پر زماني کرښه په کومه زمانه کې دي — او ولې؟",
@@ -1179,7 +1213,7 @@ export const grantraeetG3 = {
     },
     "catDescs": {
       "s1_detektiv": "Посмотрите на три временные панели на иллюстрации леса и ответьте по-датски:",
-      "s1_substantiver": "Вопросы 1–4 тренируют, ПОЧЕМУ в тексте используется определённая или неопределённая форма. Вопросы 5–8 тренируют словоизменение существительных:",
+      "s1_substantiver": "Тренируйте существительные в Сцене 1 — от рода и словоизменения до сложных существительных, существительных без артикля и определённости:",
       "s1_verber": "Используйте временную шкалу выше, чтобы потренировать прошедшее время, перфект, настоящее время, повелительное наклонение и пассив в Сцене 1:",
       "s1_adjektiver": "Используйте диаграмму прилагательных выше, чтобы потренировать начальную форму, -t, -e и степени сравнения в Сцене 1:",
       "s1_adverbier": "Используйте диаграмму из 4 ролей выше (Место, Время, Степень и образ действия, Маленькие слова) в Сцене 1:",
@@ -1273,6 +1307,40 @@ export const grantraeetG3 = {
       "gr1_s8": {
         "p": "Какая строка показывает полное словоизменение **en hare**?",
         "e": "Слова с *en*, оканчивающиеся на *-e*, изменяются регулярно: **en hare → haren → harer → harerne**."
+      },
+      "gr1_s9": {
+        "p": "Какое из этих существительных из Сцены 1 является словом с *et* (среднего рода)?",
+        "e": "**et grantræ** — существительное среднего рода (слово с *et*). Остальные — слова с *en*: *en skov*, *en plads* и *en hare*."
+      },
+      "gr1_s10": {
+        "p": "В Сцене 1 встречаются сложные существительные, такие как **et grantræ**, **fyrretræer**, **solstrålerne** и **en decemberdag**. Что определяет род (*en* или *et*) сложного существительного в датском языке?",
+        "o": [
+          "Последняя часть слова (*et træ* → *et grantræ*; *en dag* → *en decemberdag*)",
+          "Первая часть слова",
+          "Все сложные существительные всегда являются словами с *et*",
+          "Все сложные существительные всегда являются словами с *en*"
+        ],
+        "e": "В датских сложных существительных род и словоизменение всегда определяет **последняя часть**: *et træ → et grantræ*, *en dag → en decemberdag*, *en stråle → solstrålerne*."
+      },
+      "gr1_s11": {
+        "p": "Почему перед **solskin**, **frisk luft**, **børn**, **kurve** и **bær** в предложениях 2 и 4 нет *en* или *et*?",
+        "o": [
+          "Потому что неисчисляемые существительные (*solskin, luft*) и неопределённое множественное число (*børn, kurve, bær*) в датском языке употребляются без неопределённого артикля",
+          "Потому что все они стоят в определённой форме",
+          "Потому что 'solskin' и 'luft' — это глаголы",
+          "Потому что после *med* никогда не используются *en* или *et*"
+        ],
+        "e": "В датском языке неопределённый артикль не используется перед **неисчисляемыми существительными** (*solskin, luft, sne*) и **неопределённым множественным числом** (*børn, kurve, bær*)."
+      },
+      "gr1_s12": {
+        "p": "Почему окончание *-et* исчезает в **det lille grantræ** (а *-en* в **den varme sol**, *-ene* в **de gamle træer**)?",
+        "o": [
+          "Когда перед существительным стоит прилагательное, определённость переходит на *den/det/de*, а существительное остаётся в неопределённой форме",
+          "Потому что 'det lille grantræ' стоит в неопределённой форме",
+          "Потому что 'grantræ' не может принимать окончание *-et*",
+          "Потому что 'det' используется только во множественном числе"
+        ],
+        "e": "Датский язык избегает двойной определённости: **grantræet** → **det lille grantræ**, **solen** → **den varme sol**, **træerne** → **de gamle træer**."
       },
       "gr1_v1": {
         "p": "В каком времени на временной шкале стоят **stod**, **havde** и **voksede** — и почему?",
@@ -2321,7 +2389,7 @@ export const grantraeetG3 = {
     },
     "catDescs": {
       "s1_detektiv": "Подивіться на три часові панелі на ілюстрації лісу й дайте відповідь данською:",
-      "s1_substantiver": "Запитання 1–4 тренують, ЧОМУ в тексті вжито означену чи неозначену форму. Запитання 5–8 тренують відмінювання іменників:",
+      "s1_substantiver": "Тренуйте іменники у Сцені 1 — від роду та відмінювання до складних іменників, іменників без артикля та означеності:",
       "s1_verber": "Скористайтеся часовою шкалою вище, щоб потренувати минулий час, перфект, теперішній час, наказовий спосіб і пасив у Сцені 1:",
       "s1_adjektiver": "Скористайтеся діаграмою прикметників вище, щоб потренувати початкову форму, -t, -e та ступені порівняння у Сцені 1:",
       "s1_adverbier": "Скористайтеся діаграмою з 4 ролей вище (Місце, Час, Ступінь і спосіб дії, Маленькі слова) у Сцені 1:",
@@ -2415,6 +2483,40 @@ export const grantraeetG3 = {
       "gr1_s8": {
         "p": "Який рядок показує повне відмінювання **en hare**?",
         "e": "Слова з *en*, що закінчуються на *-e*, відмінюються регулярно: **en hare → haren → harer → harerne**."
+      },
+      "gr1_s9": {
+        "p": "Який із цих іменників зі Сцени 1 є словом з *et* (середнього роду)?",
+        "e": "**et grantræ** — іменник середнього роду (слово з *et*). Інші — слова з *en*: *en skov*, *en plads* та *en hare*."
+      },
+      "gr1_s10": {
+        "p": "У Сцені 1 зустрічаються складні іменники, такі як **et grantræ**, **fyrretræer**, **solstrålerne** та **en decemberdag**. Що визначає рід (*en* чи *et*) складного іменника в данській мові?",
+        "o": [
+          "Остання частина слова (*et træ* → *et grantræ*; *en dag* → *en decemberdag*)",
+          "Перша частина слова",
+          "Усі складні іменники завжди є словами з *et*",
+          "Усі складні іменники завжди є словами з *en*"
+        ],
+        "e": "У данських складних іменниках рід і відмінювання завжди визначає **остання частина**: *et træ → et grantræ*, *en dag → en decemberdag*, *en stråle → solstrålerne*."
+      },
+      "gr1_s11": {
+        "p": "Чому перед **solskin**, **frisk luft**, **børn**, **kurve** та **bær** у реченнях 2 і 4 немає *en* чи *et*?",
+        "o": [
+          "Тому що незлічувані іменники (*solskin, luft*) і неозначена множина (*børn, kurve, bær*) у данській мові не вживаються з неозначеним артиклем",
+          "Тому що всі вони стоять в означеній формі",
+          "Тому що 'solskin' і 'luft' — це дієслова",
+          "Тому що після *med* ніколи не вживаються *en* чи *et*"
+        ],
+        "e": "У данській мові неозначений артикль не вживається перед **незлічуваними іменниками** (*solskin, luft, sne*) або **неозначеною множиною** (*børn, kurve, bær*)."
+      },
+      "gr1_s12": {
+        "p": "Чому закінчення *-et* зникає в **det lille grantræ** (а *-en* у **den varme sol**, *-ene* у **de gamle træer**)?",
+        "o": [
+          "Коли перед іменником стоїть прикметник, означеність переноситься наперед до *den/det/de*, а іменник залишається в неозначеній формі",
+          "Тому що 'det lille grantræ' стоїть у неозначеній формі",
+          "Тому що 'grantræ' не може мати закінчення *-et*",
+          "Тому що 'det' вживається лише в множині"
+        ],
+        "e": "Данська мова уникає подвійної означеності: **grantræet** → **det lille grantræ**, **solen** → **den varme sol**, **træerne** → **de gamle træer**."
       },
       "gr1_v1": {
         "p": "У якому часі на часовій шкалі стоять **stod**, **havde** та **voksede** — і чому?",
@@ -3463,7 +3565,7 @@ export const grantraeetG3 = {
     },
     "catDescs": {
       "s1_detektiv": "Shikoni tri panelet kohore në ilustrimin e pyllit dhe përgjigjuni në danisht:",
-      "s1_substantiver": "Pyetjet 1–4 praktikojnë PSE teksti përdor trajtën e shquar ose të pashquar. Pyetjet 5–8 praktikojnë lakimin e emrave:",
+      "s1_substantiver": "Praktiko emrat në Skenën 1 — nga gjinia dhe lakimi te emrat e përbërë, emrat pa nyjë dhe shquarsia:",
       "s1_verber": "Përdorni vijën kohore më sipër për të praktikuar të shkuarën, të kryerën, të tashmen, urdhëroren dhe pësoren në Skenën 1:",
       "s1_adjektiver": "Përdorni diagramin e mbiemrave më sipër për të praktikuar formën bazë, -t, -e dhe shkallët e krahasimit në Skenën 1:",
       "s1_adverbier": "Përdorni diagramin me 4 role më sipër (Vendi, Koha, Shkalla dhe mënyra, Fjalët e vogla) në Skenën 1:",
@@ -3557,6 +3659,40 @@ export const grantraeetG3 = {
       "gr1_s8": {
         "p": "Cili rresht tregon lakimin e plotë të **en hare**?",
         "e": "Fjalët me *en* që mbarojnë me *-e* lakohen rregullisht: **en hare → haren → harer → harerne**."
+      },
+      "gr1_s9": {
+        "p": "Cili nga këta emra nga Skena 1 është fjalë me *et* (gjinia asnjanëse)?",
+        "e": "**et grantræ** është emër i gjinisë asnjanëse (fjalë me *et*). Të tjerët janë fjalë me *en*: *en skov*, *en plads* dhe *en hare*."
+      },
+      "gr1_s10": {
+        "p": "Në Skenën 1 hasim emra të përbërë si **et grantræ**, **fyrretræer**, **solstrålerne** dhe **en decemberdag**. Çfarë e përcakton gjininë (*en* ose *et*) e një emri të përbërë në danisht?",
+        "o": [
+          "Pjesa e fundit e fjalës (*et træ* → *et grantræ*; *en dag* → *en decemberdag*)",
+          "Pjesa e parë e fjalës",
+          "Të gjithë emrat e përbërë janë gjithmonë fjalë me *et*",
+          "Të gjithë emrat e përbërë janë gjithmonë fjalë me *en*"
+        ],
+        "e": "Te emrat e përbërë në danisht, **pjesa e fundit** përcakton gjithmonë gjininë dhe lakimin: *et træ → et grantræ*, *en dag → en decemberdag*, *en stråle → solstrålerne*."
+      },
+      "gr1_s11": {
+        "p": "Pse nuk ka *en* ose *et* para **solskin**, **frisk luft**, **børn**, **kurve** dhe **bær** në fjalitë 2 dhe 4?",
+        "o": [
+          "Sepse emrat e panumërueshëm (*solskin, luft*) dhe shumësi i pashquar (*børn, kurve, bær*) nuk marrin nyjë të pashquar në danisht",
+          "Sepse të gjithë janë në trajtën e shquar",
+          "Sepse 'solskin' dhe 'luft' janë folje",
+          "Sepse nuk përdoret kurrë *en* ose *et* pas *med*"
+        ],
+        "e": "Danishtja nuk përdor nyjë të pashquar para **emrave të panumërueshëm** (*solskin, luft, sne*) ose **shumësit të pashquar** (*børn, kurve, bær*)."
+      },
+      "gr1_s12": {
+        "p": "Pse zhduket mbaresa *-et* te **det lille grantræ** (dhe *-en* te **den varme sol**, *-ene* te **de gamle træer**)?",
+        "o": [
+          "Kur një mbiemër vjen përpara, shquarsia kalon përpara te *den/det/de*, ndërsa emri mbetet në trajtën e pashquar",
+          "Sepse 'det lille grantræ' është në trajtën e pashquar",
+          "Sepse 'grantræ' nuk mund të marrë mbaresën *-et*",
+          "Sepse 'det' përdoret vetëm në shumës"
+        ],
+        "e": "Danishtja shmang shquarsinë e dyfishtë: **grantræet** → **det lille grantræ**, **solen** → **den varme sol**, **træerne** → **de gamle træer**."
       },
       "gr1_v1": {
         "p": "Në cilën kohë në vijën kohore janë **stod**, **havde** dhe **voksede** — dhe pse?",

@@ -37,7 +37,7 @@ export const grantraeetG1 = {
     },
     "catDescs": {
       "s1_detektiv": "Schau dir die drei Zeitfelder in der Waldillustration an und antworte auf Dänisch:",
-      "s1_substantiver": "Fragen 1–4 üben, WARUM der Text die bestimmte oder unbestimmte Form nutzt. Fragen 5–8 üben Substantivbeugungen:",
+      "s1_substantiver": "Übe Substantive von Genus und Beugung bis hin zu zusammengesetzten Substantiven, artikellosen Substantiven und Bestimmtheit in Szene 1:",
       "s1_verber": "Nutze die Zeitlinie oben, um Präteritum, Perfekt, Präsens, Imperativ und Passiv in Szene 1 zu üben:",
       "s1_adjektiver": "Nutze das Adjektiv-Diagramm oben, um Grundform, -t, -e und Steigerung in Szene 1 zu üben:",
       "s1_adverbier": "Nutze das 4-Rollen-Diagramm oben (Ort, Zeit, Grad & Art, Kleine Wörter) in Szene 1:",
@@ -131,6 +131,40 @@ export const grantraeetG1 = {
       "gr1_s8": {
         "p": "Welche Reihe zeigt die vollständige Beugung von **en hare**?",
         "e": "*En*-Wörter auf *-e* werden regelmäßig gebeugt: **en hare → haren → harer → harerne**."
+      },
+      "gr1_s9": {
+        "p": "Welches dieser Substantive aus Szene 1 ist ein *et*-Wort (Neutrum)?",
+        "e": "**et grantræ** ist ein Neutrum (*et*-Wort). Die anderen sind *en*-Wörter: *en skov*, *en plads* und *en hare*."
+      },
+      "gr1_s10": {
+        "p": "In Szene 1 begegnen wir zusammengesetzten Substantiven wie **et grantræ**, **fyrretræer**, **solstrålerne** und **en decemberdag**. Was bestimmt im Dänischen das Geschlecht (*en* oder *et*) eines zusammengesetzten Substantivs?",
+        "e": "Bei zusammengesetzten Substantiven im Dänischen bestimmt immer der **letzte Teil** das Geschlecht und die Beugung: *et træ → et grantræ*, *en dag → en decemberdag*, *en stråle → solstrålerne*.",
+        "o": [
+          "Der letzte Teil des Wortes (*et træ* → *et grantræ*; *en dag* → *en decemberdag*)",
+          "Der erste Teil des Wortes",
+          "Alle zusammengesetzten Substantive sind immer *et*-Wörter",
+          "Alle zusammengesetzten Substantive sind immer *en*-Wörter"
+        ]
+      },
+      "gr1_s11": {
+        "p": "Warum steht kein *en* oder *et* vor **solskin**, **frisk luft**, **børn**, **kurve** und **bær** in Satz 2 und 4?",
+        "e": "Im Dänischen steht kein unbestimmter Artikel vor **unzählbaren Substantiven** (*solskin, luft, sne*) oder im **unbestimmten Plural** (*børn, kurve, bær*).",
+        "o": [
+          "Weil unzählbare Substantive (*solskin, luft*) und unbestimmte Plurale (*børn, kurve, bær*) im Dänischen keinen unbestimmten Artikel bekommen",
+          "Weil sie alle in der bestimmten Form stehen",
+          "Weil 'solskin' und 'luft' Verben sind",
+          "Weil man nach *med* niemals *en* oder *et* verwendet"
+        ]
+      },
+      "gr1_s12": {
+        "p": "Warum verschwindet die Endung *-et* in **det lille grantræ** (und *-en* in **den varme sol**, *-ene* in **de gamle træer**)?",
+        "e": "Das Dänische vermeidet doppelte Bestimmtheit: **grantræet** → **det lille grantræ**, **solen** → **den varme sol**, **træerne** → **de gamle træer**.",
+        "o": [
+          "Wenn ein Adjektiv davorsteht, wandert die Bestimmtheit nach vorn zu *den/det/de*, und das Substantiv bleibt in der unbestimmten Form",
+          "Weil 'det lille grantræ' unbestimmt ist",
+          "Weil 'grantræ' die Endung *-et* nicht annehmen kann",
+          "Weil 'det' nur im Plural verwendet wird"
+        ]
       },
       "gr1_v1": {
         "p": "In welcher Zeitform auf der Zeitlinie stehen **stod**, **havde** und **voksede** — und warum?",
@@ -1179,7 +1213,7 @@ export const grantraeetG1 = {
     },
     "catDescs": {
       "s1_detektiv": "Observa los tres paneles temporales en la ilustración del bosque y responde en danés:",
-      "s1_substantiver": "Las preguntas 1–4 practican POR QUÉ el texto usa forma definida o indefinida. Las preguntas 5–8 practican flexiones de sustantivos:",
+      "s1_substantiver": "Practica los sustantivos desde el género y la flexión hasta los sustantivos compuestos, los sustantivos sin artículo y la definitud en la Escena 1:",
       "s1_verber": "Usa la línea temporal de arriba para practicar pasado, pretérito perfecto, presente, imperativo y pasiva en la Escena 1:",
       "s1_adjektiver": "Usa el diagrama de adjetivos de arriba para practicar forma base, -t, -e y comparación en la Escena 1:",
       "s1_adverbier": "Usa el diagrama de 4 roles de arriba (Lugar, Tiempo, Grado y modo, Palabras pequeñas) en la Escena 1:",
@@ -1273,6 +1307,40 @@ export const grantraeetG1 = {
       "gr1_s8": {
         "p": "¿Qué fila muestra la flexión completa de **en hare**?",
         "e": "Las palabras con *en* terminadas en *-e* se flexionan regularmente: **en hare → haren → harer → harerne**."
+      },
+      "gr1_s9": {
+        "p": "¿Cuál de estos sustantivos de la Escena 1 es una palabra con *et* (neutro)?",
+        "e": "**et grantræ** es un sustantivo neutro (palabra con *et*). Los demás son palabras con *en*: *en skov*, *en plads* y *en hare*."
+      },
+      "gr1_s10": {
+        "p": "En la Escena 1 encontramos sustantivos compuestos como **et grantræ**, **fyrretræer**, **solstrålerne** y **en decemberdag**. ¿Qué decide el género (*en* o *et*) de un sustantivo compuesto en danés?",
+        "e": "En los sustantivos compuestos en danés, la **última parte** siempre determina el género y la flexión: *et træ → et grantræ*, *en dag → en decemberdag*, *en stråle → solstrålerne*.",
+        "o": [
+          "La última parte de la palabra (*et træ* → *et grantræ*; *en dag* → *en decemberdag*)",
+          "La primera parte de la palabra",
+          "Todos los sustantivos compuestos son siempre palabras con *et*",
+          "Todos los sustantivos compuestos son siempre palabras con *en*"
+        ]
+      },
+      "gr1_s11": {
+        "p": "¿Por qué no hay *en* ni *et* delante de **solskin**, **frisk luft**, **børn**, **kurve** y **bær** en las oraciones 2 y 4?",
+        "e": "El danés no usa artículo indefinido delante de **sustantivos incontables** (*solskin, luft, sne*) ni de **plurales indefinidos** (*børn, kurve, bær*).",
+        "o": [
+          "Porque los sustantivos incontables (*solskin, luft*) y los plurales indefinidos (*børn, kurve, bær*) no llevan artículo indefinido en danés",
+          "Porque están todos en forma definida",
+          "Porque 'solskin' y 'luft' son verbos",
+          "Porque nunca se usa *en* ni *et* después de *med*"
+        ]
+      },
+      "gr1_s12": {
+        "p": "¿Por qué desaparece la terminación *-et* en **det lille grantræ** (y *-en* en **den varme sol**, *-ene* en **de gamle træer**)?",
+        "e": "El danés evita la doble definitud: **grantræet** → **det lille grantræ**, **solen** → **den varme sol**, **træerne** → **de gamle træer**.",
+        "o": [
+          "Cuando un adjetivo va delante, la definitud pasa adelante a *den/det/de*, y el sustantivo permanece en forma indefinida",
+          "Porque 'det lille grantræ' es indefinido",
+          "Porque 'grantræ' no puede llevar la terminación *-et*",
+          "Porque 'det' solo se usa en plural"
+        ]
       },
       "gr1_v1": {
         "p": "¿En qué tiempo de la línea temporal están **stod**, **havde** y **voksede** — y por qué?",
@@ -2321,7 +2389,7 @@ export const grantraeetG1 = {
     },
     "catDescs": {
       "s1_detektiv": "Observe os três painéis temporais na ilustração da floresta e responda em dinamarquês:",
-      "s1_substantiver": "As perguntas 1–4 praticam POR QUE o texto usa forma definida ou indefinida. As perguntas 5–8 praticam flexões de substantivos:",
+      "s1_substantiver": "Pratique substantivos desde gênero e flexão até substantivos compostos, substantivos sem artigo e definitude na Cena 1:",
       "s1_verber": "Use a linha do tempo acima para praticar passado, pretérito perfeito, presente, imperativo e voz passiva na Cena 1:",
       "s1_adjektiver": "Use o diagrama de adjetivos acima para praticar forma base, -t, -e e comparação na Cena 1:",
       "s1_adverbier": "Use o diagrama de 4 papéis acima (Lugar, Tempo, Grau e modo, Palavras pequenas) na Cena 1:",
@@ -2415,6 +2483,40 @@ export const grantraeetG1 = {
       "gr1_s8": {
         "p": "Qual linha mostra a flexão completa de **en hare**?",
         "e": "Palavras com *en* terminadas em *-e* flexionam-se regularmente: **en hare → haren → harer → harerne**."
+      },
+      "gr1_s9": {
+        "p": "Qual destes substantivos da Cena 1 é uma palavra com *et* (neutro)?",
+        "e": "**et grantræ** é um substantivo neutro (palavra com *et*). Os outros são palavras com *en*: *en skov*, *en plads* e *en hare*."
+      },
+      "gr1_s10": {
+        "p": "Na Cena 1 encontramos substantivos compostos como **et grantræ**, **fyrretræer**, **solstrålerne** e **en decemberdag**. O que decide o gênero (*en* ou *et*) de um substantivo composto em dinamarquês?",
+        "e": "Nos substantivos compostos em dinamarquês, a **parte final** sempre determina o gênero e a flexão: *et træ → et grantræ*, *en dag → en decemberdag*, *en stråle → solstrålerne*.",
+        "o": [
+          "A última parte da palavra (*et træ* → *et grantræ*; *en dag* → *en decemberdag*)",
+          "A primeira parte da palavra",
+          "Todos os substantivos compostos são sempre palavras com *et*",
+          "Todos os substantivos compostos são sempre palavras com *en*"
+        ]
+      },
+      "gr1_s11": {
+        "p": "Por que não há *en* nem *et* antes de **solskin**, **frisk luft**, **børn**, **kurve** e **bær** nas frases 2 e 4?",
+        "e": "O dinamarquês não usa artigo indefinido antes de **substantivos incontáveis** (*solskin, luft, sne*) nem de **plurais indefinidos** (*børn, kurve, bær*).",
+        "o": [
+          "Porque substantivos incontáveis (*solskin, luft*) e plurais indefinidos (*børn, kurve, bær*) não levam artigo indefinido em dinamarquês",
+          "Porque estão todos na forma definida",
+          "Porque 'solskin' e 'luft' são verbos",
+          "Porque nunca se usa *en* nem *et* depois de *med*"
+        ]
+      },
+      "gr1_s12": {
+        "p": "Por que a terminação *-et* desaparece em **det lille grantræ** (e *-en* em **den varme sol**, *-ene* em **de gamle træer**)?",
+        "e": "O dinamarquês evita a dupla definitude: **grantræet** → **det lille grantræ**, **solen** → **den varme sol**, **træerne** → **de gamle træer**.",
+        "o": [
+          "Quando um adjetivo vem antes, a definitude passa para a frente em *den/det/de*, e o substantivo fica na forma indefinida",
+          "Porque 'det lille grantræ' é indefinido",
+          "Porque 'grantræ' não pode levar a terminação *-et*",
+          "Porque 'det' só é usado no plural"
+        ]
       },
       "gr1_v1": {
         "p": "Em que tempo verbal da linha do tempo estão **stod**, **havde** e **voksede** — e por quê?",
@@ -3463,7 +3565,7 @@ export const grantraeetG1 = {
     },
     "catDescs": {
       "s1_detektiv": "Orman çizimindeki üç zaman paneline bak ve Danca cevapla:",
-      "s1_substantiver": "1–4. sorular metnin NEDEN belirli veya belirsiz biçim kullandığını çalıştırır. 5–8. sorular isim çekimlerini çalıştırır:",
+      "s1_substantiver": "Sahne 1'de cinsiyet ve çekimden bileşik isimlere, artikelsiz isimlere ve belirliliğe kadar isimleri çalış:",
       "s1_verber": "Sahne 1'de geçmiş zaman, yakın geçmiş zaman, şimdiki zaman, emir kipi ve edilgen çatıyı çalışmak için yukarıdaki zaman çizelgesini kullan:",
       "s1_adjektiver": "Sahne 1'de yalın biçim, -t, -e ve karşılaştırmayı çalışmak için yukarıdaki sıfat şemasını kullan:",
       "s1_adverbier": "Sahne 1'de yukarıdaki 4 rollü şemayı (Yer, Zaman, Derece ve biçim, Küçük kelimeler) kullan:",
@@ -3557,6 +3659,40 @@ export const grantraeetG1 = {
       "gr1_s8": {
         "p": "Hangi satır **en hare** kelimesinin tam çekimini gösterir?",
         "e": "*-e* ile biten *en*-kelimeleri düzenli çekimlenir: **en hare → haren → harer → harerne**."
+      },
+      "gr1_s9": {
+        "p": "Sahne 1'deki bu isimlerden hangisi bir *et*-kelimesidir (nötr)?",
+        "e": "**et grantræ** nötr bir isimdir (*et*-kelimesi). Diğerleri *en*-kelimeleridir: *en skov*, *en plads* ve *en hare*."
+      },
+      "gr1_s10": {
+        "p": "Sahne 1'de **et grantræ**, **fyrretræer**, **solstrålerne** ve **en decemberdag** gibi bileşik isimlerle karşılaşıyoruz. Dancada bileşik bir ismin cinsiyetini (*en* veya *et*) ne belirler?",
+        "e": "Dancada bileşik isimlerde cinsiyeti ve çekimi her zaman **son parça** belirler: *et træ → et grantræ*, *en dag → en decemberdag*, *en stråle → solstrålerne*.",
+        "o": [
+          "Kelimenin son parçası (*et træ* → *et grantræ*; *en dag* → *en decemberdag*)",
+          "Kelimenin ilk parçası",
+          "Tüm bileşik isimler her zaman *et*-kelimesidir",
+          "Tüm bileşik isimler her zaman *en*-kelimesidir"
+        ]
+      },
+      "gr1_s11": {
+        "p": "2. ve 4. cümlelerde **solskin**, **frisk luft**, **børn**, **kurve** ve **bær** kelimelerinin önünde neden *en* veya *et* yok?",
+        "e": "Danca, **sayılamayan isimlerin** (*solskin, luft, sne*) ve **belirsiz çoğulların** (*børn, kurve, bær*) önünde belirsiz artikel kullanmaz.",
+        "o": [
+          "Çünkü Dancada sayılamayan isimler (*solskin, luft*) ve belirsiz çoğullar (*børn, kurve, bær*) belirsiz artikel almaz",
+          "Çünkü hepsi belirli biçimdedir",
+          "Çünkü 'solskin' ve 'luft' fiildir",
+          "Çünkü *med* kelimesinden sonra asla *en* veya *et* kullanılmaz"
+        ]
+      },
+      "gr1_s12": {
+        "p": "**det lille grantræ** ifadesinde *-et* eki (ve **den varme sol** ifadesinde *-en*, **de gamle træer** ifadesinde *-ene*) neden kaybolur?",
+        "e": "Danca çift belirlilikten kaçınır: **grantræet** → **det lille grantræ**, **solen** → **den varme sol**, **træerne** → **de gamle træer**.",
+        "o": [
+          "Öne bir sıfat geldiğinde belirlilik öne (*den/det/de*) taşınır ve isim belirsiz biçimde kalır",
+          "Çünkü 'det lille grantræ' belirsizdir",
+          "Çünkü 'grantræ' *-et* ekini alamaz",
+          "Çünkü 'det' yalnızca çoğulda kullanılır"
+        ]
       },
       "gr1_v1": {
         "p": "**stod**, **havde** ve **voksede** zaman çizelgesinde hangi zamandadır — ve neden?",

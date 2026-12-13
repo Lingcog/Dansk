@@ -37,7 +37,7 @@ export const grantraeetG2 = {
     },
     "catDescs": {
       "s1_detektiv": "انظر إلى اللوحات الزمنية الثلاث في رسم الغابة وأجب بالدنماركية:",
-      "s1_substantiver": "الأسئلة 1–4 تدرّب على سبب استخدام النص لصيغة المعرفة أو النكرة. الأسئلة 5–8 تدرّب على تصريف الأسماء:",
+      "s1_substantiver": "تدرّب على الأسماء من الجنس والتصريف إلى الأسماء المركّبة، والأسماء بلا أداة، والتعريف في المشهد 1:",
       "s1_verber": "استخدم الخط الزمني أعلاه للتدرب على الماضي، والماضي القريب، والمضارع، والأمر، والمبني للمجهول في المشهد 1:",
       "s1_adjektiver": "استخدم مخطط الصفات أعلاه للتدرب على الصيغة الأساسية، و -t، و -e، والمقارنة في المشهد 1:",
       "s1_adverbier": "استخدم مخطط الأدوار الأربعة أعلاه (المكان، الزمان، الدرجة والكيفية، الكلمات الصغيرة) في المشهد 1:",
@@ -131,6 +131,40 @@ export const grantraeetG2 = {
       "gr1_s8": {
         "p": "أي صف يُظهر التصريف الكامل لكلمة **en hare**؟",
         "e": "كلمات *en* المنتهية بـ *-e* تُصرَّف بشكل منتظم: **en hare → haren → harer → harerne**."
+      },
+      "gr1_s9": {
+        "p": "أيٌّ من هذه الأسماء من المشهد 1 هو كلمة من نوع *et* (محايد)؟",
+        "e": "**et grantræ** اسم محايد (كلمة من نوع *et*). أما الكلمات الأخرى فهي من نوع *en*: *en skov*، و*en plads*، و*en hare*."
+      },
+      "gr1_s10": {
+        "p": "في المشهد 1 نصادف أسماءً مركّبة مثل **et grantræ** و**fyrretræer** و**solstrålerne** و**en decemberdag**. ما الذي يحدّد جنس الاسم المركّب (*en* أو *et*) في الدنماركية؟",
+        "e": "في الأسماء المركّبة الدنماركية، **الجزء الأخير** هو دائماً الذي يحدّد الجنس والتصريف: *et træ → et grantræ*، *en dag → en decemberdag*، *en stråle → solstrålerne*.",
+        "o": [
+          "الجزء الأخير من الكلمة (*et træ* → *et grantræ*; *en dag* → *en decemberdag*)",
+          "الجزء الأول من الكلمة",
+          "جميع الأسماء المركّبة هي دائماً كلمات من نوع *et*",
+          "جميع الأسماء المركّبة هي دائماً كلمات من نوع *en*"
+        ]
+      },
+      "gr1_s11": {
+        "p": "لماذا لا توجد *en* أو *et* قبل **solskin** و**frisk luft** و**børn** و**kurve** و**bær** في الجملتين 2 و4؟",
+        "e": "لا تستخدم الدنماركية أداة تنكير قبل **الأسماء غير المعدودة** (*solskin, luft, sne*) أو **الجمع النكرة** (*børn, kurve, bær*).",
+        "o": [
+          "لأن الأسماء غير المعدودة (*solskin, luft*) والجمع النكرة (*børn, kurve, bær*) لا تأخذ أداة تنكير في الدنماركية",
+          "لأنها جميعاً في صيغة المعرفة",
+          "لأن 'solskin' و'luft' فعلان",
+          "لأننا لا نستخدم *en* أو *et* أبداً بعد *med*"
+        ]
+      },
+      "gr1_s12": {
+        "p": "لماذا تختفي النهاية *-et* في **det lille grantræ** (و*-en* في **den varme sol**، و*-ene* في **de gamle træer**)؟",
+        "e": "تتجنب الدنماركية التعريف المزدوج: **grantræet** → **det lille grantræ**، **solen** → **den varme sol**، **træerne** → **de gamle træer**.",
+        "o": [
+          "عندما تأتي صفة قبل الاسم، ينتقل التعريف إلى الأمام ليصبح *den/det/de*، ويبقى الاسم في صيغة النكرة",
+          "لأن 'det lille grantræ' نكرة",
+          "لأن 'grantræ' لا يمكن أن تأخذ النهاية *-et*",
+          "لأن 'det' تُستخدم في الجمع فقط"
+        ]
       },
       "gr1_v1": {
         "p": "في أي زمن على الخط الزمني تقع الأفعال **stod** و **havde** و **voksede** — ولماذا؟",
@@ -1179,7 +1213,7 @@ export const grantraeetG2 = {
     },
     "catDescs": {
       "s1_detektiv": "به سه قاب زمانی در تصویر جنگل نگاه کنید و به دانمارکی پاسخ دهید:",
-      "s1_substantiver": "پرسش‌های ۱ تا ۴ تمرین می‌کنند چرا متن از حالت معرفه یا نکره استفاده می‌کند. پرسش‌های ۵ تا ۸ صرف اسم‌ها را تمرین می‌کنند:",
+      "s1_substantiver": "اسم‌ها را از جنس دستوری و صرف گرفته تا اسم‌های مرکب، اسم‌های بدون حرف تعریف و حالت معرفه در صحنهٔ ۱ تمرین کنید:",
       "s1_verber": "از خط زمان بالا برای تمرین گذشته، ماضی نقلی، حال، امری و مجهول در صحنه ۱ استفاده کنید:",
       "s1_adjektiver": "از نمودار صفت بالا برای تمرین صورت پایه، -t، -e و مقایسه در صحنه ۱ استفاده کنید:",
       "s1_adverbier": "از نمودار ۴ نقشی بالا (مکان، زمان، درجه و چگونگی، واژه‌های کوچک) در صحنه ۱ استفاده کنید:",
@@ -1273,6 +1307,40 @@ export const grantraeetG2 = {
       "gr1_s8": {
         "p": "کدام ردیف صرف کامل **en hare** را نشان می‌دهد؟",
         "e": "واژه‌های *en* که به *-e* ختم می‌شوند به صورت باقاعده صرف می‌شوند: **en hare → haren → harer → harerne**."
+      },
+      "gr1_s9": {
+        "p": "کدام‌یک از این اسم‌ها از صحنهٔ ۱ یک واژهٔ *et* (خنثی) است؟",
+        "e": "**et grantræ** یک اسم خنثی (واژهٔ *et*) است. بقیه واژه‌های *en* هستند: *en skov*، *en plads* و *en hare*."
+      },
+      "gr1_s10": {
+        "p": "در صحنهٔ ۱ با اسم‌های مرکبی مانند **et grantræ**، **fyrretræer**، **solstrålerne** و **en decemberdag** روبه‌رو می‌شویم. چه چیزی جنس دستوری (*en* یا *et*) یک اسم مرکب را در دانمارکی تعیین می‌کند؟",
+        "e": "در اسم‌های مرکب دانمارکی، همیشه **بخش پایانی** جنس و صرف را تعیین می‌کند: *et træ → et grantræ*، *en dag → en decemberdag*، *en stråle → solstrålerne*.",
+        "o": [
+          "بخش آخر واژه (*et træ* → *et grantræ*; *en dag* → *en decemberdag*)",
+          "بخش اول واژه",
+          "همهٔ اسم‌های مرکب همیشه واژهٔ *et* هستند",
+          "همهٔ اسم‌های مرکب همیشه واژهٔ *en* هستند"
+        ]
+      },
+      "gr1_s11": {
+        "p": "چرا در جمله‌های ۲ و ۴ پیش از **solskin**، **frisk luft**، **børn**، **kurve** و **bær** هیچ *en* یا *et* نیامده است؟",
+        "e": "در دانمارکی پیش از **اسم‌های غیرقابل‌شمارش** (*solskin, luft, sne*) یا **جمع‌های نکره** (*børn, kurve, bær*) از حرف تعریف نکره استفاده نمی‌شود.",
+        "o": [
+          "چون اسم‌های غیرقابل‌شمارش (*solskin, luft*) و جمع‌های نکره (*børn, kurve, bær*) در دانمارکی حرف تعریف نکره نمی‌گیرند",
+          "چون همهٔ آن‌ها در حالت معرفه هستند",
+          "چون 'solskin' و 'luft' فعل هستند",
+          "چون پس از *med* هرگز از *en* یا *et* استفاده نمی‌شود"
+        ]
+      },
+      "gr1_s12": {
+        "p": "چرا پسوند *-et* در **det lille grantræ** (و *-en* در **den varme sol**، و *-ene* در **de gamle træer**) حذف می‌شود؟",
+        "e": "زبان دانمارکی از معرفهٔ مضاعف پرهیز می‌کند: **grantræet** → **det lille grantræ**، **solen** → **den varme sol**، **træerne** → **de gamle træer**.",
+        "o": [
+          "وقتی صفتی پیش از اسم می‌آید، نشانگر معرفه به جلو و به *den/det/de* منتقل می‌شود و خود اسم در حالت نکره می‌ماند",
+          "چون 'det lille grantræ' نکره است",
+          "چون 'grantræ' نمی‌تواند پسوند *-et* بگیرد",
+          "چون 'det' فقط در حالت جمع به کار می‌رود"
+        ]
       },
       "gr1_v1": {
         "p": "فعل‌های **stod**، **havde** و **voksede** روی خط زمان در چه زمانی هستند — و چرا؟",
@@ -2321,7 +2389,7 @@ export const grantraeetG2 = {
     },
     "catDescs": {
       "s1_detektiv": "Li sê panelên demê di wêneyê daristanê de binêre û bi Danîmarkî bersiv bide:",
-      "s1_substantiver": "Pirsên 1–4 pratîk dikin ÇIMA nivîs forma diyar an nediyar bi kar tîne. Pirsên 5–8 tewandina navdêran pratîk dikin:",
+      "s1_substantiver": "Li Dîmena 1ê navdêran ji zayend û tewandinê heta navdêrên hevedudanî, navdêrên bêqertaf û diyariyê pratîk bike:",
       "s1_verber": "Xêza demê ya jorîn bi kar bîne da ku dema borî, dema borî ya têkildar, dema niha, fermanî û tebatî di Dîmena 1 de pratîk bikî:",
       "s1_adjektiver": "Diyagrama rengdêran a jorîn bi kar bîne da ku forma bingehîn, -t, -e û berawirdkirinê di Dîmena 1 de pratîk bikî:",
       "s1_adverbier": "Diyagrama 4-rolî ya jorîn (Cih, Dem, Pile û şêwaz, Peyvên biçûk) di Dîmena 1 de bi kar bîne:",
@@ -2415,6 +2483,40 @@ export const grantraeetG2 = {
       "gr1_s8": {
         "p": "Kîjan rêz tewandina temam a **en hare** nîşan dide?",
         "e": "Peyvên *en* yên ku bi *-e* diqedin bi rêzik tên tewandin: **en hare → haren → harer → harerne**."
+      },
+      "gr1_s9": {
+        "p": "Kîjan ji van navdêrên Dîmena 1ê peyveke *et* (nêtar) e?",
+        "e": "**et grantræ** navdêreke nêtar e (peyva *et*). Yên din peyvên *en* in: *en skov*, *en plads* û *en hare*."
+      },
+      "gr1_s10": {
+        "p": "Di Dîmena 1ê de em rastî navdêrên hevedudanî yên wekî **et grantræ**, **fyrretræer**, **solstrålerne** û **en decemberdag** tên. Di Danîmarkî de çi zayenda (*en* an *et*) navdêreke hevedudanî diyar dike?",
+        "e": "Di navdêrên hevedudanî yên Danîmarkî de, her tim **beşa dawî** zayend û tewandinê diyar dike: *et træ → et grantræ*, *en dag → en decemberdag*, *en stråle → solstrålerne*.",
+        "o": [
+          "Beşa dawî ya peyvê (*et træ* → *et grantræ*; *en dag* → *en decemberdag*)",
+          "Beşa yekem a peyvê",
+          "Hemû navdêrên hevedudanî her tim peyvên *et* in",
+          "Hemû navdêrên hevedudanî her tim peyvên *en* in"
+        ]
+      },
+      "gr1_s11": {
+        "p": "Çima di hevokên 2 û 4an de berî **solskin**, **frisk luft**, **børn**, **kurve** û **bær** *en* an *et* tune ye?",
+        "e": "Danîmarkî berî **navdêrên nayên hejmartin** (*solskin, luft, sne*) an **pirjimarên nediyar** (*børn, kurve, bær*) qertafa nediyariyê bi kar nayîne.",
+        "o": [
+          "Ji ber ku navdêrên nayên hejmartin (*solskin, luft*) û pirjimarên nediyar (*børn, kurve, bær*) di Danîmarkî de qertafa nediyariyê nagirin",
+          "Ji ber ku ew hemû di forma diyar de ne",
+          "Ji ber ku 'solskin' û 'luft' lêker in",
+          "Ji ber ku piştî *med* tu carî *en* an *et* nayê bikaranîn"
+        ]
+      },
+      "gr1_s12": {
+        "p": "Çima paşgira *-et* di **det lille grantræ** de (û *-en* di **den varme sol**, *-ene* di **de gamle træer** de) winda dibe?",
+        "e": "Danîmarkî ji diyariya ducarî dûr dikeve: **grantræet** → **det lille grantræ**, **solen** → **den varme sol**, **træerne** → **de gamle træer**.",
+        "o": [
+          "Dema rengdêrek li pêşiyê tê, diyarî derbasî pêşiyê dibe wekî *den/det/de*, û navdêr di forma nediyar de dimîne",
+          "Ji ber ku 'det lille grantræ' nediyar e",
+          "Ji ber ku 'grantræ' nikare paşgira *-et* bigire",
+          "Ji ber ku 'det' tenê di pirjimarê de tê bikaranîn"
+        ]
       },
       "gr1_v1": {
         "p": "**stod**, **havde** û **voksede** li ser xêza demê di kîjan demê de ne — û çima?",
@@ -3463,7 +3565,7 @@ export const grantraeetG2 = {
     },
     "catDescs": {
       "s1_detektiv": "جنگل کی تصویر میں تین زمانی حصوں کو دیکھیں اور ڈینش میں جواب دیں:",
-      "s1_substantiver": "سوالات 1–4 اس بات کی مشق کراتے ہیں کہ متن معرفہ یا نکرہ صورت کیوں استعمال کرتا ہے۔ سوالات 5–8 اسماء کی گردان کی مشق کراتے ہیں:",
+      "s1_substantiver": "منظر 1 میں اسماء کی جنس اور گردان سے لے کر مرکب اسماء، بغیر حرفِ تنکیر اسماء اور معرفہ صورت تک کی مشق کریں:",
       "s1_verber": "منظر 1 میں ماضی، ماضی قریب، حال، امر اور مجہول کی مشق کے لیے اوپر کی ٹائم لائن استعمال کریں:",
       "s1_adjektiver": "منظر 1 میں بنیادی صورت، -t، -e اور موازنہ کی مشق کے لیے اوپر کا صفات کا خاکہ استعمال کریں:",
       "s1_adverbier": "منظر 1 میں اوپر کا 4-کردار والا خاکہ (مقام، زمانہ، درجہ اور طریقہ، چھوٹے الفاظ) استعمال کریں:",
@@ -3557,6 +3659,40 @@ export const grantraeetG2 = {
       "gr1_s8": {
         "p": "کون سی قطار **en hare** کی مکمل گردان دکھاتی ہے؟",
         "e": "*-e* پر ختم ہونے والے *en* الفاظ باقاعدہ گردان لیتے ہیں: **en hare → haren → harer → harerne**۔"
+      },
+      "gr1_s9": {
+        "p": "منظر 1 کے ان اسماء میں سے کون سا ایک *et* لفظ (بے جان/نیوٹر) ہے؟",
+        "e": "**et grantræ** ایک بے جان/نیوٹر اسم (*et* لفظ) ہے۔ باقی سب *en* الفاظ ہیں: *en skov*، *en plads* اور *en hare*۔"
+      },
+      "gr1_s10": {
+        "p": "منظر 1 میں ہمیں **et grantræ**، **fyrretræer**، **solstrålerne** اور **en decemberdag** جیسے مرکب اسماء ملتے ہیں۔ ڈینش میں کسی مرکب اسم کی جنس (*en* یا *et*) کا فیصلہ کس چیز سے ہوتا ہے؟",
+        "e": "ڈینش مرکب اسماء میں ہمیشہ **آخری حصہ** جنس اور گردان کا تعین کرتا ہے: *et træ → et grantræ*، *en dag → en decemberdag*، *en stråle → solstrålerne*۔",
+        "o": [
+          "لفظ کا آخری حصہ (*et træ* → *et grantræ*; *en dag* → *en decemberdag*)",
+          "لفظ کا پہلا حصہ",
+          "تمام مرکب اسماء ہمیشہ *et* الفاظ ہوتے ہیں",
+          "تمام مرکب اسماء ہمیشہ *en* الفاظ ہوتے ہیں"
+        ]
+      },
+      "gr1_s11": {
+        "p": "جملہ 2 اور 4 میں **solskin**، **frisk luft**، **børn**، **kurve** اور **bær** سے پہلے *en* یا *et* کیوں نہیں ہے؟",
+        "e": "ڈینش میں **ناقابلِ شمار اسماء** (*solskin, luft, sne*) یا **نکرہ جمع** (*børn, kurve, bær*) سے پہلے حرفِ تنکیر استعمال نہیں ہوتا۔",
+        "o": [
+          "کیونکہ ڈینش میں ناقابلِ شمار اسماء (*solskin, luft*) اور نکرہ جمع (*børn, kurve, bær*) کے ساتھ حرفِ تنکیر نہیں آتا",
+          "کیونکہ یہ سب معرفہ صورت میں ہیں",
+          "کیونکہ 'solskin' اور 'luft' افعال ہیں",
+          "کیونکہ *med* کے بعد کبھی *en* یا *et* استعمال نہیں ہوتا"
+        ]
+      },
+      "gr1_s12": {
+        "p": "**det lille grantræ** میں لاحقہ *-et* (اور **den varme sol** میں *-en*، اور **de gamle træer** میں *-ene*) کیوں غائب ہو جاتا ہے؟",
+        "e": "ڈینش دوہری معرفہ صورت سے گریز کرتی ہے: **grantræet** → **det lille grantræ**، **solen** → **den varme sol**، **træerne** → **de gamle træer**۔",
+        "o": [
+          "جب اسم سے پہلے کوئی صفت آ جائے تو معرفہ نشان آگے *den/det/de* میں منتقل ہو جاتا ہے اور اسم نکرہ صورت میں رہتا ہے",
+          "کیونکہ 'det lille grantræ' نکرہ ہے",
+          "کیونکہ 'grantræ' کے ساتھ *-et* نہیں لگ سکتا",
+          "کیونکہ 'det' صرف جمع میں استعمال ہوتا ہے"
+        ]
       },
       "gr1_v1": {
         "p": "ٹائم لائن پر **stod**، **havde** اور **voksede** کس زمانے میں ہیں — اور کیوں؟",

@@ -9385,60 +9385,48 @@ export const hcAndersenStories = [
                         "title": "Substantiver: Bestemt/ubestemt & bøjning",
                         "badge": "Bestemt/ubestemt · bøjning",
                         "icon": "",
-                        "desc": "Spørgsmål 1–4 træner HVORFOR teksten bruger bestemt eller ubestemt form. Spørgsmål 5–8 træner bøjningerne:",
-                        "descEn": "Questions 1–4 practice WHY the text uses definite or indefinite form. Questions 5–8 practice noun inflections:",
+                        "desc": "Træn substantiver fra grundform og bøjning til sammensatte ord, artikelløs brug og bestemthed i Scene 1:",
+                        "descEn": "Practice nouns from gender and inflection to compound nouns, bare nouns, and definiteness in Scene 1:",
                         "questions": [
                             {
-                                "id": "gr1_s1",
-                                "line": 1,
-                                "visualAnchor": "gr_s1_ude_i_skoven",
-                                "badge": "1/8 · Hvorfor bestemt? (skoven)",
-                                "prompt": "Eventyret begynder med »Ude i **skoven**…« — allerede i første sætning bruges **bestemt form** (*skoven*), selv om skoven ikke er nævnt før. Hvorfor?",
-                                "promptEn": "Why does the very first sentence use the **definite form** (*skoven*) even though it has not been mentioned before?",
-                                "options": [
-                                    "Det er et litterært trick: forfatteren trækker os straks ind i scenen, fordi alle kender en skov",
-                                    "Fordi ordet altid skal stå i bestemt form på dansk",
-                                    "Fordi der er mange skove i sætningen",
-                                    "Fordi 'skoven' er et et-ord"
-                                ],
-                                "optionsEn": [
-                                    "It is a literary trick: the author pulls us straight into the scene because everyone knows **en skov**",
-                                    "Because the word must always be in the definite form in Danish",
-                                    "Because there are many **skove** in the sentence",
-                                    "Because 'skoven' is an *et*-word"
-                                ],
-                                "correct": 0,
-                                "explanation": "Mod forventning bruges **bestemt form** (*skoven*) allerede i første sætning — et klassisk fortællegreb, fordi alle kender en skov, så vi straks føler os midt i eventyret.",
-                                "explanationEn": "Using the **definite form** (*skoven*) right away is a classic storytelling trick: everyone knows **en skov**, pulling the reader straight into the scene."
-                            },
-                            {
-                                "id": "gr1_s2",
+                                "id": "gr1_s9",
                                 "line": 1,
                                 "visualAnchor": "gr_s1_stod_der_grantrae",
-                                "badge": "2/8 · Hvorfor ubestemt? (et grantræ)",
-                                "prompt": "Lige efter *Ude i skoven* står der: »stod der **et lille, smukt grantræ**«. Hvorfor skifter forfatteren til **ubestemt form** (*et … grantræ*) her?",
-                                "promptEn": "Why does the author switch to the **indefinite form** (*et lille, smukt grantræ*) right after *Ude i skoven*?",
+                                "badge": "1/10 · Køn: en eller et?",
+                                "prompt": "I sætning 1 og 2 møder vi **skoven**, **en god plads** og **et lille, smukt grantræ**. Hvilket af disse ord fra teksten er et **et-ord** (intetkøn)?",
+                                "promptEn": "Which of these nouns from Scene 1 is an *et*-word (neuter)?",
                                 "options": [
-                                    "Fordi grantræet er NYT for læseren — vi møder det for allerførste gang",
-                                    "Fordi vi allerede kender grantræet godt",
-                                    "Fordi der står flere grantræer sammen",
-                                    "Fordi 'grantræ' ikke kan stå i bestemt form"
-                                ],
-                                "optionsEn": [
-                                    "Because **grantræet** is NEW to the reader — we meet it for the very first time",
-                                    "Because we already know **grantræet** well",
-                                    "Because there are several **grantræer** standing together",
-                                    "Because 'grantræ' cannot be in the definite form"
+                                    "et grantræ",
+                                    "en skov",
+                                    "en plads",
+                                    "en hare"
                                 ],
                                 "correct": 0,
-                                "explanation": "Når en ny figur eller ting præsenteres første gang, bruger dansk **ubestemt form** (*et lille, smukt grantræ*).",
-                                "explanationEn": "When a new character or object is introduced for the first time, Danish uses the **indefinite form** (*et lille, smukt grantræ*)."
+                                "explanation": "**et grantræ** er et **et-ord** (intetkøn). De andre er **en-ord**: *en skov*, *en plads* og *en hare*.",
+                                "explanationEn": "**et grantræ** is a neuter noun (*et*-word). The others are *en*-words: *en skov*, *en plads*, and *en hare*."
+                            },
+                            {
+                                "id": "gr1_s5",
+                                "line": 1,
+                                "visualAnchor": "gr_s1_stod_der_grantrae",
+                                "badge": "2/10 · Bøjning: Et-ord (et grantræ)",
+                                "prompt": "Hvordan bøjes **et grantræ** i bestemt form (ental)?",
+                                "promptEn": "What is the **definite singular** form of **et grantræ**?",
+                                "options": [
+                                    "grantræet",
+                                    "grantræen",
+                                    "grantræer",
+                                    "grantræerne"
+                                ],
+                                "correct": 0,
+                                "explanation": "**et grantræ** er et **et-ord** (intetkøn). I bestemt form flytter **-et** bag på ordet: **grantræet**.",
+                                "explanationEn": "**et grantræ** is a neuter noun (*et*-word), so **-et** attaches to the end: **grantræet**."
                             },
                             {
                                 "id": "gr1_s3",
                                 "line": 5,
                                 "visualAnchor": "gr_s1_stod_der_grantrae",
-                                "badge": "3/8 · Fra ubestemt til bestemt",
+                                "badge": "3/10 · Fra ubestemt til bestemt",
                                 "prompt": "I sætning 1 møder vi **et lille grantræ**, men i sætning 5 står der **grantræet**. Hvorfor skifter formen?",
                                 "promptEn": "Why does *et lille grantræ* in sentence 1 change to **grantræet** in sentence 5?",
                                 "options": [
@@ -9458,67 +9446,27 @@ export const hcAndersenStories = [
                                 "explanationEn": "New things take the **indefinite form** (*et grantræ*). Once known in the story, Danish switches to the **definite form** (*grantræet*)."
                             },
                             {
-                                "id": "gr1_s4",
+                                "id": "gr1_s8",
                                 "line": 6,
                                 "visualAnchor": "gr_s1_hare_sprang_over",
-                                "badge": "4/8 · Kendt natur vs. ny figur",
-                                "prompt": "I sætning 6 står der: »Om vinteren lå **sneen** hvid og kold … og ofte kom **en lille hare**«. Hvorfor er *sneen* bestemt, mens *en lille hare* er ubestemt?",
-                                "promptEn": "Why is *sneen* in the **definite form** while *en lille hare* is in the **indefinite form** in sentence 6?",
+                                "badge": "4/10 · Bøjning: En-ord på -e",
+                                "prompt": "Hvilken række viser hele bøjningen af **en hare**?",
+                                "promptEn": "Which row shows the complete inflection of **en hare**?",
                                 "options": [
-                                    "Sneen hører naturligt til vinteren (kendt → bestemt), mens haren er ny i scenen (ubestemt)",
-                                    "Fordi 'sne' er flertal og 'hare' er ental",
-                                    "Fordi 'hare' er et et-ord",
-                                    "Fordi haren allerede var nævnt i sætning 1"
-                                ],
-                                "optionsEn": [
-                                    "**Sneen** naturally belongs to **vinteren** (known → definite), while **haren** is new in the scene (indefinite)",
-                                    "Because 'sne' is plural and 'hare' is singular",
-                                    "Because 'hare' is an *et*-word",
-                                    "Because **haren** was already mentioned in sentence 1"
+                                    "en hare → haren → harer → harerne",
+                                    "et hare → haret → hare → harene",
+                                    "en hare → hareen → harer → harerne",
+                                    "en hare → haren → hare → harene"
                                 ],
                                 "correct": 0,
-                                "explanation": "**sneen** er en velkendt del af vinteren (bestemt form), mens **en lille hare** introduceres som noget nyt i scenen (ubestemt form).",
-                                "explanationEn": "**sneen** is a familiar part of winter (**definite**), whereas **en lille hare** enters the scene as something new (**indefinite**)."
-                            },
-                            {
-                                "id": "gr1_s5",
-                                "line": 1,
-                                "visualAnchor": "gr_s1_stod_der_grantrae",
-                                "badge": "5/8 · Bøjning: Et-ord (et grantræ)",
-                                "prompt": "Hvordan bøjes **et grantræ** i bestemt form (ental)?",
-                                "promptEn": "What is the **definite singular** form of **et grantræ**?",
-                                "options": [
-                                    "grantræet",
-                                    "grantræen",
-                                    "grantræer",
-                                    "grantræerne"
-                                ],
-                                "correct": 0,
-                                "explanation": "**et grantræ** er et **et-ord** (intetkøn). I bestemt form flytter **-et** bag på ordet: **grantræet**.",
-                                "explanationEn": "**et grantræ** is a neuter noun (*et*-word), so **-et** attaches to the end: **grantræet**."
-                            },
-                            {
-                                "id": "gr1_s6",
-                                "line": 7,
-                                "visualAnchor": "gr_s1_hvert_aar_voksede",
-                                "badge": "6/8 · Bøjning: Flertal uden endelse",
-                                "prompt": "I sætning 7 står der »hvert **år**«. Hvilken række viser den rigtige bøjning af **et år** (1 år, 3 år)?",
-                                "promptEn": "Which row shows the complete inflection of **et år** (singular → definite → plural → definite plural)?",
-                                "options": [
-                                    "et år → året → år → årene",
-                                    "en år → åren → årer → årerne",
-                                    "et år → året → åre → årene",
-                                    "et år → åren → år → årerne"
-                                ],
-                                "correct": 0,
-                                "explanation": "Korte et-ord som **et år** og **et bær** får ingen endelse i ubestemt flertal: *et år → tre år → årene*.",
-                                "explanationEn": "Short neuter nouns like **et år** and **et bær** take no ending in the indefinite plural: *et år → tre år → årene*."
+                                "explanation": "En-ord der ender på -e bøjes regelmæssigt: **en hare → haren → harer → harerne**.",
+                                "explanationEn": "*En*-words ending in *-e* inflect regularly: **en hare → haren → harer → harerne**."
                             },
                             {
                                 "id": "gr1_s7",
                                 "line": 10,
                                 "visualAnchor": "gr_s1_kom_boern_kurve",
-                                "badge": "7/8 · Bøjning: Uregelmæssigt flertal",
+                                "badge": "5/10 · Bøjning: Uregelmæssigt flertal",
                                 "prompt": "I sætning 4 møder vi **børn** og i sætning 10 nogle **mænd**. Hvad er ental af **børn** og **mænd**?",
                                 "promptEn": "What are the **indefinite singular** forms of the irregular plurals **børn** and **mænd**?",
                                 "options": [
@@ -9532,21 +9480,113 @@ export const hcAndersenStories = [
                                 "explanationEn": "Both **et barn → børn** and **en mand → mænd** have irregular vowel-change plurals."
                             },
                             {
-                                "id": "gr1_s8",
-                                "line": 6,
-                                "visualAnchor": "gr_s1_hare_sprang_over",
-                                "badge": "8/8 · Bøjning: En-ord på -e",
-                                "prompt": "Hvilken række viser hele bøjningen af **en hare**?",
-                                "promptEn": "Which row shows the complete inflection of **en hare**?",
+                                "id": "gr1_s6",
+                                "line": 7,
+                                "visualAnchor": "gr_s1_hvert_aar_voksede",
+                                "badge": "6/10 · Bøjning: Flertal uden endelse",
+                                "prompt": "I sætning 7 står der »hvert **år**«. Hvilken række viser den rigtige bøjning af **et år** (1 år, 3 år)?",
+                                "promptEn": "Which row shows the complete inflection of **et år** (singular → definite → plural → definite plural)?",
                                 "options": [
-                                    "en hare → haren → harer → harerne",
-                                    "et hare → haret → hare → harene",
-                                    "en hare → hareen → harer → harerne",
-                                    "en hare → haren → hare → harene"
+                                    "et år → året → år → årene",
+                                    "en år → åren → årer → årerne",
+                                    "et år → året → åre → årene",
+                                    "et år → åren → år → årerne"
                                 ],
                                 "correct": 0,
-                                "explanation": "En-ord der ender på -e bøjes regelmæssigt: **en hare → haren → harer → harerne**.",
-                                "explanationEn": "*En*-words ending in *-e* inflect regularly: **en hare → haren → harer → harerne**."
+                                "explanation": "Korte et-ord som **et år** og **et bær** får ingen endelse i ubestemt flertal: *et år → tre år → årene*.",
+                                "explanationEn": "Short neuter nouns like **et år** and **et bær** take no ending in the indefinite plural: *et år → tre år → årene*."
+                            },
+                            {
+                                "id": "gr1_s10",
+                                "line": 10,
+                                "visualAnchor": "gr_s1_decemberdag_vogn",
+                                "badge": "7/10 · Sammensatte substantiver",
+                                "prompt": "I teksten møder vi sammensatte ord som **et grantræ**, **fyrretræer**, **solstrålerne** og **en decemberdag**. Hvad bestemmer kønnet (*en* eller *et*) på et sammensat ord?",
+                                "promptEn": "In Scene 1 we meet compound nouns like **et grantræ**, **fyrretræer**, **solstrålerne**, and **en decemberdag**. What decides the gender (*en* or *et*) of a compound noun in Danish?",
+                                "options": [
+                                    "Sidste led i ordet (et træ → et grantræ; en dag → en decemberdag)",
+                                    "Første led i ordet (en gran → en grantræ)",
+                                    "Alle sammensatte ord er altid et-ord",
+                                    "Alle sammensatte ord er altid en-ord"
+                                ],
+                                "optionsEn": [
+                                    "The last part of the word (*et træ* → *et grantræ*; *en dag* → *en decemberdag*)",
+                                    "The first part of the word",
+                                    "All compound nouns are always *et*-words",
+                                    "All compound nouns are always *en*-words"
+                                ],
+                                "correct": 0,
+                                "explanation": "I danske sammensætninger styrer **sidste led** altid både køn og bøjning: *et træ → et grantræ*, *en dag → en decemberdag*, *en stråle → solstrålerne*.",
+                                "explanationEn": "In Danish compound nouns, the **final part** always determines gender and inflection: *et træ → et grantræ*, *en dag → en decemberdag*, *en stråle → solstrålerne*."
+                            },
+                            {
+                                "id": "gr1_s11",
+                                "line": 4,
+                                "visualAnchor": "gr_s1_kom_boern_kurve",
+                                "badge": "8/10 · Artikelløs brug (stofnavne & flertal)",
+                                "prompt": "I sætning 2 og 4 står der »med **solskin** og **frisk luft**« og »kom der **børn** … med **kurve** fulde af **bær**«. Hvorfor står der hverken *en* eller *et* foran disse ord?",
+                                "promptEn": "Why is there no *en* or *et* before **solskin**, **frisk luft**, **børn**, **kurve**, and **bær** in sentences 2 and 4?",
+                                "options": [
+                                    "Fordi utællelige stofnavne (solskin, luft) og ubestemt flertal (børn, kurve, bær) ikke har ubestemt artikel på dansk",
+                                    "Fordi de alle står i bestemt form",
+                                    "Fordi 'solskin' og 'luft' er verber",
+                                    "Fordi man aldrig bruger 'en' eller 'et' efter 'med'"
+                                ],
+                                "optionsEn": [
+                                    "Because uncountable mass nouns (*solskin, luft*) and indefinite plurals (*børn, kurve, bær*) take no indefinite article in Danish",
+                                    "Because they are all in the definite form",
+                                    "Because 'solskin' and 'luft' are verbs",
+                                    "Because you never use *en* or *et* after *med*"
+                                ],
+                                "correct": 0,
+                                "explanation": "På dansk bruges ingen ubestemt artikel foran **utællelige ord** (*solskin, luft, sne*) og **ubestemt flertal** (*børn, kurve, bær*).",
+                                "explanationEn": "Danish uses no indefinite article before **uncountable nouns** (*solskin, luft, sne*) or **indefinite plurals** (*børn, kurve, bær*)."
+                            },
+                            {
+                                "id": "gr1_s12",
+                                "line": 3,
+                                "visualAnchor": "gr_s1_stod_der_grantrae",
+                                "badge": "9/10 · Bestemt form med adjektiv",
+                                "prompt": "I sætning 5 står der **grantræet**, men i sætning 3 står der **det lille grantræ** (og **den varme sol**, **de gamle træer**). Hvorfor forsvinder endelsen *-et* (ikke *det lille grantræet*)?",
+                                "promptEn": "Why does the ending *-et* disappear in **det lille grantræ** (and *-en* in **den varme sol**, *-ene* in **de gamle træer**)?",
+                                "options": [
+                                    "Når der kommer et adjektiv foran, flytter bestemthed frem til den/det/de, og substantivet står i ubestemt form",
+                                    "Fordi 'det lille grantræ' er ubestemt form",
+                                    "Fordi 'grantræ' ikke kan have endelsen -et",
+                                    "Fordi 'det' kun bruges i flertal"
+                                ],
+                                "optionsEn": [
+                                    "When an adjective comes in front, definiteness moves forward to *den/det/de*, and the noun stays in the indefinite form",
+                                    "Because 'det lille grantræ' is indefinite",
+                                    "Because 'grantræ' cannot take the ending *-et*",
+                                    "Because 'det' is only used in the plural"
+                                ],
+                                "correct": 0,
+                                "explanation": "Dansk undgår dobbeltbestemthed: **grantræet** → **det lille grantræ**, **solen** → **den varme sol**, **træerne** → **de gamle træer**.",
+                                "explanationEn": "Danish avoids double definiteness: **grantræet** → **det lille grantræ**, **solen** → **den varme sol**, **træerne** → **de gamle træer**."
+                            },
+                            {
+                                "id": "gr1_s1",
+                                "line": 1,
+                                "visualAnchor": "gr_s1_ude_i_skoven",
+                                "badge": "10/10 · Litterær bestemthed (skoven)",
+                                "prompt": "Eventyret begynder med »Ude i **skoven**…« — allerede i første sætning bruges **bestemt form** (*skoven*), selv om skoven ikke er nævnt før. Hvorfor?",
+                                "promptEn": "Why does the very first sentence use the **definite form** (*skoven*) even though it has not been mentioned before?",
+                                "options": [
+                                    "Det er et litterært trick: forfatteren trækker os straks ind i scenen, fordi alle kender en skov",
+                                    "Fordi ordet altid skal stå i bestemt form på dansk",
+                                    "Fordi der er mange skove i sætningen",
+                                    "Fordi 'skoven' er et et-ord"
+                                ],
+                                "optionsEn": [
+                                    "It is a literary trick: the author pulls us straight into the scene because everyone knows **en skov**",
+                                    "Because the word must always be in the definite form in Danish",
+                                    "Because there are many **skove** in the sentence",
+                                    "Because 'skoven' is an *et*-word"
+                                ],
+                                "correct": 0,
+                                "explanation": "Mod forventning bruges **bestemt form** (*skoven*) allerede i første sætning — et klassisk fortællegreb, fordi alle kender en skov, så vi straks føler os midt i eventyret.",
+                                "explanationEn": "Using the **definite form** (*skoven*) right away is a classic storytelling trick: everyone knows **en skov**, pulling the reader straight into the scene."
                             }
                         ]
                     },

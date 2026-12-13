@@ -37,7 +37,7 @@ export const grantraeetG4 = {
     },
     "catDescs": {
       "s1_detektiv": "观察森林插图中的三个时间画格，并用丹麦语回答：",
-      "s1_substantiver": "第 1–4 题练习为什么文本使用定指或不定形式。第 5–8 题练习名词变格：",
+      "s1_substantiver": "在场景 1 中练习名词，从词性与变格到复合名词、无冠词名词与定指形式：",
       "s1_verber": "使用上方的时间轴，练习场景 1 中的过去时、现在完成时、现在时、祈使语气和被动语态：",
       "s1_adjektiver": "使用上方的形容词图表，练习场景 1 中的原形、-t、-e 和比较级：",
       "s1_adverbier": "使用上方的 4 种功能图表（地点、时间、程度与方式、小词）练习场景 1：",
@@ -131,6 +131,40 @@ export const grantraeetG4 = {
       "gr1_s8": {
         "p": "哪一行展示了 **en hare** 的完整变格？",
         "e": "以 *-e* 结尾的 *en* 类词按规则变格：**en hare → haren → harer → harerne**。"
+      },
+      "gr1_s9": {
+        "p": "场景 1 中的以下哪个名词是 *et* 类词（中性）？",
+        "e": "**et grantræ** 是中性名词（*et* 类词）。其他都是 *en* 类词：*en skov*、*en plads* 和 *en hare*。"
+      },
+      "gr1_s10": {
+        "p": "在场景 1 中我们遇到了复合名词，如 **et grantræ**、**fyrretræer**、**solstrålerne** 和 **en decemberdag**。在丹麦语中，是什么决定了复合名词的词性（*en* 还是 *et*）？",
+        "o": [
+          "词的最后一部分（*et træ* → *et grantræ*；*en dag* → *en decemberdag*）",
+          "词的第一部分",
+          "所有复合名词都是 *et* 类词",
+          "所有复合名词都是 *en* 类词"
+        ],
+        "e": "在丹麦语复合名词中，始终由**最后一部分**决定词性和变格：*et træ → et grantræ*，*en dag → en decemberdag*，*en stråle → solstrålerne*。"
+      },
+      "gr1_s11": {
+        "p": "为什么在第 2 句和第 4 句的 **solskin**、**frisk luft**、**børn**、**kurve** 和 **bær** 前面没有 *en* 或 *et*？",
+        "o": [
+          "因为不可数物质名词（*solskin, luft*）和不定复数（*børn, kurve, bær*）在丹麦语中不加不定冠词",
+          "因为它们全都是定指形式",
+          "因为 'solskin' 和 'luft' 是动词",
+          "因为在 *med* 后面从不使用 *en* 或 *et*"
+        ],
+        "e": "丹麦语在**不可数名词**（*solskin, luft, sne*）或**不定复数**（*børn, kurve, bær*）前不使用不定冠词。"
+      },
+      "gr1_s12": {
+        "p": "为什么词尾 *-et* 在 **det lille grantræ** 中消失了（以及 *-en* 在 **den varme sol** 中、*-ene* 在 **de gamle træer** 中）？",
+        "o": [
+          "当名词前有形容词时，定指移到前面的 *den/det/de*，名词保持不定形式",
+          "因为 'det lille grantræ' 是不定形式",
+          "因为 'grantræ' 不能加词尾 *-et*",
+          "因为 'det' 只用于复数"
+        ],
+        "e": "丹麦语避免双重定指：**grantræet** → **det lille grantræ**，**solen** → **den varme sol**，**træerne** → **de gamle træer**。"
       },
       "gr1_v1": {
         "p": "**stod**、**havde** 和 **voksede** 在时间轴上属于哪种时态——为什么？",
@@ -1179,7 +1213,7 @@ export const grantraeetG4 = {
     },
     "catDescs": {
       "s1_detektiv": "Hãy nhìn vào ba khung thời gian trong bức tranh khu rừng và trả lời bằng tiếng Đan Mạch:",
-      "s1_substantiver": "Câu 1–4 luyện TẠI SAO văn bản dùng dạng xác định hay bất định. Câu 5–8 luyện biến cách danh từ:",
+      "s1_substantiver": "Luyện tập danh từ trong Cảnh 1 từ giống và biến cách đến danh từ ghép, danh từ không mạo từ và dạng xác định:",
       "s1_verber": "Dùng trục thời gian phía trên để luyện thì quá khứ, hiện tại hoàn thành, hiện tại, mệnh lệnh và bị động trong Cảnh 1:",
       "s1_adjektiver": "Dùng sơ đồ tính từ phía trên để luyện dạng nguyên thể, -t, -e và so sánh trong Cảnh 1:",
       "s1_adverbier": "Dùng sơ đồ 4 vai trò phía trên (Nơi chốn, Thời gian, Mức độ & cách thức, Từ nhỏ) trong Cảnh 1:",
@@ -1273,6 +1307,40 @@ export const grantraeetG4 = {
       "gr1_s8": {
         "p": "Dòng nào cho thấy đầy đủ các dạng biến cách của **en hare**?",
         "e": "Các từ loại *en* kết thúc bằng *-e* biến đổi theo quy tắc: **en hare → haren → harer → harerne**."
+      },
+      "gr1_s9": {
+        "p": "Danh từ nào sau đây trong Cảnh 1 là từ loại *et* (trung tính)?",
+        "e": "**et grantræ** là danh từ trung tính (từ loại *et*). Các từ còn lại là từ loại *en*: *en skov*, *en plads* và *en hare*."
+      },
+      "gr1_s10": {
+        "p": "Trong Cảnh 1 chúng ta gặp các danh từ ghép như **et grantræ**, **fyrretræer**, **solstrålerne** và **en decemberdag**. Điều gì quyết định giống (*en* hay *et*) của danh từ ghép trong tiếng Đan Mạch?",
+        "o": [
+          "Phần cuối của từ (*et træ* → *et grantræ*; *en dag* → *en decemberdag*)",
+          "Phần đầu của từ",
+          "Tất cả danh từ ghép luôn là từ loại *et*",
+          "Tất cả danh từ ghép luôn là từ loại *en*"
+        ],
+        "e": "Trong danh từ ghép tiếng Đan Mạch, **phần cuối cùng** luôn quyết định giống và biến cách: *et træ → et grantræ*, *en dag → en decemberdag*, *en stråle → solstrålerne*."
+      },
+      "gr1_s11": {
+        "p": "Tại sao không có *en* hay *et* trước **solskin**, **frisk luft**, **børn**, **kurve** và **bær** trong câu 2 và câu 4?",
+        "o": [
+          "Vì danh từ không đếm được (*solskin, luft*) và số nhiều bất định (*børn, kurve, bær*) không dùng mạo từ bất định trong tiếng Đan Mạch",
+          "Vì tất cả chúng đều ở dạng xác định",
+          "Vì 'solskin' và 'luft' là động từ",
+          "Vì không bao giờ dùng *en* hay *et* sau *med*"
+        ],
+        "e": "Tiếng Đan Mạch không dùng mạo từ bất định trước **danh từ không đếm được** (*solskin, luft, sne*) hoặc **số nhiều bất định** (*børn, kurve, bær*)."
+      },
+      "gr1_s12": {
+        "p": "Tại sao đuôi *-et* biến mất trong **det lille grantræ** (và *-en* trong **den varme sol**, *-ene* trong **de gamle træer**)?",
+        "o": [
+          "Khi có tính từ đứng trước, tính xác định chuyển lên phía trước thành *den/det/de*, còn danh từ giữ ở dạng bất định",
+          "Vì 'det lille grantræ' ở dạng bất định",
+          "Vì 'grantræ' không thể gắn đuôi *-et*",
+          "Vì 'det' chỉ được dùng ở số nhiều"
+        ],
+        "e": "Tiếng Đan Mạch tránh xác định kép: **grantræet** → **det lille grantræ**, **solen** → **den varme sol**, **træerne** → **de gamle træer**."
       },
       "gr1_v1": {
         "p": "**stod**, **havde** và **voksede** thuộc thì nào trên trục thời gian — và tại sao?",
@@ -2321,7 +2389,7 @@ export const grantraeetG4 = {
     },
     "catDescs": {
       "s1_detektiv": "ดูภาพวาดป่าทั้งสามช่วงเวลา แล้วตอบเป็นภาษาเดนมาร์ก:",
-      "s1_substantiver": "ข้อ 1–4 ฝึกเหตุผลว่าทำไมข้อความจึงใช้รูปชี้เฉพาะหรือไม่ชี้เฉพาะ ข้อ 5–8 ฝึกการผันคำนาม:",
+      "s1_substantiver": "ฝึกคำนามในฉากที่ 1 ตั้งแต่เพศและการผันรูป ไปจนถึงคำนามประสม คำนามไม่ใช้คำนำหน้า และรูปชี้เฉพาะ:",
       "s1_verber": "ใช้เส้นเวลาด้านบนเพื่อฝึกอดีตกาล ปัจจุบันกาลสมบูรณ์ ปัจจุบันกาล ประโยคคำสั่ง และรูปถูกกระทำในฉากที่ 1:",
       "s1_adjektiver": "ใช้แผนภาพคำคุณศัพท์ด้านบนเพื่อฝึกรูปเดิม, -t, -e และการเปรียบเทียบในฉากที่ 1:",
       "s1_adverbier": "ใช้แผนภาพ 4 บทบาทด้านบน (สถานที่, เวลา, ระดับและลักษณะ, คำเล็กๆ) ในฉากที่ 1:",
@@ -2415,6 +2483,40 @@ export const grantraeetG4 = {
       "gr1_s8": {
         "p": "แถวใดแสดงการผันรูปที่ครบถ้วนของ **en hare**?",
         "e": "คำประเภท *en* ที่ลงท้ายด้วย *-e* ผันตามกฎปกติ: **en hare → haren → harer → harerne**"
+      },
+      "gr1_s9": {
+        "p": "คำนามใดต่อไปนี้จากฉากที่ 1 เป็นคำประเภท *et* (เพศกลาง)?",
+        "e": "**et grantræ** เป็นคำนามเพศกลาง (คำประเภท *et*) ส่วนคำอื่นเป็นคำประเภท *en*: *en skov*, *en plads* และ *en hare*"
+      },
+      "gr1_s10": {
+        "p": "ในฉากที่ 1 เราพบคำนามประสมอย่าง **et grantræ**, **fyrretræer**, **solstrålerne** และ **en decemberdag** อะไรเป็นตัวกำหนดเพศ (*en* หรือ *et*) ของคำนามประสมในภาษาเดนมาร์ก?",
+        "o": [
+          "ส่วนสุดท้ายของคำ (*et træ* → *et grantræ*; *en dag* → *en decemberdag*)",
+          "ส่วนแรกของคำ",
+          "คำนามประสมทั้งหมดเป็นคำประเภท *et* เสมอ",
+          "คำนามประสมทั้งหมดเป็นคำประเภท *en* เสมอ"
+        ],
+        "e": "ในคำนามประสมภาษาเดนมาร์ก **ส่วนสุดท้าย** จะเป็นตัวกำหนดเพศและการผันรูปเสมอ: *et træ → et grantræ*, *en dag → en decemberdag*, *en stråle → solstrålerne*"
+      },
+      "gr1_s11": {
+        "p": "ทำไมจึงไม่มี *en* หรือ *et* หน้า **solskin**, **frisk luft**, **børn**, **kurve** และ **bær** ในประโยคที่ 2 และ 4?",
+        "o": [
+          "เพราะคำนามนับไม่ได้ (*solskin, luft*) และพหูพจน์ไม่ชี้เฉพาะ (*børn, kurve, bær*) ไม่ใช้คำนำหน้านามไม่ชี้เฉพาะในภาษาเดนมาร์ก",
+          "เพราะทั้งหมดอยู่ในรูปชี้เฉพาะ",
+          "เพราะ 'solskin' และ 'luft' เป็นคำกริยา",
+          "เพราะไม่เคยใช้ *en* หรือ *et* หลัง *med*"
+        ],
+        "e": "ภาษาเดนมาร์กไม่ใช้คำนำหน้านามไม่ชี้เฉพาะหน้า **คำนามนับไม่ได้** (*solskin, luft, sne*) หรือ **พหูพจน์ไม่ชี้เฉพาะ** (*børn, kurve, bær*)"
+      },
+      "gr1_s12": {
+        "p": "ทำไมส่วนท้าย *-et* จึงหายไปใน **det lille grantræ** (และ *-en* ใน **den varme sol**, *-ene* ใน **de gamle træer**)?",
+        "o": [
+          "เมื่อมีคำคุณศัพท์อยู่ข้างหน้า ความชี้เฉพาะจะย้ายไปอยู่ด้านหน้าที่ *den/det/de* และคำนามจะคงอยู่ในรูปไม่ชี้เฉพาะ",
+          "เพราะ 'det lille grantræ' เป็นรูปไม่ชี้เฉพาะ",
+          "เพราะ 'grantræ' ไม่สามารถเติมส่วนท้าย *-et* ได้",
+          "เพราะ 'det' ใช้ในรูปพหูพจน์เท่านั้น"
+        ],
+        "e": "ภาษาเดนมาร์กหลีกเลี่ยงการใช้รูปชี้เฉพาะซ้ำซ้อน: **grantræet** → **det lille grantræ**, **solen** → **den varme sol**, **træerne** → **de gamle træer**"
       },
       "gr1_v1": {
         "p": "**stod**, **havde** และ **voksede** อยู่ในกาลใดบนเส้นเวลา — และทำไม?",
@@ -3463,7 +3565,7 @@ export const grantraeetG4 = {
     },
     "catDescs": {
       "s1_detektiv": "जङ्गलको चित्रमा भएका तीनवटा समय खण्डहरू हेर्नुहोस् र डेनिसमा उत्तर दिनुहोस्:",
-      "s1_substantiver": "प्रश्न १–४ ले पाठमा किन निश्चित वा अनिश्चित रूप प्रयोग गरियो भन्ने अभ्यास गराउँछ। प्रश्न ५–८ ले नामको रूपान्तरण अभ्यास गराउँछ:",
+      "s1_substantiver": "दृश्य १ मा लिङ्ग र रूपान्तरणदेखि संयुक्त नाम, आर्टिकलबिनाका नाम र निश्चित रूपसम्म नामहरूको अभ्यास गर्नुहोस्:",
       "s1_verber": "दृश्य १ मा भूतकाल, पूर्ण वर्तमान, वर्तमान, आज्ञार्थक र कर्मवाच्य अभ्यास गर्न माथिको समयरेखा प्रयोग गर्नुहोस्:",
       "s1_adjektiver": "दृश्य १ मा मूल रूप, -t, -e र तुलना अभ्यास गर्न माथिको विशेषण चित्र प्रयोग गर्नुहोस्:",
       "s1_adverbier": "दृश्य १ मा माथिको ४-भूमिका चित्र (स्थान, समय, मात्रा र तरिका, साना शब्द) प्रयोग गर्नुहोस्:",
@@ -3557,6 +3659,40 @@ export const grantraeetG4 = {
       "gr1_s8": {
         "p": "कुन पङ्क्तिले **en hare** को पूर्ण रूपान्तरण देखाउँछ?",
         "e": "*-e* मा टुङ्गिने *en*-शब्दहरू नियमित रूपमा रूपान्तरण हुन्छन्: **en hare → haren → harer → harerne**।"
+      },
+      "gr1_s9": {
+        "p": "दृश्य १ का यी नामहरूमध्ये कुन चाहिँ *et*-शब्द (नपुंसकलिङ्गी) हो?",
+        "e": "**et grantræ** नपुंसकलिङ्गी नाम (*et*-शब्द) हो। अरू सबै *en*-शब्द हुन्: *en skov*, *en plads*, र *en hare*।"
+      },
+      "gr1_s10": {
+        "p": "दृश्य १ मा हामी **et grantræ**, **fyrretræer**, **solstrålerne**, र **en decemberdag** जस्ता संयुक्त नामहरू भेट्छौँ। डेनिसमा संयुक्त नामको लिङ्ग (*en* वा *et*) केले निर्धारण गर्छ?",
+        "o": [
+          "शब्दको अन्तिम भागले (*et træ* → *et grantræ*; *en dag* → *en decemberdag*)",
+          "शब्दको पहिलो भागले",
+          "सबै संयुक्त नामहरू सधैँ *et*-शब्द हुन्छन्",
+          "सबै संयुक्त नामहरू सधैँ *en*-शब्द हुन्छन्"
+        ],
+        "e": "डेनिसका संयुक्त नामहरूमा सधैँ **अन्तिम भाग** ले लिङ्ग र रूपान्तरण निर्धारण गर्छ: *et træ → et grantræ*, *en dag → en decemberdag*, *en stråle → solstrålerne*।"
+      },
+      "gr1_s11": {
+        "p": "वाक्य २ र ४ मा **solskin**, **frisk luft**, **børn**, **kurve**, र **bær** को अगाडि किन *en* वा *et* छैन?",
+        "o": [
+          "किनभने डेनिसमा गन्न नसकिने द्रव्यवाचक नाम (*solskin, luft*) र अनिश्चित बहुवचन (*børn, kurve, bær*) मा अनिश्चित आर्टिकल लाग्दैन",
+          "किनभने ती सबै निश्चित रूपमा छन्",
+          "किनभने 'solskin' र 'luft' क्रिया हुन्",
+          "किनभने *med* पछि कहिल्यै *en* वा *et* प्रयोग गरिँदैन"
+        ],
+        "e": "डेनिसमा **गन्न नसकिने नाम** (*solskin, luft, sne*) वा **अनिश्चित बहुवचन** (*børn, kurve, bær*) को अगाडि अनिश्चित आर्टिकल प्रयोग हुँदैन।"
+      },
+      "gr1_s12": {
+        "p": "**det lille grantræ** मा प्रत्यय *-et* किन हराउँछ (र **den varme sol** मा *-en*, **de gamle træer** मा *-ene*)?",
+        "o": [
+          "अगाडि विशेषण आउँदा निश्चितता अगाडि *den/det/de* मा सर्छ, र नाम अनिश्चित रूपमै रहन्छ",
+          "किनभने 'det lille grantræ' अनिश्चित हो",
+          "किनभने 'grantræ' मा *-et* प्रत्यय लाग्न सक्दैन",
+          "किनभने 'det' बहुवचनमा मात्र प्रयोग हुन्छ"
+        ],
+        "e": "डेनिसमा दोहोरो निश्चितता प्रयोग गरिँदैन: **grantræet** → **det lille grantræ**, **solen** → **den varme sol**, **træerne** → **de gamle træer**।"
       },
       "gr1_v1": {
         "p": "समयरेखामा **stod**, **havde**, र **voksede** कुन कालमा छन् — र किन?",

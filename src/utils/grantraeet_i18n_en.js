@@ -34,7 +34,7 @@ export const grantraeetEn = {
   },
   "catDescs": {
     "s1_detektiv": "Look at the three time panels in the forest illustration and answer in Danish:",
-    "s1_substantiver": "Questions 1–4 practice WHY the text uses definite or indefinite form. Questions 5–8 practice noun inflections:",
+    "s1_substantiver": "Practice nouns from gender and inflection to compound nouns, bare nouns, and definiteness in Scene 1:",
     "s1_verber": "Use the timeline above to practice past, present perfect, present, imperative, and passive in Scene 1:",
     "s1_adjektiver": "Use the adjective diagram above to practice base form, -t, -e, and comparison in Scene 1:",
     "s1_adverbier": "Use the 4-role diagram above (Place, Time, Degree & manner, Small words) in Scene 1:",
@@ -978,6 +978,40 @@ export const grantraeetEn = {
         "Because 'han' is an object form",
         "Because 'han' is plural",
         "Because 'han' refers to **guldstjernen**"
+      ]
+    },
+    "gr1_s9": {
+      "p": "Which of these nouns from Scene 1 is an *et*-word (neuter)?",
+      "e": "**et grantræ** is a neuter noun (*et*-word). The others are *en*-words: *en skov*, *en plads*, and *en hare*."
+    },
+    "gr1_s10": {
+      "p": "In Scene 1 we meet compound nouns like **et grantræ**, **fyrretræer**, **solstrålerne**, and **en decemberdag**. What decides the gender (*en* or *et*) of a compound noun in Danish?",
+      "e": "In Danish compound nouns, the **final part** always determines gender and inflection: *et træ → et grantræ*, *en dag → en decemberdag*, *en stråle → solstrålerne*.",
+      "o": [
+        "The last part of the word (*et træ* → *et grantræ*; *en dag* → *en decemberdag*)",
+        "The first part of the word",
+        "All compound nouns are always *et*-words",
+        "All compound nouns are always *en*-words"
+      ]
+    },
+    "gr1_s11": {
+      "p": "Why is there no *en* or *et* before **solskin**, **frisk luft**, **børn**, **kurve**, and **bær** in sentences 2 and 4?",
+      "e": "Danish uses no indefinite article before **uncountable nouns** (*solskin, luft, sne*) or **indefinite plurals** (*børn, kurve, bær*).",
+      "o": [
+        "Because uncountable mass nouns (*solskin, luft*) and indefinite plurals (*børn, kurve, bær*) take no indefinite article in Danish",
+        "Because they are all in the definite form",
+        "Because 'solskin' and 'luft' are verbs",
+        "Because you never use *en* or *et* after *med*"
+      ]
+    },
+    "gr1_s12": {
+      "p": "Why does the ending *-et* disappear in **det lille grantræ** (and *-en* in **den varme sol**, *-ene* in **de gamle træer**)?",
+      "e": "Danish avoids double definiteness: **grantræet** → **det lille grantræ**, **solen** → **den varme sol**, **træerne** → **de gamle træer**.",
+      "o": [
+        "When an adjective comes in front, definiteness moves forward to *den/det/de*, and the noun stays in the indefinite form",
+        "Because 'det lille grantræ' is indefinite",
+        "Because 'grantræ' cannot take the ending *-et*",
+        "Because 'det' is only used in the plural"
       ]
     }
   },

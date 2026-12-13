@@ -95,14 +95,8 @@ export const grantraeetG1 = {
         "e": "Wenn eine neue Figur oder ein neuer Gegenstand zum ersten Mal eingeführt wird, verwendet das Dänische die **unbestimmte Form** (*et lille, smukt grantræ*)."
       },
       "gr1_s3": {
-        "p": "Warum ändert sich *et lille grantræ* aus Satz 1 zu **grantræet** in Satz 5?",
-        "o": [
-          "Weil wir **træet** nun aus der Geschichte kennen (bekannt → bestimmte Form)",
-          "Weil es plötzlich viele **grantræer** gibt",
-          "Weil 'grantræet' ein Verb im Präteritum ist",
-          "Weil 'grantræ' immer -et bekommen muss"
-        ],
-        "e": "Neue Dinge stehen in der **unbestimmten Form** (*et grantræ*). Sobald sie in der Geschichte bekannt sind, wechselt das Dänische zur **bestimmten Form** (*grantræet*)."
+        "p": "Wenn wir einer neuen Figur zum ersten Mal begegnen, verwendet das Dänische die **unbestimmte Form** (*en lille hare*). Im nächsten Satz kennen wir die Figur und wechseln zur **bestimmten Form**. Welcher Folgesatz ist richtig?",
+        "e": "Sobald die Figur (*en hare*) bekannt ist, wechselt das Dänische zur bestimmten Form (**Haren** — da *hare* ein *en*-Wort ist)."
       },
       "gr1_s4": {
         "p": "Warum steht *sneen* in Satz 6 in der **bestimmten Form**, während *en lille hare* in der **unbestimmten Form** steht?",
@@ -135,94 +129,40 @@ export const grantraeetG1 = {
         "e": "**et grantræ** ist ein Neutrum (*et*-Wort). Die anderen sind *en*-Wörter: *en vogn*, *en stue* und *en sol*."
       },
       "gr1_s10": {
-        "p": "In Szene 1 begegnen wir zusammengesetzten Substantiven wie **et grantræ**, **fyrretræer**, **solstrålerne** und **en decemberdag**. Was bestimmt im Dänischen das Geschlecht (*en* oder *et*) eines zusammengesetzten Substantivs?",
-        "e": "Bei zusammengesetzten Substantiven im Dänischen bestimmt immer der **letzte Teil** das Geschlecht und die Beugung: *et træ → et grantræ*, *en dag → en decemberdag*, *en stråle → solstrålerne*.",
-        "o": [
-          "Der letzte Teil des Wortes (*et træ* → *et grantræ*; *en dag* → *en decemberdag*)",
-          "Der erste Teil des Wortes",
-          "Alle zusammengesetzten Substantive sind immer *et*-Wörter",
-          "Alle zusammengesetzten Substantive sind immer *en*-Wörter"
-        ]
+        "p": "Bei zusammengesetzten Substantiven im Dänischen bestimmt der **letzte Teil** das Genus (*et træ → et grantræ*, *en dag → en decemberdag*). Welche Artikel bekommen **fyrretræ** und **solstråle**?",
+        "e": "*et træ* ergibt **et fyrretræ**, und *en stråle* ergibt **en solstråle** — der letzte Teil bestimmt immer das Genus."
       },
       "gr1_s11": {
-        "p": "Warum steht kein *en* oder *et* vor **solskin**, **frisk luft**, **børn**, **kurve** und **bær** in Satz 2 und 4?",
-        "e": "Im Dänischen steht kein unbestimmter Artikel vor **unzählbaren Substantiven** (*solskin, luft, sne*) oder im **unbestimmten Plural** (*børn, kurve, bær*).",
-        "o": [
-          "Weil unzählbare Substantive (*solskin, luft*) und unbestimmte Plurale (*børn, kurve, bær*) im Dänischen keinen unbestimmten Artikel bekommen",
-          "Weil sie alle in der bestimmten Form stehen",
-          "Weil 'solskin' und 'luft' Verben sind",
-          "Weil man nach *med* niemals *en* oder *et* verwendet"
-        ]
+        "p": "Das Dänische verwendet keinen unbestimmten Artikel (*en / et*) vor unzählbaren Substantiven (*sne, vand*) oder unbestimmtem Plural (*træer, fugle*). Welcher Satz ist im Dänischen richtig?",
+        "e": "**solskin** und **luft** sind unzählbare Stoffnamen, und **børn** und **bær** stehen im unbestimmten Plural — alle vier stehen ohne *en / et*."
       },
       "gr1_s12": {
-        "p": "Warum verschwindet die Endung *-et* in **det lille grantræ** (und *-en* in **den varme sol**, *-ene* in **de gamle træer**)?",
-        "e": "Das Dänische vermeidet doppelte Bestimmtheit: **grantræet** → **det lille grantræ**, **solen** → **den varme sol**, **træerne** → **de gamle træer**.",
-        "o": [
-          "Wenn ein Adjektiv davorsteht, wandert die Bestimmtheit nach vorn zu *den/det/de*, und das Substantiv bleibt in der unbestimmten Form",
-          "Weil 'det lille grantræ' unbestimmt ist",
-          "Weil 'grantræ' die Endung *-et* nicht annehmen kann",
-          "Weil 'det' nur im Plural verwendet wird"
-        ]
+        "p": "Wenn ein bestimmtes Substantiv ein Adjektiv vorangestellt bekommt, wandert die Bestimmtheit zu *den / det / de* und das Substantiv verliert seine Endung (*grantræet → det lille grantræ*). Wie stellt man **mørk** vor *skoven* und **gammel** vor *træerne*?",
+        "e": "Das Dänische vermeidet doppelte Bestimmtheit: *skoven* → **den mørke skov**, und *træerne* → **de gamle træer**."
       },
       "gr1_v1": {
-        "p": "In welcher Zeitform auf der Zeitlinie stehen **stod**, **havde** und **voksede** — und warum?",
-        "o": [
-          "Präteritum (datid) — weil die Geschichte als etwas in der Vergangenheit Abgeschlossenes erzählt wird",
-          "Präsens (nutid) — weil es genau jetzt passiert",
-          "Perfekt (førnutid) — weil 'har' davorsteht",
-          "(Zukunft) — weil es erst später passiert"
-        ],
-        "e": "**stod**, **havde** und **voksede** stehen im **Präteritum (datid)** — der Erzählzeit auf der linken Seite der Zeitlinie."
+        "p": "Märchen werden normalerweise im **Präteritum** erzählt (in der Vergangenheit abgeschlossen, z. B. *voksede, kom, sagde*). Hier steht der Satz im Präsens: »Ude i skoven står der et lille grantræ, og det har en god plads.« Wie muss er im **Präteritum** lauten?",
+        "e": "Im erzählenden **Präteritum** wird *at stå → **stod*** und *at have → **havde***."
       },
       "gr1_v2": {
-        "p": "Warum wechselt der Text von **sagde** zu **er**?",
-        "o": [
-          "Der Erzähler berichtet im Präteritum (**sagde**), während die Sprechenden über ihr eigenes JETZT im Präsens sprechen (**er**)",
-          "Beide Wörter stehen im Präteritum",
-          "'er' wird im Dänischen für die Zukunft verwendet",
-          "'sagde' ist Präsens und 'er' ist Präteritum"
-        ],
-        "e": "Der Erzähler nutzt **Präteritum** (*sagde*), während wörtliche Rede im **Präsens** (*er*) steht, weil es für die Sprechenden genau jetzt geschieht."
+        "p": "In Märchen verwendet der Erzähler das **Präteritum** (*sagde*), während wörtliche Rede das **Präsens** für das eigene JETZT der Sprecher nutzt. Welche Formen passen: »Børnene ___ ved træet og sagde: 'Se, hvor smukt det ___!'«?",
+        "e": "Der Erzähler berichtet im Präteritum (**stod**), während das Zitat das Präsens (**er**) für das JETZT der Sprecher verwendet."
       },
       "gr1_v3": {
-        "p": "Was drückt **har set** (Perfekt) hier aus?",
-        "o": [
-          "Eine Erfahrung von früher, die genau JETZT noch gilt",
-          "Etwas, das sie erst morgen tun werden",
-          "Eine Handlung im Präsens ohne Hilfsverb",
-          "Einen Befehl (Imperativ)"
-        ],
-        "e": "**Perfekt** (*har set*) schlägt eine Brücke von der Vergangenheit bis ins **JETZT**."
+        "p": "Für Erfahrungen bis JETZT verwendet das Dänische **har + Partizip Perfekt** (*»Mere har vi ikke set«*). Wie sagen **gråspurvene** dasselbe mit **at høre**?",
+        "e": "Das Perfekt von *at høre* ist **har hørt**: **Mere har vi aldrig hørt.**"
       },
       "gr1_v4": {
-        "p": "Welche Verbform ist **Glæd**, und wie wird sie gebildet?",
-        "o": [
-          "Imperativ (Aufforderung/Befehl) — man streicht das -e von 'at glæde'",
-          "Präteritum — weil es gestern passiert ist",
-          "Perfekt — weil 'har' fehlt",
-          "Ein Substantiv im Singular"
-        ],
-        "e": "Der dänische **Imperativ** wird gebildet, indem man *-e* vom Infinitiv streicht: *at glæde → **Glæd** dig!*"
+        "p": "Für eine Aufforderung oder einen Befehl (Imperativ) lässt das Dänische *-e* vom Infinitiv weg (*at glæde → **Glæd** dig!*). Wie bildet man den Imperativ von **at lytte** und **at høre**?",
+        "e": "Lass *-e* bei *at lytte* weg (einfaches *t* am Ende → **Lyt!**) und bei *at høre* (**hør!**)."
       },
       "gr1_v5": {
-        "p": "Worauf liegt der Fokus bei der Passivform **bliver fældet** und **pyntet**?",
-        "o": [
-          "Darauf, was MIT **træerne** geschieht — ohne zu erwähnen, wer es tut",
-          "Darauf, wer **mændene** sind",
-          "Darauf, dass **træerne** einander etwas antun",
-          "Darauf, dass es im Präteritum geschieht"
-        ],
-        "e": "**bliver + Partizip Perfekt** (*bliver fældet*) ist **Passiv** — der Fokus liegt darauf, was MIT **træerne** geschieht."
+        "p": "Wenn im Fokus steht, was *mit* den Bäumen geschieht (Passiv), verwendet das Dänische **bliver + Partizip Perfekt** (*nogle træer bliver pyntet*). Formuliere im Passiv um: »Mændene fælder træet og sætter det ind i stuen.«",
+        "e": "Passiv mit *bliver*: **Træet bliver fældet og sat ind i stuen.**"
       },
       "gr1_v6": {
-        "p": "Was ist der Unterschied zwischen **lå** (*at ligge*, Satz 6) und **lagde** (*at lægge*, Satz 10)?",
-        "o": [
-          "'lå' (*at ligge*) beschreibt das Verbleiben an einem Ort (**sneen** lag dort), während 'lagde' (*at lægge*) eine aktive Bewegung beschreibt (**mændene** legten **træet**)",
-          "'lagde' ist Präsens und 'lå' ist Präteritum desselben Verbs",
-          "'lå' wird nur über Menschen verwendet und 'lagde' nur über **sne**",
-          "Es gibt keinen Unterschied — die beiden Wörter sind immer austauschbar"
-        ],
-        "e": "*at ligge → ligger → **lå** → har ligget* (Position, kein Objekt) vs. *at lægge → lægger → **lagde** → har lagt* (Bewegung mit einem Objekt: *lagde det*)."
+        "p": "*at ligge* (**lå**) beschreibt das Verweilen an einem Ort, während *at lægge* (**lagde**) eine aktive Bewegung beschreibt. Welche Formen passen: »Om vinteren ___ sneen kold i skoven, og i december ___ mændene træet på en vogn.«?",
+        "e": "**Sneen** lag still (**lå** — *at ligge*), während **mændene** aktiv **træet** auf den Wagen legten (**lagde** — *at lægge*)."
       },
       "gr1_v7": {
         "p": "Welches dieser Verben aus Szene 1 steht im **Präsens** (geschieht genau jetzt)?",
@@ -233,230 +173,104 @@ export const grantraeetG1 = {
         "e": "Verben der Gruppe 1 bekommen **-ede** im Präteritum: *at vokse → vokser → **voksede*** (genau wie *sukkede, lyttede, fældede*)."
       },
       "gr1_v9": {
-        "p": "In Satz 5: Welche Verbform folgt im Dänischen auf ein Modalverb (*kunne, ville, skulle*)?",
-        "o": [
-          "Infinitiv ohne *at* (*ville være, kunne lide*)",
-          "Präsens mit *-r* (*ville er, kunne lider*)",
-          "Infinitiv mit *at* (*ville at være*)",
-          "Präteritum (*ville var, kunne led*)"
-        ],
-        "e": "Nach dänischen Modalverben (*kan/kunne, vil/ville, skal/skulle, må/måtte*) steht das nächste Verb immer im **Infinitiv ohne *at***: **ville være**, **kunne lide**, **kunne se**."
+        "p": "In Satz 5: »Det kunne grantræet slet ikke lide…« Nach einem Modalverb (*kan/kunne, vil/ville, skal/skulle*) verwendet das Dänische immer den Infinitiv ohne *at*. Wie muss der erste Satz im **Präsens** lauten?",
+        "e": "Im Präsens wird *kunne* zu **kan**, gefolgt vom Infinitiv ohne *at*: **Det kan grantræet slet ikke lide**."
       },
       "gr1_v10": {
-        "p": "In Satz 7: Warum verwendet **grantræet** das **Präteritum** (*var, kunne*) in »Åh, bare jeg var et stort træ! Så kunne jeg se…«, obwohl es genau jetzt einen Wunsch ausdrückt?",
-        "o": [
-          "Im Dänischen drückt das Präteritum mit *bare* / *hvis* einen irrealen oder hypothetischen Wunsch aus — **træet** ist noch NICHT groß",
-          "Weil **grantræet** schon letzte Woche groß war",
-          "Weil 'var' und 'kunne' Präsensformen sind",
-          "Weil man nach einem Ausrufezeichen immer das Präteritum verwendet"
-        ],
-        "e": "Im Dänischen steht das Präteritum nicht nur für Vergangenes, sondern auch für **irreale Wünsche und Hypothesen** (*bare jeg **var** … så **kunne** jeg …*)."
+        "p": "Im Dänischen drückt das **Präteritum** nach *bare* einen irrealen Wunsch im Jetzt aus (*»Åh, bare jeg var et stort træ!«*). Wie drückt **træet** einen neuen Wunsch mit **at have** und **at kunne** aus?",
+        "e": "Ein irrealer Wunsch steht im Dänischen in beiden Teilsätzen im Präteritum: *Bare jeg **havde** … så **kunne** jeg …*"
       },
       "gr1_a1": {
-        "p": "Warum bekommen **smukt** und **stort** ein **-t**, während **god** in *en god plads* keines bekommt?",
-        "o": [
-          "Weil 'et grantræ' und 'et træ' *et*-Wörter (Neutrum) sind, während 'en plads' ein *en*-Wort ist",
-          "Weil 'smukt' und 'stort' im Plural stehen",
-          "Weil sie nach 'den' stehen",
-          "Weil sie im Superlativ stehen"
-        ],
-        "e": "Im unbestimmten Singular bekommen Adjektive ein **-t** vor Neutrum-Substantiven (*et*-Wörtern: *et smukt grantræ*), aber keine Endung vor *en*-Wörtern (*en god plads*)."
+        "p": "Bei einem unbestimmten *et*-Wort bekommt das Adjektiv **-t** (*et smukt grantræ*), anders als bei *en*-Wörtern (*en god plads*). Welche Form ist richtig für *et træ* und *et år*?",
+        "e": "*et træ* und *et år* sind *et*-Wörter (Neutrum) → das Adjektiv bekommt **-t**: **et højt træ og et langt år**."
       },
       "gr1_a2": {
-        "p": "Warum enden **varme**, **friske** und **unge** nach *den / det* alle auf **-e**?",
-        "o": [
-          "Weil Adjektive in der bestimmten Form nach 'den / det / de' immer -e bekommen",
-          "Weil es mehr als eine **sol** gibt",
-          "Weil es Komparativ ist",
-          "Weil die Wörter Verben sind"
-        ],
-        "e": "Nach *den / det / de* erhalten Adjektive unabhängig vom Geschlecht immer die **bestimmte -e-Endung**."
+        "p": "Nach *den / det / de* bekommen Adjektive immer **-e** (*den varme sol*, *den friske luft*). Welche Formen passen: »Mændene fældede det ___ grantræ og lagde det på den ___ vogn.«?",
+        "e": "Nach *det* und *den* bekommen Adjektive unabhängig vom Genus immer **-e**: **det unge grantræ** und **den store vogn**."
       },
       "gr1_a3": {
-        "p": "Warum enden **skarpe** und **fulde** hier auf **-e**?",
-        "o": [
-          "Weil 'økser' und 'kurve' im Plural stehen (Adjektive bekommen im Plural -e)",
-          "Weil sie Singular-*et*-Wörter sind",
-          "Weil sie unregelmäßige Verben sind",
-          "Weil es Präteritum ist"
-        ],
-        "e": "Im **Plural** bekommen dänische Adjektive **-e**: *en skarp økse → skarpe økser*."
+        "p": "Im **Plural** bekommen dänische Adjektive **-e** (*en skarp økse → skarpe økser*). Welche Formen passen: »I skoven stod mange ___ graner og ___ kurve.«?",
+        "e": "Sowohl *graner* als auch *kurve* stehen im Plural → die Adjektive bekommen **-e**: **høje … fulde**."
       },
       "gr1_a4": {
         "p": "Wie steigert man das unregelmäßige Adjektiv **stor**?",
         "e": "*Stor* wird unregelmäßig mit Vokalwechsel gesteigert: **stor – større – størst**."
       },
       "gr1_a5": {
-        "p": "Welche Steigerungsstufe ist **dejligste** in *de dejligste ting*?",
-        "o": [
-          "Superlativ (höchste Stufe) mit -e in der bestimmten Form nach 'de'",
-          "Grundform (Positiv)",
-          "Komparativ (2. Stufe)",
-          "Präteritum"
-        ],
-        "e": "*dejlig – dejligere – dejligst* → nach *de* bekommt der Superlativ **-e**: *de **dejligste** ting*."
+        "p": "Nach *de / det / den* bekommen Superlative **-e** (*dejligst → de dejligste ting*). Welche Formen von *smuk* und *høj* passen: »I stuen hang de ___ lys på det ___ træ.«?",
+        "e": "Der bestimmte Superlativ nach *de* und *det* endet auf **-ste**: **de smukkeste lys** på **det højeste træ**."
       },
       "gr1_a6": {
         "p": "Was ist das gegenteilige Adjektiv zu **ung**?",
         "e": "Bei Lebewesen lautet der Gegensatz **ung ⟷ gammel** (vgl. *ungdom ⟷ alderdom*)."
       },
       "gr1_a7": {
-        "p": "In Szene 1 sehen wir *en god plads*, *en varm stue*, *en kold decemberdag* und *en stor vogn*. Welche Form nimmt das Adjektiv bei einem unbestimmten *en*-Wort an?",
-        "o": [
-          "Grundform ohne Endung",
-          "Die Endung *-t*",
-          "Die Endung *-e*",
-          "Die Endung *-ste*"
-        ],
-        "e": "Bei einem unbestimmten *en*-Wort im Singular bleibt das Adjektiv in der **Grundform** ohne Endung: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*."
+        "p": "Bei einem unbestimmten *en*-Wort steht das Adjektiv in der Grundform ohne Endung (*en god plads*, *en varm stue*). Welche Form ist richtig für *en vogn* und *en decemberdag*?",
+        "e": "Sowohl *en vogn* als auch *en decemberdag* sind *en*-Wörter → Grundform ohne Endung: **en stor vogn og en kold decemberdag**."
       },
       "gr1_a8": {
         "p": "Wie lauten die Pluralformen der unregelmäßigen Adjektive **lille** und **gammel**?",
         "e": "**lille** verändert sich im Singular nie (*et lille træ, det lille træ*), wird aber im Plural zu **små**. **gammel** verkürzt sich zu **gamle**."
       },
       "gr1_a9": {
-        "p": "Warum bekommen **sødt**, **vredt** und **vidunderligt** nach dem Verb ein **-t**, während **hvid** und **kold** (über *sneen*) keines bekommen?",
-        "o": [
-          "Weil prädikative Adjektive nach *være / blive / gøre* weiterhin in Geschlecht und Zahl übereinstimmen: *det / træet* sind *et*-Wörter (*-t*), während *sneen* ein *en*-Wort ist",
-          "Weil jedes Adjektiv nach einem Verb immer *-t* bekommt",
-          "Weil 'sødt' und 'vredt' im Plural stehen",
-          "Weil 'sneen' ein *et*-Wort ist"
-        ],
-        "e": "Auch **nach dem Verb** (*være, blive, gøre, ligge*) richten sich Adjektive nach dem Geschlecht des Substantivs/Pronomens: **træet/det** → *-t* (*sødt, vredt, vidunderligt*); **sneen** → Grundform (*hvid, kold*)."
+        "p": "Auch **nach dem Verb** (*være / blive / gøre*) richtet sich das Adjektiv nach dem Genus: *et*-Wörter bekommen **-t** (*træet er sødt*), während *en*-Wörter in der Grundform bleiben (*sneen er hvid*). Ergänze: »Om vinteren var sneen ___, men grantræet blev ___.«",
+        "e": "*sneen* ist ein *en*-Wort (**kold**), während *grantræet* ein *et*-Wort ist (**vredt**)."
       },
       "gr1_a10": {
-        "p": "In Satz 7: Normalerweise verwenden bestimmte Adjektive *den/det/de* + unbestimmtes Substantiv (*den varme sol*). Warum sagt man im Dänischen **hele verden** (ohne *den* und mit bestimmtem Substantiv)?",
-        "o": [
-          "Das Wort *hel* folgt einem besonderen dänischen Muster: *hele* + bestimmtes Substantiv (*hele verden, hele skoven, hele året*) ohne *den/det*",
-          "Weil 'verden' nicht in der bestimmten Form stehen kann",
-          "Weil 'hele' ein Verb im Präteritum ist",
-          "Weil 'verden' im Plural steht"
-        ],
-        "e": "**hel** (und *halv*) folgen einem besonderen dänischen Muster: **hele + bestimmtes Substantiv** ohne vorangestellten Artikel — *hele verden, hele skoven, hele dagen, hele året*."
+        "p": "Das Wort *hel* folgt einem besonderen dänischen Muster: **hele + bestimmtes Substantiv** ohne *den / det* (*se ud over hele verden*). Welcher Satz folgt demselben Muster mit *år* und *skov*?",
+        "e": "Das Muster lautet **hele + bestimmtes Substantiv** ohne vorangestellten Artikel: **hele året** und **hele skoven**."
       },
       "gr1_adv1": {
-        "p": "Was ist im Dänischen der Unterschied zwischen **ind** und **inde**?",
-        "o": [
-          "'ind' zeigt eine Bewegung hinein (wohin?), während 'inde' zeigt, dass man schon dort ist (wo?)",
-          "'ind' ist Präteritum und 'inde' ist Präsens",
-          "'inde' wird nur im Winter verwendet",
-          "Es gibt keinen Unterschied zwischen 'ind' und 'inde'"
-        ],
-        "e": "Das Dänische unterscheidet zwischen Bewegung (**ind / ud / op / ned**) und statischem Ort (**inde / ude / oppe / nede**)."
+        "p": "Im Dänischen zeigt die kurze Form eine Bewegung (*ud, op*), während die lange Form mit **-e** zeigt, dass man schon dort ist (*ude, oppe*). Ergänze mit *ind / inde*: »Træet bliver sat ___ i stuen, og om aftenen står det ___ i stuen.«",
+        "e": "Zuerst Bewegung (**sat ind** in die Stube hinein), dann statischer Ort (**står inde** in der Stube)."
       },
       "gr1_adv2": {
-        "p": "Auf welche Frage antwortet **hen over** im Diagramm?",
-        "o": [
-          "Wohin? (Ort / Richtung)",
-          "Wann? (Zeit)",
-          "Wie sehr? (Grad)",
-          "Verneinung (Kleine Wörter)"
-        ],
-        "e": "**hen over** zeigt die Richtung der Bewegung — das Feld **Ort** im Diagramm."
+        "p": "**Haren** sprang von der einen Seite des kleinen Baumes auf die andere. Welcher Richtungsausdruck passt: »Haren sprang lige ___ det lille træ.«?",
+        "e": "**hen over** zeigt eine Bewegung oben hinweg von der einen Seite zur anderen."
       },
       "gr1_adv3": {
-        "p": "Wo liegt **ofte** auf der Häufigkeitsskala zwischen *aldrig* (0%) und *altid* (100%)?",
-        "o": [
-          "Viele Male, aber nicht jedes einzelne Mal (nah an 'altid')",
-          "0 % der Zeit (dasselbe wie 'aldrig')",
-          "100 % der Zeit (dasselbe wie 'altid')",
-          "Nur ein einziges Mal"
-        ],
-        "e": "Häufigkeitsskala: *aldrig (0%) → sjældent → nogle gange → **ofte** → altid (100%)*."
+        "p": "**Haren** kam im Winter viele Male — allerdings nicht jeden einzelnen Tag. Welches Zeitwort passt: »Om vinteren kom der ___ en lille hare.«?",
+        "e": "**ofte** bedeutet viele Male (zwischen *nogle gange* und *altid*)."
       },
       "gr1_adv4": {
-        "p": "Welche Rolle haben **så** und **helt** vor Adjektiven?",
-        "o": [
-          "Grad & Art — sie verstärken das Adjektiv (wie sehr?)",
-          "Zeit — sie sagen, wann es geschah",
-          "Ort — sie sagen, wo **træet** steht",
-          "Kleine Wörter — sie verneinen den Satz"
-        ],
-        "e": "**så** und **helt** stehen vor Adjektiven, um die Intensität zu verstärken (**Grad & Art**)."
+        "p": "Gradwörter wie **meget** und **ret** verstärken ein Adjektiv (*meget stort*). Welche zwei Wörter aus Szene 1 passen: »Det var ___ vidunderligt i stuen, og træet blev ___ vredt over haren.«?",
+        "e": "**helt vidunderligt** und **så vredt** verstärken beide das folgende Adjektiv."
       },
       "gr1_adv5": {
-        "p": "Was fügt **slet** vor *ikke* in *slet ikke* hinzu?",
-        "o": [
-          "Es verstärkt die Verneinung — 0 % (nachdrückliche Verneinung)",
-          "Es macht den Satz positiv",
-          "Es drückt Unsicherheit über die Zukunft aus",
-          "Es zeigt einen Ort in **skoven**"
-        ],
-        "e": "**slet ikke** ist eine verstärkte Verneinung — 0 % (Kleine Wörter im Diagramm)."
+        "p": "**Grantræet** dachte überhaupt nicht an die Sonne (0 %). Welcher Ausdruck verstärkt die Verneinung in: »Det tænkte ___ på den varme sol.«?",
+        "e": "**slet ikke** verstärkt *ikke* zu *überhaupt nicht* (0 %)."
       },
       "gr1_adv6": {
-        "p": "Welche Rolle hat **spændt** in *spurgte spændt*?",
-        "o": [
-          "Grad & Art — es beschreibt, WIE **grantræet** fragte",
-          "Zeit — wann es fragte",
-          "Ort — wo es stand",
-          "Kleine Wörter — Verneinung"
-        ],
-        "e": "**spændt** beschreibt, *wie* die Handlung geschieht → **Grad & Art**."
+        "p": "**Grantræet** war begierig darauf zu hören, was mit den Bäumen in der Stube geschah. Welches Wort beschreibt, *wie* es fragte: »Grantræet spurgte ___: 'Hvad sker der så?'«?",
+        "e": "**spændt** beschreibt die Art und Weise, wie es fragte (*wie?*)."
       },
       "gr1_adv7": {
-        "p": "In Satz 8: Was macht das Wort **ikke** in »men grantræet lyttede ikke«?",
-        "o": [
-          "Es verneint die Handlung — **grantræet** hörte nicht zu",
-          "Es zeigt einen Ort in **skoven**",
-          "Es sagt, wann es geschah",
-          "Es setzt das Verb ins Präsens"
-        ],
-        "e": "**ikke** ist die dänische Grundverneinung (Kleine Wörter im Diagramm) und kehrt die Handlung ins Gegenteil um."
+        "p": "In einem normalen Hauptsatz steht **ikke** direkt nach dem Verb (*Det tænkte ikke på solen*). Wie verneint man: »Grantræet lyttede til vinden.«?",
+        "e": "In einem geraden Hauptsatz steht **ikke** direkt nach dem finiten Verb: **Grantræet lyttede ikke til vinden.**"
       },
       "gr1_adv8": {
-        "p": "In Satz 6 und 7: Welche Nuance fügen **lige** (in *lige hen over*) und **lidt** (in *lidt højere*) hinzu?",
-        "o": [
-          "'lige' schärft die Richtung (direkt/genau hinüber), während 'lidt' den Komparativ abschwächt (ein bisschen höher)",
-          "Beide Wörter bedeuten *aldrig*",
-          "'lidt' bedeutet *meget mere*",
-          "'lige' zeigt die Zukunft"
-        ],
-        "e": "**lige** vor einer Richtung bedeutet *direkt/genau* (*lige hen over*), während **lidt** vor einem Komparativ den Grad abschwächt (*lidt højere*, im Gegensatz zu *meget højere*)."
+        "p": "**lidt** mildert einen Komparativ ab (*lidt større*), während **lige** eine Richtung präzisiert (*lige forbi*). Ergänze: »Hvert år blev træet ___ højere, og haren sprang ___ hen over toppen.«",
+        "e": "**lidt højere** (ein wenig höher) und **lige hen over** (direkt hinüber)."
       },
       "gr1_adv9": {
-        "p": "In Satz 5 und 9 (»Det kunne grantræet slet ikke lide« und »mere har vi ikke set«): Wo steht das Satzadverb (*ikke / slet ikke*) in einem Hauptsatz mit Inversion und zwei Verben?",
-        "o": [
-          "Nach dem finiten Verb und dem Subjekt — aber VOR dem Vollverb (*lide / set*)",
-          "Ganz am Ende nach dem Vollverb",
-          "Ganz am Anfang an Position 1 vor dem Verb",
-          "Zwischen Position 1 und dem finiten Verb"
-        ],
-        "e": "In einem dänischen Hauptsatz steht das Satzadverb (**ikke / slet ikke**) nach dem finiten Verb (und bei Inversion nach dem Subjekt), aber **vor** dem Vollverb: *Det kunne grantræet **slet ikke** lide*."
+        "p": "In einem Hauptsatz mit Inversion und zwei Verben steht die Verneinung nach dem finiten Verb und dem Subjekt — aber **vor** dem letzten Verb (*»mere har vi ikke set«*). Welcher Satz mit *slet ikke* hat die richtige Wortstellung?",
+        "e": "Die Reihenfolge ist: *Det* (1) + *kunne* (Verb 1) + *grantræet* (Subjekt) + **slet ikke** + *lide* (Verb 2)."
       },
       "gr1_adv10": {
-        "p": "In Szene 1 hat **så** drei verschiedene Rollen: (1) *så travlt / så vredt*, (2) *Så kunne jeg se…*, (3) *Hvad sker der så?* Was drückt **så** in (2) und (3) aus?",
-        "o": [
-          "In (2) Folge (= dann / in diesem Fall, mit V2-Inversion) und in (3) Zeit (= danach / als Nächstes)",
-          "In beiden Sätzen bedeutet 'så' dasselbe wie *meget*",
-          "In (2) ist 'så' das Präteritum des Verbs *at se*",
-          "In (3) ist 'så' eine Verneinung"
-        ],
-        "e": "**så** ist ein dänisches Schlüsselwort mit mehreren Rollen: **Grad** (*så vredt*), **Folge** an Position 1 mit V2 (*Så kunne jeg se*) und **Zeit** (*Hvad sker der så?* = als Nächstes)."
+        "p": "Wenn **Så** einen Satz als Folge (= in diesem Fall) einleitet, muss das Verb an **Position 2** stehen (Inversion). Vervollständige den Gedanken von **træet**: »Åh, bare jeg var et stort træ! ___«",
+        "e": "Mit **Så** an Position 1 steht das finite Verb an Position 2: **Så kunne jeg se ud over hele verden.**"
       },
       "gr1_pro1": {
         "p": "Für *et grantræ* (*et*-Wort) verwendet der Text **Det**. Was verwenden wir für *en hare* (*en*-Wort)?",
         "e": "Neutra (*et*-Wörter) nutzen **det** (*et grantræ → det*); Utrum-Substantive (*en*-Wörter) nutzen **den** (*en hare → den*)."
       },
       "gr1_pro2": {
-        "p": "Auf wen bezieht sich **sig** in *Børnene satte sig ved træet* zurück?",
-        "o": [
-          "**Børnene** selbst (das Subjekt des Satzes)",
-          "**Grantræet**",
-          "**De to skovhuggere**",
-          "**Gråspurvene**"
-        ],
-        "e": "**sig** ist das Reflexivpronomen der 3. Person — es bezieht sich immer zurück auf das Subjekt (*Børnene*)."
+        "p": "**sig** verweist auf das Subjekt selbst zurück, während **dem** auf andere verweist. Ergänze: »Børnene satte ___ ved træet, og træet kiggede på ___.«",
+        "e": "**Børnene** setzten sich selbst (**sig**), und **træet** schaute **dem** (andere, nicht sich selbst) an."
       },
       "gr1_pro3": {
-        "p": "Warum verwendet der Text hier **dig** und nicht **du**?",
-        "o": [
-          "Weil 'dig' nach dem Verb 'glæd' in der Objektposition steht",
-          "Weil 'dig' eine Subjektform ist",
-          "Weil 'du' nur im Plural verwendet wird",
-          "Weil 'dig' nur im Präteritum verwendet wird"
-        ],
-        "e": "In der Objektposition nach dem Verb nutzt das Dänische **dig**, nicht die Subjektform *du*."
+        "p": "Vor dem Verb verwendet das Dänische die Subjektform (*du*), und nach dem Verb die Objektform (*dig*). Ergänze: »___ skal glæde ___ over din ungdom!«",
+        "e": "**Du** ist das Subjekt vor dem Verb, und **dig** ist das Objekt nach dem Verb: **Du skal glæde dig over din ungdom!**"
       },
       "gr1_pro4": {
         "p": "Wähle das richtige Pronomen für die Lücke:",
@@ -471,34 +285,16 @@ export const grantraeetG1 = {
         "e": "Zuerst die Objektform nach *mødte* (**mig**), dann die Subjektform vor *gik* (**vi**)."
       },
       "gr1_pro7": {
-        "p": "In den Sätzen 7 und 8: Warum verwendet das Dänische **hvert** bei *år*, aber **hver** bei *vinter* und **din** bei *ungdom*?",
-        "e": "Sowohl *hver/hvert* als auch *din/dit* richten sich nach dem Genus des Substantivs: *en*-Wörter → *hver vinter, din ungdom*; *et*-Wörter → *hvert år, dit liv*.",
-        "o": [
-          "Weil 'et år' ein *et*-Wort ist (*-t*: *hvert år, dit år*), während 'en vinter' und 'en ungdom' *en*-Wörter sind (*hver vinter, din ungdom*)",
-          "Weil 'år' im Plural steht",
-          "Weil 'hvert' nur im Präteritum verwendet wird",
-          "Weil 'din' nur für Bäume verwendet wird"
-        ]
+        "p": "*hver / hvert* und *din / dit* richten sich nach dem Genus des Substantivs: *en*-Wörter ohne *-t* (*hver vinter, din ungdom*), *et*-Wörter mit **-t** (*hvert træ, dit liv*). Ergänze für *et år* und *et juletræ*: »___ år drømmer du om ___ eget store juletræ.«",
+        "e": "Sowohl *et år* als auch *et juletræ* sind *et*-Wörter → beide bekommen **-t**: **Hvert år** und **dit eget store juletræ**."
       },
       "gr1_pro8": {
-        "p": "In den Sätzen 9 und 10 (*nogle træer*, *nogle mænd*): Wann verwendet das geschriebene Dänisch **nogle** statt **nogen**?",
-        "e": "Im geschriebenen Dänisch: **nogle** = mehrere/einige im Plural (*nogle træer, nogle mænd*); **nogen** = Fragen, Verneinungen oder *jemand/irgendwelche* (*Kom der nogen?*).",
-        "o": [
-          "'nogle' wird für eine unbestimmte Anzahl im Plural verwendet (einige/mehrere), während 'nogen' in Fragen, Verneinungen und im Singular verwendet wird",
-          "'nogle' wird nur im Singular verwendet",
-          "'nogen' wird nur für Tiere verwendet",
-          "Es gibt im geschriebenen Dänisch keine Regel für 'nogle' und 'nogen'"
-        ]
+        "p": "Im geschriebenen Dänisch wird **nogle** für einige/mehrere im Plural verwendet (*nogle træer*), während **nogen** in Fragen und Verneinungen steht (*Kom der nogen?*). Ergänze: »Kom der ___ mænd i går? Nej, men i dag kom der ___ mænd med økser.«",
+        "e": "Die Frage nimmt **nogen** (*Kom der nogen mænd?*), und der bejahte Plural nimmt **nogle** (*nogle mænd*)."
       },
       "gr1_pro9": {
-        "p": "In den Sätzen 1, 4 und 9 (*stod der et lille, smukt grantræ*, *kom der børn*, *Hvad sker der så?*): Welche grammatische Rolle hat **der**?",
-        "e": "Das Dänische verwendet das formale Subjekt (Platzhalter-Subjekt) **der**, um etwas Neues und Unbestimmtes einzuführen (*stod **der** et grantræ*, *kom **der** børn*), sowie als formales Subjekt in *Hvad sker **der**?*",
-        "o": [
-          "Es ist ein formales Subjekt (Platzhalter-Subjekt), das ein neues, unbestimmtes Subjekt später im Satz einführt",
-          "Es verweist immer auf eine bestimmte Person",
-          "Es ist eine Konjunktion, die eine Ursache angibt",
-          "Es ist ein Adjektiv im Plural"
-        ]
+        "p": "Wenn das Dänische ein neues, unbestimmtes Subjekt später im Satz einführt, fügt es **der** ein (*»Ude i skoven stod der et lille grantræ«*). Welcher Satz über den Sommer ist im Dänischen richtig?",
+        "e": "Mit *Om sommeren* an Position 1 steht das Verb an Position 2, gefolgt von **der**: **Om sommeren kom der børn ind i skoven.**"
       },
       "gr1_pro10": {
         "p": "Vergleiche **Det** in Satz 2 (»Det havde en god plads«) mit Satz 5 (»Det kunne grantræet slet ikke lide at høre«) und Satz 6 (»det gjorde træet så vredt!«). Worauf verweist **det** in den Sätzen 5 und 6 zurück?",
@@ -511,31 +307,16 @@ export const grantraeetG1 = {
         ]
       },
       "gr1_conn1": {
-        "p": "In Satz 8: Welche grammatische Rolle hat **men** hier?",
-        "o": [
-          "Zeigt einen Gegensatz (⇄): Die Richtung kehrt sich um",
-          "Zeigt eine Ursache/einen Grund (══▶): erklärt warum",
-          "Fügt einfach zwei gleichwertige Dinge zusammen (+)"
-        ],
-        "e": "**men** kehrt die Richtung um (⇄): Gegensatz zwischen zwei Teilsätzen."
+        "p": "Wähle das Bindewort, das einen **Gegensatz** zeigt: »Solstrålerne sagde: 'Glæd dig over din ungdom!' ___ grantræet lyttede ikke.«",
+        "e": "**Men** kehrt die Richtung um (⇄): Gegensatz zwischen den beiden Sätzen."
       },
       "gr1_conn2": {
-        "p": "In Satz 5: Welche grammatische Rolle hat **for** hier?",
-        "o": [
-          "Ursache/Grund (══▶): erklärt WARUM (= fordi)",
-          "Wahl (⑂): zwei Alternativen",
-          "Zeit (──▶): etwas, das danach geschieht"
-        ],
+        "p": "Wähle das Bindewort, das den **Grund** (*warum?*) erklärt: »Grantræet kunne slet ikke lide at høre, at det var lille, ___ det ville være stort.«",
         "e": "**for** leitet den Grund/die Ursache ein (══▶)."
       },
       "gr1_conn3": {
-        "p": "In Satz 3: Welche grammatische Rolle hat **eller** hier?",
-        "o": [
-          "Eine Wahl / zwei Alternativen (⑂)",
-          "Eine Ursache / ein Grund (══▶)",
-          "Ein Zeitpunkt in der Vergangenheit (──▶)"
-        ],
-        "e": "**eller** zeigt eine Gabelung zwischen zwei Alternativen (⑂)."
+        "p": "Wähle das Bindewort, das eine **Wahl** zwischen zwei Alternativen zeigt: »Vil træet helst blive i skoven ___ komme ind i en varm stue?«",
+        "e": "**eller** verbindet zwei Alternativen (⑂)."
       },
       "gr1_conn4": {
         "p": "Wähle das Bindewort, das zu diesem Gegensatz (⇄) passt:",
@@ -550,34 +331,16 @@ export const grantraeetG1 = {
         "e": "Eine Wahl zwischen zwei Alternativen (⑂) → **eller**."
       },
       "gr1_conn7": {
-        "p": "In Satz 5 (»for det ville være stort ligesom de gamle træer«): Was verbindet **ligesom** hier?",
-        "e": "**ligesom** ist ein Vergleichs-Bindewort — es verknüpft den Wunsch von **grantræet** mit **de gamle træer**.",
-        "o": [
-          "Einen Vergleich zwischen zwei Dingen (genau wie **de gamle træer**)",
-          "Einen Gegensatz (⇄)",
-          "Einen Zeitpunkt in der Zukunft",
-          "Eine Verneinung"
-        ]
+        "p": "Wähle das Wort, das einen **Vergleich** mit **de gamle træer** zieht: »Grantræet drømte om at blive højt og stort ___ de gamle træer i skoven.«",
+        "e": "**ligesom** vergleicht den Wunsch von **grantræet** mit **de gamle træer**."
       },
       "gr1_conn8": {
-        "p": "Vergleiche **for** in Satz 5 (*for det ville være stort*) mit **for at** in Satz 9 (*bliver fældet for at blive sat ind*). Was ist der Unterschied?",
-        "e": "**for** (+ Subjekt + Verb) erklärt den **Grund**, während **for at** (+ Infinitiv) den **Zweck** ausdrückt (*for at blive sat ind*).",
-        "o": [
-          "'for' + vollständiger Satz gibt einen Grund an (warum?), während 'for at' + Infinitiv einen Zweck/eine Absicht ausdrückt (um ... zu)",
-          "Es gibt keinen Unterschied — beide zeigen nur Zeit",
-          "'for at' wird immer mit Präteritum verwendet",
-          "'for' zeigt immer einen Gegensatz"
-        ]
+        "p": "**for** (+ vollständiger Satz) gibt den *Grund* an, während **for at** (+ Infinitiv) einen *Zweck* ausdrückt. Ergänze: »Mændene fældede træet ___ sætte det i en stue, ___ det var næsten jul.«",
+        "e": "Zuerst der Zweck vor dem Infinitiv (**for at** sætte), dann der Grund vor dem vollständigen Satz (**for** det var næsten jul)."
       },
       "gr1_conn9": {
-        "p": "In Satz 9 (»fortalte de små gråspurve, at nogle træer bliver fældet«): Welche grammatische Rolle hat **at** hier?",
-        "e": "Nach Verben wie *fortælle, sige, tro, vide* leitet **at** einen **Nebensatz** ein (indirekte Rede ohne Anführungszeichen).",
-        "o": [
-          "Es leitet einen Nebensatz (indirekte Rede) ein, der sagt, WAS **gråspurvene** erzählten",
-          "Es ist ein Infinitivmarker vor *bliver*",
-          "Es zeigt einen Gegensatz zwischen zwei Hauptsätzen",
-          "Es bezeichnet einen Ort in **skoven**"
-        ]
+        "p": "In einem **at**-Nebensatz (indirekte Rede nach *fortalte*) steht **ikke** VOR dem Verb (*Hun sagde, at det ikke var koldt*). Vervollständige richtig: »En dag fortalte de små gråspurve, ___«",
+        "e": "In einem **at**-Nebensatz steht **ikke** vor dem Verb: **at nogle træer ikke bliver i skoven.**"
       },
       "gr1_conn10": {
         "p": "Satz 5 verwendet **for**. Wenn wir **ikke** hinzufügen und **for** (nebenordnend) mit **fordi** (unterordnend) vergleichen, welches Paar hat die richtige dänische Wortstellung?",
@@ -1459,14 +1222,8 @@ export const grantraeetG1 = {
         "e": "Cuando se presenta por primera vez un personaje u objeto nuevo, el danés usa la **forma indefinida** (*et lille, smukt grantræ*)."
       },
       "gr1_s3": {
-        "p": "¿Por qué *et lille grantræ* en la oración 1 cambia a **grantræet** en la oración 5?",
-        "o": [
-          "Porque ahora conocemos **træet** de la historia (conocido → forma definida)",
-          "Porque de repente hay muchos **grantræer**",
-          "Porque 'grantræet' es un verbo en pasado",
-          "Porque 'grantræ' siempre debe llevar -et"
-        ],
-        "e": "Las cosas nuevas llevan la **forma indefinida** (*et grantræ*). Una vez conocidas en la historia, el danés pasa a la **forma definida** (*grantræet*)."
+        "p": "La primera vez que conocemos a un nuevo personaje, el danés usa la **forma indefinida** (*en lille hare*). En la siguiente oración ya conocemos al personaje y cambiamos a la **forma definida**. ¿Qué oración de continuación es correcta?",
+        "e": "Una vez que el personaje (*en hare*) es conocido, el danés cambia a la forma definida (**Haren** — ya que *hare* es una palabra con *en*)."
       },
       "gr1_s4": {
         "p": "¿Por qué *sneen* está en **forma definida** mientras que *en lille hare* está en **forma indefinida** en la oración 6?",
@@ -1499,94 +1256,40 @@ export const grantraeetG1 = {
         "e": "**et grantræ** es un sustantivo neutro (palabra con *et*). Los demás son palabras con *en*: *en vogn*, *en stue* y *en sol*."
       },
       "gr1_s10": {
-        "p": "En la Escena 1 encontramos sustantivos compuestos como **et grantræ**, **fyrretræer**, **solstrålerne** y **en decemberdag**. ¿Qué decide el género (*en* o *et*) de un sustantivo compuesto en danés?",
-        "e": "En los sustantivos compuestos en danés, la **última parte** siempre determina el género y la flexión: *et træ → et grantræ*, *en dag → en decemberdag*, *en stråle → solstrålerne*.",
-        "o": [
-          "La última parte de la palabra (*et træ* → *et grantræ*; *en dag* → *en decemberdag*)",
-          "La primera parte de la palabra",
-          "Todos los sustantivos compuestos son siempre palabras con *et*",
-          "Todos los sustantivos compuestos son siempre palabras con *en*"
-        ]
+        "p": "En los sustantivos compuestos en danés, la **última parte** determina el género (*et træ → et grantræ*, *en dag → en decemberdag*). ¿Qué artículos llevan **fyrretræ** y **solstråle**?",
+        "e": "*et træ* da **et fyrretræ**, y *en stråle* da **en solstråle** — la parte final siempre decide el género."
       },
       "gr1_s11": {
-        "p": "¿Por qué no hay *en* ni *et* delante de **solskin**, **frisk luft**, **børn**, **kurve** y **bær** en las oraciones 2 y 4?",
-        "e": "El danés no usa artículo indefinido delante de **sustantivos incontables** (*solskin, luft, sne*) ni de **plurales indefinidos** (*børn, kurve, bær*).",
-        "o": [
-          "Porque los sustantivos incontables (*solskin, luft*) y los plurales indefinidos (*børn, kurve, bær*) no llevan artículo indefinido en danés",
-          "Porque están todos en forma definida",
-          "Porque 'solskin' y 'luft' son verbos",
-          "Porque nunca se usa *en* ni *et* después de *med*"
-        ]
+        "p": "El danés no usa artículo indefinido (*en / et*) delante de sustantivos incontables (*sne, vand*) ni de plurales indefinidos (*træer, fugle*). ¿Qué oración es correcta en danés?",
+        "e": "**solskin** y **luft** son sustantivos incontables, y **børn** y **bær** son plurales indefinidos — los cuatro van sin *en / et*."
       },
       "gr1_s12": {
-        "p": "¿Por qué desaparece la terminación *-et* en **det lille grantræ** (y *-en* en **den varme sol**, *-ene* en **de gamle træer**)?",
-        "e": "El danés evita la doble definitud: **grantræet** → **det lille grantræ**, **solen** → **den varme sol**, **træerne** → **de gamle træer**.",
-        "o": [
-          "Cuando un adjetivo va delante, la definitud pasa adelante a *den/det/de*, y el sustantivo permanece en forma indefinida",
-          "Porque 'det lille grantræ' es indefinido",
-          "Porque 'grantræ' no puede llevar la terminación *-et*",
-          "Porque 'det' solo se usa en plural"
-        ]
+        "p": "Cuando un sustantivo definido lleva un adjetivo delante, la determinación pasa a *den / det / de* y el sustantivo pierde su terminación (*grantræet → det lille grantræ*). ¿Cómo pones **mørk** delante de *skoven* y **gammel** delante de *træerne*?",
+        "e": "El danés evita la doble determinación: *skoven* → **den mørke skov**, y *træerne* → **de gamle træer**."
       },
       "gr1_v1": {
-        "p": "¿En qué tiempo de la línea temporal están **stod**, **havde** y **voksede** — y por qué?",
-        "o": [
-          "Pasado (datid) — porque la historia se cuenta como algo terminado en el pasado",
-          "Presente (nutid) — porque está ocurriendo ahora mismo",
-          "Pretérito perfecto (førnutid) — porque lleva 'har' delante",
-          "(Futuro) — porque solo ocurre más tarde"
-        ],
-        "e": "**stod**, **havde** y **voksede** están en **pasado (datid)** — el tiempo narrativo en el lado izquierdo de la línea temporal."
+        "p": "Los cuentos de hadas normalmente se cuentan en **pasado** (terminado en el pasado, p. ej. *voksede, kom, sagde*). Aquí la oración está en presente: »Ude i skoven står der et lille grantræ, og det har en god plads.« ¿Cómo debe ser en **pasado**?",
+        "e": "En el **pasado** narrativo, *at stå → **stod*** y *at have → **havde***."
       },
       "gr1_v2": {
-        "p": "¿Por qué cambia el texto de **sagde** a **er**?",
-        "o": [
-          "El narrador relata en pasado (**sagde**), mientras que los hablantes hablan de su propio AHORA en presente (**er**)",
-          "Ambas palabras están en pasado",
-          "'er' se usa para el futuro en danés",
-          "'sagde' es presente y 'er' es pasado"
-        ],
-        "e": "El narrador usa **pasado** (*sagde*), mientras que las citas usan **presente** (*er*) porque ocurre ahora mismo para quienes hablan."
+        "p": "En los cuentos de hadas, el narrador usa el **pasado** (*sagde*), mientras que las citas usan el **presente** para el AHORA de los hablantes. ¿Qué formas encajan: »Børnene ___ ved træet og sagde: 'Se, hvor smukt det ___!'«?",
+        "e": "El narrador relata en pasado (**stod**), mientras que la cita usa el presente (**er**) para el AHORA de los hablantes."
       },
       "gr1_v3": {
-        "p": "¿Qué expresa **har set** (pretérito perfecto) aquí?",
-        "o": [
-          "Una experiencia anterior que sigue siendo válida AHORA mismo",
-          "Algo que solo harán mañana",
-          "Una acción que ocurre en presente sin verbo auxiliar",
-          "Una orden (imperativo)"
-        ],
-        "e": "El **pretérito perfecto** (*har set*) tiende un puente desde el pasado hasta el **AHORA**."
+        "p": "Para hablar de experiencias hasta AHORA, el danés usa **har + participio pasado** (*»Mere har vi ikke set«*). ¿Cómo dicen **gråspurvene** lo mismo con **at høre**?",
+        "e": "El pretérito perfecto de *at høre* es **har hørt**: **Mere har vi aldrig hørt.**"
       },
       "gr1_v4": {
-        "p": "¿Qué forma verbal es **Glæd**, y cómo se forma?",
-        "o": [
-          "Imperativo (ánimo/orden) — se quita la -e de 'at glæde'",
-          "Pasado — porque ocurrió ayer",
-          "Pretérito perfecto — porque falta 'har'",
-          "Un sustantivo en singular"
-        ],
-        "e": "El **imperativo** danés se forma quitando la *-e* del infinitivo: *at glæde → **Glæd** dig!*"
+        "p": "Para dar un ánimo o una orden (imperativo), el danés quita la *-e* del infinitivo (*at glæde → **Glæd** dig!*). ¿Cómo se forma el imperativo de **at lytte** y **at høre**?",
+        "e": "Quita la *-e* de *at lytte* (una sola *t* al final → **Lyt!**) y de *at høre* (**hør!**)."
       },
       "gr1_v5": {
-        "p": "¿En qué se centra la forma pasiva **bliver fældet** y **pyntet**?",
-        "o": [
-          "En lo que les pasa A **træerne** — sin mencionar quién lo hace",
-          "En quiénes son **mændene**",
-          "En que **træerne** se hacen la acción unos a otros",
-          "En que ocurre en pasado"
-        ],
-        "e": "**bliver + participio pasado** (*bliver fældet*) es **pasiva** — se centra en lo que les pasa A **træerne**."
+        "p": "Al enfocarse en lo que *les* sucede a los árboles (pasiva), el danés usa **bliver + participio pasado** (*nogle træer bliver pyntet*). Reescribe en pasiva: »Mændene fælder træet og sætter det ind i stuen.«",
+        "e": "Pasiva con *bliver*: **Træet bliver fældet og sat ind i stuen.**"
       },
       "gr1_v6": {
-        "p": "¿Cuál es la diferencia entre **lå** (*at ligge*, frase 6) y **lagde** (*at lægge*, frase 10)?",
-        "o": [
-          "'lå' (*at ligge*) describe permanecer en un lugar (**sneen** estaba allí), mientras que 'lagde' (*at lægge*) describe un movimiento activo (**mændene** colocaron **træet**)",
-          "'lagde' es presente y 'lå' es pasado del mismo verbo",
-          "'lå' solo se usa para personas y 'lagde' solo se usa para **sne**",
-          "No hay diferencia — las dos palabras son siempre intercambiables"
-        ],
-        "e": "*at ligge → ligger → **lå** → har ligget* (ubicación, sin objeto) frente a *at lægge → lægger → **lagde** → har lagt* (movimiento con un objeto: *lagde det*)."
+        "p": "*at ligge* (**lå**) describe permanecer en un lugar, mientras que *at lægge* (**lagde**) describe un movimiento activo. ¿Qué formas encajan: »Om vinteren ___ sneen kold i skoven, og i december ___ mændene træet på en vogn.«?",
+        "e": "**Sneen** permanecía quieta (**lå** — *at ligge*), mientras que **mændene** colocaron activamente **træet** en el carro (**lagde** — *at lægge*)."
       },
       "gr1_v7": {
         "p": "¿Cuál de estos verbos de la Escena 1 está en **presente** (ocurre ahora mismo)?",
@@ -1597,230 +1300,104 @@ export const grantraeetG1 = {
         "e": "Los verbos del grupo 1 añaden **-ede** en pasado: *at vokse → vokser → **voksede*** (igual que *sukkede, lyttede, fældede*)."
       },
       "gr1_v9": {
-        "p": "En la frase 5: ¿qué forma verbal sigue a un verbo modal (*kunne, ville, skulle*) en danés?",
-        "o": [
-          "Infinitivo sin *at* (*ville være, kunne lide*)",
-          "Presente con *-r* (*ville er, kunne lider*)",
-          "Infinitivo con *at* (*ville at være*)",
-          "Pasado (*ville var, kunne led*)"
-        ],
-        "e": "Después de los verbos modales daneses (*kan/kunne, vil/ville, skal/skulle, må/måtte*), el siguiente verbo va siempre en **infinitivo sin *at***: **ville være**, **kunne lide**, **kunne se**."
+        "p": "En la oración 5: »Det kunne grantræet slet ikke lide…« El danés siempre usa el infinitivo sin *at* después de un verbo modal (*kan/kunne, vil/ville, skal/skulle*). ¿Cómo debe ser la primera oración en **presente**?",
+        "e": "En presente, *kunne* pasa a ser **kan**, seguido del infinitivo sin *at*: **Det kan grantræet slet ikke lide**."
       },
       "gr1_v10": {
-        "p": "En la frase 7: ¿por qué usa **grantræet** el **pasado** (*var, kunne*) en »Åh, bare jeg var et stort træ! Så kunne jeg se…« si expresa un deseo ahora mismo?",
-        "o": [
-          "En danés, el pasado con *bare* / *hvis* expresa un deseo irreal o hipotético — **træet** todavía NO es grande",
-          "Porque **grantræet** ya era grande la semana pasada",
-          "Porque 'var' y 'kunne' son formas de presente",
-          "Porque siempre se usa el pasado después de un signo de exclamación"
-        ],
-        "e": "En danés, el pasado no sirve solo para el tiempo pasado, sino también para **deseos irreales e hipótesis** (*bare jeg **var** … så **kunne** jeg …*)."
+        "p": "En danés, el **pasado** después de *bare* expresa un deseo irreal en este momento (*»Åh, bare jeg var et stort træ!«*). ¿Cómo expresa **træet** un nuevo deseo usando **at have** y **at kunne**?",
+        "e": "Un deseo irreal en danés usa el pasado en ambas cláusulas: *Bare jeg **havde** … så **kunne** jeg …*"
       },
       "gr1_a1": {
-        "p": "¿Por qué **smukt** y **stort** llevan **-t**, mientras que **god** en *en god plads* no la lleva?",
-        "o": [
-          "Porque 'et grantræ' y 'et træ' son palabras con *et* (neutro), mientras que 'en plads' es una palabra con *en*",
-          "Porque 'smukt' y 'stort' están en plural",
-          "Porque van después de 'den'",
-          "Porque son superlativos"
-        ],
-        "e": "En singular indefinido, los adjetivos añaden **-t** delante de sustantivos neutros (*et*: *et smukt grantræ*), pero nada delante de sustantivos con *en* (*en god plads*)."
+        "p": "Con una palabra indefinida con *et*, el adjetivo lleva **-t** (*et smukt grantræ*), a diferencia de las palabras con *en* (*en god plads*). ¿Qué forma es correcta para *et træ* y *et år*?",
+        "e": "*et træ* y *et år* son palabras con *et* (neutro) → el adjetivo añade **-t**: **et højt træ og et langt år**."
       },
       "gr1_a2": {
-        "p": "¿Por qué **varme**, **friske** y **unge** terminan todos en **-e** después de *den / det*?",
-        "o": [
-          "Porque los adjetivos en forma definida después de 'den / det / de' siempre llevan -e",
-          "Porque hay más de una **sol**",
-          "Porque es comparativo",
-          "Porque las palabras son verbos"
-        ],
-        "e": "Después de *den / det / de*, los adjetivos siempre llevan la **terminación definida -e**, sin importar el género."
+        "p": "Después de *den / det / de*, los adjetivos siempre llevan **-e** (*den varme sol*, *den friske luft*). ¿Qué formas encajan: »Mændene fældede det ___ grantræ og lagde det på den ___ vogn.«?",
+        "e": "Después de *det* y *den*, los adjetivos siempre llevan **-e** sin importar el género: **det unge grantræ** y **den store vogn**."
       },
       "gr1_a3": {
-        "p": "¿Por qué **skarpe** y **fulde** terminan en **-e** aquí?",
-        "o": [
-          "Porque 'økser' y 'kurve' están en plural (los adjetivos llevan -e en plural)",
-          "Porque son palabras singulares con *et*",
-          "Porque son verbos irregulares",
-          "Porque es pasado"
-        ],
-        "e": "En **plural**, los adjetivos daneses llevan **-e**: *en skarp økse → skarpe økser*."
+        "p": "En **plural**, los adjetivos daneses llevan **-e** (*en skarp økse → skarpe økser*). ¿Qué formas encajan: »I skoven stod mange ___ graner og ___ kurve.«?",
+        "e": "Tanto *graner* como *kurve* están en plural → los adjetivos llevan **-e**: **høje … fulde**."
       },
       "gr1_a4": {
         "p": "¿Cómo se compara el adjetivo irregular **stor**?",
         "e": "*Stor* es irregular con cambio de vocal: **stor – større – størst**."
       },
       "gr1_a5": {
-        "p": "¿Qué grado de comparación es **dejligste** en *de dejligste ting*?",
-        "o": [
-          "Superlativo (grado más alto) con -e en forma definida después de 'de'",
-          "Forma base (positivo)",
-          "Comparativo (2.º grado)",
-          "Pasado"
-        ],
-        "e": "*dejlig – dejligere – dejligst* → después de *de*, el superlativo añade **-e**: *de **dejligste** ting*."
+        "p": "Después de *de / det / den*, los superlativos llevan **-e** (*dejligst → de dejligste ting*). ¿Qué formas de *smuk* y *høj* encajan: »I stuen hang de ___ lys på det ___ træ.«?",
+        "e": "El superlativo definido después de *de* y *det* termina en **-ste**: **de smukkeste lys** på **det højeste træ**."
       },
       "gr1_a6": {
         "p": "¿Cuál es el adjetivo opuesto a **ung**?",
         "e": "Para seres vivos, el contraste es **ung ⟷ gammel** (cf. *ungdom ⟷ alderdom*)."
       },
       "gr1_a7": {
-        "p": "En la Escena 1 vemos *en god plads*, *en varm stue*, *en kold decemberdag* y *en stor vogn*. ¿Qué forma toma el adjetivo con una palabra indefinida con *en*?",
-        "o": [
-          "Forma base sin terminación",
-          "La terminación *-t*",
-          "La terminación *-e*",
-          "La terminación *-ste*"
-        ],
-        "e": "Con una palabra singular indefinida con *en*, el adjetivo se mantiene en la **forma base** sin terminación: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*."
+        "p": "Con una palabra indefinida con *en*, el adjetivo toma la forma base sin terminación (*en god plads*, *en varm stue*). ¿Qué forma es correcta para *en vogn* y *en decemberdag*?",
+        "e": "Tanto *en vogn* como *en decemberdag* son palabras con *en* → forma base sin terminación: **en stor vogn og en kold decemberdag**."
       },
       "gr1_a8": {
         "p": "¿Cuáles son las formas plurales de los adjetivos irregulares **lille** y **gammel**?",
         "e": "**lille** nunca cambia en singular (*et lille træ, det lille træ*), pero pasa a ser **små** en plural. **gammel** se contrae a **gamle**."
       },
       "gr1_a9": {
-        "p": "¿Por qué **sødt**, **vredt** y **vidunderligt** llevan **-t** después del verbo, mientras que **hvid** y **kold** (sobre *sneen*) no la llevan?",
-        "o": [
-          "Porque los adjetivos predicativos después de *være / blive / gøre* siguen concordando en género y número: *det / træet* son palabras con *et* (*-t*), mientras que *sneen* es una palabra con *en*",
-          "Porque todo adjetivo después de un verbo siempre lleva *-t*",
-          "Porque 'sødt' y 'vredt' están en plural",
-          "Porque 'sneen' es una palabra con *et*"
-        ],
-        "e": "Incluso **después del verbo** (*være, blive, gøre, ligge*), los adjetivos concuerdan con el género del sustantivo/pronombre: **træet/det** → *-t* (*sødt, vredt, vidunderligt*); **sneen** → forma base (*hvid, kold*)."
+        "p": "Incluso **después del verbo** (*være / blive / gøre*), los adjetivos concuerdan en género: las palabras con *et* llevan **-t** (*træet er sødt*), mientras que las palabras con *en* quedan en forma base (*sneen er hvid*). Completa: »Om vinteren var sneen ___, men grantræet blev ___.«",
+        "e": "*sneen* es una palabra con *en* (**kold**), mientras que *grantræet* es una palabra con *et* (**vredt**)."
       },
       "gr1_a10": {
-        "p": "En la oración 7: normalmente los adjetivos definidos usan *den/det/de* + sustantivo indefinido (*den varme sol*). ¿Por qué en danés se dice **hele verden** (sin *den* y con sustantivo definido)?",
-        "o": [
-          "La palabra *hel* sigue un patrón danés especial: *hele* + sustantivo definido (*hele verden, hele skoven, hele året*) sin *den/det*",
-          "Porque 'verden' no puede llevar forma definida",
-          "Porque 'hele' es un verbo en pasado",
-          "Porque 'verden' está en plural"
-        ],
-        "e": "**hel** (y *halv*) siguen un patrón danés especial: **hele + sustantivo definido** sin artículo delante — *hele verden, hele skoven, hele dagen, hele året*."
+        "p": "La palabra *hel* sigue un patrón especial en danés: **hele + sustantivo definido** sin *den / det* (*se ud over hele verden*). ¿Qué oración sigue el mismo patrón con *år* y *skov*?",
+        "e": "El patrón es **hele + sustantivo definido** sin artículo delante: **hele året** y **hele skoven**."
       },
       "gr1_adv1": {
-        "p": "¿Cuál es la diferencia entre **ind** e **inde** en danés?",
-        "o": [
-          "'ind' muestra movimiento hacia adentro (¿adónde?), mientras que 'inde' muestra que ya estás allí (¿dónde?)",
-          "'ind' es pasado e 'inde' es presente",
-          "'inde' solo se usa en invierno",
-          "No hay ninguna diferencia entre 'ind' e 'inde'"
-        ],
-        "e": "El danés distingue el movimiento (**ind / ud / op / ned**) de la ubicación estática (**inde / ude / oppe / nede**)."
+        "p": "En danés, la forma corta muestra movimiento (*ud, op*), mientras que la forma larga con **-e** muestra que ya estás allí (*ude, oppe*). Completa con *ind / inde*: »Træet bliver sat ___ i stuen, og om aftenen står det ___ i stuen.«",
+        "e": "Primero movimiento (**sat ind** hacia dentro del salón), luego ubicación estática (**står inde** dentro del salón)."
       },
       "gr1_adv2": {
-        "p": "¿A qué pregunta responde **hen over** en el diagrama?",
-        "o": [
-          "¿Adónde? (Lugar / dirección)",
-          "¿Cuándo? (Tiempo)",
-          "¿Cuánto? (Grado)",
-          "Negación (Palabras pequeñas)"
-        ],
-        "e": "**hen over** muestra la dirección del movimiento — la casilla de **Lugar** en el diagrama."
+        "p": "**Haren** saltó de un lado del arbolito al otro. ¿Qué expresión de dirección encaja: »Haren sprang lige ___ det lille træ.«?",
+        "e": "**hen over** muestra movimiento por encima de un lado al otro."
       },
       "gr1_adv3": {
-        "p": "¿Dónde se sitúa **ofte** en la escala de frecuencia entre *aldrig* (0%) y *altid* (100%)?",
-        "o": [
-          "Muchas veces, pero no todas las veces (cerca de 'altid')",
-          "0 % del tiempo (igual que 'aldrig')",
-          "100 % del tiempo (igual que 'altid')",
-          "Solo una única vez"
-        ],
-        "e": "Escala de frecuencia: *aldrig (0%) → sjældent → nogle gange → **ofte** → altid (100%)*."
+        "p": "**Haren** vino muchas veces en invierno — aunque no todos los días. ¿Qué palabra de tiempo encaja: »Om vinteren kom der ___ en lille hare.«?",
+        "e": "**ofte** significa muchas veces (entre *nogle gange* y *altid*)."
       },
       "gr1_adv4": {
-        "p": "¿Qué función tienen **så** y **helt** delante de adjetivos?",
-        "o": [
-          "Grado y modo — intensifican el adjetivo (¿cuánto?)",
-          "Tiempo — dicen cuándo ocurrió",
-          "Lugar — dicen dónde está **træet**",
-          "Palabras pequeñas — niegan la oración"
-        ],
-        "e": "**så** y **helt** van delante de adjetivos para aumentar la intensidad (**Grado y modo**)."
+        "p": "Las palabras de grado como **meget** y **ret** intensifican un adjetivo (*meget stort*). ¿Qué dos palabras de la Escena 1 encajan: »Det var ___ vidunderligt i stuen, og træet blev ___ vredt over haren.«?",
+        "e": "**helt vidunderligt** y **så vredt** intensifican ambas el adjetivo que sigue."
       },
       "gr1_adv5": {
-        "p": "¿Qué añade **slet** delante de *ikke* en *slet ikke*?",
-        "o": [
-          "Refuerza la negación — 0 % (negación enfática)",
-          "Hace que la oración sea positiva",
-          "Expresa incertidumbre sobre el futuro",
-          "Muestra un lugar en **skoven**"
-        ],
-        "e": "**slet ikke** es una negación enfática — 0 % (Palabras pequeñas en el diagrama)."
+        "p": "**Grantræet** no pensó en absoluto en el sol (0 %). ¿Qué expresión refuerza la negación en: »Det tænkte ___ på den varme sol.«?",
+        "e": "**slet ikke** intensifica *ikke* a *en absoluto* (0 %)."
       },
       "gr1_adv6": {
-        "p": "¿Qué función tiene **spændt** en *spurgte spændt*?",
-        "o": [
-          "Grado y modo — describe CÓMO preguntó **grantræet**",
-          "Tiempo — cuándo preguntó",
-          "Lugar — dónde estaba",
-          "Palabras pequeñas — negación"
-        ],
-        "e": "**spændt** describe *cómo* ocurre la acción → **Grado y modo**."
+        "p": "**Grantræet** estaba impaciente por oír qué les pasaba a los árboles en el salón. ¿Qué palabra describe *cómo* preguntó: »Grantræet spurgte ___: 'Hvad sker der så?'«?",
+        "e": "**spændt** describe la manera en que preguntó (*¿cómo?*)."
       },
       "gr1_adv7": {
-        "p": "En la oración 8: ¿qué hace la palabra **ikke** en »men grantræet lyttede ikke«?",
-        "o": [
-          "Niega la acción — **grantræet** no escuchó",
-          "Muestra un lugar en **skoven**",
-          "Dice cuándo ocurrió",
-          "Cambia el verbo al presente"
-        ],
-        "e": "**ikke** es la negación básica en danés (Palabras pequeñas en el diagrama) y convierte la acción en su opuesto."
+        "p": "En una oración principal normal, **ikke** va justo después del verbo (*Det tænkte ikke på solen*). ¿Cómo niegas: »Grantræet lyttede til vinden.«?",
+        "e": "En una oración principal directa, **ikke** va justo después del verbo conjugado: **Grantræet lyttede ikke til vinden.**"
       },
       "gr1_adv8": {
-        "p": "En las oraciones 6 y 7: ¿qué matiz añaden **lige** (en *lige hen over*) y **lidt** (en *lidt højere*)?",
-        "o": [
-          "'lige' precisa la dirección (justo/directamente por encima), mientras que 'lidt' suaviza el comparativo (un poco más alto)",
-          "Ambas palabras significan *aldrig*",
-          "'lidt' significa *meget mere*",
-          "'lige' indica tiempo futuro"
-        ],
-        "e": "**lige** delante de una dirección significa *directamente/justo* (*lige hen over*), mientras que **lidt** delante de un comparativo suaviza el grado (*lidt højere*, a diferencia de *meget højere*)."
+        "p": "**lidt** suaviza un comparativo (*lidt større*), mientras que **lige** precisa una dirección (*lige forbi*). Completa: »Hvert år blev træet ___ højere, og haren sprang ___ hen over toppen.«",
+        "e": "**lidt højere** (un poco más alto) y **lige hen over** (justo por encima)."
       },
       "gr1_adv9": {
-        "p": "En las oraciones 5 y 9 (»Det kunne grantræet slet ikke lide« y »mere har vi ikke set«): ¿dónde se coloca el adverbio central (*ikke / slet ikke*) en una oración principal con inversión y dos verbos?",
-        "o": [
-          "Después del verbo conjugado y del sujeto — pero ANTES del verbo principal (*lide / set*)",
-          "Al final del todo, después del verbo principal",
-          "Al principio del todo, en la posición 1 antes del verbo",
-          "Entre la posición 1 y el verbo conjugado"
-        ],
-        "e": "En una oración principal en danés, el adverbio central (**ikke / slet ikke**) va después del verbo conjugado (y después del sujeto cuando hay inversión), pero **antes** del verbo principal: *Det kunne grantræet **slet ikke** lide*."
+        "p": "En una oración principal con inversión y dos verbos, la negación va después del verbo conjugado y del sujeto — pero **antes** del último verbo (*»mere har vi ikke set«*). ¿Qué oración con *slet ikke* tiene el orden de palabras correcto?",
+        "e": "El orden es: *Det* (1) + *kunne* (verbo 1) + *grantræet* (sujeto) + **slet ikke** + *lide* (verbo 2)."
       },
       "gr1_adv10": {
-        "p": "En la Escena 1, **så** cumple tres funciones diferentes: (1) *så travlt / så vredt*, (2) *Så kunne jeg se…*, (3) *Hvad sker der så?* ¿Qué expresa **så** en (2) y (3)?",
-        "o": [
-          "En (2) consecuencia (= entonces / en ese caso, activando la inversión V2) y en (3) tiempo (= después / a continuación)",
-          "En ambas oraciones 'så' significa lo mismo que *meget*",
-          "En (2) 'så' es el pasado del verbo *at se*",
-          "En (3) 'så' es una negación"
-        ],
-        "e": "**så** es una palabra clave en danés con múltiples funciones: **grado** (*så vredt*), **consecuencia** en la posición 1 con V2 (*Så kunne jeg se*) y **tiempo** (*Hvad sker der så?* = después / a continuación)."
+        "p": "Cuando **Så** abre una oración como consecuencia (= en ese caso), el verbo debe ir en la **posición 2** (inversión). Completa el pensamiento de **træet**: »Åh, bare jeg var et stort træ! ___«",
+        "e": "Con **Så** en la posición 1, el verbo conjugado va en la posición 2: **Så kunne jeg se ud over hele verden.**"
       },
       "gr1_pro1": {
         "p": "Para *et grantræ* (palabra con *et*) el texto usa **Det**. ¿Qué usamos para *en hare* (palabra con *en*)?",
         "e": "Los sustantivos neutros (*et*) usan **det** (*et grantræ → det*); los de género común (*en*) usan **den** (*en hare → den*)."
       },
       "gr1_pro2": {
-        "p": "En *Børnene satte sig ved træet*, ¿a quién se refiere **sig**?",
-        "o": [
-          "A **Børnene** mismos (el sujeto de la oración)",
-          "A **Grantræet**",
-          "A **De to skovhuggere**",
-          "A **Gråspurvene**"
-        ],
-        "e": "**sig** es el pronombre reflexivo de 3.ª persona — siempre remite al sujeto (*Børnene*)."
+        "p": "**sig** se refiere al propio sujeto, mientras que **dem** se refiere a otros. Completa: »Børnene satte ___ ved træet, og træet kiggede på ___.«",
+        "e": "**Børnene** se sentaron ellos mismos (**sig**), y **træet** miró a **dem** (a otros, no a sí mismo)."
       },
       "gr1_pro3": {
-        "p": "¿Por qué el texto usa **dig** y no **du** aquí?",
-        "o": [
-          "Porque 'dig' está en posición de objeto después del verbo 'glæd'",
-          "Porque 'dig' es una forma de sujeto",
-          "Porque 'du' solo se usa en plural",
-          "Porque 'dig' solo se usa en pasado"
-        ],
-        "e": "En posición de objeto después del verbo, el danés usa **dig**, no la forma de sujeto *du*."
+        "p": "Antes del verbo, el danés usa la forma de sujeto (*du*), y después del verbo, la forma de objeto (*dig*). Completa: »___ skal glæde ___ over din ungdom!«",
+        "e": "**Du** es el sujeto antes del verbo, y **dig** es el objeto después del verbo: **Du skal glæde dig over din ungdom!**"
       },
       "gr1_pro4": {
         "p": "Elige el pronombre correcto para el hueco:",
@@ -1835,34 +1412,16 @@ export const grantraeetG1 = {
         "e": "Primero la forma de objeto después de *mødte* (**mig**), luego la forma de sujeto antes de *gik* (**vi**)."
       },
       "gr1_pro7": {
-        "p": "En las oraciones 7 y 8: ¿por qué el danés usa **hvert** con *år*, pero **hver** con *vinter* y **din** con *ungdom*?",
-        "e": "Tanto *hver/hvert* como *din/dit* concuerdan con el género del sustantivo: palabras con *en* → *hver vinter, din ungdom*; palabras con *et* → *hvert år, dit liv*.",
-        "o": [
-          "Porque 'et år' es una palabra con *et* (*-t*: *hvert år, dit år*), mientras que 'en vinter' y 'en ungdom' son palabras con *en* (*hver vinter, din ungdom*)",
-          "Porque 'år' está en plural",
-          "Porque 'hvert' solo se usa en pasado",
-          "Porque 'din' solo se usa para árboles"
-        ]
+        "p": "*hver / hvert* y *din / dit* concuerdan con el género del sustantivo: palabras con *en* sin *-t* (*hver vinter, din ungdom*), palabras con *et* con **-t** (*hvert træ, dit liv*). Completa para *et år* y *et juletræ*: »___ år drømmer du om ___ eget store juletræ.«",
+        "e": "Tanto *et år* como *et juletræ* son palabras con *et* → ambas llevan **-t**: **Hvert år** y **dit eget store juletræ**."
       },
       "gr1_pro8": {
-        "p": "En las oraciones 9 y 10 (*nogle træer*, *nogle mænd*): ¿cuándo usa el danés escrito **nogle** en lugar de **nogen**?",
-        "e": "En danés escrito: **nogle** = varios/algunos en plural (*nogle træer, nogle mænd*); **nogen** = preguntas, negaciones o *alguien/algún* (*Kom der nogen?*).",
-        "o": [
-          "'nogle' se usa para una cantidad plural indeterminada (algunos/varios), mientras que 'nogen' se usa en preguntas, negaciones y singular",
-          "'nogle' solo se usa en singular",
-          "'nogen' solo se usa para animales",
-          "No hay ninguna regla para 'nogle' y 'nogen' en danés escrito"
-        ]
+        "p": "En danés escrito, **nogle** se usa para algunos/varios en plural (*nogle træer*), mientras que **nogen** se usa en preguntas y negaciones (*Kom der nogen?*). Completa: »Kom der ___ mænd i går? Nej, men i dag kom der ___ mænd med økser.«",
+        "e": "La pregunta lleva **nogen** (*Kom der nogen mænd?*), y el plural afirmativo lleva **nogle** (*nogle mænd*)."
       },
       "gr1_pro9": {
-        "p": "En las oraciones 1, 4 y 9 (*stod der et lille, smukt grantræ*, *kom der børn*, *Hvad sker der så?*): ¿cuál es la función gramatical de **der**?",
-        "e": "El danés usa el sujeto formal (expletivo) **der** para introducir algo nuevo e indefinido (*stod **der** et grantræ*, *kom **der** børn*) y como sujeto formal en *Hvad sker **der**?*",
-        "o": [
-          "Es un sujeto formal (expletivo) que introduce un sujeto nuevo e indefinido más adelante en la oración",
-          "Siempre señala a una persona específica",
-          "Es una conjunción que indica causa",
-          "Es un adjetivo en plural"
-        ]
+        "p": "Cuando el danés introduce un sujeto nuevo e indefinido más adelante en la oración, inserta **der** (*»Ude i skoven stod der et lille grantræ«*). ¿Qué oración sobre el verano es correcta en danés?",
+        "e": "Con *Om sommeren* en la posición 1, el verbo ocupa la posición 2 seguido de **der**: **Om sommeren kom der børn ind i skoven.**"
       },
       "gr1_pro10": {
         "p": "Compara **Det** en la oración 2 (»Det havde en god plads«) con las oraciones 5 (»Det kunne grantræet slet ikke lide at høre«) y 6 (»det gjorde træet så vredt!«). ¿A qué se refiere **det** en las oraciones 5 y 6?",
@@ -1875,31 +1434,16 @@ export const grantraeetG1 = {
         ]
       },
       "gr1_conn1": {
-        "p": "En la oración 8: ¿qué función gramatical tiene **men** aquí?",
-        "o": [
-          "Muestra un contraste (⇄): la dirección gira en sentido opuesto",
-          "Muestra una causa/razón (══▶): explica por qué",
-          "Simplemente suma dos cosas iguales (+)"
-        ],
-        "e": "**men** invierte la dirección (⇄): contraste entre dos cláusulas."
+        "p": "Elige el conector que muestra un **contraste**: »Solstrålerne sagde: 'Glæd dig over din ungdom!' ___ grantræet lyttede ikke.«",
+        "e": "**Men** invierte la dirección (⇄): contraste entre las dos cláusulas."
       },
       "gr1_conn2": {
-        "p": "En la oración 5: ¿qué función gramatical tiene **for** aquí?",
-        "o": [
-          "Causa/razón (══▶): explica POR QUÉ (= fordi)",
-          "Elección (⑂): dos alternativas",
-          "Tiempo (──▶): algo que ocurre después"
-        ],
+        "p": "Elige el conector que explica la **razón** (*¿por qué?*): »Grantræet kunne slet ikke lide at høre, at det var lille, ___ det ville være stort.«",
         "e": "**for** introduce la razón/causa (══▶)."
       },
       "gr1_conn3": {
-        "p": "En la oración 3: ¿qué función gramatical tiene **eller** aquí?",
-        "o": [
-          "Una elección / dos alternativas (⑂)",
-          "Una causa/razón (══▶)",
-          "Un punto en el tiempo en el pasado (──▶)"
-        ],
-        "e": "**eller** muestra una bifurcación entre dos alternativas (⑂)."
+        "p": "Elige el conector que muestra una **elección** entre dos alternativas: »Vil træet helst blive i skoven ___ komme ind i en varm stue?«",
+        "e": "**eller** conecta dos alternativas (⑂)."
       },
       "gr1_conn4": {
         "p": "Elige el conector que encaja con este contraste (⇄):",
@@ -1914,34 +1458,16 @@ export const grantraeetG1 = {
         "e": "Una elección entre dos alternativas (⑂) → **eller**."
       },
       "gr1_conn7": {
-        "p": "En la oración 5 (»for det ville være stort ligesom de gamle træer«): ¿qué conecta **ligesom** aquí?",
-        "e": "**ligesom** es un conector de comparación — une el deseo de **grantræet** con **de gamle træer**.",
-        "o": [
-          "Una comparación entre dos cosas (igual que **de gamle træer**)",
-          "Un contraste (⇄)",
-          "Un punto en el tiempo en el futuro",
-          "Una negación"
-        ]
+        "p": "Elige la palabra que hace una **comparación** con **de gamle træer**: »Grantræet drømte om at blive højt og stort ___ de gamle træer i skoven.«",
+        "e": "**ligesom** compara el deseo de **grantræet** con **de gamle træer**."
       },
       "gr1_conn8": {
-        "p": "Compara **for** en la oración 5 (*for det ville være stort*) con **for at** en la oración 9 (*bliver fældet for at blive sat ind*). ¿Cuál es la diferencia?",
-        "e": "**for** (+ sujeto + verbo) explica la **razón**, mientras que **for at** (+ infinitivo) expresa el **propósito** (*for at blive sat ind*).",
-        "o": [
-          "'for' + oración completa da una razón (¿por qué?), mientras que 'for at' + infinitivo expresa propósito/intención (para)",
-          "No hay diferencia — ambos solo muestran tiempo",
-          "'for at' siempre se usa con pasado",
-          "'for' siempre muestra un contraste"
-        ]
+        "p": "**for** (+ oración completa) da la *razón*, mientras que **for at** (+ infinitivo) expresa *propósito*. Completa: »Mændene fældede træet ___ sætte det i en stue, ___ det var næsten jul.«",
+        "e": "Primero el propósito antes del infinitivo (**for at** sætte), luego la razón antes de la oración completa (**for** det var næsten jul)."
       },
       "gr1_conn9": {
-        "p": "En la oración 9 (»fortalte de små gråspurve, at nogle træer bliver fældet«): ¿qué función gramatical tiene **at** aquí?",
-        "e": "Después de verbos como *fortælle, sige, tro, vide*, **at** introduce una **oración subordinada** (estilo indirecto sin comillas).",
-        "o": [
-          "Introduce una oración subordinada (estilo indirecto) que dice QUÉ dijeron **gråspurvene**",
-          "Es un marcador de infinitivo antes de *bliver*",
-          "Muestra un contraste entre dos oraciones principales",
-          "Indica un lugar en **skoven**"
-        ]
+        "p": "En una cláusula con **at** (estilo indirecto después de *fortalte*), **ikke** va ANTES del verbo (*Hun sagde, at det ikke var koldt*). Completa correctamente: »En dag fortalte de små gråspurve, ___«",
+        "e": "En una cláusula subordinada con **at**, **ikke** va antes del verbo: **at nogle træer ikke bliver i skoven.**"
       },
       "gr1_conn10": {
         "p": "La oración 5 usa **for**. Si añadimos **ikke** y comparamos **for** (coordinante) con **fordi** (subordinante), ¿qué par tiene el orden de palabras correcto en danés?",
@@ -2823,14 +2349,8 @@ export const grantraeetG1 = {
         "e": "Quando uma nova personagem ou objeto é apresentado pela primeira vez, o dinamarquês usa a **forma indefinida** (*et lille, smukt grantræ*)."
       },
       "gr1_s3": {
-        "p": "Por que *et lille grantræ* na frase 1 muda para **grantræet** na frase 5?",
-        "o": [
-          "Porque agora conhecemos **træet** da história (conhecido → forma definida)",
-          "Porque de repente há muitos **grantræer**",
-          "Porque 'grantræet' é um verbo no passado",
-          "Porque 'grantræ' sempre precisa levar -et"
-        ],
-        "e": "Coisas novas levam a **forma indefinida** (*et grantræ*). Uma vez conhecidas na história, o dinamarquês passa para a **forma definida** (*grantræet*)."
+        "p": "Na primeira vez em que encontramos um novo personagem, o dinamarquês usa a **forma indefinida** (*en lille hare*). Na frase seguinte já conhecemos o personagem e mudamos para a **forma definida**. Qual frase seguinte está correta?",
+        "e": "Assim que o personagem (*en hare*) é conhecido, o dinamarquês muda para a forma definida (**Haren** — já que *hare* é uma palavra com *en*)."
       },
       "gr1_s4": {
         "p": "Por que *sneen* está na **forma definida** enquanto *en lille hare* está na **forma indefinida** na frase 6?",
@@ -2863,94 +2383,40 @@ export const grantraeetG1 = {
         "e": "**et grantræ** é um substantivo neutro (palavra com *et*). Os outros são palavras com *en*: *en vogn*, *en stue* e *en sol*."
       },
       "gr1_s10": {
-        "p": "Na Cena 1 encontramos substantivos compostos como **et grantræ**, **fyrretræer**, **solstrålerne** e **en decemberdag**. O que decide o gênero (*en* ou *et*) de um substantivo composto em dinamarquês?",
-        "e": "Nos substantivos compostos em dinamarquês, a **parte final** sempre determina o gênero e a flexão: *et træ → et grantræ*, *en dag → en decemberdag*, *en stråle → solstrålerne*.",
-        "o": [
-          "A última parte da palavra (*et træ* → *et grantræ*; *en dag* → *en decemberdag*)",
-          "A primeira parte da palavra",
-          "Todos os substantivos compostos são sempre palavras com *et*",
-          "Todos os substantivos compostos são sempre palavras com *en*"
-        ]
+        "p": "Em substantivos compostos em dinamarquês, a **última parte** determina o gênero (*et træ → et grantræ*, *en dag → en decemberdag*). Quais artigos **fyrretræ** e **solstråle** recebem?",
+        "e": "*et træ* dá **et fyrretræ**, e *en stråle* dá **en solstråle** — a parte final sempre decide o gênero."
       },
       "gr1_s11": {
-        "p": "Por que não há *en* nem *et* antes de **solskin**, **frisk luft**, **børn**, **kurve** e **bær** nas frases 2 e 4?",
-        "e": "O dinamarquês não usa artigo indefinido antes de **substantivos incontáveis** (*solskin, luft, sne*) nem de **plurais indefinidos** (*børn, kurve, bær*).",
-        "o": [
-          "Porque substantivos incontáveis (*solskin, luft*) e plurais indefinidos (*børn, kurve, bær*) não levam artigo indefinido em dinamarquês",
-          "Porque estão todos na forma definida",
-          "Porque 'solskin' e 'luft' são verbos",
-          "Porque nunca se usa *en* nem *et* depois de *med*"
-        ]
+        "p": "O dinamarquês não usa artigo indefinido (*en / et*) antes de substantivos incontáveis (*sne, vand*) ou plurais indefinidos (*træer, fugle*). Qual frase está correta em dinamarquês?",
+        "e": "**solskin** e **luft** são substantivos incontáveis, e **børn** e **bær** são plurais indefinidos — os quatro não levam *en / et*."
       },
       "gr1_s12": {
-        "p": "Por que a terminação *-et* desaparece em **det lille grantræ** (e *-en* em **den varme sol**, *-ene* em **de gamle træer**)?",
-        "e": "O dinamarquês evita a dupla definitude: **grantræet** → **det lille grantræ**, **solen** → **den varme sol**, **træerne** → **de gamle træer**.",
-        "o": [
-          "Quando um adjetivo vem antes, a definitude passa para a frente em *den/det/de*, e o substantivo fica na forma indefinida",
-          "Porque 'det lille grantræ' é indefinido",
-          "Porque 'grantræ' não pode levar a terminação *-et*",
-          "Porque 'det' só é usado no plural"
-        ]
+        "p": "Quando um substantivo definido recebe um adjetivo na frente, a definição passa para *den / det / de* e o substantivo perde a terminação (*grantræet → det lille grantræ*). Como você coloca **mørk** antes de *skoven* e **gammel** antes de *træerne*?",
+        "e": "O dinamarquês evita a dupla definição: *skoven* → **den mørke skov**, e *træerne* → **de gamle træer**."
       },
       "gr1_v1": {
-        "p": "Em que tempo verbal da linha do tempo estão **stod**, **havde** e **voksede** — e por quê?",
-        "o": [
-          "Passado (datid) — porque a história é contada como algo concluído no passado",
-          "Presente (nutid) — porque está acontecendo agora mesmo",
-          "Pretérito perfeito (førnutid) — porque tem 'har' na frente",
-          "(Futuro) — porque só acontece depois"
-        ],
-        "e": "**stod**, **havde** e **voksede** estão no **passado (datid)** — o tempo narrativo no lado esquerdo da linha do tempo."
+        "p": "Contos de fadas normalmente são contados no **passado** (concluído no passado, ex. *voksede, kom, sagde*). Aqui a frase está no presente: »Ude i skoven står der et lille grantræ, og det har en god plads.« Como deve ficar no **passado**?",
+        "e": "No **passado** narrativo, *at stå → **stod*** e *at have → **havde***."
       },
       "gr1_v2": {
-        "p": "Por que o texto muda de **sagde** para **er**?",
-        "o": [
-          "O narrador relata no passado (**sagde**), enquanto os falantes falam do seu próprio AGORA no presente (**er**)",
-          "Ambas as palavras estão no passado",
-          "'er' é usado para o futuro em dinamarquês",
-          "'sagde' é presente e 'er' é passado"
-        ],
-        "e": "O narrador usa **passado** (*sagde*), enquanto as falas usam **presente** (*er*) porque está acontecendo agora mesmo para quem fala."
+        "p": "Nos contos de fadas, o narrador usa o **passado** (*sagde*), enquanto as falas usam o **presente** para o AGORA dos falantes. Quais formas se encaixam: »Børnene ___ ved træet og sagde: 'Se, hvor smukt det ___!'«?",
+        "e": "O narrador relata no passado (**stod**), enquanto a fala usa o presente (**er**) para o AGORA dos falantes."
       },
       "gr1_v3": {
-        "p": "O que **har set** (pretérito perfeito) expressa aqui?",
-        "o": [
-          "Uma experiência anterior que ainda vale AGORA mesmo",
-          "Algo que eles só farão amanhã",
-          "Uma ação acontecendo no presente sem verbo auxiliar",
-          "Uma ordem (imperativo)"
-        ],
-        "e": "O **pretérito perfeito** (*har set*) constrói uma ponte do passado até o **AGORA**."
+        "p": "Para falar de experiências até AGORA, o dinamarquês usa **har + particípio passado** (*»Mere har vi ikke set«*). Como **gråspurvene** dizem a mesma coisa com **at høre**?",
+        "e": "O pretérito perfeito de *at høre* é **har hørt**: **Mere har vi aldrig hørt.**"
       },
       "gr1_v4": {
-        "p": "Qual forma verbal é **Glæd**, e como ela é formada?",
-        "o": [
-          "Imperativo (incentivo/ordem) — remove-se o -e de 'at glæde'",
-          "Passado — porque aconteceu ontem",
-          "Pretérito perfeito — porque falta 'har'",
-          "Um substantivo no singular"
-        ],
-        "e": "O **imperativo** dinamarquês é formado removendo *-e* do infinitivo: *at glæde → **Glæd** dig!*"
+        "p": "Para dar um incentivo ou uma ordem (imperativo), o dinamarquês tira o *-e* do infinitivo (*at glæde → **Glæd** dig!*). Como se forma o imperativo de **at lytte** e **at høre**?",
+        "e": "Tire o *-e* de *at lytte* (um único *t* no final → **Lyt!**) e de *at høre* (**hør!**)."
       },
       "gr1_v5": {
-        "p": "Em que a forma passiva **bliver fældet** e **pyntet** se concentra?",
-        "o": [
-          "No que acontece COM **træerne** — sem mencionar quem faz isso",
-          "Em quem são **mændene**",
-          "Em **træerne** fazendo a ação umas às outras",
-          "No fato de acontecer no passado"
-        ],
-        "e": "**bliver + particípio passado** (*bliver fældet*) é **voz passiva** — concentrando-se no que acontece COM **træerne**."
+        "p": "Quando o foco está no que acontece *com* as árvores (passiva), o dinamarquês usa **bliver + particípio passado** (*nogle træer bliver pyntet*). Reescreva na passiva: »Mændene fælder træet og sætter det ind i stuen.«",
+        "e": "Passiva com *bliver*: **Træet bliver fældet og sat ind i stuen.**"
       },
       "gr1_v6": {
-        "p": "Qual é a diferença entre **lå** (*at ligge*, frase 6) e **lagde** (*at lægge*, frase 10)?",
-        "o": [
-          "'lå' (*at ligge*) descreve permanecer no lugar (**sneen** estava ali), enquanto 'lagde' (*at lægge*) descreve um movimento ativo (**mændene** colocaram **træet**)",
-          "'lagde' é presente e 'lå' é passado do mesmo verbo",
-          "'lå' só é usado para pessoas e 'lagde' só é usado para **sne**",
-          "Não há diferença — as duas palavras são sempre intercambiáveis"
-        ],
-        "e": "*at ligge → ligger → **lå** → har ligget* (localização, sem objeto) vs. *at lægge → lægger → **lagde** → har lagt* (movimento com um objeto: *lagde det*)."
+        "p": "*at ligge* (**lå**) descreve permanecer em um lugar, enquanto *at lægge* (**lagde**) descreve um movimento ativo. Quais formas se encaixam: »Om vinteren ___ sneen kold i skoven, og i december ___ mændene træet på en vogn.«?",
+        "e": "**Sneen** ficou parada (**lå** — *at ligge*), enquanto **mændene** colocaram ativamente **træet** na carroça (**lagde** — *at lægge*)."
       },
       "gr1_v7": {
         "p": "Qual destes verbos da Cena 1 está no **presente** (acontecendo agora mesmo)?",
@@ -2961,230 +2427,104 @@ export const grantraeetG1 = {
         "e": "Os verbos do grupo 1 recebem **-ede** no passado: *at vokse → vokser → **voksede*** (assim como *sukkede, lyttede, fældede*)."
       },
       "gr1_v9": {
-        "p": "Na frase 5: qual forma verbal segue um verbo modal (*kunne, ville, skulle*) em dinamarquês?",
-        "o": [
-          "Infinitivo sem *at* (*ville være, kunne lide*)",
-          "Presente com *-r* (*ville er, kunne lider*)",
-          "Infinitivo com *at* (*ville at være*)",
-          "Passado (*ville var, kunne led*)"
-        ],
-        "e": "Depois dos verbos modais dinamarqueses (*kan/kunne, vil/ville, skal/skulle, må/måtte*), o próximo verbo vai sempre no **infinitivo sem *at***: **ville være**, **kunne lide**, **kunne se**."
+        "p": "Na frase 5: »Det kunne grantræet slet ikke lide…« O dinamarquês sempre usa o infinitivo sem *at* depois de um verbo modal (*kan/kunne, vil/ville, skal/skulle*). Como deve ficar a primeira frase no **presente**?",
+        "e": "No presente, *kunne* vira **kan**, seguido pelo infinitivo sem *at*: **Det kan grantræet slet ikke lide**."
       },
       "gr1_v10": {
-        "p": "Na frase 7: por que **grantræet** usa o **passado** (*var, kunne*) em »Åh, bare jeg var et stort træ! Så kunne jeg se…« ao expressar um desejo agora mesmo?",
-        "o": [
-          "Em dinamarquês, o passado com *bare* / *hvis* expressa um desejo irreal ou hipotético — **træet** ainda NÃO é grande",
-          "Porque **grantræet** já era grande na semana passada",
-          "Porque 'var' e 'kunne' são formas do presente",
-          "Porque sempre se usa o passado depois de um ponto de exclamação"
-        ],
-        "e": "Em dinamarquês, o passado não serve apenas para o tempo passado, mas também para **desejos irreais e hipóteses** (*bare jeg **var** … så **kunne** jeg …*)."
+        "p": "Em dinamarquês, o **passado** depois de *bare* expressa um desejo irreal neste momento (*»Åh, bare jeg var et stort træ!«*). Como **træet** expressa um novo desejo usando **at have** e **at kunne**?",
+        "e": "Um desejo irreal em dinamarquês usa o passado nas duas orações: *Bare jeg **havde** … så **kunne** jeg …*"
       },
       "gr1_a1": {
-        "p": "Por que **smukt** e **stort** levam **-t**, enquanto **god** em *en god plads* não leva?",
-        "o": [
-          "Porque 'et grantræ' e 'et træ' são palavras com *et* (neutro), enquanto 'en plads' é uma palavra com *en*",
-          "Porque 'smukt' e 'stort' estão no plural",
-          "Porque vêm depois de 'den'",
-          "Porque são superlativos"
-        ],
-        "e": "No singular indefinido, os adjetivos recebem **-t** antes de substantivos neutros (*et*: *et smukt grantræ*), mas nada antes de substantivos com *en* (*en god plads*)."
+        "p": "Com uma palavra indefinida com *et*, o adjetivo recebe **-t** (*et smukt grantræ*), ao contrário das palavras com *en* (*en god plads*). Qual forma está certa para *et træ* e *et år*?",
+        "e": "*et træ* e *et år* são palavras com *et* (neutro) → o adjetivo recebe **-t**: **et højt træ og et langt år**."
       },
       "gr1_a2": {
-        "p": "Por que **varme**, **friske** e **unge** terminam todos em **-e** depois de *den / det*?",
-        "o": [
-          "Porque adjetivos na forma definida depois de 'den / det / de' sempre levam -e",
-          "Porque há mais de uma **sol**",
-          "Porque é comparativo",
-          "Porque as palavras são verbos"
-        ],
-        "e": "Depois de *den / det / de*, os adjetivos sempre recebem a **terminação definida -e**, independentemente do gênero."
+        "p": "Depois de *den / det / de*, os adjetivos sempre recebem **-e** (*den varme sol*, *den friske luft*). Quais formas se encaixam: »Mændene fældede det ___ grantræ og lagde det på den ___ vogn.«?",
+        "e": "Depois de *det* e *den*, os adjetivos sempre recebem **-e**, independentemente do gênero: **det unge grantræ** e **den store vogn**."
       },
       "gr1_a3": {
-        "p": "Por que **skarpe** e **fulde** terminam em **-e** aqui?",
-        "o": [
-          "Porque 'økser' e 'kurve' estão no plural (adjetivos levam -e no plural)",
-          "Porque são palavras singulares com *et*",
-          "Porque são verbos irregulares",
-          "Porque é passado"
-        ],
-        "e": "No **plural**, os adjetivos dinamarqueses levam **-e**: *en skarp økse → skarpe økser*."
+        "p": "No **plural**, os adjetivos dinamarqueses recebem **-e** (*en skarp økse → skarpe økser*). Quais formas se encaixam: »I skoven stod mange ___ graner og ___ kurve.«?",
+        "e": "Tanto *graner* quanto *kurve* estão no plural → os adjetivos recebem **-e**: **høje … fulde**."
       },
       "gr1_a4": {
         "p": "Como se compara o adjetivo irregular **stor**?",
         "e": "*Stor* é irregular com mudança de vogal: **stor – større – størst**."
       },
       "gr1_a5": {
-        "p": "Qual grau de comparação é **dejligste** em *de dejligste ting*?",
-        "o": [
-          "Superlativo (grau mais alto) com -e na forma definida depois de 'de'",
-          "Forma base (positivo)",
-          "Comparativo (2.º grau)",
-          "Passado"
-        ],
-        "e": "*dejlig – dejligere – dejligst* → depois de *de*, o superlativo adiciona **-e**: *de **dejligste** ting*."
+        "p": "Depois de *de / det / den*, os superlativos recebem **-e** (*dejligst → de dejligste ting*). Quais formas de *smuk* e *høj* se encaixam: »I stuen hang de ___ lys på det ___ træ.«?",
+        "e": "O superlativo definido depois de *de* e *det* termina em **-ste**: **de smukkeste lys** på **det højeste træ**."
       },
       "gr1_a6": {
         "p": "Qual é o adjetivo oposto a **ung**?",
         "e": "Para seres vivos, o contraste é **ung ⟷ gammel** (cf. *ungdom ⟷ alderdom*)."
       },
       "gr1_a7": {
-        "p": "Na Cena 1 vemos *en god plads*, *en varm stue*, *en kold decemberdag* e *en stor vogn*. Que forma o adjetivo assume com uma palavra indefinida com *en*?",
-        "o": [
-          "Forma base sem terminação",
-          "A terminação *-t*",
-          "A terminação *-e*",
-          "A terminação *-ste*"
-        ],
-        "e": "Com uma palavra singular indefinida com *en*, o adjetivo permanece na **forma base** sem terminação: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*."
+        "p": "Com uma palavra indefinida com *en*, o adjetivo fica na forma base sem terminação (*en god plads*, *en varm stue*). Qual forma está certa para *en vogn* e *en decemberdag*?",
+        "e": "Tanto *en vogn* quanto *en decemberdag* são palavras com *en* → forma base sem terminação: **en stor vogn og en kold decemberdag**."
       },
       "gr1_a8": {
         "p": "Quais são as formas plurais dos adjetivos irregulares **lille** e **gammel**?",
         "e": "**lille** nunca muda no singular (*et lille træ, det lille træ*), mas torna-se **små** no plural. **gammel** contrai-se para **gamle**."
       },
       "gr1_a9": {
-        "p": "Por que **sødt**, **vredt** e **vidunderligt** levam **-t** depois do verbo, enquanto **hvid** e **kold** (sobre *sneen*) não levam?",
-        "o": [
-          "Porque adjetivos predicativos depois de *være / blive / gøre* ainda concordam em gênero e número: *det / træet* são palavras com *et* (*-t*), enquanto *sneen* é uma palavra com *en*",
-          "Porque todo adjetivo depois de um verbo sempre leva *-t*",
-          "Porque 'sødt' e 'vredt' estão no plural",
-          "Porque 'sneen' é uma palavra com *et*"
-        ],
-        "e": "Mesmo **depois do verbo** (*være, blive, gøre, ligge*), os adjetivos concordam com o gênero do substantivo/pronome: **træet/det** → *-t* (*sødt, vredt, vidunderligt*); **sneen** → forma base (*hvid, kold*)."
+        "p": "Mesmo **depois do verbo** (*være / blive / gøre*), os adjetivos concordam em gênero: palavras com *et* recebem **-t** (*træet er sødt*), enquanto palavras com *en* ficam na forma base (*sneen er hvid*). Preencha: »Om vinteren var sneen ___, men grantræet blev ___.«",
+        "e": "*sneen* é uma palavra com *en* (**kold**), enquanto *grantræet* é uma palavra com *et* (**vredt**)."
       },
       "gr1_a10": {
-        "p": "Na frase 7: normalmente adjetivos definidos usam *den/det/de* + substantivo indefinido (*den varme sol*). Por que em dinamarquês se diz **hele verden** (sem *den* e com substantivo definido)?",
-        "o": [
-          "A palavra *hel* segue um padrão dinamarquês especial: *hele* + substantivo definido (*hele verden, hele skoven, hele året*) sem *den/det*",
-          "Porque 'verden' não pode assumir a forma definida",
-          "Porque 'hele' é um verbo no passado",
-          "Porque 'verden' está no plural"
-        ],
-        "e": "**hel** (e *halv*) seguem um padrão dinamarquês especial: **hele + substantivo definido** sem artigo na frente — *hele verden, hele skoven, hele dagen, hele året*."
+        "p": "A palavra *hel* segue um padrão especial em dinamarquês: **hele + substantivo definido** sem *den / det* (*se ud over hele verden*). Qual frase segue o mesmo padrão com *år* e *skov*?",
+        "e": "O padrão é **hele + substantivo definido** sem artigo na frente: **hele året** e **hele skoven**."
       },
       "gr1_adv1": {
-        "p": "Qual é a diferença entre **ind** e **inde** em dinamarquês?",
-        "o": [
-          "'ind' mostra movimento para dentro (para onde?), enquanto 'inde' mostra que você já está lá (onde?)",
-          "'ind' é passado e 'inde' é presente",
-          "'inde' só é usado no inverno",
-          "Não há diferença entre 'ind' e 'inde'"
-        ],
-        "e": "O dinamarquês distingue movimento (**ind / ud / op / ned**) de localização estática (**inde / ude / oppe / nede**)."
+        "p": "Em dinamarquês, a forma curta mostra movimento (*ud, op*), enquanto a forma longa com **-e** mostra que você já está lá (*ude, oppe*). Preencha com *ind / inde*: »Træet bliver sat ___ i stuen, og om aftenen står det ___ i stuen.«",
+        "e": "Primeiro movimento (**sat ind** para dentro da sala), depois localização estática (**står inde** dentro da sala)."
       },
       "gr1_adv2": {
-        "p": "A qual pergunta **hen over** responde no diagrama?",
-        "o": [
-          "Para onde? (Lugar / direção)",
-          "Quando? (Tempo)",
-          "Quanto? (Grau)",
-          "Negação (Palavras pequenas)"
-        ],
-        "e": "**hen over** mostra a direção do movimento — a caixa **Lugar** no diagrama."
+        "p": "**Haren** pulou de um lado da arvorezinha para o outro. Qual expressão de direção se encaixa: »Haren sprang lige ___ det lille træ.«?",
+        "e": "**hen over** mostra movimento por cima de um lado para o outro."
       },
       "gr1_adv3": {
-        "p": "Onde **ofte** fica na escala de frequência entre *aldrig* (0%) e *altid* (100%)?",
-        "o": [
-          "Muitas vezes, mas não todas as vezes (perto de 'altid')",
-          "0 % das vezes (igual a 'aldrig')",
-          "100 % das vezes (igual a 'altid')",
-          "Apenas uma única vez"
-        ],
-        "e": "Escala de frequência: *aldrig (0%) → sjældent → nogle gange → **ofte** → altid (100%)*."
+        "p": "**Haren** veio muitas vezes no inverno — mas não todos os dias. Qual palavra de tempo se encaixa: »Om vinteren kom der ___ en lille hare.«?",
+        "e": "**ofte** significa muitas vezes (entre *nogle gange* e *altid*)."
       },
       "gr1_adv4": {
-        "p": "Qual papel **så** e **helt** têm diante de adjetivos?",
-        "o": [
-          "Grau e modo — eles intensificam o adjetivo (quanto?)",
-          "Tempo — dizem quando aconteceu",
-          "Lugar — dizem onde **træet** está",
-          "Palavras pequenas — negam a frase"
-        ],
-        "e": "**så** e **helt** ficam antes de adjetivos para aumentar a intensidade (**Grau e modo**)."
+        "p": "Palavras de grau como **meget** e **ret** intensificam um adjetivo (*meget stort*). Quais duas palavras da Cena 1 se encaixam: »Det var ___ vidunderligt i stuen, og træet blev ___ vredt over haren.«?",
+        "e": "**helt vidunderligt** e **så vredt** intensificam ambas o adjetivo seguinte."
       },
       "gr1_adv5": {
-        "p": "O que **slet** acrescenta diante de *ikke* em *slet ikke*?",
-        "o": [
-          "Reforça a negação — 0 % (negação enfática)",
-          "Torna a frase positiva",
-          "Expressa incerteza sobre o futuro",
-          "Mostra um lugar em **skoven**"
-        ],
-        "e": "**slet ikke** é uma negação enfática — 0 % (Palavras pequenas no diagrama)."
+        "p": "**Grantræet** não pensou de jeito nenhum no sol (0 %). Qual expressão reforça a negação em: »Det tænkte ___ på den varme sol.«?",
+        "e": "**slet ikke** intensifica *ikke* para *de jeito nenhum* (0 %)."
       },
       "gr1_adv6": {
-        "p": "Qual papel **spændt** tem em *spurgte spændt*?",
-        "o": [
-          "Grau e modo — descreve COMO **grantræet** perguntou",
-          "Tempo — quando perguntou",
-          "Lugar — onde estava",
-          "Palavras pequenas — negação"
-        ],
-        "e": "**spændt** descreve *como* a ação acontece → **Grau e modo**."
+        "p": "**Grantræet** estava ansioso para ouvir o que acontecia com as árvores na sala. Qual palavra descreve *como* ele perguntou: »Grantræet spurgte ___: 'Hvad sker der så?'«?",
+        "e": "**spændt** descreve a maneira como ele perguntou (*como?*)."
       },
       "gr1_adv7": {
-        "p": "Na frase 8: o que a palavra **ikke** faz em »men grantræet lyttede ikke«?",
-        "o": [
-          "Nega a ação — **grantræet** não escutou",
-          "Mostra um lugar em **skoven**",
-          "Diz quando aconteceu",
-          "Coloca o verbo no presente"
-        ],
-        "e": "**ikke** é a negação básica em dinamarquês (Palavras pequenas no diagrama) e transforma a ação no seu oposto."
+        "p": "Em uma oração principal normal, **ikke** vem logo depois do verbo (*Det tænkte ikke på solen*). Como você nega: »Grantræet lyttede til vinden.«?",
+        "e": "Em uma oração principal direta, **ikke** fica logo depois do verbo conjugado: **Grantræet lyttede ikke til vinden.**"
       },
       "gr1_adv8": {
-        "p": "Nas frases 6 e 7: que nuance **lige** (em *lige hen over*) e **lidt** (em *lidt højere*) acrescentam?",
-        "o": [
-          "'lige' precisa a direção (diretamente/bem por cima), enquanto 'lidt' suaviza o comparativo (um pouco mais alto)",
-          "Ambas as palavras significam *aldrig*",
-          "'lidt' significa *meget mere*",
-          "'lige' indica tempo futuro"
-        ],
-        "e": "**lige** antes de uma direção significa *diretamente/bem* (*lige hen over*), enquanto **lidt** antes de um comparativo suaviza o grau (*lidt højere*, ao contrário de *meget højere*)."
+        "p": "**lidt** suaviza um comparativo (*lidt større*), enquanto **lige** precisa uma direção (*lige forbi*). Preencha: »Hvert år blev træet ___ højere, og haren sprang ___ hen over toppen.«",
+        "e": "**lidt højere** (um pouco mais alto) e **lige hen over** (bem por cima)."
       },
       "gr1_adv9": {
-        "p": "Nas frases 5 e 9 (»Det kunne grantræet slet ikke lide« e »mere har vi ikke set«): onde fica o advérbio central (*ikke / slet ikke*) em uma oração principal com inversão e dois verbos?",
-        "o": [
-          "Depois do verbo conjugado e do sujeito — mas ANTES do verbo principal (*lide / set*)",
-          "Bem no final, depois do verbo principal",
-          "Bem no início, na posição 1 antes do verbo",
-          "Entre a posição 1 e o verbo conjugado"
-        ],
-        "e": "Em uma oração principal em dinamarquês, o advérbio central (**ikke / slet ikke**) vem depois do verbo conjugado (e depois do sujeito com inversão), mas **antes** do verbo principal: *Det kunne grantræet **slet ikke** lide*."
+        "p": "Em uma oração principal com inversão e dois verbos, a negação vem depois do verbo conjugado e do sujeito — mas **antes** do último verbo (*»mere har vi ikke set«*). Qual frase com *slet ikke* tem a ordem certa das palavras?",
+        "e": "A ordem é: *Det* (1) + *kunne* (verbo 1) + *grantræet* (sujeito) + **slet ikke** + *lide* (verbo 2)."
       },
       "gr1_adv10": {
-        "p": "Na Cena 1, **så** desempenha três papéis diferentes: (1) *så travlt / så vredt*, (2) *Så kunne jeg se…*, (3) *Hvad sker der så?* O que **så** expressa em (2) e (3)?",
-        "o": [
-          "Em (2) consequência (= então / nesse caso, gerando inversão V2) e em (3) tempo (= depois / em seguida)",
-          "Em ambas as frases 'så' significa o mesmo que *meget*",
-          "Em (2) 'så' é o passado do verbo *at se*",
-          "Em (3) 'så' é uma negação"
-        ],
-        "e": "**så** é uma palavra-chave em dinamarquês com vários papéis: **grau** (*så vredt*), **consequência** na posição 1 com V2 (*Så kunne jeg se*) e **tempo** (*Hvad sker der så?* = em seguida)."
+        "p": "Quando **Så** abre uma frase como consequência (= nesse caso), o verbo deve ficar na **posição 2** (inversão). Complete o pensamento de **træet**: »Åh, bare jeg var et stort træ! ___«",
+        "e": "Com **Så** na posição 1, o verbo conjugado vai para a posição 2: **Så kunne jeg se ud over hele verden.**"
       },
       "gr1_pro1": {
         "p": "Para *et grantræ* (palavra com *et*) o texto usa **Det**. O que usamos para *en hare* (palavra com *en*)?",
         "e": "Substantivos neutros (*et*) usam **det** (*et grantræ → det*); substantivos de gênero comum (*en*) usam **den** (*en hare → den*)."
       },
       "gr1_pro2": {
-        "p": "Em *Børnene satte sig ved træet*, a quem **sig** se refere?",
-        "o": [
-          "A **Børnene** mesmos (o sujeito da frase)",
-          "A **Grantræet**",
-          "A **De to skovhuggere**",
-          "A **Gråspurvene**"
-        ],
-        "e": "**sig** é o pronome reflexivo de 3.ª pessoa — refere-se sempre de volta ao sujeito (*Børnene*)."
+        "p": "**sig** refere-se ao próprio sujeito, enquanto **dem** refere-se a outros. Preencha: »Børnene satte ___ ved træet, og træet kiggede på ___.«",
+        "e": "**Børnene** sentaram-se (**sig**), e **træet** olhou para **dem** (outros, não para si mesmo)."
       },
       "gr1_pro3": {
-        "p": "Por que o texto usa **dig** e não **du** aqui?",
-        "o": [
-          "Porque 'dig' está em posição de objeto depois do verbo 'glæd'",
-          "Porque 'dig' é uma forma de sujeito",
-          "Porque 'du' só é usado no plural",
-          "Porque 'dig' só é usado no passado"
-        ],
-        "e": "Na posição de objeto depois do verbo, o dinamarquês usa **dig**, não a forma de sujeito *du*."
+        "p": "Antes do verbo, o dinamarquês usa a forma de sujeito (*du*), e depois do verbo, a forma de objeto (*dig*). Preencha: »___ skal glæde ___ over din ungdom!«",
+        "e": "**Du** é o sujeito antes do verbo, e **dig** é o objeto depois do verbo: **Du skal glæde dig over din ungdom!**"
       },
       "gr1_pro4": {
         "p": "Escolha o pronome certo para a lacuna:",
@@ -3199,34 +2539,16 @@ export const grantraeetG1 = {
         "e": "Primeiro a forma de objeto depois de *mødte* (**mig**), depois a forma de sujeito antes de *gik* (**vi**)."
       },
       "gr1_pro7": {
-        "p": "Nas frases 7 e 8: por que o dinamarquês usa **hvert** com *år*, mas **hver** com *vinter* e **din** com *ungdom*?",
-        "e": "Tanto *hver/hvert* quanto *din/dit* concordam com o gênero do substantivo: palavras com *en* → *hver vinter, din ungdom*; palavras com *et* → *hvert år, dit liv*.",
-        "o": [
-          "Porque 'et år' é uma palavra com *et* (*-t*: *hvert år, dit år*), enquanto 'en vinter' e 'en ungdom' são palavras com *en* (*hver vinter, din ungdom*)",
-          "Porque 'år' está no plural",
-          "Porque 'hvert' só é usado no passado",
-          "Porque 'din' só é usado para árvores"
-        ]
+        "p": "*hver / hvert* e *din / dit* concordam com o gênero do substantivo: palavras com *en* sem *-t* (*hver vinter, din ungdom*), palavras com *et* com **-t** (*hvert træ, dit liv*). Preencha para *et år* e *et juletræ*: »___ år drømmer du om ___ eget store juletræ.«",
+        "e": "Tanto *et år* quanto *et juletræ* são palavras com *et* → ambas levam **-t**: **Hvert år** e **dit eget store juletræ**."
       },
       "gr1_pro8": {
-        "p": "Nas frases 9 e 10 (*nogle træer*, *nogle mænd*): quando o dinamarquês escrito usa **nogle** em vez de **nogen**?",
-        "e": "No dinamarquês escrito: **nogle** = vários/alguns no plural (*nogle træer, nogle mænd*); **nogen** = perguntas, negações ou *alguém/algum* (*Kom der nogen?*).",
-        "o": [
-          "'nogle' é usado para uma quantidade plural indeterminada (alguns/vários), enquanto 'nogen' é usado em perguntas, negações e no singular",
-          "'nogle' só é usado no singular",
-          "'nogen' só é usado para animais",
-          "Não há regra para 'nogle' e 'nogen' no dinamarquês escrito"
-        ]
+        "p": "No dinamarquês escrito, **nogle** é usado para alguns/vários no plural (*nogle træer*), enquanto **nogen** é usado em perguntas e negações (*Kom der nogen?*). Preencha: »Kom der ___ mænd i går? Nej, men i dag kom der ___ mænd med økser.«",
+        "e": "A pergunta usa **nogen** (*Kom der nogen mænd?*), e o plural afirmativo usa **nogle** (*nogle mænd*)."
       },
       "gr1_pro9": {
-        "p": "Nas frases 1, 4 e 9 (*stod der et lille, smukt grantræ*, *kom der børn*, *Hvad sker der så?*): qual é a função gramatical de **der**?",
-        "e": "O dinamarquês usa o sujeito formal (expletivo) **der** para introduzir algo novo e indefinido (*stod **der** et grantræ*, *kom **der** børn*) e como sujeito formal em *Hvad sker **der**?*",
-        "o": [
-          "É um sujeito formal (expletivo) que introduz um sujeito novo e indefinido mais adiante na frase",
-          "Aponta sempre para uma pessoa específica",
-          "É uma conjunção que indica causa",
-          "É um adjetivo no plural"
-        ]
+        "p": "Quando o dinamarquês introduz um sujeito novo e indefinido mais tarde na frase, insere **der** (*»Ude i skoven stod der et lille grantræ«*). Qual frase sobre o verão está correta em dinamarquês?",
+        "e": "Com *Om sommeren* na posição 1, o verbo fica na posição 2 seguido de **der**: **Om sommeren kom der børn ind i skoven.**"
       },
       "gr1_pro10": {
         "p": "Compare **Det** na frase 2 (»Det havde en god plads«) com as frases 5 (»Det kunne grantræet slet ikke lide at høre«) e 6 (»det gjorde træet så vredt!«). A que **det** se refere nas frases 5 e 6?",
@@ -3239,31 +2561,16 @@ export const grantraeetG1 = {
         ]
       },
       "gr1_conn1": {
-        "p": "Na frase 8: qual papel gramatical **men** tem aqui?",
-        "o": [
-          "Mostra um contraste (⇄): a direção vira ao contrário",
-          "Mostra uma causa/razão (══▶): explica por quê",
-          "Apenas soma duas coisas iguais (+)"
-        ],
-        "e": "**men** inverte a direção (⇄): contraste entre duas orações."
+        "p": "Escolha o conector que mostra um **contraste**: »Solstrålerne sagde: 'Glæd dig over din ungdom!' ___ grantræet lyttede ikke.«",
+        "e": "**Men** inverte a direção (⇄): contraste entre as duas orações."
       },
       "gr1_conn2": {
-        "p": "Na frase 5: qual papel gramatical **for** tem aqui?",
-        "o": [
-          "Causa/razão (══▶): explica POR QUÊ (= fordi)",
-          "Escolha (⑂): duas alternativas",
-          "Tempo (──▶): algo que acontece depois"
-        ],
+        "p": "Escolha o conector que explica a **razão** (*por quê?*): »Grantræet kunne slet ikke lide at høre, at det var lille, ___ det ville være stort.«",
         "e": "**for** introduz a razão/causa (══▶)."
       },
       "gr1_conn3": {
-        "p": "Na frase 3: qual papel gramatical **eller** tem aqui?",
-        "o": [
-          "Uma escolha / duas alternativas (⑂)",
-          "Uma causa/razão (══▶)",
-          "Um ponto no tempo no passado (──▶)"
-        ],
-        "e": "**eller** mostra uma bifurcação entre duas alternativas (⑂)."
+        "p": "Escolha o conector que mostra uma **escolha** entre duas alternativas: »Vil træet helst blive i skoven ___ komme ind i en varm stue?«",
+        "e": "**eller** liga duas alternativas (⑂)."
       },
       "gr1_conn4": {
         "p": "Escolha o conector que se encaixa neste contraste (⇄):",
@@ -3278,34 +2585,16 @@ export const grantraeetG1 = {
         "e": "Uma escolha entre duas alternativas (⑂) → **eller**."
       },
       "gr1_conn7": {
-        "p": "Na frase 5 (»for det ville være stort ligesom de gamle træer«): o que **ligesom** conecta aqui?",
-        "e": "**ligesom** é um conector de comparação — ligando o desejo de **grantræet** a **de gamle træer**.",
-        "o": [
-          "Uma comparação entre duas coisas (assim como **de gamle træer**)",
-          "Um contraste (⇄)",
-          "Um ponto no tempo no futuro",
-          "Uma negação"
-        ]
+        "p": "Escolha a palavra que faz uma **comparação** com **de gamle træer**: »Grantræet drømte om at blive højt og stort ___ de gamle træer i skoven.«",
+        "e": "**ligesom** compara o desejo de **grantræet** com **de gamle træer**."
       },
       "gr1_conn8": {
-        "p": "Compare **for** na frase 5 (*for det ville være stort*) com **for at** na frase 9 (*bliver fældet for at blive sat ind*). Qual é a diferença?",
-        "e": "**for** (+ sujeito + verbo) explica a **razão**, enquanto **for at** (+ infinitivo) expressa **finalidade** (*for at blive sat ind*).",
-        "o": [
-          "'for' + oração completa dá uma razão (por quê?), enquanto 'for at' + infinitivo expressa finalidade/intenção (para)",
-          "Não há diferença — ambos apenas mostram tempo",
-          "'for at' é sempre usado com o passado",
-          "'for' sempre mostra um contraste"
-        ]
+        "p": "**for** (+ oração completa) dá a *razão*, enquanto **for at** (+ infinitivo) expressa *finalidade*. Preencha: »Mændene fældede træet ___ sætte det i en stue, ___ det var næsten jul.«",
+        "e": "Primeiro a finalidade antes do infinitivo (**for at** sætte), depois a razão antes da oração completa (**for** det var næsten jul)."
       },
       "gr1_conn9": {
-        "p": "Na frase 9 (»fortalte de små gråspurve, at nogle træer bliver fældet«): qual papel gramatical **at** tem aqui?",
-        "e": "Depois de verbos como *fortælle, sige, tro, vide*, **at** introduz uma **oração subordinada** (discurso indireto sem aspas).",
-        "o": [
-          "Introduz uma oração subordinada (discurso indireto) dizendo O QUE **gråspurvene** disseram",
-          "É um marcador de infinitivo antes de *bliver*",
-          "Mostra um contraste entre duas orações principais",
-          "Indica um lugar em **skoven**"
-        ]
+        "p": "Em uma oração com **at** (discurso indireto depois de *fortalte*), **ikke** vem ANTES do verbo (*Hun sagde, at det ikke var koldt*). Complete corretamente: »En dag fortalte de små gråspurve, ___«",
+        "e": "Em uma oração subordinada com **at**, **ikke** vem antes do verbo: **at nogle træer ikke bliver i skoven.**"
       },
       "gr1_conn10": {
         "p": "A frase 5 usa **for**. Se adicionarmos **ikke** e compararmos **for** (coordenativa) com **fordi** (subordinativa), qual par tem a ordem de palavras correta em dinamarquês?",
@@ -4187,14 +3476,8 @@ export const grantraeetG1 = {
         "e": "Yeni bir karakter veya nesne ilk kez tanıtıldığında Danca **belirsiz biçim** (*et lille, smukt grantræ*) kullanır."
       },
       "gr1_s3": {
-        "p": "1. cümledeki *et lille grantræ* neden 5. cümlede **grantræet** oluyor?",
-        "o": [
-          "Çünkü artık **træet** hikâyeden biliniyor (bilinen → belirli biçim)",
-          "Çünkü birdenbire birçok **grantræer** ortaya çıkıyor",
-          "Çünkü 'grantræet' geçmiş zamanlı bir fiildir",
-          "Çünkü 'grantræ' her zaman -et almak zorundadır"
-        ],
-        "e": "Yeni şeyler **belirsiz biçim** (*et grantræ*) alır. Hikâyede tanındıktan sonra Danca **belirli biçime** (*grantræet*) geçer."
+        "p": "Yeni bir karakterle ilk kez karşılaştığımızda Danca **belirsiz biçimi** (*en lille hare*) kullanır. Sonraki cümlede karakteri tanırız ve **belirli biçime** geçeriz. Hangi devam cümlesi doğrudur?",
+        "e": "Karakter (*en hare*) bilindiğinde Danca belirli biçime geçer (**Haren** — çünkü *hare* bir *en*-kelimesidir)."
       },
       "gr1_s4": {
         "p": "6. cümlede neden *sneen* **belirli biçimde**, *en lille hare* ise **belirsiz biçimde**?",
@@ -4227,94 +3510,40 @@ export const grantraeetG1 = {
         "e": "**et grantræ** nötr bir isimdir (*et*-kelimesi). Diğerleri *en*-kelimeleridir: *en vogn*, *en stue* ve *en sol*."
       },
       "gr1_s10": {
-        "p": "Sahne 1'de **et grantræ**, **fyrretræer**, **solstrålerne** ve **en decemberdag** gibi bileşik isimlerle karşılaşıyoruz. Dancada bileşik bir ismin cinsiyetini (*en* veya *et*) ne belirler?",
-        "e": "Dancada bileşik isimlerde cinsiyeti ve çekimi her zaman **son parça** belirler: *et træ → et grantræ*, *en dag → en decemberdag*, *en stråle → solstrålerne*.",
-        "o": [
-          "Kelimenin son parçası (*et træ* → *et grantræ*; *en dag* → *en decemberdag*)",
-          "Kelimenin ilk parçası",
-          "Tüm bileşik isimler her zaman *et*-kelimesidir",
-          "Tüm bileşik isimler her zaman *en*-kelimesidir"
-        ]
+        "p": "Danca bileşik isimlerde **son parça** cinsiyeti belirler (*et træ → et grantræ*, *en dag → en decemberdag*). **fyrretræ** ve **solstråle** hangi artikelleri alır?",
+        "e": "*et træ* **et fyrretræ** verir, *en stråle* ise **en solstråle** verir — son parça her zaman cinsiyeti belirler."
       },
       "gr1_s11": {
-        "p": "2. ve 4. cümlelerde **solskin**, **frisk luft**, **børn**, **kurve** ve **bær** kelimelerinin önünde neden *en* veya *et* yok?",
-        "e": "Danca, **sayılamayan isimlerin** (*solskin, luft, sne*) ve **belirsiz çoğulların** (*børn, kurve, bær*) önünde belirsiz artikel kullanmaz.",
-        "o": [
-          "Çünkü Dancada sayılamayan isimler (*solskin, luft*) ve belirsiz çoğullar (*børn, kurve, bær*) belirsiz artikel almaz",
-          "Çünkü hepsi belirli biçimdedir",
-          "Çünkü 'solskin' ve 'luft' fiildir",
-          "Çünkü *med* kelimesinden sonra asla *en* veya *et* kullanılmaz"
-        ]
+        "p": "Danca sayılamayan isimlerin (*sne, vand*) veya belirsiz çoğulların (*træer, fugle*) önünde belirsiz artikel (*en / et*) kullanmaz. Dancada hangi cümle doğrudur?",
+        "e": "**solskin** ve **luft** sayılamayan isimlerdir, **børn** ve **bær** ise belirsiz çoğuldur — dördü de *en / et* almaz."
       },
       "gr1_s12": {
-        "p": "**det lille grantræ** ifadesinde *-et* eki (ve **den varme sol** ifadesinde *-en*, **de gamle træer** ifadesinde *-ene*) neden kaybolur?",
-        "e": "Danca çift belirlilikten kaçınır: **grantræet** → **det lille grantræ**, **solen** → **den varme sol**, **træerne** → **de gamle træer**.",
-        "o": [
-          "Öne bir sıfat geldiğinde belirlilik öne (*den/det/de*) taşınır ve isim belirsiz biçimde kalır",
-          "Çünkü 'det lille grantræ' belirsizdir",
-          "Çünkü 'grantræ' *-et* ekini alamaz",
-          "Çünkü 'det' yalnızca çoğulda kullanılır"
-        ]
+        "p": "Belirli bir ismin önüne sıfat geldiğinde, belirlilik *den / det / de* kelimesine taşınır ve isim ekini kaybeder (*grantræet → det lille grantræ*). **mørk** sıfatını *skoven* önüne ve **gammel** sıfatını *træerne* önüne nasıl koyarsın?",
+        "e": "Danca çift belirlilikten kaçınır: *skoven* → **den mørke skov**, ve *træerne* → **de gamle træer**."
       },
       "gr1_v1": {
-        "p": "**stod**, **havde** ve **voksede** zaman çizelgesinde hangi zamandadır — ve neden?",
-        "o": [
-          "Geçmiş zaman (datid) — çünkü hikâye geçmişte tamamlanmış bir olay olarak anlatılıyor",
-          "Şimdiki zaman (nutid) — çünkü tam şu anda oluyor",
-          "Yakın geçmiş zaman (førnutid) — çünkü önünde 'har' var",
-          "(Gelecek zaman) — çünkü ancak daha sonra oluyor"
-        ],
-        "e": "**stod**, **havde** ve **voksede** **geçmiş zaman (datid)** biçimindedir — zaman çizelgesinin sol tarafındaki anlatım zamanı."
+        "p": "Masallar normalde **geçmiş zamanda** anlatılır (geçmişte tamamlanmış, örn. *voksede, kom, sagde*). Burada cümle şimdiki zamandadır: »Ude i skoven står der et lille grantræ, og det har en god plads.« **Geçmiş zamanda** nasıl olmalıdır?",
+        "e": "Anlatım **geçmiş zamanında** *at stå → **stod*** ve *at have → **havde*** olur."
       },
       "gr1_v2": {
-        "p": "Metin neden **sagde** fiilinden **er** fiiline geçiyor?",
-        "o": [
-          "Anlatıcı geçmiş zamanda (**sagde**) aktarır, konuşanlar ise kendi ŞİMDİ'lerinden şimdiki zamanda (**er**) bahseder",
-          "Her iki kelime de geçmiş zamandadır",
-          "'er' Dancada gelecek zaman için kullanılır",
-          "'sagde' şimdiki zaman, 'er' geçmiş zamandır"
-        ],
-        "e": "Anlatıcı **geçmiş zaman** (*sagde*) kullanır, alıntılar ise konuşanlar için tam o anda gerçekleştiği için **şimdiki zaman** (*er*) kullanır."
+        "p": "Masallarda anlatıcı **geçmiş zaman** (*sagde*) kullanır, alıntılar ise konuşanların kendi ŞİMDİ'si için **şimdiki zaman** kullanır. Hangi biçimler uyar: »Børnene ___ ved træet og sagde: 'Se, hvor smukt det ___!'«?",
+        "e": "Anlatıcı geçmiş zamanda aktarır (**stod**), alıntı ise konuşanların ŞİMDİ'si için şimdiki zaman (**er**) kullanır."
       },
       "gr1_v3": {
-        "p": "Burada **har set** (yakın geçmiş zaman) ne ifade eder?",
-        "o": [
-          "Daha önceden yaşanmış ve tam ŞİMDİ hâlâ geçerli olan bir deneyim",
-          "Ancak yarın yapacakları bir şey",
-          "Yardımcı fiil olmadan şimdiki zamanda gerçekleşen bir eylem",
-          "Bir emir (emir kipi)"
-        ],
-        "e": "**Yakın geçmiş zaman** (*har set*), geçmişten **ŞİMDİ**'ye bir köprü kurar."
+        "p": "ŞİMDİ'ye kadar olan deneyimlerden bahsetmek için Danca **har + geçmiş zaman ortacı** (*»Mere har vi ikke set«*) kullanır. **gråspurvene** aynı şeyi **at høre** ile nasıl söyler?",
+        "e": "*at høre* fiilinin yakın geçmiş zamanı **har hørt** biçimindedir: **Mere har vi aldrig hørt.**"
       },
       "gr1_v4": {
-        "p": "**Glæd** hangi fiil biçimidir ve nasıl oluşturulur?",
-        "o": [
-          "Emir kipi (teşvik/emir) — 'at glæde' fiilinden -e çıkarılır",
-          "Geçmiş zaman — çünkü dün oldu",
-          "Yakın geçmiş zaman — çünkü 'har' eksik",
-          "Tekil bir isim"
-        ],
-        "e": "Danca **emir kipi**, mastardan *-e* atılarak yapılır: *at glæde → **Glæd** dig!*"
+        "p": "Bir teşvik veya emir (emir kipi) vermek için Danca mastardan *-e* harfini düşürür (*at glæde → **Glæd** dig!*). **at lytte** ve **at høre** fiillerinin emir kipini nasıl kurarsın?",
+        "e": "*at lytte* fiilinden *-e* düşür (sonda tek *t* → **Lyt!**) ve *at høre* fiilinden *-e* düşür (**hør!**)."
       },
       "gr1_v5": {
-        "p": "Edilgen biçim **bliver fældet** ve **pyntet** neye odaklanır?",
-        "o": [
-          "Kimin yaptığından bahsetmeden **træerne** başına ne geldiğine",
-          "**mændene** kim olduklarına",
-          "**træerne** birbirlerine yaptığı eyleme",
-          "Bunun geçmiş zamanda gerçekleşmesine"
-        ],
-        "e": "**bliver + geçmiş zaman ortacı** (*bliver fældet*) **edilgen** çatıdır — **træerne** başına ne geldiğine odaklanır."
+        "p": "Ağaçlara ne olduğuna odaklanırken (edilgen çatı) Danca **bliver + geçmiş zaman ortacı** (*nogle træer bliver pyntet*) kullanır. Edilgen çatıda yeniden yaz: »Mændene fælder træet og sætter det ind i stuen.«",
+        "e": "*bliver* ile edilgen: **Træet bliver fældet og sat ind i stuen.**"
       },
       "gr1_v6": {
-        "p": "**lå** (*at ligge*, cümle 6) ile **lagde** (*at lægge*, cümle 10) arasındaki fark nedir?",
-        "o": [
-          "'lå' (*at ligge*) bir yerde durmayı anlatır (**sneen** orada duruyordu), 'lagde' (*at lægge*) ise aktif bir hareketi anlatır (**mændene** **træet** yatırdı)",
-          "'lagde' şimdiki zaman, 'lå' ise aynı fiilin geçmiş zamanıdır",
-          "'lå' yalnızca insanlar için, 'lagde' yalnızca **sne** için kullanılır",
-          "Hiçbir fark yoktur — bu iki kelime her zaman birbirinin yerine kullanılabilir"
-        ],
-        "e": "*at ligge → ligger → **lå** → har ligget* (konum, nesnesiz) ile *at lægge → lægger → **lagde** → har lagt* (nesneli hareket: *lagde det*)."
+        "p": "*at ligge* (**lå**) bir yerde durmayı, *at lægge* (**lagde**) ise aktif bir koyma hareketini anlatır. Hangi biçimler uyar: »Om vinteren ___ sneen kold i skoven, og i december ___ mændene træet på en vogn.«?",
+        "e": "**Sneen** hareketsiz duruyordu (**lå** — *at ligge*), **mændene** ise **træet**'i aktif olarak arabaya koydu (**lagde** — *at lægge*)."
       },
       "gr1_v7": {
         "p": "Sahne 1'deki bu fiillerden hangisi **şimdiki zamanda** (tam şu anda oluyor)?",
@@ -4325,230 +3554,104 @@ export const grantraeetG1 = {
         "e": "1. grup fiiller geçmiş zamanda **-ede** alır: *at vokse → vokser → **voksede*** (tıpkı *sukkede, lyttede, fældede* gibi)."
       },
       "gr1_v9": {
-        "p": "Cümle 5'te: Dancada bir kip fiilinden (*kunne, ville, skulle*) sonra hangi fiil biçimi gelir?",
-        "o": [
-          "*at* olmadan mastar (*ville være, kunne lide*)",
-          "*-r* ile şimdiki zaman (*ville er, kunne lider*)",
-          "*at* ile mastar (*ville at være*)",
-          "Geçmiş zaman (*ville var, kunne led*)"
-        ],
-        "e": "Danca kip fiillerinden (*kan/kunne, vil/ville, skal/skulle, må/måtte*) sonra gelen fiil her zaman ***at* olmadan mastar** biçimindedir: **ville være**, **kunne lide**, **kunne se**."
+        "p": "5. cümlede: »Det kunne grantræet slet ikke lide…« Danca, bir kip fiilinden (*kan/kunne, vil/ville, skal/skulle*) sonra her zaman *at* olmadan mastar kullanır. İlk cümle **şimdiki zamanda** nasıl olmalıdır?",
+        "e": "Şimdiki zamanda *kunne* **kan** olur, ardından *at* olmadan mastar gelir: **Det kan grantræet slet ikke lide**."
       },
       "gr1_v10": {
-        "p": "Cümle 7'de: **grantræet** tam şu anda bir dilek ifade ederken neden »Åh, bare jeg var et stort træ! Så kunne jeg se…« cümlesinde **geçmiş zaman** (*var, kunne*) kullanıyor?",
-        "o": [
-          "Dancada *bare* / *hvis* ile kullanılan geçmiş zaman, gerçek dışı veya varsayımsal bir dileği ifade eder — **træet** henüz büyük DEĞİLDİR",
-          "Çünkü **grantræet** geçen hafta zaten büyüktü",
-          "Çünkü 'var' ve 'kunne' şimdiki zaman biçimleridir",
-          "Çünkü ünlem işaretinden sonra her zaman geçmiş zaman kullanılır"
-        ],
-        "e": "Dancada geçmiş zaman yalnızca geçmiş için değil, **gerçek dışı dilekler ve varsayımlar** için de kullanılır (*bare jeg **var** … så **kunne** jeg …*)."
+        "p": "Dancada *bare* kelimesinden sonra **geçmiş zaman**, şu an gerçekleşmeyen bir dileği ifade eder (*»Åh, bare jeg var et stort træ!«*). **træet**, **at have** ve **at kunne** ile yeni bir dileği nasıl ifade eder?",
+        "e": "Dancada gerçek dışı bir dilek her iki cümlecikte de geçmiş zaman kullanır: *Bare jeg **havde** … så **kunne** jeg …*"
       },
       "gr1_a1": {
-        "p": "**smukt** ve **stort** neden **-t** alır da *en god plads* içindeki **god** almaz?",
-        "o": [
-          "Çünkü 'et grantræ' ve 'et træ' *et*-kelimeleridir (nötr), 'en plads' ise *en*-kelimesidir",
-          "Çünkü 'smukt' ve 'stort' çoğuldur",
-          "Çünkü 'den' kelimesinden sonra gelirler",
-          "Çünkü en üstünlük (süperlatif) derecesindedirler"
-        ],
-        "e": "Belirsiz tekilde sıfatlar nötr (*et*) isimlerin önünde **-t** alır (*et smukt grantræ*), ama *en*-isimlerinin önünde ek almaz (*en god plads*)."
+        "p": "Belirsiz bir *et*-kelimesiyle sıfat **-t** alır (*et smukt grantræ*), *en*-kelimelerinden farklı olarak (*en god plads*). *et træ* ve *et år* için hangi biçim doğrudur?",
+        "e": "*et træ* ve *et år* *et*-kelimeleridir (nötr) → sıfat **-t** alır: **et højt træ og et langt år**."
       },
       "gr1_a2": {
-        "p": "*den / det* kelimelerinden sonra **varme**, **friske** ve **unge** neden hepsi **-e** ile biter?",
-        "o": [
-          "Çünkü 'den / det / de' kelimelerinden sonra belirli biçimdeki sıfatlar her zaman -e alır",
-          "Çünkü birden fazla **sol** vardır",
-          "Çünkü karşılaştırma derecesidir",
-          "Çünkü bu kelimeler fiildir"
-        ],
-        "e": "*den / det / de* kelimelerinden sonra sıfatlar cinsiyetten bağımsız olarak her zaman **belirli -e ekini** alır."
+        "p": "*den / det / de* kelimelerinden sonra sıfatlar her zaman **-e** alır (*den varme sol*, *den friske luft*). Hangi biçimler uyar: »Mændene fældede det ___ grantræ og lagde det på den ___ vogn.«?",
+        "e": "*det* ve *den* kelimelerinden sonra sıfatlar cinsiyetten bağımsız olarak her zaman **-e** alır: **det unge grantræ** ve **den store vogn**."
       },
       "gr1_a3": {
-        "p": "Burada **skarpe** ve **fulde** neden **-e** ile bitiyor?",
-        "o": [
-          "Çünkü 'økser' ve 'kurve' çoğuldur (sıfatlar çoğulda -e alır)",
-          "Çünkü tekil *et*-kelimeleridir",
-          "Çünkü düzensiz fiillerdir",
-          "Çünkü geçmiş zamandır"
-        ],
-        "e": "**Çoğulda** Danca sıfatlar **-e** alır: *en skarp økse → skarpe økser*."
+        "p": "**Çoğulda** Danca sıfatlar **-e** alır (*en skarp økse → skarpe økser*). Hangi biçimler uyar: »I skoven stod mange ___ graner og ___ kurve.«?",
+        "e": "Hem *graner* hem de *kurve* çoğuldur → sıfatlar **-e** alır: **høje … fulde**."
       },
       "gr1_a4": {
         "p": "Düzensiz **stor** sıfatı nasıl derecelendirilir?",
         "e": "*Stor* ünlü değişimiyle düzensiz derecelendirilir: **stor – større – størst**."
       },
       "gr1_a5": {
-        "p": "*de dejligste ting* ifadesinde **dejligste** hangi karşılaştırma derecesidir?",
-        "o": [
-          "'de' kelimesinden sonra belirli biçimde -e alan en üstünlük derecesi (süperlatif)",
-          "Yalın biçim (pozitif)",
-          "Karşılaştırma derecesi (2. derece)",
-          "Geçmiş zaman"
-        ],
-        "e": "*dejlig – dejligere – dejligst* → *de* kelimesinden sonra en üstünlük derecesi **-e** alır: *de **dejligste** ting*."
+        "p": "*de / det / den* kelimelerinden sonra en üstünlük (süperlatif) biçimleri **-e** alır (*dejligst → de dejligste ting*). *smuk* ve *høj* sıfatlarının hangi biçimleri uyar: »I stuen hang de ___ lys på det ___ træ.«?",
+        "e": "*de* ve *det* kelimelerinden sonra belirli en üstünlük biçimi **-ste** ile biter: **de smukkeste lys** på **det højeste træ**."
       },
       "gr1_a6": {
         "p": "**ung** sıfatının zıt anlamlısı nedir?",
         "e": "Canlılar için zıtlık **ung ⟷ gammel** şeklindedir (krş. *ungdom ⟷ alderdom*)."
       },
       "gr1_a7": {
-        "p": "Sahne 1'de *en god plads*, *en varm stue*, *en kold decemberdag* ve *en stor vogn* ifadelerini görüyoruz. Belirsiz bir *en*-kelimesiyle sıfat hangi biçimi alır?",
-        "o": [
-          "Eksiz yalın biçim",
-          "*-t* eki",
-          "*-e* eki",
-          "*-ste* eki"
-        ],
-        "e": "Belirsiz tekil bir *en*-kelimesiyle sıfat ek almadan **yalın biçimde** kalır: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*."
+        "p": "Belirsiz bir *en*-kelimesiyle sıfat ek almadan temel biçimde kalır (*en god plads*, *en varm stue*). *en vogn* ve *en decemberdag* için hangi biçim doğrudur?",
+        "e": "Hem *en vogn* hem de *en decemberdag* *en*-kelimesidir → eksiz temel biçim: **en stor vogn og en kold decemberdag**."
       },
       "gr1_a8": {
         "p": "Düzensiz **lille** ve **gammel** sıfatlarının çoğul biçimleri nelerdir?",
         "e": "**lille** tekilde hiç değişmez (*et lille træ, det lille træ*), ancak çoğulda **små** olur. **gammel** ise kısalıp **gamle** olur."
       },
       "gr1_a9": {
-        "p": "Fiilden sonra **sødt**, **vredt** ve **vidunderligt** neden **-t** alırken, (*sneen* hakkındaki) **hvid** ve **kold** almaz?",
-        "o": [
-          "Çünkü *være / blive / gøre* fiillerinden sonraki yüklem sıfatları hâlâ cinsiyet ve sayı bakımından uyum sağlar: *det / træet* birer *et*-kelimesidir (*-t*), *sneen* ise *en*-kelimesidir",
-          "Çünkü bir fiilden sonra gelen her sıfat her zaman *-t* alır",
-          "Çünkü 'sødt' ve 'vredt' çoğuldur",
-          "Çünkü 'sneen' bir *et*-kelimesidir"
-        ],
-        "e": "**Fiilden sonra** bile (*være, blive, gøre, ligge*) sıfatlar ismin/zamirin cinsiyetiyle uyum sağlar: **træet/det** → *-t* (*sødt, vredt, vidunderligt*); **sneen** → yalın biçim (*hvid, kold*)."
+        "p": "**Fiilden sonra** bile (*være / blive / gøre*) sıfatlar cinsiyete uyar: *et*-kelimeleri **-t** alır (*træet er sødt*), *en*-kelimeleri ise temel biçimde kalır (*sneen er hvid*). Doldur: »Om vinteren var sneen ___, men grantræet blev ___.«",
+        "e": "*sneen* bir *en*-kelimesidir (**kold**), *grantræet* ise bir *et*-kelimesidir (**vredt**)."
       },
       "gr1_a10": {
-        "p": "7. cümlede: normalde belirli sıfatlar *den/det/de* + belirsiz isim (*den varme sol*) kullanır. Danca neden (*den* olmadan ve belirli isimle) **hele verden** der?",
-        "o": [
-          "*hel* kelimesi özel bir Danca kalıp izler: *den/det* olmadan *hele* + belirli isim (*hele verden, hele skoven, hele året*)",
-          "Çünkü 'verden' belirli biçim alamaz",
-          "Çünkü 'hele' geçmiş zamanda bir fiildir",
-          "Çünkü 'verden' çoğuldur"
-        ],
-        "e": "**hel** (ve *halv*) özel bir Danca kalıp izler: önde artikel olmadan **hele + belirli isim** — *hele verden, hele skoven, hele dagen, hele året*."
+        "p": "*hel* kelimesi özel bir Danca kalıbını izler: *den / det* olmadan **hele + belirli isim** (*se ud over hele verden*). *år* ve *skov* ile hangi cümle aynı kalıbı izler?",
+        "e": "Kalıp, önünde artikel olmadan **hele + belirli isim** şeklindedir: **hele året** ve **hele skoven**."
       },
       "gr1_adv1": {
-        "p": "Dancada **ind** ile **inde** arasındaki fark nedir?",
-        "o": [
-          "'ind' içeri doğru hareketi (nereye?), 'inde' ise zaten orada olmayı (nerede?) gösterir",
-          "'ind' geçmiş zaman, 'inde' şimdiki zamandır",
-          "'inde' sadece kışın kullanılır",
-          "'ind' ile 'inde' arasında fark yoktur"
-        ],
-        "e": "Danca hareketi (**ind / ud / op / ned**) sabit konumdan (**inde / ude / oppe / nede**) ayırır."
+        "p": "Dancada kısa biçim hareketi (*ud, op*), **-e** ekli uzun biçim ise zaten orada olmayı (*ude, oppe*) gösterir. *ind / inde* ile doldur: »Træet bliver sat ___ i stuen, og om aftenen står det ___ i stuen.«",
+        "e": "Önce hareket (**sat ind** odanın içine), sonra sabit konum (**står inde** odanın içinde)."
       },
       "gr1_adv2": {
-        "p": "Şemada **hen over** hangi soruya cevap verir?",
-        "o": [
-          "Nereye? (Yer / yön)",
-          "Ne zaman? (Zaman)",
-          "Ne kadar? (Derece)",
-          "Olumsuzluk (Küçük kelimeler)"
-        ],
-        "e": "**hen over** hareketin yönünü gösterir — şemadaki **Yer** kutusu."
+        "p": "**Haren** küçük ağacın bir yanından öbür yanına atladı. Hangi yön ifadesi uyar: »Haren sprang lige ___ det lille træ.«?",
+        "e": "**hen over** bir yandan öbür yana üstten geçiş hareketini gösterir."
       },
       "gr1_adv3": {
-        "p": "**ofte** kelimesi *aldrig* (%0) ile *altid* (%100) arasındaki sıklık ölçeğinde nerede yer alır?",
-        "o": [
-          "Birçok kez, ama her seferinde değil ('altid' kelimesine yakın)",
-          "Zamanın %0'ı ('aldrig' ile aynı)",
-          "Zamanın %100'ü ('altid' ile aynı)",
-          "Sadece tek bir kez"
-        ],
-        "e": "Sıklık ölçeği: *aldrig (0%) → sjældent → nogle gange → **ofte** → altid (100%)*."
+        "p": "**Haren** kışın birçok kez geldi — ama her gün değil. Hangi zaman kelimesi uyar: »Om vinteren kom der ___ en lille hare.«?",
+        "e": "**ofte** birçok kez anlamına gelir (*nogle gange* ile *altid* arasında)."
       },
       "gr1_adv4": {
-        "p": "**så** ve **helt** kelimelerinin sıfatların önündeki rolü nedir?",
-        "o": [
-          "Derece ve biçim — sıfatı güçlendirirler (ne kadar?)",
-          "Zaman — ne zaman olduğunu söylerler",
-          "Yer — **træet** nerede durduğunu söylerler",
-          "Küçük kelimeler — cümleyi olumsuz yaparlar"
-        ],
-        "e": "**så** ve **helt** yoğunluğu artırmak için sıfatların önüne gelir (**Derece ve biçim**)."
+        "p": "**meget** ve **ret** gibi derece kelimeleri bir sıfatı güçlendirir (*meget stort*). Sahne 1'den hangi iki kelime uyar: »Det var ___ vidunderligt i stuen, og træet blev ___ vredt over haren.«?",
+        "e": "**helt vidunderligt** ve **så vredt** her ikisi de ardından gelen sıfatı güçlendirir."
       },
       "gr1_adv5": {
-        "p": "*slet ikke* ifadesinde **slet**, *ikke* kelimesinin önüne ne katar?",
-        "o": [
-          "Olumsuzluğu güçlendirir — %0 (vurgulu olumsuzluk)",
-          "Cümleyi olumlu yapar",
-          "Gelecek hakkında belirsizlik ifade eder",
-          "**skoven** içinde bir yer gösterir"
-        ],
-        "e": "**slet ikke** vurgulu bir olumsuzluktur — %0 (şemada Küçük kelimeler)."
+        "p": "**Grantræet** güneşi hiç düşünmedi (%0). Hangi ifade şu cümledeki olumsuzluğu güçlendirir: »Det tænkte ___ på den varme sol.«?",
+        "e": "**slet ikke**, *ikke* kelimesini *hiç* (%0) anlamına güçlendirir."
       },
       "gr1_adv6": {
-        "p": "*spurgte spændt* ifadesinde **spændt** hangi role sahiptir?",
-        "o": [
-          "Derece ve biçim — **grantræet** NASIL sorduğunu anlatır",
-          "Zaman — ne zaman sorduğunu",
-          "Yer — nerede durduğunu",
-          "Küçük kelimeler — olumsuzluk"
-        ],
-        "e": "**spændt** eylemin *nasıl* gerçekleştiğini anlatır → **Derece ve biçim**."
+        "p": "**Grantræet** odadaki ağaçlara ne olduğunu duymak için sabırsızlanıyordu. Hangi kelime *nasıl* sorduğunu anlatır: »Grantræet spurgte ___: 'Hvad sker der så?'«?",
+        "e": "**spændt** nasıl sorduğunu (*nasıl?*) anlatır."
       },
       "gr1_adv7": {
-        "p": "8. cümlede: »men grantræet lyttede ikke« ifadesinde **ikke** kelimesi ne iş yapar?",
-        "o": [
-          "Eylemi olumsuz yapar — **grantræet** dinlemedi",
-          "**skoven** içinde bir yer gösterir",
-          "Ne zaman olduğunu söyler",
-          "Fiili şimdiki zamana çevirir"
-        ],
-        "e": "**ikke** Dancadaki temel olumsuzluk kelimesidir (şemada Küçük kelimeler) ve eylemi tersine çevirir."
+        "p": "Normal bir ana cümlede **ikke** fiilden hemen sonra gelir (*Det tænkte ikke på solen*). Şu cümleyi nasıl olumsuz yaparsın: »Grantræet lyttede til vinden.«?",
+        "e": "Düz bir ana cümlede **ikke** çekimli fiilden hemen sonra gelir: **Grantræet lyttede ikke til vinden.**"
       },
       "gr1_adv8": {
-        "p": "6. ve 7. cümlelerde: **lige** (*lige hen over* içinde) ve **lidt** (*lidt højere* içinde) nasıl bir nüans katar?",
-        "o": [
-          "'lige' yönü keskinleştirir (dosdoğru/tam üzerinden), 'lidt' ise karşılaştırmayı yumuşatır (biraz daha yüksek)",
-          "Her iki kelime de *aldrig* anlamına gelir",
-          "'lidt', *meget mere* anlamına gelir",
-          "'lige' gelecek zamanı gösterir"
-        ],
-        "e": "Bir yönün önündeki **lige** *dosdoğru/tam* (*lige hen over*) anlamına gelirken, karşılaştırmalı bir sıfatın önündeki **lidt** dereceyi yumuşatır (*lidt højere*, *meget højere* ifadesinden farklı olarak)."
+        "p": "**lidt** bir karşılaştırmayı yumuşatır (*lidt større*), **lige** ise bir yönü keskinleştirir (*lige forbi*). Doldur: »Hvert år blev træet ___ højere, og haren sprang ___ hen over toppen.«",
+        "e": "**lidt højere** (biraz daha yüksek) ve **lige hen over** (tam üzerinden)."
       },
       "gr1_adv9": {
-        "p": "5. ve 9. cümlelerde (»Det kunne grantræet slet ikke lide« ve »mere har vi ikke set«): devrik yapılı ve iki fiilli bir ana cümlede merkez zarf (*ikke / slet ikke*) nereye gelir?",
-        "o": [
-          "Çekimli fiilden ve özneden sonra — ama ana fiilden (*lide / set*) ÖNCE",
-          "En sonda, ana fiilden sonra",
-          "En başta, fiilden önce 1. konumda",
-          "1. konum ile çekimli fiil arasında"
-        ],
-        "e": "Danca bir ana cümlede merkez zarf (**ikke / slet ikke**), çekimli fiilden (ve devrik cümlede özneden) sonra, ancak ana fiilden **önce** gelir: *Det kunne grantræet **slet ikke** lide*."
+        "p": "Devrik ve iki fiilli bir ana cümlede olumsuzluk, çekimli fiil ve özneden sonra — ama son fiilden **önce** gelir (*»mere har vi ikke set«*). *slet ikke* içeren hangi cümlede kelime sırası doğrudur?",
+        "e": "Sıralama şöyledir: *Det* (1) + *kunne* (fiil 1) + *grantræet* (özne) + **slet ikke** + *lide* (fiil 2)."
       },
       "gr1_adv10": {
-        "p": "Sahne 1'de **så** üç farklı rol oynar: (1) *så travlt / så vredt*, (2) *Så kunne jeg se…*, (3) *Hvad sker der så?* **så**, (2) ve (3)'te ne ifade eder?",
-        "o": [
-          "(2)'de sonuç (= o zaman / bu durumda, V2 devrikliğini tetikler) ve (3)'te zaman (= sonra / ardından)",
-          "Her iki cümlede de 'så', *meget* ile aynı anlama gelir",
-          "(2)'de 'så', *at se* fiilinin geçmiş zamanıdır",
-          "(3)'te 'så' bir olumsuzluktur"
-        ],
-        "e": "**så** birden fazla role sahip temel bir Danca kelimedir: **derece** (*så vredt*), 1. konumda V2 ile **sonuç** (*Så kunne jeg se*) ve **zaman** (*Hvad sker der så?* = sonra)."
+        "p": "**Så** bir cümleyi sonuç olarak (= o halde) başlattığında, fiil **2. konumda** olmalıdır (devrik yapı). **træet**'in düşüncesini tamamla: »Åh, bare jeg var et stort træ! ___«",
+        "e": "**Så** 1. konumdayken çekimli fiil 2. konuma gelir: **Så kunne jeg se ud over hele verden.**"
       },
       "gr1_pro1": {
         "p": "*et grantræ* (*et*-kelimesi) için metin **Det** kullanıyor. *en hare* (*en*-kelimesi) için ne kullanırız?",
         "e": "Nötr (*et*) isimler **det** (*et grantræ → det*); ortak cinsiyetli (*en*) isimler **den** (*en hare → den*) alır."
       },
       "gr1_pro2": {
-        "p": "*Børnene satte sig ved træet* cümlesinde **sig** kime geri gönderme yapar?",
-        "o": [
-          "**Børnene** kendilerine (cümlenin öznesine)",
-          "**Grantræet**",
-          "**De to skovhuggere**",
-          "**Gråspurvene**"
-        ],
-        "e": "**sig** 3. tekil/çoğul dönüşlü zamirdir — her zaman özneye (*Børnene*) geri döner."
+        "p": "**sig** öznenin kendisine, **dem** ise başkalarına işaret eder. Doldur: »Børnene satte ___ ved træet, og træet kiggede på ___.«",
+        "e": "**Børnene** kendileri oturdu (**sig**), **træet** ise **dem**'e (başkalarına, kendisine değil) baktı."
       },
       "gr1_pro3": {
-        "p": "Metin burada neden **du** yerine **dig** kullanıyor?",
-        "o": [
-          "Çünkü 'dig', 'glæd' fiilinden sonra nesne konumundadır",
-          "Çünkü 'dig' bir özne biçimidir",
-          "Çünkü 'du' sadece çoğulda kullanılır",
-          "Çünkü 'dig' sadece geçmiş zamanda kullanılır"
-        ],
-        "e": "Fiilden sonra nesne konumunda Danca özne biçimi *du* yerine **dig** kullanır."
+        "p": "Fiilden önce Danca özne biçimini (*du*), fiilden sonra ise nesne biçimini (*dig*) kullanır. Doldur: »___ skal glæde ___ over din ungdom!«",
+        "e": "**Du** fiilden önceki öznedir, **dig** ise fiilden sonraki nesnedir: **Du skal glæde dig over din ungdom!**"
       },
       "gr1_pro4": {
         "p": "Boşluk için doğru zamiri seç:",
@@ -4563,34 +3666,16 @@ export const grantraeetG1 = {
         "e": "Önce *mødte* fiilinden sonra nesne biçimi (**mig**), sonra *gik* fiilinden önce özne biçimi (**vi**)."
       },
       "gr1_pro7": {
-        "p": "7. ve 8. cümlelerde: Danca neden *år* ile **hvert** kullanırken *vinter* ile **hver** ve *ungdom* ile **din** kullanır?",
-        "e": "Hem *hver/hvert* hem de *din/dit* ismin cinsiyetine uyar: *en*-kelimeleri → *hver vinter, din ungdom*; *et*-kelimeleri → *hvert år, dit liv*.",
-        "o": [
-          "Çünkü 'et år' bir *et*-kelimesidir (*-t*: *hvert år, dit år*), oysa 'en vinter' ve 'en ungdom' *en*-kelimeleridir (*hver vinter, din ungdom*)",
-          "Çünkü 'år' çoğuldur",
-          "Çünkü 'hvert' yalnızca geçmiş zamanda kullanılır",
-          "Çünkü 'din' yalnızca ağaçlar için kullanılır"
-        ]
+        "p": "*hver / hvert* ve *din / dit* ismin cinsiyetine uyar: *en*-kelimeleri *-t* olmadan (*hver vinter, din ungdom*), *et*-kelimeleri **-t** ile (*hvert træ, dit liv*). *et år* ve *et juletræ* için doldur: »___ år drømmer du om ___ eget store juletræ.«",
+        "e": "Hem *et år* hem de *et juletræ* *et*-kelimeleridir → ikisi de **-t** alır: **Hvert år** ve **dit eget store juletræ**."
       },
       "gr1_pro8": {
-        "p": "9. ve 10. cümlelerde (*nogle træer*, *nogle mænd*): yazılı Danca **nogen** yerine ne zaman **nogle** kullanır?",
-        "e": "Yazılı Dancada: **nogle** = çoğulda birkaç/bazı (*nogle træer, nogle mænd*); **nogen** = sorular, olumsuzluklar veya *herhangi biri/herhangi bir* (*Kom der nogen?*).",
-        "o": [
-          "'nogle' çoğulda belirsiz bir sayı (bazı/birkaç) için kullanılır; 'nogen' ise sorularda, olumsuzluklarda ve tekilde kullanılır",
-          "'nogle' yalnızca tekilde kullanılır",
-          "'nogen' yalnızca hayvanlar için kullanılır",
-          "Yazılı Dancada 'nogle' ve 'nogen' için bir kural yoktur"
-        ]
+        "p": "Yazılı Dancada **nogle** çoğulda birkaç/bazı anlamında (*nogle træer*), **nogen** ise soru ve olumsuzluklarda (*Kom der nogen?*) kullanılır. Doldur: »Kom der ___ mænd i går? Nej, men i dag kom der ___ mænd med økser.«",
+        "e": "Soru cümlesi **nogen** (*Kom der nogen mænd?*), olumlu çoğul ise **nogle** (*nogle mænd*) alır."
       },
       "gr1_pro9": {
-        "p": "1., 4. ve 9. cümlelerde (*stod der et lille, smukt grantræ*, *kom der børn*, *Hvad sker der så?*): **der** sözcüğünün dilbilgisel görevi nedir?",
-        "e": "Danca, yeni ve belirsiz bir şeyi tanıtmak için biçimsel (yer tutucu) özne **der** kullanır (*stod **der** et grantræ*, *kom **der** børn*) ve *Hvad sker **der**?* sorusunda da biçimsel özne olarak yer alır.",
-        "o": [
-          "Cümlenin ilerleyen kısmında gelen yeni ve belirsiz bir özneyi tanıtan biçimsel (yer tutucu) bir öznedir",
-          "Her zaman belirli bir kişiyi gösterir",
-          "Neden bildiren bir bağlaçtır",
-          "Çoğul bir sıfattır"
-        ]
+        "p": "Danca cümlenin ilerleyen kısmında yeni, belirsiz bir özne tanıtırken **der** ekler (*»Ude i skoven stod der et lille grantræ«*). Yaz mevsimiyle ilgili hangi cümle Dancada doğrudur?",
+        "e": "*Om sommeren* 1. konumdayken fiil 2. konuma geçer ve ardından **der** gelir: **Om sommeren kom der børn ind i skoven.**"
       },
       "gr1_pro10": {
         "p": "2. cümledeki **Det** (»Det havde en god plads«) ile 5. (»Det kunne grantræet slet ikke lide at høre«) ve 6. (»det gjorde træet så vredt!«) cümleleri karşılaştır. 5. ve 6. cümlelerde **det** neye geri gönderme yapar?",
@@ -4603,31 +3688,16 @@ export const grantraeetG1 = {
         ]
       },
       "gr1_conn1": {
-        "p": "8. cümlede: burada **men** kelimesinin dilbilgisel rolü nedir?",
-        "o": [
-          "Bir zıtlık gösterir (⇄): yön tersine döner",
-          "Bir neden/sebep gösterir (══▶): nedenini açıklar",
-          "Sadece iki eşit şeyi birbirine ekler (+)"
-        ],
-        "e": "**men** yönü tersine çevirir (⇄): iki cümlecik arasında zıtlık."
+        "p": "Bir **zıtlık** gösteren bağlacı seç: »Solstrålerne sagde: 'Glæd dig over din ungdom!' ___ grantræet lyttede ikke.«",
+        "e": "**Men** yönü tersine çevirir (⇄): iki cümlecik arasında zıtlık."
       },
       "gr1_conn2": {
-        "p": "5. cümlede: burada **for** kelimesinin dilbilgisel rolü nedir?",
-        "o": [
-          "Neden/sebep (══▶): NEDEN olduğunu açıklar (= fordi)",
-          "Seçim (⑂): iki alternatif",
-          "Zaman (──▶): sonradan olan bir şey"
-        ],
-        "e": "**for** sebebi/nedeni başlatır (══▶)."
+        "p": "**Nedeni** (*neden?*) açıklayan bağlacı seç: »Grantræet kunne slet ikke lide at høre, at det var lille, ___ det ville være stort.«",
+        "e": "**for** nedeni/sebebi başlatır (══▶)."
       },
       "gr1_conn3": {
-        "p": "3. cümlede: burada **eller** kelimesinin dilbilgisel rolü nedir?",
-        "o": [
-          "Bir seçim / iki alternatif (⑂)",
-          "Bir neden/sebep (══▶)",
-          "Geçmişte bir zaman noktası (──▶)"
-        ],
-        "e": "**eller** iki alternatif arasında bir ayrım gösterir (⑂)."
+        "p": "İki seçenek arasında bir **tercih** gösteren bağlacı seç: »Vil træet helst blive i skoven ___ komme ind i en varm stue?«",
+        "e": "**eller** iki seçeneği birbirine bağlar (⑂)."
       },
       "gr1_conn4": {
         "p": "Bu zıtlığa (⇄) uyan bağlacı seç:",
@@ -4642,34 +3712,16 @@ export const grantraeetG1 = {
         "e": "İki alternatif arasında seçim (⑂) → **eller**."
       },
       "gr1_conn7": {
-        "p": "5. cümlede (»for det ville være stort ligesom de gamle træer«): **ligesom** burada neyi birbirine bağlıyor?",
-        "e": "**ligesom** bir karşılaştırma bağlacıdır — **grantræet**'in isteğini **de gamle træer** ile birbirine bağlar.",
-        "o": [
-          "İki şey arasında bir karşılaştırma (tıpkı **de gamle træer** gibi)",
-          "Bir zıtlık (⇄)",
-          "Gelecekte bir zaman noktası",
-          "Bir olumsuzluk"
-        ]
+        "p": "**de gamle træer** ile bir **karşılaştırma** yapan kelimeyi seç: »Grantræet drømte om at blive højt og stort ___ de gamle træer i skoven.«",
+        "e": "**ligesom**, **grantræet**'in dileğini **de gamle træer** ile karşılaştırır."
       },
       "gr1_conn8": {
-        "p": "5. cümledeki **for** (*for det ville være stort*) ile 9. cümledeki **for at** (*bliver fældet for at blive sat ind*) yapısını karşılaştır. Fark nedir?",
-        "e": "**for** (+ özne + fiil) **nedeni** açıklar, **for at** (+ mastar) ise **amacı** ifade eder (*for at blive sat ind*).",
-        "o": [
-          "'for' + tam cümle bir neden verir (neden?), 'for at' + mastar ise amaç/niyet bildirir (-mek için)",
-          "Fark yoktur — ikisi de sadece zaman gösterir",
-          "'for at' her zaman geçmiş zamanla kullanılır",
-          "'for' her zaman bir zıtlık gösterir"
-        ]
+        "p": "**for** (+ tam cümle) *nedeni* verir, **for at** (+ mastar) ise *amaç* bildirir. Doldur: »Mændene fældede træet ___ sætte det i en stue, ___ det var næsten jul.«",
+        "e": "Önce mastardan önce amaç (**for at** sætte), sonra tam cümleden önce neden (**for** det var næsten jul)."
       },
       "gr1_conn9": {
-        "p": "9. cümlede (»fortalte de små gråspurve, at nogle træer bliver fældet«): **at** kelimesinin buradaki dilbilgisel rolü nedir?",
-        "e": "*fortælle, sige, tro, vide* gibi fiillerden sonra **at** bir **yan cümle** (tırnak işareti olmadan dolaylı anlatım) başlatır.",
-        "o": [
-          "**gråspurvene**'nin NE söylediğini bildiren bir yan cümle (dolaylı anlatım) başlatır",
-          "*bliver* fiilinden önce gelen bir mastar işaretçisidir",
-          "İki ana cümle arasında zıtlık gösterir",
-          "**skoven** içinde bir yer belirtir"
-        ]
+        "p": "Bir **at**-yan cümlesinde (*fortalte* sonrası dolaylı anlatım) **ikke** fiilden ÖNCE gelir (*Hun sagde, at det ikke var koldt*). Doğru tamamla: »En dag fortalte de små gråspurve, ___«",
+        "e": "Bir **at**-yan cümlesinde **ikke** fiilden önce gelir: **at nogle træer ikke bliver i skoven.**"
       },
       "gr1_conn10": {
         "p": "5. cümlede **for** kullanılıyor. **ikke** ekleyip **for** (sıralama bağlacı) ile **fordi** (yan cümle bağlacı) bağlaçlarını karşılaştırırsak, hangi çiftte Danca sözcük dizimi doğrudur?",

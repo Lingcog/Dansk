@@ -1,5 +1,3 @@
-// Grantræet i18n group 2: Arabic (ar), Persian/Farsi (fa), Kurdish Kurmanji (ku), Urdu (ur)
-// STRICT @andersen RULE: Never translate Danish story quotes or referenced Danish words.
 export const grantraeetG2 = {
   "ar": {
     "ui": {
@@ -134,7 +132,7 @@ export const grantraeetG2 = {
       },
       "gr1_s9": {
         "p": "أيٌّ من هذه الأسماء من المشهد 1 هو كلمة من نوع *et* (محايد)؟",
-        "e": "**et grantræ** اسم محايد (كلمة من نوع *et*). أما الكلمات الأخرى فهي من نوع *en*: *en skov*، و*en plads*، و*en hare*."
+        "e": "**et grantræ** اسم محايد (كلمة من نوع *et*). أما الكلمات الأخرى فهي من نوع *en*: *en vogn*، و*en stue*، و*en sol*."
       },
       "gr1_s10": {
         "p": "في المشهد 1 نصادف أسماءً مركّبة مثل **et grantræ** و**fyrretræer** و**solstrålerne** و**en decemberdag**. ما الذي يحدّد جنس الاسم المركّب (*en* أو *et*) في الدنماركية؟",
@@ -306,10 +304,10 @@ export const grantraeetG2 = {
         "p": "في المشهد 1 نرى *en god plads* و*en varm stue* و*en kold decemberdag* و*en stor vogn*. أي صيغة تأخذها الصفة مع كلمة نكرة من نوع *en*؟",
         "e": "مع كلمة مفردة نكرة من نوع *en*، تبقى الصفة في **الصيغة الأساسية** بدون أي نهاية: *en **god** plads*، *en **varm** stue*، *en **stor** vogn*.",
         "o": [
-          "الصيغة الأساسية بدون نهاية (*god, varm, kold, stor*)",
-          "النهاية *-t* (*godt, varmt, koldt, stort*)",
-          "النهاية *-e* (*gode, varme, kolde, store*)",
-          "النهاية *-ste* (*varmeste, koldeste*)"
+          "الصيغة الأساسية بدون نهاية",
+          "النهاية *-t*",
+          "النهاية *-e*",
+          "النهاية *-ste*"
         ]
       },
       "gr1_a8": {
@@ -1498,7 +1496,7 @@ export const grantraeetG2 = {
       },
       "gr1_s9": {
         "p": "کدام‌یک از این اسم‌ها از صحنهٔ ۱ یک واژهٔ *et* (خنثی) است؟",
-        "e": "**et grantræ** یک اسم خنثی (واژهٔ *et*) است. بقیه واژه‌های *en* هستند: *en skov*، *en plads* و *en hare*."
+        "e": "**et grantræ** یک اسم خنثی (واژهٔ *et*) است. بقیه واژه‌های *en* هستند: *en vogn*، *en stue* و *en sol*."
       },
       "gr1_s10": {
         "p": "در صحنهٔ ۱ با اسم‌های مرکبی مانند **et grantræ**، **fyrretræer**، **solstrålerne** و **en decemberdag** روبه‌رو می‌شویم. چه چیزی جنس دستوری (*en* یا *et*) یک اسم مرکب را در دانمارکی تعیین می‌کند؟",
@@ -1670,10 +1668,10 @@ export const grantraeetG2 = {
         "p": "در صحنه ۱ می‌بینیم *en god plads*، *en varm stue*، *en kold decemberdag* و *en stor vogn*. صفت همراه با یک واژهٔ نکرهٔ *en* چه صورتی می‌گیرد؟",
         "e": "همراه با یک واژهٔ مفرد نکرهٔ *en*، صفت در **صورت پایه** بدون هیچ پسوندی می‌ماند: *en **god** plads*، *en **varm** stue*، *en **stor** vogn*.",
         "o": [
-          "صورت پایه بدون پسوند (*god, varm, kold, stor*)",
-          "پسوند *-t* (*godt, varmt, koldt, stort*)",
-          "پسوند *-e* (*gode, varme, kolde, store*)",
-          "پسوند *-ste* (*varmeste, koldeste*)"
+          "صورت پایه بدون پسوند",
+          "پسوند *-t*",
+          "پسوند *-e*",
+          "پسوند *-ste*"
         ]
       },
       "gr1_a8": {
@@ -2862,7 +2860,7 @@ export const grantraeetG2 = {
       },
       "gr1_s9": {
         "p": "Kîjan ji van navdêrên Dîmena 1ê peyveke *et* (nêtar) e?",
-        "e": "**et grantræ** navdêreke nêtar e (peyva *et*). Yên din peyvên *en* in: *en skov*, *en plads* û *en hare*."
+        "e": "**et grantræ** navdêreke nêtar e (peyva *et*). Yên din peyvên *en* in: *en vogn*, *en stue* û *en sol*."
       },
       "gr1_s10": {
         "p": "Di Dîmena 1ê de em rastî navdêrên hevedudanî yên wekî **et grantræ**, **fyrretræer**, **solstrålerne** û **en decemberdag** tên. Di Danîmarkî de çi zayenda (*en* an *et*) navdêreke hevedudanî diyar dike?",
@@ -3034,10 +3032,10 @@ export const grantraeetG2 = {
         "p": "Di Dîmena 1 de em *en god plads*, *en varm stue*, *en kold decemberdag* û *en stor vogn* dibînin. Rengdêr bi peyveke nediyar a *en* kîjan formê digire?",
         "e": "Bi peyveke yekjimar a nediyar a *en*, rengdêr di **forma bingehîn** de bêyî paşgir dimîne: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*.",
         "o": [
-          "Forma bingehîn bêyî paşgir (*god, varm, kold, stor*)",
-          "Paşgira *-t* (*godt, varmt, koldt, stort*)",
-          "Paşgira *-e* (*gode, varme, kolde, store*)",
-          "Paşgira *-ste* (*varmeste, koldeste*)"
+          "Forma bingehîn bêyî paşgir",
+          "Paşgira *-t*",
+          "Paşgira *-e*",
+          "Paşgira *-ste*"
         ]
       },
       "gr1_a8": {
@@ -4226,7 +4224,7 @@ export const grantraeetG2 = {
       },
       "gr1_s9": {
         "p": "منظر 1 کے ان اسماء میں سے کون سا ایک *et* لفظ (بے جان/نیوٹر) ہے؟",
-        "e": "**et grantræ** ایک بے جان/نیوٹر اسم (*et* لفظ) ہے۔ باقی سب *en* الفاظ ہیں: *en skov*، *en plads* اور *en hare*۔"
+        "e": "**et grantræ** ایک بے جان/نیوٹر اسم (*et* لفظ) ہے۔ باقی سب *en* الفاظ ہیں: *en vogn*، *en stue* اور *en sol*۔"
       },
       "gr1_s10": {
         "p": "منظر 1 میں ہمیں **et grantræ**، **fyrretræer**، **solstrålerne** اور **en decemberdag** جیسے مرکب اسماء ملتے ہیں۔ ڈینش میں کسی مرکب اسم کی جنس (*en* یا *et*) کا فیصلہ کس چیز سے ہوتا ہے؟",
@@ -4398,10 +4396,10 @@ export const grantraeetG2 = {
         "p": "منظر 1 میں ہم *en god plads*، *en varm stue*، *en kold decemberdag* اور *en stor vogn* دیکھتے ہیں۔ نکرہ *en* لفظ کے ساتھ صفت کون سی صورت لیتی ہے؟",
         "e": "واحد نکرہ *en* لفظ کے ساتھ صفت بغیر کسی لاحقے کے **بنیادی صورت** میں رہتی ہے: *en **god** plads*، *en **varm** stue*، *en **stor** vogn*۔",
         "o": [
-          "بغیر لاحقے کے بنیادی صورت (*god, varm, kold, stor*)",
-          "لاحقہ *-t* (*godt, varmt, koldt, stort*)",
-          "لاحقہ *-e* (*gode, varme, kolde, store*)",
-          "لاحقہ *-ste* (*varmeste, koldeste*)"
+          "بغیر لاحقے کے بنیادی صورت",
+          "لاحقہ *-t*",
+          "لاحقہ *-e*",
+          "لاحقہ *-ste*"
         ]
       },
       "gr1_a8": {

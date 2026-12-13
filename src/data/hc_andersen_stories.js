@@ -9393,17 +9393,17 @@ export const hcAndersenStories = [
                                 "line": 1,
                                 "visualAnchor": "gr_s1_stod_der_grantrae",
                                 "badge": "1/10 · Køn: en eller et?",
-                                "prompt": "I sætning 1 og 2 møder vi **skoven**, **en god plads** og **et lille, smukt grantræ**. Hvilket af disse ord fra teksten er et **et-ord** (intetkøn)?",
-                                "promptEn": "Which of these nouns from Scene 1 is an *et*-word (neuter)?",
+                                "prompt": "I teksten møder vi **en skov**, **en plads** og **en hare** (en-ord), men også **et år** (et-ord). Hvilket af disse ord fra scenen er også et **et-ord** (intetkøn)?",
+                                "promptEn": "Which of these nouns from Scene 1 is also an *et*-word (neuter)?",
                                 "options": [
-                                    "et grantræ",
-                                    "en skov",
-                                    "en plads",
-                                    "en hare"
+                                    "grantræ",
+                                    "vogn",
+                                    "stue",
+                                    "sol"
                                 ],
                                 "correct": 0,
-                                "explanation": "**et grantræ** er et **et-ord** (intetkøn). De andre er **en-ord**: *en skov*, *en plads* og *en hare*.",
-                                "explanationEn": "**et grantræ** is a neuter noun (*et*-word). The others are *en*-words: *en skov*, *en plads*, and *en hare*."
+                                "explanation": "**et grantræ** er et **et-ord** (intetkøn). De andre er **en-ord**: *en vogn*, *en stue* og *en sol*.",
+                                "explanationEn": "**et grantræ** is a neuter noun (*et*-word). The others are *en*-words: *en vogn*, *en stue*, and *en sol*."
                             },
                             {
                                 "id": "gr1_s5",
@@ -9484,7 +9484,7 @@ export const hcAndersenStories = [
                                 "line": 7,
                                 "visualAnchor": "gr_s1_hvert_aar_voksede",
                                 "badge": "6/10 · Bøjning: Flertal uden endelse",
-                                "prompt": "I sætning 7 står der »hvert **år**«. Hvilken række viser den rigtige bøjning af **et år** (1 år, 3 år)?",
+                                "prompt": "Korte et-ord som **et bær** (sætning 4) hedder det samme i ubestemt flertal (*et bær → mange bær*). Hvilken række viser den rigtige bøjning af **et år** (sætning 7)?",
                                 "promptEn": "Which row shows the complete inflection of **et år** (singular → definite → plural → definite plural)?",
                                 "options": [
                                     "et år → året → år → årene",
@@ -9601,8 +9601,8 @@ export const hcAndersenStories = [
                                 "id": "gr1_v7",
                                 "line": 9,
                                 "badge": "1/10 · Nutid (-r / er)",
-                                "prompt": "I sætning 4 og 9 står der: »Nej, hvor **er** det lille og sødt!« og »Hvad **sker** der så?« Hvilket af disse verber fra scenen står i **nutid** (sker lige nu)?",
-                                "promptEn": "Which of these verbs from Scene 1 is in the **present tense** (happening right now)?",
+                                "prompt": "I børnenes replik står der: »Nej, hvor **er** det lille og sødt!« (nutid — lige nu). Hvilket af disse verber fra scenen står også i **nutid**?",
+                                "promptEn": "Which of these verbs from Scene 1 is also in the **present tense** (happening right now)?",
                                 "options": [
                                     "sker",
                                     "stod",
@@ -9617,7 +9617,7 @@ export const hcAndersenStories = [
                                 "id": "gr1_v8",
                                 "line": 2,
                                 "badge": "2/10 · Regelmæssig datid (-ede)",
-                                "prompt": "I scenen møder vi regelmæssige verber som **voksede**, **sukkede**, **lyttede** og **fældede**. Hvad er datid af *at vokse*?",
+                                "prompt": "I scenen møder vi regelmæssige verber som **sukkede**, **lyttede** og **fældede**. Hvad er datid af *at vokse*?",
                                 "promptEn": "What is the regular past tense of *at vokse*?",
                                 "options": [
                                     "voksede",
@@ -9840,16 +9840,16 @@ export const hcAndersenStories = [
                                 "prompt": "I scenen står der »en **god** plads«, »en **varm** stue«, »en **kold** decemberdag« og »en **stor** vogn«. Hvilken form har adjektivet ved ubestemt **en-ord**?",
                                 "promptEn": "In Scene 1 we see *en god plads*, *en varm stue*, *en kold decemberdag*, and *en stor vogn*. Which form does the adjective take with an indefinite *en*-word?",
                                 "options": [
-                                    "Grundform uden endelse (god, varm, kold, stor)",
-                                    "Endelsen -t (godt, varmt, koldt, stort)",
-                                    "Endelsen -e (gode, varme, kolde, store)",
-                                    "Endelsen -ste (varmeste, koldeste)"
+                                    "Grundform uden endelse",
+                                    "Endelsen -t",
+                                    "Endelsen -e",
+                                    "Endelsen -ste"
                                 ],
                                 "optionsEn": [
-                                    "Base form with no ending (*god, varm, kold, stor*)",
-                                    "The ending *-t* (*godt, varmt, koldt, stort*)",
-                                    "The ending *-e* (*gode, varme, kolde, store*)",
-                                    "The ending *-ste* (*varmeste, koldeste*)"
+                                    "Base form with no ending",
+                                    "The ending *-t*",
+                                    "The ending *-e*",
+                                    "The ending *-ste*"
                                 ],
                                 "correct": 0,
                                 "explanation": "Ved ubestemt ental med **en-ord** står adjektivet i **grundform** uden endelse: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*.",
@@ -9925,7 +9925,7 @@ export const hcAndersenStories = [
                                 "id": "gr1_a8",
                                 "line": 9,
                                 "badge": "6/10 · Uregelmæssige former (lille → små, gammel → gamle)",
-                                "prompt": "I teksten hedder det *et **lille** grantræ* og *en **lille** hare*, men i flertal »de **små** gråspurve« og »de **gamle** træer«. Hvad er flertalsformerne af **lille** og **gammel**?",
+                                "prompt": "Regelmæssige adjektiver får **-e** i flertal (*en skarp økse → **skarpe** økser*). Hvad hedder de to uregelmæssige adjektiver **lille** og **gammel** i flertal?",
                                 "promptEn": "What are the plural forms of the irregular adjectives **lille** and **gammel**?",
                                 "options": [
                                     "små og gamle",
@@ -9941,13 +9941,13 @@ export const hcAndersenStories = [
                                 "id": "gr1_a4",
                                 "line": 2,
                                 "badge": "7/10 · Uregelmæssig gradbøjning",
-                                "prompt": "Rundt omkring voksede mange **større** graner. Hvordan gradbøjes **stor**?",
+                                "prompt": "I sætning 7 gradbøjes *høj* regelmæssigt (*høj – **højere** – højest*). Hvordan gradbøjes det uregelmæssige adjektiv **stor**?",
                                 "promptEn": "How do you compare the irregular adjective **stor**?",
                                 "options": [
                                     "stor – større – størst",
                                     "stor – storere – storest",
                                     "stor – mere stor – mest stor",
-                                    "høj – højere – højest"
+                                    "stor – størst – større"
                                 ],
                                 "correct": 0,
                                 "explanation": "*Stor* gradbøjes uregelmæssigt med vokalskifte: **stor – større – størst**.",

@@ -988,7 +988,7 @@ export const grantraeetEn = {
     },
     "gr1_s9": {
       "p": "Which of these nouns from Scene 1 is an *et*-word (neuter)?",
-      "e": "**et grantræ** is a neuter noun (*et*-word). The others are *en*-words: *en skov*, *en plads*, and *en hare*."
+      "e": "**et grantræ** is a neuter noun (*et*-word). The others are *en*-words: *en vogn*, *en stue*, and *en sol*."
     },
     "gr1_s10": {
       "p": "In Scene 1 we meet compound nouns like **et grantræ**, **fyrretræer**, **solstrålerne**, and **en decemberdag**. What decides the gender (*en* or *et*) of a compound noun in Danish?",
@@ -1052,10 +1052,10 @@ export const grantraeetEn = {
       "p": "In Scene 1 we see *en god plads*, *en varm stue*, *en kold decemberdag*, and *en stor vogn*. Which form does the adjective take with an indefinite *en*-word?",
       "e": "With an indefinite singular *en*-word, the adjective stays in the **base form** with no ending: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*.",
       "o": [
-        "Base form with no ending (*god, varm, kold, stor*)",
-        "The ending *-t* (*godt, varmt, koldt, stort*)",
-        "The ending *-e* (*gode, varme, kolde, store*)",
-        "The ending *-ste* (*varmeste, koldeste*)"
+        "Base form with no ending",
+        "The ending *-t*",
+        "The ending *-e*",
+        "The ending *-ste*"
       ]
     },
     "gr1_a8": {

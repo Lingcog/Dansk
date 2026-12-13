@@ -1,5 +1,3 @@
-// Grantræet 18-language scaffolding — Group 3: Pashto (ps), Russian (ru), Ukrainian (uk), Albanian (sq)
-// STRICT @andersen RULE: Never translate Danish story quotes or referenced Danish words.
 export const grantraeetG3 = {
   "ps": {
     "ui": {
@@ -134,7 +132,7 @@ export const grantraeetG3 = {
       },
       "gr1_s9": {
         "p": "د ۱ صحنې له دې اسمونو څخه کوم یو یوه *et*-کلمه (خنثی جنس) ده؟",
-        "e": "**et grantræ** یو خنثی اسم (*et*-کلمه) دی. نورې *en*-کلمې دي: *en skov*، *en plads*، او *en hare*."
+        "e": "**et grantræ** یو خنثی اسم (*et*-کلمه) دی. نورې *en*-کلمې دي: *en vogn*، *en stue*، او *en sol*."
       },
       "gr1_s10": {
         "p": "په ۱ صحنه کې موږ له مرکبو اسمونو سره مخ کېږو لکه **et grantræ**، **fyrretræer**، **solstrålerne**، او **en decemberdag**. په ډنمارکي کې د یوه مرکب اسم جنس (*en* یا *et*) څه شی ټاکي؟",
@@ -305,10 +303,10 @@ export const grantraeetG3 = {
       "gr1_a7": {
         "p": "په ۱ صحنه کې موږ *en god plads*، *en varm stue*، *en kold decemberdag* او *en stor vogn* وینو. صفت له یوې نامعلومې *en*-کلمې سره کومه بڼه اخلي؟",
         "o": [
-          "اصلي بڼه پرته له پایلې (*god, varm, kold, stor*)",
-          "پایله *-t* (*godt, varmt, koldt, stort*)",
-          "پایله *-e* (*gode, varme, kolde, store*)",
-          "پایله *-ste* (*varmeste, koldeste*)"
+          "اصلي بڼه پرته له پایلې",
+          "پایله *-t*",
+          "پایله *-e*",
+          "پایله *-ste*"
         ],
         "e": "له نامعلومې مفردې *en*-کلمې سره صفت په **اصلي بڼه** کې پرته له پایلې پاتې کېږي: *en **god** plads*، *en **varm** stue*، *en **stor** vogn*."
       },
@@ -1498,7 +1496,7 @@ export const grantraeetG3 = {
       },
       "gr1_s9": {
         "p": "Какое из этих существительных из Сцены 1 является словом с *et* (среднего рода)?",
-        "e": "**et grantræ** — существительное среднего рода (слово с *et*). Остальные — слова с *en*: *en skov*, *en plads* и *en hare*."
+        "e": "**et grantræ** — существительное среднего рода (слово с *et*). Остальные — слова с *en*: *en vogn*, *en stue* и *en sol*."
       },
       "gr1_s10": {
         "p": "В Сцене 1 встречаются сложные существительные, такие как **et grantræ**, **fyrretræer**, **solstrålerne** и **en decemberdag**. Что определяет род (*en* или *et*) сложного существительного в датском языке?",
@@ -1669,10 +1667,10 @@ export const grantraeetG3 = {
       "gr1_a7": {
         "p": "В Сцене 1 мы видим *en god plads*, *en varm stue*, *en kold decemberdag* и *en stor vogn*. Какую форму принимает прилагательное с неопределённым словом с *en*?",
         "o": [
-          "Начальная форма без окончания (*god, varm, kold, stor*)",
-          "Окончание *-t* (*godt, varmt, koldt, stort*)",
-          "Окончание *-e* (*gode, varme, kolde, store*)",
-          "Окончание *-ste* (*varmeste, koldeste*)"
+          "Начальная форма без окончания",
+          "Окончание *-t*",
+          "Окончание *-e*",
+          "Окончание *-ste*"
         ],
         "e": "С неопределённым словом с *en* в единственном числе прилагательное остаётся в **начальной форме** без окончания: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*."
       },
@@ -2862,7 +2860,7 @@ export const grantraeetG3 = {
       },
       "gr1_s9": {
         "p": "Який із цих іменників зі Сцени 1 є словом з *et* (середнього роду)?",
-        "e": "**et grantræ** — іменник середнього роду (слово з *et*). Інші — слова з *en*: *en skov*, *en plads* та *en hare*."
+        "e": "**et grantræ** — іменник середнього роду (слово з *et*). Інші — слова з *en*: *en vogn*, *en stue* та *en sol*."
       },
       "gr1_s10": {
         "p": "У Сцені 1 зустрічаються складні іменники, такі як **et grantræ**, **fyrretræer**, **solstrålerne** та **en decemberdag**. Що визначає рід (*en* чи *et*) складного іменника в данській мові?",
@@ -3033,10 +3031,10 @@ export const grantraeetG3 = {
       "gr1_a7": {
         "p": "У Сцені 1 ми бачимо *en god plads*, *en varm stue*, *en kold decemberdag* і *en stor vogn*. Яку форму приймає прикметник із неозначеним словом із *en*?",
         "o": [
-          "Початкова форма без закінчення (*god, varm, kold, stor*)",
-          "Закінчення *-t* (*godt, varmt, koldt, stort*)",
-          "Закінчення *-e* (*gode, varme, kolde, store*)",
-          "Закінчення *-ste* (*varmeste, koldeste*)"
+          "Початкова форма без закінчення",
+          "Закінчення *-t*",
+          "Закінчення *-e*",
+          "Закінчення *-ste*"
         ],
         "e": "Із неозначеним словом із *en* в однині прикметник залишається в **початковій формі** без закінчення: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*."
       },
@@ -4226,7 +4224,7 @@ export const grantraeetG3 = {
       },
       "gr1_s9": {
         "p": "Cili nga këta emra nga Skena 1 është fjalë me *et* (gjinia asnjanëse)?",
-        "e": "**et grantræ** është emër i gjinisë asnjanëse (fjalë me *et*). Të tjerët janë fjalë me *en*: *en skov*, *en plads* dhe *en hare*."
+        "e": "**et grantræ** është emër i gjinisë asnjanëse (fjalë me *et*). Të tjerët janë fjalë me *en*: *en vogn*, *en stue* dhe *en sol*."
       },
       "gr1_s10": {
         "p": "Në Skenën 1 hasim emra të përbërë si **et grantræ**, **fyrretræer**, **solstrålerne** dhe **en decemberdag**. Çfarë e përcakton gjininë (*en* ose *et*) e një emri të përbërë në danisht?",
@@ -4397,10 +4395,10 @@ export const grantraeetG3 = {
       "gr1_a7": {
         "p": "Në Skenën 1 shohim *en god plads*, *en varm stue*, *en kold decemberdag* dhe *en stor vogn*. Cilën formë merr mbiemri me një fjalë të pashquar me *en*?",
         "o": [
-          "Forma bazë pa mbaresë (*god, varm, kold, stor*)",
-          "Mbaresa *-t* (*godt, varmt, koldt, stort*)",
-          "Mbaresa *-e* (*gode, varme, kolde, store*)",
-          "Mbaresa *-ste* (*varmeste, koldeste*)"
+          "Forma bazë pa mbaresë",
+          "Mbaresa *-t*",
+          "Mbaresa *-e*",
+          "Mbaresa *-ste*"
         ],
         "e": "Me një fjalë të pashquar me *en* në njëjës, mbiemri mbetet në **formën bazë** pa mbaresë: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*."
       },

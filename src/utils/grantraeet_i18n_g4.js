@@ -1,5 +1,3 @@
-// Grantræet 18-language scaffolding — Group 4: Chinese Simplified (zh), Vietnamese (vi), Thai (th), Nepali (ne)
-// STRICT @andersen RULE: Never translate Danish story quotes or referenced Danish words.
 export const grantraeetG4 = {
   "zh": {
     "ui": {
@@ -134,7 +132,7 @@ export const grantraeetG4 = {
       },
       "gr1_s9": {
         "p": "场景 1 中的以下哪个名词是 *et* 类词（中性）？",
-        "e": "**et grantræ** 是中性名词（*et* 类词）。其他都是 *en* 类词：*en skov*、*en plads* 和 *en hare*。"
+        "e": "**et grantræ** 是中性名词（*et* 类词）。其他都是 *en* 类词：*en vogn*、*en stue* 和 *en sol*。"
       },
       "gr1_s10": {
         "p": "在场景 1 中我们遇到了复合名词，如 **et grantræ**、**fyrretræer**、**solstrålerne** 和 **en decemberdag**。在丹麦语中，是什么决定了复合名词的词性（*en* 还是 *et*）？",
@@ -306,10 +304,10 @@ export const grantraeetG4 = {
         "p": "在场景 1 中我们看到 *en god plads*、*en varm stue*、*en kold decemberdag* 和 *en stor vogn*。形容词与不定 *en* 类词搭配时使用什么形式？",
         "e": "与单数不定 *en* 类词搭配时，形容词保持**原形**，不加词尾：*en **god** plads*、*en **varm** stue*、*en **stor** vogn*。",
         "o": [
-          "不加词尾的原形 (*god, varm, kold, stor*)",
-          "加词尾 *-t* (*godt, varmt, koldt, stort*)",
-          "加词尾 *-e* (*gode, varme, kolde, store*)",
-          "加词尾 *-ste* (*varmeste, koldeste*)"
+          "不加词尾的原形",
+          "加词尾 *-t*",
+          "加词尾 *-e*",
+          "加词尾 *-ste*"
         ]
       },
       "gr1_a8": {
@@ -1498,7 +1496,7 @@ export const grantraeetG4 = {
       },
       "gr1_s9": {
         "p": "Danh từ nào sau đây trong Cảnh 1 là từ loại *et* (trung tính)?",
-        "e": "**et grantræ** là danh từ trung tính (từ loại *et*). Các từ còn lại là từ loại *en*: *en skov*, *en plads* và *en hare*."
+        "e": "**et grantræ** là danh từ trung tính (từ loại *et*). Các từ còn lại là từ loại *en*: *en vogn*, *en stue* và *en sol*."
       },
       "gr1_s10": {
         "p": "Trong Cảnh 1 chúng ta gặp các danh từ ghép như **et grantræ**, **fyrretræer**, **solstrålerne** và **en decemberdag**. Điều gì quyết định giống (*en* hay *et*) của danh từ ghép trong tiếng Đan Mạch?",
@@ -1670,10 +1668,10 @@ export const grantraeetG4 = {
         "p": "Trong Cảnh 1 ta thấy *en god plads*, *en varm stue*, *en kold decemberdag* và *en stor vogn*. Tính từ dùng dạng nào khi đi với từ loại *en* bất định?",
         "e": "Khi đi với từ loại *en* số ít bất định, tính từ giữ nguyên **dạng nguyên thể** không thêm đuôi: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*.",
         "o": [
-          "Dạng nguyên thể không thêm đuôi (*god, varm, kold, stor*)",
-          "Đuôi *-t* (*godt, varmt, koldt, stort*)",
-          "Đuôi *-e* (*gode, varme, kolde, store*)",
-          "Đuôi *-ste* (*varmeste, koldeste*)"
+          "Dạng nguyên thể không thêm đuôi",
+          "Đuôi *-t*",
+          "Đuôi *-e*",
+          "Đuôi *-ste*"
         ]
       },
       "gr1_a8": {
@@ -2862,7 +2860,7 @@ export const grantraeetG4 = {
       },
       "gr1_s9": {
         "p": "คำนามใดต่อไปนี้จากฉากที่ 1 เป็นคำประเภท *et* (เพศกลาง)?",
-        "e": "**et grantræ** เป็นคำนามเพศกลาง (คำประเภท *et*) ส่วนคำอื่นเป็นคำประเภท *en*: *en skov*, *en plads* และ *en hare*"
+        "e": "**et grantræ** เป็นคำนามเพศกลาง (คำประเภท *et*) ส่วนคำอื่นเป็นคำประเภท *en*: *en vogn*, *en stue* และ *en sol*"
       },
       "gr1_s10": {
         "p": "ในฉากที่ 1 เราพบคำนามประสมอย่าง **et grantræ**, **fyrretræer**, **solstrålerne** และ **en decemberdag** อะไรเป็นตัวกำหนดเพศ (*en* หรือ *et*) ของคำนามประสมในภาษาเดนมาร์ก?",
@@ -3034,10 +3032,10 @@ export const grantraeetG4 = {
         "p": "ในฉากที่ 1 เราพบ *en god plads*, *en varm stue*, *en kold decemberdag* และ *en stor vogn* คำคุณศัพท์ใช้รูปใดเมื่ออยู่กับคำประเภท *en* แบบไม่ชี้เฉพาะ?",
         "e": "เมื่ออยู่กับคำประเภท *en* เอกพจน์ไม่ชี้เฉพาะ คำคุณศัพท์จะคง **รูปเดิม** โดยไม่เติมท้ายคำ: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*",
         "o": [
-          "รูปเดิมไม่เติมท้ายคำ (*god, varm, kold, stor*)",
-          "เติมท้าย *-t* (*godt, varmt, koldt, stort*)",
-          "เติมท้าย *-e* (*gode, varme, kolde, store*)",
-          "เติมท้าย *-ste* (*varmeste, koldeste*)"
+          "รูปเดิมไม่เติมท้ายคำ",
+          "เติมท้าย *-t*",
+          "เติมท้าย *-e*",
+          "เติมท้าย *-ste*"
         ]
       },
       "gr1_a8": {
@@ -4226,7 +4224,7 @@ export const grantraeetG4 = {
       },
       "gr1_s9": {
         "p": "दृश्य १ का यी नामहरूमध्ये कुन चाहिँ *et*-शब्द (नपुंसकलिङ्गी) हो?",
-        "e": "**et grantræ** नपुंसकलिङ्गी नाम (*et*-शब्द) हो। अरू सबै *en*-शब्द हुन्: *en skov*, *en plads*, र *en hare*।"
+        "e": "**et grantræ** नपुंसकलिङ्गी नाम (*et*-शब्द) हो। अरू सबै *en*-शब्द हुन्: *en vogn*, *en stue*, र *en sol*।"
       },
       "gr1_s10": {
         "p": "दृश्य १ मा हामी **et grantræ**, **fyrretræer**, **solstrålerne**, र **en decemberdag** जस्ता संयुक्त नामहरू भेट्छौँ। डेनिसमा संयुक्त नामको लिङ्ग (*en* वा *et*) केले निर्धारण गर्छ?",
@@ -4398,10 +4396,10 @@ export const grantraeetG4 = {
         "p": "दृश्य १ मा हामी *en god plads*, *en varm stue*, *en kold decemberdag* र *en stor vogn* देख्छौँ। अनिश्चित *en*-शब्दसँग विशेषण कुन रूपमा आउँछ?",
         "e": "अनिश्चित एकवचन *en*-शब्दसँग विशेषण कुनै प्रत्यय नलागी **मूल रूप** मै रहन्छ: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*।",
         "o": [
-          "कुनै प्रत्यय नभएको मूल रूप (*god, varm, kold, stor*)",
-          "*-t* प्रत्यय (*godt, varmt, koldt, stort*)",
-          "*-e* प्रत्यय (*gode, varme, kolde, store*)",
-          "*-ste* प्रत्यय (*varmeste, koldeste*)"
+          "कुनै प्रत्यय नभएको मूल रूप",
+          "*-t* प्रत्यय",
+          "*-e* प्रत्यय",
+          "*-ste* प्रत्यय"
         ]
       },
       "gr1_a8": {

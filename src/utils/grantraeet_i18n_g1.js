@@ -1,5 +1,3 @@
-// Grantræet i18n group 1: German (de), Spanish (es), Portuguese (pt), Turkish (tr)
-// STRICT @andersen RULE: Never translate Danish story quotes or referenced Danish words.
 export const grantraeetG1 = {
   "de": {
     "ui": {
@@ -134,7 +132,7 @@ export const grantraeetG1 = {
       },
       "gr1_s9": {
         "p": "Welches dieser Substantive aus Szene 1 ist ein *et*-Wort (Neutrum)?",
-        "e": "**et grantræ** ist ein Neutrum (*et*-Wort). Die anderen sind *en*-Wörter: *en skov*, *en plads* und *en hare*."
+        "e": "**et grantræ** ist ein Neutrum (*et*-Wort). Die anderen sind *en*-Wörter: *en vogn*, *en stue* und *en sol*."
       },
       "gr1_s10": {
         "p": "In Szene 1 begegnen wir zusammengesetzten Substantiven wie **et grantræ**, **fyrretræer**, **solstrålerne** und **en decemberdag**. Was bestimmt im Dänischen das Geschlecht (*en* oder *et*) eines zusammengesetzten Substantivs?",
@@ -305,10 +303,10 @@ export const grantraeetG1 = {
       "gr1_a7": {
         "p": "In Szene 1 sehen wir *en god plads*, *en varm stue*, *en kold decemberdag* und *en stor vogn*. Welche Form nimmt das Adjektiv bei einem unbestimmten *en*-Wort an?",
         "o": [
-          "Grundform ohne Endung (*god, varm, kold, stor*)",
-          "Die Endung *-t* (*godt, varmt, koldt, stort*)",
-          "Die Endung *-e* (*gode, varme, kolde, store*)",
-          "Die Endung *-ste* (*varmeste, koldeste*)"
+          "Grundform ohne Endung",
+          "Die Endung *-t*",
+          "Die Endung *-e*",
+          "Die Endung *-ste*"
         ],
         "e": "Bei einem unbestimmten *en*-Wort im Singular bleibt das Adjektiv in der **Grundform** ohne Endung: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*."
       },
@@ -1498,7 +1496,7 @@ export const grantraeetG1 = {
       },
       "gr1_s9": {
         "p": "¿Cuál de estos sustantivos de la Escena 1 es una palabra con *et* (neutro)?",
-        "e": "**et grantræ** es un sustantivo neutro (palabra con *et*). Los demás son palabras con *en*: *en skov*, *en plads* y *en hare*."
+        "e": "**et grantræ** es un sustantivo neutro (palabra con *et*). Los demás son palabras con *en*: *en vogn*, *en stue* y *en sol*."
       },
       "gr1_s10": {
         "p": "En la Escena 1 encontramos sustantivos compuestos como **et grantræ**, **fyrretræer**, **solstrålerne** y **en decemberdag**. ¿Qué decide el género (*en* o *et*) de un sustantivo compuesto en danés?",
@@ -1669,10 +1667,10 @@ export const grantraeetG1 = {
       "gr1_a7": {
         "p": "En la Escena 1 vemos *en god plads*, *en varm stue*, *en kold decemberdag* y *en stor vogn*. ¿Qué forma toma el adjetivo con una palabra indefinida con *en*?",
         "o": [
-          "Forma base sin terminación (*god, varm, kold, stor*)",
-          "La terminación *-t* (*godt, varmt, koldt, stort*)",
-          "La terminación *-e* (*gode, varme, kolde, store*)",
-          "La terminación *-ste* (*varmeste, koldeste*)"
+          "Forma base sin terminación",
+          "La terminación *-t*",
+          "La terminación *-e*",
+          "La terminación *-ste*"
         ],
         "e": "Con una palabra singular indefinida con *en*, el adjetivo se mantiene en la **forma base** sin terminación: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*."
       },
@@ -2862,7 +2860,7 @@ export const grantraeetG1 = {
       },
       "gr1_s9": {
         "p": "Qual destes substantivos da Cena 1 é uma palavra com *et* (neutro)?",
-        "e": "**et grantræ** é um substantivo neutro (palavra com *et*). Os outros são palavras com *en*: *en skov*, *en plads* e *en hare*."
+        "e": "**et grantræ** é um substantivo neutro (palavra com *et*). Os outros são palavras com *en*: *en vogn*, *en stue* e *en sol*."
       },
       "gr1_s10": {
         "p": "Na Cena 1 encontramos substantivos compostos como **et grantræ**, **fyrretræer**, **solstrålerne** e **en decemberdag**. O que decide o gênero (*en* ou *et*) de um substantivo composto em dinamarquês?",
@@ -3033,10 +3031,10 @@ export const grantraeetG1 = {
       "gr1_a7": {
         "p": "Na Cena 1 vemos *en god plads*, *en varm stue*, *en kold decemberdag* e *en stor vogn*. Que forma o adjetivo assume com uma palavra indefinida com *en*?",
         "o": [
-          "Forma base sem terminação (*god, varm, kold, stor*)",
-          "A terminação *-t* (*godt, varmt, koldt, stort*)",
-          "A terminação *-e* (*gode, varme, kolde, store*)",
-          "A terminação *-ste* (*varmeste, koldeste*)"
+          "Forma base sem terminação",
+          "A terminação *-t*",
+          "A terminação *-e*",
+          "A terminação *-ste*"
         ],
         "e": "Com uma palavra singular indefinida com *en*, o adjetivo permanece na **forma base** sem terminação: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*."
       },
@@ -4226,7 +4224,7 @@ export const grantraeetG1 = {
       },
       "gr1_s9": {
         "p": "Sahne 1'deki bu isimlerden hangisi bir *et*-kelimesidir (nötr)?",
-        "e": "**et grantræ** nötr bir isimdir (*et*-kelimesi). Diğerleri *en*-kelimeleridir: *en skov*, *en plads* ve *en hare*."
+        "e": "**et grantræ** nötr bir isimdir (*et*-kelimesi). Diğerleri *en*-kelimeleridir: *en vogn*, *en stue* ve *en sol*."
       },
       "gr1_s10": {
         "p": "Sahne 1'de **et grantræ**, **fyrretræer**, **solstrålerne** ve **en decemberdag** gibi bileşik isimlerle karşılaşıyoruz. Dancada bileşik bir ismin cinsiyetini (*en* veya *et*) ne belirler?",
@@ -4397,10 +4395,10 @@ export const grantraeetG1 = {
       "gr1_a7": {
         "p": "Sahne 1'de *en god plads*, *en varm stue*, *en kold decemberdag* ve *en stor vogn* ifadelerini görüyoruz. Belirsiz bir *en*-kelimesiyle sıfat hangi biçimi alır?",
         "o": [
-          "Eksiz yalın biçim (*god, varm, kold, stor*)",
-          "*-t* eki (*godt, varmt, koldt, stort*)",
-          "*-e* eki (*gode, varme, kolde, store*)",
-          "*-ste* eki (*varmeste, koldeste*)"
+          "Eksiz yalın biçim",
+          "*-t* eki",
+          "*-e* eki",
+          "*-ste* eki"
         ],
         "e": "Belirsiz tekil bir *en*-kelimesiyle sıfat ek almadan **yalın biçimde** kalır: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*."
       },

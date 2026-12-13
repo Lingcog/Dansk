@@ -35,7 +35,7 @@ export const grantraeetEn = {
   "catDescs": {
     "s1_detektiv": "Look at the three time panels in the forest illustration and answer in Danish:",
     "s1_substantiver": "Practice nouns from gender and inflection to compound nouns, bare nouns, and definiteness in Scene 1:",
-    "s1_verber": "Use the timeline above to practice past, present perfect, present, imperative, and passive in Scene 1:",
+    "s1_verber": "Use the timeline above to practice present, past, modal verbs, present perfect, passive, and wishes in Scene 1:",
     "s1_adjektiver": "Use the adjective diagram above to practice base form, -t, -e, and comparison in Scene 1:",
     "s1_adverbier": "Use the 4-role diagram above (Place, Time, Degree & manner, Small words) in Scene 1:",
     "s1_pronominer": "Practice subject vs. object, den vs. det, and reflexive pronouns in Scene 1 and new sentences:",
@@ -180,8 +180,14 @@ export const grantraeetEn = {
       "e": "**bliver + past participle** (*bliver fældet*) is **passive** — focusing on what happens TO **træerne**."
     },
     "gr1_v6": {
-      "p": "What is the present tense of **lagde** (*at lægge*)?",
-      "e": "*at lægge* (movement) → **lægger** (present) → **lagde** (past) → **har lagt** (present perfect). (Opposite of *at ligge → ligger → lå*.)"
+      "p": "What is the difference between **lå** (*at ligge*, sentence 6) and **lagde** (*at lægge*, sentence 10)?",
+      "e": "*at ligge → ligger → **lå** → har ligget* (location, no object) vs. *at lægge → lægger → **lagde** → har lagt* (movement with an object: *lagde det*).",
+      "o": [
+        "'lå' (*at ligge*) describes staying in place (**sneen** lay there), while 'lagde' (*at lægge*) describes an active movement (**mændene** laid **træet**)",
+        "'lagde' is present tense, and 'lå' is past tense of the same verb",
+        "'lå' is only used about people, and 'lagde' is only used about **sne**",
+        "There is no difference — the two words are always interchangeable"
+      ]
     },
     "gr1_a1": {
       "p": "Why do **smukt** and **stort** take **-t**, while **god** in *en god plads* does not?",
@@ -1012,6 +1018,34 @@ export const grantraeetEn = {
         "Because 'det lille grantræ' is indefinite",
         "Because 'grantræ' cannot take the ending *-et*",
         "Because 'det' is only used in the plural"
+      ]
+    },
+    "gr1_v7": {
+      "p": "Which of these verbs from Scene 1 is in the **present tense** (happening right now)?",
+      "e": "**sker** (from *at ske*) ends in **-r** and is in the **present tense** — just like *er* in the children's quote. *stod, voksede*, and *fældede* are past tense."
+    },
+    "gr1_v8": {
+      "p": "What is the regular past tense of *at vokse*?",
+      "e": "Group 1 verbs take **-ede** in the past tense: *at vokse → vokser → **voksede*** (just like *sukkede, lyttede, fældede*)."
+    },
+    "gr1_v9": {
+      "p": "In sentence 5: which verb form follows a modal verb (*kunne, ville, skulle*) in Danish?",
+      "e": "After Danish modal verbs (*kan/kunne, vil/ville, skal/skulle, må/måtte*), the next verb always takes the **infinitive without *at***: **ville være**, **kunne lide**, **kunne se**.",
+      "o": [
+        "Infinitive without *at* (*ville være, kunne lide*)",
+        "Present tense with *-r* (*ville er, kunne lider*)",
+        "Infinitive with *at* (*ville at være*)",
+        "Past tense (*ville var, kunne led*)"
+      ]
+    },
+    "gr1_v10": {
+      "p": "In sentence 7: why does **grantræet** use **past tense** (*var, kunne*) in »Åh, bare jeg var et stort træ! Så kunne jeg se…« when expressing a wish right now?",
+      "e": "In Danish, past tense is not only for past time, but also for **unreal wishes and hypotheticals** (*bare jeg **var** … så **kunne** jeg …*).",
+      "o": [
+        "In Danish, past tense with *bare* / *hvis* expresses an unreal or hypothetical wish — **træet** is NOT tall yet",
+        "Because **grantræet** was already tall last week",
+        "Because 'var' and 'kunne' are present tense forms",
+        "Because you always use past tense after an exclamation mark"
       ]
     }
   },

@@ -38,7 +38,7 @@ export const grantraeetG1 = {
     "catDescs": {
       "s1_detektiv": "Schau dir die drei Zeitfelder in der Waldillustration an und antworte auf Dänisch:",
       "s1_substantiver": "Übe Substantive von Genus und Beugung bis hin zu zusammengesetzten Substantiven, artikellosen Substantiven und Bestimmtheit in Szene 1:",
-      "s1_verber": "Nutze die Zeitlinie oben, um Präteritum, Perfekt, Präsens, Imperativ und Passiv in Szene 1 zu üben:",
+      "s1_verber": "Nutze die Zeitlinie oben, um Präsens, Präteritum, Modalverben, Perfekt, Passiv und Wünsche in Szene 1 zu üben:",
       "s1_adjektiver": "Nutze das Adjektiv-Diagramm oben, um Grundform, -t, -e und Steigerung in Szene 1 zu üben:",
       "s1_adverbier": "Nutze das 4-Rollen-Diagramm oben (Ort, Zeit, Grad & Art, Kleine Wörter) in Szene 1:",
       "s1_pronominer": "Übe Subjekt vs. Objekt, den vs. det und Reflexivpronomen in Szene 1 und neuen Sätzen:",
@@ -217,8 +217,42 @@ export const grantraeetG1 = {
         "e": "**bliver + Partizip Perfekt** (*bliver fældet*) ist **Passiv** — der Fokus liegt darauf, was MIT **træerne** geschieht."
       },
       "gr1_v6": {
-        "p": "Wie lautet die Präsensform von **lagde** (*at lægge*)?",
-        "e": "*at lægge* (Bewegung) → **lægger** (Präsens) → **lagde** (Präteritum) → **har lagt** (Perfekt). (Gegensatz zu *at ligge → ligger → lå*.)"
+        "p": "Was ist der Unterschied zwischen **lå** (*at ligge*, Satz 6) und **lagde** (*at lægge*, Satz 10)?",
+        "o": [
+          "'lå' (*at ligge*) beschreibt das Verbleiben an einem Ort (**sneen** lag dort), während 'lagde' (*at lægge*) eine aktive Bewegung beschreibt (**mændene** legten **træet**)",
+          "'lagde' ist Präsens und 'lå' ist Präteritum desselben Verbs",
+          "'lå' wird nur über Menschen verwendet und 'lagde' nur über **sne**",
+          "Es gibt keinen Unterschied — die beiden Wörter sind immer austauschbar"
+        ],
+        "e": "*at ligge → ligger → **lå** → har ligget* (Position, kein Objekt) vs. *at lægge → lægger → **lagde** → har lagt* (Bewegung mit einem Objekt: *lagde det*)."
+      },
+      "gr1_v7": {
+        "p": "Welches dieser Verben aus Szene 1 steht im **Präsens** (geschieht genau jetzt)?",
+        "e": "**sker** (von *at ske*) endet auf **-r** und steht im **Präsens** — genau wie *er* in der Aussage der Kinder. *stod, voksede* und *fældede* stehen im Präteritum."
+      },
+      "gr1_v8": {
+        "p": "Wie lautet das regelmäßige Präteritum von *at vokse*?",
+        "e": "Verben der Gruppe 1 bekommen **-ede** im Präteritum: *at vokse → vokser → **voksede*** (genau wie *sukkede, lyttede, fældede*)."
+      },
+      "gr1_v9": {
+        "p": "In Satz 5: Welche Verbform folgt im Dänischen auf ein Modalverb (*kunne, ville, skulle*)?",
+        "o": [
+          "Infinitiv ohne *at* (*ville være, kunne lide*)",
+          "Präsens mit *-r* (*ville er, kunne lider*)",
+          "Infinitiv mit *at* (*ville at være*)",
+          "Präteritum (*ville var, kunne led*)"
+        ],
+        "e": "Nach dänischen Modalverben (*kan/kunne, vil/ville, skal/skulle, må/måtte*) steht das nächste Verb immer im **Infinitiv ohne *at***: **ville være**, **kunne lide**, **kunne se**."
+      },
+      "gr1_v10": {
+        "p": "In Satz 7: Warum verwendet **grantræet** das **Präteritum** (*var, kunne*) in »Åh, bare jeg var et stort træ! Så kunne jeg se…«, obwohl es genau jetzt einen Wunsch ausdrückt?",
+        "o": [
+          "Im Dänischen drückt das Präteritum mit *bare* / *hvis* einen irrealen oder hypothetischen Wunsch aus — **træet** ist noch NICHT groß",
+          "Weil **grantræet** schon letzte Woche groß war",
+          "Weil 'var' und 'kunne' Präsensformen sind",
+          "Weil man nach einem Ausrufezeichen immer das Präteritum verwendet"
+        ],
+        "e": "Im Dänischen steht das Präteritum nicht nur für Vergangenes, sondern auch für **irreale Wünsche und Hypothesen** (*bare jeg **var** … så **kunne** jeg …*)."
       },
       "gr1_a1": {
         "p": "Warum bekommen **smukt** und **stort** ein **-t**, während **god** in *en god plads* keines bekommt?",
@@ -1214,7 +1248,7 @@ export const grantraeetG1 = {
     "catDescs": {
       "s1_detektiv": "Observa los tres paneles temporales en la ilustración del bosque y responde en danés:",
       "s1_substantiver": "Practica los sustantivos desde el género y la flexión hasta los sustantivos compuestos, los sustantivos sin artículo y la definitud en la Escena 1:",
-      "s1_verber": "Usa la línea temporal de arriba para practicar pasado, pretérito perfecto, presente, imperativo y pasiva en la Escena 1:",
+      "s1_verber": "Usa la línea temporal de arriba para practicar presente, pasado, verbos modales, pretérito perfecto, pasiva y deseos en la Escena 1:",
       "s1_adjektiver": "Usa el diagrama de adjetivos de arriba para practicar forma base, -t, -e y comparación en la Escena 1:",
       "s1_adverbier": "Usa el diagrama de 4 roles de arriba (Lugar, Tiempo, Grado y modo, Palabras pequeñas) en la Escena 1:",
       "s1_pronominer": "Practica sujeto frente a objeto, den frente a det y pronombres reflexivos en la Escena 1 y en oraciones nuevas:",
@@ -1393,8 +1427,42 @@ export const grantraeetG1 = {
         "e": "**bliver + participio pasado** (*bliver fældet*) es **pasiva** — se centra en lo que les pasa A **træerne**."
       },
       "gr1_v6": {
-        "p": "¿Cuál es el presente de **lagde** (*at lægge*)?",
-        "e": "*at lægge* (movimiento) → **lægger** (presente) → **lagde** (pasado) → **har lagt** (pretérito perfecto). (Lo contrario de *at ligge → ligger → lå*.)"
+        "p": "¿Cuál es la diferencia entre **lå** (*at ligge*, frase 6) y **lagde** (*at lægge*, frase 10)?",
+        "o": [
+          "'lå' (*at ligge*) describe permanecer en un lugar (**sneen** estaba allí), mientras que 'lagde' (*at lægge*) describe un movimiento activo (**mændene** colocaron **træet**)",
+          "'lagde' es presente y 'lå' es pasado del mismo verbo",
+          "'lå' solo se usa para personas y 'lagde' solo se usa para **sne**",
+          "No hay diferencia — las dos palabras son siempre intercambiables"
+        ],
+        "e": "*at ligge → ligger → **lå** → har ligget* (ubicación, sin objeto) frente a *at lægge → lægger → **lagde** → har lagt* (movimiento con un objeto: *lagde det*)."
+      },
+      "gr1_v7": {
+        "p": "¿Cuál de estos verbos de la Escena 1 está en **presente** (ocurre ahora mismo)?",
+        "e": "**sker** (de *at ske*) termina en **-r** y está en **presente** — igual que *er* en la cita de los niños. *stod, voksede* y *fældede* están en pasado."
+      },
+      "gr1_v8": {
+        "p": "¿Cuál es el pasado regular de *at vokse*?",
+        "e": "Los verbos del grupo 1 añaden **-ede** en pasado: *at vokse → vokser → **voksede*** (igual que *sukkede, lyttede, fældede*)."
+      },
+      "gr1_v9": {
+        "p": "En la frase 5: ¿qué forma verbal sigue a un verbo modal (*kunne, ville, skulle*) en danés?",
+        "o": [
+          "Infinitivo sin *at* (*ville være, kunne lide*)",
+          "Presente con *-r* (*ville er, kunne lider*)",
+          "Infinitivo con *at* (*ville at være*)",
+          "Pasado (*ville var, kunne led*)"
+        ],
+        "e": "Después de los verbos modales daneses (*kan/kunne, vil/ville, skal/skulle, må/måtte*), el siguiente verbo va siempre en **infinitivo sin *at***: **ville være**, **kunne lide**, **kunne se**."
+      },
+      "gr1_v10": {
+        "p": "En la frase 7: ¿por qué usa **grantræet** el **pasado** (*var, kunne*) en »Åh, bare jeg var et stort træ! Så kunne jeg se…« si expresa un deseo ahora mismo?",
+        "o": [
+          "En danés, el pasado con *bare* / *hvis* expresa un deseo irreal o hipotético — **træet** todavía NO es grande",
+          "Porque **grantræet** ya era grande la semana pasada",
+          "Porque 'var' y 'kunne' son formas de presente",
+          "Porque siempre se usa el pasado después de un signo de exclamación"
+        ],
+        "e": "En danés, el pasado no sirve solo para el tiempo pasado, sino también para **deseos irreales e hipótesis** (*bare jeg **var** … så **kunne** jeg …*)."
       },
       "gr1_a1": {
         "p": "¿Por qué **smukt** y **stort** llevan **-t**, mientras que **god** en *en god plads* no la lleva?",
@@ -2390,7 +2458,7 @@ export const grantraeetG1 = {
     "catDescs": {
       "s1_detektiv": "Observe os três painéis temporais na ilustração da floresta e responda em dinamarquês:",
       "s1_substantiver": "Pratique substantivos desde gênero e flexão até substantivos compostos, substantivos sem artigo e definitude na Cena 1:",
-      "s1_verber": "Use a linha do tempo acima para praticar passado, pretérito perfeito, presente, imperativo e voz passiva na Cena 1:",
+      "s1_verber": "Use a linha do tempo acima para praticar presente, passado, verbos modais, pretérito perfeito, voz passiva e desejos na Cena 1:",
       "s1_adjektiver": "Use o diagrama de adjetivos acima para praticar forma base, -t, -e e comparação na Cena 1:",
       "s1_adverbier": "Use o diagrama de 4 papéis acima (Lugar, Tempo, Grau e modo, Palavras pequenas) na Cena 1:",
       "s1_pronominer": "Pratique sujeito vs. objeto, den vs. det e pronomes reflexivos na Cena 1 e em novas frases:",
@@ -2569,8 +2637,42 @@ export const grantraeetG1 = {
         "e": "**bliver + particípio passado** (*bliver fældet*) é **voz passiva** — concentrando-se no que acontece COM **træerne**."
       },
       "gr1_v6": {
-        "p": "Qual é o presente de **lagde** (*at lægge*)?",
-        "e": "*at lægge* (movimento) → **lægger** (presente) → **lagde** (passado) → **har lagt** (pretérito perfeito). (Oposto de *at ligge → ligger → lå*.)"
+        "p": "Qual é a diferença entre **lå** (*at ligge*, frase 6) e **lagde** (*at lægge*, frase 10)?",
+        "o": [
+          "'lå' (*at ligge*) descreve permanecer no lugar (**sneen** estava ali), enquanto 'lagde' (*at lægge*) descreve um movimento ativo (**mændene** colocaram **træet**)",
+          "'lagde' é presente e 'lå' é passado do mesmo verbo",
+          "'lå' só é usado para pessoas e 'lagde' só é usado para **sne**",
+          "Não há diferença — as duas palavras são sempre intercambiáveis"
+        ],
+        "e": "*at ligge → ligger → **lå** → har ligget* (localização, sem objeto) vs. *at lægge → lægger → **lagde** → har lagt* (movimento com um objeto: *lagde det*)."
+      },
+      "gr1_v7": {
+        "p": "Qual destes verbos da Cena 1 está no **presente** (acontecendo agora mesmo)?",
+        "e": "**sker** (de *at ske*) termina em **-r** e está no **presente** — assim como *er* na fala das crianças. *stod, voksede* e *fældede* estão no passado."
+      },
+      "gr1_v8": {
+        "p": "Qual é o passado regular de *at vokse*?",
+        "e": "Os verbos do grupo 1 recebem **-ede** no passado: *at vokse → vokser → **voksede*** (assim como *sukkede, lyttede, fældede*)."
+      },
+      "gr1_v9": {
+        "p": "Na frase 5: qual forma verbal segue um verbo modal (*kunne, ville, skulle*) em dinamarquês?",
+        "o": [
+          "Infinitivo sem *at* (*ville være, kunne lide*)",
+          "Presente com *-r* (*ville er, kunne lider*)",
+          "Infinitivo com *at* (*ville at være*)",
+          "Passado (*ville var, kunne led*)"
+        ],
+        "e": "Depois dos verbos modais dinamarqueses (*kan/kunne, vil/ville, skal/skulle, må/måtte*), o próximo verbo vai sempre no **infinitivo sem *at***: **ville være**, **kunne lide**, **kunne se**."
+      },
+      "gr1_v10": {
+        "p": "Na frase 7: por que **grantræet** usa o **passado** (*var, kunne*) em »Åh, bare jeg var et stort træ! Så kunne jeg se…« ao expressar um desejo agora mesmo?",
+        "o": [
+          "Em dinamarquês, o passado com *bare* / *hvis* expressa um desejo irreal ou hipotético — **træet** ainda NÃO é grande",
+          "Porque **grantræet** já era grande na semana passada",
+          "Porque 'var' e 'kunne' são formas do presente",
+          "Porque sempre se usa o passado depois de um ponto de exclamação"
+        ],
+        "e": "Em dinamarquês, o passado não serve apenas para o tempo passado, mas também para **desejos irreais e hipóteses** (*bare jeg **var** … så **kunne** jeg …*)."
       },
       "gr1_a1": {
         "p": "Por que **smukt** e **stort** levam **-t**, enquanto **god** em *en god plads* não leva?",
@@ -3566,7 +3668,7 @@ export const grantraeetG1 = {
     "catDescs": {
       "s1_detektiv": "Orman çizimindeki üç zaman paneline bak ve Danca cevapla:",
       "s1_substantiver": "Sahne 1'de cinsiyet ve çekimden bileşik isimlere, artikelsiz isimlere ve belirliliğe kadar isimleri çalış:",
-      "s1_verber": "Sahne 1'de geçmiş zaman, yakın geçmiş zaman, şimdiki zaman, emir kipi ve edilgen çatıyı çalışmak için yukarıdaki zaman çizelgesini kullan:",
+      "s1_verber": "Sahne 1'de şimdiki zaman, geçmiş zaman, kip fiilleri, yakın geçmiş zaman, edilgen çatı ve dilekleri çalışmak için yukarıdaki zaman çizelgesini kullan:",
       "s1_adjektiver": "Sahne 1'de yalın biçim, -t, -e ve karşılaştırmayı çalışmak için yukarıdaki sıfat şemasını kullan:",
       "s1_adverbier": "Sahne 1'de yukarıdaki 4 rollü şemayı (Yer, Zaman, Derece ve biçim, Küçük kelimeler) kullan:",
       "s1_pronominer": "Sahne 1'de ve yeni cümlelerde özne-nesne, den-det ve dönüşlü zamirleri çalış:",
@@ -3745,8 +3847,42 @@ export const grantraeetG1 = {
         "e": "**bliver + geçmiş zaman ortacı** (*bliver fældet*) **edilgen** çatıdır — **træerne** başına ne geldiğine odaklanır."
       },
       "gr1_v6": {
-        "p": "**lagde** (*at lægge*) fiilinin şimdiki zamanı nedir?",
-        "e": "*at lægge* (hareket) → **lægger** (şimdiki) → **lagde** (geçmiş) → **har lagt** (yakın geçmiş). (*at ligge → ligger → lå* fiilinin karşıtı.)"
+        "p": "**lå** (*at ligge*, cümle 6) ile **lagde** (*at lægge*, cümle 10) arasındaki fark nedir?",
+        "o": [
+          "'lå' (*at ligge*) bir yerde durmayı anlatır (**sneen** orada duruyordu), 'lagde' (*at lægge*) ise aktif bir hareketi anlatır (**mændene** **træet** yatırdı)",
+          "'lagde' şimdiki zaman, 'lå' ise aynı fiilin geçmiş zamanıdır",
+          "'lå' yalnızca insanlar için, 'lagde' yalnızca **sne** için kullanılır",
+          "Hiçbir fark yoktur — bu iki kelime her zaman birbirinin yerine kullanılabilir"
+        ],
+        "e": "*at ligge → ligger → **lå** → har ligget* (konum, nesnesiz) ile *at lægge → lægger → **lagde** → har lagt* (nesneli hareket: *lagde det*)."
+      },
+      "gr1_v7": {
+        "p": "Sahne 1'deki bu fiillerden hangisi **şimdiki zamanda** (tam şu anda oluyor)?",
+        "e": "**sker** (*at ske* fiilinden) **-r** ile biter ve **şimdiki zamandadır** — tıpkı çocukların alıntısındaki *er* gibi. *stod, voksede* ve *fældede* geçmiş zamandadır."
+      },
+      "gr1_v8": {
+        "p": "*at vokse* fiilinin düzenli geçmiş zamanı nedir?",
+        "e": "1. grup fiiller geçmiş zamanda **-ede** alır: *at vokse → vokser → **voksede*** (tıpkı *sukkede, lyttede, fældede* gibi)."
+      },
+      "gr1_v9": {
+        "p": "Cümle 5'te: Dancada bir kip fiilinden (*kunne, ville, skulle*) sonra hangi fiil biçimi gelir?",
+        "o": [
+          "*at* olmadan mastar (*ville være, kunne lide*)",
+          "*-r* ile şimdiki zaman (*ville er, kunne lider*)",
+          "*at* ile mastar (*ville at være*)",
+          "Geçmiş zaman (*ville var, kunne led*)"
+        ],
+        "e": "Danca kip fiillerinden (*kan/kunne, vil/ville, skal/skulle, må/måtte*) sonra gelen fiil her zaman ***at* olmadan mastar** biçimindedir: **ville være**, **kunne lide**, **kunne se**."
+      },
+      "gr1_v10": {
+        "p": "Cümle 7'de: **grantræet** tam şu anda bir dilek ifade ederken neden »Åh, bare jeg var et stort træ! Så kunne jeg se…« cümlesinde **geçmiş zaman** (*var, kunne*) kullanıyor?",
+        "o": [
+          "Dancada *bare* / *hvis* ile kullanılan geçmiş zaman, gerçek dışı veya varsayımsal bir dileği ifade eder — **træet** henüz büyük DEĞİLDİR",
+          "Çünkü **grantræet** geçen hafta zaten büyüktü",
+          "Çünkü 'var' ve 'kunne' şimdiki zaman biçimleridir",
+          "Çünkü ünlem işaretinden sonra her zaman geçmiş zaman kullanılır"
+        ],
+        "e": "Dancada geçmiş zaman yalnızca geçmiş için değil, **gerçek dışı dilekler ve varsayımlar** için de kullanılır (*bare jeg **var** … så **kunne** jeg …*)."
       },
       "gr1_a1": {
         "p": "**smukt** ve **stort** neden **-t** alır da *en god plads* içindeki **god** almaz?",

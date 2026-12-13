@@ -38,7 +38,7 @@ export const grantraeetG4 = {
     "catDescs": {
       "s1_detektiv": "观察森林插图中的三个时间画格，并用丹麦语回答：",
       "s1_substantiver": "在场景 1 中练习名词，从词性与变格到复合名词、无冠词名词与定指形式：",
-      "s1_verber": "使用上方的时间轴，练习场景 1 中的过去时、现在完成时、现在时、祈使语气和被动语态：",
+      "s1_verber": "使用上方的时间轴，练习场景 1 中的现在时、过去时、情态动词、现在完成时、被动语态和愿望表达：",
       "s1_adjektiver": "使用上方的形容词图表，练习场景 1 中的原形、-t、-e 和比较级：",
       "s1_adverbier": "使用上方的 4 种功能图表（地点、时间、程度与方式、小词）练习场景 1：",
       "s1_pronominer": "在场景 1 和新句子中练习主格与宾格、den 与 det 以及反身代词：",
@@ -217,8 +217,42 @@ export const grantraeetG4 = {
         "e": "**bliver + 过去分词** (*bliver fældet*) 是**被动语态**——聚焦于发生在 **træerne** 身上的动作。"
       },
       "gr1_v6": {
-        "p": "**lagde** (*at lægge*) 的现在时是什么？",
-        "e": "*at lægge*（放置动作）→ **lægger**（现在时）→ **lagde**（过去时）→ **har lagt**（现在完成时）。（与 *at ligge → ligger → lå* 相对。）"
+        "p": "**lå**（*at ligge*，第 6 句）和 **lagde**（*at lægge*，第 10 句）有什么区别？",
+        "o": [
+          "'lå'（*at ligge*）描述停留在原地（**sneen** 躺在那里），而 'lagde'（*at lægge*）描述主动放置的动作（**mændene** 放下了 **træet**）",
+          "'lagde' 是现在时，而 'lå' 是同一个动词的过去时",
+          "'lå' 只用于人，而 'lagde' 只用于 **sne**",
+          "没有区别——这两个词总是可以互换"
+        ],
+        "e": "*at ligge → ligger → **lå** → har ligget*（表示位置，无宾语）对比 *at lægge → lægger → **lagde** → har lagt*（表示带宾语的动作：*lagde det*）。"
+      },
+      "gr1_v7": {
+        "p": "场景 1 中的这些动词里，哪一个是**现在时**（此刻正在发生）？",
+        "e": "**sker**（来自 *at ske*）以 **-r** 结尾，是**现在时**——就像孩子们引语中的 *er* 一样。*stod, voksede* 和 *fældede* 都是过去时。"
+      },
+      "gr1_v8": {
+        "p": "*at vokse* 的规则过去时是什么？",
+        "e": "第 1 组动词在过去时词尾加 **-ede**：*at vokse → vokser → **voksede***（就像 *sukkede, lyttede, fældede* 一样）。"
+      },
+      "gr1_v9": {
+        "p": "在第 5 句中：丹麦语的情态动词（*kunne, ville, skulle*）后面接什么动词形式？",
+        "o": [
+          "不带 *at* 的不定式（*ville være, kunne lide*）",
+          "带 *-r* 的现在时（*ville er, kunne lider*）",
+          "带 *at* 的不定式（*ville at være*）",
+          "过去时（*ville var, kunne led*）"
+        ],
+        "e": "在丹麦语情态动词（*kan/kunne, vil/ville, skal/skulle, må/måtte*）之后，下一个动词总是使用**不带 *at* 的不定式**：**ville være**、**kunne lide**、**kunne se**。"
+      },
+      "gr1_v10": {
+        "p": "在第 7 句中：为什么 **grantræet** 在表达此刻的愿望 »Åh, bare jeg var et stort træ! Så kunne jeg se…« 时使用了**过去时**（*var, kunne*）？",
+        "o": [
+          "在丹麦语中，过去时与 *bare* / *hvis* 连用，表达非现实或假设的愿望——**træet** 现在还不够高大",
+          "因为 **grantræet** 上周就已经很高大了",
+          "因为 'var' 和 'kunne' 是现在时形式",
+          "因为在感叹号后面总是使用过去时"
+        ],
+        "e": "在丹麦语中，过去时不仅用于过去的时间，也用于**非现实的愿望和假设**（*bare jeg **var** … så **kunne** jeg …*）。"
       },
       "gr1_a1": {
         "p": "为什么 **smukt** 和 **stort** 加 **-t**，而 *en god plads* 中的 **god** 不加？",
@@ -1214,7 +1248,7 @@ export const grantraeetG4 = {
     "catDescs": {
       "s1_detektiv": "Hãy nhìn vào ba khung thời gian trong bức tranh khu rừng và trả lời bằng tiếng Đan Mạch:",
       "s1_substantiver": "Luyện tập danh từ trong Cảnh 1 từ giống và biến cách đến danh từ ghép, danh từ không mạo từ và dạng xác định:",
-      "s1_verber": "Dùng trục thời gian phía trên để luyện thì quá khứ, hiện tại hoàn thành, hiện tại, mệnh lệnh và bị động trong Cảnh 1:",
+      "s1_verber": "Dùng trục thời gian phía trên để luyện thì hiện tại, quá khứ, động từ khuyết thiếu, hiện tại hoàn thành, bị động và câu ước trong Cảnh 1:",
       "s1_adjektiver": "Dùng sơ đồ tính từ phía trên để luyện dạng nguyên thể, -t, -e và so sánh trong Cảnh 1:",
       "s1_adverbier": "Dùng sơ đồ 4 vai trò phía trên (Nơi chốn, Thời gian, Mức độ & cách thức, Từ nhỏ) trong Cảnh 1:",
       "s1_pronominer": "Luyện chủ ngữ vs. tân ngữ, den vs. det và đại từ phản thân trong Cảnh 1 và các câu mới:",
@@ -1393,8 +1427,42 @@ export const grantraeetG4 = {
         "e": "**bliver + quá khứ phân từ** (*bliver fældet*) là **thể bị động** — tập trung vào điều xảy ra VỚI **træerne**."
       },
       "gr1_v6": {
-        "p": "Dạng thì hiện tại của **lagde** (*at lægge*) là gì?",
-        "e": "*at lægge* (hành động đặt) → **lægger** (hiện tại) → **lagde** (quá khứ) → **har lagt** (hiện tại hoàn thành). (Đối lập với *at ligge → ligger → lå*.)"
+        "p": "Sự khác nhau giữa **lå** (*at ligge*, câu 6) và **lagde** (*at lægge*, câu 10) là gì?",
+        "o": [
+          "'lå' (*at ligge*) diễn tả việc nằm yên tại chỗ (**sneen** nằm ở đó), còn 'lagde' (*at lægge*) diễn tả hành động chủ động đặt để (**mændene** đã đặt **træet**)",
+          "'lagde' là thì hiện tại, còn 'lå' là thì quá khứ của cùng một động từ",
+          "'lå' chỉ dùng cho người, còn 'lagde' chỉ dùng cho **sne**",
+          "Không có sự khác nhau — hai từ này luôn có thể thay thế cho nhau"
+        ],
+        "e": "*at ligge → ligger → **lå** → har ligget* (vị trí, không có tân ngữ) đối lập với *at lægge → lægger → **lagde** → har lagt* (hành động di chuyển có tân ngữ: *lagde det*)."
+      },
+      "gr1_v7": {
+        "p": "Động từ nào sau đây trong Cảnh 1 ở **thì hiện tại** (đang xảy ra ngay lúc này)?",
+        "e": "**sker** (từ *at ske*) kết thúc bằng **-r** và ở **thì hiện tại** — giống như *er* trong lời thoại của bọn trẻ. *stod, voksede* và *fældede* đều ở thì quá khứ."
+      },
+      "gr1_v8": {
+        "p": "Thì quá khứ có quy tắc của *at vokse* là gì?",
+        "e": "Các động từ nhóm 1 thêm **-ede** ở thì quá khứ: *at vokse → vokser → **voksede*** (giống như *sukkede, lyttede, fældede*)."
+      },
+      "gr1_v9": {
+        "p": "Trong câu 5: dạng động từ nào đứng sau động từ khuyết thiếu (*kunne, ville, skulle*) trong tiếng Đan Mạch?",
+        "o": [
+          "Nguyên mẫu không có *at* (*ville være, kunne lide*)",
+          "Thì hiện tại có *-r* (*ville er, kunne lider*)",
+          "Nguyên mẫu có *at* (*ville at være*)",
+          "Thì quá khứ (*ville var, kunne led*)"
+        ],
+        "e": "Sau các động từ khuyết thiếu tiếng Đan Mạch (*kan/kunne, vil/ville, skal/skulle, må/måtte*), động từ tiếp theo luôn ở dạng **nguyên mẫu không có *at***: **ville være**, **kunne lide**, **kunne se**."
+      },
+      "gr1_v10": {
+        "p": "Trong câu 7: tại sao **grantræet** lại dùng **thì quá khứ** (*var, kunne*) trong câu »Åh, bare jeg var et stort træ! Så kunne jeg se…« khi đang bày tỏ một điều ước ngay lúc này?",
+        "o": [
+          "Trong tiếng Đan Mạch, thì quá khứ đi với *bare* / *hvis* diễn tả một điều ước không có thật hoặc giả định — **træet** vẫn CHƯA cao lớn",
+          "Vì **grantræet** đã cao lớn từ tuần trước rồi",
+          "Vì 'var' và 'kunne' là các dạng thì hiện tại",
+          "Vì sau dấu chấm than luôn phải dùng thì quá khứ"
+        ],
+        "e": "Trong tiếng Đan Mạch, thì quá khứ không chỉ dùng cho thời gian trong quá khứ mà còn dùng cho **những điều ước không có thật và giả định** (*bare jeg **var** … så **kunne** jeg …*)."
       },
       "gr1_a1": {
         "p": "Tại sao **smukt** và **stort** thêm **-t**, còn **god** trong *en god plads* thì không?",
@@ -2390,7 +2458,7 @@ export const grantraeetG4 = {
     "catDescs": {
       "s1_detektiv": "ดูภาพวาดป่าทั้งสามช่วงเวลา แล้วตอบเป็นภาษาเดนมาร์ก:",
       "s1_substantiver": "ฝึกคำนามในฉากที่ 1 ตั้งแต่เพศและการผันรูป ไปจนถึงคำนามประสม คำนามไม่ใช้คำนำหน้า และรูปชี้เฉพาะ:",
-      "s1_verber": "ใช้เส้นเวลาด้านบนเพื่อฝึกอดีตกาล ปัจจุบันกาลสมบูรณ์ ปัจจุบันกาล ประโยคคำสั่ง และรูปถูกกระทำในฉากที่ 1:",
+      "s1_verber": "ใช้เส้นเวลาด้านบนเพื่อฝึกปัจจุบันกาล อดีตกาล กริยาช่วย ปัจจุบันกาลสมบูรณ์ รูปถูกกระทำ และประโยคแสดงความปรารถนาในฉากที่ 1:",
       "s1_adjektiver": "ใช้แผนภาพคำคุณศัพท์ด้านบนเพื่อฝึกรูปเดิม, -t, -e และการเปรียบเทียบในฉากที่ 1:",
       "s1_adverbier": "ใช้แผนภาพ 4 บทบาทด้านบน (สถานที่, เวลา, ระดับและลักษณะ, คำเล็กๆ) ในฉากที่ 1:",
       "s1_pronominer": "ฝึกประธานเทียบกับกรรม, den เทียบกับ det และสรรพนามสะท้อนในฉากที่ 1 และประโยคใหม่:",
@@ -2569,8 +2637,42 @@ export const grantraeetG4 = {
         "e": "**bliver + กริยาช่อง 3** (*bliver fældet*) คือ **รูปถูกกระทำ (passive)** — เน้นสิ่งที่เกิดขึ้นกับ **træerne**"
       },
       "gr1_v6": {
-        "p": "รูปปัจจุบันกาลของ **lagde** (*at lægge*) คืออะไร?",
-        "e": "*at lægge* (การวาง) → **lægger** (ปัจจุบัน) → **lagde** (อดีต) → **har lagt** (ปัจจุบันสมบูรณ์) (ตรงข้ามกับ *at ligge → ligger → lå*)"
+        "p": "ความแตกต่างระหว่าง **lå** (*at ligge*, ประโยคที่ 6) และ **lagde** (*at lægge*, ประโยคที่ 10) คืออะไร?",
+        "o": [
+          "'lå' (*at ligge*) อธิบายการอยู่นิ่งกับที่ (**sneen** ปกคลุมอยู่ตรงนั้น) ส่วน 'lagde' (*at lægge*) อธิบายการกระทำที่เคลื่อนย้าย (**mændene** วาง **træet**)",
+          "'lagde' เป็นปัจจุบันกาล และ 'lå' เป็นอดีตกาลของกริยาตัวเดียวกัน",
+          "'lå' ใช้กับคนเท่านั้น และ 'lagde' ใช้กับ **sne** เท่านั้น",
+          "ไม่มีความแตกต่าง — ทั้งสองคำสามารถใช้แทนกันได้เสมอ"
+        ],
+        "e": "*at ligge → ligger → **lå** → har ligget* (ตำแหน่งที่ตั้ง ไม่มีกรรม) เทียบกับ *at lægge → lægger → **lagde** → har lagt* (การเคลื่อนย้ายที่มีกรรม: *lagde det*)"
+      },
+      "gr1_v7": {
+        "p": "กริยาข้อใดต่อไปนี้จากฉากที่ 1 อยู่ใน **ปัจจุบันกาล** (กำลังเกิดขึ้นตอนนี้)?",
+        "e": "**sker** (จาก *at ske*) ลงท้ายด้วย **-r** และอยู่ใน **ปัจจุบันกาล** — เช่นเดียวกับ *er* ในคำพูดของเด็กๆ ส่วน *stod, voksede* และ *fældede* เป็นอดีตกาล"
+      },
+      "gr1_v8": {
+        "p": "รูปอดีตกาลปกติของ *at vokse* คืออะไร?",
+        "e": "กริยากลุ่มที่ 1 เติม **-ede** ในอดีตกาล: *at vokse → vokser → **voksede*** (เช่นเดียวกับ *sukkede, lyttede, fældede*)"
+      },
+      "gr1_v9": {
+        "p": "ในประโยคที่ 5: รูปกริยาแบบใดที่ตามหลังกริยาช่วย (*kunne, ville, skulle*) ในภาษาเดนมาร์ก?",
+        "o": [
+          "กริยาพื้นฐานโดยไม่มี *at* (*ville være, kunne lide*)",
+          "ปัจจุบันกาลที่เติม *-r* (*ville er, kunne lider*)",
+          "กริยาพื้นฐานที่มี *at* (*ville at være*)",
+          "อดีตกาล (*ville var, kunne led*)"
+        ],
+        "e": "หลังกริยาช่วยในภาษาเดนมาร์ก (*kan/kunne, vil/ville, skal/skulle, må/måtte*) กริยาตัวถัดไปจะอยู่ในรูป **กริยาพื้นฐานโดยไม่มี *at*** เสมอ: **ville være**, **kunne lide**, **kunne se**"
+      },
+      "gr1_v10": {
+        "p": "ในประโยคที่ 7: ทำไม **grantræet** จึงใช้ **อดีตกาล** (*var, kunne*) ในประโยค »Åh, bare jeg var et stort træ! Så kunne jeg se…« เมื่อแสดงความปรารถนาในตอนนี้?",
+        "o": [
+          "ในภาษาเดนมาร์ก อดีตกาลคู่กับ *bare* / *hvis* แสดงความปรารถนาที่ไม่เป็นจริงหรือเรื่องสมมติ — **træet** ยังไม่สูงใหญ่",
+          "เพราะ **grantræet** สูงใหญ่อยู่แล้วตั้งแต่สัปดาห์ที่แล้ว",
+          "เพราะ 'var' และ 'kunne' เป็นรูปปัจจุบันกาล",
+          "เพราะหลังเครื่องหมายอัศเจรีย์ต้องใช้อดีตกาลเสมอ"
+        ],
+        "e": "ในภาษาเดนมาร์ก อดีตกาลไม่ได้ใช้สำหรับเวลาในอดีตเท่านั้น แต่ยังใช้สำหรับ **ความปรารถนาที่ไม่เป็นจริงและเรื่องสมมติ** ด้วย (*bare jeg **var** … så **kunne** jeg …*)"
       },
       "gr1_a1": {
         "p": "ทำไม **smukt** และ **stort** จึงเติม **-t** แต่ **god** ใน *en god plads* ไม่เติม?",
@@ -3566,7 +3668,7 @@ export const grantraeetG4 = {
     "catDescs": {
       "s1_detektiv": "जङ्गलको चित्रमा भएका तीनवटा समय खण्डहरू हेर्नुहोस् र डेनिसमा उत्तर दिनुहोस्:",
       "s1_substantiver": "दृश्य १ मा लिङ्ग र रूपान्तरणदेखि संयुक्त नाम, आर्टिकलबिनाका नाम र निश्चित रूपसम्म नामहरूको अभ्यास गर्नुहोस्:",
-      "s1_verber": "दृश्य १ मा भूतकाल, पूर्ण वर्तमान, वर्तमान, आज्ञार्थक र कर्मवाच्य अभ्यास गर्न माथिको समयरेखा प्रयोग गर्नुहोस्:",
+      "s1_verber": "दृश्य १ मा वर्तमान काल, भूतकाल, सहायक क्रिया (modal verbs), पूर्ण वर्तमान, कर्मवाच्य र इच्छा अभिव्यक्ति अभ्यास गर्न माथिको समयरेखा प्रयोग गर्नुहोस्:",
       "s1_adjektiver": "दृश्य १ मा मूल रूप, -t, -e र तुलना अभ्यास गर्न माथिको विशेषण चित्र प्रयोग गर्नुहोस्:",
       "s1_adverbier": "दृश्य १ मा माथिको ४-भूमिका चित्र (स्थान, समय, मात्रा र तरिका, साना शब्द) प्रयोग गर्नुहोस्:",
       "s1_pronominer": "दृश्य १ र नयाँ वाक्यहरूमा कर्ता बनाम कर्म, den बनाम det र निजवाचक सर्वनाम अभ्यास गर्नुहोस्:",
@@ -3745,8 +3847,42 @@ export const grantraeetG4 = {
         "e": "**bliver + भूत कृदन्त** (*bliver fældet*) **कर्मवाच्य** हो — जसले **træerne** माथि हुने काममा ध्यान केन्द्रित गर्छ।"
       },
       "gr1_v6": {
-        "p": "**lagde** (*at lægge*) को वर्तमान काल के हो?",
-        "e": "*at lægge* (राख्ने चाल) → **lægger** (वर्तमान) → **lagde** (भूत) → **har lagt** (पूर्ण वर्तमान)। (*at ligge → ligger → lå* को विपरीत।)"
+        "p": "**lå** (*at ligge*, वाक्य ६) र **lagde** (*at lægge*, वाक्य १०) बीच के फरक छ?",
+        "o": [
+          "'lå' (*at ligge*) ले एकै ठाउँमा रहनु बुझाउँछ (**sneen** त्यहाँ थियो), जबकि 'lagde' (*at lægge*) ले सक्रिय रूपमा राख्ने कार्य बुझाउँछ (**mændene** ले **træet** राखे)",
+          "'lagde' वर्तमान काल हो, र 'lå' एउटै क्रियाको भूतकाल हो",
+          "'lå' मानिसका लागि मात्र प्रयोग हुन्छ, र 'lagde' **sne** का लागि मात्र प्रयोग हुन्छ",
+          "कुनै फरक छैन — यी दुई शब्द सधैँ एकअर्काको सट्टा प्रयोग गर्न सकिन्छ"
+        ],
+        "e": "*at ligge → ligger → **lå** → har ligget* (स्थान, कर्म बिना) बनाम *at lægge → lægger → **lagde** → har lagt* (कर्मसहितको कार्य/चाल: *lagde det*)।"
+      },
+      "gr1_v7": {
+        "p": "दृश्य १ का यी क्रियाहरूमध्ये कुन **वर्तमान काल** (अहिले भइरहेको) मा छ?",
+        "e": "**sker** (*at ske* बाट) **-r** मा टुङ्गिन्छ र **वर्तमान काल** मा छ — बालबालिकाको उद्धरणमा रहेको *er* जस्तै। *stod, voksede*, र *fældede* भूतकाल हुन्।"
+      },
+      "gr1_v8": {
+        "p": "*at vokse* को नियमित भूतकाल के हो?",
+        "e": "समूह १ का क्रियाहरूले भूतकालमा **-ede** लिन्छन्: *at vokse → vokser → **voksede*** (*sukkede, lyttede, fældede* जस्तै)।"
+      },
+      "gr1_v9": {
+        "p": "वाक्य ५ मा: डेनिसमा सहायक क्रिया (*kunne, ville, skulle*) पछि कुन क्रिया रूप आउँछ?",
+        "o": [
+          "*at* बिनाको मूल रूप (*ville være, kunne lide*)",
+          "*-r* सहितको वर्तमान काल (*ville er, kunne lider*)",
+          "*at* सहितको मूल रूप (*ville at være*)",
+          "भूतकाल (*ville var, kunne led*)"
+        ],
+        "e": "डेनिस सहायक क्रियाहरू (*kan/kunne, vil/ville, skal/skulle, må/måtte*) पछि आउने क्रिया सधैँ ***at* बिनाको मूल रूप (infinitive)** मा हुन्छ: **ville være**, **kunne lide**, **kunne se**।"
+      },
+      "gr1_v10": {
+        "p": "वाक्य ७ मा: अहिलेको इच्छा व्यक्त गर्दा **grantræet** ले »Åh, bare jeg var et stort træ! Så kunne jeg se…« मा किन **भूतकाल** (*var, kunne*) प्रयोग गर्छ?",
+        "o": [
+          "डेनिसमा *bare* / *hvis* सँगको भूतकालले अवास्तविक वा काल्पनिक इच्छा व्यक्त गर्छ — **træet** अझै अग्लो भएको छैन",
+          "किनभने **grantræet** गत हप्ता नै अग्लो भइसकेको थियो",
+          "किनभने 'var' र 'kunne' वर्तमान कालका रूप हुन्",
+          "किनभने विस्मयादिबोधक चिह्नपछि सधैँ भूतकाल प्रयोग गरिन्छ"
+        ],
+        "e": "डेनिसमा भूतकाल विगतको समयका लागि मात्र होइन, **अवास्तविक इच्छा र काल्पनिक अवस्था** का लागि पनि प्रयोग हुन्छ (*bare jeg **var** … så **kunne** jeg …*)।"
       },
       "gr1_a1": {
         "p": "**smukt** र **stort** मा किन **-t** लाग्छ, जबकि *en god plads* को **god** मा लाग्दैन?",

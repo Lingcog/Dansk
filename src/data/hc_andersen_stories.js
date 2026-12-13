@@ -9594,13 +9594,67 @@ export const hcAndersenStories = [
                         "title": "Verber: Tider, bydeform & passiv",
                         "badge": "Verbernes tider",
                         "icon": "",
-                        "desc": "Brug tidslinjen ovenfor til at træne datid, førnutid, nutid, bydeform og passiv i Scene 1:",
-                        "descEn": "Use the timeline above to practice past, present perfect, present, imperative, and passive in Scene 1:",
+                        "desc": "Brug tidslinjen ovenfor til at træne nutid, datid, modalverber, førnutid, passiv og ønsker i Scene 1:",
+                        "descEn": "Use the timeline above to practice present, past, modal verbs, present perfect, passive, and wishes in Scene 1:",
                         "questions": [
+                            {
+                                "id": "gr1_v7",
+                                "line": 9,
+                                "badge": "1/10 · Nutid (-r / er)",
+                                "prompt": "I sætning 4 og 9 står der: »Nej, hvor **er** det lille og sødt!« og »Hvad **sker** der så?« Hvilket af disse verber fra scenen står i **nutid** (sker lige nu)?",
+                                "promptEn": "Which of these verbs from Scene 1 is in the **present tense** (happening right now)?",
+                                "options": [
+                                    "sker",
+                                    "stod",
+                                    "voksede",
+                                    "fældede"
+                                ],
+                                "correct": 0,
+                                "explanation": "**sker** (fra *at ske*) ender på **-r** og står i **nutid** — ligesom *er* i børnenes replik. *stod, voksede* og *fældede* er datid.",
+                                "explanationEn": "**sker** (from *at ske*) ends in **-r** and is in the **present tense** — just like *er* in the children's quote. *stod, voksede*, and *fældede* are past tense."
+                            },
+                            {
+                                "id": "gr1_v8",
+                                "line": 2,
+                                "badge": "2/10 · Regelmæssig datid (-ede)",
+                                "prompt": "I scenen møder vi regelmæssige verber som **voksede**, **sukkede**, **lyttede** og **fældede**. Hvad er datid af *at vokse*?",
+                                "promptEn": "What is the regular past tense of *at vokse*?",
+                                "options": [
+                                    "voksede",
+                                    "vokser",
+                                    "har vokset",
+                                    "vokse"
+                                ],
+                                "correct": 0,
+                                "explanation": "Gruppe 1-verber får **-ede** i datid: *at vokse → vokser → **voksede*** (og *sukkede, lyttede, fældede*).",
+                                "explanationEn": "Group 1 verbs take **-ede** in the past tense: *at vokse → vokser → **voksede*** (just like *sukkede, lyttede, fældede*)."
+                            },
+                            {
+                                "id": "gr1_v9",
+                                "line": 5,
+                                "badge": "3/10 · Modalverbum + infinitiv",
+                                "prompt": "I sætning 5 står der: »Det **kunne** grantræet slet ikke **lide** … for det **ville være** stort.« Hvilken form står verbet i efter et modalverbum (*kunne, ville, skulle*)?",
+                                "promptEn": "In sentence 5: which verb form follows a modal verb (*kunne, ville, skulle*) in Danish?",
+                                "options": [
+                                    "Infinitiv uden 'at' (ville være, kunne lide)",
+                                    "Nutid med -r (ville er, kunne lider)",
+                                    "Infinitiv med 'at' (ville at være)",
+                                    "Datid (ville var, kunne led)"
+                                ],
+                                "optionsEn": [
+                                    "Infinitive without *at* (*ville være, kunne lide*)",
+                                    "Present tense with *-r* (*ville er, kunne lider*)",
+                                    "Infinitive with *at* (*ville at være*)",
+                                    "Past tense (*ville var, kunne led*)"
+                                ],
+                                "correct": 0,
+                                "explanation": "Efter danske modalverber (*kan/kunne, vil/ville, skal/skulle, må/måtte*) står næste verbum altid i **infinitiv uden *at***: **ville være**, **kunne lide**, **kunne se**.",
+                                "explanationEn": "After Danish modal verbs (*kan/kunne, vil/ville, skal/skulle, må/måtte*), the next verb always takes the **infinitive without *at***: **ville være**, **kunne lide**, **kunne se**."
+                            },
                             {
                                 "id": "gr1_v1",
                                 "line": 1,
-                                "badge": "Tid: Datid (← fortid)",
+                                "badge": "4/10 · Tid: Datid (← fortid)",
                                 "prompt": "I sætning 1–2 står der: »**stod**«, »**havde**« og »**voksede**«. Hvilken tid på tidslinjen står de i — og hvorfor?",
                                 "promptEn": "Which tense on the timeline are **stod**, **havde**, and **voksede** in — and why?",
                                 "options": [
@@ -9620,9 +9674,31 @@ export const hcAndersenStories = [
                                 "explanationEn": "**stod**, **havde**, and **voksede** are **past tense (datid)** — the storytelling tense on the left side of the timeline."
                             },
                             {
+                                "id": "gr1_v4",
+                                "line": 8,
+                                "badge": "5/10 · Bydeform (imperativ)",
+                                "prompt": "Solstrålerne siger: »**Glæd** dig over din ungdom!« Hvilken form er **Glæd**, og hvordan dannes den?",
+                                "promptEn": "What verb form is **Glæd**, and how is it formed?",
+                                "options": [
+                                    "Bydeform (opfordring) — man fjerner -e fra 'at glæde'",
+                                    "Datid — fordi det skete i går",
+                                    "Førnutid — fordi der mangler 'har'",
+                                    "Et substantiv i ental"
+                                ],
+                                "optionsEn": [
+                                    "Imperative (encouragement/command) — you remove -e from 'at glæde'",
+                                    "Past tense — because it happened yesterday",
+                                    "Present perfect — because 'har' is missing",
+                                    "A singular noun"
+                                ],
+                                "correct": 0,
+                                "explanation": "Dansk **bydeform** (imperativ) dannes ved at fjerne *-e* fra navnemåden: *at glæde → **Glæd** dig!*",
+                                "explanationEn": "Danish **imperative** is formed by removing *-e* from the infinitive: *at glæde → **Glæd** dig!*"
+                            },
+                            {
                                 "id": "gr1_v2",
                                 "line": 4,
-                                "badge": "Datid vs. nutid i replik",
+                                "badge": "6/10 · Datid vs. nutid i replik",
                                 "prompt": "Børnene **sagde**: »Nej, hvor **er** det lille og sødt!« Hvorfor skifter teksten fra **sagde** til **er**?",
                                 "promptEn": "Why does the text switch from **sagde** to **er**?",
                                 "options": [
@@ -9645,7 +9721,7 @@ export const hcAndersenStories = [
                                 "id": "gr1_v3",
                                 "line": 9,
                                 "visualAnchor": "gr_s1_graaspurve_trae",
-                                "badge": "Tid: Førnutid (bro til NU)",
+                                "badge": "7/10 · Tid: Førnutid (bro til NU)",
                                 "prompt": "Gråspurvene svarer: »Ja, mere **har** vi ikke **set**.« Hvad udtrykker **har set** (førnutid) her?",
                                 "promptEn": "What does **har set** (present perfect) express here?",
                                 "options": [
@@ -9665,32 +9741,32 @@ export const hcAndersenStories = [
                                 "explanationEn": "**Present perfect** (*har set*) builds a bridge from the past up to **NOW**."
                             },
                             {
-                                "id": "gr1_v4",
-                                "line": 8,
-                                "badge": "Bydeform (imperativ)",
-                                "prompt": "Solstrålerne siger: »**Glæd** dig over din ungdom!« Hvilken form er **Glæd**, og hvordan dannes den?",
-                                "promptEn": "What verb form is **Glæd**, and how is it formed?",
+                                "id": "gr1_v6",
+                                "line": 10,
+                                "badge": "8/10 · Stilstand vs. handling (lå / lagde)",
+                                "prompt": "I sætning 6 står der »Om vinteren **lå** sneen hvid og kold«, og i sætning 10 »mændene … **lagde** det på en stor vogn«. Hvad er forskellen på **lå** (*at ligge*) og **lagde** (*at lægge*)?",
+                                "promptEn": "What is the difference between **lå** (*at ligge*, sentence 6) and **lagde** (*at lægge*, sentence 10)?",
                                 "options": [
-                                    "Bydeform (opfordring) — man fjerner -e fra 'at glæde'",
-                                    "Datid — fordi det skete i går",
-                                    "Førnutid — fordi der mangler 'har'",
-                                    "Et substantiv i ental"
+                                    "'lå' (at ligge) beskriver stilstand (sneen lå der), mens 'lagde' (at lægge) beskriver en aktiv bevægelse (mændene lagde træet)",
+                                    "'lagde' er nutid, og 'lå' er datid af samme verbum",
+                                    "'lå' bruges kun om mennesker, og 'lagde' bruges kun om sne",
+                                    "Der er ingen forskel — ordene kan altid byttes om"
                                 ],
                                 "optionsEn": [
-                                    "Imperative (encouragement/command) — you remove -e from 'at glæde'",
-                                    "Past tense — because it happened yesterday",
-                                    "Present perfect — because 'har' is missing",
-                                    "A singular noun"
+                                    "'lå' (*at ligge*) describes staying in place (**sneen** lay there), while 'lagde' (*at lægge*) describes an active movement (**mændene** laid **træet**)",
+                                    "'lagde' is present tense, and 'lå' is past tense of the same verb",
+                                    "'lå' is only used about people, and 'lagde' is only used about **sne**",
+                                    "There is no difference — the two words are always interchangeable"
                                 ],
                                 "correct": 0,
-                                "explanation": "Dansk **bydeform** (imperativ) dannes ved at fjerne *-e* fra navnemåden: *at glæde → **Glæd** dig!*",
-                                "explanationEn": "Danish **imperative** is formed by removing *-e* from the infinitive: *at glæde → **Glæd** dig!*"
+                                "explanation": "*at ligge → ligger → **lå** → har ligget* (stilstand — intet objekt) modsat *at lægge → lægger → **lagde** → har lagt* (bevægelse med objekt: *lagde det*).",
+                                "explanationEn": "*at ligge → ligger → **lå** → har ligget* (location, no object) vs. *at lægge → lægger → **lagde** → har lagt* (movement with an object: *lagde det*)."
                             },
                             {
                                 "id": "gr1_v5",
                                 "line": 9,
                                 "visualAnchor": "gr_s1_bliver_faeldet",
-                                "badge": "Passiv med 'bliver'",
+                                "badge": "9/10 · Passiv med 'bliver'",
                                 "prompt": "Gråspurvene fortæller, at »nogle træer **bliver fældet** og **pyntet**«. Hvad fokuserer passiv-formen på?",
                                 "promptEn": "What does the passive form **bliver fældet** and **pyntet** focus on?",
                                 "options": [
@@ -9710,20 +9786,27 @@ export const hcAndersenStories = [
                                 "explanationEn": "**bliver + past participle** (*bliver fældet*) is **passive** — focusing on what happens TO **træerne**."
                             },
                             {
-                                "id": "gr1_v6",
-                                "line": 10,
-                                "badge": "Uregelmæssig datid → nutid",
-                                "prompt": "Mændene fældede grantræet og **lagde** det på en vogn. Hvad hedder **lagde** (*at lægge*) i nutid?",
-                                "promptEn": "What is the present tense of **lagde** (*at lægge*)?",
+                                "id": "gr1_v10",
+                                "line": 7,
+                                "visualAnchor": "gr_s1_hvert_aar_voksede",
+                                "badge": "10/10 · Hypotetisk datid (uvirkeligt ønske)",
+                                "prompt": "I sætning 7 sukker grantræet: »Åh, bare jeg **var** et stort træ! Så **kunne** jeg **se** ud over hele verden.« Hvorfor bruger træet **datid** (*var, kunne*) om noget, det ønsker sig lige nu?",
+                                "promptEn": "In sentence 7: why does **grantræet** use **past tense** (*var, kunne*) in »Åh, bare jeg var et stort træ! Så kunne jeg se…« when expressing a wish right now?",
                                 "options": [
-                                    "lægger",
-                                    "ligger",
-                                    "lagdede",
-                                    "har lagt"
+                                    "På dansk bruges datid med 'bare' / 'hvis' om et uvirkeligt eller hypotetisk ønske — træet ER netop ikke stort endnu",
+                                    "Fordi grantræet allerede var stort i sidste uge",
+                                    "Fordi 'var' og 'kunne' er nutidsformer",
+                                    "Fordi man altid bruger datid efter udråbstegn"
+                                ],
+                                "optionsEn": [
+                                    "In Danish, past tense with *bare* / *hvis* expresses an unreal or hypothetical wish — **træet** is NOT tall yet",
+                                    "Because **grantræet** was already tall last week",
+                                    "Because 'var' and 'kunne' are present tense forms",
+                                    "Because you always use past tense after an exclamation mark"
                                 ],
                                 "correct": 0,
-                                "explanation": "*at lægge* (bevægelse) → **lægger** (nutid) → **lagde** (datid) → **har lagt** (førnutid). (Modsat *at ligge → ligger → lå*.)",
-                                "explanationEn": "*at lægge* (movement) → **lægger** (present) → **lagde** (past) → **har lagt** (present perfect). (Opposite of *at ligge → ligger → lå*.)"
+                                "explanation": "Datid bruges på dansk ikke kun om fortid, men også om **uvirkelige ønsker og hypoteser** (*bare jeg **var** … så **kunne** jeg …*).",
+                                "explanationEn": "In Danish, past tense is not only for past time, but also for **unreal wishes and hypotheticals** (*bare jeg **var** … så **kunne** jeg …*)."
                             }
                         ]
                     },

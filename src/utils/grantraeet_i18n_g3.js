@@ -38,7 +38,7 @@ export const grantraeetG3 = {
     "catDescs": {
       "s1_detektiv": "د ځنګل په انځور کې درې زماني تختو ته وګورئ او په ډنمارکي ځواب ورکړئ:",
       "s1_substantiver": "په ۱ صحنه کې اسمونه تمرین کړئ — له جنس او ګردان څخه تر مرکبو اسمونو، بې‌اداته اسمونو او معلومې بڼې پورې:",
-      "s1_verber": "پورتنۍ زماني کرښه وکاروئ ترڅو په ۱ صحنه کې تېره زمانه، نږدې تېره زمانه، اوسنۍ زمانه، امريه او مجهول تمرین کړئ:",
+      "s1_verber": "پورتنۍ زماني کرښه وکاروئ ترڅو په ۱ صحنه کې اوسنۍ زمانه، تېره زمانه، مرستندوی (موډال) فعلونه، نږدې تېره زمانه، مجهول او هیلې تمرین کړئ:",
       "s1_adjektiver": "پورتنی د صفتونو ډیاګرام وکاروئ ترڅو په ۱ صحنه کې اصلي بڼه، -t، -e او پرتله تمرین کړئ:",
       "s1_adverbier": "پورتنی د ۴ رولونو ډیاګرام وکاروئ (ځای، وخت، درجه او طریقه، کوچنۍ کلمې) په ۱ صحنه کې:",
       "s1_pronominer": "په ۱ صحنه او نویو جملو کې فاعلي او مفعولي ضمیرونه، den او det، او انعکاسي ضمیرونه تمرین کړئ:",
@@ -217,8 +217,42 @@ export const grantraeetG3 = {
         "e": "**bliver + مفعولي صفت** (*bliver fældet*) **مجهول** دی — پر دې تمرکز کوي چې پر **træerne** څه پېښېږي."
       },
       "gr1_v6": {
-        "p": "د **lagde** (*at lægge*) اوسنۍ زمانه کومه ده؟",
-        "e": "*at lægge* (حرکت) → **lægger** (اوسنۍ) → **lagde** (تېره) → **har lagt** (نږدې تېره). (د *at ligge → ligger → lå* برعکس.)"
+        "p": "د **lå** (*at ligge*، ۶ جمله) او **lagde** (*at lægge*، ۱۰ جمله) ترمنځ څه توپیر دی؟",
+        "o": [
+          "'lå' (*at ligge*) پر خپل ځای پاتې کېدل بیانوي (**sneen** هلته پرته وه)، په داسې حال کې چې 'lagde' (*at lægge*) یو فعال حرکت بیانوي (**mændene** **træet** کېښود)",
+          "'lagde' اوسنۍ زمانه ده، او 'lå' د هماغه فعل تېره زمانه ده",
+          "'lå' یوازې د خلکو لپاره کارول کېږي، او 'lagde' یوازې د **sne** لپاره کارول کېږي",
+          "هېڅ توپیر نشته — دواړه کلمې تل د یو بل پر ځای کارول کېدای شي"
+        ],
+        "e": "*at ligge → ligger → **lå** → har ligget* (ځای/موقعیت، بې مفعوله) په مقابل کې *at lægge → lægger → **lagde** → har lagt* (له مفعول سره حرکت: *lagde det*)."
+      },
+      "gr1_v7": {
+        "p": "له ۱ صحنې څخه کوم یو له دې فعلونو په **اوسنۍ زمانه** کې دی (همدا اوس پېښېږي)؟",
+        "e": "**sker** (له *at ske* څخه) په **-r** پای ته رسېږي او په **اوسنۍ زمانه** کې دی — لکه د ماشومانو په وینا کې *er*. *stod, voksede* او *fældede* په تېره زمانه کې دي."
+      },
+      "gr1_v8": {
+        "p": "د *at vokse* منظمې تېرې زمانې بڼه کومه ده؟",
+        "e": "د ۱ ګروپ فعلونه په تېره زمانه کې **-ede** اخلي: *at vokse → vokser → **voksede*** (لکه *sukkede, lyttede, fældede*)."
+      },
+      "gr1_v9": {
+        "p": "په ۵ جمله کې: په ډنمارکي کې له مرستندوی (موډال) فعل (*kunne, ville, skulle*) وروسته د فعل کومه بڼه راځي؟",
+        "o": [
+          "مصدر پرته له *at* څخه (*ville være, kunne lide*)",
+          "اوسنۍ زمانه له *-r* سره (*ville er, kunne lider*)",
+          "مصدر له *at* سره (*ville at være*)",
+          "تېره زمانه (*ville var, kunne led*)"
+        ],
+        "e": "په ډنمارکي کې له مرستندوی (موډال) فعلونو (*kan/kunne, vil/ville, skal/skulle, må/måtte*) وروسته، بل فعل تل **پرته له *at* څخه مصدر** اخلي: **ville være**، **kunne lide**، **kunne se**."
+      },
+      "gr1_v10": {
+        "p": "په ۷ جمله کې: ولې **grantræet** په »Åh, bare jeg var et stort træ! Så kunne jeg se…« کې **تېره زمانه** (*var, kunne*) کاروي کله چې همدا اوس یوه هیله څرګندوي؟",
+        "o": [
+          "په ډنمارکي کې له *bare* / *hvis* سره تېره زمانه یوه ناواقعه یا فرضي هیله څرګندوي — **træet** لا لوړ نه دی",
+          "ځکه **grantræet** لا تېره اونۍ هم لوړ و",
+          "ځکه 'var' او 'kunne' د اوسنۍ زمانې بڼې دي",
+          "ځکه له ندائیه نښې وروسته تل تېره زمانه کارول کېږي"
+        ],
+        "e": "په ډنمارکي کې تېره زمانه یوازې د تېر وخت لپاره نه ده، بلکې د **ناواقعو هیلو او فرضیو** لپاره هم کارول کېږي (*bare jeg **var** … så **kunne** jeg …*)."
       },
       "gr1_a1": {
         "p": "ولې **smukt** او **stort** پایله **-t** اخلي، خو **god** په *en god plads* کې یې نه اخلي؟",
@@ -1214,7 +1248,7 @@ export const grantraeetG3 = {
     "catDescs": {
       "s1_detektiv": "Посмотрите на три временные панели на иллюстрации леса и ответьте по-датски:",
       "s1_substantiver": "Тренируйте существительные в Сцене 1 — от рода и словоизменения до сложных существительных, существительных без артикля и определённости:",
-      "s1_verber": "Используйте временную шкалу выше, чтобы потренировать прошедшее время, перфект, настоящее время, повелительное наклонение и пассив в Сцене 1:",
+      "s1_verber": "Используйте временную шкалу выше, чтобы потренировать настоящее время, прошедшее время, модальные глаголы, перфект, пассив и желания в Сцене 1:",
       "s1_adjektiver": "Используйте диаграмму прилагательных выше, чтобы потренировать начальную форму, -t, -e и степени сравнения в Сцене 1:",
       "s1_adverbier": "Используйте диаграмму из 4 ролей выше (Место, Время, Степень и образ действия, Маленькие слова) в Сцене 1:",
       "s1_pronominer": "Потренируйте субъектные и объектные местоимения, den и det, а также возвратные местоимения в Сцене 1 и новых предложениях:",
@@ -1393,8 +1427,42 @@ export const grantraeetG3 = {
         "e": "**bliver + причастие прошедшего времени** (*bliver fældet*) — это **пассив**, акцентирующий внимание на том, что происходит С **træerne**."
       },
       "gr1_v6": {
-        "p": "Какова форма настоящего времени от **lagde** (*at lægge*)?",
-        "e": "*at lægge* (движение) → **lægger** (настоящее) → **lagde** (прошедшее) → **har lagt** (перфект). (В отличие от *at ligge → ligger → lå*.)"
+        "p": "В чём разница между **lå** (*at ligge*, предложение 6) и **lagde** (*at lægge*, предложение 10)?",
+        "o": [
+          "'lå' (*at ligge*) описывает нахождение на месте (**sneen** лежал там), а 'lagde' (*at lægge*) описывает активное действие/движение (**mændene** положили **træet**)",
+          "'lagde' — это настоящее время, а 'lå' — прошедшее время того же глагола",
+          "'lå' используется только для людей, а 'lagde' — только для **sne**",
+          "Разницы нет — эти два слова всегда взаимозаменяемы"
+        ],
+        "e": "*at ligge → ligger → **lå** → har ligget* (положение в пространстве, без дополнения) против *at lægge → lægger → **lagde** → har lagt* (движение с дополнением: *lagde det*)."
+      },
+      "gr1_v7": {
+        "p": "Какой из этих глаголов из Сцены 1 стоит в **настоящем времени** (происходит прямо сейчас)?",
+        "e": "**sker** (от *at ske*) оканчивается на **-r** и стоит в **настоящем времени** — точно так же, как *er* в реплике детей. *stod, voksede* и *fældede* — это прошедшее время."
+      },
+      "gr1_v8": {
+        "p": "Какая правильная форма прошедшего времени у глагола *at vokse*?",
+        "e": "Глаголы 1-й группы принимают окончание **-ede** в прошедшем времени: *at vokse → vokser → **voksede*** (точно так же, как *sukkede, lyttede, fældede*)."
+      },
+      "gr1_v9": {
+        "p": "В предложении 5: какая форма глагола следует за модальным глаголом (*kunne, ville, skulle*) в датском языке?",
+        "o": [
+          "Инфинитив без *at* (*ville være, kunne lide*)",
+          "Настоящее время с *-r* (*ville er, kunne lider*)",
+          "Инфинитив с *at* (*ville at være*)",
+          "Прошедшее время (*ville var, kunne led*)"
+        ],
+        "e": "После датских модальных глаголов (*kan/kunne, vil/ville, skal/skulle, må/måtte*) следующий глагол всегда стоит в **инфинитиве без *at***: **ville være**, **kunne lide**, **kunne se**."
+      },
+      "gr1_v10": {
+        "p": "В предложении 7: почему **grantræet** использует **прошедшее время** (*var, kunne*) в »Åh, bare jeg var et stort træ! Så kunne jeg se…«, выражая желание прямо сейчас?",
+        "o": [
+          "В датском прошедшее время с *bare* / *hvis* выражает нереальное или гипотетическое желание — **træet** ЕЩЁ НЕ высокое",
+          "Потому что **grantræet** уже было высоким на прошлой неделе",
+          "Потому что 'var' и 'kunne' — это формы настоящего времени",
+          "Потому что после восклицательного знака всегда используется прошедшее время"
+        ],
+        "e": "В датском прошедшее время используется не только для прошлого, но и для **нереальных желаний и гипотетических ситуаций** (*bare jeg **var** … så **kunne** jeg …*)."
       },
       "gr1_a1": {
         "p": "Почему **smukt** и **stort** имеют окончание **-t**, а **god** в *en god plads* — нет?",
@@ -2390,7 +2458,7 @@ export const grantraeetG3 = {
     "catDescs": {
       "s1_detektiv": "Подивіться на три часові панелі на ілюстрації лісу й дайте відповідь данською:",
       "s1_substantiver": "Тренуйте іменники у Сцені 1 — від роду та відмінювання до складних іменників, іменників без артикля та означеності:",
-      "s1_verber": "Скористайтеся часовою шкалою вище, щоб потренувати минулий час, перфект, теперішній час, наказовий спосіб і пасив у Сцені 1:",
+      "s1_verber": "Використовуйте часову шкалу вище, щоб потренувати теперішній час, минулий час, модальні дієслова, перфект, пасив і побажання в Сцені 1:",
       "s1_adjektiver": "Скористайтеся діаграмою прикметників вище, щоб потренувати початкову форму, -t, -e та ступені порівняння у Сцені 1:",
       "s1_adverbier": "Скористайтеся діаграмою з 4 ролей вище (Місце, Час, Ступінь і спосіб дії, Маленькі слова) у Сцені 1:",
       "s1_pronominer": "Потренуйте суб'єктні та об'єктні займенники, den і det, а також зворотні займенники у Сцені 1 та нових реченнях:",
@@ -2569,8 +2637,42 @@ export const grantraeetG3 = {
         "e": "**bliver + дієприкметник минулого часу** (*bliver fældet*) — це **пасив**, який фокусується на тому, що відбувається З **træerne**."
       },
       "gr1_v6": {
-        "p": "Якою є форма теперішнього часу від **lagde** (*at lægge*)?",
-        "e": "*at lægge* (рух) → **lægger** (теперішній) → **lagde** (минулий) → **har lagt** (перфект). (На відміну від *at ligge → ligger → lå*.)"
+        "p": "У чому різниця між **lå** (*at ligge*, речення 6) і **lagde** (*at lægge*, речення 10)?",
+        "o": [
+          "'lå' (*at ligge*) описує перебування на місці (**sneen** лежав там), тоді як 'lagde' (*at lægge*) описує активний рух (**mændene** поклали **træet**)",
+          "'lagde' — це теперішній час, а 'lå' — минулий час того самого дієслова",
+          "'lå' вживається лише щодо людей, а 'lagde' — лише щодо **sne**",
+          "Різниці немає — ці два слова завжди взаємозамінні"
+        ],
+        "e": "*at ligge → ligger → **lå** → har ligget* (розташування, без додатка) проти *at lægge → lægger → **lagde** → har lagt* (рух із додатком: *lagde det*)."
+      },
+      "gr1_v7": {
+        "p": "Яке з цих дієслів зі Сцени 1 стоїть у **теперішньому часі** (відбувається просто зараз)?",
+        "e": "**sker** (від *at ske*) закінчується на **-r** і стоїть у **теперішньому часі** — так само, як *er* у цитаті дітей. *stod, voksede* та *fældede* — це минулий час."
+      },
+      "gr1_v8": {
+        "p": "Якою є правильна форма минулого часу від *at vokse*?",
+        "e": "Дієслова 1-ї групи отримують **-ede** в минулому часі: *at vokse → vokser → **voksede*** (так само, як *sukkede, lyttede, fældede*)."
+      },
+      "gr1_v9": {
+        "p": "У реченні 5: яка форма дієслова стоїть після модального дієслова (*kunne, ville, skulle*) в данській мові?",
+        "o": [
+          "Інфінітив без *at* (*ville være, kunne lide*)",
+          "Теперішній час із *-r* (*ville er, kunne lider*)",
+          "Інфінітив із *at* (*ville at være*)",
+          "Минулий час (*ville var, kunne led*)"
+        ],
+        "e": "Після данських модальних дієслів (*kan/kunne, vil/ville, skal/skulle, må/måtte*) наступне дієслово завжди вживається в **інфінітиві без *at***: **ville være**, **kunne lide**, **kunne se**."
+      },
+      "gr1_v10": {
+        "p": "У реченні 7: чому **grantræet** вживає **минулий час** (*var, kunne*) у »Åh, bare jeg var et stort træ! Så kunne jeg se…«, коли висловлює бажання просто зараз?",
+        "o": [
+          "У данській минулий час із *bare* / *hvis* виражає нереальне або гіпотетичне бажання — **træet** ЩЕ НЕ високе",
+          "Тому що **grantræet** вже було високим минулого тижня",
+          "Тому що 'var' і 'kunne' — це форми теперішнього часу",
+          "Тому що після знака оклику завжди вживається минулий час"
+        ],
+        "e": "У данській минулий час служить не лише для минулого, а й для **нереальних бажань і гіпотетичних ситуацій** (*bare jeg **var** … så **kunne** jeg …*)."
       },
       "gr1_a1": {
         "p": "Чому **smukt** і **stort** мають закінчення **-t**, а **god** у *en god plads* — ні?",
@@ -3566,7 +3668,7 @@ export const grantraeetG3 = {
     "catDescs": {
       "s1_detektiv": "Shikoni tri panelet kohore në ilustrimin e pyllit dhe përgjigjuni në danisht:",
       "s1_substantiver": "Praktiko emrat në Skenën 1 — nga gjinia dhe lakimi te emrat e përbërë, emrat pa nyjë dhe shquarsia:",
-      "s1_verber": "Përdorni vijën kohore më sipër për të praktikuar të shkuarën, të kryerën, të tashmen, urdhëroren dhe pësoren në Skenën 1:",
+      "s1_verber": "Përdorni vijën kohore më sipër për të praktikuar të tashmen, të shkuarën, foljet modale, të kryerën, pësoren dhe dëshirat në Skenën 1:",
       "s1_adjektiver": "Përdorni diagramin e mbiemrave më sipër për të praktikuar formën bazë, -t, -e dhe shkallët e krahasimit në Skenën 1:",
       "s1_adverbier": "Përdorni diagramin me 4 role më sipër (Vendi, Koha, Shkalla dhe mënyra, Fjalët e vogla) në Skenën 1:",
       "s1_pronominer": "Praktikoni përemrat kryefjalorë kundrejt kundrinorëve, den kundrejt det dhe përemrat vetvetorë në Skenën 1 dhe në fjali të reja:",
@@ -3745,8 +3847,42 @@ export const grantraeetG3 = {
         "e": "**bliver + pjesore e shkuar** (*bliver fældet*) është **pësore** — përqendrohet te ajo që i ndodh **træerne**."
       },
       "gr1_v6": {
-        "p": "Cila është koha e tashme e **lagde** (*at lægge*)?",
-        "e": "*at lægge* (lëvizje) → **lægger** (e tashme) → **lagde** (e shkuar) → **har lagt** (e kryer). (E kundërta e *at ligge → ligger → lå*.)"
+        "p": "Cili është dallimi midis **lå** (*at ligge*, fjalia 6) dhe **lagde** (*at lægge*, fjalia 10)?",
+        "o": [
+          "'lå' (*at ligge*) përshkruan qëndrimin në vend (**sneen** qëndronte shtrirë aty), ndërsa 'lagde' (*at lægge*) përshkruan një lëvizje aktive (**mændene** e vendosën **træet**)",
+          "'lagde' është koha e tashme, dhe 'lå' është koha e shkuar e së njëjtës folje",
+          "'lå' përdoret vetëm për njerëz, dhe 'lagde' përdoret vetëm për **sne**",
+          "Nuk ka asnjë dallim — të dyja fjalët mund të zëvendësohen gjithmonë me njëra-tjetrën"
+        ],
+        "e": "*at ligge → ligger → **lå** → har ligget* (vendndodhje, pa kundrinor) kundrejt *at lægge → lægger → **lagde** → har lagt* (lëvizje me kundrinor: *lagde det*)."
+      },
+      "gr1_v7": {
+        "p": "Cila nga këto folje nga Skena 1 është në **kohën e tashme** (po ndodh pikërisht tani)?",
+        "e": "**sker** (nga *at ske*) mbaron me **-r** dhe është në **kohën e tashme** — po ashtu si *er* në citimin e fëmijëve. *stod, voksede* dhe *fældede* janë në kohën e shkuar."
+      },
+      "gr1_v8": {
+        "p": "Cila është forma e rregullt e kohës së shkuar e *at vokse*?",
+        "e": "Foljet e grupit 1 marrin **-ede** në kohën e shkuar: *at vokse → vokser → **voksede*** (po ashtu si *sukkede, lyttede, fældede*)."
+      },
+      "gr1_v9": {
+        "p": "Në fjalinë 5: cila formë foljore vjen pas një foljeje modale (*kunne, ville, skulle*) në danisht?",
+        "o": [
+          "Paskajore pa *at* (*ville være, kunne lide*)",
+          "Kohë e tashme me *-r* (*ville er, kunne lider*)",
+          "Paskajore me *at* (*ville at være*)",
+          "Kohë e shkuar (*ville var, kunne led*)"
+        ],
+        "e": "Pas foljeve modale daneze (*kan/kunne, vil/ville, skal/skulle, må/måtte*), folja tjetër merr gjithmonë **paskajoren pa *at***: **ville være**, **kunne lide**, **kunne se**."
+      },
+      "gr1_v10": {
+        "p": "Në fjalinë 7: pse **grantræet** përdor **kohën e shkuar** (*var, kunne*) te »Åh, bare jeg var et stort træ! Så kunne jeg se…« kur shpreh një dëshirë pikërisht tani?",
+        "o": [
+          "Në danisht, koha e shkuar me *bare* / *hvis* shpreh një dëshirë joreale ose hipotetike — **træet** NUK është ende e lartë",
+          "Sepse **grantræet** ishte tashmë e lartë javën e kaluar",
+          "Sepse 'var' dhe 'kunne' janë forma të kohës së tashme",
+          "Sepse pas pikëçuditjes përdoret gjithmonë koha e shkuar"
+        ],
+        "e": "Në danisht, koha e shkuar nuk përdoret vetëm për të kaluarën, por edhe për **dëshira joreale dhe situata hipotetike** (*bare jeg **var** … så **kunne** jeg …*)."
       },
       "gr1_a1": {
         "p": "Pse **smukt** dhe **stort** marrin **-t**, ndërsa **god** te *en god plads* jo?",

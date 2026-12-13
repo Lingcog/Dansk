@@ -2222,14 +2222,14 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             ` : '';
             promptBox.innerHTML = `
                 <div class="hc-task-prompt-col">
-                    <div class="hc-task-prompt">${currentQ.prompt.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')}</div>
+                    <div class="hc-task-prompt">${fmtMiniMd(currentQ.prompt)}</div>
                     ${promptSupportHtml}
                 </div>
                 ${visualAnchorHtml}
                 <button type="button" class="hc-task-speak-btn" title="${isEn ? 'Listen to question' : 'Lyt til spørgsmålet'}">${SVG_AUDIO}</button>
             `;
             promptBox.querySelector('.hc-task-speak-btn').onclick = () => {
-                const plainText = currentQ.prompt.replace(/\*\*/g, '');
+                const plainText = currentQ.prompt.replace(/\*/g, '');
                 speakDanish(plainText);
             };
             panel.appendChild(promptBox);

@@ -39,7 +39,7 @@ export const grantraeetG3 = {
       "s1_detektiv": "د ځنګل په انځور کې درې زماني تختو ته وګورئ او په ډنمارکي ځواب ورکړئ:",
       "s1_substantiver": "په ۱ صحنه کې اسمونه تمرین کړئ — له جنس او ګردان څخه تر مرکبو اسمونو، بې‌اداته اسمونو او معلومې بڼې پورې:",
       "s1_verber": "پورتنۍ زماني کرښه وکاروئ ترڅو په ۱ صحنه کې اوسنۍ زمانه، تېره زمانه، مرستندوی (موډال) فعلونه، نږدې تېره زمانه، مجهول او هیلې تمرین کړئ:",
-      "s1_adjektiver": "پورتنی د صفتونو ډیاګرام وکاروئ ترڅو په ۱ صحنه کې اصلي بڼه، -t، -e او پرتله تمرین کړئ:",
+      "s1_adjektiver": "پورتنی د صفتونو ډیاګرام وکاروئ ترڅو په ۱ صحنه کې اصلي بڼه، -t، -e، پرتله او ځانګړي جوړښتونه تمرین کړئ:",
       "s1_adverbier": "پورتنی د ۴ رولونو ډیاګرام وکاروئ (ځای، وخت، درجه او طریقه، کوچنۍ کلمې) په ۱ صحنه کې:",
       "s1_pronominer": "په ۱ صحنه او نویو جملو کې فاعلي او مفعولي ضمیرونه، den او det، او انعکاسي ضمیرونه تمرین کړئ:",
       "s2_detektiv": "د کرسمس د شپې د خونې انځور ته وګورئ او په ډنمارکي ځواب ورکړئ:",
@@ -301,6 +301,40 @@ export const grantraeetG3 = {
       "gr1_a6": {
         "p": "د **ung** متضاد صفت کوم دی؟",
         "e": "د ژوندیو موجوداتو لپاره تضاد **ung ⟷ gammel** دی (لکه *ungdom ⟷ alderdom*)."
+      },
+      "gr1_a7": {
+        "p": "په ۱ صحنه کې موږ *en god plads*، *en varm stue*، *en kold decemberdag* او *en stor vogn* وینو. صفت له یوې نامعلومې *en*-کلمې سره کومه بڼه اخلي؟",
+        "o": [
+          "اصلي بڼه پرته له پایلې (*god, varm, kold, stor*)",
+          "پایله *-t* (*godt, varmt, koldt, stort*)",
+          "پایله *-e* (*gode, varme, kolde, store*)",
+          "پایله *-ste* (*varmeste, koldeste*)"
+        ],
+        "e": "له نامعلومې مفردې *en*-کلمې سره صفت په **اصلي بڼه** کې پرته له پایلې پاتې کېږي: *en **god** plads*، *en **varm** stue*، *en **stor** vogn*."
+      },
+      "gr1_a8": {
+        "p": "د بې‌قاعدې صفتونو **lille** او **gammel** د جمع بڼې کومې دي؟",
+        "e": "**lille** په مفرد کې هېڅکله نه بدلېږي (*et lille træ, det lille træ*)، خو په جمع کې **små** کېږي. **gammel** لنډېږي او **gamle** کېږي."
+      },
+      "gr1_a9": {
+        "p": "ولې **sødt**، **vredt** او **vidunderligt** له فعل وروسته **-t** اخلي، خو **hvid** او **kold** (د *sneen* په اړه) یې نه اخلي؟",
+        "o": [
+          "ځکه له *være / blive / gøre* وروسته خبري صفتونه لا هم په جنس او عدد کې مطابقت کوي: *det / træet* *et*-کلمې دي (*-t*)، خو *sneen* یوه *en*-کلمه ده",
+          "ځکه له فعل وروسته هر صفت تل *-t* اخلي",
+          "ځکه 'sødt' او 'vredt' جمع دي",
+          "ځکه 'sneen' یوه *et*-کلمه ده"
+        ],
+        "e": "حتی **له فعل وروسته** (*være, blive, gøre, ligge*) هم صفتونه د اسم یا ضمیر له جنس سره مطابقت کوي: **træet/det** → *-t* (*sødt, vredt, vidunderligt*)؛ **sneen** → اصلي بڼه (*hvid, kold*)."
+      },
+      "gr1_a10": {
+        "p": "په ۷ جمله کې: په نورمال ډول معلوم صفتونه *den/det/de* + نامعلوم اسم کاروي (*den varme sol*). ولې ډنمارکي **hele verden** وایي (بې له *den* او له معلوم اسم سره)؟",
+        "o": [
+          "کلمه *hel* د ډنمارکي یوه ځانګړې نمونه تعقیبوي: *hele* + معلوم اسم (*hele verden, hele skoven, hele året*) پرته له *den/det*",
+          "ځکه 'verden' معلومه بڼه نه شي اخیستلای",
+          "ځکه 'hele' په تېره زمانه کې یو فعل دی",
+          "ځکه 'verden' جمع دی"
+        ],
+        "e": "**hel** (او *halv*) د ډنمارکي یوه ځانګړې نمونه تعقیبوي: **hele + معلوم اسم** پرته له مخکيني اداته — *hele verden, hele skoven, hele dagen, hele året*."
       },
       "gr1_adv1": {
         "p": "په ډنمارکي کې د **ind** او **inde** ترمنځ څه توپیر دی؟",
@@ -1249,7 +1283,7 @@ export const grantraeetG3 = {
       "s1_detektiv": "Посмотрите на три временные панели на иллюстрации леса и ответьте по-датски:",
       "s1_substantiver": "Тренируйте существительные в Сцене 1 — от рода и словоизменения до сложных существительных, существительных без артикля и определённости:",
       "s1_verber": "Используйте временную шкалу выше, чтобы потренировать настоящее время, прошедшее время, модальные глаголы, перфект, пассив и желания в Сцене 1:",
-      "s1_adjektiver": "Используйте диаграмму прилагательных выше, чтобы потренировать начальную форму, -t, -e и степени сравнения в Сцене 1:",
+      "s1_adjektiver": "Используйте диаграмму прилагательных выше, чтобы потренировать начальную форму, -t, -e, степени сравнения и особые модели в Сцене 1:",
       "s1_adverbier": "Используйте диаграмму из 4 ролей выше (Место, Время, Степень и образ действия, Маленькие слова) в Сцене 1:",
       "s1_pronominer": "Потренируйте субъектные и объектные местоимения, den и det, а также возвратные местоимения в Сцене 1 и новых предложениях:",
       "s2_detektiv": "Посмотрите на иллюстрацию гостиной в сочельник и ответьте по-датски:",
@@ -1511,6 +1545,40 @@ export const grantraeetG3 = {
       "gr1_a6": {
         "p": "Какое прилагательное противоположно по значению **ung**?",
         "e": "Для живых существ контраст: **ung ⟷ gammel** (ср. *ungdom ⟷ alderdom*)."
+      },
+      "gr1_a7": {
+        "p": "В Сцене 1 мы видим *en god plads*, *en varm stue*, *en kold decemberdag* и *en stor vogn*. Какую форму принимает прилагательное с неопределённым словом с *en*?",
+        "o": [
+          "Начальная форма без окончания (*god, varm, kold, stor*)",
+          "Окончание *-t* (*godt, varmt, koldt, stort*)",
+          "Окончание *-e* (*gode, varme, kolde, store*)",
+          "Окончание *-ste* (*varmeste, koldeste*)"
+        ],
+        "e": "С неопределённым словом с *en* в единственном числе прилагательное остаётся в **начальной форме** без окончания: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*."
+      },
+      "gr1_a8": {
+        "p": "Какие формы множественного числа имеют неправильные прилагательные **lille** и **gammel**?",
+        "e": "**lille** никогда не меняется в единственном числе (*et lille træ, det lille træ*), но во множественном числе становится **små**. **gammel** сокращается до **gamle**."
+      },
+      "gr1_a9": {
+        "p": "Почему **sødt**, **vredt** и **vidunderligt** получают **-t** после глагола, а **hvid** и **kold** (о *sneen*) — нет?",
+        "o": [
+          "Потому что предикативные прилагательные после *være / blive / gøre* всё равно согласуются в роде и числе: *det / træet* — слова с *et* (*-t*), а *sneen* — слово с *en*",
+          "Потому что каждое прилагательное после глагола всегда принимает *-t*",
+          "Потому что 'sødt' и 'vredt' стоят во множественном числе",
+          "Потому что 'sneen' — слово с *et*"
+        ],
+        "e": "Даже **после глагола** (*være, blive, gøre, ligge*) прилагательные согласуются с родом существительного или местоимения: **træet/det** → *-t* (*sødt, vredt, vidunderligt*); **sneen** → начальная форма (*hvid, kold*)."
+      },
+      "gr1_a10": {
+        "p": "В предложении 7: обычно определённые прилагательные используют *den/det/de* + неопределённое существительное (*den varme sol*). Почему по-датски говорят **hele verden** (без *den* и с определённым существительным)?",
+        "o": [
+          "Слово *hel* следует особой датской модели: *hele* + определённое существительное (*hele verden, hele skoven, hele året*) без *den/det*",
+          "Потому что 'verden' не может принимать определённую форму",
+          "Потому что 'hele' — глагол в прошедшем времени",
+          "Потому что 'verden' стоит во множественном числе"
+        ],
+        "e": "**hel** (и *halv*) следуют особой датской модели: **hele + определённое существительное** без артикля перед ним — *hele verden, hele skoven, hele dagen, hele året*."
       },
       "gr1_adv1": {
         "p": "В чём разница между **ind** и **inde** в датском языке?",
@@ -2459,7 +2527,7 @@ export const grantraeetG3 = {
       "s1_detektiv": "Подивіться на три часові панелі на ілюстрації лісу й дайте відповідь данською:",
       "s1_substantiver": "Тренуйте іменники у Сцені 1 — від роду та відмінювання до складних іменників, іменників без артикля та означеності:",
       "s1_verber": "Використовуйте часову шкалу вище, щоб потренувати теперішній час, минулий час, модальні дієслова, перфект, пасив і побажання в Сцені 1:",
-      "s1_adjektiver": "Скористайтеся діаграмою прикметників вище, щоб потренувати початкову форму, -t, -e та ступені порівняння у Сцені 1:",
+      "s1_adjektiver": "Скористайтеся діаграмою прикметників вище, щоб потренувати початкову форму, -t, -e, ступені порівняння та особливі моделі у Сцені 1:",
       "s1_adverbier": "Скористайтеся діаграмою з 4 ролей вище (Місце, Час, Ступінь і спосіб дії, Маленькі слова) у Сцені 1:",
       "s1_pronominer": "Потренуйте суб'єктні та об'єктні займенники, den і det, а також зворотні займенники у Сцені 1 та нових реченнях:",
       "s2_detektiv": "Подивіться на ілюстрацію вітальні на Святвечір і дайте відповідь данською:",
@@ -2721,6 +2789,40 @@ export const grantraeetG3 = {
       "gr1_a6": {
         "p": "Який прикметник є антонімом до **ung**?",
         "e": "Для живих істот контраст такий: **ung ⟷ gammel** (пор. *ungdom ⟷ alderdom*)."
+      },
+      "gr1_a7": {
+        "p": "У Сцені 1 ми бачимо *en god plads*, *en varm stue*, *en kold decemberdag* і *en stor vogn*. Яку форму приймає прикметник із неозначеним словом із *en*?",
+        "o": [
+          "Початкова форма без закінчення (*god, varm, kold, stor*)",
+          "Закінчення *-t* (*godt, varmt, koldt, stort*)",
+          "Закінчення *-e* (*gode, varme, kolde, store*)",
+          "Закінчення *-ste* (*varmeste, koldeste*)"
+        ],
+        "e": "Із неозначеним словом із *en* в однині прикметник залишається в **початковій формі** без закінчення: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*."
+      },
+      "gr1_a8": {
+        "p": "Які форми множини мають неправильні прикметники **lille** і **gammel**?",
+        "e": "**lille** ніколи не змінюється в однині (*et lille træ, det lille træ*), але в множині стає **små**. **gammel** скорочується до **gamle**."
+      },
+      "gr1_a9": {
+        "p": "Чому **sødt**, **vredt** і **vidunderligt** отримують **-t** після дієслова, а **hvid** і **kold** (про *sneen*) — ні?",
+        "o": [
+          "Тому що предикативні прикметники після *være / blive / gøre* все одно узгоджуються в роді й числі: *det / træet* — слова з *et* (*-t*), а *sneen* — слово з *en*",
+          "Тому що кожен прикметник після дієслова завжди приймає *-t*",
+          "Тому що 'sødt' і 'vredt' стоять у множині",
+          "Тому що 'sneen' — слово з *et*"
+        ],
+        "e": "Навіть **після дієслова** (*være, blive, gøre, ligge*) прикметники узгоджуються з родом іменника або займенника: **træet/det** → *-t* (*sødt, vredt, vidunderligt*); **sneen** → початкова форма (*hvid, kold*)."
+      },
+      "gr1_a10": {
+        "p": "У реченні 7: зазвичай означені прикметники вживають *den/det/de* + неозначений іменник (*den varme sol*). Чому данською кажуть **hele verden** (без *den* і з означеним іменником)?",
+        "o": [
+          "Слово *hel* дотримується особливої данської моделі: *hele* + означений іменник (*hele verden, hele skoven, hele året*) без *den/det*",
+          "Тому що 'verden' не може мати означеної форми",
+          "Тому що 'hele' — дієслово в минулому часі",
+          "Тому що 'verden' стоїть у множині"
+        ],
+        "e": "**hel** (і *halv*) дотримуються особливої данської моделі: **hele + означений іменник** без артикля попереду — *hele verden, hele skoven, hele dagen, hele året*."
       },
       "gr1_adv1": {
         "p": "У чому різниця між **ind** та **inde** в данській мові?",
@@ -3669,7 +3771,7 @@ export const grantraeetG3 = {
       "s1_detektiv": "Shikoni tri panelet kohore në ilustrimin e pyllit dhe përgjigjuni në danisht:",
       "s1_substantiver": "Praktiko emrat në Skenën 1 — nga gjinia dhe lakimi te emrat e përbërë, emrat pa nyjë dhe shquarsia:",
       "s1_verber": "Përdorni vijën kohore më sipër për të praktikuar të tashmen, të shkuarën, foljet modale, të kryerën, pësoren dhe dëshirat në Skenën 1:",
-      "s1_adjektiver": "Përdorni diagramin e mbiemrave më sipër për të praktikuar formën bazë, -t, -e dhe shkallët e krahasimit në Skenën 1:",
+      "s1_adjektiver": "Përdorni diagramin e mbiemrave më sipër për të praktikuar formën bazë, -t, -e, shkallët e krahasimit dhe modele të veçanta në Skenën 1:",
       "s1_adverbier": "Përdorni diagramin me 4 role më sipër (Vendi, Koha, Shkalla dhe mënyra, Fjalët e vogla) në Skenën 1:",
       "s1_pronominer": "Praktikoni përemrat kryefjalorë kundrejt kundrinorëve, den kundrejt det dhe përemrat vetvetorë në Skenën 1 dhe në fjali të reja:",
       "s2_detektiv": "Shikoni ilustrimin e dhomës në vigjilje të Krishtlindjeve dhe përgjigjuni në danisht:",
@@ -3931,6 +4033,40 @@ export const grantraeetG3 = {
       "gr1_a6": {
         "p": "Cili është mbiemri i kundërt i **ung**?",
         "e": "Për qeniet e gjalla, kontrasti është **ung ⟷ gammel** (krh. *ungdom ⟷ alderdom*)."
+      },
+      "gr1_a7": {
+        "p": "Në Skenën 1 shohim *en god plads*, *en varm stue*, *en kold decemberdag* dhe *en stor vogn*. Cilën formë merr mbiemri me një fjalë të pashquar me *en*?",
+        "o": [
+          "Forma bazë pa mbaresë (*god, varm, kold, stor*)",
+          "Mbaresa *-t* (*godt, varmt, koldt, stort*)",
+          "Mbaresa *-e* (*gode, varme, kolde, store*)",
+          "Mbaresa *-ste* (*varmeste, koldeste*)"
+        ],
+        "e": "Me një fjalë të pashquar me *en* në njëjës, mbiemri mbetet në **formën bazë** pa mbaresë: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*."
+      },
+      "gr1_a8": {
+        "p": "Cilat janë format e shumësit të mbiemrave të parregullt **lille** dhe **gammel**?",
+        "e": "**lille** nuk ndryshon kurrë në njëjës (*et lille træ, det lille træ*), por bëhet **små** në shumës. **gammel** shkurtohet në **gamle**."
+      },
+      "gr1_a9": {
+        "p": "Pse **sødt**, **vredt** dhe **vidunderligt** marrin **-t** pas foljes, ndërsa **hvid** dhe **kold** (për *sneen*) jo?",
+        "o": [
+          "Sepse mbiemrat kallëzuesorë pas *være / blive / gøre* përshtaten ende në gjini dhe numër: *det / træet* janë fjalë me *et* (*-t*), ndërsa *sneen* është fjalë me *en*",
+          "Sepse çdo mbiemër pas një foljeje merr gjithmonë *-t*",
+          "Sepse 'sødt' dhe 'vredt' janë në shumës",
+          "Sepse 'sneen' është fjalë me *et*"
+        ],
+        "e": "Edhe **pas foljes** (*være, blive, gøre, ligge*), mbiemrat përshtaten me gjininë e emrit/përemrit: **træet/det** → *-t* (*sødt, vredt, vidunderligt*); **sneen** → forma bazë (*hvid, kold*)."
+      },
+      "gr1_a10": {
+        "p": "Në fjalinë 7: zakonisht mbiemrat e shquar përdorin *den/det/de* + emër i pashquar (*den varme sol*). Pse danishtja thotë **hele verden** (pa *den* dhe me emër të shquar)?",
+        "o": [
+          "Fjala *hel* ndjek një model të veçantë danez: *hele* + emër i shquar (*hele verden, hele skoven, hele året*) pa *den/det*",
+          "Sepse 'verden' nuk mund të marrë trajtën e shquar",
+          "Sepse 'hele' është folje në kohën e shkuar",
+          "Sepse 'verden' është në shumës"
+        ],
+        "e": "**hel** (dhe *halv*) ndjekin një model të veçantë danez: **hele + emër i shquar** pa nyjë para — *hele verden, hele skoven, hele dagen, hele året*."
       },
       "gr1_adv1": {
         "p": "Cili është dallimi midis **ind** dhe **inde** në danisht?",

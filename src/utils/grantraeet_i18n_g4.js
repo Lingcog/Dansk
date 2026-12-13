@@ -39,7 +39,7 @@ export const grantraeetG4 = {
       "s1_detektiv": "观察森林插图中的三个时间画格，并用丹麦语回答：",
       "s1_substantiver": "在场景 1 中练习名词，从词性与变格到复合名词、无冠词名词与定指形式：",
       "s1_verber": "使用上方的时间轴，练习场景 1 中的现在时、过去时、情态动词、现在完成时、被动语态和愿望表达：",
-      "s1_adjektiver": "使用上方的形容词图表，练习场景 1 中的原形、-t、-e 和比较级：",
+      "s1_adjektiver": "使用上方的形容词图表，练习场景 1 中的原形、-t、-e、比较级和特殊模式：",
       "s1_adverbier": "使用上方的 4 种功能图表（地点、时间、程度与方式、小词）练习场景 1：",
       "s1_pronominer": "在场景 1 和新句子中练习主格与宾格、den 与 det 以及反身代词：",
       "s2_detektiv": "观察平安夜客厅插图，并用丹麦语回答：",
@@ -301,6 +301,40 @@ export const grantraeetG4 = {
       "gr1_a6": {
         "p": "**ung** 的反义形容词是什么？",
         "e": "用于有生命的事物时，反义词是 **ung ⟷ gammel**（对比 *ungdom ⟷ alderdom*）。"
+      },
+      "gr1_a7": {
+        "p": "在场景 1 中我们看到 *en god plads*、*en varm stue*、*en kold decemberdag* 和 *en stor vogn*。形容词与不定 *en* 类词搭配时使用什么形式？",
+        "e": "与单数不定 *en* 类词搭配时，形容词保持**原形**，不加词尾：*en **god** plads*、*en **varm** stue*、*en **stor** vogn*。",
+        "o": [
+          "不加词尾的原形 (*god, varm, kold, stor*)",
+          "加词尾 *-t* (*godt, varmt, koldt, stort*)",
+          "加词尾 *-e* (*gode, varme, kolde, store*)",
+          "加词尾 *-ste* (*varmeste, koldeste*)"
+        ]
+      },
+      "gr1_a8": {
+        "p": "不规则形容词 **lille** 和 **gammel** 的复数形式是什么？",
+        "e": "**lille** 在单数中永不变化 (*et lille træ, det lille træ*)，但在复数中变为 **små**。**gammel** 缩合为 **gamle**。"
+      },
+      "gr1_a9": {
+        "p": "为什么 **sødt**、**vredt** 和 **vidunderligt** 在动词后加 **-t**，而修饰 *sneen* 的 **hvid** 和 **kold** 不加？",
+        "e": "即使在**动词之后** (*være, blive, gøre, ligge*)，形容词仍与名词/代词的词性保持一致：**træet/det** → *-t* (*sødt, vredt, vidunderligt*)；**sneen** → 原形 (*hvid, kold*)。",
+        "o": [
+          "因为 *være / blive / gøre* 之后的表语形容词仍需与词性和数保持一致：*det / træet* 是 *et* 类词 (*-t*)，而 *sneen* 是 *en* 类词",
+          "因为动词后的每个形容词都必须加 *-t*",
+          "因为 'sødt' 和 'vredt' 是复数",
+          "因为 'sneen' 是 *et* 类词"
+        ]
+      },
+      "gr1_a10": {
+        "p": "在第 7 句中：通常定指形容词使用 *den/det/de* + 不定名词 (*den varme sol*)。为什么丹麦语说 **hele verden**（不带 *den* 且名词用定指形式）？",
+        "e": "**hel**（以及 *halv*）遵循一种特殊的丹麦语模式：**hele + 定指名词**，不加前置冠词——*hele verden, hele skoven, hele dagen, hele året*。",
+        "o": [
+          "*hel* 这个词遵循一种特殊的丹麦语模式：*hele* + 定指名词 (*hele verden, hele skoven, hele året*)，不带 *den/det*",
+          "因为 'verden' 不能用定指形式",
+          "因为 'hele' 是过去时动词",
+          "因为 'verden' 是复数"
+        ]
       },
       "gr1_adv1": {
         "p": "在丹麦语中，**ind** 和 **inde** 有什么区别？",
@@ -1249,7 +1283,7 @@ export const grantraeetG4 = {
       "s1_detektiv": "Hãy nhìn vào ba khung thời gian trong bức tranh khu rừng và trả lời bằng tiếng Đan Mạch:",
       "s1_substantiver": "Luyện tập danh từ trong Cảnh 1 từ giống và biến cách đến danh từ ghép, danh từ không mạo từ và dạng xác định:",
       "s1_verber": "Dùng trục thời gian phía trên để luyện thì hiện tại, quá khứ, động từ khuyết thiếu, hiện tại hoàn thành, bị động và câu ước trong Cảnh 1:",
-      "s1_adjektiver": "Dùng sơ đồ tính từ phía trên để luyện dạng nguyên thể, -t, -e và so sánh trong Cảnh 1:",
+      "s1_adjektiver": "Dùng sơ đồ tính từ phía trên để luyện dạng nguyên thể, -t, -e, so sánh và các mẫu đặc biệt trong Cảnh 1:",
       "s1_adverbier": "Dùng sơ đồ 4 vai trò phía trên (Nơi chốn, Thời gian, Mức độ & cách thức, Từ nhỏ) trong Cảnh 1:",
       "s1_pronominer": "Luyện chủ ngữ vs. tân ngữ, den vs. det và đại từ phản thân trong Cảnh 1 và các câu mới:",
       "s2_detektiv": "Hãy nhìn vào bức tranh phòng khách đêm Giáng Sinh và trả lời bằng tiếng Đan Mạch:",
@@ -1511,6 +1545,40 @@ export const grantraeetG4 = {
       "gr1_a6": {
         "p": "Tính từ trái nghĩa của **ung** là gì?",
         "e": "Đối với sinh vật sống, cặp đối lập là **ung ⟷ gammel** (so sánh *ungdom ⟷ alderdom*)."
+      },
+      "gr1_a7": {
+        "p": "Trong Cảnh 1 ta thấy *en god plads*, *en varm stue*, *en kold decemberdag* và *en stor vogn*. Tính từ dùng dạng nào khi đi với từ loại *en* bất định?",
+        "e": "Khi đi với từ loại *en* số ít bất định, tính từ giữ nguyên **dạng nguyên thể** không thêm đuôi: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*.",
+        "o": [
+          "Dạng nguyên thể không thêm đuôi (*god, varm, kold, stor*)",
+          "Đuôi *-t* (*godt, varmt, koldt, stort*)",
+          "Đuôi *-e* (*gode, varme, kolde, store*)",
+          "Đuôi *-ste* (*varmeste, koldeste*)"
+        ]
+      },
+      "gr1_a8": {
+        "p": "Dạng số nhiều của hai tính từ bất quy tắc **lille** và **gammel** là gì?",
+        "e": "**lille** không bao giờ thay đổi ở số ít (*et lille træ, det lille træ*), nhưng chuyển thành **små** ở số nhiều. **gammel** rút gọn thành **gamle**."
+      },
+      "gr1_a9": {
+        "p": "Tại sao **sødt**, **vredt** và **vidunderligt** thêm **-t** sau động từ, trong khi **hvid** và **kold** (nói về *sneen*) thì không?",
+        "e": "Ngay cả **sau động từ** (*være, blive, gøre, ligge*), tính từ vẫn hợp giống với danh từ/đại từ: **træet/det** → *-t* (*sødt, vredt, vidunderligt*); **sneen** → dạng nguyên thể (*hvid, kold*).",
+        "o": [
+          "Vì tính từ vị ngữ sau *være / blive / gøre* vẫn phải hợp giống và số: *det / træet* là từ loại *et* (*-t*), còn *sneen* là từ loại *en*",
+          "Vì mọi tính từ sau động từ luôn thêm *-t*",
+          "Vì 'sødt' và 'vredt' là số nhiều",
+          "Vì 'sneen' là từ loại *et*"
+        ]
+      },
+      "gr1_a10": {
+        "p": "Ở câu 7: thông thường tính từ xác định dùng *den/det/de* + danh từ bất định (*den varme sol*). Tại sao tiếng Đan Mạch nói **hele verden** (không có *den* và dùng danh từ xác định)?",
+        "e": "**hel** (và *halv*) tuân theo một mẫu đặc biệt trong tiếng Đan Mạch: **hele + danh từ xác định** không có mạo từ đứng trước — *hele verden, hele skoven, hele dagen, hele året*.",
+        "o": [
+          "Từ *hel* tuân theo một mẫu đặc biệt trong tiếng Đan Mạch: *hele* + danh từ xác định (*hele verden, hele skoven, hele året*) không có *den/det*",
+          "Vì 'verden' không thể dùng dạng xác định",
+          "Vì 'hele' là động từ ở thì quá khứ",
+          "Vì 'verden' là số nhiều"
+        ]
       },
       "gr1_adv1": {
         "p": "Sự khác nhau giữa **ind** và **inde** trong tiếng Đan Mạch là gì?",
@@ -2459,7 +2527,7 @@ export const grantraeetG4 = {
       "s1_detektiv": "ดูภาพวาดป่าทั้งสามช่วงเวลา แล้วตอบเป็นภาษาเดนมาร์ก:",
       "s1_substantiver": "ฝึกคำนามในฉากที่ 1 ตั้งแต่เพศและการผันรูป ไปจนถึงคำนามประสม คำนามไม่ใช้คำนำหน้า และรูปชี้เฉพาะ:",
       "s1_verber": "ใช้เส้นเวลาด้านบนเพื่อฝึกปัจจุบันกาล อดีตกาล กริยาช่วย ปัจจุบันกาลสมบูรณ์ รูปถูกกระทำ และประโยคแสดงความปรารถนาในฉากที่ 1:",
-      "s1_adjektiver": "ใช้แผนภาพคำคุณศัพท์ด้านบนเพื่อฝึกรูปเดิม, -t, -e และการเปรียบเทียบในฉากที่ 1:",
+      "s1_adjektiver": "ใช้แผนภาพคำคุณศัพท์ด้านบนเพื่อฝึกรูปเดิม, -t, -e, การเปรียบเทียบ และรูปแบบพิเศษในฉากที่ 1:",
       "s1_adverbier": "ใช้แผนภาพ 4 บทบาทด้านบน (สถานที่, เวลา, ระดับและลักษณะ, คำเล็กๆ) ในฉากที่ 1:",
       "s1_pronominer": "ฝึกประธานเทียบกับกรรม, den เทียบกับ det และสรรพนามสะท้อนในฉากที่ 1 และประโยคใหม่:",
       "s2_detektiv": "ดูภาพห้องนั่งเล่นคืนวันคริสต์มาสอีฟ แล้วตอบเป็นภาษาเดนมาร์ก:",
@@ -2721,6 +2789,40 @@ export const grantraeetG4 = {
       "gr1_a6": {
         "p": "คำคุณศัพท์ตรงข้ามของ **ung** คืออะไร?",
         "e": "สำหรับสิ่งมีชีวิต คู่ตรงข้ามคือ **ung ⟷ gammel** (เทียบกับ *ungdom ⟷ alderdom*)"
+      },
+      "gr1_a7": {
+        "p": "ในฉากที่ 1 เราพบ *en god plads*, *en varm stue*, *en kold decemberdag* และ *en stor vogn* คำคุณศัพท์ใช้รูปใดเมื่ออยู่กับคำประเภท *en* แบบไม่ชี้เฉพาะ?",
+        "e": "เมื่ออยู่กับคำประเภท *en* เอกพจน์ไม่ชี้เฉพาะ คำคุณศัพท์จะคง **รูปเดิม** โดยไม่เติมท้ายคำ: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*",
+        "o": [
+          "รูปเดิมไม่เติมท้ายคำ (*god, varm, kold, stor*)",
+          "เติมท้าย *-t* (*godt, varmt, koldt, stort*)",
+          "เติมท้าย *-e* (*gode, varme, kolde, store*)",
+          "เติมท้าย *-ste* (*varmeste, koldeste*)"
+        ]
+      },
+      "gr1_a8": {
+        "p": "รูปพหูพจน์ของคำคุณศัพท์อปกติ **lille** และ **gammel** คืออะไร?",
+        "e": "**lille** ไม่เคยเปลี่ยนรูปในเอกพจน์ (*et lille træ, det lille træ*) แต่เปลี่ยนเป็น **små** ในพหูพจน์ ส่วน **gammel** ลดรูปเป็น **gamle**"
+      },
+      "gr1_a9": {
+        "p": "ทำไม **sødt**, **vredt** และ **vidunderligt** จึงเติม **-t** หลังคำกริยา ในขณะที่ **hvid** และ **kold** (เกี่ยวกับ *sneen*) ไม่เติม?",
+        "e": "แม้จะอยู่ **หลังคำกริยา** (*være, blive, gøre, ligge*) คำคุณศัพท์ก็ยังผันตามเพศของคำนาม/สรรพนาม: **træet/det** → *-t* (*sødt, vredt, vidunderligt*); **sneen** → รูปเดิม (*hvid, kold*)",
+        "o": [
+          "เพราะคำคุณศัพท์ภาคแสดงหลัง *være / blive / gøre* ยังคงผันตามเพศและพจน์: *det / træet* เป็นคำประเภท *et* (*-t*) ส่วน *sneen* เป็นคำประเภท *en*",
+          "เพราะคำคุณศัพท์ทุกคำหลังคำกริยาต้องเติม *-t* เสมอ",
+          "เพราะ 'sødt' และ 'vredt' เป็นพหูพจน์",
+          "เพราะ 'sneen' เป็นคำประเภท *et*"
+        ]
+      },
+      "gr1_a10": {
+        "p": "ในประโยคที่ 7: โดยปกติคำคุณศัพท์รูปชี้เฉพาะจะใช้ *den/det/de* + คำนามไม่ชี้เฉพาะ (*den varme sol*) ทำไมภาษาเดนมาร์กจึงพูดว่า **hele verden** (ไม่มี *den* และใช้คำนามชี้เฉพาะ)?",
+        "e": "**hel** (และ *halv*) ใช้รูปแบบพิเศษในภาษาเดนมาร์ก: **hele + คำนามชี้เฉพาะ** โดยไม่มีคำนำหน้านามข้างหน้า — *hele verden, hele skoven, hele dagen, hele året*",
+        "o": [
+          "คำว่า *hel* ใช้รูปแบบพิเศษในภาษาเดนมาร์ก: *hele* + คำนามชี้เฉพาะ (*hele verden, hele skoven, hele året*) โดยไม่มี *den/det*",
+          "เพราะ 'verden' ไม่สามารถใช้รูปชี้เฉพาะได้",
+          "เพราะ 'hele' เป็นคำกริยาอดีตกาล",
+          "เพราะ 'verden' เป็นพหูพจน์"
+        ]
       },
       "gr1_adv1": {
         "p": "ความแตกต่างระหว่าง **ind** และ **inde** ในภาษาเดนมาร์กคืออะไร?",
@@ -3669,7 +3771,7 @@ export const grantraeetG4 = {
       "s1_detektiv": "जङ्गलको चित्रमा भएका तीनवटा समय खण्डहरू हेर्नुहोस् र डेनिसमा उत्तर दिनुहोस्:",
       "s1_substantiver": "दृश्य १ मा लिङ्ग र रूपान्तरणदेखि संयुक्त नाम, आर्टिकलबिनाका नाम र निश्चित रूपसम्म नामहरूको अभ्यास गर्नुहोस्:",
       "s1_verber": "दृश्य १ मा वर्तमान काल, भूतकाल, सहायक क्रिया (modal verbs), पूर्ण वर्तमान, कर्मवाच्य र इच्छा अभिव्यक्ति अभ्यास गर्न माथिको समयरेखा प्रयोग गर्नुहोस्:",
-      "s1_adjektiver": "दृश्य १ मा मूल रूप, -t, -e र तुलना अभ्यास गर्न माथिको विशेषण चित्र प्रयोग गर्नुहोस्:",
+      "s1_adjektiver": "दृश्य १ मा मूल रूप, -t, -e, तुलना र विशेष ढाँचाहरू अभ्यास गर्न माथिको विशेषण चित्र प्रयोग गर्नुहोस्:",
       "s1_adverbier": "दृश्य १ मा माथिको ४-भूमिका चित्र (स्थान, समय, मात्रा र तरिका, साना शब्द) प्रयोग गर्नुहोस्:",
       "s1_pronominer": "दृश्य १ र नयाँ वाक्यहरूमा कर्ता बनाम कर्म, den बनाम det र निजवाचक सर्वनाम अभ्यास गर्नुहोस्:",
       "s2_detektiv": "क्रिसमसको अघिल्लो साँझको बैठक कोठाको चित्र हेर्नुहोस् र डेनिसमा उत्तर दिनुहोस्:",
@@ -3931,6 +4033,40 @@ export const grantraeetG4 = {
       "gr1_a6": {
         "p": "**ung** को विपरीत अर्थ दिने विशेषण के हो?",
         "e": "जीवित प्राणीका लागि विपरीत जोडी **ung ⟷ gammel** हो (जस्तै *ungdom ⟷ alderdom*)।"
+      },
+      "gr1_a7": {
+        "p": "दृश्य १ मा हामी *en god plads*, *en varm stue*, *en kold decemberdag* र *en stor vogn* देख्छौँ। अनिश्चित *en*-शब्दसँग विशेषण कुन रूपमा आउँछ?",
+        "e": "अनिश्चित एकवचन *en*-शब्दसँग विशेषण कुनै प्रत्यय नलागी **मूल रूप** मै रहन्छ: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*।",
+        "o": [
+          "कुनै प्रत्यय नभएको मूल रूप (*god, varm, kold, stor*)",
+          "*-t* प्रत्यय (*godt, varmt, koldt, stort*)",
+          "*-e* प्रत्यय (*gode, varme, kolde, store*)",
+          "*-ste* प्रत्यय (*varmeste, koldeste*)"
+        ]
+      },
+      "gr1_a8": {
+        "p": "अनियमित विशेषण **lille** र **gammel** का बहुवचन रूपहरू के हुन्?",
+        "e": "**lille** एकवचनमा कहिल्यै बदलिँदैन (*et lille træ, det lille træ*), तर बहुवचनमा **små** बन्छ। **gammel** छोट्टिएर **gamle** बन्छ।"
+      },
+      "gr1_a9": {
+        "p": "क्रियापछि **sødt**, **vredt** र **vidunderligt** मा किन **-t** लाग्छ, जबकि *sneen* का लागि **hvid** र **kold** मा लाग्दैन?",
+        "e": "**क्रियापछि** (*være, blive, gøre, ligge*) पनि विशेषण नाम/सर्वनामको लिङ्गअनुसार मिल्छ: **træet/det** → *-t* (*sødt, vredt, vidunderligt*); **sneen** → मूल रूप (*hvid, kold*)।",
+        "o": [
+          "किनभने *være / blive / gøre* पछिका विधेय विशेषणहरू अझै पनि लिङ्ग र वचनअनुसार मिल्छन्: *det / træet* *et*-शब्द (*-t*) हुन्, जबकि *sneen* *en*-शब्द हो",
+          "किनभने क्रियापछि आउने हरेक विशेषणमा सधैँ *-t* लाग्छ",
+          "किनभने 'sødt' र 'vredt' बहुवचन हुन्",
+          "किनभने 'sneen' *et*-शब्द हो"
+        ]
+      },
+      "gr1_a10": {
+        "p": "वाक्य ७ मा: सामान्यतया निश्चित विशेषणमा *den/det/de* + अनिश्चित नाम (*den varme sol*) प्रयोग हुन्छ। डेनिसमा किन **hele verden** (*den* बिना र निश्चित नामसहित) भनिन्छ?",
+        "e": "**hel** (र *halv*) ले डेनिसको एउटा विशेष ढाँचा पछ्याउँछ: अगाडि उपपद बिना **hele + निश्चित नाम** — *hele verden, hele skoven, hele dagen, hele året*।",
+        "o": [
+          "*hel* शब्दले डेनिसको विशेष ढाँचा पछ्याउँछ: *den/det* बिना *hele* + निश्चित नाम (*hele verden, hele skoven, hele året*)",
+          "किनभने 'verden' को निश्चित रूप बन्न सक्दैन",
+          "किनभने 'hele' भूतकालको क्रिया हो",
+          "किनभने 'verden' बहुवचन हो"
+        ]
       },
       "gr1_adv1": {
         "p": "डेनिसमा **ind** र **inde** बीच के फरक छ?",

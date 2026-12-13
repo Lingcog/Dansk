@@ -39,7 +39,7 @@ export const grantraeetG2 = {
       "s1_detektiv": "انظر إلى اللوحات الزمنية الثلاث في رسم الغابة وأجب بالدنماركية:",
       "s1_substantiver": "تدرّب على الأسماء من الجنس والتصريف إلى الأسماء المركّبة، والأسماء بلا أداة، والتعريف في المشهد 1:",
       "s1_verber": "استخدم الخط الزمني أعلاه للتدرب على المضارع، والماضي، والأفعال الناقصة (modalverber)، والماضي القريب، والمبني للمجهول، والتمنّي في المشهد 1:",
-      "s1_adjektiver": "استخدم مخطط الصفات أعلاه للتدرب على الصيغة الأساسية، و -t، و -e، والمقارنة في المشهد 1:",
+      "s1_adjektiver": "استخدم مخطط الصفات أعلاه للتدرب على الصيغة الأساسية، و -t، و -e، والمقارنة، والأنماط الخاصة في المشهد 1:",
       "s1_adverbier": "استخدم مخطط الأدوار الأربعة أعلاه (المكان، الزمان، الدرجة والكيفية، الكلمات الصغيرة) في المشهد 1:",
       "s1_pronominer": "تدرّب على الفاعل مقابل المفعول به، و den مقابل det، والضمائر الانعكاسية في المشهد 1 وفي جمل جديدة:",
       "s2_detektiv": "انظر إلى رسم غرفة الجلوس في ليلة عيد الميلاد وأجب بالدنماركية:",
@@ -301,6 +301,40 @@ export const grantraeetG2 = {
       "gr1_a6": {
         "p": "ما هي الصفة المضادة لكلمة **ung**؟",
         "e": "بالنسبة للكائنات الحية، التضاد هو **ung ⟷ gammel** (قارن *ungdom ⟷ alderdom*)."
+      },
+      "gr1_a7": {
+        "p": "في المشهد 1 نرى *en god plads* و*en varm stue* و*en kold decemberdag* و*en stor vogn*. أي صيغة تأخذها الصفة مع كلمة نكرة من نوع *en*؟",
+        "e": "مع كلمة مفردة نكرة من نوع *en*، تبقى الصفة في **الصيغة الأساسية** بدون أي نهاية: *en **god** plads*، *en **varm** stue*، *en **stor** vogn*.",
+        "o": [
+          "الصيغة الأساسية بدون نهاية (*god, varm, kold, stor*)",
+          "النهاية *-t* (*godt, varmt, koldt, stort*)",
+          "النهاية *-e* (*gode, varme, kolde, store*)",
+          "النهاية *-ste* (*varmeste, koldeste*)"
+        ]
+      },
+      "gr1_a8": {
+        "p": "ما هما صيغتا الجمع للصفتين الشاذتين **lille** و**gammel**؟",
+        "e": "لا تتغير **lille** أبداً في المفرد (*et lille træ, det lille træ*)، لكنها تصبح **små** في الجمع. وتُختصر **gammel** إلى **gamle**."
+      },
+      "gr1_a9": {
+        "p": "لماذا تأخذ **sødt** و**vredt** و**vidunderligt** النهاية **-t** بعد الفعل، بينما **hvid** و**kold** (عن *sneen*) لا تأخذانها؟",
+        "e": "حتى **بعد الفعل** (*være, blive, gøre, ligge*)، تتوافق الصفات مع جنس الاسم/الضمير: **træet/det** ← *-t* (*sødt, vredt, vidunderligt*)؛ **sneen** ← الصيغة الأساسية (*hvid, kold*).",
+        "o": [
+          "لأن الصفات الخبرية بعد *være / blive / gøre* تظل تتوافق في الجنس والعدد: *det / træet* كلمتان من نوع *et* (*-t*)، بينما *sneen* كلمة من نوع *en*",
+          "لأن كل صفة بعد الفعل تأخذ دائماً *-t*",
+          "لأن 'sødt' و'vredt' في صيغة الجمع",
+          "لأن 'sneen' كلمة من نوع *et*"
+        ]
+      },
+      "gr1_a10": {
+        "p": "في الجملة 7: عادةً ما تستخدم الصفات المعرفة *den/det/de* + اسم نكرة (*den varme sol*). لماذا تقول الدنماركية **hele verden** (بدون *den* ومع اسم معرفة)؟",
+        "e": "تتبع **hel** (و*halv*) نمطاً دنماركياً خاصاً: **hele + اسم معرفة** بدون أداة أمامية — *hele verden, hele skoven, hele dagen, hele året*.",
+        "o": [
+          "تتبع كلمة *hel* نمطاً دنماركياً خاصاً: *hele* + اسم معرفة (*hele verden, hele skoven, hele året*) بدون *den/det*",
+          "لأن 'verden' لا يمكن أن تأخذ صيغة المعرفة",
+          "لأن 'hele' فعل في الزمن الماضي",
+          "لأن 'verden' في صيغة الجمع"
+        ]
       },
       "gr1_adv1": {
         "p": "ما الفرق بين **ind** و **inde** في الدنماركية؟",
@@ -1249,7 +1283,7 @@ export const grantraeetG2 = {
       "s1_detektiv": "به سه قاب زمانی در تصویر جنگل نگاه کنید و به دانمارکی پاسخ دهید:",
       "s1_substantiver": "اسم‌ها را از جنس دستوری و صرف گرفته تا اسم‌های مرکب، اسم‌های بدون حرف تعریف و حالت معرفه در صحنهٔ ۱ تمرین کنید:",
       "s1_verber": "از خط زمان بالا برای تمرین حال، گذشته، افعال وجهی (modalverber)، ماضی نقلی، مجهول و آرزوها در صحنه ۱ استفاده کنید:",
-      "s1_adjektiver": "از نمودار صفت بالا برای تمرین صورت پایه، -t، -e و مقایسه در صحنه ۱ استفاده کنید:",
+      "s1_adjektiver": "از نمودار صفت بالا برای تمرین صورت پایه، -t، -e، مقایسه و الگوهای ویژه در صحنه ۱ استفاده کنید:",
       "s1_adverbier": "از نمودار ۴ نقشی بالا (مکان، زمان، درجه و چگونگی، واژه‌های کوچک) در صحنه ۱ استفاده کنید:",
       "s1_pronominer": "فاعل در برابر مفعول، den در برابر det و ضمایر انعکاسی را در صحنه ۱ و جمله‌های تازه تمرین کنید:",
       "s2_detektiv": "به تصویر اتاق نشیمن در شب کریسمس نگاه کنید و به دانمارکی پاسخ دهید:",
@@ -1511,6 +1545,40 @@ export const grantraeetG2 = {
       "gr1_a6": {
         "p": "صفت متضاد **ung** چیست؟",
         "e": "برای موجودات زنده، تضاد به صورت **ung ⟷ gammel** است (مقایسه کنید با *ungdom ⟷ alderdom*)."
+      },
+      "gr1_a7": {
+        "p": "در صحنه ۱ می‌بینیم *en god plads*، *en varm stue*، *en kold decemberdag* و *en stor vogn*. صفت همراه با یک واژهٔ نکرهٔ *en* چه صورتی می‌گیرد؟",
+        "e": "همراه با یک واژهٔ مفرد نکرهٔ *en*، صفت در **صورت پایه** بدون هیچ پسوندی می‌ماند: *en **god** plads*، *en **varm** stue*، *en **stor** vogn*.",
+        "o": [
+          "صورت پایه بدون پسوند (*god, varm, kold, stor*)",
+          "پسوند *-t* (*godt, varmt, koldt, stort*)",
+          "پسوند *-e* (*gode, varme, kolde, store*)",
+          "پسوند *-ste* (*varmeste, koldeste*)"
+        ]
+      },
+      "gr1_a8": {
+        "p": "صورت‌های جمع صفت‌های بی‌قاعدهٔ **lille** و **gammel** چیست؟",
+        "e": "**lille** در مفرد هرگز تغییر نمی‌کند (*et lille træ, det lille træ*)، اما در جمع به **små** تبدیل می‌شود. **gammel** به **gamle** کوتاه می‌شود."
+      },
+      "gr1_a9": {
+        "p": "چرا **sødt**، **vredt** و **vidunderligt** پس از فعل **-t** می‌گیرند، اما **hvid** و **kold** (دربارهٔ *sneen*) نمی‌گیرند؟",
+        "e": "حتی **پس از فعل** (*være, blive, gøre, ligge*) نیز صفت‌ها با جنس اسم/ضمیر مطابقت دارند: **træet/det** ← *-t* (*sødt, vredt, vidunderligt*)؛ **sneen** ← صورت پایه (*hvid, kold*).",
+        "o": [
+          "چون صفت‌های مسندی پس از *være / blive / gøre* همچنان در جنس و شمار مطابقت دارند: *det / træet* واژه‌های *et* هستند (*-t*)، در حالی که *sneen* یک واژهٔ *en* است",
+          "چون هر صفتی پس از فعل همیشه *-t* می‌گیرد",
+          "چون 'sødt' و 'vredt' جمع هستند",
+          "چون 'sneen' یک واژهٔ *et* است"
+        ]
+      },
+      "gr1_a10": {
+        "p": "در جملهٔ ۷: معمولاً صفت‌های معرفه از *den/det/de* + اسم نکره استفاده می‌کنند (*den varme sol*). چرا در دانمارکی می‌گویند **hele verden** (بدون *den* و با اسم معرفه)؟",
+        "e": "**hel** (و *halv*) از یک الگوی ویژهٔ دانمارکی پیروی می‌کنند: **hele + اسم معرفه** بدون حرف تعریف پیشین — *hele verden, hele skoven, hele dagen, hele året*.",
+        "o": [
+          "واژهٔ *hel* از یک الگوی ویژهٔ دانمارکی پیروی می‌کند: *hele* + اسم معرفه (*hele verden, hele skoven, hele året*) بدون *den/det*",
+          "چون 'verden' نمی‌تواند حالت معرفه بگیرد",
+          "چون 'hele' یک فعل در زمان گذشته است",
+          "چون 'verden' جمع است"
+        ]
       },
       "gr1_adv1": {
         "p": "تفاوت بین **ind** و **inde** در دانمارکی چیست؟",
@@ -2459,7 +2527,7 @@ export const grantraeetG2 = {
       "s1_detektiv": "Li sê panelên demê di wêneyê daristanê de binêre û bi Danîmarkî bersiv bide:",
       "s1_substantiver": "Li Dîmena 1ê navdêran ji zayend û tewandinê heta navdêrên hevedudanî, navdêrên bêqertaf û diyariyê pratîk bike:",
       "s1_verber": "Xêza demê ya jorîn bi kar bîne da ku dema niha, dema borî, lêkerên modal, dema borî ya têkildar, tebatî û daxwazan di Dîmena 1 de pratîk bikî:",
-      "s1_adjektiver": "Diyagrama rengdêran a jorîn bi kar bîne da ku forma bingehîn, -t, -e û berawirdkirinê di Dîmena 1 de pratîk bikî:",
+      "s1_adjektiver": "Diyagrama rengdêran a jorîn bi kar bîne da ku forma bingehîn, -t, -e, berawirdkirin û qalibên taybet di Dîmena 1 de pratîk bikî:",
       "s1_adverbier": "Diyagrama 4-rolî ya jorîn (Cih, Dem, Pile û şêwaz, Peyvên biçûk) di Dîmena 1 de bi kar bîne:",
       "s1_pronominer": "Kirde li hember bireser, den li hember det û cînavkên vegerok di Dîmena 1 û hevokên nû de pratîk bike:",
       "s2_detektiv": "Li wêneyê odeya rûniştinê ya şeva Noelê binêre û bi Danîmarkî bersiv bide:",
@@ -2721,6 +2789,40 @@ export const grantraeetG2 = {
       "gr1_a6": {
         "p": "Rengdêra dijber a **ung** çi ye?",
         "e": "Ji bo zindiyan, dijberî **ung ⟷ gammel** e (bnr. *ungdom ⟷ alderdom*)."
+      },
+      "gr1_a7": {
+        "p": "Di Dîmena 1 de em *en god plads*, *en varm stue*, *en kold decemberdag* û *en stor vogn* dibînin. Rengdêr bi peyveke nediyar a *en* kîjan formê digire?",
+        "e": "Bi peyveke yekjimar a nediyar a *en*, rengdêr di **forma bingehîn** de bêyî paşgir dimîne: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*.",
+        "o": [
+          "Forma bingehîn bêyî paşgir (*god, varm, kold, stor*)",
+          "Paşgira *-t* (*godt, varmt, koldt, stort*)",
+          "Paşgira *-e* (*gode, varme, kolde, store*)",
+          "Paşgira *-ste* (*varmeste, koldeste*)"
+        ]
+      },
+      "gr1_a8": {
+        "p": "Formên pirjimar ên rengdêrên bêrêzik **lille** û **gammel** çi ne?",
+        "e": "**lille** di yekjimarê de qet naguhere (*et lille træ, det lille træ*), lê di pirjimarê de dibe **små**. **gammel** kurt dibe û dibe **gamle**."
+      },
+      "gr1_a9": {
+        "p": "Çima **sødt**, **vredt** û **vidunderligt** piştî lêkerê **-t** digirin, lê **hvid** û **kold** (derbarê *sneen* de) nagirin?",
+        "e": "Heta **piştî lêkerê** (*være, blive, gøre, ligge*) jî, rengdêr li gorî zayenda navdêr/cînavê li hev dikin: **træet/det** → *-t* (*sødt, vredt, vidunderligt*); **sneen** → forma bingehîn (*hvid, kold*).",
+        "o": [
+          "Ji ber ku rengdêrên pêveberî piştî *være / blive / gøre* hîn jî li gorî zayend û hejmarê li hev dikin: *det / træet* peyvên *et* in (*-t*), lê *sneen* peyveke *en* ye",
+          "Ji ber ku her rengdêr piştî lêkerê her tim *-t* digire",
+          "Ji ber ku 'sødt' û 'vredt' pirjimar in",
+          "Ji ber ku 'sneen' peyveke *et* e"
+        ]
+      },
+      "gr1_a10": {
+        "p": "Di hevoka 7 de: bi gelemperî rengdêrên diyar *den/det/de* + navdêra nediyar bi kar tînin (*den varme sol*). Çima Danîmarkî dibêje **hele verden** (bêyî *den* û bi navdêreke diyar)?",
+        "e": "**hel** (û *halv*) li pey qalibekî taybet ê Danîmarkî diçin: **hele + navdêra diyar** bêyî artîkela pêşîn — *hele verden, hele skoven, hele dagen, hele året*.",
+        "o": [
+          "Peyva *hel* li pey qalibekî taybet ê Danîmarkî diçe: *hele* + navdêra diyar (*hele verden, hele skoven, hele året*) bêyî *den/det*",
+          "Ji ber ku 'verden' nikare forma diyar bigire",
+          "Ji ber ku 'hele' lêkerek di dema borî de ye",
+          "Ji ber ku 'verden' pirjimar e"
+        ]
       },
       "gr1_adv1": {
         "p": "Ferqa di navbera **ind** û **inde** de di Danîmarkî de çi ye?",
@@ -3669,7 +3771,7 @@ export const grantraeetG2 = {
       "s1_detektiv": "جنگل کی تصویر میں تین زمانی حصوں کو دیکھیں اور ڈینش میں جواب دیں:",
       "s1_substantiver": "منظر 1 میں اسماء کی جنس اور گردان سے لے کر مرکب اسماء، بغیر حرفِ تنکیر اسماء اور معرفہ صورت تک کی مشق کریں:",
       "s1_verber": "منظر 1 میں حال، ماضی، امدادی/موڈل افعال، ماضی قریب، مجہول اور خواہشات کی مشق کے لیے اوپر کی ٹائم لائن استعمال کریں:",
-      "s1_adjektiver": "منظر 1 میں بنیادی صورت، -t، -e اور موازنہ کی مشق کے لیے اوپر کا صفات کا خاکہ استعمال کریں:",
+      "s1_adjektiver": "منظر 1 میں بنیادی صورت، -t، -e، موازنہ اور خاص نمونوں کی مشق کے لیے اوپر کا صفات کا خاکہ استعمال کریں:",
       "s1_adverbier": "منظر 1 میں اوپر کا 4-کردار والا خاکہ (مقام، زمانہ، درجہ اور طریقہ، چھوٹے الفاظ) استعمال کریں:",
       "s1_pronominer": "منظر 1 اور نئے جملوں میں فاعل بمقابلہ مفعول، den بمقابلہ det اور انعکاسی ضمائر کی مشق کریں:",
       "s2_detektiv": "کرسمس کی شام کے کمرے کی تصویر دیکھیں اور ڈینش میں جواب دیں:",
@@ -3931,6 +4033,40 @@ export const grantraeetG2 = {
       "gr1_a6": {
         "p": "**ung** کی متضاد صفت کیا ہے؟",
         "e": "جانداروں کے لیے تضاد **ung ⟷ gammel** ہے (موازنہ کریں *ungdom ⟷ alderdom*)۔"
+      },
+      "gr1_a7": {
+        "p": "منظر 1 میں ہم *en god plads*، *en varm stue*، *en kold decemberdag* اور *en stor vogn* دیکھتے ہیں۔ نکرہ *en* لفظ کے ساتھ صفت کون سی صورت لیتی ہے؟",
+        "e": "واحد نکرہ *en* لفظ کے ساتھ صفت بغیر کسی لاحقے کے **بنیادی صورت** میں رہتی ہے: *en **god** plads*، *en **varm** stue*، *en **stor** vogn*۔",
+        "o": [
+          "بغیر لاحقے کے بنیادی صورت (*god, varm, kold, stor*)",
+          "لاحقہ *-t* (*godt, varmt, koldt, stort*)",
+          "لاحقہ *-e* (*gode, varme, kolde, store*)",
+          "لاحقہ *-ste* (*varmeste, koldeste*)"
+        ]
+      },
+      "gr1_a8": {
+        "p": "بے قاعدہ صفات **lille** اور **gammel** کی جمع کی صورتیں کیا ہیں؟",
+        "e": "**lille** واحد میں کبھی نہیں بدلتی (*et lille træ, det lille træ*)، لیکن جمع میں **små** بن جاتی ہے۔ **gammel** سکڑ کر **gamle** بن جاتی ہے۔"
+      },
+      "gr1_a9": {
+        "p": "فعل کے بعد **sødt**، **vredt** اور **vidunderligt** کے ساتھ **-t** کیوں لگتا ہے، جبکہ **hvid** اور **kold** (*sneen* کے بارے میں) کے ساتھ نہیں لگتا؟",
+        "e": "یہاں تک کہ **فعل کے بعد** (*være, blive, gøre, ligge*) بھی صفات اسم/ضمیر کی جنس کے مطابق مطابقت رکھتی ہیں: **træet/det** ← *-t* (*sødt, vredt, vidunderligt*)؛ **sneen** ← بنیادی صورت (*hvid, kold*)۔",
+        "o": [
+          "کیونکہ *være / blive / gøre* کے بعد مسندی صفات پھر بھی جنس اور عدد میں مطابقت رکھتی ہیں: *det / træet* *et* الفاظ ہیں (*-t*)، جبکہ *sneen* ایک *en* لفظ ہے",
+          "کیونکہ فعل کے بعد ہر صفت کے ساتھ ہمیشہ *-t* لگتا ہے",
+          "کیونکہ 'sødt' اور 'vredt' جمع ہیں",
+          "کیونکہ 'sneen' ایک *et* لفظ ہے"
+        ]
+      },
+      "gr1_a10": {
+        "p": "جملہ 7 میں: عام طور پر معرفہ صفات *den/det/de* + نکرہ اسم استعمال کرتی ہیں (*den varme sol*)۔ ڈینش میں **hele verden** (*den* کے بغیر اور معرفہ اسم کے ساتھ) کیوں کہا جاتا ہے؟",
+        "e": "**hel** (اور *halv*) ایک خاص ڈینش نمونے کی پیروی کرتے ہیں: پیشین حرفِ تعریف کے بغیر **hele + معرفہ اسم** — *hele verden, hele skoven, hele dagen, hele året*۔",
+        "o": [
+          "لفظ *hel* ایک خاص ڈینش نمونے کی پیروی کرتا ہے: *den/det* کے بغیر *hele* + معرفہ اسم (*hele verden, hele skoven, hele året*)",
+          "کیونکہ 'verden' معرفہ صورت نہیں لے سکتا",
+          "کیونکہ 'hele' ماضی کا ایک فعل ہے",
+          "کیونکہ 'verden' جمع ہے"
+        ]
       },
       "gr1_adv1": {
         "p": "ڈینش میں **ind** اور **inde** کے درمیان کیا فرق ہے؟",

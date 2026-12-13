@@ -9814,13 +9814,51 @@ export const hcAndersenStories = [
                         "title": "Adjektiver: -t, -e, gradbøjning & kontraster",
                         "badge": "Former & gradbøjning",
                         "icon": "",
-                        "desc": "Brug adjektiv-diagrammet ovenfor til at træne grundform, -t, -e og gradbøjning i Scene 1:",
-                        "descEn": "Use the adjective diagram above to practice base form, -t, -e, and comparison in Scene 1:",
+                        "desc": "Brug adjektiv-diagrammet ovenfor til at træne grundform, -t, -e, gradbøjning og særlige mønstre i Scene 1:",
+                        "descEn": "Use the adjective diagram above to practice base form, -t, -e, comparison, and special patterns in Scene 1:",
                         "questions": [
+                            {
+                                "id": "gr1_a6",
+                                "line": 8,
+                                "badge": "1/10 · Kontrast (ung ⟷ gammel)",
+                                "prompt": "Solstrålerne taler om træets **ungdom** (*det **unge** grantræ*). Hvad er det modsatte adjektiv af **ung**?",
+                                "promptEn": "What is the opposite adjective of **ung**?",
+                                "options": [
+                                    "gammel",
+                                    "ny",
+                                    "varm",
+                                    "skarp"
+                                ],
+                                "correct": 0,
+                                "explanation": "Om levende væsner (træer, mennesker, dyr) er modsætningen **ung ⟷ gammel** (jf. *ungdom ⟷ alderdom*).",
+                                "explanationEn": "For living beings, the contrast is **ung ⟷ gammel** (cf. *ungdom ⟷ alderdom*)."
+                            },
+                            {
+                                "id": "gr1_a7",
+                                "line": 10,
+                                "badge": "2/10 · Grundform ved en-ord",
+                                "prompt": "I scenen står der »en **god** plads«, »en **varm** stue«, »en **kold** decemberdag« og »en **stor** vogn«. Hvilken form har adjektivet ved ubestemt **en-ord**?",
+                                "promptEn": "In Scene 1 we see *en god plads*, *en varm stue*, *en kold decemberdag*, and *en stor vogn*. Which form does the adjective take with an indefinite *en*-word?",
+                                "options": [
+                                    "Grundform uden endelse (god, varm, kold, stor)",
+                                    "Endelsen -t (godt, varmt, koldt, stort)",
+                                    "Endelsen -e (gode, varme, kolde, store)",
+                                    "Endelsen -ste (varmeste, koldeste)"
+                                ],
+                                "optionsEn": [
+                                    "Base form with no ending (*god, varm, kold, stor*)",
+                                    "The ending *-t* (*godt, varmt, koldt, stort*)",
+                                    "The ending *-e* (*gode, varme, kolde, store*)",
+                                    "The ending *-ste* (*varmeste, koldeste*)"
+                                ],
+                                "correct": 0,
+                                "explanation": "Ved ubestemt ental med **en-ord** står adjektivet i **grundform** uden endelse: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*.",
+                                "explanationEn": "With an indefinite singular *en*-word, the adjective stays in the **base form** with no ending: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*."
+                            },
                             {
                                 "id": "gr1_a1",
                                 "line": 1,
-                                "badge": "Et-ord (-t) vs. en-ord",
+                                "badge": "3/10 · Et-ord (-t) vs. en-ord",
                                 "prompt": "I teksten står der »en **god** plads«, men »et **smukt** grantræ« og »et **stort** træ«. Hvorfor kommer der **-t** på?",
                                 "promptEn": "Why do **smukt** and **stort** take **-t**, while **god** in *en god plads* does not?",
                                 "options": [
@@ -9840,31 +9878,9 @@ export const hcAndersenStories = [
                                 "explanationEn": "In the indefinite singular, adjectives add **-t** before neuter (*et*) nouns (*et smukt grantræ*), but nothing before *en*-nouns (*en god plads*)."
                             },
                             {
-                                "id": "gr1_a2",
-                                "line": 3,
-                                "badge": "Bestemt form (-e)",
-                                "prompt": "I sætning 3 og 10 står der »den **varme** sol«, »den **friske** luft« og »det **unge** grantræ«. Hvorfor ender alle tre på **-e**?",
-                                "promptEn": "Why do **varme**, **friske**, and **unge** all end in **-e** after *den / det*?",
-                                "options": [
-                                    "Fordi adjektiver i bestemt form efter 'den / det / de' altid får -e",
-                                    "Fordi der er flere sole",
-                                    "Fordi det er komparativ",
-                                    "Fordi ordene er verber"
-                                ],
-                                "optionsEn": [
-                                    "Because adjectives in the definite form after 'den / det / de' always take -e",
-                                    "Because there is more than one **sol**",
-                                    "Because it is comparative",
-                                    "Because the words are verbs"
-                                ],
-                                "correct": 0,
-                                "explanation": "Efter *den / det / de* står adjektivet i **bestemt form** og får altid **-e** (uanset en-ord eller et-ord).",
-                                "explanationEn": "After *den / det / de*, adjectives always take the **definite -e ending**, regardless of gender."
-                            },
-                            {
                                 "id": "gr1_a3",
                                 "line": 10,
-                                "badge": "Flertal (-e)",
+                                "badge": "4/10 · Flertal (-e)",
                                 "prompt": "Mændene kommer med **skarpe** økser, og børnene har kurve **fulde** af bær. Hvorfor ender **skarpe** og **fulde** på **-e**?",
                                 "promptEn": "Why do **skarpe** and **fulde** end in **-e** here?",
                                 "options": [
@@ -9884,9 +9900,47 @@ export const hcAndersenStories = [
                                 "explanationEn": "In the **plural**, Danish adjectives take **-e**: *en skarp økse → skarpe økser*."
                             },
                             {
+                                "id": "gr1_a2",
+                                "line": 3,
+                                "badge": "5/10 · Bestemt form (-e)",
+                                "prompt": "I sætning 3 og 10 står der »den **varme** sol«, »den **friske** luft« og »det **unge** grantræ«. Hvorfor ender alle tre på **-e**?",
+                                "promptEn": "Why do **varme**, **friske**, and **unge** all end in **-e** after *den / det*?",
+                                "options": [
+                                    "Fordi adjektiver i bestemt form efter 'den / det / de' altid får -e",
+                                    "Fordi der er flere sole",
+                                    "Fordi det er komparativ",
+                                    "Fordi ordene er verber"
+                                ],
+                                "optionsEn": [
+                                    "Because adjectives in the definite form after 'den / det / de' always take -e",
+                                    "Because there is more than one **sol**",
+                                    "Because it is comparative",
+                                    "Because the words are verbs"
+                                ],
+                                "correct": 0,
+                                "explanation": "Efter *den / det / de* står adjektivet i **bestemt form** og får altid **-e** (uanset en-ord eller et-ord).",
+                                "explanationEn": "After *den / det / de*, adjectives always take the **definite -e ending**, regardless of gender."
+                            },
+                            {
+                                "id": "gr1_a8",
+                                "line": 9,
+                                "badge": "6/10 · Uregelmæssige former (lille → små, gammel → gamle)",
+                                "prompt": "I teksten hedder det *et **lille** grantræ* og *en **lille** hare*, men i flertal »de **små** gråspurve« og »de **gamle** træer«. Hvad er flertalsformerne af **lille** og **gammel**?",
+                                "promptEn": "What are the plural forms of the irregular adjectives **lille** and **gammel**?",
+                                "options": [
+                                    "små og gamle",
+                                    "liller og gammeler",
+                                    "lillet og gammelt",
+                                    "lille og gamler"
+                                ],
+                                "correct": 0,
+                                "explanation": "**lille** ændrer sig aldrig i ental (*et lille træ, det lille træ*), men bliver til **små** i flertal. **gammel** trækker sig sammen til **gamle**.",
+                                "explanationEn": "**lille** never changes in the singular (*et lille træ, det lille træ*), but becomes **små** in the plural. **gammel** contracts to **gamle**."
+                            },
+                            {
                                 "id": "gr1_a4",
                                 "line": 2,
-                                "badge": "Uregelmæssig gradbøjning",
+                                "badge": "7/10 · Uregelmæssig gradbøjning",
                                 "prompt": "Rundt omkring voksede mange **større** graner. Hvordan gradbøjes **stor**?",
                                 "promptEn": "How do you compare the irregular adjective **stor**?",
                                 "options": [
@@ -9902,7 +9956,7 @@ export const hcAndersenStories = [
                             {
                                 "id": "gr1_a5",
                                 "line": 9,
-                                "badge": "Superlativ i bestemt form",
+                                "badge": "8/10 · Superlativ i bestemt form",
                                 "prompt": "Træerne bliver pyntet med »de **dejligste** ting«. Hvilken grad er **dejligste**?",
                                 "promptEn": "Which degree of comparison is **dejligste** in *de dejligste ting*?",
                                 "options": [
@@ -9922,20 +9976,50 @@ export const hcAndersenStories = [
                                 "explanationEn": "*dejlig – dejligere – dejligst* → after *de*, the superlative adds **-e**: *de **dejligste** ting*."
                             },
                             {
-                                "id": "gr1_a6",
-                                "line": 8,
-                                "badge": "Kontrast (ung ⟷ gammel)",
-                                "prompt": "Solstrålerne taler om træets **ungdom** (*det **unge** grantræ*). Hvad er det modsatte adjektiv af **ung**?",
-                                "promptEn": "What is the opposite adjective of **ung**?",
+                                "id": "gr1_a9",
+                                "line": 6,
+                                "visualAnchor": "gr_s1_hare_sprang_over",
+                                "badge": "9/10 · Prædikativ bøjning (efter verbet)",
+                                "prompt": "I sætning 4, 6 og 9 står der »hvor er **det** lille og **sødt**!«, »gjorde **træet** så **vredt**!« og »**Det** var helt **vidunderligt**!« — men »lå **sneen hvid** og **kold**«. Hvorfor får *sødt, vredt* og *vidunderligt* **-t**, selv om de står efter verbet?",
+                                "promptEn": "Why do **sødt**, **vredt**, and **vidunderligt** take **-t** after the verb, while **hvid** and **kold** (about *sneen*) do not?",
                                 "options": [
-                                    "gammel",
-                                    "ny",
-                                    "varm",
-                                    "skarp"
+                                    "Fordi adjektiver efter 'være / blive / gøre' stadig bøjes efter køn og tal: 'det / træet' er et-ord (-t), mens 'sneen' er et en-ord",
+                                    "Fordi alle adjektiver efter et verbum altid får -t",
+                                    "Fordi 'sødt' og 'vredt' er i flertal",
+                                    "Fordi 'sneen' er et et-ord"
+                                ],
+                                "optionsEn": [
+                                    "Because predicate adjectives after *være / blive / gøre* still agree in gender and number: *det / træet* are *et*-words (*-t*), while *sneen* is an *en*-word",
+                                    "Because every adjective after a verb always takes *-t*",
+                                    "Because 'sødt' and 'vredt' are plural",
+                                    "Because 'sneen' is an *et*-word"
                                 ],
                                 "correct": 0,
-                                "explanation": "Om levende væsner (træer, mennesker, dyr) er modsætningen **ung ⟷ gammel** (jf. *ungdom ⟷ alderdom*).",
-                                "explanationEn": "For living beings, the contrast is **ung ⟷ gammel** (cf. *ungdom ⟷ alderdom*)."
+                                "explanation": "Også når adjektivet står **efter verbet** (*være, blive, gøre, ligge*), følger det subjektets eller objektets køn: **træet/det** → *-t* (*sødt, vredt, vidunderligt*); **sneen** → grundform (*hvid, kold*).",
+                                "explanationEn": "Even **after the verb** (*være, blive, gøre, ligge*), adjectives agree with the noun/pronoun's gender: **træet/det** → *-t* (*sødt, vredt, vidunderligt*); **sneen** → base form (*hvid, kold*)."
+                            },
+                            {
+                                "id": "gr1_a10",
+                                "line": 7,
+                                "visualAnchor": "gr_s1_hvert_aar_voksede",
+                                "badge": "10/10 · Særkonstruktion: hele verden",
+                                "prompt": "I sætning 7 sukker træet: »Så kunne jeg se ud over **hele verden**.« Normalt hedder bestemt form *den varme sol* (med *den*). Hvorfor står der **hele verden** uden *den* og med bestemt substantiv?",
+                                "promptEn": "In sentence 7: normally definite adjectives use *den/det/de* + indefinite noun (*den varme sol*). Why does Danish say **hele verden** (without *den* and with a definite noun)?",
+                                "options": [
+                                    "Ordet 'hel' har et særligt mønster på dansk: 'hele' + bestemt substantiv (hele verden, hele skoven, hele året) uden 'den/det'",
+                                    "Fordi 'verden' ikke kan stå i bestemt form",
+                                    "Fordi 'hele' er et verbum i datid",
+                                    "Fordi 'verden' er i flertal"
+                                ],
+                                "optionsEn": [
+                                    "The word *hel* follows a special Danish pattern: *hele* + definite noun (*hele verden, hele skoven, hele året*) with no *den/det*",
+                                    "Because 'verden' cannot take the definite form",
+                                    "Because 'hele' is a verb in past tense",
+                                    "Because 'verden' is plural"
+                                ],
+                                "correct": 0,
+                                "explanation": "**hel** (og *halv*) følger et fast særmønster på dansk: **hele + bestemt form** uden foranstillet artikel — *hele verden, hele skoven, hele dagen, hele året*.",
+                                "explanationEn": "**hel** (and *halv*) follow a special Danish pattern: **hele + definite noun** without a front article — *hele verden, hele skoven, hele dagen, hele året*."
                             }
                         ]
                     },

@@ -39,7 +39,7 @@ export const grantraeetG1 = {
       "s1_detektiv": "Schau dir die drei Zeitfelder in der Waldillustration an und antworte auf Dänisch:",
       "s1_substantiver": "Übe Substantive von Genus und Beugung bis hin zu zusammengesetzten Substantiven, artikellosen Substantiven und Bestimmtheit in Szene 1:",
       "s1_verber": "Nutze die Zeitlinie oben, um Präsens, Präteritum, Modalverben, Perfekt, Passiv und Wünsche in Szene 1 zu üben:",
-      "s1_adjektiver": "Nutze das Adjektiv-Diagramm oben, um Grundform, -t, -e und Steigerung in Szene 1 zu üben:",
+      "s1_adjektiver": "Nutze das Adjektiv-Diagramm oben, um Grundform, -t, -e, Steigerung und besondere Muster in Szene 1 zu üben:",
       "s1_adverbier": "Nutze das 4-Rollen-Diagramm oben (Ort, Zeit, Grad & Art, Kleine Wörter) in Szene 1:",
       "s1_pronominer": "Übe Subjekt vs. Objekt, den vs. det und Reflexivpronomen in Szene 1 und neuen Sätzen:",
       "s2_detektiv": "Schau dir die Illustration der Heiligabend-Stube an und antworte auf Dänisch:",
@@ -301,6 +301,40 @@ export const grantraeetG1 = {
       "gr1_a6": {
         "p": "Was ist das gegenteilige Adjektiv zu **ung**?",
         "e": "Bei Lebewesen lautet der Gegensatz **ung ⟷ gammel** (vgl. *ungdom ⟷ alderdom*)."
+      },
+      "gr1_a7": {
+        "p": "In Szene 1 sehen wir *en god plads*, *en varm stue*, *en kold decemberdag* und *en stor vogn*. Welche Form nimmt das Adjektiv bei einem unbestimmten *en*-Wort an?",
+        "o": [
+          "Grundform ohne Endung (*god, varm, kold, stor*)",
+          "Die Endung *-t* (*godt, varmt, koldt, stort*)",
+          "Die Endung *-e* (*gode, varme, kolde, store*)",
+          "Die Endung *-ste* (*varmeste, koldeste*)"
+        ],
+        "e": "Bei einem unbestimmten *en*-Wort im Singular bleibt das Adjektiv in der **Grundform** ohne Endung: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*."
+      },
+      "gr1_a8": {
+        "p": "Wie lauten die Pluralformen der unregelmäßigen Adjektive **lille** und **gammel**?",
+        "e": "**lille** verändert sich im Singular nie (*et lille træ, det lille træ*), wird aber im Plural zu **små**. **gammel** verkürzt sich zu **gamle**."
+      },
+      "gr1_a9": {
+        "p": "Warum bekommen **sødt**, **vredt** und **vidunderligt** nach dem Verb ein **-t**, während **hvid** und **kold** (über *sneen*) keines bekommen?",
+        "o": [
+          "Weil prädikative Adjektive nach *være / blive / gøre* weiterhin in Geschlecht und Zahl übereinstimmen: *det / træet* sind *et*-Wörter (*-t*), während *sneen* ein *en*-Wort ist",
+          "Weil jedes Adjektiv nach einem Verb immer *-t* bekommt",
+          "Weil 'sødt' und 'vredt' im Plural stehen",
+          "Weil 'sneen' ein *et*-Wort ist"
+        ],
+        "e": "Auch **nach dem Verb** (*være, blive, gøre, ligge*) richten sich Adjektive nach dem Geschlecht des Substantivs/Pronomens: **træet/det** → *-t* (*sødt, vredt, vidunderligt*); **sneen** → Grundform (*hvid, kold*)."
+      },
+      "gr1_a10": {
+        "p": "In Satz 7: Normalerweise verwenden bestimmte Adjektive *den/det/de* + unbestimmtes Substantiv (*den varme sol*). Warum sagt man im Dänischen **hele verden** (ohne *den* und mit bestimmtem Substantiv)?",
+        "o": [
+          "Das Wort *hel* folgt einem besonderen dänischen Muster: *hele* + bestimmtes Substantiv (*hele verden, hele skoven, hele året*) ohne *den/det*",
+          "Weil 'verden' nicht in der bestimmten Form stehen kann",
+          "Weil 'hele' ein Verb im Präteritum ist",
+          "Weil 'verden' im Plural steht"
+        ],
+        "e": "**hel** (und *halv*) folgen einem besonderen dänischen Muster: **hele + bestimmtes Substantiv** ohne vorangestellten Artikel — *hele verden, hele skoven, hele dagen, hele året*."
       },
       "gr1_adv1": {
         "p": "Was ist im Dänischen der Unterschied zwischen **ind** und **inde**?",
@@ -1249,7 +1283,7 @@ export const grantraeetG1 = {
       "s1_detektiv": "Observa los tres paneles temporales en la ilustración del bosque y responde en danés:",
       "s1_substantiver": "Practica los sustantivos desde el género y la flexión hasta los sustantivos compuestos, los sustantivos sin artículo y la definitud en la Escena 1:",
       "s1_verber": "Usa la línea temporal de arriba para practicar presente, pasado, verbos modales, pretérito perfecto, pasiva y deseos en la Escena 1:",
-      "s1_adjektiver": "Usa el diagrama de adjetivos de arriba para practicar forma base, -t, -e y comparación en la Escena 1:",
+      "s1_adjektiver": "Usa el diagrama de adjetivos de arriba para practicar forma base, -t, -e, comparación y patrones especiales en la Escena 1:",
       "s1_adverbier": "Usa el diagrama de 4 roles de arriba (Lugar, Tiempo, Grado y modo, Palabras pequeñas) en la Escena 1:",
       "s1_pronominer": "Practica sujeto frente a objeto, den frente a det y pronombres reflexivos en la Escena 1 y en oraciones nuevas:",
       "s2_detektiv": "Observa la ilustración del salón de Nochebuena y responde en danés:",
@@ -1511,6 +1545,40 @@ export const grantraeetG1 = {
       "gr1_a6": {
         "p": "¿Cuál es el adjetivo opuesto a **ung**?",
         "e": "Para seres vivos, el contraste es **ung ⟷ gammel** (cf. *ungdom ⟷ alderdom*)."
+      },
+      "gr1_a7": {
+        "p": "En la Escena 1 vemos *en god plads*, *en varm stue*, *en kold decemberdag* y *en stor vogn*. ¿Qué forma toma el adjetivo con una palabra indefinida con *en*?",
+        "o": [
+          "Forma base sin terminación (*god, varm, kold, stor*)",
+          "La terminación *-t* (*godt, varmt, koldt, stort*)",
+          "La terminación *-e* (*gode, varme, kolde, store*)",
+          "La terminación *-ste* (*varmeste, koldeste*)"
+        ],
+        "e": "Con una palabra singular indefinida con *en*, el adjetivo se mantiene en la **forma base** sin terminación: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*."
+      },
+      "gr1_a8": {
+        "p": "¿Cuáles son las formas plurales de los adjetivos irregulares **lille** y **gammel**?",
+        "e": "**lille** nunca cambia en singular (*et lille træ, det lille træ*), pero pasa a ser **små** en plural. **gammel** se contrae a **gamle**."
+      },
+      "gr1_a9": {
+        "p": "¿Por qué **sødt**, **vredt** y **vidunderligt** llevan **-t** después del verbo, mientras que **hvid** y **kold** (sobre *sneen*) no la llevan?",
+        "o": [
+          "Porque los adjetivos predicativos después de *være / blive / gøre* siguen concordando en género y número: *det / træet* son palabras con *et* (*-t*), mientras que *sneen* es una palabra con *en*",
+          "Porque todo adjetivo después de un verbo siempre lleva *-t*",
+          "Porque 'sødt' y 'vredt' están en plural",
+          "Porque 'sneen' es una palabra con *et*"
+        ],
+        "e": "Incluso **después del verbo** (*være, blive, gøre, ligge*), los adjetivos concuerdan con el género del sustantivo/pronombre: **træet/det** → *-t* (*sødt, vredt, vidunderligt*); **sneen** → forma base (*hvid, kold*)."
+      },
+      "gr1_a10": {
+        "p": "En la oración 7: normalmente los adjetivos definidos usan *den/det/de* + sustantivo indefinido (*den varme sol*). ¿Por qué en danés se dice **hele verden** (sin *den* y con sustantivo definido)?",
+        "o": [
+          "La palabra *hel* sigue un patrón danés especial: *hele* + sustantivo definido (*hele verden, hele skoven, hele året*) sin *den/det*",
+          "Porque 'verden' no puede llevar forma definida",
+          "Porque 'hele' es un verbo en pasado",
+          "Porque 'verden' está en plural"
+        ],
+        "e": "**hel** (y *halv*) siguen un patrón danés especial: **hele + sustantivo definido** sin artículo delante — *hele verden, hele skoven, hele dagen, hele året*."
       },
       "gr1_adv1": {
         "p": "¿Cuál es la diferencia entre **ind** e **inde** en danés?",
@@ -2459,7 +2527,7 @@ export const grantraeetG1 = {
       "s1_detektiv": "Observe os três painéis temporais na ilustração da floresta e responda em dinamarquês:",
       "s1_substantiver": "Pratique substantivos desde gênero e flexão até substantivos compostos, substantivos sem artigo e definitude na Cena 1:",
       "s1_verber": "Use a linha do tempo acima para praticar presente, passado, verbos modais, pretérito perfeito, voz passiva e desejos na Cena 1:",
-      "s1_adjektiver": "Use o diagrama de adjetivos acima para praticar forma base, -t, -e e comparação na Cena 1:",
+      "s1_adjektiver": "Use o diagrama de adjetivos acima para praticar forma base, -t, -e, comparação e padrões especiais na Cena 1:",
       "s1_adverbier": "Use o diagrama de 4 papéis acima (Lugar, Tempo, Grau e modo, Palavras pequenas) na Cena 1:",
       "s1_pronominer": "Pratique sujeito vs. objeto, den vs. det e pronomes reflexivos na Cena 1 e em novas frases:",
       "s2_detektiv": "Observe a ilustração da sala da véspera de Natal e responda em dinamarquês:",
@@ -2721,6 +2789,40 @@ export const grantraeetG1 = {
       "gr1_a6": {
         "p": "Qual é o adjetivo oposto a **ung**?",
         "e": "Para seres vivos, o contraste é **ung ⟷ gammel** (cf. *ungdom ⟷ alderdom*)."
+      },
+      "gr1_a7": {
+        "p": "Na Cena 1 vemos *en god plads*, *en varm stue*, *en kold decemberdag* e *en stor vogn*. Que forma o adjetivo assume com uma palavra indefinida com *en*?",
+        "o": [
+          "Forma base sem terminação (*god, varm, kold, stor*)",
+          "A terminação *-t* (*godt, varmt, koldt, stort*)",
+          "A terminação *-e* (*gode, varme, kolde, store*)",
+          "A terminação *-ste* (*varmeste, koldeste*)"
+        ],
+        "e": "Com uma palavra singular indefinida com *en*, o adjetivo permanece na **forma base** sem terminação: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*."
+      },
+      "gr1_a8": {
+        "p": "Quais são as formas plurais dos adjetivos irregulares **lille** e **gammel**?",
+        "e": "**lille** nunca muda no singular (*et lille træ, det lille træ*), mas torna-se **små** no plural. **gammel** contrai-se para **gamle**."
+      },
+      "gr1_a9": {
+        "p": "Por que **sødt**, **vredt** e **vidunderligt** levam **-t** depois do verbo, enquanto **hvid** e **kold** (sobre *sneen*) não levam?",
+        "o": [
+          "Porque adjetivos predicativos depois de *være / blive / gøre* ainda concordam em gênero e número: *det / træet* são palavras com *et* (*-t*), enquanto *sneen* é uma palavra com *en*",
+          "Porque todo adjetivo depois de um verbo sempre leva *-t*",
+          "Porque 'sødt' e 'vredt' estão no plural",
+          "Porque 'sneen' é uma palavra com *et*"
+        ],
+        "e": "Mesmo **depois do verbo** (*være, blive, gøre, ligge*), os adjetivos concordam com o gênero do substantivo/pronome: **træet/det** → *-t* (*sødt, vredt, vidunderligt*); **sneen** → forma base (*hvid, kold*)."
+      },
+      "gr1_a10": {
+        "p": "Na frase 7: normalmente adjetivos definidos usam *den/det/de* + substantivo indefinido (*den varme sol*). Por que em dinamarquês se diz **hele verden** (sem *den* e com substantivo definido)?",
+        "o": [
+          "A palavra *hel* segue um padrão dinamarquês especial: *hele* + substantivo definido (*hele verden, hele skoven, hele året*) sem *den/det*",
+          "Porque 'verden' não pode assumir a forma definida",
+          "Porque 'hele' é um verbo no passado",
+          "Porque 'verden' está no plural"
+        ],
+        "e": "**hel** (e *halv*) seguem um padrão dinamarquês especial: **hele + substantivo definido** sem artigo na frente — *hele verden, hele skoven, hele dagen, hele året*."
       },
       "gr1_adv1": {
         "p": "Qual é a diferença entre **ind** e **inde** em dinamarquês?",
@@ -3669,7 +3771,7 @@ export const grantraeetG1 = {
       "s1_detektiv": "Orman çizimindeki üç zaman paneline bak ve Danca cevapla:",
       "s1_substantiver": "Sahne 1'de cinsiyet ve çekimden bileşik isimlere, artikelsiz isimlere ve belirliliğe kadar isimleri çalış:",
       "s1_verber": "Sahne 1'de şimdiki zaman, geçmiş zaman, kip fiilleri, yakın geçmiş zaman, edilgen çatı ve dilekleri çalışmak için yukarıdaki zaman çizelgesini kullan:",
-      "s1_adjektiver": "Sahne 1'de yalın biçim, -t, -e ve karşılaştırmayı çalışmak için yukarıdaki sıfat şemasını kullan:",
+      "s1_adjektiver": "Sahne 1'de yalın biçim, -t, -e, karşılaştırma ve özel kalıpları çalışmak için yukarıdaki sıfat şemasını kullan:",
       "s1_adverbier": "Sahne 1'de yukarıdaki 4 rollü şemayı (Yer, Zaman, Derece ve biçim, Küçük kelimeler) kullan:",
       "s1_pronominer": "Sahne 1'de ve yeni cümlelerde özne-nesne, den-det ve dönüşlü zamirleri çalış:",
       "s2_detektiv": "Noel Arifesi salonu çizimine bak ve Danca cevapla:",
@@ -3931,6 +4033,40 @@ export const grantraeetG1 = {
       "gr1_a6": {
         "p": "**ung** sıfatının zıt anlamlısı nedir?",
         "e": "Canlılar için zıtlık **ung ⟷ gammel** şeklindedir (krş. *ungdom ⟷ alderdom*)."
+      },
+      "gr1_a7": {
+        "p": "Sahne 1'de *en god plads*, *en varm stue*, *en kold decemberdag* ve *en stor vogn* ifadelerini görüyoruz. Belirsiz bir *en*-kelimesiyle sıfat hangi biçimi alır?",
+        "o": [
+          "Eksiz yalın biçim (*god, varm, kold, stor*)",
+          "*-t* eki (*godt, varmt, koldt, stort*)",
+          "*-e* eki (*gode, varme, kolde, store*)",
+          "*-ste* eki (*varmeste, koldeste*)"
+        ],
+        "e": "Belirsiz tekil bir *en*-kelimesiyle sıfat ek almadan **yalın biçimde** kalır: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*."
+      },
+      "gr1_a8": {
+        "p": "Düzensiz **lille** ve **gammel** sıfatlarının çoğul biçimleri nelerdir?",
+        "e": "**lille** tekilde hiç değişmez (*et lille træ, det lille træ*), ancak çoğulda **små** olur. **gammel** ise kısalıp **gamle** olur."
+      },
+      "gr1_a9": {
+        "p": "Fiilden sonra **sødt**, **vredt** ve **vidunderligt** neden **-t** alırken, (*sneen* hakkındaki) **hvid** ve **kold** almaz?",
+        "o": [
+          "Çünkü *være / blive / gøre* fiillerinden sonraki yüklem sıfatları hâlâ cinsiyet ve sayı bakımından uyum sağlar: *det / træet* birer *et*-kelimesidir (*-t*), *sneen* ise *en*-kelimesidir",
+          "Çünkü bir fiilden sonra gelen her sıfat her zaman *-t* alır",
+          "Çünkü 'sødt' ve 'vredt' çoğuldur",
+          "Çünkü 'sneen' bir *et*-kelimesidir"
+        ],
+        "e": "**Fiilden sonra** bile (*være, blive, gøre, ligge*) sıfatlar ismin/zamirin cinsiyetiyle uyum sağlar: **træet/det** → *-t* (*sødt, vredt, vidunderligt*); **sneen** → yalın biçim (*hvid, kold*)."
+      },
+      "gr1_a10": {
+        "p": "7. cümlede: normalde belirli sıfatlar *den/det/de* + belirsiz isim (*den varme sol*) kullanır. Danca neden (*den* olmadan ve belirli isimle) **hele verden** der?",
+        "o": [
+          "*hel* kelimesi özel bir Danca kalıp izler: *den/det* olmadan *hele* + belirli isim (*hele verden, hele skoven, hele året*)",
+          "Çünkü 'verden' belirli biçim alamaz",
+          "Çünkü 'hele' geçmiş zamanda bir fiildir",
+          "Çünkü 'verden' çoğuldur"
+        ],
+        "e": "**hel** (ve *halv*) özel bir Danca kalıp izler: önde artikel olmadan **hele + belirli isim** — *hele verden, hele skoven, hele dagen, hele året*."
       },
       "gr1_adv1": {
         "p": "Dancada **ind** ile **inde** arasındaki fark nedir?",

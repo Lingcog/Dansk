@@ -36,7 +36,7 @@ export const grantraeetEn = {
     "s1_detektiv": "Look at the three time panels in the forest illustration and answer in Danish:",
     "s1_substantiver": "Practice nouns from gender and inflection to compound nouns, bare nouns, and definiteness in Scene 1:",
     "s1_verber": "Use the timeline above to practice present, past, modal verbs, present perfect, passive, and wishes in Scene 1:",
-    "s1_adjektiver": "Use the adjective diagram above to practice base form, -t, -e, and comparison in Scene 1:",
+    "s1_adjektiver": "Use the adjective diagram above to practice base form, -t, -e, comparison, and special patterns in Scene 1:",
     "s1_adverbier": "Use the 4-role diagram above (Place, Time, Degree & manner, Small words) in Scene 1:",
     "s1_pronominer": "Practice subject vs. object, den vs. det, and reflexive pronouns in Scene 1 and new sentences:",
     "s2_detektiv": "Look at the Christmas Eve parlor illustration and answer in Danish:",
@@ -1046,6 +1046,40 @@ export const grantraeetEn = {
         "Because **grantræet** was already tall last week",
         "Because 'var' and 'kunne' are present tense forms",
         "Because you always use past tense after an exclamation mark"
+      ]
+    },
+    "gr1_a7": {
+      "p": "In Scene 1 we see *en god plads*, *en varm stue*, *en kold decemberdag*, and *en stor vogn*. Which form does the adjective take with an indefinite *en*-word?",
+      "e": "With an indefinite singular *en*-word, the adjective stays in the **base form** with no ending: *en **god** plads*, *en **varm** stue*, *en **stor** vogn*.",
+      "o": [
+        "Base form with no ending (*god, varm, kold, stor*)",
+        "The ending *-t* (*godt, varmt, koldt, stort*)",
+        "The ending *-e* (*gode, varme, kolde, store*)",
+        "The ending *-ste* (*varmeste, koldeste*)"
+      ]
+    },
+    "gr1_a8": {
+      "p": "What are the plural forms of the irregular adjectives **lille** and **gammel**?",
+      "e": "**lille** never changes in the singular (*et lille træ, det lille træ*), but becomes **små** in the plural. **gammel** contracts to **gamle**."
+    },
+    "gr1_a9": {
+      "p": "Why do **sødt**, **vredt**, and **vidunderligt** take **-t** after the verb, while **hvid** and **kold** (about *sneen*) do not?",
+      "e": "Even **after the verb** (*være, blive, gøre, ligge*), adjectives agree with the noun/pronoun's gender: **træet/det** → *-t* (*sødt, vredt, vidunderligt*); **sneen** → base form (*hvid, kold*).",
+      "o": [
+        "Because predicate adjectives after *være / blive / gøre* still agree in gender and number: *det / træet* are *et*-words (*-t*), while *sneen* is an *en*-word",
+        "Because every adjective after a verb always takes *-t*",
+        "Because 'sødt' and 'vredt' are plural",
+        "Because 'sneen' is an *et*-word"
+      ]
+    },
+    "gr1_a10": {
+      "p": "In sentence 7: normally definite adjectives use *den/det/de* + indefinite noun (*den varme sol*). Why does Danish say **hele verden** (without *den* and with a definite noun)?",
+      "e": "**hel** (and *halv*) follow a special Danish pattern: **hele + definite noun** without a front article — *hele verden, hele skoven, hele dagen, hele året*.",
+      "o": [
+        "The word *hel* follows a special Danish pattern: *hele* + definite noun (*hele verden, hele skoven, hele året*) with no *den/det*",
+        "Because 'verden' cannot take the definite form",
+        "Because 'hele' is a verb in past tense",
+        "Because 'verden' is plural"
       ]
     }
   },

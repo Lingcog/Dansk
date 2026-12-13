@@ -776,10 +776,18 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         const renderDiagramExplainHtml = (info, matched, extraExplainCls = '', extraFoundCls = '') => {
             if (!info) return '';
             const localizedDesc = info.descEn ? getGrantraeetDiagramDesc(info.descEn, appLang) : '';
-            return `
-                <div class="hc-tense-explain ${extraExplainCls}">
+            const explainBody = (storyId === 'grantraeet' && localizedDesc)
+                ? `
+                    <span class="hc-model-b-da">${info.descDa}</span>
+                    <div class="hc-model-b-l1 hc-diagram-support" dir="${grUi.dir}"><span class="hc-support-lang-tag">${grUi.tag}</span><span>${localizedDesc}</span></div>
+                `
+                : `
                     <span>${info.descDa}</span>
                     ${localizedDesc ? `<div class="hc-task-prompt-support hc-diagram-support" dir="${grUi.dir}"><span class="hc-support-lang-tag">${grUi.tag}</span><span>${localizedDesc}</span></div>` : ''}
+                `;
+            return `
+                <div class="hc-tense-explain ${extraExplainCls}">
+                    ${explainBody}
                     ${matched.length > 0 ? `<div class="hc-tense-found ${extraFoundCls}"><strong>${grUi.inTextAbove}</strong> ${matched.join(', ')}</div>` : ''}
                 </div>
             `;
@@ -2131,7 +2139,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             `;
             panel.appendChild(headerRow);
 
-            const useModelB = (storyId === 'grantraeet' && index === 0 && activeCatKey === 'substantiver');
+            const useModelB = (storyId === 'grantraeet');
 
             if ((catData.desc || catData.descEn) && qIdx === 0) {
                 const descP = document.createElement('div');
@@ -2229,10 +2237,21 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     <span class="hc-task-visual-anchor-cap">${visualAnchorNode.chipLabel || visualAnchorNode.leftTitle || ''}</span>
                 </button>
             ` : '';
+            const missingDanishQuotes = (useModelB && taskSupport.promptSupport)
+                ? ((currentQ.prompt || '').match(/»[^«]+«/g) || []).filter(q => {
+                    const sup = taskSupport.promptSupport || '';
+                    const stripped = q.replace(/[»«*]/g, '').trim();
+                    return !sup.includes(q) && (!stripped || !sup.includes(stripped));
+                })
+                : [];
+            const targetQuoteHtml = missingDanishQuotes.length > 0
+                ? `<div class="hc-model-b-target-quote hc-model-b-l1" dir="ltr">${missingDanishQuotes.map(q => fmtMiniMd(q)).join(' ')}</div>`
+                : '';
             const promptColInnerHtml = (useModelB && taskSupport.promptSupport)
                 ? `
                     <div class="hc-task-prompt hc-model-b-da">${fmtMiniMd(currentQ.prompt)}</div>
                     <div class="hc-task-prompt hc-model-b-l1" dir="${grUi.dir}"><span class="hc-support-lang-tag">${grUi.tag}</span><span>${fmtMiniMd(taskSupport.promptSupport)}</span></div>
+                    ${targetQuoteHtml}
                 `
                 : `
                     <div class="hc-task-prompt">${fmtMiniMd(currentQ.prompt)}</div>
@@ -5320,6 +5339,18 @@ function injectStyles() {
         }
         .hc-model-b-l1 .hc-support-lang-tag {
             flex-shrink: 0;
+        }
+        .hc-model-b-target-quote {
+            display: block;
+            margin-top: 0.45rem;
+            padding: 0.45rem 0.7rem;
+            background: rgba(15, 23, 42, 0.55);
+            border-left: 3px solid #fbbf24;
+            border-radius: 6px;
+            color: #f8fafc;
+            font-size: 1rem;
+            font-weight: 600;
+            letter-spacing: 0.01em;
         }
         /* Lille billed-anker fra forklaringsboksen i grammatikopgaverne */
         .hc-task-visual-anchor {

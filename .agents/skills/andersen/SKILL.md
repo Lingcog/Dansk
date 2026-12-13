@@ -157,7 +157,9 @@ Inde i `.hc-tasks-drawer` → `.hc-section-tasks` møder kursisten først omskif
   - Ved forkert svar fremhæver diagrammet ovenfor automatisk den rigtige boks/tid/form med puls-animation (`.hc-diagram-mirror-pulse`), fremhæver matchende ord i teksten ovenfor og viser `↑ Se reglen fremhævet i diagrammet ovenfor`.
 - **Lille billed-anker fra forklaringsboksen (`.hc-task-visual-anchor`):**
   - Når et grammatikspørgsmål handler om et ord med illustration i forklaringsboksen, vises en kompakt `58×44 px` thumbnail lige ved spørgsmålet. Klik på billed-ankeret folder hele kontrastkortet ud (`.hc-task-anchor-peek`) uden at forlade opgaven.
-- **Støttelinje på brugerens sprog:** Alle spørgsmål (`promptEn`) og forklaringer ved både rigtigt og forkert svar (`explanationEn`) har en rolig støttelinje på brugerens sprog under dansk, mens A–D altid er 100 % dansk.
+- **Model B — Én ren instruktion uden tekststøj (lav kognitiv belastning):**
+  - Når støttesprog er slået til (`Support: On`), **erstatter** modersmåls-instruktionen og modersmåls-feedbacken den danske metatekst (danske grammatikbetegnelser bevares i parentes, fx *bestemt form*, *datid*, *et-ord*), mens selve den danske øvelsessætning (`»... ___ ...«`) vises tydeligt og rent på dansk (`dir="ltr"`) under instruktionen og svarmulighederne A–D altid er 100 % dansk.
+  - Når brugeren klikker **`Kun dansk`**, skifter hele opgaven øjeblikkeligt til rent dansk uden dobbelt tekst.
 
 ### 7.3 Lag 2 (`2. Sætningsdele`) — Manipulerbare byggeklodser med tekst-farvelægning
 - Reference-implementering: `src/components/KlodsHansSentencePartsLab.js`.

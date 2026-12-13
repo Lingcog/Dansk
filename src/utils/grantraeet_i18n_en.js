@@ -1161,6 +1161,46 @@ export const grantraeetEn = {
         "**En lille hare** in all three sentences",
         "**Kurvene** with **bær**"
       ]
+    },
+    "gr1_conn7": {
+      "p": "In sentence 5 (»for det ville være stort ligesom de gamle træer«): what does **ligesom** connect here?",
+      "e": "**ligesom** is a comparison connector — linking **grantræet**'s wish to **de gamle træer**.",
+      "o": [
+        "A comparison between two things (just like **de gamle træer**)",
+        "A contrast (⇄)",
+        "A point in time in the future",
+        "A negation"
+      ]
+    },
+    "gr1_conn8": {
+      "p": "Compare **for** in sentence 5 (*for det ville være stort*) with **for at** in sentence 9 (*bliver fældet for at blive sat ind*). What is the difference?",
+      "e": "**for** (+ subject + verb) explains the **reason**, while **for at** (+ infinitive) expresses **purpose** (*for at blive sat ind*).",
+      "o": [
+        "'for' + full clause gives a reason (why?), while 'for at' + infinitive expresses purpose/intention (in order to)",
+        "There is no difference — both only show time",
+        "'for at' is always used with past tense",
+        "'for' always shows a contrast"
+      ]
+    },
+    "gr1_conn9": {
+      "p": "In sentence 9 (»fortalte de små gråspurve, at nogle træer bliver fældet«): what is the grammatical role of **at** here?",
+      "e": "After verbs like *fortælle, sige, tro, vide*, **at** introduces a **subordinate clause** (indirect speech without quotation marks).",
+      "o": [
+        "It introduces a subordinate clause (indirect speech) telling WHAT **gråspurvene** said",
+        "It is an infinitive marker before *bliver*",
+        "It shows a contrast between two main clauses",
+        "It indicates a place in **skoven**"
+      ]
+    },
+    "gr1_conn10": {
+      "p": "Sentence 5 uses **for**. If we add **ikke** and compare **for** (coordinating) with **fordi** (subordinating), which pair has correct Danish word order?",
+      "e": "**for** is coordinating (verb before *ikke*: *for det ville **ikke**…*), while **fordi** is subordinating (*ikke* before verb: *fordi det **ikke** ville…*).",
+      "o": [
+        "*for det ville IKKE være lille* (main clause order) — *fordi det IKKE ville være lille* (subordinate clause order)",
+        "*for det IKKE ville være lille* — *fordi det ville IKKE være lille*",
+        "*for ville det ikke være lille* — *fordi ville det ikke være lille*",
+        "There is no word-order difference after *for* and *fordi*"
+      ]
     }
   },
   "reflection": {

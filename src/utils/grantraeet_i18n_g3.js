@@ -511,6 +511,46 @@ export const grantraeetG3 = {
         "p": "هغه تړونکی وټاکئ چې انتخاب (⑂) ښيي:",
         "e": "د دوو بدیلونو ترمنځ انتخاب (⑂) → **eller**."
       },
+      "gr1_conn7": {
+        "p": "په ۵ جمله کې (»for det ville være stort ligesom de gamle træer«): **ligesom** دلته څه شی سره نښلوي؟",
+        "e": "**ligesom** د پرتلې تړونکی دی — د **grantræet** هیله له **de gamle træer** سره نښلوي.",
+        "o": [
+          "د دوو شیانو ترمنځ پرتله (لکه **de gamle træer**)",
+          "تضاد (⇄)",
+          "په راتلونکي کې یو وخت",
+          "نفي"
+        ]
+      },
+      "gr1_conn8": {
+        "p": "په ۵ جمله کې **for** (*for det ville være stort*) په ۹ جمله کې له **for at** (*bliver fældet for at blive sat ind*) سره پرتله کړئ. توپیر یې څه دی؟",
+        "e": "**for** (+ فاعل + فعل) **دلیل/علت** توضیح کوي، خو **for at** (+ مصدر) **موخه/هدف** بیانوي (*for at blive sat ind*).",
+        "o": [
+          "'for' + بشپړه جمله دلیل ورکوي (ولې؟)، خو 'for at' + مصدر موخه/نیت بیانوي (د دې لپاره چې)",
+          "هېڅ توپیر نشته — دواړه یوازې وخت ښيي",
+          "'for at' تل له تېرې زمانې سره کارول کېږي",
+          "'for' تل تضاد ښيي"
+        ]
+      },
+      "gr1_conn9": {
+        "p": "په ۹ جمله کې (»fortalte de små gråspurve, at nogle træer bliver fældet«): **at** دلته کوم ګرامري رول لري؟",
+        "e": "له داسې فعلونو وروسته لکه *fortælle, sige, tro, vide*، کلمه **at** یوه **فرعي جمله** (بې له نقل قول نښو غیرمستقیمه وینا) معرفي کوي.",
+        "o": [
+          "دا یوه فرعي جمله (غیرمستقیمه وینا) معرفي کوي چې وايي **gråspurvene** څه وویل",
+          "دا له *bliver* مخکې د مصدر نښه ده",
+          "دا د دوو اصلي جملو ترمنځ تضاد ښيي",
+          "دا په **skoven** کې یو ځای ښيي"
+        ]
+      },
+      "gr1_conn10": {
+        "p": "۵ جمله **for** کاروي. که موږ **ikke** ور زیات کړو او **for** (همغږی تړونکی) له **fordi** (تابع تړونکی) سره پرتله کړو، کومه جوړه سم ډنمارکي د کلمو ترتیب لري؟",
+        "e": "**for** همغږی تړونکی دی (فعل له *ikke* مخکې: *for det ville **ikke**…*)، خو **fordi** تابع تړونکی دی (*ikke* له فعل مخکې: *fordi det **ikke** ville…*).",
+        "o": [
+          "*for det ville IKKE være lille* (د اصلي جملې ترتیب) — *fordi det IKKE ville være lille* (د فرعي جملې ترتیب)",
+          "*for det IKKE ville være lille* — *fordi det ville IKKE være lille*",
+          "*for ville det ikke være lille* — *fordi ville det ikke være lille*",
+          "له *for* او *fordi* وروسته د کلمو په ترتیب کې هېڅ توپیر نشته"
+        ]
+      },
       "gr2_d1": {
         "p": "د کرسمس ونه پر غالۍ باندې په څه شي کې ولاړه ده؟",
         "e": "د صنوبر ونه پر غالۍ باندې له شګو ډک یوه لوی لرګین ټب کې ولاړه ده."
@@ -1834,6 +1874,46 @@ export const grantraeetG3 = {
       "gr1_conn6": {
         "p": "Выберите союз, который показывает выбор (⑂):",
         "e": "Выбор между двумя вариантами (⑂) → **eller**."
+      },
+      "gr1_conn7": {
+        "p": "В предложении 5 (»for det ville være stort ligesom de gamle træer«): что связывает здесь **ligesom**?",
+        "e": "**ligesom** — это сравнительный союз: он связывает желание **grantræet** с **de gamle træer**.",
+        "o": [
+          "Сравнение двух вещей (точно так же, как **de gamle træer**)",
+          "Контраст (⇄)",
+          "Момент времени в будущем",
+          "Отрицание"
+        ]
+      },
+      "gr1_conn8": {
+        "p": "Сравните **for** в предложении 5 (*for det ville være stort*) с **for at** в предложении 9 (*bliver fældet for at blive sat ind*). В чём разница?",
+        "e": "**for** (+ подлежащее + глагол) объясняет **причину**, а **for at** (+ инфинитив) выражает **цель** (*for at blive sat ind*).",
+        "o": [
+          "'for' + полное предложение указывает причину (почему?), а 'for at' + инфинитив выражает цель/намерение (чтобы)",
+          "Разницы нет — оба показывают только время",
+          "'for at' всегда используется с прошедшим временем",
+          "'for' всегда показывает контраст"
+        ]
+      },
+      "gr1_conn9": {
+        "p": "В предложении 9 (»fortalte de små gråspurve, at nogle træer bliver fældet«): какую грамматическую роль играет здесь **at**?",
+        "e": "После глаголов вроде *fortælle, sige, tro, vide* союз **at** вводит **придаточное предложение** (косвенную речь без кавычек).",
+        "o": [
+          "Вводит придаточное предложение (косвенную речь), сообщая, ЧТО сказали **gråspurvene**",
+          "Это частица инфинитива перед *bliver*",
+          "Показывает контраст между двумя главными предложениями",
+          "Указывает место в **skoven**"
+        ]
+      },
+      "gr1_conn10": {
+        "p": "В предложении 5 используется **for**. Если добавить **ikke** и сравнить **for** (сочинительный союз) с **fordi** (подчинительный союз), какая пара имеет правильный датский порядок слов?",
+        "e": "**for** — сочинительный союз (глагол перед *ikke*: *for det ville **ikke**…*), а **fordi** — подчинительный (*ikke* перед глаголом: *fordi det **ikke** ville…*).",
+        "o": [
+          "*for det ville IKKE være lille* (порядок слов главного предложения) — *fordi det IKKE ville være lille* (порядок слов придаточного предложения)",
+          "*for det IKKE ville være lille* — *fordi det ville IKKE være lille*",
+          "*for ville det ikke være lille* — *fordi ville det ikke være lille*",
+          "Разницы в порядке слов после *for* и *fordi* нет"
+        ]
       },
       "gr2_d1": {
         "p": "В чём стоит рождественская ёлка на ковре?",
@@ -3159,6 +3239,46 @@ export const grantraeetG3 = {
         "p": "Оберіть сполучник, який показує вибір (⑂):",
         "e": "Вибір між двома варіантами (⑂) → **eller**."
       },
+      "gr1_conn7": {
+        "p": "У реченні 5 (»for det ville være stort ligesom de gamle træer«): що поєднує тут **ligesom**?",
+        "e": "**ligesom** — це порівняльний сполучник: він пов'язує бажання **grantræet** із **de gamle træer**.",
+        "o": [
+          "Порівняння двох речей (так само, як **de gamle træer**)",
+          "Контраст (⇄)",
+          "Момент часу в майбутньому",
+          "Заперечення"
+        ]
+      },
+      "gr1_conn8": {
+        "p": "Порівняйте **for** у реченні 5 (*for det ville være stort*) із **for at** у реченні 9 (*bliver fældet for at blive sat ind*). У чому різниця?",
+        "e": "**for** (+ підмет + дієслово) пояснює **причину**, тоді як **for at** (+ інфінітив) виражає **мету** (*for at blive sat ind*).",
+        "o": [
+          "'for' + повне речення вказує причину (чому?), тоді як 'for at' + інфінітив виражає мету/намір (щоб)",
+          "Різниці немає — обидва показують лише час",
+          "'for at' завжди вживається з минулим часом",
+          "'for' завжди показує контраст"
+        ]
+      },
+      "gr1_conn9": {
+        "p": "У реченні 9 (»fortalte de små gråspurve, at nogle træer bliver fældet«): яку граматичну роль відіграє тут **at**?",
+        "e": "Після дієслів на кшталт *fortælle, sige, tro, vide* сполучник **at** вводить **підрядне речення** (непряму мову без лапок).",
+        "o": [
+          "Вводить підрядне речення (непряму мову), повідомляючи, ЩО сказали **gråspurvene**",
+          "Це частка інфінітива перед *bliver*",
+          "Показує контраст між двома головними реченнями",
+          "Указує місце в **skoven**"
+        ]
+      },
+      "gr1_conn10": {
+        "p": "У реченні 5 вжито **for**. Якщо додати **ikke** й порівняти **for** (сурядний сполучник) із **fordi** (підрядний сполучник), яка пара має правильний данський порядок слів?",
+        "e": "**for** — сурядний сполучник (дієслово перед *ikke*: *for det ville **ikke**…*), а **fordi** — підрядний (*ikke* перед дієсловом: *fordi det **ikke** ville…*).",
+        "o": [
+          "*for det ville IKKE være lille* (порядок слів головного речення) — *fordi det IKKE ville være lille* (порядок слів підрядного речення)",
+          "*for det IKKE ville være lille* — *fordi det ville IKKE være lille*",
+          "*for ville det ikke være lille* — *fordi ville det ikke være lille*",
+          "Різниці в порядку слів після *for* і *fordi* немає"
+        ]
+      },
       "gr2_d1": {
         "p": "У чому стоїть різдвяна ялинка на килимі?",
         "e": "Ялинка стоїть на килимі у великій дерев'яній діжці, наповненій піском."
@@ -4482,6 +4602,46 @@ export const grantraeetG3 = {
       "gr1_conn6": {
         "p": "Zgjidhni lidhëzën që tregon një zgjedhje (⑂):",
         "e": "Një zgjedhje midis dy alternativave (⑂) → **eller**."
+      },
+      "gr1_conn7": {
+        "p": "Në fjalinë 5 (»for det ville være stort ligesom de gamle træer«): çfarë lidh **ligesom** këtu?",
+        "e": "**ligesom** është një lidhëz krahasuese — që lidh dëshirën e **grantræet** me **de gamle træer**.",
+        "o": [
+          "Një krahasim midis dy gjërave (njësoj si **de gamle træer**)",
+          "Një kontrast (⇄)",
+          "Një çast kohor në të ardhmen",
+          "Një mohim"
+        ]
+      },
+      "gr1_conn8": {
+        "p": "Krahasoni **for** në fjalinë 5 (*for det ville være stort*) me **for at** në fjalinë 9 (*bliver fældet for at blive sat ind*). Cili është dallimi?",
+        "e": "**for** (+ kryefjalë + folje) shpjegon **arsyen/shkakun**, ndërsa **for at** (+ paskajore) shpreh **qëllimin** (*for at blive sat ind*).",
+        "o": [
+          "'for' + fjali e plotë jep një arsye (pse?), ndërsa 'for at' + paskajore shpreh qëllim/synim (për të)",
+          "Nuk ka asnjë dallim — të dyja tregojnë vetëm kohë",
+          "'for at' përdoret gjithmonë me kohën e shkuar",
+          "'for' tregon gjithmonë një kontrast"
+        ]
+      },
+      "gr1_conn9": {
+        "p": "Në fjalinë 9 (»fortalte de små gråspurve, at nogle træer bliver fældet«): çfarë roli gramatikor ka **at** këtu?",
+        "e": "Pas foljeve si *fortælle, sige, tro, vide*, **at** fut një **fjali të varur** (ligjëratë e zhdrejtë pa thonjëza).",
+        "o": [
+          "Fut një fjali të varur (ligjëratë e zhdrejtë) që tregon ÇFARË thanë **gråspurvene**",
+          "Është pjesëz e paskajores para *bliver*",
+          "Tregon një kontrast midis dy fjalive kryesore",
+          "Tregon një vend në **skoven**"
+        ]
+      },
+      "gr1_conn10": {
+        "p": "Fjalia 5 përdor **for**. Nëse shtojmë **ikke** dhe krahasojmë **for** (bashkërenditëse) me **fordi** (nënrenditëse), cili çift ka rendin e saktë të fjalëve në danisht?",
+        "e": "**for** është bashkërenditëse (folja para *ikke*: *for det ville **ikke**…*), ndërsa **fordi** është nënrenditëse (*ikke* para foljes: *fordi det **ikke** ville…*).",
+        "o": [
+          "*for det ville IKKE være lille* (rendi i fjalisë kryesore) — *fordi det IKKE ville være lille* (rendi i fjalisë së varur)",
+          "*for det IKKE ville være lille* — *fordi det ville IKKE være lille*",
+          "*for ville det ikke være lille* — *fordi ville det ikke være lille*",
+          "Nuk ka asnjë dallim në rendin e fjalëve pas *for* dhe *fordi*"
+        ]
       },
       "gr2_d1": {
         "p": "Në çfarë qëndron pema e Krishtlindjeve mbi qilim?",

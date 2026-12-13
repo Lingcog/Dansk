@@ -1164,6 +1164,46 @@ export const grantraeetG4 = {
           "因为 'han' 是复数",
           "因为 'han' 指代 **guldstjernen**"
         ]
+      },
+      "gr1_conn7": {
+        "p": "在第 5 句（»for det ville være stort ligesom de gamle træer«）中：**ligesom** 在这里连接了什么？",
+        "o": [
+          "两个事物之间的比较（就像 **de gamle træer** 一样）",
+          "转折/对比 (⇄)",
+          "未来的一个时间点",
+          "否定"
+        ],
+        "e": "**ligesom** 是比较连接词——把 **grantræet** 的愿望与 **de gamle træer** 连接起来。"
+      },
+      "gr1_conn8": {
+        "p": "比较第 5 句中的 **for**（*for det ville være stort*）和第 9 句中的 **for at**（*bliver fældet for at blive sat ind*）。它们有什么区别？",
+        "o": [
+          "'for' + 完整分句表示原因（为什么？），而 'for at' + 动词不定式表示目的/意图（为了……）",
+          "没有区别——两者都只表示时间",
+          "'for at' 总是与过去时连用",
+          "'for' 总是表示转折/对比"
+        ],
+        "e": "**for**（+ 主语 + 动词）解释**原因**，而 **for at**（+ 动词不定式）表示**目的**（*for at blive sat ind*）。"
+      },
+      "gr1_conn9": {
+        "p": "在第 9 句（»fortalte de små gråspurve, at nogle træer bliver fældet«）中：**at** 在这里起什么语法作用？",
+        "o": [
+          "它引导一个从句（间接引语），说明 **gråspurvene** 说了什么",
+          "它是 *bliver* 前面的动词不定式标记",
+          "它表示两个主句之间的转折/对比",
+          "它表示 **skoven** 中的一个地点"
+        ],
+        "e": "在 *fortælle, sige, tro, vide* 等动词之后，**at** 引导一个**从句**（不带引号的间接引语）。"
+      },
+      "gr1_conn10": {
+        "p": "第 5 句使用了 **for**。如果我们加上 **ikke** 并比较 **for**（并列连词）和 **fordi**（从属连词），哪一组具有正确的丹麦语词序？",
+        "o": [
+          "*for det ville IKKE være lille*（主句词序）— *fordi det IKKE ville være lille*（从句词序）",
+          "*for det IKKE ville være lille* — *fordi det ville IKKE være lille*",
+          "*for ville det ikke være lille* — *fordi ville det ikke være lille*",
+          "*for* 和 *fordi* 之后没有词序区别"
+        ],
+        "e": "**for** 是并列连词（动词在 *ikke* 之前：*for det ville **ikke**…*），而 **fordi** 是从属连词（*ikke* 在动词之前：*fordi det **ikke** ville…*）。"
       }
     },
     "reflection": {
@@ -2488,6 +2528,46 @@ export const grantraeetG4 = {
           "Vì 'han' là số nhiều",
           "Vì 'han' chỉ **guldstjernen**"
         ]
+      },
+      "gr1_conn7": {
+        "p": "Ở câu 5 (»for det ville være stort ligesom de gamle træer«): từ **ligesom** nối điều gì ở đây?",
+        "o": [
+          "Một phép so sánh giữa hai thứ (giống như **de gamle træer**)",
+          "Một sự tương phản (⇄)",
+          "Một mốc thời gian trong tương lai",
+          "Một câu phủ định"
+        ],
+        "e": "**ligesom** là từ nối so sánh — liên kết mong muốn của **grantræet** với **de gamle træer**."
+      },
+      "gr1_conn8": {
+        "p": "Hãy so sánh **for** ở câu 5 (*for det ville være stort*) với **for at** ở câu 9 (*bliver fældet for at blive sat ind*). Sự khác biệt là gì?",
+        "o": [
+          "'for' + mệnh đề đầy đủ nêu lý do (tại sao?), còn 'for at' + động từ nguyên mẫu diễn tả mục đích/ý định (để)",
+          "Không có sự khác biệt — cả hai chỉ biểu thị thời gian",
+          "'for at' luôn được dùng với thì quá khứ",
+          "'for' luôn biểu thị sự tương phản"
+        ],
+        "e": "**for** (+ chủ ngữ + động từ) giải thích **lý do**, còn **for at** (+ động từ nguyên mẫu) diễn tả **mục đích** (*for at blive sat ind*)."
+      },
+      "gr1_conn9": {
+        "p": "Ở câu 9 (»fortalte de små gråspurve, at nogle træer bliver fældet«): từ **at** có vai trò ngữ pháp gì ở đây?",
+        "o": [
+          "Nó mở đầu một mệnh đề phụ (lời nói gián tiếp) cho biết **gråspurvene** đã nói GÌ",
+          "Nó là dấu hiệu động từ nguyên mẫu đứng trước *bliver*",
+          "Nó chỉ sự tương phản giữa hai mệnh đề chính",
+          "Nó chỉ một địa điểm trong **skoven**"
+        ],
+        "e": "Sau các động từ như *fortælle, sige, tro, vide*, từ **at** mở đầu một **mệnh đề phụ** (lời nói gián tiếp không có dấu ngoặc kép)."
+      },
+      "gr1_conn10": {
+        "p": "Câu 5 dùng **for**. Nếu ta thêm **ikke** và so sánh **for** (liên từ đẳng lập) với **fordi** (liên từ phụ thuộc), cặp nào có trật tự từ tiếng Đan Mạch đúng?",
+        "o": [
+          "*for det ville IKKE være lille* (trật tự mệnh đề chính) — *fordi det IKKE ville være lille* (trật tự mệnh đề phụ)",
+          "*for det IKKE ville være lille* — *fordi det ville IKKE være lille*",
+          "*for ville det ikke være lille* — *fordi ville det ikke være lille*",
+          "Không có sự khác biệt về trật tự từ sau *for* và *fordi*"
+        ],
+        "e": "**for** là liên từ đẳng lập (động từ đứng trước *ikke*: *for det ville **ikke**…*), còn **fordi** là liên từ phụ thuộc (*ikke* đứng trước động từ: *fordi det **ikke** ville…*)."
       }
     },
     "reflection": {
@@ -3812,6 +3892,46 @@ export const grantraeetG4 = {
           "เพราะ 'han' เป็นพหูพจน์",
           "เพราะ 'han' อ้างถึง **guldstjernen**"
         ]
+      },
+      "gr1_conn7": {
+        "p": "ในประโยคที่ 5 (»for det ville være stort ligesom de gamle træer«): **ligesom** เชื่อมอะไรในที่นี้?",
+        "o": [
+          "การเปรียบเทียบระหว่างสองสิ่ง (เหมือนกับ **de gamle træer**)",
+          "ความขัดแย้ง (⇄)",
+          "จุดเวลาในอนาคต",
+          "การปฏิเสธ"
+        ],
+        "e": "**ligesom** เป็นคำเชื่อมแสดงการเปรียบเทียบ — เชื่อมความปรารถนาของ **grantræet** เข้ากับ **de gamle træer**"
+      },
+      "gr1_conn8": {
+        "p": "เปรียบเทียบ **for** ในประโยคที่ 5 (*for det ville være stort*) กับ **for at** ในประโยคที่ 9 (*bliver fældet for at blive sat ind*) มีความแตกต่างกันอย่างไร?",
+        "o": [
+          "'for' + อนุประโยคเต็มให้เหตุผล (ทำไม?) ส่วน 'for at' + กริยาไม่ผันแสดงจุดประสงค์/ความตั้งใจ (เพื่อที่จะ)",
+          "ไม่มีความแตกต่าง — ทั้งสองอย่างแสดงแค่เวลาเท่านั้น",
+          "'for at' ใช้กับอดีตกาลเสมอ",
+          "'for' แสดงความขัดแย้งเสมอ"
+        ],
+        "e": "**for** (+ ประธาน + กริยา) อธิบาย**เหตุผล** ส่วน **for at** (+ กริยาไม่ผัน) แสดง**จุดประสงค์** (*for at blive sat ind*)"
+      },
+      "gr1_conn9": {
+        "p": "ในประโยคที่ 9 (»fortalte de små gråspurve, at nogle træer bliver fældet«): **at** มีบทบาททางไวยากรณ์อะไรในที่นี้?",
+        "o": [
+          "นำหน้าอนุประโยครอง (คำพูดทางอ้อม) เพื่อบอกว่า **gråspurvene** พูดอะไร",
+          "เป็นคำนำหน้ากริยาไม่ผันหน้า *bliver*",
+          "แสดงความขัดแย้งระหว่างสองประโยคหลัก",
+          "ระบุสถานที่ใน **skoven**"
+        ],
+        "e": "หลังคำกริยาอย่าง *fortælle, sige, tro, vide* คำว่า **at** จะนำหน้า**อนุประโยครอง** (คำพูดทางอ้อมโดยไม่ใส่เครื่องหมายคำพูด)"
+      },
+      "gr1_conn10": {
+        "p": "ประโยคที่ 5 ใช้ **for** หากเราเพิ่ม **ikke** และเปรียบเทียบ **for** (คำเชื่อมประสาน) กับ **fordi** (คำเชื่อมอนุประโยครอง) คู่ใดมีลำดับคำภาษาเดนมาร์กที่ถูกต้อง?",
+        "o": [
+          "*for det ville IKKE være lille* (ลำดับคำประโยคหลัก) — *fordi det IKKE ville være lille* (ลำดับคำอนุประโยครอง)",
+          "*for det IKKE ville være lille* — *fordi det ville IKKE være lille*",
+          "*for ville det ikke være lille* — *fordi ville det ikke være lille*",
+          "ไม่มีความแตกต่างของลำดับคำหลัง *for* และ *fordi*"
+        ],
+        "e": "**for** เป็นคำเชื่อมประสาน (กริยาอยู่หน้า *ikke*: *for det ville **ikke**…*) ส่วน **fordi** เป็นคำเชื่อมอนุประโยครอง (*ikke* อยู่หน้ากริยา: *fordi det **ikke** ville…*)"
       }
     },
     "reflection": {
@@ -5136,6 +5256,46 @@ export const grantraeetG4 = {
           "किनभने 'han' बहुवचन हो",
           "किनभने 'han' ले **guldstjernen** लाई जनाउँछ"
         ]
+      },
+      "gr1_conn7": {
+        "p": "वाक्य ५ मा (»for det ville være stort ligesom de gamle træer«): यहाँ **ligesom** ले के जोड्छ?",
+        "o": [
+          "दुई कुराबीचको तुलना (**de gamle træer** जस्तै)",
+          "विपरीतता (⇄)",
+          "भविष्यको समय बिन्दु",
+          "नकारात्मकता"
+        ],
+        "e": "**ligesom** तुलना गर्ने संयोजक हो — यसले **grantræet** को इच्छालाई **de gamle træer** सँग जोड्छ।"
+      },
+      "gr1_conn8": {
+        "p": "वाक्य ५ को **for** (*for det ville være stort*) र वाक्य ९ को **for at** (*bliver fældet for at blive sat ind*) बीच तुलना गर्नुहोस्। के फरक छ?",
+        "o": [
+          "'for' + पूर्ण उपवाक्यले कारण दिन्छ (किन?), जबकि 'for at' + क्रियाको मूल रूप (infinitive) ले उद्देश्य/नियत जनाउँछ (गर्नका लागि)",
+          "कुनै फरक छैन — दुवैले समय मात्र देखाउँछन्",
+          "'for at' सधैँ भूतकालसँग प्रयोग हुन्छ",
+          "'for' ले सधैँ विपरीतता देखाउँछ"
+        ],
+        "e": "**for** (+ कर्ता + क्रिया) ले **कारण** व्याख्या गर्छ, जबकि **for at** (+ क्रियाको मूल रूप) ले **उद्देश्य** जनाउँछ (*for at blive sat ind*)।"
+      },
+      "gr1_conn9": {
+        "p": "वाक्य ९ मा (»fortalte de små gråspurve, at nogle træer bliver fældet«): यहाँ **at** को व्याकरणिक भूमिका के हो?",
+        "o": [
+          "यसले आश्रित उपवाक्य (अप्रत्यक्ष कथन) सुरु गर्छ जसले **gråspurvene** ले के भने भन्ने बताउँछ",
+          "यो *bliver* भन्दा अगाडिको infinitive चिह्न हो",
+          "यसले दुई मुख्य उपवाक्यबीच विपरीतता देखाउँछ",
+          "यसले **skoven** भित्रको स्थान जनाउँछ"
+        ],
+        "e": "*fortælle, sige, tro, vide* जस्ता क्रियापछि **at** ले **आश्रित उपवाक्य** (उद्धरण चिह्नबिनाको अप्रत्यक्ष कथन) सुरु गर्छ।"
+      },
+      "gr1_conn10": {
+        "p": "वाक्य ५ मा **for** प्रयोग भएको छ। यदि हामीले **ikke** थप्यौँ र **for** (समन्वयकारी संयोजक) लाई **fordi** (आश्रित संयोजक) सँग तुलना गर्यौँ भने, कुन जोडीमा सही डेनिस पदक्रम छ?",
+        "o": [
+          "*for det ville IKKE være lille* (मुख्य उपवाक्य पदक्रम) — *fordi det IKKE ville være lille* (आश्रित उपवाक्य पदक्रम)",
+          "*for det IKKE ville være lille* — *fordi det ville IKKE være lille*",
+          "*for ville det ikke være lille* — *fordi ville det ikke være lille*",
+          "*for* र *fordi* पछि पदक्रममा कुनै फरक हुँदैन"
+        ],
+        "e": "**for** समन्वयकारी संयोजक हो (क्रिया *ikke* भन्दा अगाडि: *for det ville **ikke**…*), जबकि **fordi** आश्रित संयोजक हो (*ikke* क्रियाभन्दा अगाडि: *fordi det **ikke** ville…*)।"
       }
     },
     "reflection": {

@@ -10466,10 +10466,79 @@ export const hcAndersenStories = [
                         "badge": "Modsætning · valg · årsag",
                         "questions": [
                             {
+                                "id": "gr1_conn6",
+                                "line": 3,
+                                "connFunction": "modsaetning",
+                                "badge": "1/10 · Vælg ordet: Valg (⑂)",
+                                "prompt": "Enkel sætning: »Vil du have te ___ kaffe?«",
+                                "promptEn": "Choose the connector that shows a choice (⑂):",
+                                "options": [
+                                    "eller",
+                                    "men",
+                                    "for"
+                                ],
+                                "correct": 0,
+                                "explanation": "Her er et valg mellem to ting (⑂) → **eller**.",
+                                "explanationEn": "A choice between two alternatives (⑂) → **eller**."
+                            },
+                            {
+                                "id": "gr1_conn4",
+                                "line": 8,
+                                "connFunction": "modsaetning",
+                                "badge": "2/10 · Vælg ordet: Modsætning (⇄)",
+                                "prompt": "Enkel sætning: »Jeg er træt, ___ jeg skal på arbejde.«",
+                                "promptEn": "Choose the connector that fits this contrast (⇄):",
+                                "options": [
+                                    "men",
+                                    "for",
+                                    "eller"
+                                ],
+                                "correct": 0,
+                                "explanation": "Her er en modsætning (⇄) mellem at være træt og skulle på arbejde → **men**.",
+                                "explanationEn": "There is a contrast (⇄) between the two clauses → **men**."
+                            },
+                            {
+                                "id": "gr1_conn5",
+                                "line": 5,
+                                "connFunction": "aarsag",
+                                "badge": "3/10 · Vælg ordet: Årsag (══▶)",
+                                "prompt": "Enkel sætning: »Han tager jakke på, ___ det er koldt.«",
+                                "promptEn": "Choose the connector that introduces the reason (══▶):",
+                                "options": [
+                                    "for",
+                                    "men",
+                                    "eller"
+                                ],
+                                "correct": 0,
+                                "explanation": "Det er årsagen (══▶) til at han tager jakke på → **for** (= fordi).",
+                                "explanationEn": "This gives the reason/cause (══▶) → **for**."
+                            },
+                            {
+                                "id": "gr1_conn3",
+                                "line": 3,
+                                "connFunction": "modsaetning",
+                                "badge": "4/10 · Funktion i scenen: eller (⑂)",
+                                "prompt": "I sætning 3 står der: »…det tænkte slet ikke på den varme sol **eller** den friske luft.« Hvad viser **eller**?",
+                                "promptEn": "In sentence 3: what grammatical role does **eller** have here?",
+                                "options": [
+                                    "Et valg / to alternativer (⑂)",
+                                    "En årsag (══▶)",
+                                    "Et tidspunkt i datid (──▶)"
+                                ],
+                                "optionsEn": [
+                                    "A choice / two alternatives (⑂)",
+                                    "A cause/reason (══▶)",
+                                    "A point in time in the past (──▶)"
+                                ],
+                                "correct": 0,
+                                "explanation": "**eller** er en skillevej mellem to muligheder (⑂): ikke den ene **eller** den anden.",
+                                "explanationEn": "**eller** shows a fork between two alternatives (⑂)."
+                            },
+                            {
                                 "id": "gr1_conn1",
                                 "line": 8,
                                 "connFunction": "modsaetning",
-                                "badge": "Funktion i scenen: men (⇄)",
+                                "badge": "5/10 · Funktion i scenen: men (⇄)",
                                 "prompt": "I sætning 8 står der: »Glæd dig over din ungdom! sagde solstrålerne og vinden, **men** grantræet lyttede ikke.« Hvad gør **men** her?",
                                 "promptEn": "In sentence 8: what grammatical role does **men** have here?",
                                 "options": [
@@ -10490,7 +10559,7 @@ export const hcAndersenStories = [
                                 "id": "gr1_conn2",
                                 "line": 5,
                                 "connFunction": "aarsag",
-                                "badge": "Funktion i scenen: for (══▶)",
+                                "badge": "6/10 · Funktion i scenen: for (══▶)",
                                 "prompt": "I sætning 5 står der: »Det kunne grantræet slet ikke lide at høre, **for** det ville være stort…« Hvad viser **for** her?",
                                 "promptEn": "In sentence 5: what grammatical role does **for** have here?",
                                 "options": [
@@ -10508,73 +10577,98 @@ export const hcAndersenStories = [
                                 "explanationEn": "**for** introduces the reason/cause (══▶)."
                             },
                             {
-                                "id": "gr1_conn3",
-                                "line": 3,
-                                "connFunction": "modsaetning",
-                                "badge": "Funktion i scenen: eller (⑂)",
-                                "prompt": "I sætning 3 står der: »…det tænkte slet ikke på den varme sol **eller** den friske luft.« Hvad viser **eller**?",
-                                "promptEn": "In sentence 3: what grammatical role does **eller** have here?",
+                                "id": "gr1_conn7",
+                                "line": 5,
+                                "connFunction": "tilfoejelse",
+                                "badge": "7/10 · Sammenligning: ligesom",
+                                "prompt": "I sætning 5 står der: »…for det ville være stort **ligesom** de gamle træer.« Hvad forbinder **ligesom** her?",
+                                "promptEn": "In sentence 5 (»for det ville være stort ligesom de gamle træer«): what does **ligesom** connect here?",
                                 "options": [
-                                    "Et valg / to alternativer (⑂)",
-                                    "En årsag (══▶)",
-                                    "Et tidspunkt i datid (──▶)"
+                                    "En sammenligning mellem to størrelser (på samme måde som de gamle træer)",
+                                    "En modsætning (⇄)",
+                                    "Et tidspunkt i fremtiden",
+                                    "En nægtelse"
                                 ],
                                 "optionsEn": [
-                                    "A choice / two alternatives (⑂)",
-                                    "A cause/reason (══▶)",
-                                    "A point in time in the past (──▶)"
+                                    "A comparison between two things (just like **de gamle træer**)",
+                                    "A contrast (⇄)",
+                                    "A point in time in the future",
+                                    "A negation"
                                 ],
                                 "correct": 0,
-                                "explanation": "**eller** er en skillevej mellem to muligheder (⑂): ikke den ene **eller** den anden.",
-                                "explanationEn": "**eller** shows a fork between two alternatives (⑂)."
+                                "explanation": "**ligesom** er et sammenligningsord — det sætter grantræets ønske op mod de gamle træer.",
+                                "explanationEn": "**ligesom** is a comparison connector — linking **grantræet**'s wish to **de gamle træer**."
                             },
                             {
-                                "id": "gr1_conn4",
-                                "line": 8,
-                                "connFunction": "modsaetning",
-                                "badge": "Vælg ordet: Modsætning (⇄)",
-                                "prompt": "Enkel sætning: »Jeg er træt, ___ jeg skal på arbejde.«",
-                                "promptEn": "Choose the connector that fits this contrast (⇄):",
+                                "id": "gr1_conn8",
+                                "line": 9,
+                                "connFunction": "aarsag",
+                                "visualAnchor": "gr_s1_bliver_faeldet",
+                                "badge": "8/10 · Årsag (for) vs. formål (for at)",
+                                "prompt": "Sammenlign sætning 5 (»**for** det ville være stort«) med sætning 9 (»nogle træer bliver fældet **for at** blive sat ind i en varm stue«). Hvad er forskellen på **for** og **for at**?",
+                                "promptEn": "Compare **for** in sentence 5 (*for det ville være stort*) with **for at** in sentence 9 (*bliver fældet for at blive sat ind*). What is the difference?",
                                 "options": [
-                                    "men",
-                                    "for",
-                                    "eller"
+                                    "'for' + hel sætning viser årsag (hvorfor?), mens 'for at' + infinitiv viser formål/hensigt (med hvilket mål?)",
+                                    "Der er ingen forskel — begge viser kun tid",
+                                    "'for at' bruges altid med datid",
+                                    "'for' viser altid en modsætning"
+                                ],
+                                "optionsEn": [
+                                    "'for' + full clause gives a reason (why?), while 'for at' + infinitive expresses purpose/intention (in order to)",
+                                    "There is no difference — both only show time",
+                                    "'for at' is always used with past tense",
+                                    "'for' always shows a contrast"
                                 ],
                                 "correct": 0,
-                                "explanation": "Her er en modsætning (⇄) mellem at være træt og skulle på arbejde → **men**.",
-                                "explanationEn": "There is a contrast (⇄) between the two clauses → **men**."
+                                "explanation": "**for** (+ subjekt + verbum) forklarer **årsagen**, mens **for at** (+ infinitiv) udtrykker **formålet** (*for at blive sat ind*).",
+                                "explanationEn": "**for** (+ subject + verb) explains the **reason**, while **for at** (+ infinitive) expresses **purpose** (*for at blive sat ind*)."
                             },
                             {
-                                "id": "gr1_conn5",
+                                "id": "gr1_conn9",
+                                "line": 9,
+                                "connFunction": "tilfoejelse",
+                                "visualAnchor": "gr_s1_graaspurve_trae",
+                                "badge": "9/10 · Underordnende 'at'-ledsætning",
+                                "prompt": "I sætning 9 står der: »En dag fortalte de små gråspurve, **at** nogle træer bliver fældet…« Hvilken rolle har **at** her?",
+                                "promptEn": "In sentence 9 (»fortalte de små gråspurve, at nogle træer bliver fældet«): what is the grammatical role of **at** here?",
+                                "options": [
+                                    "Det indleder en underordnet ledsætning (indirekte tale), der fortæller HVAD gråspurvene sagde",
+                                    "Det er et infinitivmærke foran 'bliver'",
+                                    "Det viser en modsætning mellem to hovedsætninger",
+                                    "Det angiver et sted i skoven"
+                                ],
+                                "optionsEn": [
+                                    "It introduces a subordinate clause (indirect speech) telling WHAT **gråspurvene** said",
+                                    "It is an infinitive marker before *bliver*",
+                                    "It shows a contrast between two main clauses",
+                                    "It indicates a place in **skoven**"
+                                ],
+                                "correct": 0,
+                                "explanation": "Efter verber som *fortælle, sige, tro, vide* indleder **at** en **ledsætning** (indirekte tale uden anførselstegn).",
+                                "explanationEn": "After verbs like *fortælle, sige, tro, vide*, **at** introduces a **subordinate clause** (indirect speech without quotation marks)."
+                            },
+                            {
+                                "id": "gr1_conn10",
                                 "line": 5,
                                 "connFunction": "aarsag",
-                                "badge": "Vælg ordet: Årsag (══▶)",
-                                "prompt": "Enkel sætning: »Han tager jakke på, ___ det er koldt.«",
-                                "promptEn": "Choose the connector that introduces the reason (══▶):",
+                                "badge": "10/10 · Sideordning (for) vs. underordning (fordi)",
+                                "prompt": "I sætning 5 står der »…, **for** det ville være stort.« Hvis vi sætter **ikke** ind og skifter mellem **for** og **fordi**, hvilken sætning har rigtig dansk ordstilling?",
+                                "promptEn": "Sentence 5 uses **for**. If we add **ikke** and compare **for** (coordinating) with **fordi** (subordinating), which pair has correct Danish word order?",
                                 "options": [
-                                    "for",
-                                    "men",
-                                    "eller"
+                                    "for det ville IKKE være lille (hovedsætning) — fordi det IKKE ville være lille (ledsætning)",
+                                    "for det IKKE ville være lille — fordi det ville IKKE være lille",
+                                    "for ville det ikke være lille — fordi ville det ikke være lille",
+                                    "Der er ingen forskel på ordstillingen efter 'for' og 'fordi'"
+                                ],
+                                "optionsEn": [
+                                    "*for det ville IKKE være lille* (main clause order) — *fordi det IKKE ville være lille* (subordinate clause order)",
+                                    "*for det IKKE ville være lille* — *fordi det ville IKKE være lille*",
+                                    "*for ville det ikke være lille* — *fordi ville det ikke være lille*",
+                                    "There is no word-order difference after *for* and *fordi*"
                                 ],
                                 "correct": 0,
-                                "explanation": "Det er årsagen (══▶) til at han tager jakke på → **for** (= fordi).",
-                                "explanationEn": "This gives the reason/cause (══▶) → **for**."
-                            },
-                            {
-                                "id": "gr1_conn6",
-                                "line": 3,
-                                "connFunction": "modsaetning",
-                                "badge": "Vælg ordet: Valg (⑂)",
-                                "prompt": "Enkel sætning: »Vil du have te ___ kaffe?«",
-                                "promptEn": "Choose the connector that shows a choice (⑂):",
-                                "options": [
-                                    "eller",
-                                    "men",
-                                    "for"
-                                ],
-                                "correct": 0,
-                                "explanation": "Her er et valg mellem to ting (⑂) → **eller**.",
-                                "explanationEn": "A choice between two alternatives (⑂) → **eller**."
+                                "explanation": "**for** er sideordnende (verbum før *ikke*: *for det ville **ikke**…*), mens **fordi** er underordnende (*ikke* før verbum: *fordi det **ikke** ville…*).",
+                                "explanationEn": "**for** is coordinating (verb before *ikke*: *for det ville **ikke**…*), while **fordi** is subordinating (*ikke* before verb: *fordi det **ikke** ville…*)."
                             }
                         ]
                     }

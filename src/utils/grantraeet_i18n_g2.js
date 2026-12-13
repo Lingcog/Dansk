@@ -1164,6 +1164,46 @@ export const grantraeetG2 = {
           "لأن 'han' جمع",
           "لأن 'han' تشير إلى **guldstjernen**"
         ]
+      },
+      "gr1_conn7": {
+        "p": "في الجملة 5 (»for det ville være stort ligesom de gamle træer«): ماذا تربط **ligesom** هنا؟",
+        "e": "**ligesom** أداة ربط للمقارنة — تربط أمنية **grantræet** بـ **de gamle træer**.",
+        "o": [
+          "مقارنة بين شيئين (تماماً مثل **de gamle træer**)",
+          "تضاد (⇄)",
+          "نقطة زمنية في المستقبل",
+          "نفي"
+        ]
+      },
+      "gr1_conn8": {
+        "p": "قارن بين **for** في الجملة 5 (*for det ville være stort*) و **for at** في الجملة 9 (*bliver fældet for at blive sat ind*). ما الفرق؟",
+        "e": "**for** (+ فاعل + فعل) تشرح **السبب**، بينما **for at** (+ المصدر) تعبّر عن **الغاية/الهدف** (*for at blive sat ind*).",
+        "o": [
+          "'for' + جملة كاملة تعطي سبباً (لماذا؟)، بينما 'for at' + المصدر تعبّر عن غاية/نية (لكي)",
+          "لا يوجد فرق — كلاهما يبيّن الزمن فقط",
+          "'for at' تُستخدم دائماً مع الزمن الماضي",
+          "'for' تُظهر تضاداً دائماً"
+        ]
+      },
+      "gr1_conn9": {
+        "p": "في الجملة 9 (»fortalte de små gråspurve, at nogle træer bliver fældet«): ما الدور النحوي لكلمة **at** هنا؟",
+        "e": "بعد أفعال مثل *fortælle, sige, tro, vide*، تُدخل **at** **جملة فرعية** (كلام غير مباشر بدون علامات اقتباس).",
+        "o": [
+          "تُدخل جملة فرعية (كلام غير مباشر) تخبرنا بماذا قالت **gråspurvene**",
+          "إنها علامة مصدر قبل *bliver*",
+          "تُظهر تضاداً بين جملتين رئيسيتين",
+          "تشير إلى مكان في **skoven**"
+        ]
+      },
+      "gr1_conn10": {
+        "p": "تستخدم الجملة 5 أداة الربط **for**. إذا أضفنا **ikke** وقارنّا **for** (أداة عطف رئيسية) مع **fordi** (أداة ربط فرعية)، فأي زوج له ترتيب كلمات دنماركي صحيح؟",
+        "e": "**for** أداة عطف رئيسية (الفعل قبل *ikke*: *for det ville **ikke**…*)، بينما **fordi** أداة ربط فرعية (*ikke* قبل الفعل: *fordi det **ikke** ville…*).",
+        "o": [
+          "*for det ville IKKE være lille* (ترتيب الجملة الرئيسية) — *fordi det IKKE ville være lille* (ترتيب الجملة الفرعية)",
+          "*for det IKKE ville være lille* — *fordi det ville IKKE være lille*",
+          "*for ville det ikke være lille* — *fordi ville det ikke være lille*",
+          "لا يوجد فرق في ترتيب الكلمات بعد *for* و *fordi*"
+        ]
       }
     },
     "reflection": {
@@ -2487,6 +2527,46 @@ export const grantraeetG2 = {
           "چون 'han' صورت مفعولی است",
           "چون 'han' جمع است",
           "چون 'han' به **guldstjernen** اشاره دارد"
+        ]
+      },
+      "gr1_conn7": {
+        "p": "در جمله ۵ (»for det ville være stort ligesom de gamle træer«): **ligesom** در اینجا چه چیزی را به هم وصل می‌کند؟",
+        "e": "**ligesom** یک حرف ربط مقایسه‌ای است — آرزوی **grantræet** را به **de gamle træer** پیوند می‌دهد.",
+        "o": [
+          "مقایسه میان دو چیز (درست مانند **de gamle træer**)",
+          "تضاد (⇄)",
+          "یک نقطه زمانی در آینده",
+          "نفی"
+        ]
+      },
+      "gr1_conn8": {
+        "p": "**for** در جمله ۵ (*for det ville være stort*) را با **for at** در جمله ۹ (*bliver fældet for at blive sat ind*) مقایسه کنید. تفاوت چیست؟",
+        "e": "**for** (+ فاعل + فعل) **دلیل/علت** را توضیح می‌دهد، در حالی که **for at** (+ مصدر) **هدف** را بیان می‌کند (*for at blive sat ind*).",
+        "o": [
+          "'for' + جمله کامل دلیل را بیان می‌کند (چرا؟)، در حالی که 'for at' + مصدر هدف/قصد را نشان می‌دهد (برای اینکه)",
+          "تفاوتی وجود ندارد — هر دو فقط زمان را نشان می‌دهند",
+          "'for at' همیشه با زمان گذشته به کار می‌رود",
+          "'for' همیشه تضاد را نشان می‌دهد"
+        ]
+      },
+      "gr1_conn9": {
+        "p": "در جمله ۹ (»fortalte de små gråspurve, at nogle træer bliver fældet«): نقش دستوری **at** در اینجا چیست؟",
+        "e": "پس از فعل‌هایی مانند *fortælle, sige, tro, vide*، واژه **at** یک **جمله پیرو** (نقل‌قول غیرمستقیم بدون گیومه) را آغاز می‌کند.",
+        "o": [
+          "یک جمله پیرو (نقل‌قول غیرمستقیم) را آغاز می‌کند که می‌گوید **gråspurvene** چه گفتند",
+          "نشانه مصدر پیش از *bliver* است",
+          "تضاد میان دو جمله پایه را نشان می‌دهد",
+          "به مکانی در **skoven** اشاره می‌کند"
+        ]
+      },
+      "gr1_conn10": {
+        "p": "جمله ۵ از **for** استفاده می‌کند. اگر **ikke** را اضافه کنیم و **for** (هم‌پایه‌ساز) را با **fordi** (وابسته‌ساز) مقایسه کنیم، کدام جفت ترتیب کلمات درست دانمارکی را دارد؟",
+        "e": "**for** هم‌پایه‌ساز است (فعل پیش از *ikke*: *for det ville **ikke**…*)، در حالی که **fordi** وابسته‌ساز است (*ikke* پیش از فعل: *fordi det **ikke** ville…*).",
+        "o": [
+          "*for det ville IKKE være lille* (ترتیب جمله پایه) — *fordi det IKKE ville være lille* (ترتیب جمله پیرو)",
+          "*for det IKKE ville være lille* — *fordi det ville IKKE være lille*",
+          "*for ville det ikke være lille* — *fordi ville det ikke være lille*",
+          "هیچ تفاوتی در ترتیب کلمات پس از *for* و *fordi* وجود ندارد"
         ]
       }
     },
@@ -3812,6 +3892,46 @@ export const grantraeetG2 = {
           "Ji ber ku 'han' pirjimar e",
           "Ji ber ku 'han' nîşanî **guldstjernen** dide"
         ]
+      },
+      "gr1_conn7": {
+        "p": "Di hevoka 5 de (»for det ville være stort ligesom de gamle træer«): **ligesom** li vir çi bi hev ve girêdide?",
+        "e": "**ligesom** girêdekeke berawirdkirinê ye — xwesteka **grantræet** bi **de gamle træer** ve girêdide.",
+        "o": [
+          "Berawirdkirinek di navbera du tiştan de (wekî **de gamle træer**)",
+          "Dijberiyek (⇄)",
+          "Xaleke demê di pêşerojê de",
+          "Neyîniyek"
+        ]
+      },
+      "gr1_conn8": {
+        "p": "**for** di hevoka 5 de (*for det ville være stort*) bi **for at** di hevoka 9 de (*bliver fældet for at blive sat ind*) re berawird bike. Cudahî çi ye?",
+        "e": "**for** (+ kirde + lêker) **sedemê** şîrove dike, lê **for at** (+ rader/infînîtîv) **armancê** nîşan dide (*for at blive sat ind*).",
+        "o": [
+          "'for' + hevoka temam sedemê dide (çima?), lê 'for at' + rader armanc/niyetê nîşan dide (ji bo ku)",
+          "Tu cudahî tune ye — her du jî tenê demê nîşan didin",
+          "'for at' her tim bi dema borî re tê bikaranîn",
+          "'for' her tim dijberiyekê nîşan dide"
+        ]
+      },
+      "gr1_conn9": {
+        "p": "Di hevoka 9 de (»fortalte de små gråspurve, at nogle træer bliver fældet«): rola rêzimanî ya **at** li vir çi ye?",
+        "e": "Piştî lêkerên wekî *fortælle, sige, tro, vide*, **at** **hevokeke girêdayî** (axaftina nerasterast bêyî nîşanên jêgirtinê) dide destpêkirin.",
+        "o": [
+          "Hevokeke girêdayî (axaftina nerasterast) dide destpêkirin ku dibêje **gråspurvene** ÇI gotin",
+          "Nîşana raderê (infînîtîv) li ber *bliver* e",
+          "Dijberiyek di navbera du hevokên sereke de nîşan dide",
+          "Cîhekî di **skoven** de nîşan dide"
+        ]
+      },
+      "gr1_conn10": {
+        "p": "Hevoka 5 **for** bi kar tîne. Eger em **ikke** lê zêde bikin û **for** (hevok-hevrêzker) bi **fordi** (hevok-girêdayîker) re berawird bikin, kîjan cot rêza peyvan a danîmarkî ya rast e?",
+        "e": "**for** hevrêzker e (lêker berî *ikke*: *for det ville **ikke**…*), lê **fordi** girêdayîker e (*ikke* berî lêkerê: *fordi det **ikke** ville…*).",
+        "o": [
+          "*for det ville IKKE være lille* (rêza hevoka sereke) — *fordi det IKKE ville være lille* (rêza hevoka girêdayî)",
+          "*for det IKKE ville være lille* — *fordi det ville IKKE være lille*",
+          "*for ville det ikke være lille* — *fordi ville det ikke være lille*",
+          "Piştî *for* û *fordi* tu cudahiya rêza peyvan tune ye"
+        ]
       }
     },
     "reflection": {
@@ -5135,6 +5255,46 @@ export const grantraeetG2 = {
           "کیونکہ 'han' مفعولی صورت ہے",
           "کیونکہ 'han' جمع ہے",
           "کیونکہ 'han' **guldstjernen** کی طرف اشارہ کرتا ہے"
+        ]
+      },
+      "gr1_conn7": {
+        "p": "جملہ 5 میں (»for det ville være stort ligesom de gamle træer«): یہاں **ligesom** کن چیزوں کو جوڑتا ہے؟",
+        "e": "**ligesom** موازنے کا ربط کا لفظ ہے — جو **grantræet** کی خواہش کو **de gamle træer** سے جوڑتا ہے۔",
+        "o": [
+          "دو چیزوں کے درمیان موازنہ (بالکل **de gamle træer** کی طرح)",
+          "تضاد (⇄)",
+          "مستقبل میں کسی وقت کا نقطہ",
+          "نفی"
+        ]
+      },
+      "gr1_conn8": {
+        "p": "جملہ 5 میں **for** (*for det ville være stort*) کا موازنہ جملہ 9 میں **for at** (*bliver fældet for at blive sat ind*) سے کریں۔ فرق کیا ہے؟",
+        "e": "**for** (+ فاعل + فعل) **وجہ** بیان کرتا ہے، جبکہ **for at** (+ مصدر) **مقصد** ظاہر کرتا ہے (*for at blive sat ind*)۔",
+        "o": [
+          "'for' + مکمل جملہ وجہ بتاتا ہے (کیوں؟)، جبکہ 'for at' + مصدر مقصد/ارادہ ظاہر کرتا ہے (تاکہ)",
+          "کوئی فرق نہیں — دونوں صرف وقت دکھاتے ہیں",
+          "'for at' ہمیشہ ماضی کے زمانے کے ساتھ استعمال ہوتا ہے",
+          "'for' ہمیشہ تضاد دکھاتا ہے"
+        ]
+      },
+      "gr1_conn9": {
+        "p": "جملہ 9 میں (»fortalte de små gråspurve, at nogle træer bliver fældet«): یہاں **at** کا گرامر کا کردار کیا ہے؟",
+        "e": "*fortælle, sige, tro, vide* جیسے افعال کے بعد **at** ایک **ذیلی جملہ** (واوین کے بغیر بالواسطہ کلام) شروع کرتا ہے۔",
+        "o": [
+          "یہ ایک ذیلی جملہ (بالواسطہ کلام) شروع کرتا ہے جو بتاتا ہے کہ **gråspurvene** نے کیا کہا",
+          "یہ *bliver* سے پہلے مصدر کی علامت ہے",
+          "یہ دو مرکزی جملوں کے درمیان تضاد دکھاتا ہے",
+          "یہ **skoven** میں کسی جگہ کی نشاندہی کرتا ہے"
+        ]
+      },
+      "gr1_conn10": {
+        "p": "جملہ 5 میں **for** استعمال ہوا ہے۔ اگر ہم **ikke** شامل کریں اور **for** (ہم رتبہ ربط) کا موازنہ **fordi** (ذیلی ربط) سے کریں، تو کس جوڑے میں ڈینش الفاظ کی ترتیب درست ہے؟",
+        "e": "**for** ہم رتبہ ربط ہے (فعل *ikke* سے پہلے: *for det ville **ikke**…*)، جبکہ **fordi** ذیلی ربط ہے (*ikke* فعل سے پہلے: *fordi det **ikke** ville…*)۔",
+        "o": [
+          "*for det ville IKKE være lille* (مرکزی جملے کی ترتیب) — *fordi det IKKE ville være lille* (ذیلی جملے کی ترتیب)",
+          "*for det IKKE ville være lille* — *fordi det ville IKKE være lille*",
+          "*for ville det ikke være lille* — *fordi ville det ikke være lille*",
+          "*for* اور *fordi* کے بعد الفاظ کی ترتیب میں کوئی فرق نہیں ہوتا"
         ]
       }
     },

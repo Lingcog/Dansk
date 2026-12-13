@@ -551,6 +551,46 @@ export const grantraeetG1 = {
         "p": "Wähle das Bindewort, das eine Wahl zeigt (⑂):",
         "e": "Eine Wahl zwischen zwei Alternativen (⑂) → **eller**."
       },
+      "gr1_conn7": {
+        "p": "In Satz 5 (»for det ville være stort ligesom de gamle træer«): Was verbindet **ligesom** hier?",
+        "e": "**ligesom** ist ein Vergleichs-Bindewort — es verknüpft den Wunsch von **grantræet** mit **de gamle træer**.",
+        "o": [
+          "Einen Vergleich zwischen zwei Dingen (genau wie **de gamle træer**)",
+          "Einen Gegensatz (⇄)",
+          "Einen Zeitpunkt in der Zukunft",
+          "Eine Verneinung"
+        ]
+      },
+      "gr1_conn8": {
+        "p": "Vergleiche **for** in Satz 5 (*for det ville være stort*) mit **for at** in Satz 9 (*bliver fældet for at blive sat ind*). Was ist der Unterschied?",
+        "e": "**for** (+ Subjekt + Verb) erklärt den **Grund**, während **for at** (+ Infinitiv) den **Zweck** ausdrückt (*for at blive sat ind*).",
+        "o": [
+          "'for' + vollständiger Satz gibt einen Grund an (warum?), während 'for at' + Infinitiv einen Zweck/eine Absicht ausdrückt (um ... zu)",
+          "Es gibt keinen Unterschied — beide zeigen nur Zeit",
+          "'for at' wird immer mit Präteritum verwendet",
+          "'for' zeigt immer einen Gegensatz"
+        ]
+      },
+      "gr1_conn9": {
+        "p": "In Satz 9 (»fortalte de små gråspurve, at nogle træer bliver fældet«): Welche grammatische Rolle hat **at** hier?",
+        "e": "Nach Verben wie *fortælle, sige, tro, vide* leitet **at** einen **Nebensatz** ein (indirekte Rede ohne Anführungszeichen).",
+        "o": [
+          "Es leitet einen Nebensatz (indirekte Rede) ein, der sagt, WAS **gråspurvene** erzählten",
+          "Es ist ein Infinitivmarker vor *bliver*",
+          "Es zeigt einen Gegensatz zwischen zwei Hauptsätzen",
+          "Es bezeichnet einen Ort in **skoven**"
+        ]
+      },
+      "gr1_conn10": {
+        "p": "Satz 5 verwendet **for**. Wenn wir **ikke** hinzufügen und **for** (nebenordnend) mit **fordi** (unterordnend) vergleichen, welches Paar hat die richtige dänische Wortstellung?",
+        "e": "**for** ist nebenordnend (Verb vor *ikke*: *for det ville **ikke**…*), während **fordi** unterordnend ist (*ikke* vor Verb: *fordi det **ikke** ville…*).",
+        "o": [
+          "*for det ville IKKE være lille* (Hauptsatz-Wortstellung) — *fordi det IKKE ville være lille* (Nebensatz-Wortstellung)",
+          "*for det IKKE ville være lille* — *fordi det ville IKKE være lille*",
+          "*for ville det ikke være lille* — *fordi ville det ikke være lille*",
+          "Es gibt keinen Unterschied in der Wortstellung nach *for* und *fordi*"
+        ]
+      },
       "gr2_d1": {
         "p": "Worin steht der Weihnachtsbaum auf dem Teppich?",
         "e": "Der Tannenbaum steht in einem großen, mit Sand gefüllten Holzkübel auf dem Teppich."
@@ -1874,6 +1914,46 @@ export const grantraeetG1 = {
       "gr1_conn6": {
         "p": "Elige el conector que muestra una elección (⑂):",
         "e": "Una elección entre dos alternativas (⑂) → **eller**."
+      },
+      "gr1_conn7": {
+        "p": "En la oración 5 (»for det ville være stort ligesom de gamle træer«): ¿qué conecta **ligesom** aquí?",
+        "e": "**ligesom** es un conector de comparación — une el deseo de **grantræet** con **de gamle træer**.",
+        "o": [
+          "Una comparación entre dos cosas (igual que **de gamle træer**)",
+          "Un contraste (⇄)",
+          "Un punto en el tiempo en el futuro",
+          "Una negación"
+        ]
+      },
+      "gr1_conn8": {
+        "p": "Compara **for** en la oración 5 (*for det ville være stort*) con **for at** en la oración 9 (*bliver fældet for at blive sat ind*). ¿Cuál es la diferencia?",
+        "e": "**for** (+ sujeto + verbo) explica la **razón**, mientras que **for at** (+ infinitivo) expresa el **propósito** (*for at blive sat ind*).",
+        "o": [
+          "'for' + oración completa da una razón (¿por qué?), mientras que 'for at' + infinitivo expresa propósito/intención (para)",
+          "No hay diferencia — ambos solo muestran tiempo",
+          "'for at' siempre se usa con pasado",
+          "'for' siempre muestra un contraste"
+        ]
+      },
+      "gr1_conn9": {
+        "p": "En la oración 9 (»fortalte de små gråspurve, at nogle træer bliver fældet«): ¿qué función gramatical tiene **at** aquí?",
+        "e": "Después de verbos como *fortælle, sige, tro, vide*, **at** introduce una **oración subordinada** (estilo indirecto sin comillas).",
+        "o": [
+          "Introduce una oración subordinada (estilo indirecto) que dice QUÉ dijeron **gråspurvene**",
+          "Es un marcador de infinitivo antes de *bliver*",
+          "Muestra un contraste entre dos oraciones principales",
+          "Indica un lugar en **skoven**"
+        ]
+      },
+      "gr1_conn10": {
+        "p": "La oración 5 usa **for**. Si añadimos **ikke** y comparamos **for** (coordinante) con **fordi** (subordinante), ¿qué par tiene el orden de palabras correcto en danés?",
+        "e": "**for** es coordinante (verbo antes de *ikke*: *for det ville **ikke**…*), mientras que **fordi** es subordinante (*ikke* antes del verbo: *fordi det **ikke** ville…*).",
+        "o": [
+          "*for det ville IKKE være lille* (orden de oración principal) — *fordi det IKKE ville være lille* (orden de oración subordinada)",
+          "*for det IKKE ville være lille* — *fordi det ville IKKE være lille*",
+          "*for ville det ikke være lille* — *fordi ville det ikke være lille*",
+          "No hay diferencia de orden de palabras después de *for* y *fordi*"
+        ]
       },
       "gr2_d1": {
         "p": "¿En qué está colocado el árbol de Navidad sobre la alfombra?",
@@ -3199,6 +3279,46 @@ export const grantraeetG1 = {
         "p": "Escolha o conector que mostra uma escolha (⑂):",
         "e": "Uma escolha entre duas alternativas (⑂) → **eller**."
       },
+      "gr1_conn7": {
+        "p": "Na frase 5 (»for det ville være stort ligesom de gamle træer«): o que **ligesom** conecta aqui?",
+        "e": "**ligesom** é um conector de comparação — ligando o desejo de **grantræet** a **de gamle træer**.",
+        "o": [
+          "Uma comparação entre duas coisas (assim como **de gamle træer**)",
+          "Um contraste (⇄)",
+          "Um ponto no tempo no futuro",
+          "Uma negação"
+        ]
+      },
+      "gr1_conn8": {
+        "p": "Compare **for** na frase 5 (*for det ville være stort*) com **for at** na frase 9 (*bliver fældet for at blive sat ind*). Qual é a diferença?",
+        "e": "**for** (+ sujeito + verbo) explica a **razão**, enquanto **for at** (+ infinitivo) expressa **finalidade** (*for at blive sat ind*).",
+        "o": [
+          "'for' + oração completa dá uma razão (por quê?), enquanto 'for at' + infinitivo expressa finalidade/intenção (para)",
+          "Não há diferença — ambos apenas mostram tempo",
+          "'for at' é sempre usado com o passado",
+          "'for' sempre mostra um contraste"
+        ]
+      },
+      "gr1_conn9": {
+        "p": "Na frase 9 (»fortalte de små gråspurve, at nogle træer bliver fældet«): qual papel gramatical **at** tem aqui?",
+        "e": "Depois de verbos como *fortælle, sige, tro, vide*, **at** introduz uma **oração subordinada** (discurso indireto sem aspas).",
+        "o": [
+          "Introduz uma oração subordinada (discurso indireto) dizendo O QUE **gråspurvene** disseram",
+          "É um marcador de infinitivo antes de *bliver*",
+          "Mostra um contraste entre duas orações principais",
+          "Indica um lugar em **skoven**"
+        ]
+      },
+      "gr1_conn10": {
+        "p": "A frase 5 usa **for**. Se adicionarmos **ikke** e compararmos **for** (coordenativa) com **fordi** (subordinativa), qual par tem a ordem de palavras correta em dinamarquês?",
+        "e": "**for** é coordenativa (verbo antes de *ikke*: *for det ville **ikke**…*), enquanto **fordi** é subordinativa (*ikke* antes do verbo: *fordi det **ikke** ville…*).",
+        "o": [
+          "*for det ville IKKE være lille* (ordem de oração principal) — *fordi det IKKE ville være lille* (ordem de oração subordinada)",
+          "*for det IKKE ville være lille* — *fordi det ville IKKE være lille*",
+          "*for ville det ikke være lille* — *fordi ville det ikke være lille*",
+          "Não há diferença de ordem de palavras depois de *for* e *fordi*"
+        ]
+      },
       "gr2_d1": {
         "p": "Dentro de que a árvore de Natal está colocada sobre o tapete?",
         "e": "O pinheiro está numa grande tina de madeira cheia de areia sobre o tapete."
@@ -4522,6 +4642,46 @@ export const grantraeetG1 = {
       "gr1_conn6": {
         "p": "Bir seçimi gösteren bağlacı seç (⑂):",
         "e": "İki alternatif arasında seçim (⑂) → **eller**."
+      },
+      "gr1_conn7": {
+        "p": "5. cümlede (»for det ville være stort ligesom de gamle træer«): **ligesom** burada neyi birbirine bağlıyor?",
+        "e": "**ligesom** bir karşılaştırma bağlacıdır — **grantræet**'in isteğini **de gamle træer** ile birbirine bağlar.",
+        "o": [
+          "İki şey arasında bir karşılaştırma (tıpkı **de gamle træer** gibi)",
+          "Bir zıtlık (⇄)",
+          "Gelecekte bir zaman noktası",
+          "Bir olumsuzluk"
+        ]
+      },
+      "gr1_conn8": {
+        "p": "5. cümledeki **for** (*for det ville være stort*) ile 9. cümledeki **for at** (*bliver fældet for at blive sat ind*) yapısını karşılaştır. Fark nedir?",
+        "e": "**for** (+ özne + fiil) **nedeni** açıklar, **for at** (+ mastar) ise **amacı** ifade eder (*for at blive sat ind*).",
+        "o": [
+          "'for' + tam cümle bir neden verir (neden?), 'for at' + mastar ise amaç/niyet bildirir (-mek için)",
+          "Fark yoktur — ikisi de sadece zaman gösterir",
+          "'for at' her zaman geçmiş zamanla kullanılır",
+          "'for' her zaman bir zıtlık gösterir"
+        ]
+      },
+      "gr1_conn9": {
+        "p": "9. cümlede (»fortalte de små gråspurve, at nogle træer bliver fældet«): **at** kelimesinin buradaki dilbilgisel rolü nedir?",
+        "e": "*fortælle, sige, tro, vide* gibi fiillerden sonra **at** bir **yan cümle** (tırnak işareti olmadan dolaylı anlatım) başlatır.",
+        "o": [
+          "**gråspurvene**'nin NE söylediğini bildiren bir yan cümle (dolaylı anlatım) başlatır",
+          "*bliver* fiilinden önce gelen bir mastar işaretçisidir",
+          "İki ana cümle arasında zıtlık gösterir",
+          "**skoven** içinde bir yer belirtir"
+        ]
+      },
+      "gr1_conn10": {
+        "p": "5. cümlede **for** kullanılıyor. **ikke** ekleyip **for** (sıralama bağlacı) ile **fordi** (yan cümle bağlacı) bağlaçlarını karşılaştırırsak, hangi çiftte Danca sözcük dizimi doğrudur?",
+        "e": "**for** sıralama bağlacıdır (fiil *ikke*'den önce gelir: *for det ville **ikke**…*), **fordi** ise yan cümle bağlacıdır (*ikke* fiilden önce gelir: *fordi det **ikke** ville…*).",
+        "o": [
+          "*for det ville IKKE være lille* (ana cümle dizimi) — *fordi det IKKE ville være lille* (yan cümle dizimi)",
+          "*for det IKKE ville være lille* — *fordi det ville IKKE være lille*",
+          "*for ville det ikke være lille* — *fordi ville det ikke være lille*",
+          "*for* ve *fordi* sonrasında sözcük dizimi farkı yoktur"
+        ]
       },
       "gr2_d1": {
         "p": "Noel ağacı halının üzerinde neyin içinde duruyor?",

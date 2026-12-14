@@ -122,23 +122,23 @@ export const GRANTRAEET_NUTIDEN_BACKPACK = [
         "color": "#fca5a5",
         "words": [
             {
-                "da": "stod",
-                "en": "stood",
+                "da": "står (stod)",
+                "en": "stands (stood)",
                 "trackId": "sofie"
             },
             {
-                "da": "voksede",
-                "en": "grew",
+                "da": "vokser (voksede)",
+                "en": "grows (grew)",
                 "trackId": "emil"
             },
             {
-                "da": "pyntede",
-                "en": "decorated",
-                "trackId": "henrik"
+                "da": "tager (tog)",
+                "en": "takes (took)",
+                "trackId": "kasper"
             },
             {
-                "da": "dansede",
-                "en": "danced",
+                "da": "danser (dansede)",
+                "en": "dances (danced)",
                 "trackId": "clara"
             },
             {
@@ -147,8 +147,8 @@ export const GRANTRAEET_NUTIDEN_BACKPACK = [
                 "trackId": "jonas"
             },
             {
-                "da": "glædede sig",
-                "en": "looked forward",
+                "da": "glæder sig (glædede sig)",
+                "en": "looks forward (looked forward)",
                 "trackId": "maja"
             }
         ]
@@ -273,8 +273,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
         "titleDa": "Bolig & vicevært",
         "titleEn": "Home & janitor",
         "transferWords": [
-            "stod",
-            "varm",
+            "står",
+            "virker",
             "lys",
             "kold",
             "men"
@@ -393,39 +393,39 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **kold** (cold) agrees with *stuen* (*en*-word, no *-t*)."
             },
             {
-                "contextDa": "Samtale med viceværten (3/5) — om i går:",
-                "contextEn": "Call with the janitor (3/5) — about yesterday:",
-                "questionEn": "Okay, did the radiator work yesterday?",
-                "keyHintDa": "Sofie taler om *i går* (**datid**) → vælg datidsformen af *at virke*.",
-                "keyHintEn": "Sofie talks about *yesterday* (**past tense**) → choose the past form of *at virke*.",
+                "contextDa": "Samtale med viceværten (3/5) — om de andre rum:",
+                "contextEn": "Call with the janitor (3/5) — about the other rooms:",
+                "questionEn": "Okay, does the radiator in the bedroom work?",
+                "keyHintDa": "Sofie taler om *nu* (**nutid**) → vælg nutidsformen af *at virke*.",
+                "keyHintEn": "Sofie talks about *now* (**present tense**) → choose the present form of *at virke*.",
                 "lines": [
                     {
                         "speaker": "Vicevært",
-                        "text": "»Okay, virkede radiatoren i går?«"
+                        "text": "»Okay, virker radiatoren i soveværelset?«"
                     },
                     {
                         "speaker": "Sofie",
-                        "text": "»Ja, i går ___ den fint, men i morges var den helt slukket.«"
+                        "text": "»Ja, den i soveværelset ___ fint, men den i stuen er helt kold.«"
                     }
                 ],
-                "promptDa": "Vælg det rigtige verbum i datid:",
-                "promptEn": "Choose the right past-tense verb:",
+                "promptDa": "Vælg det rigtige verbum i nutid:",
+                "promptEn": "Choose the right present-tense verb:",
                 "options": [
-                    "virkede",
                     "virker",
+                    "virkede",
                     "virke",
                     "virket"
                 ],
                 "correct": 0,
-                "feedbackDa": "Rigtigt! »Ja, i går **virkede** den fint, men i morges var den helt slukket.«",
-                "feedbackEn": "Correct! **virkede** (worked) is the past tense of *at virke* (to work/function) — compare with **virker ikke** (does not work) in turn 1."
+                "feedbackDa": "Rigtigt! »Ja, den i soveværelset **virker** fint, men den i stuen er helt kold.«",
+                "feedbackEn": "Correct! **virker** (works) is the present tense of *at virke* (to work/function)."
             },
             {
-                "contextDa": "Samtale med viceværten (4/5) — om møbler foran radiatoren:",
-                "contextEn": "Call with the janitor (4/5) — about furniture in front of the radiator:",
+                "contextDa": "Samtale med viceværten (4/5) — om møbler ved radiatoren:",
+                "contextEn": "Call with the janitor (4/5) — about furniture near the radiator:",
                 "questionEn": "Is anything standing in front of the radiator?",
-                "keyHintDa": "Sofie taler om *før* (**datid**) → vælg datidsformen af *at stå*.",
-                "keyHintEn": "Sofie talks about earlier (**past tense**) → choose the past form of *at stå*.",
+                "keyHintDa": "Sofie taler om *nu* (**nutid**) → vælg nutidsformen af *at stå* (eventyret brugte datid *stod*).",
+                "keyHintEn": "Sofie talks about *now* (**present tense**) → choose the present form of *at stå* (the fairy tale used past *stod*).",
                 "lines": [
                     {
                         "speaker": "Vicevært",
@@ -433,20 +433,20 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Sofie",
-                        "text": "»Der ___ et bord foran den før, men nu har jeg flyttet det.«"
+                        "text": "»Nej, der ___ kun en lille stol ved vinduet — bordet har jeg flyttet.«"
                     }
                 ],
-                "promptDa": "Vælg det rigtige verbum i datid:",
-                "promptEn": "Choose the right past-tense verb:",
+                "promptDa": "Vælg det rigtige verbum i nutid:",
+                "promptEn": "Choose the right present-tense verb:",
                 "options": [
-                    "stod",
                     "står",
+                    "stod",
                     "stå",
                     "stået"
                 ],
                 "correct": 0,
-                "feedbackDa": "Rigtigt! »Der **stod** et bord foran den før, men nu har jeg flyttet det.«",
-                "feedbackEn": "Correct! **stod** (stood) is the irregular past tense of *at stå*."
+                "feedbackDa": "Rigtigt! »Nej, der **står** kun en lille stol ved vinduet — bordet har jeg flyttet.«",
+                "feedbackEn": "Correct! **står** (stands) is present tense of *at stå* (past tense in the fairy tale: **stod**)."
             },
             {
                 "contextDa": "Samtale med viceværten (5/5) — aftale om besøg:",
@@ -764,10 +764,10 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
         "titleEn": "Language school & free time",
         "transferWords": [
             "ude",
-            "solskin",
-            "luft",
-            "voksede",
-            "for"
+            "for",
+            "høje",
+            "vokser",
+            "og"
         ],
         "storyIntroDa": "Efter sprogskole vil Emil gerne være lidt ude i parken, for han har brug for frisk luft. Der er stille under de høje træer ved søen. På altanen har han også planter, der voksede hurtigt i sommer.",
         "storyIntroEn": "After language school, Emil likes to spend time outdoors. Notice the Part 1 words: **ude** (outside), **for** (for/because), **høje** (tall), **voksede** (grew), **og** (and).",
@@ -911,11 +911,11 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **høje** (tall — plural takes **-e**) agrees with **træer** (trees)."
             },
             {
-                "contextDa": "Samtale med naboen (4/5) — om altanplanterne:",
-                "contextEn": "Chat with a neighbor (4/5) — about the balcony plants:",
-                "questionEn": "By the way, how are your balcony plants doing?",
-                "keyHintDa": "Emil taler om i sommers (**datid**) → vælg datidsformen af *at vokse*.",
-                "keyHintEn": "Emil talks about last summer (**past tense**) → choose the past form of *at vokse*.",
+                "contextDa": "Samtale med naboen i opgangen (4/5) — om altanen:",
+                "contextEn": "Chat with a neighbor in the hallway (4/5) — about the balcony:",
+                "questionEn": "How are your plants on the balcony doing otherwise?",
+                "keyHintDa": "Emil taler om *nu* (**nutid**) → vælg nutidsformen af *at vokse* (eventyret brugte datid *voksede*).",
+                "keyHintEn": "Emil talks about *now* (**present tense**) → choose the present form of *at vokse* (the fairy tale used past *voksede*).",
                 "lines": [
                     {
                         "speaker": "Nabo",
@@ -923,20 +923,20 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Emil",
-                        "text": "»Rigtig godt, de ___ hurtigt i sommer!«"
+                        "text": "»Rigtig godt, de ___ hurtigt i solen!«"
                     }
                 ],
-                "promptDa": "Vælg det rigtige verbum i datid:",
-                "promptEn": "Choose the right past-tense verb:",
+                "promptDa": "Vælg det rigtige verbum i nutid:",
+                "promptEn": "Choose the right present-tense verb:",
                 "options": [
-                    "voksede",
                     "vokser",
+                    "voksede",
                     "vokse",
                     "vokset"
                 ],
                 "correct": 0,
-                "feedbackDa": "Rigtigt! »Rigtig godt, de **voksede** hurtigt i sommer!«",
-                "feedbackEn": "Correct! **voksede** (grew) is past tense of *at vokse*."
+                "feedbackDa": "Rigtigt! »Rigtig godt, de **vokser** hurtigt i solen!«",
+                "feedbackEn": "Correct! **vokser** (grow) is present tense of *at vokse* (past tense in the fairy tale: **voksede**)."
             },
             {
                 "contextDa": "Samtale med naboen (5/5) — aftale om kaffe:",
@@ -1128,32 +1128,32 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **lille** (small, singular) becomes **små** (small) in the plural."
             },
             {
-                "contextDa": "Hos bageren / supermarkedet (3/5) — om frugten:",
-                "contextEn": "At the shop (3/5) — about fruit:",
-                "questionEn": "Did you find fruit as well?",
-                "keyHintDa": "Kasper fortæller, hvad han lige gjorde (**datid**) → vælg datidsformen af *at tage*.",
-                "keyHintEn": "Kasper says what he just did (**past tense**) → choose the past form of *at tage*.",
+                "contextDa": "Samtale hos bageren / ved kassen (3/5) — frugt:",
+                "contextEn": "At the bakery / checkout (3/5) — fruit:",
+                "questionEn": "Do you want some fruit as well?",
+                "keyHintDa": "Kasper vælger *lige nu* (**nutid**) → vælg nutidsformen af *at tage* (eventyret brugte datid *tog*).",
+                "keyHintEn": "Kasper chooses *right now* (**present tense**) → choose the present form of *at tage* (the fairy tale used past *tog*).",
                 "lines": [
                     {
                         "speaker": "Ekspedient",
-                        "text": "»Har du fundet frugt også?«"
+                        "text": "»Skal du have frugt med også?«"
                     },
                     {
                         "speaker": "Kasper",
-                        "text": "»Ja, jeg ___ en pose æbler ovre ved indgangen.«"
+                        "text": "»Ja, jeg ___ en pose æbler med hjem.«"
                     }
                 ],
-                "promptDa": "Vælg det rigtige verbum i datid:",
-                "promptEn": "Choose the right past-tense verb:",
+                "promptDa": "Vælg det rigtige verbum i nutid:",
+                "promptEn": "Choose the right present-tense verb:",
                 "options": [
-                    "tog",
                     "tager",
+                    "tog",
                     "tage",
                     "taget"
                 ],
                 "correct": 0,
-                "feedbackDa": "Rigtigt! »Ja, jeg **tog** en pose æbler ovre ved indgangen.«",
-                "feedbackEn": "Correct! **tog** (took) is the irregular past tense of *at tage*."
+                "feedbackDa": "Rigtigt! »Ja, jeg **tager** en pose æbler med hjem.«",
+                "feedbackEn": "Correct! **tager** (take) is present tense of *at tage* (past tense in the fairy tale: **tog**)."
             },
             {
                 "contextDa": "Ved kassen (4/5) — hvilke æbler:",

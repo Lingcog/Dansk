@@ -55,12 +55,12 @@ export const grantraeetNutidenG3 = {
       "slotErrAction": "— د ځای بدلولو لپاره پر سره برخه کلیک کړئ (رنګین چوکاټ ته پام وکړئ)."
     },
     "backpack": {
-      "stod": "ولاړ و",
-      "voksede": "لوی شو",
-      "pyntede": "سینګار کړ",
-      "dansede": "نڅا یې وکړه",
+      "står (stod)": "ولاړ دی (ولاړ و)",
+      "vokser (voksede)": "لویېږي (لوی شو)",
+      "tager (tog)": "اخلي (واخیست)",
+      "danser (dansede)": "نڅا کوي (نڅا یې وکړه)",
       "begynder": "پیلېږي",
-      "glædede sig": "خوشحاله و / په تمه و",
+      "glæder sig (glædede sig)": "په تمه دی (په تمه و)",
       "varm": "تود",
       "kold": "سوړ",
       "små": "کوچني (جمع)",
@@ -115,18 +115,18 @@ export const grantraeetNutidenG3 = {
             "feedback": "سمه ده! **kold** (سوړ) له *stuen* (*en*-کلمه، بې له *-t*) سره سمون خوري."
           },
           {
-            "context": "له ساتونکي سره ټیلیفوني خبرې (۳/۵) — د پرون په اړه:",
-            "question": "سمه ده، ایا پرون بخارۍ کار کاوه؟",
-            "keyHint": "سوفي د *پرون* (**تېر وخت**) په اړه خبرې کوي → د *at virke* د تېر وخت بڼه غوره کړئ.",
-            "prompt": "په تېر وخت کې سم فعل غوره کړئ:",
-            "feedback": "سمه ده! **virkede** (کار کاوه) د *at virke* (کار کول) تېر وخت دی — په ۱ نوبت کې یې له **virker ikke** (کار نه کوي) سره پرتله کړئ."
+            "context": "له ساتونکي سره ټیلیفوني خبرې (۳/۵) — د نورو خونو په اړه:",
+            "question": "سمه ده، ایا د خوب خونه کې بخارۍ کار کوي؟",
+            "keyHint": "سوفي د *اوس* (**حال وخت**) په اړه خبرې کوي ← د *at virke* د حال وخت بڼه غوره کړئ.",
+            "prompt": "په حال وخت کې سم فعل غوره کړئ:",
+            "feedback": "سمه ده! **virker** (کار کوي) د *at virke* (کار کول) حال وخت دی."
           },
           {
-            "context": "له ساتونکي سره ټیلیفوني خبرې (۴/۵) — د بخارۍ مخې ته د فرنیچر په اړه:",
+            "context": "له ساتونکي سره ټیلیفوني خبرې (۴/۵) — د بخارۍ ترڅنګ د فرنیچر په اړه:",
             "question": "ایا د بخارۍ مخې ته کوم شی ولاړ دی؟",
-            "keyHint": "سوفي د پخوا په اړه خبرې کوي (**تېر وخت**) ← د *at stå* د تېر وخت بڼه غوره کړئ.",
-            "prompt": "په تېر وخت کې سم فعل غوره کړئ:",
-            "feedback": "سمه ده! **stod** (ولاړ و) د *at stå* بې‌قاعدې تېر وخت دی."
+            "keyHint": "سوفي د *اوس* (**حال وخت**) په اړه خبرې کوي ← د *at stå* د حال وخت بڼه غوره کړئ (په کیسه کې تېر وخت *stod* کارول شوی و).",
+            "prompt": "په حال وخت کې سم فعل غوره کړئ:",
+            "feedback": "سمه ده! **står** (ولاړ دی) د *at stå* حال وخت دی (په کیسه کې تېر وخت: **stod**)."
           },
           {
             "context": "له ساتونکي سره ټیلیفوني خبرې (۵/۵) — د راتګ پر وخت هوکړه:",
@@ -268,11 +268,11 @@ export const grantraeetNutidenG3 = {
             "feedback": "سمه ده! **høje** (لوړې — جمع **-e** اخلي) له **træer** (ونې) سره سمون خوري."
           },
           {
-            "context": "له ګاونډي سره خبرې (۴/۵) — د بالکون د بوټو په اړه:",
-            "question": "راستي، ستا د بالکون بوټي څنګه دي؟",
-            "keyHint": "اېمیل د تېر اوړي په اړه خبرې کوي (**تېر وخت**) ← د *at vokse* د تېر وخت بڼه غوره کړئ.",
-            "prompt": "په تېر وخت کې سم فعل غوره کړئ:",
-            "feedback": "سمه ده! **voksede** (لوی شول) د *at vokse* تېر وخت دی."
+            "context": "په دهلېز کې له ګاونډي سره خبرې (۴/۵) — د بالکون په اړه:",
+            "question": "نور ستا د بالکون بوټي څنګه دي؟",
+            "keyHint": "اېمیل د *اوس* (**حال وخت**) په اړه خبرې کوي ← د *at vokse* د حال وخت بڼه غوره کړئ (په کیسه کې تېر وخت *voksede* کارول شوی و).",
+            "prompt": "په حال وخت کې سم فعل غوره کړئ:",
+            "feedback": "سمه ده! **vokser** (لویېږي) د *at vokse* حال وخت دی (په کیسه کې تېر وخت: **voksede**)."
           },
           {
             "context": "له ګاونډي سره خبرې (۵/۵) — د قهوې لپاره پلان:",
@@ -334,11 +334,11 @@ export const grantraeetNutidenG3 = {
             "feedback": "سمه ده! **lille** (کوچنی، مفرد) په جمع کې **små** (کوچني) کېږي."
           },
           {
-            "context": "په هټۍ کې (۳/۵) — د مېوې په اړه:",
-            "question": "ایا مېوه دې هم وموندله؟",
-            "keyHint": "کاسپر وايي چې همدا اوس یې څه وکړل (**تېر وخت**) ← د *at tage* د تېر وخت بڼه غوره کړئ.",
-            "prompt": "په تېر وخت کې سم فعل غوره کړئ:",
-            "feedback": "سمه ده! **tog** (واخیسته) د *at tage* بې‌قاعدې تېر وخت دی."
+            "context": "په نانوایۍ / صندوق کې (۳/۵) — مېوه:",
+            "question": "ایا لږه مېوه هم غواړې؟",
+            "keyHint": "کاسپر *همدا اوس* غوراوی کوي (**حال وخت**) ← د *at tage* د حال وخت بڼه غوره کړئ (په کیسه کې تېر وخت *tog* کارول شوی و).",
+            "prompt": "په حال وخت کې سم فعل غوره کړئ:",
+            "feedback": "سمه ده! **tager** (اخلم) د *at tage* حال وخت دی (په کیسه کې تېر وخت: **tog**)."
           },
           {
             "context": "په صندوق (کاسه) کې (۴/۵) — کومې مڼې:",
@@ -796,12 +796,12 @@ export const grantraeetNutidenG3 = {
       "slotErrAction": "— нажмите на красный блок, чтобы переместить его (обратите внимание на цветную рамку)."
     },
     "backpack": {
-      "stod": "стоял(а/о)",
-      "voksede": "рос / росли",
-      "pyntede": "украшал(а)",
-      "dansede": "танцевал(и)",
+      "står (stod)": "стоит (стоял)",
+      "vokser (voksede)": "растёт (рос)",
+      "tager (tog)": "берёт (взял)",
+      "danser (dansede)": "танцует (танцевал)",
       "begynder": "начинает(ся)",
-      "glædede sig": "радовался / ждал с нетерпением",
+      "glæder sig (glædede sig)": "ждёт с нетерпением (ждал с нетерпением)",
       "varm": "тёплый",
       "kold": "холодный",
       "små": "маленькие (мн. ч.)",
@@ -856,18 +856,18 @@ export const grantraeetNutidenG3 = {
             "feedback": "Верно! **kold** (холодная) согласуется со словом *stuen* (слово рода *en*, без *-t*)."
           },
           {
-            "context": "Звонок управдому (3/5) — о вчерашнем дне:",
-            "question": "Хорошо, вчера батарея работала?",
-            "keyHint": "Софи говорит о *вчерашнем дне* (**прошедшее время**) → выбери форму прошедшего времени от *at virke*.",
-            "prompt": "Выбери правильный глагол в прошедшем времени:",
-            "feedback": "Верно! **virkede** (работала) — прошедшее время от *at virke* (работать); сравни с **virker ikke** (не работает) в реплике 1."
+            "context": "Звонок управдому (3/5) — о других комнатах:",
+            "question": "Хорошо, а в спальне батарея работает?",
+            "keyHint": "Софи говорит о *настоящем моменте* (**настоящее время**) → выберите форму настоящего времени от *at virke*.",
+            "prompt": "Выберите правильный глагол в настоящем времени:",
+            "feedback": "Верно! **virker** (работает) — настоящее время от *at virke* (работать / функционировать)."
           },
           {
-            "context": "Звонок управдому (4/5) — о мебели перед батареей:",
+            "context": "Звонок управдому (4/5) — о мебели рядом с батареей:",
             "question": "Перед батареей что-нибудь стоит?",
-            "keyHint": "Софи говорит о том, что было раньше (**прошедшее время**) → выберите форму прошедшего времени от *at stå*.",
-            "prompt": "Выберите правильный глагол в прошедшем времени:",
-            "feedback": "Верно! **stod** (стоял) — неправильная форма прошедшего времени от *at stå*."
+            "keyHint": "Софи говорит о *настоящем моменте* (**настоящее время**) → выберите форму настоящего времени от *at stå* (в сказке использовалось прошедшее время *stod*).",
+            "prompt": "Выберите правильный глагол в настоящем времени:",
+            "feedback": "Верно! **står** (стоит) — настоящее время от *at stå* (прошедшее время в сказке: **stod**)."
           },
           {
             "context": "Звонок управдому (5/5) — договорённость о визите:",
@@ -1009,11 +1009,11 @@ export const grantraeetNutidenG3 = {
             "feedback": "Верно! **høje** (высокие — во множественном числе добавляется **-e**) согласуется с **træer** (деревья)."
           },
           {
-            "context": "Разговор с соседом (4/5) — о растениях на балконе:",
-            "question": "Кстати, как дела у твоих растений на балконе?",
-            "keyHint": "Эмиль говорит о прошлом лете (**прошедшее время**) → выберите форму прошедшего времени от *at vokse*.",
-            "prompt": "Выберите правильный глагол в прошедшем времени:",
-            "feedback": "Верно! **voksede** (росли / выросли) — прошедшее время от *at vokse*."
+            "context": "Разговор с соседом в подъезде (4/5) — о балконе:",
+            "question": "А как вообще дела у твоих растений на балконе?",
+            "keyHint": "Эмиль говорит о *настоящем моменте* (**настоящее время**) → выберите форму настоящего времени от *at vokse* (в сказке использовалось прошедшее время *voksede*).",
+            "prompt": "Выберите правильный глагол в настоящем времени:",
+            "feedback": "Верно! **vokser** (растут) — настоящее время от *at vokse* (прошедшее время в сказке: **voksede**)."
           },
           {
             "context": "Разговор с соседом (5/5) — планы выпить кофе:",
@@ -1075,11 +1075,11 @@ export const grantraeetNutidenG3 = {
             "feedback": "Верно! **lille** (маленький, ед. ч.) во множественном числе становится **små** (маленькие)."
           },
           {
-            "context": "В магазине (3/5) — о фруктах:",
-            "question": "Ты фрукты тоже нашёл?",
-            "keyHint": "Каспер говорит о том, что только что сделал (**прошедшее время**) → выберите форму прошедшего времени от *at tage*.",
-            "prompt": "Выберите правильный глагол в прошедшем времени:",
-            "feedback": "Верно! **tog** (взял) — неправильная форма прошедшего времени от *at tage*."
+            "context": "В пекарне / на кассе (3/5) — фрукты:",
+            "question": "Вы хотите взять и фрукты тоже?",
+            "keyHint": "Каспер выбирает *прямо сейчас* (**настоящее время**) → выберите форму настоящего времени от *at tage* (в сказке использовалось прошедшее время *tog*).",
+            "prompt": "Выберите правильный глагол в настоящем времени:",
+            "feedback": "Верно! **tager** (беру) — настоящее время от *at tage* (прошедшее время в сказке: **tog**)."
           },
           {
             "context": "На кассе (4/5) — какие яблоки:",
@@ -1537,12 +1537,12 @@ export const grantraeetNutidenG3 = {
       "slotErrAction": "— натисніть на червоний блок, щоб перемістити його (зверніть увагу на кольорову рамку)."
     },
     "backpack": {
-      "stod": "стояв(ла/ло)",
-      "voksede": "ріс / росли",
-      "pyntede": "прикрашав(ла)",
-      "dansede": "танцював(ли)",
+      "står (stod)": "стоїть (стояв)",
+      "vokser (voksede)": "росте (ріс)",
+      "tager (tog)": "бере (узяв)",
+      "danser (dansede)": "танцює (танцював)",
       "begynder": "починає(ться)",
-      "glædede sig": "радів / чекав із нетерпінням",
+      "glæder sig (glædede sig)": "чекає з нетерпінням (чекав із нетерпінням)",
       "varm": "теплий",
       "kold": "холодний",
       "små": "маленькі (мн.)",
@@ -1597,18 +1597,18 @@ export const grantraeetNutidenG3 = {
             "feedback": "Правильно! **kold** (холодна) узгоджується зі словом *stuen* (слово роду *en*, без *-t*)."
           },
           {
-            "context": "Дзвінок управителю будинку (3/5) — про вчорашній день:",
-            "question": "Добре, учора батарея працювала?",
-            "keyHint": "Софі говорить про *вчора* (**минулий час**) → обери форму минулого часу від *at virke*.",
-            "prompt": "Обери правильне дієслово в минулому часі:",
-            "feedback": "Правильно! **virkede** (працювала) — минулий час від *at virke* (працювати); порівняй із **virker ikke** (не працює) у репліці 1."
+            "context": "Дзвінок управителю будинку (3/5) — про інші кімнати:",
+            "question": "Добре, а в спальні батарея працює?",
+            "keyHint": "Софі говорить про *зараз* (**теперішній час**) → оберіть форму теперішнього часу від *at virke*.",
+            "prompt": "Оберіть правильне дієслово в теперішньому часі:",
+            "feedback": "Правильно! **virker** (працює) — теперішній час від *at virke* (працювати / функціонувати)."
           },
           {
-            "context": "Дзвінок управителю будинку (4/5) — про меблі перед батареєю:",
+            "context": "Дзвінок управителю будинку (4/5) — про меблі біля батареї:",
             "question": "Перед батареєю щось стоїть?",
-            "keyHint": "Софі говорить про те, що було раніше (**минулий час**) → оберіть форму минулого часу від *at stå*.",
-            "prompt": "Оберіть правильне дієслово в минулому часі:",
-            "feedback": "Правильно! **stod** (стояв) — неправильна форма минулого часу від *at stå*."
+            "keyHint": "Софі говорить про *зараз* (**теперішній час**) → оберіть форму теперішнього часу від *at stå* (у казці вживався минулий час *stod*).",
+            "prompt": "Оберіть правильне дієслово в теперішньому часі:",
+            "feedback": "Правильно! **står** (стоїть) — теперішній час від *at stå* (минулий час у казці: **stod**)."
           },
           {
             "context": "Дзвінок управителю будинку (5/5) — домовленість про візит:",
@@ -1750,11 +1750,11 @@ export const grantraeetNutidenG3 = {
             "feedback": "Правильно! **høje** (високі — у множині додається **-e**) узгоджується з **træer** (дерева)."
           },
           {
-            "context": "Розмова із сусідом (4/5) — про рослини на балконі:",
-            "question": "До речі, як справи у твоїх рослин на балконі?",
-            "keyHint": "Еміль говорить про минуле літо (**минулий час**) → оберіть форму минулого часу від *at vokse*.",
-            "prompt": "Оберіть правильне дієслово в минулому часі:",
-            "feedback": "Правильно! **voksede** (росли / виросли) — минулий час від *at vokse*."
+            "context": "Розмова із сусідом у під'їзді (4/5) — про балкон:",
+            "question": "А як загалом справи у твоїх рослин на балконі?",
+            "keyHint": "Еміль говорить про *зараз* (**теперішній час**) → оберіть форму теперішнього часу від *at vokse* (у казці вживався минулий час *voksede*).",
+            "prompt": "Оберіть правильне дієслово в теперішньому часі:",
+            "feedback": "Правильно! **vokser** (ростуть) — теперішній час від *at vokse* (минулий час у казці: **voksede**)."
           },
           {
             "context": "Розмова із сусідом (5/5) — плани випити кави:",
@@ -1816,11 +1816,11 @@ export const grantraeetNutidenG3 = {
             "feedback": "Правильно! **lille** (маленький, однина) у множині стає **små** (маленькі)."
           },
           {
-            "context": "У магазині (3/5) — про фрукти:",
-            "question": "Ти фрукти теж знайшов?",
-            "keyHint": "Каспер каже про те, що щойно зробив (**минулий час**) → оберіть форму минулого часу від *at tage*.",
-            "prompt": "Оберіть правильне дієслово в минулому часі:",
-            "feedback": "Правильно! **tog** (взяв) — неправильна форма минулого часу від *at tage*."
+            "context": "У пекарні / на касі (3/5) — фрукти:",
+            "question": "Ви хочете взяти ще й фруктів?",
+            "keyHint": "Каспер обирає *прямо зараз* (**теперішній час**) → оберіть форму теперішнього часу від *at tage* (у казці вживався минулий час *tog*).",
+            "prompt": "Оберіть правильне дієслово в теперішньому часі:",
+            "feedback": "Правильно! **tager** (беру) — теперішній час від *at tage* (минулий час у казці: **tog**)."
           },
           {
             "context": "На касі (4/5) — які яблука:",
@@ -2278,12 +2278,12 @@ export const grantraeetNutidenG3 = {
       "slotErrAction": "— kliko një bllok të kuq për ta zhvendosur (vër re kornizën me ngjyrë)."
     },
     "backpack": {
-      "stod": "qëndronte",
-      "voksede": "u rrit / u rritën",
-      "pyntede": "zbukuroi",
-      "dansede": "vallëzoi / vallëzuan",
+      "står (stod)": "qëndron (qëndronte)",
+      "vokser (voksede)": "rritet (u rrit)",
+      "tager (tog)": "merr (mori)",
+      "danser (dansede)": "vallëzon (vallëzoi)",
       "begynder": "fillon",
-      "glædede sig": "gëzohej / mezi priste",
+      "glæder sig (glædede sig)": "mezi pret (mezi priste)",
       "varm": "i ngrohtë",
       "kold": "i ftohtë",
       "små": "të vegjël (sh.)",
@@ -2338,18 +2338,18 @@ export const grantraeetNutidenG3 = {
             "feedback": "Saktë! **kold** (i ftohtë) përshtatet me *stuen* (fjalë e gjinisë *en*, pa *-t*)."
           },
           {
-            "context": "Telefonatë me kujdestarin (3/5) — për dje:",
-            "question": "Mirë, a punonte kaloriferi dje?",
-            "keyHint": "Sofie flet për *dje* (**koha e shkuar**) → zgjidh formën e kohës së shkuar të *at virke*.",
-            "prompt": "Zgjidh foljen e saktë në kohën e shkuar:",
-            "feedback": "Saktë! **virkede** (punonte) është koha e shkuar e *at virke* (punon) — krahaso me **virker ikke** (nuk punon) në radhën 1."
+            "context": "Telefonatë me kujdestarin (3/5) — për dhomat e tjera:",
+            "question": "Mirë, a punon radiatori në dhomën e gjumit?",
+            "keyHint": "Sofie flet për *tani* (**koha e tashme**) → zgjidh formën e kohës së tashme të *at virke*.",
+            "prompt": "Zgjidh foljen e duhur në kohën e tashme:",
+            "feedback": "Saktë! **virker** (punon) është koha e tashme e *at virke* (punoj / funksionoj)."
           },
           {
-            "context": "Telefonatë me kujdestarin (4/5) — për mobiljet para radiatorit:",
+            "context": "Telefonatë me kujdestarin (4/5) — për mobiljet pranë radiatorit:",
             "question": "A ka gjë që qëndron para radiatorit?",
-            "keyHint": "Sofie flet për më parë (**koha e shkuar**) → zgjidh formën e kohës së shkuar të *at stå*.",
-            "prompt": "Zgjidh foljen e duhur në kohën e shkuar:",
-            "feedback": "Saktë! **stod** (qëndronte) është koha e shkuar e parregullt e *at stå*."
+            "keyHint": "Sofie flet për *tani* (**koha e tashme**) → zgjidh formën e kohës së tashme të *at stå* (përralla përdori kohën e shkuar *stod*).",
+            "prompt": "Zgjidh foljen e duhur në kohën e tashme:",
+            "feedback": "Saktë! **står** (qëndron) është koha e tashme e *at stå* (koha e shkuar në përrallë: **stod**)."
           },
           {
             "context": "Telefonatë me kujdestarin (5/5) — marrëveshje për vizitën:",
@@ -2491,11 +2491,11 @@ export const grantraeetNutidenG3 = {
             "feedback": "Saktë! **høje** (të larta — shumësi merr **-e**) përshtatet me **træer** (pemë)."
           },
           {
-            "context": "Bisedë me një fqinj (4/5) — për bimët në ballkon:",
-            "question": "Meqë ra fjala, si po shkojnë bimët e tua në ballkon?",
-            "keyHint": "Emili flet për verën e kaluar (**koha e shkuar**) → zgjidh formën e kohës së shkuar të *at vokse*.",
-            "prompt": "Zgjidh foljen e duhur në kohën e shkuar:",
-            "feedback": "Saktë! **voksede** (u rritën) është koha e shkuar e *at vokse*."
+            "context": "Bisedë me një fqinj në korridor (4/5) — për ballkonin:",
+            "question": "Si po shkojnë përndryshe bimët e tua në ballkon?",
+            "keyHint": "Emili flet për *tani* (**koha e tashme**) → zgjidh formën e kohës së tashme të *at vokse* (përralla përdori kohën e shkuar *voksede*).",
+            "prompt": "Zgjidh foljen e duhur në kohën e tashme:",
+            "feedback": "Saktë! **vokser** (rriten) është koha e tashme e *at vokse* (koha e shkuar në përrallë: **voksede**)."
           },
           {
             "context": "Bisedë me një fqinj (5/5) — plan për një kafe:",
@@ -2557,11 +2557,11 @@ export const grantraeetNutidenG3 = {
             "feedback": "Saktë! **lille** (i vogël, njëjës) bëhet **små** (të vegjël) në shumës."
           },
           {
-            "context": "Në dyqan (3/5) — për frutat:",
-            "question": "A gjete edhe fruta?",
-            "keyHint": "Kasper tregon çfarë bëri sapo (**koha e shkuar**) → zgjidh formën e kohës së shkuar të *at tage*.",
-            "prompt": "Zgjidh foljen e duhur në kohën e shkuar:",
-            "feedback": "Saktë! **tog** (mora) është koha e shkuar e parregullt e *at tage*."
+            "context": "Në furrë buke / te kasa (3/5) — fruta:",
+            "question": "A dëshironi edhe pak fruta?",
+            "keyHint": "Kasper zgjedh *pikërisht tani* (**koha e tashme**) → zgjidh formën e kohës së tashme të *at tage* (përralla përdori kohën e shkuar *tog*).",
+            "prompt": "Zgjidh foljen e duhur në kohën e tashme:",
+            "feedback": "Saktë! **tager** (marr) është koha e tashme e *at tage* (koha e shkuar në përrallë: **tog**)."
           },
           {
             "context": "Te kasa (4/5) — cilat mollë:",

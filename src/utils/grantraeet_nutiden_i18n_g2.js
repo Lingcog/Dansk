@@ -55,12 +55,12 @@ export const grantraeetNutidenG2 = {
       "slotErrAction": "— اضغط على قطعة حمراء لنقلها (لاحظ الإطار الملوّن)."
     },
     "backpack": {
-      "stod": "وقف / كان قائمًا",
-      "voksede": "نما / كبر",
-      "pyntede": "زيّن",
-      "dansede": "رقص",
+      "står (stod)": "يقف (وقف)",
+      "vokser (voksede)": "ينمو (نما)",
+      "tager (tog)": "يأخذ (أخذ)",
+      "danser (dansede)": "يرقص (رقص)",
       "begynder": "يبدأ",
-      "glædede sig": "فرح / تطلّع بشوق",
+      "glæder sig (glædede sig)": "يتطلّع بشوق (تطلّع بشوق)",
       "varm": "دافئ",
       "kold": "بارد",
       "små": "صغيرة (للجمع)",
@@ -115,18 +115,18 @@ export const grantraeetNutidenG2 = {
             "feedback": "صحيح! **kold** (بارد) تتطابق مع *stuen* (كلمة من نوع *en*، بدون *-t*)."
           },
           {
-            "context": "مكالمة مع مشرف المبنى (3/5) — حول الأمس:",
-            "question": "حسناً، هل كانت المدفأة تعمل أمس؟",
-            "keyHint": "صوفي تتحدث عن *أمس* (**الماضي**) → اختر صيغة الماضي من *at virke*.",
-            "prompt": "اختر الفعل الصحيح في الماضي:",
-            "feedback": "صحيح! **virkede** (كانت تعمل) هو الماضي من *at virke* (يعمل) — قارن مع **virker ikke** (لا تعمل) في الجملة 1."
+            "context": "مكالمة مع مشرف المبنى (3/5) — حول الغرف الأخرى:",
+            "question": "حسنًا، هل تعمل المدفأة في غرفة النوم؟",
+            "keyHint": "صوفي تتحدث عن *الآن* (**المضارع**) ← اختر صيغة المضارع من *at virke*.",
+            "prompt": "اختر الفعل الصحيح في المضارع:",
+            "feedback": "صحيح! **virker** (تعمل) هي صيغة المضارع من *at virke* (يعمل)."
           },
           {
-            "context": "مكالمة مع مشرف المبنى (4/5) — حول الأثاث أمام المدفأة:",
+            "context": "مكالمة مع مشرف المبنى (4/5) — حول الأثاث بجانب المدفأة:",
             "question": "هل يوجد شيء موضوع أمام المدفأة؟",
-            "keyHint": "صوفي تتحدث عن وقت سابق (**الماضي**) ← اختر صيغة الماضي من *at stå*.",
-            "prompt": "اختر الفعل الصحيح في الماضي:",
-            "feedback": "صحيح! **stod** (وقف / كان قائمًا) هي صيغة الماضي الشاذة من *at stå*."
+            "keyHint": "صوفي تتحدث عن *الآن* (**المضارع**) ← اختر صيغة المضارع من *at stå* (استخدمت الحكاية الماضي *stod*).",
+            "prompt": "اختر الفعل الصحيح في المضارع:",
+            "feedback": "صحيح! **står** (يقف / موضوع) هي صيغة المضارع من *at stå* (صيغة الماضي في الحكاية: **stod**)."
           },
           {
             "context": "مكالمة مع مشرف المبنى (5/5) — الاتفاق على زيارة:",
@@ -268,11 +268,11 @@ export const grantraeetNutidenG2 = {
             "feedback": "صحيح! **høje** (عالية — الجمع يأخذ **-e**) تتطابق مع **træer** (أشجار)."
           },
           {
-            "context": "حديث مع جار (4/5) — حول نباتات الشرفة:",
+            "context": "حديث مع جار عند المدخل (4/5) — حول الشرفة:",
             "question": "بالمناسبة، كيف حال نباتاتك على الشرفة؟",
-            "keyHint": "إميل يتحدث عن الصيف الماضي (**الماضي**) ← اختر صيغة الماضي من *at vokse*.",
-            "prompt": "اختر الفعل الصحيح في الماضي:",
-            "feedback": "صحيح! **voksede** (نمت) هي صيغة الماضي من *at vokse*."
+            "keyHint": "إميل يتحدث عن *الآن* (**المضارع**) ← اختر صيغة المضارع من *at vokse* (استخدمت الحكاية الماضي *voksede*).",
+            "prompt": "اختر الفعل الصحيح في المضارع:",
+            "feedback": "صحيح! **vokser** (تنمو) هي صيغة المضارع من *at vokse* (صيغة الماضي في الحكاية: **voksede**)."
           },
           {
             "context": "حديث مع جار (5/5) — التخطيط لاحتساء القهوة:",
@@ -334,11 +334,11 @@ export const grantraeetNutidenG2 = {
             "feedback": "صحيح! **lille** (صغير للمفرد) تصبح **små** (صغيرة) في الجمع."
           },
           {
-            "context": "في المتجر (3/5) — حول الفاكهة:",
-            "question": "هل وجدت فاكهة أيضًا؟",
-            "keyHint": "كاسبر يقول ما فعله للتو (**الماضي**) ← اختر صيغة الماضي من *at tage*.",
-            "prompt": "اختر الفعل الصحيح في الماضي:",
-            "feedback": "صحيح! **tog** (أخذ) هي صيغة الماضي الشاذة من *at tage*."
+            "context": "في المخبز / عند الصندوق (3/5) — الفاكهة:",
+            "question": "هل تريد بعض الفاكهة أيضًا؟",
+            "keyHint": "كاسبر يختار *الآن* (**المضارع**) ← اختر صيغة المضارع من *at tage* (استخدمت الحكاية الماضي *tog*).",
+            "prompt": "اختر الفعل الصحيح في المضارع:",
+            "feedback": "صحيح! **tager** (آخذ) هي صيغة المضارع من *at tage* (صيغة الماضي في الحكاية: **tog**)."
           },
           {
             "context": "عند الصندوق (4/5) — أي تفاح:",
@@ -796,12 +796,12 @@ export const grantraeetNutidenG2 = {
       "slotErrAction": "— برای جابه‌جایی روی یک تکه قرمز کلیک کنید (به حاشیه رنگی دقت کنید)."
     },
     "backpack": {
-      "stod": "ایستاده بود / قرار داشت",
-      "voksede": "رشد کرد / بزرگ شد",
-      "pyntede": "تزئین کرد",
-      "dansede": "رقصید",
+      "står (stod)": "ایستاده است (ایستاده بود)",
+      "vokser (voksede)": "رشد می‌کند (رشد کرد)",
+      "tager (tog)": "برمی‌دارد (برداشت)",
+      "danser (dansede)": "می‌رقصد (رقصید)",
       "begynder": "شروع می‌شود",
-      "glædede sig": "خوشحال بود / مشتاقانه منتظر بود",
+      "glæder sig (glædede sig)": "مشتاقانه منتظر است (مشتاقانه منتظر بود)",
       "varm": "گرم",
       "kold": "سرد",
       "små": "کوچک (جمع)",
@@ -856,18 +856,18 @@ export const grantraeetNutidenG2 = {
             "feedback": "درست است! **kold** (سرد) با *stuen* (واژه *en*-دار، بدون *-t*) مطابقت دارد."
           },
           {
-            "context": "تماس با سرایدار (3/5) — درباره دیروز:",
-            "question": "باشه، آیا شوفاژ دیروز کار می‌کرد؟",
-            "keyHint": "سوفی درباره *دیروز* (**گذشته**) صحبت می‌کند → شکل گذشته *at virke* را انتخاب کن.",
-            "prompt": "فعل درست در زمان گذشته را انتخاب کن:",
-            "feedback": "درست است! **virkede** (کار می‌کرد) زمان گذشته *at virke* (کار کردن) است — مقایسه کن با **virker ikke** (کار نمی‌کند) در نوبت ۱."
+            "context": "تماس با سرایدار (3/5) — درباره اتاق‌های دیگر:",
+            "question": "باشه، آیا شوفاژ اتاق خواب کار می‌کند؟",
+            "keyHint": "سوفی درباره *الان* (**زمان حال**) صحبت می‌کند ← شکل حال *at virke* را انتخاب کنید.",
+            "prompt": "فعل درست را در زمان حال انتخاب کنید:",
+            "feedback": "درست است! **virker** (کار می‌کند) زمان حال *at virke* (کار کردن) است."
           },
           {
-            "context": "تماس با سرایدار (4/5) — درباره وسایل جلوی شوفاژ:",
+            "context": "تماس با سرایدار (4/5) — درباره وسایل کنار شوفاژ:",
             "question": "آیا چیزی جلوی شوفاژ قرار دارد؟",
-            "keyHint": "سوفی درباره قبل صحبت می‌کند (**زمان گذشته**) ← شکل گذشته *at stå* را انتخاب کنید.",
-            "prompt": "فعل گذشته درست را انتخاب کنید:",
-            "feedback": "درست است! **stod** (ایستاده بود / قرار داشت) شکل گذشته بی‌قاعده *at stå* است."
+            "keyHint": "سوفی درباره *الان* (**زمان حال**) صحبت می‌کند ← شکل حال *at stå* را انتخاب کنید (در افسانه گذشته *stod* به کار رفته بود).",
+            "prompt": "فعل درست را در زمان حال انتخاب کنید:",
+            "feedback": "درست است! **står** (قرار دارد / ایستاده است) زمان حال *at stå* است (زمان گذشته در افسانه: **stod**)."
           },
           {
             "context": "تماس با سرایدار (5/5) — هماهنگی برای آمدن:",
@@ -1009,11 +1009,11 @@ export const grantraeetNutidenG2 = {
             "feedback": "درست است! **høje** (بلند — جمع **-e** می‌گیرد) با **træer** (درخت‌ها) مطابقت دارد."
           },
           {
-            "context": "گفت‌وگو با همسایه (4/5) — درباره گیاهان بالکن:",
+            "context": "گفت‌وگو با همسایه در راهرو (4/5) — درباره بالکن:",
             "question": "راستی، گیاهان بالکنت چطورند؟",
-            "keyHint": "امیل درباره تابستان گذشته صحبت می‌کند (**زمان گذشته**) ← شکل گذشته *at vokse* را انتخاب کنید.",
-            "prompt": "فعل گذشته درست را انتخاب کنید:",
-            "feedback": "درست است! **voksede** (رشد کردند) زمان گذشته *at vokse* است."
+            "keyHint": "امیل درباره *الان* (**زمان حال**) صحبت می‌کند ← شکل حال *at vokse* را انتخاب کنید (در افسانه گذشته *voksede* به کار رفته بود).",
+            "prompt": "فعل درست را در زمان حال انتخاب کنید:",
+            "feedback": "درست است! **vokser** (رشد می‌کنند) زمان حال *at vokse* است (زمان گذشته در افسانه: **voksede**)."
           },
           {
             "context": "گفت‌وگو با همسایه (5/5) — قرار قهوه:",
@@ -1075,11 +1075,11 @@ export const grantraeetNutidenG2 = {
             "feedback": "درست است! **lille** (کوچک، مفرد) در حالت جمع به **små** (کوچک) تبدیل می‌شود."
           },
           {
-            "context": "در فروشگاه (3/5) — درباره میوه:",
-            "question": "میوه هم پیدا کردی؟",
-            "keyHint": "کاسپر می‌گوید همین الان چه کار کرد (**زمان گذشته**) ← شکل گذشته *at tage* را انتخاب کنید.",
-            "prompt": "فعل گذشته درست را انتخاب کنید:",
-            "feedback": "درست است! **tog** (برداشت) شکل گذشته بی‌قاعده *at tage* است."
+            "context": "در نانوایی / پای صندوق (3/5) — میوه:",
+            "question": "میوه هم می‌خواهی؟",
+            "keyHint": "کاسپر *همین الان* انتخاب می‌کند (**زمان حال**) ← شکل حال *at tage* را انتخاب کنید (در افسانه گذشته *tog* به کار رفته بود).",
+            "prompt": "فعل درست را در زمان حال انتخاب کنید:",
+            "feedback": "درست است! **tager** (برمی‌دارم) زمان حال *at tage* است (زمان گذشته در افسانه: **tog**)."
           },
           {
             "context": "پای صندوق (4/5) — کدام سیب‌ها:",
@@ -1537,12 +1537,12 @@ export const grantraeetNutidenG2 = {
       "slotErrAction": "— ji bo guheztinê li blokeke sor bitikîne (bala xwe bide çarçoveya rengîn)."
     },
     "backpack": {
-      "stod": "rawesta / hebû",
-      "voksede": "mezin bû / şîn bû",
-      "pyntede": "xemiland",
-      "dansede": "reqisî",
+      "står (stod)": "radiweste (rawesta)",
+      "vokser (voksede)": "mezin dibe (mezin bû)",
+      "tager (tog)": "digire (girt)",
+      "danser (dansede)": "direqise (reqisî)",
       "begynder": "dest pê dike",
-      "glædede sig": "kêfxweş bû / li bendê bû",
+      "glæder sig (glædede sig)": "kêfxweş dibe / li bendê ye (kêfxweş bû / li bendê bû)",
       "varm": "germ",
       "kold": "sar",
       "små": "biçûk (pirjimar)",
@@ -1597,18 +1597,18 @@ export const grantraeetNutidenG2 = {
             "feedback": "Rast e! **kold** (sar) bi *stuen* (peyva *en*, bê *-t*) re li hev dike."
           },
           {
-            "context": "Telefon bi berpirsê avahiyê re (3/5) — li ser duh:",
-            "question": "Baş e, ma soba duh dixebitî?",
-            "keyHint": "Sofie li ser *duh* (**dema borî**) diaxive → şêweya dema borî ya *at virke* hilbijêre.",
-            "prompt": "Lêkera rast di dema borî de hilbijêre:",
-            "feedback": "Rast e! **virkede** (dixebitî) dema borî ya *at virke* (xebitîn) e — bi **virker ikke** (naxebite) di dora 1 de bidin ber hev."
+            "context": "Telefon bi berpirsê avahiyê re (3/5) — li ser odeyên din:",
+            "question": "Baş e, ma radyatora di odeya razanê de dixebite?",
+            "keyHint": "Sofie li ser *niha* (**dema niha**) diaxive → forma dema niha ya *at virke* hilbijêre.",
+            "prompt": "Lêkera rast di dema niha de hilbijêre:",
+            "feedback": "Rast e! **virker** (dixebite) dema niha ya *at virke* (xebitîn) e."
           },
           {
-            "context": "Telefon bi berpirsê avahiyê re (4/5) — li ser tiştên li ber radyatorê:",
+            "context": "Telefon bi berpirsê avahiyê re (4/5) — li ser mobîlyayên li ber radyatorê:",
             "question": "Li ber radyatorê tiştek heye?",
-            "keyHint": "Sofie li ser berê diaxive (**dema borî**) → forma dema borî ya *at stå* hilbijêre.",
-            "prompt": "Lêkera rast di dema borî de hilbijêre:",
-            "feedback": "Rast e! **stod** (rawestiyabû / hebû) forma dema borî ya nerêkûpêk a *at stå* ye."
+            "keyHint": "Sofie li ser *niha* (**dema niha**) diaxive → forma dema niha ya *at stå* hilbijêre (çîrokê dema borî *stod* bi kar anî).",
+            "prompt": "Lêkera rast di dema niha de hilbijêre:",
+            "feedback": "Rast e! **står** (radiweste / heye) dema niha ya *at stå* ye (dema borî di çîrokê de: **stod**)."
           },
           {
             "context": "Telefon bi berpirsê avahiyê re (5/5) — lihevkirina ji bo hatinê:",
@@ -1750,11 +1750,11 @@ export const grantraeetNutidenG2 = {
             "feedback": "Rast e! **høje** (bilind — pirjimar **-e** digire) bi **træer** (daran) re li hev dike."
           },
           {
-            "context": "Axaftina bi cîranekî re (4/5) — li ser nebatên balkonê:",
+            "context": "Axaftina bi cîranekî re li korîdorê (4/5) — li ser balkonê:",
             "question": "Bi awayekî din, rewşa nebatên te yên li ser balkonê çawa ye?",
-            "keyHint": "Emil li ser havîna borî diaxive (**dema borî**) → forma dema borî ya *at vokse* hilbijêre.",
-            "prompt": "Lêkera rast di dema borî de hilbijêre:",
-            "feedback": "Rast e! **voksede** (mezin bûn) dema borî ya *at vokse* ye."
+            "keyHint": "Emil li ser *niha* (**dema niha**) diaxive → forma dema niha ya *at vokse* hilbijêre (çîrokê dema borî *voksede* bi kar anî).",
+            "prompt": "Lêkera rast di dema niha de hilbijêre:",
+            "feedback": "Rast e! **vokser** (mezin dibin) dema niha ya *at vokse* ye (dema borî di çîrokê de: **voksede**)."
           },
           {
             "context": "Axaftina bi cîranekî re (5/5) — plansazkirina qehweyekê:",
@@ -1816,11 +1816,11 @@ export const grantraeetNutidenG2 = {
             "feedback": "Rast e! **lille** (biçûk, yekjimar) di pirjimarê de dibe **små** (biçûk)."
           },
           {
-            "context": "Li dikanê (3/5) — li ser fêkiyan:",
-            "question": "Te fêkî jî dîtin?",
-            "keyHint": "Kasper dibêje wî nû çi kir (**dema borî**) → forma dema borî ya *at tage* hilbijêre.",
-            "prompt": "Lêkera rast di dema borî de hilbijêre:",
-            "feedback": "Rast e! **tog** (girt / hilda) forma dema borî ya nerêkûpêk a *at tage* ye."
+            "context": "Li nanpêjxaneyê / li ber kasayê (3/5) — fêkî:",
+            "question": "Tu fêkî jî dixwazî?",
+            "keyHint": "Kasper *tam niha* hildibijêre (**dema niha**) → forma dema niha ya *at tage* hilbijêre (çîrokê dema borî *tog* bi kar anî).",
+            "prompt": "Lêkera rast di dema niha de hilbijêre:",
+            "feedback": "Rast e! **tager** (digirim) dema niha ya *at tage* ye (dema borî di çîrokê de: **tog**)."
           },
           {
             "context": "Li ber kasayê (4/5) — kîjan sêv:",
@@ -2278,12 +2278,12 @@ export const grantraeetNutidenG2 = {
       "slotErrAction": "— جگہ بدلنے کے لیے کسی سرخ ٹکڑے پر کلک کریں (رنگین کنارے پر توجہ دیں)۔"
     },
     "backpack": {
-      "stod": "کھڑا تھا / موجود تھا",
-      "voksede": "بڑھا / بڑا ہوا",
-      "pyntede": "سجایا",
-      "dansede": "ناچا / رقص کیا",
+      "står (stod)": "کھڑا ہے (کھڑا تھا)",
+      "vokser (voksede)": "بڑھتا ہے (بڑھا)",
+      "tager (tog)": "لیتا ہے (لیا)",
+      "danser (dansede)": "ناچتا ہے (ناچا)",
       "begynder": "شروع ہوتا ہے",
-      "glædede sig": "خوش تھا / بے تابی سے منتظر تھا",
+      "glæder sig (glædede sig)": "بے تابی سے منتظر ہے (بے تابی سے منتظر تھا)",
       "varm": "گرم",
       "kold": "ٹھنڈا",
       "små": "چھوٹے (جمع)",
@@ -2338,18 +2338,18 @@ export const grantraeetNutidenG2 = {
             "feedback": "درست! **kold** (ٹھنڈا) *stuen* (*en*-لفظ، بغیر *-t*) کے مطابق ہے۔"
           },
           {
-            "context": "عمارت کے نگران سے فون پر بات (3/5) — کل کے بارے میں:",
-            "question": "ٹھیک ہے، کیا کل ہیٹر کام کر رہا تھا؟",
-            "keyHint": "صوفی *کل* (**ماضی**) کے بارے میں بات کر رہی ہے → *at virke* کی ماضی کی شکل منتخب کریں۔",
-            "prompt": "ماضی میں درست فعل منتخب کریں:",
-            "feedback": "درست! **virkede** (کام کر رہا تھا) *at virke* (کام کرنا) کا ماضی ہے — باری 1 میں **virker ikke** (کام نہیں کر رہا) سے موازنہ کریں۔"
+            "context": "عمارت کے نگران سے فون پر بات (3/5) — دوسرے کمروں کے بارے میں:",
+            "question": "ٹھیک ہے، کیا سونے کے کمرے کا ریڈی ایٹر کام کرتا ہے؟",
+            "keyHint": "سوفی *ابھی* (**زمانہ حال**) کے بارے میں بات کر رہی ہے ← *at virke* کی حال کی شکل منتخب کریں۔",
+            "prompt": "زمانہ حال میں درست فعل منتخب کریں:",
+            "feedback": "درست! **virker** (کام کرتا ہے) *at virke* (کام کرنا) کا زمانہ حال ہے۔"
           },
           {
-            "context": "عمارت کے نگران سے فون پر بات (4/5) — ریڈی ایٹر کے سامنے فرنیچر کے بارے میں:",
+            "context": "عمارت کے نگران سے فون پر بات (4/5) — ریڈی ایٹر کے قریب فرنیچر کے بارے میں:",
             "question": "کیا ریڈی ایٹر کے سامنے کچھ رکھا ہوا ہے؟",
-            "keyHint": "سوفی پہلے کی بات کر رہی ہے (**زمانہ ماضی**) ← *at stå* کی ماضی کی شکل منتخب کریں۔",
-            "prompt": "ماضی کا درست فعل منتخب کریں:",
-            "feedback": "درست! **stod** (کھڑا تھا / رکھا تھا) *at stå* کی بے قاعدہ ماضی کی شکل ہے۔"
+            "keyHint": "سوفی *ابھی* (**زمانہ حال**) کے بارے میں بات کر رہی ہے ← *at stå* کی حال کی شکل منتخب کریں (کہانی میں ماضی *stod* استعمال ہوا تھا)۔",
+            "prompt": "زمانہ حال میں درست فعل منتخب کریں:",
+            "feedback": "درست! **står** (کھڑا ہے / رکھا ہے) *at stå* کا زمانہ حال ہے (کہانی میں زمانہ ماضی: **stod**)۔"
           },
           {
             "context": "عمارت کے نگران سے فون پر بات (5/5) — آنے کا وقت طے کرنا:",
@@ -2491,11 +2491,11 @@ export const grantraeetNutidenG2 = {
             "feedback": "درست! **høje** (اونچے — جمع میں **-e** لگتا ہے) **træer** (درختوں) کے مطابق ہے۔"
           },
           {
-            "context": "پڑوسی سے بات چیت (4/5) — بالکونی کے پودوں کے بارے میں:",
+            "context": "راہداری میں پڑوسی سے بات چیت (4/5) — بالکونی کے بارے میں:",
             "question": "ویسے، تمہاری بالکونی کے پودوں کا کیا حال ہے؟",
-            "keyHint": "ایمل پچھلی گرمیوں کی بات کر رہا ہے (**زمانہ ماضی**) ← *at vokse* کی ماضی کی شکل منتخب کریں۔",
-            "prompt": "ماضی کا درست فعل منتخب کریں:",
-            "feedback": "درست! **voksede** (بڑھے) *at vokse* کا زمانہ ماضی ہے۔"
+            "keyHint": "ایمل *ابھی* (**زمانہ حال**) کے بارے میں بات کر رہا ہے ← *at vokse* کی حال کی شکل منتخب کریں (کہانی میں ماضی *voksede* استعمال ہوا تھا)۔",
+            "prompt": "زمانہ حال میں درست فعل منتخب کریں:",
+            "feedback": "درست! **vokser** (بڑھتے ہیں) *at vokse* کا زمانہ حال ہے (کہانی میں زمانہ ماضی: **voksede**)۔"
           },
           {
             "context": "پڑوسی سے بات چیت (5/5) — کافی کا پروگرام:",
@@ -2557,11 +2557,11 @@ export const grantraeetNutidenG2 = {
             "feedback": "درست! **lille** (چھوٹا، واحد) جمع میں **små** (چھوٹے) بن جاتا ہے۔"
           },
           {
-            "context": "دکان میں (3/5) — پھلوں کے بارے میں:",
-            "question": "کیا تمہیں پھل بھی مل گئے؟",
-            "keyHint": "کاسپر بتاتا ہے کہ اس نے ابھی کیا کیا (**زمانہ ماضی**) ← *at tage* کی ماضی کی شکل منتخب کریں۔",
-            "prompt": "ماضی کا درست فعل منتخب کریں:",
-            "feedback": "درست! **tog** (لیا / اٹھایا) *at tage* کی بے قاعدہ ماضی کی شکل ہے۔"
+            "context": "بیکری میں / کاؤنٹر پر (3/5) — پھل:",
+            "question": "کیا آپ ساتھ کچھ پھل بھی لینا چاہیں گے؟",
+            "keyHint": "کاسپر *اسی وقت* انتخاب کر رہا ہے (**زمانہ حال**) ← *at tage* کی حال کی شکل منتخب کریں (کہانی میں ماضی *tog* استعمال ہوا تھا)۔",
+            "prompt": "زمانہ حال میں درست فعل منتخب کریں:",
+            "feedback": "درست! **tager** (لیتا ہوں) *at tage* کا زمانہ حال ہے (کہانی میں زمانہ ماضی: **tog**)۔"
           },
           {
             "context": "کاؤنٹر پر (4/5) — کون سے سیب:",

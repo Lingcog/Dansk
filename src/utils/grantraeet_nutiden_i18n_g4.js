@@ -55,12 +55,12 @@ export const grantraeetNutidenG4 = {
       "slotErrAction": "——点击红色词块来移动它（注意边框颜色）。"
     },
     "backpack": {
-      "stod": "站着 / 摆着",
-      "voksede": "生长了 / 长大了",
-      "pyntede": "装饰了",
-      "dansede": "跳舞了",
+      "står (stod)": "站着 / 摆着（曾站着 / 曾摆着）",
+      "vokser (voksede)": "生长 / 长大（曾生长 / 曾长大）",
+      "tager (tog)": "拿 / 取（曾拿 / 曾取）",
+      "danser (dansede)": "跳舞（曾跳舞）",
       "begynder": "开始",
-      "glædede sig": "很高兴 / 期待",
+      "glæder sig (glædede sig)": "期待（曾期待）",
       "varm": "温暖的",
       "kold": "寒冷的",
       "små": "小的（复数）",
@@ -115,18 +115,18 @@ export const grantraeetNutidenG4 = {
             "feedback": "正确！**kold**（冷的）与 *stuen*（*en*-词，不加 *-t*）保持一致。"
           },
           {
-            "context": "给物业管理员打电话（3/5）——关于昨天的情况：",
-            "question": "好的，暖气昨天好用吗？",
-            "keyHint": "Sofie 在说*昨天*（**过去时**）→ 选择 *at virke* 的过去时形式。",
-            "prompt": "选择正确的过去时动词：",
-            "feedback": "正确！**virkede**（正常工作过）是 *at virke*（正常运转）的过去时——对比第1轮的 **virker ikke**（不工作）。"
+            "context": "给物业管理员打电话（3/5）——关于其他房间：",
+            "question": "好的，卧室里的暖气好用吗？",
+            "keyHint": "Sofie 在说*现在*（**现在时**）→ 选择 *at virke* 的现在时形式。",
+            "prompt": "选择正确的现在时动词：",
+            "feedback": "正确！**virker**（正常工作）是 *at virke*（正常运转）的现在时。"
           },
           {
-            "context": "给物业管理员打电话（4/5）——关于暖气前的家具：",
+            "context": "给物业管理员打电话（4/5）——关于暖气旁的家具：",
             "question": "暖气前面放着什么东西吗？",
-            "keyHint": "Sofie 谈论之前的情况（**过去时**）→ 选择 *at stå* 的过去时形式。",
-            "prompt": "选择正确的过去时动词：",
-            "feedback": "正确！**stod**（摆着/站着）是 *at stå* 的不规则过去时。"
+            "keyHint": "Sofie 在说*现在*（**现在时**）→ 选择 *at stå* 的现在时形式（童话里用了过去时 *stod*）。",
+            "prompt": "选择正确的现在时动词：",
+            "feedback": "正确！**står**（摆着/站着）是 *at stå* 的现在时（童话里的过去时：**stod**）。"
           },
           {
             "context": "给物业管理员打电话（5/5）——约定上门时间：",
@@ -268,11 +268,11 @@ export const grantraeetNutidenG4 = {
             "feedback": "正确！**høje**（高大的——复数加 **-e**）与 **træer**（树）一致。"
           },
           {
-            "context": "和邻居聊天（4/5）——关于阳台上的植物：",
+            "context": "在楼道里和邻居聊天（4/5）——关于阳台：",
             "question": "对了，你阳台上的植物长得怎么样了？",
-            "keyHint": "Emil 谈论去年夏天（**过去时**）→ 选择 *at vokse* 的过去时形式。",
-            "prompt": "选择正确的过去时动词：",
-            "feedback": "正确！**voksede**（生长了/长大了）是 *at vokse* 的过去时。"
+            "keyHint": "Emil 在说*现在*（**现在时**）→ 选择 *at vokse* 的现在时形式（童话里用了过去时 *voksede*）。",
+            "prompt": "选择正确的现在时动词：",
+            "feedback": "正确！**vokser**（生长/长大）是 *at vokse* 的现在时（童话里的过去时：**voksede**）。"
           },
           {
             "context": "和邻居聊天（5/5）——约喝咖啡：",
@@ -334,11 +334,11 @@ export const grantraeetNutidenG4 = {
             "feedback": "正确！**lille**（小的，单数）在复数形式下变为 **små**（小的）。"
           },
           {
-            "context": "在商店里（3/5）——关于水果：",
-            "question": "你也买到水果了吗？",
-            "keyHint": "Kasper 说他刚才做的事（**过去时**）→ 选择 *at tage* 的过去时形式。",
-            "prompt": "选择正确的过去时动词：",
-            "feedback": "正确！**tog**（拿了）是 *at tage* 的不规则过去时。"
+            "context": "在面包店 / 收银台（3/5）——水果：",
+            "question": "你也要买点水果吗？",
+            "keyHint": "Kasper *此刻*正在挑选（**现在时**）→ 选择 *at tage* 的现在时形式（童话里用了过去时 *tog*）。",
+            "prompt": "选择正确的现在时动词：",
+            "feedback": "正确！**tager**（拿/买）是 *at tage* 的现在时（童话里的过去时：**tog**）。"
           },
           {
             "context": "在收银台（4/5）——哪一种苹果：",
@@ -796,12 +796,12 @@ export const grantraeetNutidenG4 = {
       "slotErrAction": "— nhấn vào mảnh màu đỏ để di chuyển nó (chú ý viền màu)."
     },
     "backpack": {
-      "stod": "đứng / đặt",
-      "voksede": "đã lớn lên",
-      "pyntede": "đã trang trí",
-      "dansede": "đã nhảy múa",
+      "står (stod)": "đứng / đặt (đã đứng / đặt)",
+      "vokser (voksede)": "lớn lên / phát triển (đã lớn lên)",
+      "tager (tog)": "lấy (đã lấy)",
+      "danser (dansede)": "nhảy múa (đã nhảy múa)",
       "begynder": "bắt đầu",
-      "glædede sig": "vui mừng / mong đợi",
+      "glæder sig (glædede sig)": "mong đợi (đã mong đợi)",
       "varm": "ấm áp",
       "kold": "lạnh lẽo",
       "små": "nhỏ (số nhiều)",
@@ -856,18 +856,18 @@ export const grantraeetNutidenG4 = {
             "feedback": "Chính xác! **kold** (lạnh) hợp với *stuen* (danh từ giống *en*, không thêm *-t*)."
           },
           {
-            "context": "Gọi điện cho người quản lý tòa nhà (3/5) — về hôm qua:",
-            "question": "Được rồi, hôm qua máy sưởi có hoạt động không?",
-            "keyHint": "Sofie nói về *hôm qua* (**quá khứ**) → chọn dạng quá khứ của *at virke*.",
-            "prompt": "Chọn đúng động từ ở thì quá khứ:",
-            "feedback": "Chính xác! **virkede** (đã hoạt động) là quá khứ của *at virke* (hoạt động) — so sánh với **virker ikke** (không hoạt động) ở lượt 1."
+            "context": "Gọi điện cho người quản lý tòa nhà (3/5) — về các phòng khác:",
+            "question": "Được rồi, lò sưởi trong phòng ngủ có hoạt động không?",
+            "keyHint": "Sofie nói về *bây giờ* (**thì hiện tại**) → chọn dạng hiện tại của *at virke*.",
+            "prompt": "Chọn đúng động từ ở thì hiện tại:",
+            "feedback": "Chính xác! **virker** (hoạt động) là thì hiện tại của *at virke* (hoạt động)."
           },
           {
-            "context": "Gọi điện cho người quản lý tòa nhà (4/5) — về đồ đạc trước lò sưởi:",
+            "context": "Gọi điện cho người quản lý tòa nhà (4/5) — về đồ đạc gần lò sưởi:",
             "question": "Có thứ gì đặt trước lò sưởi không?",
-            "keyHint": "Sofie nói về trước đó (**thì quá khứ**) → chọn dạng quá khứ của *at stå*.",
-            "prompt": "Chọn động từ quá khứ đúng:",
-            "feedback": "Chính xác! **stod** (đã đứng/đặt) là dạng quá khứ bất quy tắc của *at stå*."
+            "keyHint": "Sofie nói về *bây giờ* (**thì hiện tại**) → chọn dạng hiện tại của *at stå* (truyện cổ tích dùng quá khứ *stod*).",
+            "prompt": "Chọn đúng động từ ở thì hiện tại:",
+            "feedback": "Chính xác! **står** (đứng/đặt) là thì hiện tại của *at stå* (thì quá khứ trong truyện cổ tích: **stod**)."
           },
           {
             "context": "Gọi điện cho người quản lý tòa nhà (5/5) — hẹn giờ ghé qua:",
@@ -1009,11 +1009,11 @@ export const grantraeetNutidenG4 = {
             "feedback": "Chính xác! **høje** (cao — số nhiều thêm **-e**) hợp với **træer** (những cái cây)."
           },
           {
-            "context": "Trò chuyện với hàng xóm (4/5) — về cây trên ban công:",
+            "context": "Trò chuyện với hàng xóm ở hành lang (4/5) — về ban công:",
             "question": "Nhân tiện, mấy cây trên ban công của bạn dạo này thế nào rồi?",
-            "keyHint": "Emil nói về mùa hè vừa rồi (**thì quá khứ**) → chọn dạng quá khứ của *at vokse*.",
-            "prompt": "Chọn động từ quá khứ đúng:",
-            "feedback": "Chính xác! **voksede** (đã lớn lên/phát triển) là thì quá khứ của *at vokse*."
+            "keyHint": "Emil nói về *bây giờ* (**thì hiện tại**) → chọn dạng hiện tại của *at vokse* (truyện cổ tích dùng quá khứ *voksede*).",
+            "prompt": "Chọn đúng động từ ở thì hiện tại:",
+            "feedback": "Chính xác! **vokser** (lớn lên/phát triển) là thì hiện tại của *at vokse* (thì quá khứ trong truyện cổ tích: **voksede**)."
           },
           {
             "context": "Trò chuyện với hàng xóm (5/5) — hẹn uống cà phê:",
@@ -1075,11 +1075,11 @@ export const grantraeetNutidenG4 = {
             "feedback": "Chính xác! **lille** (nhỏ, số ít) chuyển thành **små** (nhỏ) ở số nhiều."
           },
           {
-            "context": "Ở cửa hàng (3/5) — về trái cây:",
-            "question": "Bạn cũng tìm thấy trái cây rồi chứ?",
-            "keyHint": "Kasper nói điều anh ấy vừa làm (**thì quá khứ**) → chọn dạng quá khứ của *at tage*.",
-            "prompt": "Chọn động từ quá khứ đúng:",
-            "feedback": "Chính xác! **tog** (đã lấy) là dạng quá khứ bất quy tắc của *at tage*."
+            "context": "Ở tiệm bánh / quầy thanh toán (3/5) — trái cây:",
+            "question": "Bạn có muốn mua thêm trái cây không?",
+            "keyHint": "Kasper chọn *ngay bây giờ* (**thì hiện tại**) → chọn dạng hiện tại của *at tage* (truyện cổ tích dùng quá khứ *tog*).",
+            "prompt": "Chọn đúng động từ ở thì hiện tại:",
+            "feedback": "Chính xác! **tager** (lấy) là thì hiện tại của *at tage* (thì quá khứ trong truyện cổ tích: **tog**)."
           },
           {
             "context": "Ở quầy thanh toán (4/5) — loại táo nào:",
@@ -1537,12 +1537,12 @@ export const grantraeetNutidenG4 = {
       "slotErrAction": "— คลิกที่บล็อกสีแดงเพื่อย้ายตำแหน่ง (สังเกตสีขอบ)"
     },
     "backpack": {
-      "stod": "ยืน / ตั้งอยู่",
-      "voksede": "เติบโตขึ้น",
-      "pyntede": "ตกแต่ง",
-      "dansede": "เต้นรำ",
+      "står (stod)": "ยืน / ตั้งอยู่ (เคยยืน / ตั้งอยู่)",
+      "vokser (voksede)": "เติบโต (เคยเติบโต)",
+      "tager (tog)": "หยิบ / เอา (เคยหยิบ / เอา)",
+      "danser (dansede)": "เต้นรำ (เคยเต้นรำ)",
       "begynder": "เริ่มต้น",
-      "glædede sig": "ดีใจ / ตั้งตารอ",
+      "glæder sig (glædede sig)": "ตั้งตารอ (เคยตั้งตารอ)",
       "varm": "อบอุ่น",
       "kold": "หนาวเย็น",
       "små": "เล็ก (พหูพจน์)",
@@ -1597,18 +1597,18 @@ export const grantraeetNutidenG4 = {
             "feedback": "ถูกต้อง! **kold** (หนาว/เย็น) สอดคล้องกับ *stuen* (คำนามกลุ่ม *en* ไม่เติม *-t*)"
           },
           {
-            "context": "โทรคุยกับผู้ดูแลอาคาร (3/5) — เรื่องเมื่อวาน:",
-            "question": "โอเค เมื่อวานเครื่องทำความร้อนทำงานไหม?",
-            "keyHint": "Sofie พูดถึง*เมื่อวาน* (**อดีตกาล**) → เลือกรูปอดีตของ *at virke*",
-            "prompt": "เลือกคำกริยารูปอดีตที่ถูกต้อง:",
-            "feedback": "ถูกต้อง! **virkede** (ทำงาน) เป็นรูปอดีตของ *at virke* (ทำงาน/ใช้ได้) — เปรียบเทียบกับ **virker ikke** (ไม่ทำงาน) ในรอบที่ 1"
+            "context": "โทรคุยกับผู้ดูแลอาคาร (3/5) — เรื่องห้องอื่นๆ:",
+            "question": "โอเค เครื่องทำความร้อนในห้องนอนทำงานไหม?",
+            "keyHint": "Sofie พูดถึง*ตอนนี้* (**ปัจจุบันกาล**) → เลือกรูปปัจจุบันของ *at virke*",
+            "prompt": "เลือกคำกริยารูปปัจจุบันที่ถูกต้อง:",
+            "feedback": "ถูกต้อง! **virker** (ทำงาน) เป็นรูปปัจจุบันกาลของ *at virke* (ทำงาน/ใช้ได้)"
           },
           {
-            "context": "โทรคุยกับผู้ดูแลอาคาร (4/5) — เรื่องเฟอร์นิเจอร์หน้าเครื่องทำความร้อน:",
+            "context": "โทรคุยกับผู้ดูแลอาคาร (4/5) — เรื่องเฟอร์นิเจอร์ใกล้เครื่องทำความร้อน:",
             "question": "มีอะไรตั้งอยู่หน้าเครื่องทำความร้อนไหม?",
-            "keyHint": "Sofie พูดถึงก่อนหน้านี้ (**อดีตกาล**) → เลือกรูปอดีตของ *at stå*",
-            "prompt": "เลือกคำกริยารูปอดีตที่ถูกต้อง:",
-            "feedback": "ถูกต้อง! **stod** (ตั้งอยู่/ยืนอยู่) เป็นรูปอดีตกาลไม่ปกติของ *at stå*"
+            "keyHint": "Sofie พูดถึง*ตอนนี้* (**ปัจจุบันกาล**) → เลือกรูปปัจจุบันของ *at stå* (ในนิทานใช้รูปอดีต *stod*)",
+            "prompt": "เลือกคำกริยารูปปัจจุบันที่ถูกต้อง:",
+            "feedback": "ถูกต้อง! **står** (ตั้งอยู่/ยืนอยู่) เป็นรูปปัจจุบันกาลของ *at stå* (รูปอดีตกาลในนิทาน: **stod**)"
           },
           {
             "context": "โทรคุยกับผู้ดูแลอาคาร (5/5) — นัดเวลาเข้ามาดู:",
@@ -1750,11 +1750,11 @@ export const grantraeetNutidenG4 = {
             "feedback": "ถูกต้อง! **høje** (สูง — พหูพจน์เติม **-e**) สอดคล้องกับ **træer** (ต้นไม้)"
           },
           {
-            "context": "คุยกับเพื่อนบ้าน (4/5) — เรื่องต้นไม้บนระเบียง:",
+            "context": "คุยกับเพื่อนบ้านที่โถงทางเดิน (4/5) — เรื่องระเบียง:",
             "question": "ว่าแต่ ต้นไม้บนระเบียงของคุณเป็นยังไงบ้าง?",
-            "keyHint": "Emil พูดถึงฤดูร้อนที่ผ่านมา (**อดีตกาล**) → เลือกรูปอดีตของ *at vokse*",
-            "prompt": "เลือกคำกริยารูปอดีตที่ถูกต้อง:",
-            "feedback": "ถูกต้อง! **voksede** (เติบโต) เป็นรูปอดีตกาลของ *at vokse*"
+            "keyHint": "Emil พูดถึง*ตอนนี้* (**ปัจจุบันกาล**) → เลือกรูปปัจจุบันของ *at vokse* (ในนิทานใช้รูปอดีต *voksede*)",
+            "prompt": "เลือกคำกริยารูปปัจจุบันที่ถูกต้อง:",
+            "feedback": "ถูกต้อง! **vokser** (เติบโต) เป็นรูปปัจจุบันกาลของ *at vokse* (รูปอดีตกาลในนิทาน: **voksede**)"
           },
           {
             "context": "คุยกับเพื่อนบ้าน (5/5) — นัดดื่มกาแฟ:",
@@ -1816,11 +1816,11 @@ export const grantraeetNutidenG4 = {
             "feedback": "ถูกต้อง! **lille** (เล็ก, เอกพจน์) เปลี่ยนเป็น **små** (เล็ก) ในรูปพหูพจน์"
           },
           {
-            "context": "ที่ร้านค้า (3/5) — เรื่องผลไม้:",
-            "question": "ได้ผลไม้ด้วยหรือยัง?",
-            "keyHint": "Kasper บอกสิ่งที่เพิ่งทำ (**อดีตกาล**) → เลือกรูปอดีตของ *at tage*",
-            "prompt": "เลือกคำกริยารูปอดีตที่ถูกต้อง:",
-            "feedback": "ถูกต้อง! **tog** (หยิบ/เอา) เป็นรูปอดีตกาลไม่ปกติของ *at tage*"
+            "context": "ที่ร้านเบเกอรี่ / เคาน์เตอร์คิดเงิน (3/5) — ผลไม้:",
+            "question": "ต้องการรับผลไม้ด้วยไหมครับ?",
+            "keyHint": "Kasper เลือก*ตอนนี้เลย* (**ปัจจุบันกาล**) → เลือกรูปปัจจุบันของ *at tage* (ในนิทานใช้รูปอดีต *tog*)",
+            "prompt": "เลือกคำกริยารูปปัจจุบันที่ถูกต้อง:",
+            "feedback": "ถูกต้อง! **tager** (หยิบ/เอา) เป็นรูปปัจจุบันกาลของ *at tage* (รูปอดีตกาลในนิทาน: **tog**)"
           },
           {
             "context": "ที่เคาน์เตอร์คิดเงิน (4/5) — แอปเปิลแบบไหน:",
@@ -2278,12 +2278,12 @@ export const grantraeetNutidenG4 = {
       "slotErrAction": "— सार्नको लागि रातो खण्डमा क्लिक गर्नुहोस् (रङ्गिन किनारा ध्यान दिनुहोस्)।"
     },
     "backpack": {
-      "stod": "उभिएको / राखिएको थियो",
-      "voksede": "बढ्यो / हुर्कियो",
-      "pyntede": "सजायो",
-      "dansede": "नाच्यो",
+      "står (stod)": "उभिन्छ / राखिन्छ (उभियो / राखियो)",
+      "vokser (voksede)": "बढ्छ / हुर्कन्छ (बढ्यो / हुर्कियो)",
+      "tager (tog)": "लिन्छ (लियो)",
+      "danser (dansede)": "नाच्छ (नाच्यो)",
       "begynder": "सुरु हुन्छ / गर्छ",
-      "glædede sig": "खुसी भयो / उत्साहित भयो",
+      "glæder sig (glædede sig)": "प्रतीक्षा गर्छ / उत्साहित हुन्छ (उत्साहित भयो)",
       "varm": "न्यानो / तातो",
       "kold": "चिसो",
       "små": "साना (बहुवचन)",
@@ -2338,18 +2338,18 @@ export const grantraeetNutidenG4 = {
             "feedback": "सही! **kold** (चिसो) *stuen* (*en*-शब्द, *-t* बिना) सँग मिल्छ।"
           },
           {
-            "context": "भवन व्यवस्थापकसँग फोन कुराकानी (3/5) — हिजोबारे:",
-            "question": "ठीक छ, हिजो हिटर चलिरहेको थियो?",
-            "keyHint": "Sofie *हिजो* (**भूतकाल**) को कुरा गर्दैछिन् → *at virke* को भूतकाल रूप छान्नुहोस्।",
-            "prompt": "सही भूतकाल क्रिया छान्नुहोस्:",
-            "feedback": "सही! **virkede** (चलिरहेको थियो) *at virke* (चल्नु/काम गर्नु) को भूतकाल हो — पालो १ को **virker ikke** (चल्दैन) सँग तुलना गर्नुहोस्।"
+            "context": "भवन व्यवस्थापकसँग फोन कुराकानी (3/5) — अरू कोठाबारे:",
+            "question": "ठीक छ, सुत्ने कोठाको रेडिएटर चल्छ?",
+            "keyHint": "Sofie *अहिले* (**वर्तमानकाल**) को कुरा गर्दैछिन् → *at virke* को वर्तमानकाल रूप छान्नुहोस्।",
+            "prompt": "सही वर्तमानकाल क्रिया छान्नुहोस्:",
+            "feedback": "सही! **virker** (चल्छ) *at virke* (चल्नु/काम गर्नु) को वर्तमानकाल रूप हो।"
           },
           {
-            "context": "भवन व्यवस्थापकसँग फोन कुराकानी (4/5) — रेडिएटरअगाडिको फर्निचरबारे:",
+            "context": "भवन व्यवस्थापकसँग फोन कुराकानी (4/5) — रेडिएटरनजिकको फर्निचरबारे:",
             "question": "रेडिएटरको अगाडि केही राखिएको छ?",
-            "keyHint": "Sofie पहिलेको कुरा गर्दैछिन् (**भूतकाल**) → *at stå* को भूतकाल रूप छान्नुहोस्।",
-            "prompt": "सही भूतकाल क्रिया छान्नुहोस्:",
-            "feedback": "सही! **stod** (राखिएको थियो/उभिएको थियो) *at stå* को अनियमित भूतकाल रूप हो।"
+            "keyHint": "Sofie *अहिले* (**वर्तमानकाल**) को कुरा गर्दैछिन् → *at stå* को वर्तमानकाल रूप छान्नुहोस् (कथामा भूतकाल *stod* प्रयोग भएको थियो)।",
+            "prompt": "सही वर्तमानकाल क्रिया छान्नुहोस्:",
+            "feedback": "सही! **står** (राखिएको छ/उभिएको छ) *at stå* को वर्तमानकाल रूप हो (कथामा भूतकाल रूप: **stod**)।"
           },
           {
             "context": "भवन व्यवस्थापकसँग फोन कुराकानी (5/5) — आउने समय मिलाउँदै:",
@@ -2491,11 +2491,11 @@ export const grantraeetNutidenG4 = {
             "feedback": "सही! **høje** (अग्ला — बहुवचनमा **-e** लाग्छ) **træer** (रूखहरू) सँग मिल्छ।"
           },
           {
-            "context": "छिमेकीसँग कुराकानी (4/5) — बाल्कोनीका बिरुवाबारे:",
+            "context": "हलवेमा छिमेकीसँग कुराकानी (4/5) — बाल्कोनीबारे:",
             "question": "अनि तिम्रो बाल्कोनीका बिरुवाहरू कस्ता छन् नि?",
-            "keyHint": "Emil गएको गर्मीको कुरा गर्दैछन् (**भूतकाल**) → *at vokse* को भूतकाल रूप छान्नुहोस्।",
-            "prompt": "सही भूतकाल क्रिया छान्नुहोस्:",
-            "feedback": "सही! **voksede** (बढे) *at vokse* को भूतकाल रूप हो।"
+            "keyHint": "Emil *अहिले* (**वर्तमानकाल**) को कुरा गर्दैछन् → *at vokse* को वर्तमानकाल रूप छान्नुहोस् (कथामा भूतकाल *voksede* प्रयोग भएको थियो)।",
+            "prompt": "सही वर्तमानकाल क्रिया छान्नुहोस्:",
+            "feedback": "सही! **vokser** (बढ्छन्) *at vokse* को वर्तमानकाल रूप हो (कथामा भूतकाल रूप: **voksede**)।"
           },
           {
             "context": "छिमेकीसँग कुराकानी (5/5) — कफीको योजना:",
@@ -2557,11 +2557,11 @@ export const grantraeetNutidenG4 = {
             "feedback": "सही! **lille** (सानो, एकवचन) बहुवचनमा **små** (साना) बन्छ।"
           },
           {
-            "context": "पसलमा (3/5) — फलफूलबारे:",
-            "question": "फलफूल पनि भेटायौ त?",
-            "keyHint": "Kasper भर्खरै गरेको काम बताउँछन् (**भूतकाल**) → *at tage* को भूतकाल रूप छान्नुहोस्।",
-            "prompt": "सही भूतकाल क्रिया छान्नुहोस्:",
-            "feedback": "सही! **tog** (लिएँ) *at tage* को अनियमित भूतकाल रूप हो।"
+            "context": "बेकरीमा / काउन्टरमा (3/5) — फलफूल:",
+            "question": "फलफूल पनि चाहिन्छ?",
+            "keyHint": "Kasper *अहिले नै* छान्दैछन् (**वर्तमानकाल**) → *at tage* को वर्तमानकाल रूप छान्नुहोस् (कथामा भूतकाल *tog* प्रयोग भएको थियो)।",
+            "prompt": "सही वर्तमानकाल क्रिया छान्नुहोस्:",
+            "feedback": "सही! **tager** (लिन्छु) *at tage* को वर्तमानकाल रूप हो (कथामा भूतकाल रूप: **tog**)।"
           },
           {
             "context": "काउन्टरमा (4/5) — कुन स्याउ:",

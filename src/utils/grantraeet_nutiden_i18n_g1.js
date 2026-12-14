@@ -55,12 +55,12 @@ export const grantraeetNutidenG1 = {
       "slotErrAction": "— klicke auf einen roten Baustein, um ihn zu verschieben (achte auf den Farbrand)."
     },
     "backpack": {
-      "stod": "stand",
-      "voksede": "wuchs",
-      "pyntede": "schmückte",
-      "dansede": "tanzte",
+      "står (stod)": "steht (stand)",
+      "vokser (voksede)": "wächst (wuchs)",
+      "tager (tog)": "nimmt (nahm)",
+      "danser (dansede)": "tanzt (tanzte)",
       "begynder": "beginnt",
-      "glædede sig": "freute sich",
+      "glæder sig (glædede sig)": "freut sich (freute sich)",
       "varm": "warm",
       "kold": "kalt",
       "små": "kleine (Pl.)",
@@ -115,18 +115,18 @@ export const grantraeetNutidenG1 = {
             "feedback": "Richtig! **kold** (kalt) passt zu *stuen* (*en*-Wort, ohne *-t*)."
           },
           {
-            "context": "Telefonat mit dem Hausmeister (3/5) — über gestern:",
-            "question": "Okay, hat die Heizung gestern funktioniert?",
-            "keyHint": "Sofie spricht über *gestern* (**Vergangenheit**) → wähle die Vergangenheitsform von *at virke*.",
-            "prompt": "Wähle das richtige Verb in der Vergangenheit:",
-            "feedback": "Richtig! **virkede** (funktionierte) ist die Vergangenheit von *at virke* (funktionieren) — vergleiche mit **virker ikke** (funktioniert nicht) in Runde 1."
+            "context": "Telefonat mit dem Hausmeister (3/5) — über die anderen Zimmer:",
+            "question": "Okay, funktioniert die Heizung im Schlafzimmer?",
+            "keyHint": "Sofie spricht über *jetzt* (**Gegenwart**) → wähle die Gegenwartsform von *at virke*.",
+            "prompt": "Wähle das richtige Verb in der Gegenwart:",
+            "feedback": "Richtig! **virker** (funktioniert) ist die Gegenwartsform von *at virke* (funktionieren)."
           },
           {
-            "context": "Telefonat mit dem Hausmeister (4/5) — über Möbel vor der Heizung:",
+            "context": "Telefonat mit dem Hausmeister (4/5) — über Möbel bei der Heizung:",
             "question": "Steht etwas vor der Heizung?",
-            "keyHint": "Sofie spricht über früher (**Vergangenheit**) → wähle die Vergangenheitsform von *at stå*.",
-            "prompt": "Wähle das richtige Verb in der Vergangenheit:",
-            "feedback": "Richtig! **stod** (stand) ist die unregelmäßige Vergangenheitsform von *at stå*."
+            "keyHint": "Sofie spricht über *jetzt* (**Gegenwart**) → wähle die Gegenwartsform von *at stå* (das Märchen verwendete die Vergangenheit *stod*).",
+            "prompt": "Wähle das richtige Verb in der Gegenwart:",
+            "feedback": "Richtig! **står** (steht) ist die Gegenwartsform von *at stå* (Vergangenheit im Märchen: **stod**)."
           },
           {
             "context": "Telefonat mit dem Hausmeister (5/5) — Termin vereinbaren:",
@@ -268,11 +268,11 @@ export const grantraeetNutidenG1 = {
             "feedback": "Richtig! **høje** (hohe — im Plural mit **-e**) passt zu **træer** (Bäume)."
           },
           {
-            "context": "Gespräch mit einem Nachbarn (4/5) — über die Balkonpflanzen:",
+            "context": "Gespräch mit einem Nachbarn im Treppenhaus (4/5) — über den Balkon:",
             "question": "Wie geht es übrigens deinen Pflanzen auf dem Balkon?",
-            "keyHint": "Emil spricht über den letzten Sommer (**Vergangenheit**) → wähle die Vergangenheitsform von *at vokse*.",
-            "prompt": "Wähle das richtige Verb in der Vergangenheit:",
-            "feedback": "Richtig! **voksede** (wuchsen) ist die Vergangenheitsform von *at vokse*."
+            "keyHint": "Emil spricht über *jetzt* (**Gegenwart**) → wähle die Gegenwartsform von *at vokse* (das Märchen verwendete die Vergangenheit *voksede*).",
+            "prompt": "Wähle das richtige Verb in der Gegenwart:",
+            "feedback": "Richtig! **vokser** (wachsen) ist die Gegenwartsform von *at vokse* (Vergangenheit im Märchen: **voksede**)."
           },
           {
             "context": "Gespräch mit einem Nachbarn (5/5) — einen Kaffee planen:",
@@ -334,11 +334,11 @@ export const grantraeetNutidenG1 = {
             "feedback": "Richtig! **lille** (klein, Singular) wird im Plural zu **små** (kleine)."
           },
           {
-            "context": "Im Laden (3/5) — über Obst:",
-            "question": "Hast du auch Obst gefunden?",
-            "keyHint": "Kasper sagt, was er gerade getan hat (**Vergangenheit**) → wähle die Vergangenheitsform von *at tage*.",
-            "prompt": "Wähle das richtige Verb in der Vergangenheit:",
-            "feedback": "Richtig! **tog** (nahm) ist die unregelmäßige Vergangenheitsform von *at tage*."
+            "context": "In der Bäckerei / an der Kasse (3/5) — Obst:",
+            "question": "Möchtest du auch etwas Obst mitnehmen?",
+            "keyHint": "Kasper wählt *gerade jetzt* (**Gegenwart**) → wähle die Gegenwartsform von *at tage* (das Märchen verwendete die Vergangenheit *tog*).",
+            "prompt": "Wähle das richtige Verb in der Gegenwart:",
+            "feedback": "Richtig! **tager** (nehme) ist die Gegenwartsform von *at tage* (Vergangenheit im Märchen: **tog**)."
           },
           {
             "context": "An der Kasse (4/5) — welche Äpfel:",
@@ -796,12 +796,12 @@ export const grantraeetNutidenG1 = {
       "slotErrAction": "— haz clic en un bloque rojo para moverlo (fíjate en el borde de color)."
     },
     "backpack": {
-      "stod": "estaba / se alzaba",
-      "voksede": "creció",
-      "pyntede": "decoró",
-      "dansede": "bailó",
+      "står (stod)": "está (estaba)",
+      "vokser (voksede)": "crece (creció)",
+      "tager (tog)": "coge (cogió)",
+      "danser (dansede)": "baila (bailó)",
       "begynder": "empieza",
-      "glædede sig": "se alegraba / tenía ilusión",
+      "glæder sig (glædede sig)": "tiene ilusión (tenía ilusión)",
       "varm": "cálido / caliente",
       "kold": "frío",
       "små": "pequeños (pl.)",
@@ -856,18 +856,18 @@ export const grantraeetNutidenG1 = {
             "feedback": "¡Correcto! **kold** (frío) concuerda con *stuen* (palabra *en*, sin *-t*)."
           },
           {
-            "context": "Llamada con el conserje (3/5) — sobre ayer:",
-            "question": "Vale, ¿funcionaba el radiador ayer?",
-            "keyHint": "Sofie habla de *ayer* (**pasado**) → elige la forma en pasado de *at virke*.",
-            "prompt": "Elige el verbo correcto en pasado:",
-            "feedback": "¡Correcto! **virkede** (funcionaba) es el pasado de *at virke* (funcionar) — compáralo con **virker ikke** (no funciona) en el turno 1."
+            "context": "Llamada con el conserje (3/5) — sobre las otras habitaciones:",
+            "question": "Vale, ¿funciona el radiador del dormitorio?",
+            "keyHint": "Sofie habla de *ahora* (**presente**) → elige la forma en presente de *at virke*.",
+            "prompt": "Elige el verbo correcto en presente:",
+            "feedback": "¡Correcto! **virker** (funciona) es el presente de *at virke* (funcionar)."
           },
           {
-            "context": "Llamada con el conserje (4/5) — sobre muebles delante del radiador:",
+            "context": "Llamada con el conserje (4/5) — sobre muebles junto al radiador:",
             "question": "¿Hay algo delante del radiador?",
-            "keyHint": "Sofie habla de antes (**pasado**) → elige la forma en pasado de *at stå*.",
-            "prompt": "Elige el verbo correcto en pasado:",
-            "feedback": "¡Correcto! **stod** (estaba / había) es el pasado irregular de *at stå*."
+            "keyHint": "Sofie habla de *ahora* (**presente**) → elige la forma en presente de *at stå* (el cuento usaba el pasado *stod*).",
+            "prompt": "Elige el verbo correcto en presente:",
+            "feedback": "¡Correcto! **står** (está / hay) es el presente de *at stå* (pasado en el cuento: **stod**)."
           },
           {
             "context": "Llamada con el conserje (5/5) — acordando una visita:",
@@ -1009,11 +1009,11 @@ export const grantraeetNutidenG1 = {
             "feedback": "¡Correcto! **høje** (altos — el plural lleva **-e**) concuerda con **træer** (árboles)."
           },
           {
-            "context": "Charla con un vecino (4/5) — sobre las plantas del balcón:",
+            "context": "Charla con un vecino en el portal (4/5) — sobre el balcón:",
             "question": "Por cierto, ¿qué tal van tus plantas del balcón?",
-            "keyHint": "Emil habla del verano pasado (**pasado**) → elige la forma en pasado de *at vokse*.",
-            "prompt": "Elige el verbo correcto en pasado:",
-            "feedback": "¡Correcto! **voksede** (crecieron) es el pasado de *at vokse*."
+            "keyHint": "Emil habla de *ahora* (**presente**) → elige la forma en presente de *at vokse* (el cuento usaba el pasado *voksede*).",
+            "prompt": "Elige el verbo correcto en presente:",
+            "feedback": "¡Correcto! **vokser** (crecen) es el presente de *at vokse* (pasado en el cuento: **voksede**)."
           },
           {
             "context": "Charla con un vecino (5/5) — planeando un café:",
@@ -1075,11 +1075,11 @@ export const grantraeetNutidenG1 = {
             "feedback": "¡Correcto! **lille** (pequeño, singular) pasa a ser **små** (pequeños) en plural."
           },
           {
-            "context": "En la tienda (3/5) — sobre la fruta:",
-            "question": "¿Has encontrado fruta también?",
-            "keyHint": "Kasper dice lo que acaba de hacer (**pasado**) → elige la forma en pasado de *at tage*.",
-            "prompt": "Elige el verbo correcto en pasado:",
-            "feedback": "¡Correcto! **tog** (cogí) es el pasado irregular de *at tage*."
+            "context": "En la panadería / en la caja (3/5) — fruta:",
+            "question": "¿Quieres llevar algo de fruta también?",
+            "keyHint": "Kasper elige *ahora mismo* (**presente**) → elige la forma en presente de *at tage* (el cuento usaba el pasado *tog*).",
+            "prompt": "Elige el verbo correcto en presente:",
+            "feedback": "¡Correcto! **tager** (cojo / llevo) es el presente de *at tage* (pasado en el cuento: **tog**)."
           },
           {
             "context": "En la caja (4/5) — qué manzanas:",
@@ -1537,12 +1537,12 @@ export const grantraeetNutidenG1 = {
       "slotErrAction": "— clique em um bloco vermelho para movê-lo (repare na borda colorida)."
     },
     "backpack": {
-      "stod": "estava / ficava",
-      "voksede": "cresceu",
-      "pyntede": "enfeitou",
-      "dansede": "dançou",
+      "står (stod)": "está / fica (estava)",
+      "vokser (voksede)": "cresce (cresceu)",
+      "tager (tog)": "pega (pegou)",
+      "danser (dansede)": "dança (dançou)",
       "begynder": "começa",
-      "glædede sig": "ficava feliz / aguardava ansioso",
+      "glæder sig (glædede sig)": "aguarda ansioso (aguardava ansioso)",
       "varm": "quente",
       "kold": "frio",
       "små": "pequenos (pl.)",
@@ -1597,18 +1597,18 @@ export const grantraeetNutidenG1 = {
             "feedback": "Certo! **kold** (fria) concorda com *stuen* (palavra *en*, sem *-t*)."
           },
           {
-            "context": "Ligação para o zelador (3/5) — sobre ontem:",
-            "question": "Está bem, o aquecedor funcionava ontem?",
-            "keyHint": "Sofie fala sobre *ontem* (**passado**) → escolhe a forma no passado de *at virke*.",
-            "prompt": "Escolhe o verbo certo no passado:",
-            "feedback": "Certo! **virkede** (funcionava) é o passado de *at virke* (funcionar) — compara com **virker ikke** (não funciona) na fala 1."
+            "context": "Ligação para o zelador (3/5) — sobre os outros cômodos:",
+            "question": "Está bem, o aquecedor do quarto funciona?",
+            "keyHint": "Sofie fala sobre *agora* (**presente**) → escolha a forma no presente de *at virke*.",
+            "prompt": "Escolha o verbo certo no presente:",
+            "feedback": "Certo! **virker** (funciona) é o presente de *at virke* (funcionar)."
           },
           {
-            "context": "Ligação para o zelador (4/5) — sobre móveis na frente do aquecedor:",
+            "context": "Ligação para o zelador (4/5) — sobre móveis perto do aquecedor:",
             "question": "Tem alguma coisa na frente do aquecedor?",
-            "keyHint": "Sofie fala de antes (**passado**) → escolha a forma no passado de *at stå*.",
-            "prompt": "Escolha o verbo certo no passado:",
-            "feedback": "Certo! **stod** (estava / havia) é o passado irregular de *at stå*."
+            "keyHint": "Sofie fala sobre *agora* (**presente**) → escolha a forma no presente de *at stå* (o conto usava o passado *stod*).",
+            "prompt": "Escolha o verbo certo no presente:",
+            "feedback": "Certo! **står** (está / há) é o presente de *at stå* (passado no conto: **stod**)."
           },
           {
             "context": "Ligação para o zelador (5/5) — combinando uma visita:",
@@ -1750,11 +1750,11 @@ export const grantraeetNutidenG1 = {
             "feedback": "Certo! **høje** (altas — o plural leva **-e**) concorda com **træer** (árvores)."
           },
           {
-            "context": "Conversa com um vizinho (4/5) — sobre as plantas da varanda:",
+            "context": "Conversa com um vizinho no corredor (4/5) — sobre a varanda:",
             "question": "Aliás, como vão as suas plantas na varanda?",
-            "keyHint": "Emil fala do verão passado (**passado**) → escolha a forma no passado de *at vokse*.",
-            "prompt": "Escolha o verbo certo no passado:",
-            "feedback": "Certo! **voksede** (cresceram) é o passado de *at vokse*."
+            "keyHint": "Emil fala sobre *agora* (**presente**) → escolha a forma no presente de *at vokse* (o conto usava o passado *voksede*).",
+            "prompt": "Escolha o verbo certo no presente:",
+            "feedback": "Certo! **vokser** (crescem) é o presente de *at vokse* (passado no conto: **voksede**)."
           },
           {
             "context": "Conversa com um vizinho (5/5) — combinando um café:",
@@ -1816,11 +1816,11 @@ export const grantraeetNutidenG1 = {
             "feedback": "Certo! **lille** (pequeno, singular) vira **små** (pequenos) no plural."
           },
           {
-            "context": "Na loja (3/5) — sobre frutas:",
-            "question": "Você também pegou frutas?",
-            "keyHint": "Kasper diz o que acabou de fazer (**passado**) → escolha a forma no passado de *at tage*.",
-            "prompt": "Escolha o verbo certo no passado:",
-            "feedback": "Certo! **tog** (peguei) é o passado irregular de *at tage*."
+            "context": "Na padaria / no caixa (3/5) — frutas:",
+            "question": "Você quer levar frutas também?",
+            "keyHint": "Kasper escolhe *agora mesmo* (**presente**) → escolha a forma no presente de *at tage* (o conto usava o passado *tog*).",
+            "prompt": "Escolha o verbo certo no presente:",
+            "feedback": "Certo! **tager** (pego / levo) é o presente de *at tage* (passado no conto: **tog**)."
           },
           {
             "context": "No caixa (4/5) — quais maçãs:",
@@ -2278,12 +2278,12 @@ export const grantraeetNutidenG1 = {
       "slotErrAction": "— taşımak için kırmızı bir bloğa tıkla (renkli kenarlığa dikkat et)."
     },
     "backpack": {
-      "stod": "duruyordu",
-      "voksede": "büyüdü",
-      "pyntede": "süsledi",
-      "dansede": "dans etti",
+      "står (stod)": "duruyor (duruyordu)",
+      "vokser (voksede)": "büyüyor (büyüdü)",
+      "tager (tog)": "alıyor (aldı)",
+      "danser (dansede)": "dans ediyor (dans etti)",
       "begynder": "başlıyor",
-      "glædede sig": "seviniyordu / dört gözle bekliyordu",
+      "glæder sig (glædede sig)": "dört gözle bekliyor (bekliyordu)",
       "varm": "sıcak",
       "kold": "soğuk",
       "små": "küçük (çoğul)",
@@ -2338,18 +2338,18 @@ export const grantraeetNutidenG1 = {
             "feedback": "Doğru! **kold** (soğuk) *stuen* (*en*-kelimesi, *-t* olmadan) ile uyumludur."
           },
           {
-            "context": "Apartman görevlisiyle telefon görüşmesi (3/5) — dün hakkında:",
-            "question": "Tamam, radyatör dün çalışıyor muydu?",
-            "keyHint": "Sofie *dün* hakkında konuşuyor (**geçmiş zaman**) → *at virke* fiilinin geçmiş zaman halini seç.",
-            "prompt": "Doğru geçmiş zaman fiilini seç:",
-            "feedback": "Doğru! **virkede** (çalışıyordu), *at virke* (çalışmak) fiilinin geçmiş zamanıdır — 1. turdaki **virker ikke** (çalışmıyor) ile karşılaştır."
+            "context": "Apartman görevlisiyle telefon görüşmesi (3/5) — diğer odalar hakkında:",
+            "question": "Tamam, yatak odasındaki kalorifer çalışıyor mu?",
+            "keyHint": "Sofie *şimdi* hakkında konuşuyor (**şimdiki zaman**) → *at virke* fiilinin şimdiki zaman halini seç.",
+            "prompt": "Doğru şimdiki zaman fiilini seç:",
+            "feedback": "Doğru! **virker** (çalışıyor) *at virke* (çalışmak/işlemek) fiilinin şimdiki zamanıdır."
           },
           {
-            "context": "Apartman görevlisiyle telefon görüşmesi (4/5) — kaloriferin önündeki mobilyalar hakkında:",
+            "context": "Apartman görevlisiyle telefon görüşmesi (4/5) — kaloriferin yanındaki mobilyalar hakkında:",
             "question": "Kaloriferin önünde bir şey duruyor mu?",
-            "keyHint": "Sofie daha öncesinden bahsediyor (**geçmiş zaman**) → *at stå* fiilinin geçmiş zaman halini seç.",
-            "prompt": "Doğru geçmiş zaman fiilini seç:",
-            "feedback": "Doğru! **stod** (duruyordu) *at stå* fiilinin düzensiz geçmiş zamanıdır."
+            "keyHint": "Sofie *şimdi* hakkında konuşuyor (**şimdiki zaman**) → *at stå* fiilinin şimdiki zaman halini seç (masalda geçmiş zaman *stod* kullanılmıştı).",
+            "prompt": "Doğru şimdiki zaman fiilini seç:",
+            "feedback": "Doğru! **står** (duruyor) *at stå* fiilinin şimdiki zamanıdır (masaldaki geçmiş zamanı: **stod**)."
           },
           {
             "context": "Apartman görevlisiyle telefon görüşmesi (5/5) — ziyaret için anlaşma:",
@@ -2491,11 +2491,11 @@ export const grantraeetNutidenG1 = {
             "feedback": "Doğru! **høje** (yüksek — çoğul **-e** alır) **træer** (ağaçlar) ile uyumludur."
           },
           {
-            "context": "Bir komşuyla sohbet (4/5) — balkon bitkileri hakkında:",
+            "context": "Koridorda bir komşuyla sohbet (4/5) — balkon hakkında:",
             "question": "Bu arada balkondaki bitkilerin nasıl gidiyor?",
-            "keyHint": "Emil geçen yazdan bahsediyor (**geçmiş zaman**) → *at vokse* fiilinin geçmiş zaman halini seç.",
-            "prompt": "Doğru geçmiş zaman fiilini seç:",
-            "feedback": "Doğru! **voksede** (büyüdü) *at vokse* fiilinin geçmiş zamanıdır."
+            "keyHint": "Emil *şimdi* hakkında konuşuyor (**şimdiki zaman**) → *at vokse* fiilinin şimdiki zaman halini seç (masalda geçmiş zaman *voksede* kullanılmıştı).",
+            "prompt": "Doğru şimdiki zaman fiilini seç:",
+            "feedback": "Doğru! **vokser** (büyüyor) *at vokse* fiilinin şimdiki zamanıdır (masaldaki geçmiş zamanı: **voksede**)."
           },
           {
             "context": "Bir komşuyla sohbet (5/5) — kahve planı:",
@@ -2557,11 +2557,11 @@ export const grantraeetNutidenG1 = {
             "feedback": "Doğru! **lille** (küçük, tekil) çoğulda **små** (küçük) olur."
           },
           {
-            "context": "Markette (3/5) — meyve hakkında:",
-            "question": "Meyve de buldun mu?",
-            "keyHint": "Kasper az önce ne yaptığını söylüyor (**geçmiş zaman**) → *at tage* fiilinin geçmiş zaman halini seç.",
-            "prompt": "Doğru geçmiş zaman fiilini seç:",
-            "feedback": "Doğru! **tog** (aldım) *at tage* fiilinin düzensiz geçmiş zamanıdır."
+            "context": "Fırında / kasada (3/5) — meyve:",
+            "question": "Yanında biraz meyve de ister misin?",
+            "keyHint": "Kasper *tam şu an* seçiyor (**şimdiki zaman**) → *at tage* fiilinin şimdiki zaman halini seç (masalda geçmiş zaman *tog* kullanılmıştı).",
+            "prompt": "Doğru şimdiki zaman fiilini seç:",
+            "feedback": "Doğru! **tager** (alıyorum) *at tage* fiilinin şimdiki zamanıdır (masaldaki geçmiş zamanı: **tog**)."
           },
           {
             "context": "Kasada (4/5) — hangi elmalar:",

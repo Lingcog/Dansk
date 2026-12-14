@@ -163,8 +163,25 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
     let fontSizeLevel = 1; // 0 = standard, 1 = medium (default), 2 = stor
     let readingMode = 'steps'; // 'steps' | 'full'
     let currentStepIdx = 0;
+    let activeTaskCatSlug = null;
+    let pendingTaskDeepLink = false;
     let completedScenes = {};
     let isInitialHcRender = true;
+
+    function normalizeTaskCatSlug(raw) {
+        const s = String(raw || '').trim().toLowerCase();
+        const map = {
+            detektiv: 'detektiv', 'visuel-detektiv': 'detektiv', detective: 'detektiv',
+            substantiver: 'substantiver', nouns: 'substantiver', navneord: 'substantiver',
+            verber: 'verber', verbs: 'verber',
+            adjektiver: 'adjektiver', adjectives: 'adjektiver',
+            adverbier: 'adverbier', adverbs: 'adverbier',
+            pronominer: 'pronominer', pronouns: 'pronominer',
+            sammenhaeng: 'sammenhaeng', sammenhaengsord: 'sammenhaeng', connectors: 'sammenhaeng',
+            saetningsdele: 'saetningsdele', led: 'saetningsdele', 'sentence-parts': 'saetningsdele'
+        };
+        return map[s] || null;
+    }
 
     const isLocalhostHost = typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
     const availableStories = isLocalhostHost ? [...hcAndersenStories, smokWawelskiStory] : hcAndersenStories;
@@ -174,6 +191,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         const parts = rawSubPath.split('/').filter(Boolean);
         const seg1 = parts[0];
         const seg2 = parts[1] || '';
+        const seg3 = parts[2] || '';
         const matchedStory = availableStories.find(s => s.id === seg1);
         if (matchedStory) {
             activeStoryId = matchedStory.id;
@@ -188,6 +206,11 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 if (delMatch) {
                     const maxIdx = Math.max(0, (matchedStory.sections?.length || 1) - 1);
                     currentStepIdx = Math.min(maxIdx, Math.max(0, parseInt(delMatch[1], 10) - 1));
+                    const parsedCat = normalizeTaskCatSlug(seg3);
+                    if (matchedStory.id === 'grantraeet' && parsedCat) {
+                        activeTaskCatSlug = parsedCat;
+                        pendingTaskDeepLink = true;
+                    }
                 }
             }
         }
@@ -211,6 +234,9 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 targetHash += `/${activeStoryId}/arbejdsark`;
             } else {
                 targetHash += `/${activeStoryId}/del-${currentStepIdx + 1}`;
+                if (activeStoryId === 'grantraeet' && activeTaskCatSlug) {
+                    targetHash += `/${activeTaskCatSlug}`;
+                }
             }
         }
         if (window.location.hash !== targetHash) {
@@ -465,6 +491,8 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 stepBtn.innerHTML = `Del ${idx + 1}`;
                 stepBtn.onclick = () => {
                     stopSpeech();
+                    activeTaskCatSlug = null;
+                    pendingTaskDeepLink = false;
                     currentStepIdx = idx;
                     renderView();
                 };
@@ -478,6 +506,8 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 hverdagPill.innerHTML = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px; margin-right:0.35rem;"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>Fra eventyr til nutiden`;
                 hverdagPill.onclick = () => {
                     stopSpeech();
+                    activeTaskCatSlug = null;
+                    pendingTaskDeepLink = false;
                     currentStepIdx = hverdagStepIdx;
                     renderView();
                 };
@@ -491,6 +521,8 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 arkPill.innerHTML = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px; margin-right:0.35rem;"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>${getArbejdsarkTabLabel(getLang())}`;
                 arkPill.onclick = () => {
                     stopSpeech();
+                    activeTaskCatSlug = null;
+                    pendingTaskDeepLink = false;
                     currentStepIdx = arbejdsarkStepIdx;
                     renderView();
                 };
@@ -588,6 +620,8 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     prevBtn.innerHTML = `← ${isEn ? 'Previous section' : 'Forrige afsnit'}`;
                     prevBtn.onclick = () => {
                         stopSpeech();
+                        activeTaskCatSlug = null;
+                        pendingTaskDeepLink = false;
                         currentStepIdx--;
                         renderView();
                         window.scrollTo({ top: 180, behavior: 'smooth' });
@@ -757,7 +791,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         mainContent.appendChild(readerWrapper);
     }
 
-    function createSectionTasks(section, index, onCategoryChange, onGuideToNextSentence, storyId = 'klods_hans') {
+    function createSectionTasks(section, index, onCategoryChange, onGuideToNextSentence, storyId = 'klods_hans', initialTaskCat = null) {
         if (!section.tasks) return null;
 
         const categories = [
@@ -805,7 +839,10 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         const tasksWrap = document.createElement('div');
         tasksWrap.className = 'hc-section-tasks';
 
-        let activeCatKey = categories[0].key;
+        let activeCatKey = (initialTaskCat && initialTaskCat !== 'saetningsdele' && categories.some(c => c.key === initialTaskCat))
+            ? initialTaskCat
+            : categories[0].key;
+        let activeLayer = '1';
         let activeVerbTense = null; // null | 'datid' | 'foernutid' | 'nutid' | 'fremtid'
         let activeNounForm = null; // null | 'ubestemt' | 'bestemt'
         let activePronounCase = null; // null | 'subjekt' | 'objekt'
@@ -847,8 +884,8 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             userAnswers[c.key] = {};
         });
 
-        let currentRevealedCount = 1;
-        let isAllLinesMode = false;
+        let currentRevealedCount = initialTaskCat ? 999 : 1;
+        let isAllLinesMode = !!initialTaskCat;
         const totalLines = (section.dialogue && section.dialogue.length > 0) ? section.dialogue.length : 1;
 
         function getUnlockedQuestions(catKey) {
@@ -916,6 +953,12 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         }
 
         function renderHeader() {
+            const copyLinkBtnHtml = storyId === 'grantraeet'
+                ? `<button type="button" class="hc-copy-cat-link-btn" title="${isEn ? 'Copy direct link to this exercise category' : 'Kopiér direkte link til denne opgave-kategori'}" style="display:inline-flex;align-items:center;gap:0.35rem;background:rgba(30,41,59,0.85);color:#cbd5e1;border:1px solid rgba(148,163,184,0.35);border-radius:999px;padding:0.38rem 0.78rem;font-size:0.78rem;font-weight:600;cursor:pointer;white-space:nowrap;">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                    <span class="hc-copy-cat-link-label">${isEn ? 'Copy link' : 'Kopiér link'}</span>
+                </button>`
+                : '';
             tasksHeader.innerHTML = `
                 <div>
                     <div class="hc-tasks-title" dir="${grUi.dir}">
@@ -923,10 +966,35 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     </div>
                     <div class="hc-tasks-subtitle" dir="${grUi.dir}">${grUi.tasksSubtitle}</div>
                 </div>
-                ${buildSupportToggleHtml()}
+                <div style="display:flex;align-items:center;gap:0.45rem;flex-wrap:wrap;">
+                    ${copyLinkBtnHtml}
+                    ${buildSupportToggleHtml()}
+                </div>
             `;
             const toggleBtn = tasksHeader.querySelector('.hc-support-toggle-btn');
             if (toggleBtn) toggleBtn.onclick = handleToggleSupportLang;
+            const copyBtn = tasksHeader.querySelector('.hc-copy-cat-link-btn');
+            if (copyBtn) {
+                copyBtn.onclick = () => {
+                    const url = window.location.href;
+                    const lbl = copyBtn.querySelector('.hc-copy-cat-link-label');
+                    const markCopied = () => {
+                        if (lbl) lbl.textContent = isEn ? 'Copied' : 'Kopieret';
+                        copyBtn.style.borderColor = '#34d399';
+                        copyBtn.style.color = '#6ee7b7';
+                        setTimeout(() => {
+                            if (lbl) lbl.textContent = isEn ? 'Copy link' : 'Kopiér link';
+                            copyBtn.style.borderColor = 'rgba(148,163,184,0.35)';
+                            copyBtn.style.color = '#cbd5e1';
+                        }, 1800);
+                    };
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText(url).then(markCopied).catch(markCopied);
+                    } else {
+                        markCopied();
+                    }
+                };
+            }
         }
         renderHeader();
         tasksWrap.appendChild(tasksHeader);
@@ -1057,6 +1125,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             layerSwitch.querySelectorAll('.hc-task-layer-btn').forEach(btn => {
                 btn.onclick = () => {
                     const chosen = btn.dataset.layer;
+                    activeLayer = chosen;
                     layerSwitch.querySelectorAll('.hc-task-layer-btn').forEach(b => b.classList.toggle('active', b === btn));
                     layer1Wrap.hidden = (chosen !== '1');
                     layer2Wrap.hidden = (chosen !== '2');
@@ -1065,6 +1134,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     const cardEl = tasksWrap.closest('.hc-section-card');
                     if (chosen === '2') {
                         applyPartsTextHighlight({ category: sentencePartsLab.getActiveCategory() });
+                        if (onCategoryChange) onCategoryChange('saetningsdele');
                     } else if (cardEl) {
                         clearPartsPhraseMarks(cardEl);
                         if (onCategoryChange) onCategoryChange(activeCatKey);
@@ -1072,9 +1142,19 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 };
             });
 
+            if (initialTaskCat === 'saetningsdele') {
+                activeLayer = '2';
+                layerSwitch.querySelectorAll('.hc-task-layer-btn').forEach(b => b.classList.toggle('active', b.dataset.layer === '2'));
+                layer1Wrap.hidden = true;
+                layer2Wrap.hidden = false;
+                keySentenceBridge.setMode('saetningsdele');
+            }
+
             tasksWrap.appendChild(layerSwitch);
             tasksWrap.appendChild(keySentenceBridge);
         }
+
+        tasksWrap.getActiveRouteSlug = () => (activeLayer === '2' ? 'saetningsdele' : activeCatKey);
 
         // Tab buttons container
         const tabsRow = document.createElement('div');
@@ -3336,24 +3416,35 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         let lastUnlockedState = false;
 
         if (section.tasks) {
+            const initTaskCat = (story?.id === 'grantraeet' && index === currentStepIdx) ? activeTaskCatSlug : null;
             tasksEl = createSectionTasks(section, index, (newCatKey) => {
-                setHighlight(newCatKey);
+                if (newCatKey !== 'saetningsdele') {
+                    setHighlight(newCatKey);
+                }
+                if (story?.id === 'grantraeet' && tasksDrawerEl && !tasksDrawerEl.hidden) {
+                    const bodyEl = tasksDrawerEl.querySelector('.hc-tasks-drawer-body');
+                    if (bodyEl && !bodyEl.hidden) {
+                        activeTaskCatSlug = newCatKey;
+                        syncHcUrl(true);
+                    }
+                }
             }, () => {
                 if (flowEl && flowEl.guideToSentenceConfirm) {
                     flowEl.guideToSentenceConfirm();
                 }
-            }, story?.id || 'klods_hans');
+            }, story?.id || 'klods_hans', initTaskCat);
         }
 
         const hasDialogue = section.dialogue && section.dialogue.length > 0;
         const sceneKey = `hc_scene_${story?.id || 'story'}_${index}`;
+        const forceDrawerVisible = !!(pendingTaskDeepLink && story?.id === 'grantraeet' && index === currentStepIdx && activeTaskCatSlug);
 
         if (hasDialogue) {
             flowEl = createSentenceFlow(section, index, (progress) => {
-                if (tasksEl && tasksEl.updateFlowProgress) {
+                if (tasksEl && tasksEl.updateFlowProgress && !forceDrawerVisible) {
                     tasksEl.updateFlowProgress(progress);
                 }
-                const isUnlocked = !!(progress.isCompleted || progress.isAllViewMode);
+                const isUnlocked = !!(progress.isCompleted || progress.isAllViewMode || forceDrawerVisible);
                 lastUnlockedState = isUnlocked;
                 completedScenes[sceneKey] = isUnlocked;
                 if (tasksDrawerEl) {
@@ -3457,6 +3548,10 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 drawerBody.hidden = !willOpen;
                 drawerToggleBtn.classList.toggle('is-open', willOpen);
                 drawerToggleBtn.setAttribute('aria-expanded', String(willOpen));
+                if (story?.id === 'grantraeet') {
+                    activeTaskCatSlug = willOpen && tasksEl?.getActiveRouteSlug ? tasksEl.getActiveRouteSlug() : null;
+                    syncHcUrl(true);
+                }
             };
 
             // Hvis scenen allerede er fuldført ved render, marker knappen klar
@@ -3464,6 +3559,25 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 drawerToggleBtn.classList.add('is-ready');
                 const statusEl = drawerToggleBtn.querySelector('.hc-drawer-status');
                 if (statusEl) statusEl.textContent = isEn ? 'Ready' : 'Klar';
+            }
+
+            // Hvis brugeren åbnede et direkte deep-link til en opgave-kategori (fx /del-1/substantiver),
+            // vis og åbn skuffen med det samme og scroll blødt ned til opgaverne.
+            if (pendingTaskDeepLink && story?.id === 'grantraeet' && index === currentStepIdx && activeTaskCatSlug) {
+                drawer.hidden = false;
+                drawerBody.hidden = false;
+                drawerToggleBtn.classList.add('is-open', 'is-ready');
+                drawerToggleBtn.setAttribute('aria-expanded', 'true');
+                completedScenes[sceneKey] = true;
+                if (activeTaskCatSlug !== 'saetningsdele') {
+                    setHighlight(activeTaskCatSlug);
+                }
+                pendingTaskDeepLink = false;
+                requestAnimationFrame(() => {
+                    setTimeout(() => {
+                        drawer.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }, 120);
+                });
             }
 
             drawer.appendChild(drawerToggleBtn);

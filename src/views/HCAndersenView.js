@@ -415,7 +415,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     <div class="hc-card-badges">
                         ${isLockedStory
                             ? `<span class="hc-locked-tag">${lockSvg}<span>Kommer senere</span></span>`
-                            : `${story.hasWimmelbilder ? `<span class="hc-wimmel-tag">${story.id === 'smok_wawelski' ? 'Polsk · Del 1 · Localhost' : (isEn ? '3 Wimmelbuch scenes' : '3 Vrimlebilleder')}</span>` : ''}`
+                            : `${story.hasWimmelbilder ? `<span class="hc-wimmel-tag">${story.id === 'smok_wawelski' ? 'Polsk · 3 Vrimlebilleder · Localhost' : (isEn ? '3 Wimmelbuch scenes' : '3 Vrimlebilleder')}</span>` : ''}`
                         }
                         <span class="hc-level-tag">${story.level}</span>
                         <span class="hc-time-tag">${story.readingTime}</span>
@@ -1693,9 +1693,9 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             const forms = [
                 {
                     id: 'grundform',
-                    label: isEn ? 'Base form (gammel, klog, glad)' : 'Grundform (gammel, klog, glad)',
-                    descDa: 'Beskriver 1 ting eller person i ubestemt ental (en gammel gård, jeg er klog, altid glad, god).',
-                    descEn: 'Describes 1 person or thing in indefinite singular (en gammel gård, jeg er klog, altid glad, god).'
+                    label: isEn ? 'Base form / -t (en stor · et stort)' : 'Grundform / -t (en stor · et stort)',
+                    descDa: 'Beskriver 1 ting eller person i ubestemt ental: en-ord i grundform (en gammel far) og et-ord med -t (et stort hus).',
+                    descEn: 'Describes 1 person or thing in indefinite singular: en-words in base form (en gammel far) and et-words with -t (et stort hus).'
                 },
                 {
                     id: 'e_form',
@@ -1741,8 +1741,11 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     <text x="93" y="38" text-anchor="middle" fill="#94a3b8" font-size="9">${isEn ? '1 person / thing' : '1 person / ting'}</text>
                     <circle cx="93" cy="60" r="11" fill="${isGrund ? 'rgba(249,115,22,0.3)' : '#1e293b'}" stroke="${isGrund ? '#fb923c' : '#64748b'}" stroke-width="1.8"/>
                     <text x="93" y="64" text-anchor="middle" fill="${isGrund ? '#ffedd5' : '#cbd5e1'}" font-size="11" font-weight="800">1</text>
-                    <text x="93" y="92" text-anchor="middle" fill="#f1f5f9" font-size="10.5" font-weight="700">en gammel far</text>
-                    <text x="93" y="106" text-anchor="middle" fill="#94a3b8" font-size="9.5">klog · glad · god</text>
+                    <text x="93" y="90" text-anchor="middle" fill="#f1f5f9" font-size="10.2" font-weight="700">en gammel far</text>
+                    <text x="70" y="107" text-anchor="middle" fill="#fdba74" font-size="10" font-weight="700">et stor</text>
+                    <rect x="91" y="96" width="18" height="14" rx="4" fill="${isGrund ? '#f97316' : '#1e293b'}" stroke="${isGrund ? '#fed7aa' : '#f97316'}" stroke-width="1.2"/>
+                    <text x="100" y="107" text-anchor="middle" fill="${isGrund ? '#ffffff' : '#fdba74'}" font-size="9.8" font-weight="800">-t</text>
+                    <text x="123" y="107" text-anchor="middle" fill="#fdba74" font-size="10" font-weight="700">hus</text>
 
                     <!-- 2. FLERTAL / BESTEMT (+e) -->
                     <rect x="195" y="8" width="170" height="108" rx="10"

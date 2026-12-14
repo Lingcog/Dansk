@@ -2328,20 +2328,35 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             // Render current question
             const headerRow = document.createElement('div');
             headerRow.className = 'hc-task-panel-header';
-            headerRow.innerHTML = `
-                <div style="display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap;">
-                    <span class="hc-task-badge ${activeCatKey}">
-                        ${currentQ.badge || catData.badge || 'Opgave'}
-                    </span>
-                    <span class="hc-task-line-badge">
-                        ${isEn ? `Sentence ${currentQ.line || 1} of ${totalLines}` : `Sætning ${currentQ.line || 1} af ${totalLines}`}
-                    </span>
-                    <span class="hc-task-progress-text">${isEn ? `Question ${qIdx + 1} of ${unlocked.length}` : `Opgave ${qIdx + 1} af ${unlocked.length}`} <span style="opacity:0.65;">(${unlocked.length}/${totalQ})</span></span>
-                </div>
-                <div class="hc-task-score-pill">
-                    ${catScores[activeCatKey]} / ${unlocked.length}
-                </div>
-            `;
+            if (storyId === 'grantraeet') {
+                const cleanBadge = (currentQ.badge || catData.badge || 'Opgave').replace(/^\s*\d+\s*\/\s*\d+\s*[·•\-–—:]?\s*/u, '');
+                headerRow.innerHTML = `
+                    <div style="display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap;">
+                        <span class="hc-task-badge ${activeCatKey}">
+                            ${cleanBadge}
+                        </span>
+                        <span class="hc-task-progress-text">${qIdx + 1} / ${totalQ}</span>
+                    </div>
+                    <div class="hc-task-score-pill" title="${isEn ? 'Correct answers' : 'Rigtige svar'}">
+                        ✓ ${catScores[activeCatKey]}
+                    </div>
+                `;
+            } else {
+                headerRow.innerHTML = `
+                    <div style="display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap;">
+                        <span class="hc-task-badge ${activeCatKey}">
+                            ${currentQ.badge || catData.badge || 'Opgave'}
+                        </span>
+                        <span class="hc-task-line-badge">
+                            ${isEn ? `Sentence ${currentQ.line || 1} of ${totalLines}` : `Sætning ${currentQ.line || 1} af ${totalLines}`}
+                        </span>
+                        <span class="hc-task-progress-text">${isEn ? `Question ${qIdx + 1} of ${unlocked.length}` : `Opgave ${qIdx + 1} af ${unlocked.length}`} <span style="opacity:0.65;">(${unlocked.length}/${totalQ})</span></span>
+                    </div>
+                    <div class="hc-task-score-pill">
+                        ${catScores[activeCatKey]} / ${unlocked.length}
+                    </div>
+                `;
+            }
             panel.appendChild(headerRow);
 
             const useModelB = (storyId === 'grantraeet' || storyId === 'smok_wawelski');

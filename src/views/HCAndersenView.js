@@ -9,6 +9,7 @@ import { SMOK_WAWELSKI_VISUAL_NODES, findSmokWawelskiVisualNode } from '../compo
 import { renderPolishGrammarDiagram } from '../components/SmokWawelskiGrammarDiagrams.js';
 import { renderSmokWawelskiHverdagWorkshop } from '../components/SmokWawelskiHverdagWorkshop.js';
 import { renderGrantraeetNutidenWorkshop } from '../components/GrantraeetNutidenWorkshop.js';
+import { renderGrantraeetArbejdsark, getArbejdsarkTabLabel } from '../components/GrantraeetArbejdsark.js';
 import { createSentencePartsLab } from '../components/KlodsHansSentencePartsLab.js';
 import { createKeySentenceBridge } from '../components/KlodsHansKeySentenceBridge.js';
 import { allNounsRegistry, wordToNounKey, openNounQuickPeekModal } from '../utils/nounQuickPeekModal.js';
@@ -180,6 +181,8 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 activeStorySubView = 'talemaader';
             } else if ((seg2 === 'hverdag' || seg2 === 'nutiden') && (matchedStory.id === 'smok_wawelski' || matchedStory.id === 'grantraeet')) {
                 currentStepIdx = matchedStory.sections?.length || 1;
+            } else if (seg2 === 'arbejdsark' && matchedStory.id === 'grantraeet') {
+                currentStepIdx = (matchedStory.sections?.length || 3) + 1;
             } else if (seg2) {
                 const delMatch = seg2.match(/^(?:del[-_]?)?(\d+)$/);
                 if (delMatch) {
@@ -197,12 +200,15 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             const activeStoryObj = availableStories.find(s => s.id === activeStoryId);
             const isSmokHverdag = activeStoryId === 'smok_wawelski' && currentStepIdx === (activeStoryObj?.sections?.length || 1);
             const isGrantraeetNutiden = activeStoryId === 'grantraeet' && currentStepIdx === (activeStoryObj?.sections?.length || 3);
+            const isGrantraeetArbejdsark = activeStoryId === 'grantraeet' && currentStepIdx === (activeStoryObj?.sections?.length || 3) + 1;
             if (activeStorySubView === 'talemaader') {
                 targetHash += `/${activeStoryId}/talemaader`;
             } else if (isSmokHverdag) {
                 targetHash += `/${activeStoryId}/hverdag`;
             } else if (isGrantraeetNutiden) {
                 targetHash += `/${activeStoryId}/nutiden`;
+            } else if (isGrantraeetArbejdsark) {
+                targetHash += `/${activeStoryId}/arbejdsark`;
             } else {
                 targetHash += `/${activeStoryId}/del-${currentStepIdx + 1}`;
             }
@@ -447,6 +453,8 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             const finaleStepIdx = story.sections.length;
             const hasHverdagWorkshop = story.id === 'smok_wawelski' || story.id === 'grantraeet';
             const hverdagStepIdx = story.sections.length;
+            const hasArbejdsark = story.id === 'grantraeet';
+            const arbejdsarkStepIdx = story.sections.length + 1;
 
             // Navigation pills for steps
             const stepNav = document.createElement('div');
@@ -476,6 +484,19 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 stepNav.appendChild(hverdagPill);
             }
 
+            if (hasArbejdsark) {
+                const arkPill = document.createElement('button');
+                arkPill.type = 'button';
+                arkPill.className = `hc-step-pill ${currentStepIdx === arbejdsarkStepIdx ? 'active' : ''}`;
+                arkPill.innerHTML = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px; margin-right:0.35rem;"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>${getArbejdsarkTabLabel(getLang())}`;
+                arkPill.onclick = () => {
+                    stopSpeech();
+                    currentStepIdx = arbejdsarkStepIdx;
+                    renderView();
+                };
+                stepNav.appendChild(arkPill);
+            }
+
             if (hasFinale) {
                 const finalePill = document.createElement('button');
                 finalePill.className = `hc-step-pill finale-step ${currentStepIdx === finaleStepIdx ? 'active' : ''}`;
@@ -489,7 +510,12 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             }
             sectionsContainer.appendChild(stepNav);
 
-            if (hasHverdagWorkshop && currentStepIdx === hverdagStepIdx) {
+            if (hasArbejdsark && currentStepIdx === arbejdsarkStepIdx) {
+                const arkHost = document.createElement('div');
+                arkHost.className = 'hc-hverdag-workshop-host';
+                renderGrantraeetArbejdsark(arkHost);
+                sectionsContainer.appendChild(arkHost);
+            } else if (hasHverdagWorkshop && currentStepIdx === hverdagStepIdx) {
                 const workshopHost = document.createElement('div');
                 workshopHost.className = 'hc-hverdag-workshop-host';
                 if (story.id === 'grantraeet') {

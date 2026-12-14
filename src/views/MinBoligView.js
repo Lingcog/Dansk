@@ -1092,6 +1092,144 @@ function injectMinBoligStyles() {
             text-decoration: line-through;
             cursor: default;
         }
+        .mb-chip-wrap {
+            display: inline-flex;
+            align-items: stretch;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1.5px solid rgba(148, 163, 184, 0.35);
+            background: rgba(30, 41, 59, 0.92);
+            transition: border-color 0.15s ease, transform 0.15s ease;
+        }
+        .mb-chip-wrap:hover:not(.is-used) {
+            border-color: #2dd4bf;
+            transform: translateY(-1px);
+        }
+        .mb-chip-wrap.is-used {
+            opacity: 0.34;
+        }
+        .mb-chip-listen-btn {
+            background: rgba(15, 23, 42, 0.65);
+            border: none;
+            border-right: 1px solid rgba(148, 163, 184, 0.22);
+            color: #38bdf8;
+            padding: 0.46rem 0.55rem;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .mb-chip-listen-btn:hover {
+            background: rgba(56, 189, 248, 0.16);
+            color: #7dd3fc;
+        }
+        .mb-chip-place-btn {
+            background: transparent;
+            border: none;
+            color: #f8fafc;
+            padding: 0.46rem 0.8rem;
+            font-weight: 800;
+            font-size: 0.88rem;
+            cursor: pointer;
+        }
+        .mb-chip-wrap.is-used .mb-chip-place-btn {
+            text-decoration: line-through;
+            cursor: default;
+        }
+        .mb-q-row {
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+            flex-wrap: wrap;
+        }
+        .mb-q-audio-btn {
+            background: rgba(56, 189, 248, 0.14);
+            border: 1px solid rgba(56, 189, 248, 0.4);
+            color: #7dd3fc;
+            border-radius: 10px;
+            padding: 0.4rem 0.6rem;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            transition: background 0.15s ease;
+        }
+        .mb-q-audio-btn:hover {
+            background: rgba(56, 189, 248, 0.28);
+        }
+        .mb-pyramid-box {
+            background: rgba(7, 13, 25, 0.85);
+            border: 1.5px solid rgba(148, 163, 184, 0.25);
+            border-radius: 16px;
+            padding: 1.15rem 1rem;
+            min-height: 155px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 0.55rem;
+            margin-bottom: 1rem;
+        }
+        .mb-pyramid-row {
+            background: rgba(30, 41, 59, 0.72);
+            border: 1px solid rgba(148, 163, 184, 0.22);
+            border-radius: 11px;
+            padding: 0.5rem 0.95rem;
+            font-size: 1rem;
+            font-weight: 800;
+            color: #f8fafc;
+            cursor: pointer;
+            text-align: center;
+            transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+            max-width: 100%;
+        }
+        .mb-pyramid-row:hover {
+            border-color: #2dd4bf;
+            background: rgba(30, 41, 59, 0.95);
+        }
+        .mb-pyramid-row.is-current {
+            border-color: #fbbf24;
+            box-shadow: 0 0 0 2px rgba(251, 191, 36, 0.16);
+            font-size: 1.08rem;
+        }
+        .mb-pyramid-controls {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 0.55rem;
+            margin-bottom: 0.85rem;
+        }
+        .mb-pyramid-done {
+            background: rgba(20, 83, 45, 0.34);
+            border: 1.5px solid rgba(34, 197, 94, 0.5);
+            border-radius: 14px;
+            padding: 1rem;
+            text-align: center;
+        }
+        .mb-mic-btn {
+            background: rgba(239, 68, 68, 0.15);
+            border: 1.5px solid rgba(239, 68, 68, 0.55);
+            color: #fca5a5;
+            border-radius: 10px;
+            padding: 0.5rem 0.85rem;
+            font-weight: 800;
+            font-size: 0.88rem;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            transition: all 0.15s ease;
+        }
+        .mb-mic-btn:hover {
+            background: rgba(239, 68, 68, 0.28);
+        }
+        .mb-mic-btn.is-listening {
+            background: #ef4444;
+            color: #ffffff;
+            border-color: #fecaca;
+        }
         .mb-option-btn {
             width: 100%;
             text-align: left;
@@ -1494,44 +1632,242 @@ export function renderMinBoligView(container, navigateFn, extraData = {}) {
     panelsHolder.appendChild(panel1);
 
     // =========================================================================
-    // FANE 2: BYG SÆTNINGER (PUSLESPIL & BYG SELV — OVERSATTE HJÆLPESPØRGSMÅL!)
+    // FANE 2: BYG SÆTNINGER (PYRAMIDE, PUSLESPIL & BYG SELV)
     // =========================================================================
     const panel2 = makePanel('tab_pusle');
-    let pusleMode = 'puzzle';
+    let pusleMode = 'pyramid';
     const pusleModeBar = document.createElement('div');
     pusleModeBar.className = 'mb-filters';
     pusleModeBar.style.marginBottom = '0.9rem';
 
+    const pyramidCard = document.createElement('div');
+    pyramidCard.className = 'mb-card';
     const puzzleCard = document.createElement('div');
     puzzleCard.className = 'mb-card';
     const builderCard = document.createElement('div');
     builderCard.className = 'mb-card';
 
+    const MIC_SVG = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="11" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><line x1="12" y1="17" x2="12" y2="21"/><line x1="8" y1="21" x2="16" y2="21"/></svg>`;
+    const SpeechRecAPI = typeof window !== 'undefined' ? (window.SpeechRecognition || window.webkitSpeechRecognition) : null;
+    const isEnUi = lang === 'en';
+    const pyrTabLabel = isDa ? '1. Byg trin for trin' : (isEnUi ? '1. Step-by-step pyramid' : `1. ${mbT('pusle_tab_puzzle', lang)} (1→4)`);
+
     function syncPusleMode() {
         pusleModeBar.innerHTML = `
-            <button type="button" class="mb-filter-btn ${pusleMode === 'puzzle' ? 'active' : ''}" data-pmode="puzzle">${mbT('pusle_tab_puzzle', lang)}</button>
-            <button type="button" class="mb-filter-btn ${pusleMode === 'builder' ? 'active' : ''}" data-pmode="builder">${mbT('pusle_tab_builder', lang)}</button>
+            <button type="button" class="mb-filter-btn ${pusleMode === 'pyramid' ? 'active' : ''}" data-pmode="pyramid">${pyrTabLabel}</button>
+            <button type="button" class="mb-filter-btn ${pusleMode === 'puzzle' ? 'active' : ''}" data-pmode="puzzle">2. ${mbT('pusle_tab_puzzle', lang)}</button>
+            <button type="button" class="mb-filter-btn ${pusleMode === 'builder' ? 'active' : ''}" data-pmode="builder">3. ${mbT('pusle_tab_builder', lang)}</button>
         `;
         pusleModeBar.querySelectorAll('[data-pmode]').forEach(b => {
             b.onclick = () => {
                 pusleMode = b.dataset.pmode;
+                if (pusleMode === 'pyramid') renderPyramid();
+                if (pusleMode === 'puzzle') renderPuzzle();
                 syncPusleMode();
             };
         });
+        pyramidCard.style.display = pusleMode === 'pyramid' ? 'block' : 'none';
         puzzleCard.style.display = pusleMode === 'puzzle' ? 'block' : 'none';
         builderCard.style.display = pusleMode === 'builder' ? 'block' : 'none';
     }
 
     let pzIdx = 0;
+    const pyrDone = new Set();
+    let pyrStep = 0;
     const pzDone = new Set();
     let pzSlots = [null, null, null, null];
 
     const slotDefs = [
-        { key: 'slot_1', da: '1. Hvem / hvad?', color: '#22c55e' },
-        { key: 'slot_2', da: '2. Hvad sker der?', color: '#ef4444' },
-        { key: 'slot_3', da: '3. Hvad / hvordan?', color: '#f59e0b' },
-        { key: 'slot_4', da: '4. Hvor / hvornår?', color: '#38bdf8' }
+        { key: 'slot_1', da: '1. Hvem / hvad?', color: '#22c55e', textColor: '#4ade80' },
+        { key: 'slot_2', da: '2. Hvad sker der?', color: '#ef4444', textColor: '#f87171' },
+        { key: 'slot_3', da: '3. Hvad / hvordan?', color: '#f59e0b', textColor: '#fbbf24' },
+        { key: 'slot_4', da: '4. Hvor / hvornår?', color: '#38bdf8', textColor: '#7dd3fc' }
     ];
+
+    function renderPyramid() {
+        const task = BOLIG_PUZZLES[pzIdx];
+        const boxMeta = MINDMAP_BOXES[task.boxId];
+        const chunks = task.correct;
+        const fullSent = chunks.join(' ');
+        const isComplete = pyrStep >= chunks.length;
+
+        const formatPyramidLine = (count) => chunks.slice(0, count).map((c, idx) =>
+            `<span style="color:${slotDefs[idx].textColor};">${c}</span>`
+        ).join(' ');
+
+        const pyramidRowsHtml = pyrStep === 0
+            ? `<div style="color:#94a3b8; font-size:0.92rem; text-align:center;"${rtlAttr}>${isDa ? 'Lyt til spørgsmålet, og tryk på <strong>Start</strong> for at bygge svaret én del ad gangen.' : 'Listen to the question, then press <strong>Start</strong> to build the answer one part at a time.'}</div>`
+            : Array.from({ length: pyrStep }, (_, i) => {
+                const stepNum = i + 1;
+                return `
+                    <button type="button" class="mb-pyramid-row ${stepNum === pyrStep ? 'is-current' : ''}" data-pyr-speak="${stepNum}" title="${mbT('btn_listen', lang)}">
+                        ${formatPyramidLine(stepNum)}
+                    </button>
+                `;
+            }).join('');
+
+        pyramidCard.innerHTML = `
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.65rem;">
+                <span class="mb-pill-tag" style="background:${boxMeta.bg}; color:${boxMeta.color}; border:1px solid ${boxMeta.border};">
+                    ${mbT('box_' + task.boxId, lang)}
+                </span>
+                <span style="font-size:0.84rem; color:#94a3b8; font-weight:800;">
+                    ${mbT('lbl_task', lang)} ${pzIdx + 1}/${BOLIG_PUZZLES.length} • ${mbT('lbl_solved', lang)}: ${pyrDone.size}/${BOLIG_PUZZLES.length}
+                </span>
+            </div>
+
+            <div class="mb-chips-pool">
+                ${BOLIG_PUZZLES.map((_, i) => `
+                    <button type="button" class="mb-chip ${i === pzIdx ? 'selected' : ''}" data-pyr-idx="${i}" style="padding:0.35rem 0.65rem; ${pyrDone.has(i) ? 'border-color:#22c55e;' : ''}">
+                        ${pyrDone.has(i) ? `✓ ${i + 1}` : i + 1}
+                    </button>
+                `).join('')}
+            </div>
+
+            <div style="margin:0.35rem 0 0.85rem;">
+                <div class="mb-q-row">
+                    <button type="button" class="mb-q-audio-btn" id="mb-pyr-q-speak" title="${mbT('btn_listen', lang)}">${samtaleIcons.audio(16)}</button>
+                    <h3 style="margin:0; font-size:1.12rem; font-weight:900; color:#ffffff;">${task.q}</h3>
+                </div>
+                ${mbSub(`pz${task.num}_q`, 'mb-tr-sent', lang)}
+            </div>
+
+            <div class="mb-pyramid-box" id="mb-pyr-box">
+                ${pyramidRowsHtml}
+            </div>
+
+            ${!isComplete ? `
+                <div class="mb-pyramid-controls">
+                    ${pyrStep > 0 ? `<button type="button" class="mb-btn-secondary" id="mb-pyr-replay" style="display:inline-flex; align-items:center; gap:0.35rem;">${samtaleIcons.audio(14)} ${mbT('btn_listen', lang)}</button>` : ''}
+                    ${pyrStep > 0 ? `<button type="button" class="mb-btn-secondary" id="mb-pyr-slow" style="font-size:0.84rem;">0,7×</button>` : ''}
+                    <button type="button" class="mb-btn-primary" id="mb-pyr-next-step">
+                        ${pyrStep === 0 ? (isDa ? 'Start →' : 'Start →') : (isDa ? `Næste del (${pyrStep + 1}/${chunks.length}) →` : `Next part (${pyrStep + 1}/${chunks.length}) →`)}
+                    </button>
+                </div>
+            ` : `
+                <div class="mb-pyramid-done">
+                    <div style="font-weight:900; color:#86efac; font-size:1rem; margin-bottom:0.25rem;">✓ ${fullSent}</div>
+                    ${mbSub(`pz${task.num}_ans`, 'mb-tr-sent', lang)}
+                    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:0.5rem; margin-top:0.8rem;">
+                        <button type="button" class="mb-btn-secondary" id="mb-pyr-whole" style="display:inline-flex; align-items:center; gap:0.35rem;">${samtaleIcons.audio(14)} ${mbT('btn_listen', lang)}</button>
+                        <button type="button" class="mb-btn-secondary" id="mb-pyr-whole-slow">0,7×</button>
+                        ${SpeechRecAPI ? `<button type="button" class="mb-mic-btn" id="mb-pyr-mic">${MIC_SVG} <span>${isDa ? 'Sig svaret selv' : 'Say the answer'}</span></button>` : ''}
+                    </div>
+                    <div id="mb-pyr-mic-fb" style="min-height:1.1rem; margin-top:0.55rem; font-size:0.86rem; font-weight:700; color:#cbd5e1;"></div>
+                    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:0.5rem; margin-top:0.65rem;">
+                        <button type="button" class="mb-btn-secondary" id="mb-pyr-retry">${mbT('btn_reset', lang)}</button>
+                        <button type="button" class="mb-btn-secondary" id="mb-pyr-to-puzzle">${isDa ? 'Øv i puslespil →' : 'Practice in puzzle →'}</button>
+                        <button type="button" class="mb-btn-primary" id="mb-pyr-next-sent">${mbT('btn_next', lang)}</button>
+                    </div>
+                </div>
+            `}
+        `;
+
+        pyramidCard.querySelector('#mb-pyr-q-speak').onclick = () => speakBolig(task.q, 0.86);
+
+        pyramidCard.querySelectorAll('[data-pyr-idx]').forEach(b => {
+            b.onclick = () => {
+                pzIdx = Number(b.dataset.pyrIdx);
+                pyrStep = 0;
+                pzSlots = [null, null, null, null];
+                renderPyramid();
+            };
+        });
+
+        pyramidCard.querySelectorAll('[data-pyr-speak]').forEach(rowBtn => {
+            rowBtn.onclick = () => {
+                const cnt = Number(rowBtn.dataset.pyrSpeak);
+                speakBolig(chunks.slice(0, cnt).join(' '), 0.85);
+            };
+        });
+
+        const nextStepBtn = pyramidCard.querySelector('#mb-pyr-next-step');
+        if (nextStepBtn) {
+            nextStepBtn.onclick = () => {
+                pyrStep = Math.min(chunks.length, pyrStep + 1);
+                if (pyrStep === chunks.length) pyrDone.add(pzIdx);
+                const spoken = chunks.slice(0, pyrStep).join(' ');
+                speakBolig(spoken, 0.85);
+                renderPyramid();
+            };
+        }
+
+        const replayBtn = pyramidCard.querySelector('#mb-pyr-replay');
+        if (replayBtn) {
+            replayBtn.onclick = () => speakBolig(chunks.slice(0, pyrStep).join(' '), 0.85);
+        }
+        const slowBtn = pyramidCard.querySelector('#mb-pyr-slow');
+        if (slowBtn) {
+            slowBtn.onclick = () => speakBolig(chunks.slice(0, pyrStep).join(' '), 0.68);
+        }
+
+        const wholeBtn = pyramidCard.querySelector('#mb-pyr-whole');
+        if (wholeBtn) wholeBtn.onclick = () => speakBolig(fullSent, 0.88);
+        const wholeSlowBtn = pyramidCard.querySelector('#mb-pyr-whole-slow');
+        if (wholeSlowBtn) wholeSlowBtn.onclick = () => speakBolig(fullSent, 0.68);
+
+        const micBtn = pyramidCard.querySelector('#mb-pyr-mic');
+        const micFb = pyramidCard.querySelector('#mb-pyr-mic-fb');
+        if (micBtn && SpeechRecAPI) {
+            micBtn.onclick = () => {
+                try {
+                    const rec = new SpeechRecAPI();
+                    rec.lang = 'da-DK';
+                    rec.interimResults = false;
+                    rec.maxAlternatives = 1;
+                    micBtn.classList.add('is-listening');
+                    if (micFb) micFb.textContent = isDa ? 'Lytter… sig hele svarsætningen højt.' : 'Listening… say the full Danish sentence aloud.';
+                    rec.onresult = (ev) => {
+                        const heard = (ev.results?.[0]?.[0]?.transcript || '').trim();
+                        const norm = (s) => s.toLowerCase().replace(/[.,!?]/g, '').trim();
+                        const targetWords = norm(fullSent).split(/\s+/).filter(Boolean);
+                        const heardWords = norm(heard).split(/\s+/).filter(Boolean);
+                        const hits = targetWords.filter(w => heardWords.includes(w)).length;
+                        const pct = targetWords.length ? Math.round((hits / targetWords.length) * 100) : 0;
+                        if (micFb) {
+                            micFb.style.color = pct >= 65 ? '#86efac' : '#fde68a';
+                            micFb.textContent = pct >= 65
+                                ? `✓ ${isDa ? 'Flot udtalt!' : 'Great pronunciation!'} »${heard}«`
+                                : `${isDa ? 'Jeg hørte:' : 'Heard:'} »${heard}« — ${isDa ? 'prøv gerne én gang til.' : 'try once more.'}`;
+                        }
+                    };
+                    rec.onerror = () => {
+                        if (micFb) micFb.textContent = isDa ? 'Kunne ikke høre mikrofonen — prøv igen.' : 'Could not hear microphone — try again.';
+                    };
+                    rec.onend = () => micBtn.classList.remove('is-listening');
+                    rec.start();
+                } catch (_) {
+                    micBtn.classList.remove('is-listening');
+                }
+            };
+        }
+
+        const retryBtn = pyramidCard.querySelector('#mb-pyr-retry');
+        if (retryBtn) {
+            retryBtn.onclick = () => {
+                pyrStep = 0;
+                renderPyramid();
+            };
+        }
+        const toPuzzleBtn = pyramidCard.querySelector('#mb-pyr-to-puzzle');
+        if (toPuzzleBtn) {
+            toPuzzleBtn.onclick = () => {
+                pusleMode = 'puzzle';
+                pzSlots = [null, null, null, null];
+                renderPuzzle();
+                syncPusleMode();
+            };
+        }
+        const nextSentBtn = pyramidCard.querySelector('#mb-pyr-next-sent');
+        if (nextSentBtn) {
+            nextSentBtn.onclick = () => {
+                pzIdx = (pzIdx + 1) % BOLIG_PUZZLES.length;
+                pyrStep = 0;
+                pzSlots = [null, null, null, null];
+                renderPyramid();
+            };
+        }
+    }
 
     function renderPuzzle() {
         const task = BOLIG_PUZZLES[pzIdx];
@@ -1556,7 +1892,10 @@ export function renderMinBoligView(container, navigateFn, extraData = {}) {
             </div>
 
             <div style="margin:0.35rem 0 0.8rem;">
-                <h3 style="margin:0; font-size:1.12rem; font-weight:900; color:#ffffff;">${task.q}</h3>
+                <div class="mb-q-row">
+                    <button type="button" class="mb-q-audio-btn" id="mb-pz-q-speak" title="${mbT('btn_listen', lang)}">${samtaleIcons.audio(16)}</button>
+                    <h3 style="margin:0; font-size:1.12rem; font-weight:900; color:#ffffff;">${task.q}</h3>
+                </div>
                 ${mbSub(`pz${task.num}_q`, 'mb-tr-sent', lang)}
             </div>
 
@@ -1565,9 +1904,12 @@ export function renderMinBoligView(container, navigateFn, extraData = {}) {
             <div id="mb-pz-fb"></div>
         `;
 
+        puzzleCard.querySelector('#mb-pz-q-speak').onclick = () => speakBolig(task.q, 0.86);
+
         puzzleCard.querySelectorAll('[data-pz-idx]').forEach(b => {
             b.onclick = () => {
                 pzIdx = Number(b.dataset.pzIdx);
+                pyrStep = 0;
                 pzSlots = [null, null, null, null];
                 renderPuzzle();
             };
@@ -1600,14 +1942,29 @@ export function renderMinBoligView(container, navigateFn, extraData = {}) {
 
             bankEl.innerHTML = '';
             task.scrambled.forEach(w => {
-                const btn = document.createElement('button');
-                btn.type = 'button';
-                btn.className = 'mb-chip';
-                btn.textContent = w;
-                btn.disabled = pzSlots.includes(w);
-                btn.onclick = () => {
+                const used = pzSlots.includes(w);
+                const chipWrap = document.createElement('div');
+                chipWrap.className = `mb-chip-wrap ${used ? 'is-used' : ''}`;
+
+                const listenBtn = document.createElement('button');
+                listenBtn.type = 'button';
+                listenBtn.className = 'mb-chip-listen-btn';
+                listenBtn.title = mbT('btn_listen', lang);
+                listenBtn.innerHTML = samtaleIcons.audio(13);
+                listenBtn.onclick = (e) => {
+                    e.stopPropagation();
+                    speakBolig(w, 0.84);
+                };
+
+                const placeBtn = document.createElement('button');
+                placeBtn.type = 'button';
+                placeBtn.className = 'mb-chip-place-btn';
+                placeBtn.textContent = w;
+                placeBtn.disabled = used;
+                placeBtn.onclick = () => {
                     const empty = pzSlots.indexOf(null);
                     if (empty === -1) return;
+                    speakBolig(w, 0.88);
                     pzSlots[empty] = w;
                     updatePuzzleUI();
                     if (!pzSlots.includes(null)) {
@@ -1615,7 +1972,7 @@ export function renderMinBoligView(container, navigateFn, extraData = {}) {
                         if (ok) {
                             pzDone.add(pzIdx);
                             const fullSent = pzSlots.join(' ');
-                            speakBolig(fullSent);
+                            setTimeout(() => speakBolig(fullSent, 0.88), 420);
                             fbEl.innerHTML = `
                                 <div class="mb-feedback ok">
                                     <div><strong>✓ ${mbT('pz_ok', lang)}</strong> »${fullSent}«</div>
@@ -1629,6 +1986,7 @@ export function renderMinBoligView(container, navigateFn, extraData = {}) {
                             fbEl.querySelector('#mb-pz-speak').onclick = () => speakBolig(fullSent);
                             fbEl.querySelector('#mb-pz-next').onclick = () => {
                                 pzIdx = (pzIdx + 1) % BOLIG_PUZZLES.length;
+                                pyrStep = 0;
                                 pzSlots = [null, null, null, null];
                                 renderPuzzle();
                             };
@@ -1649,7 +2007,9 @@ export function renderMinBoligView(container, navigateFn, extraData = {}) {
                         }
                     }
                 };
-                bankEl.appendChild(btn);
+                chipWrap.appendChild(listenBtn);
+                chipWrap.appendChild(placeBtn);
+                bankEl.appendChild(chipWrap);
             });
         }
 
@@ -1707,9 +2067,11 @@ export function renderMinBoligView(container, navigateFn, extraData = {}) {
         });
     }
 
+    renderPyramid();
     renderPuzzle();
     renderStepBuilder();
     panel2.appendChild(pusleModeBar);
+    panel2.appendChild(pyramidCard);
     panel2.appendChild(puzzleCard);
     panel2.appendChild(builderCard);
     syncPusleMode();

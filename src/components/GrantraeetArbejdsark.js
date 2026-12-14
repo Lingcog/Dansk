@@ -18,6 +18,7 @@ import { ARBEJDSARK_I18N_B } from '../utils/grantraeet_arbejdsark_i18n_b.js';
 const ALL_I18N = { ...ARBEJDSARK_I18N_A, ...ARBEJDSARK_I18N_B };
 const RTL_LANGS = new Set(['ar', 'fa', 'ur', 'ps']);
 const LANG_ORDER = ['da', 'en', 'de', 'es', 'pt', 'tr', 'ar', 'fa', 'ku', 'ur', 'ps', 'ru', 'uk', 'sq', 'zh', 'vi', 'th', 'ne'];
+const DANISH_POS = ['Substantiv', 'Verbum', 'Adjektiv', 'Adverbium', 'Sammenhængsord'];
 
 export function getArbejdsarkTabLabel(langCode) {
     const code = (langCode || getLang() || 'da').toLowerCase();
@@ -659,8 +660,8 @@ export function renderGrantraeetArbejdsark(container) {
                         <input class="ga-wc-word-input" dir="ltr" type="text" value="${escapeAttr(w.word)}" placeholder="${escapeAttr(t.newWordPh)}" />
                     </div>
                 </div>
-                <div class="ga-wc-pos-row">
-                    ${t.pos.map((posLabel, pIdx) => `
+                <div class="ga-wc-pos-row" dir="ltr">
+                    ${DANISH_POS.map((posLabel, pIdx) => `
                         <label class="ga-wc-pos-item">
                             <input type="checkbox" ${w.posIdx === pIdx ? 'checked' : ''} />
                             <span>${posLabel}</span>

@@ -28,7 +28,7 @@ export const ARBEJDSARK_I18N_A = {
         wordLabel: 'Ord',
         newWordLabel: 'Nyt ord',
         newWordPh: 'Skriv ordet her...',
-        pos: ['Navneord', 'Verbum', 'Adjektiv', 'Adverbium', 'Sammenhæng'],
+        pos: ['Substantiv', 'Verbum', 'Adjektiv', 'Adverbium', 'Sammenhængsord'],
         lblForm: 'Form / bøjning (nutid + datid / en-et)',
         phForm: 'fx står / stod · en / et',
         lblSound: 'Sådan lyder det (stumme bogstaver)',

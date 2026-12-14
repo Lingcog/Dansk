@@ -1230,6 +1230,95 @@ function injectMinBoligStyles() {
             color: #ffffff;
             border-color: #fecaca;
         }
+        .mb-syl-strip {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            margin: 0 0 0.75rem;
+        }
+        .mb-syl-strip-lbl {
+            font-size: 0.76rem;
+            font-weight: 800;
+            color: #94a3b8;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+        .mb-syl-word-btn {
+            background: rgba(251, 191, 36, 0.1);
+            border: 1px solid rgba(251, 191, 36, 0.38);
+            color: #fde68a;
+            border-radius: 999px;
+            padding: 0.28rem 0.7rem;
+            font-size: 0.8rem;
+            font-weight: 800;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+        .mb-syl-word-btn:hover,
+        .mb-syl-word-btn.active {
+            background: rgba(251, 191, 36, 0.22);
+            border-color: #fbbf24;
+            color: #ffffff;
+        }
+        .mb-syl-drawer {
+            background: rgba(15, 23, 42, 0.92);
+            border: 1.5px solid rgba(251, 191, 36, 0.45);
+            border-radius: 14px;
+            padding: 0.85rem 1rem;
+            margin-bottom: 0.85rem;
+        }
+        .mb-syl-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+            margin-bottom: 0.65rem;
+        }
+        .mb-syl-pills {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 0.3rem;
+            margin-bottom: 0.65rem;
+        }
+        .mb-syl-pill {
+            background: rgba(251, 191, 36, 0.16);
+            border: 1px solid rgba(251, 191, 36, 0.5);
+            color: #fef3c7;
+            border-radius: 8px;
+            padding: 0.32rem 0.6rem;
+            font-size: 1.05rem;
+            font-weight: 900;
+            letter-spacing: 0.02em;
+        }
+        .mb-syl-pill.is-new {
+            background: rgba(251, 191, 36, 0.32);
+            border-color: #fbbf24;
+            color: #ffffff;
+        }
+        .mb-syl-dot {
+            color: #64748b;
+            font-weight: 900;
+        }
+        .mb-syl-pyr-lines {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.32rem;
+            margin-bottom: 0.7rem;
+        }
+        .mb-syl-pyr-line {
+            font-size: 0.95rem;
+            font-weight: 800;
+            color: #cbd5e1;
+            letter-spacing: 0.02em;
+        }
+        .mb-syl-pyr-line.is-last {
+            font-size: 1.12rem;
+            color: #fef08a;
+        }
         .mb-option-btn {
             width: 100%;
             text-align: left;
@@ -1674,8 +1763,25 @@ export function renderMinBoligView(container, navigateFn, extraData = {}) {
     let pzIdx = 0;
     const pyrDone = new Set();
     let pyrStep = 0;
+    let activeSylWord = null;
+    let activeSylStep = 1;
     const pzDone = new Set();
     let pzSlots = [null, null, null, null];
+
+    const PYRAMID_HARD_WORDS = {
+        1: [{ word: 'lejlighed', syl: ['lej', 'lig', 'hed'] }, { word: 'Odense', syl: ['O', 'den', 'se'] }],
+        2: [{ word: 'stille', syl: ['stil', 'le'] }, { word: 'boet', syl: ['bo', 'et'] }],
+        3: [{ word: 'lejlighed', syl: ['lej', 'lig', 'hed'] }, { word: 'ligger', syl: ['lig', 'ger'] }],
+        4: [{ word: 'altanen', syl: ['al', 'ta', 'nen'] }, { word: 'drikker', syl: ['drik', 'ker'] }],
+        5: [{ word: 'kvadratmeter', syl: ['kva', 'drat', 'me', 'ter'] }, { word: 'bolig', syl: ['bo', 'lig'] }],
+        6: [{ word: 'kælderen', syl: ['kæl', 'de', 'ren'] }, { word: 'vasker', syl: ['vas', 'ker'] }],
+        7: [{ word: 'familie', syl: ['fa', 'mi', 'li', 'e'] }, { word: 'Odense', syl: ['O', 'den', 'se'] }],
+        8: [{ word: 'stueetagen', syl: ['stu', 'e', 'e', 'ta', 'gen'] }, { word: 'alene', syl: ['a', 'le', 'ne'] }],
+        9: [{ word: 'opgangen', syl: ['op', 'gan', 'gen'] }, { word: 'naboer', syl: ['na', 'bo', 'er'] }],
+        10: [{ word: 'rolige', syl: ['ro', 'li', 'ge'] }, { word: 'naboer', syl: ['na', 'bo', 'er'] }],
+        11: [{ word: 'legepladsen', syl: ['le', 'ge', 'plad', 'sen'] }, { word: 'Børnene', syl: ['Bør', 'ne', 'ne'] }],
+        12: [{ word: 'område', syl: ['om', 'rå', 'de'] }, { word: 'indkøb', syl: ['ind', 'køb'] }]
+    };
 
     const slotDefs = [
         { key: 'slot_1', da: '1. Hvem / hvad?', color: '#22c55e', textColor: '#4ade80' },
@@ -1690,6 +1796,47 @@ export function renderMinBoligView(container, navigateFn, extraData = {}) {
         const chunks = task.correct;
         const fullSent = chunks.join(' ');
         const isComplete = pyrStep >= chunks.length;
+        const hardWords = PYRAMID_HARD_WORDS[task.num] || [];
+        const sylObj = hardWords.find(h => h.word === activeSylWord) || null;
+
+        const sylDrawerHtml = sylObj ? `
+            <div class="mb-syl-drawer">
+                <div class="mb-syl-head">
+                    <span class="mb-syl-strip-lbl" style="color:#fde68a;">${isDa ? 'Stavelsesknækker' : 'Syllable builder'} · ${sylObj.word}</span>
+                    <button type="button" class="mb-btn-secondary" id="mb-syl-close" style="padding:0.2rem 0.55rem; font-size:0.76rem;">${isDa ? 'Luk' : 'Close'}</button>
+                </div>
+                <div class="mb-syl-pills">
+                    ${sylObj.syl.slice(0, activeSylStep).map((s, idx) => `
+                        ${idx > 0 ? '<span class="mb-syl-dot">·</span>' : ''}
+                        <span class="mb-syl-pill ${idx === activeSylStep - 1 ? 'is-new' : ''}">${s}</span>
+                    `).join('')}
+                </div>
+                <div class="mb-syl-pyr-lines">
+                    ${Array.from({ length: activeSylStep }, (_, i) => {
+                        const built = sylObj.syl.slice(0, i + 1).join(i + 1 === sylObj.syl.length ? '' : '·');
+                        return `<div class="mb-syl-pyr-line ${i + 1 === activeSylStep ? 'is-last' : ''}">${built}</div>`;
+                    }).join('')}
+                </div>
+                <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:0.45rem;">
+                    ${activeSylStep < sylObj.syl.length
+                        ? `<button type="button" class="mb-btn-primary" id="mb-syl-next" style="padding:0.4rem 0.85rem; font-size:0.84rem;">${isDa ? `Næste stavelse (${activeSylStep + 1}/${sylObj.syl.length}) →` : `Next syllable (${activeSylStep + 1}/${sylObj.syl.length}) →`}</button>`
+                        : `<button type="button" class="mb-btn-secondary" id="mb-syl-reset" style="padding:0.4rem 0.75rem; font-size:0.82rem;">${mbT('btn_reset', lang)}</button>`
+                    }
+                    <button type="button" class="mb-btn-secondary" id="mb-syl-speak" style="display:inline-flex; align-items:center; gap:0.3rem; padding:0.4rem 0.75rem; font-size:0.82rem;">${samtaleIcons.audio(13)} ${sylObj.word}</button>
+                    <button type="button" class="mb-btn-secondary" id="mb-syl-slow" style="padding:0.4rem 0.65rem; font-size:0.82rem;">0,65×</button>
+                </div>
+            </div>
+        ` : '';
+
+        const sylStripHtml = hardWords.length > 0 ? `
+            <div class="mb-syl-strip">
+                <span class="mb-syl-strip-lbl">${isDa ? 'Knæk svært ord:' : 'Split hard word:'}</span>
+                ${hardWords.map(h => `
+                    <button type="button" class="mb-syl-word-btn ${activeSylWord === h.word ? 'active' : ''}" data-syl-pick="${h.word}">${h.syl.join('·')}</button>
+                `).join('')}
+            </div>
+            ${sylDrawerHtml}
+        ` : '';
 
         const formatPyramidLine = (count) => chunks.slice(0, count).map((c, idx) =>
             `<span style="color:${slotDefs[idx].textColor};">${c}</span>`
@@ -1732,6 +1879,8 @@ export function renderMinBoligView(container, navigateFn, extraData = {}) {
                 ${mbSub(`pz${task.num}_q`, 'mb-tr-sent', lang)}
             </div>
 
+            ${sylStripHtml}
+
             <div class="mb-pyramid-box" id="mb-pyr-box">
                 ${pyramidRowsHtml}
             </div>
@@ -1765,10 +1914,41 @@ export function renderMinBoligView(container, navigateFn, extraData = {}) {
 
         pyramidCard.querySelector('#mb-pyr-q-speak').onclick = () => speakBolig(task.q, 0.86);
 
+        pyramidCard.querySelectorAll('[data-syl-pick]').forEach(btn => {
+            btn.onclick = () => {
+                const picked = btn.dataset.sylPick;
+                if (activeSylWord === picked) {
+                    activeSylWord = null;
+                } else {
+                    activeSylWord = picked;
+                    activeSylStep = 1;
+                    speakBolig(picked, 0.78);
+                }
+                renderPyramid();
+            };
+        });
+        const sylClose = pyramidCard.querySelector('#mb-syl-close');
+        if (sylClose) sylClose.onclick = () => { activeSylWord = null; renderPyramid(); };
+        const sylNext = pyramidCard.querySelector('#mb-syl-next');
+        if (sylNext && sylObj) {
+            sylNext.onclick = () => {
+                activeSylStep = Math.min(sylObj.syl.length, activeSylStep + 1);
+                if (activeSylStep === sylObj.syl.length) speakBolig(sylObj.word, 0.82);
+                renderPyramid();
+            };
+        }
+        const sylReset = pyramidCard.querySelector('#mb-syl-reset');
+        if (sylReset) sylReset.onclick = () => { activeSylStep = 1; renderPyramid(); };
+        const sylSpeak = pyramidCard.querySelector('#mb-syl-speak');
+        if (sylSpeak && sylObj) sylSpeak.onclick = () => speakBolig(sylObj.word, 0.82);
+        const sylSlow = pyramidCard.querySelector('#mb-syl-slow');
+        if (sylSlow && sylObj) sylSlow.onclick = () => speakBolig(sylObj.word, 0.65);
+
         pyramidCard.querySelectorAll('[data-pyr-idx]').forEach(b => {
             b.onclick = () => {
                 pzIdx = Number(b.dataset.pyrIdx);
                 pyrStep = 0;
+                activeSylWord = null;
                 pzSlots = [null, null, null, null];
                 renderPyramid();
             };
@@ -1863,6 +2043,7 @@ export function renderMinBoligView(container, navigateFn, extraData = {}) {
             nextSentBtn.onclick = () => {
                 pzIdx = (pzIdx + 1) % BOLIG_PUZZLES.length;
                 pyrStep = 0;
+                activeSylWord = null;
                 pzSlots = [null, null, null, null];
                 renderPyramid();
             };

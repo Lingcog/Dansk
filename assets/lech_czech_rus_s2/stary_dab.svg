@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    
+  <linearGradient id="sdSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#8b333a"/>
+    <stop offset="50%" stop-color="#df7c47"/>
+    <stop offset="100%" stop-color="#f7cc78"/>
+  </linearGradient>
+  <linearGradient id="sdHill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#768848"/>
+    <stop offset="100%" stop-color="#3a4c2a"/>
+  </linearGradient>
+
+    <radialGradient id="parchmentVignette" cx="50%" cy="50%" r="72%">
+      <stop offset="68%" stop-color="#f6ead4" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#3b2a1a" stop-opacity="0.24"/>
+    </radialGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    
+  <rect width="800" height="600" fill="url(#sdSky)"/>
+  <circle cx="400" cy="360" r="190" fill="#ffe6a3" opacity="0.35"/>
+  <path d="M0,485 Q400,410 800,485 L800,600 L0,600 Z" fill="url(#sdHill)" stroke="#2c241b" stroke-width="2.4"/>
+
+  <!-- Monumental ancient oak centered -->
+  <g transform="translate(400, 492)">
+    <path d="M-56,28 C-42,-42 -36,-130 -48,-205 L48,-205 C36,-130 42,-42 58,28 C22,12 -22,12 -56,28 Z" fill="#5c3c24" stroke="#2c241b" stroke-width="3"/>
+    <path d="M-98,34 C-62,14 -44,-4 -32,-28 M102,34 C64,14 44,-4 32,-28 M-18,-35 C-14,-90 -16,-145 -22,-190 M16,-35 C12,-90 16,-145 22,-190" fill="none" stroke="#2c241b" stroke-width="2.6"/>
+    <path d="M-22,-180 L-125,-255 M22,-180 L125,-255 M0,-195 L0,-275" stroke="#5c3c24" stroke-width="22"/>
+    <path d="M-22,-180 L-125,-255 M22,-180 L125,-255" stroke="#2c241b" stroke-width="2.8"/>
+    <g stroke="#2c241b" stroke-width="2.8">
+      <circle cx="-152" cy="-265" r="84" fill="#2f4726"/>
+      <circle cx="152" cy="-265" r="84" fill="#2f4726"/>
+      <circle cx="-86" cy="-335" r="92" fill="#436333"/>
+      <circle cx="86" cy="-335" r="92" fill="#436333"/>
+      <circle cx="0" cy="-365" r="98" fill="#567a3f"/>
+      <circle cx="0" cy="-272" r="102" fill="#3f5d30"/>
+    </g>
+    <ellipse cx="-78" cy="-355" rx="52" ry="24" fill="#eba954" opacity="0.26"/>
+    <ellipse cx="78" cy="-355" rx="52" ry="24" fill="#eba954" opacity="0.22"/>
+  </g>
+
+    <rect x="0" y="0" width="800" height="600" fill="url(#parchmentVignette)" pointer-events="none"/>
+  </g>
+</svg>

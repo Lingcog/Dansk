@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    
+  <linearGradient id="rdSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#c6ddd9"/>
+    <stop offset="55%" stop-color="#f6e7c4"/>
+    <stop offset="100%" stop-color="#f3cf93"/>
+  </linearGradient>
+  <linearGradient id="rdMeadow" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#96b262"/>
+    <stop offset="100%" stop-color="#567238"/>
+  </linearGradient>
+
+    <radialGradient id="parchmentVignette" cx="50%" cy="50%" r="72%">
+      <stop offset="68%" stop-color="#f6ead4" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#3b2a1a" stop-opacity="0.24"/>
+    </radialGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    
+  <rect width="800" height="600" fill="url(#rdSky)"/>
+  <g transform="translate(180,82) scale(0.9)" opacity="0.72">
+    <path d="M-70,12 C-72,-4 -54,-16 -36,-12 C-28,-30 2,-36 22,-22 C38,-28 62,-18 64,0 C76,2 82,14 70,22 L-64,22 C-76,22 -78,14 -70,12 Z" fill="#fff7e8"/>
+  </g>
+  <g transform="translate(610,95) scale(1)" opacity="0.72">
+    <path d="M-70,12 C-72,-4 -54,-16 -36,-12 C-28,-30 2,-36 22,-22 C38,-28 62,-18 64,0 C76,2 82,14 70,22 L-64,22 C-76,22 -78,14 -70,12 Z" fill="#fff7e8"/>
+  </g>
+  <path d="M0,275 Q220,225 410,255 T800,260 L800,600 L0,600 Z" fill="#7c9a76" stroke="#2c241b" stroke-width="1.8"/>
+  <path d="M0,320 Q400,285 800,320 L800,600 L0,600 Z" fill="url(#rdMeadow)" stroke="#2c241b" stroke-width="2.2"/>
+
+  <!-- Three diverging dirt roads from bottom center -->
+  <path d="M330,600 C355,500 375,450 380,415 C300,375 185,345 45,320 L95,310 C225,335 335,365 395,392 C398,350 402,320 404,295 L428,295 C426,325 422,355 418,392 C485,365 595,338 715,314 L758,325 C635,350 515,382 435,418 C438,458 455,505 478,600 Z" fill="#dfc295" stroke="#2c241b" stroke-width="2.2"/>
+
+  <!-- Weathered wooden signpost with 3 blank arrows (ZERO text) -->
+  <g transform="translate(404, 412)">
+    <rect x="-7" y="-128" width="14" height="134" fill="#6f4a2c" stroke="#2c241b" stroke-width="2.2"/>
+    <polygon points="-8,-112 -68,-112 -82,-100 -68,-88 -8,-88" fill="#a87b4c" stroke="#2c241b" stroke-width="2"/>
+    <polygon points="8,-104 68,-104 82,-92 68,-80 8,-80" fill="#a87b4c" stroke="#2c241b" stroke-width="2"/>
+    <polygon points="-24,-128 0,-152 24,-128 12,-128 12,-112 -12,-112 -12,-128" fill="#b98a58" stroke="#2c241b" stroke-width="2"/>
+  </g>
+
+  <!-- Three brothers gesturing toward their paths -->
+  <g transform="translate(285,488) scale(1.15,1.15)">
+    
+    <path d="M-7,-24 L-9,0 M7,-24 L9,0" stroke="#4a3524" stroke-width="5.5"/>
+    <path d="M-12,-60 L12,-60 L16,-20 L-16,-20 Z" fill="#ece0c6" stroke="#2c241b" stroke-width="2"/>
+    <path d="M-14,-62 C-22,-42 -24,-18 -20,-6 L18,-6 C22,-20 20,-44 14,-62 Z" fill="#2f5d8a" stroke="#2c241b" stroke-width="2.2"/>
+    <line x1="-13" y1="-38" x2="13" y2="-38" stroke="#c89b44" stroke-width="3"/>
+    <path d="M-8,-56 L-36,-66" stroke="#2f5d8a" stroke-width="8"/><path d="M-8,-56 L-36,-66" stroke="#2c241b" stroke-width="2"/>
+    <path d="M8,-56 L18,-36" stroke="#2f5d8a" stroke-width="7"/><path d="M8,-56 L18,-36" stroke="#2c241b" stroke-width="2"/>
+    <circle cx="0" cy="-73" r="10.5" fill="#f1cfa8" stroke="#2c241b" stroke-width="2"/>
+    <path d="M-11,-74 C-10,-87 10,-87 11,-74 C6,-78 -6,-78 -11,-74 Z" fill="#6b4528" stroke="#2c241b" stroke-width="1.8"/>
+  </g>
+  <g transform="translate(395,515) scale(1.2,1.2)">
+    <line x1="20" y1="0" x2="24" y2="-92" stroke="#5b3b22" stroke-width="3.6"/><line x1="20" y1="0" x2="24" y2="-92" stroke="#2c241b" stroke-width="1.2"/>
+    <path d="M-7,-24 L-9,0 M7,-24 L9,0" stroke="#4a3524" stroke-width="5.5"/>
+    <path d="M-12,-60 L12,-60 L16,-20 L-16,-20 Z" fill="#f0e2c6" stroke="#2c241b" stroke-width="2"/>
+    <path d="M-14,-62 C-22,-42 -24,-18 -20,-6 L18,-6 C22,-20 20,-44 14,-62 Z" fill="#b83227" stroke="#2c241b" stroke-width="2.2"/>
+    <line x1="-13" y1="-38" x2="13" y2="-38" stroke="#c89b44" stroke-width="3"/>
+    <path d="M-8,-56 L-18,-34" stroke="#b83227" stroke-width="7"/><path d="M-8,-56 L-18,-34" stroke="#2c241b" stroke-width="2"/>
+    <path d="M8,-56 L26,-84" stroke="#b83227" stroke-width="8"/><path d="M8,-56 L26,-84" stroke="#2c241b" stroke-width="2"/>
+    <circle cx="0" cy="-73" r="10.5" fill="#f1cfa8" stroke="#2c241b" stroke-width="2"/>
+    <path d="M-11,-74 C-10,-87 10,-87 11,-74 C6,-78 -6,-78 -11,-74 Z" fill="#6b4528" stroke="#2c241b" stroke-width="1.8"/>
+  </g>
+  <g transform="translate(520,488) scale(1.15,1.15)">
+    
+    <path d="M-7,-24 L-9,0 M7,-24 L9,0" stroke="#4a3524" stroke-width="5.5"/>
+    <path d="M-12,-60 L12,-60 L16,-20 L-16,-20 Z" fill="#efe0be" stroke="#2c241b" stroke-width="2"/>
+    <path d="M-14,-62 C-22,-42 -24,-18 -20,-6 L18,-6 C22,-20 20,-44 14,-62 Z" fill="#3a6e4c" stroke="#2c241b" stroke-width="2.2"/>
+    <line x1="-13" y1="-38" x2="13" y2="-38" stroke="#c89b44" stroke-width="3"/>
+    <path d="M-8,-56 L-18,-34" stroke="#3a6e4c" stroke-width="7"/><path d="M-8,-56 L-18,-34" stroke="#2c241b" stroke-width="2"/>
+    <path d="M8,-56 L36,-66" stroke="#3a6e4c" stroke-width="8"/><path d="M8,-56 L36,-66" stroke="#2c241b" stroke-width="2"/>
+    <circle cx="0" cy="-73" r="10.5" fill="#f1cfa8" stroke="#2c241b" stroke-width="2"/>
+    <path d="M-11,-74 C-10,-87 10,-87 11,-74 C6,-78 -6,-78 -11,-74 Z" fill="#6b4528" stroke="#2c241b" stroke-width="1.8"/>
+  </g>
+
+  <g transform="translate(70,435) scale(0.9)">
+    <path d="M-16,4 C-13,-24 -12,-58 -15,-84 L15,-84 C12,-58 13,-24 18,4 C9,1 -9,1 -16,4 Z" fill="#6b492e" stroke="#2c241b" stroke-width="2.2"/>
+    <path d="M-24,6 C-14,0 -10,-6 -8,-14 M26,6 C15,0 10,-6 8,-14" fill="none" stroke="#2c241b" stroke-width="2"/>
+    <path d="M-6,-72 L-28,-96 M6,-74 L30,-94" stroke="#6b492e" stroke-width="7"/>
+    <path d="M-6,-72 L-28,-96 M6,-74 L30,-94" stroke="#2c241b" stroke-width="2"/>
+    <g stroke="#2c241b" stroke-width="2.2">
+      <circle cx="-46" cy="-102" r="34" fill="#39522e"/>
+      <circle cx="48" cy="-100" r="34" fill="#39522e"/>
+      <circle cx="-22" cy="-136" r="38" fill="#587a46"/>
+      <circle cx="26" cy="-134" r="38" fill="#587a46"/>
+      <circle cx="0" cy="-154" r="40" fill="#7fa15a"/>
+      <circle cx="-2" cy="-112" r="42" fill="#587a46"/>
+      <ellipse cx="-14" cy="-152" rx="22" ry="14" fill="#7fa15a" stroke="none" opacity="0.65"/>
+      <ellipse cx="22" cy="-132" rx="18" ry="12" fill="#7fa15a" stroke="none" opacity="0.5"/>
+    </g>
+  </g>
+  <g transform="translate(735,435) scale(0.9)">
+    <path d="M-16,4 C-13,-24 -12,-58 -15,-84 L15,-84 C12,-58 13,-24 18,4 C9,1 -9,1 -16,4 Z" fill="#6b492e" stroke="#2c241b" stroke-width="2.2"/>
+    <path d="M-24,6 C-14,0 -10,-6 -8,-14 M26,6 C15,0 10,-6 8,-14" fill="none" stroke="#2c241b" stroke-width="2"/>
+    <path d="M-6,-72 L-28,-96 M6,-74 L30,-94" stroke="#6b492e" stroke-width="7"/>
+    <path d="M-6,-72 L-28,-96 M6,-74 L30,-94" stroke="#2c241b" stroke-width="2"/>
+    <g stroke="#2c241b" stroke-width="2.2">
+      <circle cx="-46" cy="-102" r="34" fill="#39522e"/>
+      <circle cx="48" cy="-100" r="34" fill="#39522e"/>
+      <circle cx="-22" cy="-136" r="38" fill="#587a46"/>
+      <circle cx="26" cy="-134" r="38" fill="#587a46"/>
+      <circle cx="0" cy="-154" r="40" fill="#7fa15a"/>
+      <circle cx="-2" cy="-112" r="42" fill="#587a46"/>
+      <ellipse cx="-14" cy="-152" rx="22" ry="14" fill="#7fa15a" stroke="none" opacity="0.65"/>
+      <ellipse cx="22" cy="-132" rx="18" ry="12" fill="#7fa15a" stroke="none" opacity="0.5"/>
+    </g>
+  </g>
+
+    <rect x="0" y="0" width="800" height="600" fill="url(#parchmentVignette)" pointer-events="none"/>
+  </g>
+</svg>

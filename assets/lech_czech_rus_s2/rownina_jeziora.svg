@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    
+  <linearGradient id="rjSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#8b4d5a"/>
+    <stop offset="45%" stop-color="#e38d58"/>
+    <stop offset="100%" stop-color="#f9d48b"/>
+  </linearGradient>
+  <linearGradient id="rjLake" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f8ca7e"/>
+    <stop offset="55%" stop-color="#d88055"/>
+    <stop offset="100%" stop-color="#7c4b52"/>
+  </linearGradient>
+
+    <radialGradient id="parchmentVignette" cx="50%" cy="50%" r="72%">
+      <stop offset="68%" stop-color="#f6ead4" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#3b2a1a" stop-opacity="0.24"/>
+    </radialGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    
+  <rect width="800" height="600" fill="url(#rjSky)"/>
+  <circle cx="400" cy="245" r="54" fill="#fff2c2" opacity="0.9"/>
+  <g transform="translate(170,95) scale(0.95)" opacity="0.55">
+    <path d="M-70,12 C-72,-4 -54,-16 -36,-12 C-28,-30 2,-36 22,-22 C38,-28 62,-18 64,0 C76,2 82,14 70,22 L-64,22 C-76,22 -78,14 -70,12 Z" fill="#fbd29c"/>
+  </g>
+  <g transform="translate(620,110) scale(1)" opacity="0.5">
+    <path d="M-70,12 C-72,-4 -54,-16 -36,-12 C-28,-30 2,-36 22,-22 C38,-28 62,-18 64,0 C76,2 82,14 70,22 L-64,22 C-76,22 -78,14 -70,12 Z" fill="#fbd29c"/>
+  </g>
+  <!-- Flat fertile plains -->
+  <path d="M0,290 Q400,275 800,290 L800,600 L0,600 Z" fill="#6b7a4b" stroke="#2c241b" stroke-width="1.8"/>
+  <!-- Shimmering lakes -->
+  <ellipse cx="270" cy="365" rx="220" ry="34" fill="url(#rjLake)" stroke="#2c241b" stroke-width="2"/>
+  <ellipse cx="585" cy="435" rx="215" ry="38" fill="url(#rjLake)" stroke="#2c241b" stroke-width="2"/>
+  <ellipse cx="215" cy="495" rx="185" ry="32" fill="url(#rjLake)" stroke="#2c241b" stroke-width="2"/>
+  <path d="M180,362 L355,362 M505,432 L680,432 M145,492 L290,492" stroke="#fff2c2" stroke-width="2.6" opacity="0.8"/>
+  <!-- Distant oaks & reeds -->
+  <g transform="translate(105,318) scale(0.55)">
+    <path d="M-16,4 C-13,-24 -12,-58 -15,-84 L15,-84 C12,-58 13,-24 18,4 C9,1 -9,1 -16,4 Z" fill="#6b492e" stroke="#2c241b" stroke-width="2.2"/>
+    <path d="M-24,6 C-14,0 -10,-6 -8,-14 M26,6 C15,0 10,-6 8,-14" fill="none" stroke="#2c241b" stroke-width="2"/>
+    <path d="M-6,-72 L-28,-96 M6,-74 L30,-94" stroke="#6b492e" stroke-width="7"/>
+    <path d="M-6,-72 L-28,-96 M6,-74 L30,-94" stroke="#2c241b" stroke-width="2"/>
+    <g stroke="#2c241b" stroke-width="2.2">
+      <circle cx="-46" cy="-102" r="34" fill="#334625"/>
+      <circle cx="48" cy="-100" r="34" fill="#334625"/>
+      <circle cx="-22" cy="-136" r="38" fill="#4b6336"/>
+      <circle cx="26" cy="-134" r="38" fill="#4b6336"/>
+      <circle cx="0" cy="-154" r="40" fill="#6b8447"/>
+      <circle cx="-2" cy="-112" r="42" fill="#4b6336"/>
+      <ellipse cx="-14" cy="-152" rx="22" ry="14" fill="#6b8447" stroke="none" opacity="0.65"/>
+      <ellipse cx="22" cy="-132" rx="18" ry="12" fill="#6b8447" stroke="none" opacity="0.5"/>
+    </g>
+  </g>
+  <g transform="translate(695,322) scale(0.6)">
+    <path d="M-16,4 C-13,-24 -12,-58 -15,-84 L15,-84 C12,-58 13,-24 18,4 C9,1 -9,1 -16,4 Z" fill="#6b492e" stroke="#2c241b" stroke-width="2.2"/>
+    <path d="M-24,6 C-14,0 -10,-6 -8,-14 M26,6 C15,0 10,-6 8,-14" fill="none" stroke="#2c241b" stroke-width="2"/>
+    <path d="M-6,-72 L-28,-96 M6,-74 L30,-94" stroke="#6b492e" stroke-width="7"/>
+    <path d="M-6,-72 L-28,-96 M6,-74 L30,-94" stroke="#2c241b" stroke-width="2"/>
+    <g stroke="#2c241b" stroke-width="2.2">
+      <circle cx="-46" cy="-102" r="34" fill="#334625"/>
+      <circle cx="48" cy="-100" r="34" fill="#334625"/>
+      <circle cx="-22" cy="-136" r="38" fill="#4b6336"/>
+      <circle cx="26" cy="-134" r="38" fill="#4b6336"/>
+      <circle cx="0" cy="-154" r="40" fill="#6b8447"/>
+      <circle cx="-2" cy="-112" r="42" fill="#4b6336"/>
+      <ellipse cx="-14" cy="-152" rx="22" ry="14" fill="#6b8447" stroke="none" opacity="0.65"/>
+      <ellipse cx="22" cy="-132" rx="18" ry="12" fill="#6b8447" stroke="none" opacity="0.5"/>
+    </g>
+  </g>
+  <!-- Foreground reeds -->
+  <path d="M40,600 L48,510 M58,600 L52,520 M72,600 L82,505 M725,600 L718,515 M745,600 L752,502 M762,600 L758,522" stroke="#303d22" stroke-width="3.2"/>
+  <ellipse cx="48" cy="512" rx="4" ry="12" fill="#5b3a22"/>
+  <ellipse cx="82" cy="508" rx="4" ry="12" fill="#5b3a22"/>
+  <ellipse cx="752" cy="505" rx="4" ry="12" fill="#5b3a22"/>
+
+    <rect x="0" y="0" width="800" height="600" fill="url(#parchmentVignette)" pointer-events="none"/>
+  </g>
+</svg>

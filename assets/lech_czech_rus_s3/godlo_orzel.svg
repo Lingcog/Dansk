@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    
+  <linearGradient id="goBg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f6ead0"/>
+    <stop offset="100%" stop-color="#e5cda1"/>
+  </linearGradient>
+  <linearGradient id="goShield" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#cf3028"/>
+    <stop offset="100%" stop-color="#8f1b18"/>
+  </linearGradient>
+
+    <radialGradient id="parchmentVignette" cx="50%" cy="50%" r="72%">
+      <stop offset="68%" stop-color="#f6ead4" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#3b2a1a" stop-opacity="0.24"/>
+    </radialGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    
+  <rect width="800" height="600" fill="url(#goBg)"/>
+  <!-- Decorative oak branch across the top -->
+  <path d="M80,92 Q400,56 720,92" fill="none" stroke="#5d3d23" stroke-width="14"/>
+  <path d="M80,92 Q400,56 720,92" fill="none" stroke="#2c241b" stroke-width="2.4"/>
+  <!-- Oak leaves & golden acorns framing the shield -->
+  <g stroke="#2c241b" stroke-width="2.2">
+    <ellipse cx="160" cy="112" rx="34" ry="18" transform="rotate(-25 160 112)" fill="#5c7e42"/>
+    <ellipse cx="215" cy="84" rx="30" ry="16" transform="rotate(15 215 84)" fill="#779a52"/>
+    <ellipse cx="640" cy="112" rx="34" ry="18" transform="rotate(25 640 112)" fill="#5c7e42"/>
+    <ellipse cx="585" cy="84" rx="30" ry="16" transform="rotate(-15 585 84)" fill="#779a52"/>
+  </g>
+  <!-- Heraldic crimson shield with golden border -->
+  <path d="M220,120 L580,120 L580,320 C580,455 465,525 400,552 C335,525 220,455 220,320 Z" fill="url(#goShield)" stroke="#d9a441" stroke-width="10"/>
+  <path d="M220,120 L580,120 L580,320 C580,455 465,525 400,552 C335,525 220,455 220,320 Z" fill="none" stroke="#2c241b" stroke-width="3"/>
+  <!-- Small golden crown above eagle -->
+  <path d="M366,184 L374,154 L390,172 L400,148 L410,172 L426,154 L434,184 Z" fill="#f0bd4f" stroke="#2c241b" stroke-width="2.2"/>
+  <!-- Crisp symmetrical White Eagle inside the shield -->
+  <g transform="translate(400,315) rotate(0) scale(1.55)">
+    <!-- Left wing -->
+    <path d="M-8,-6 C-38,-44 -86,-56 -116,-36 C-98,-26 -86,-22 -74,-18 C-92,-12 -106,-4 -112,8 C-90,4 -74,0 -60,-2 C-76,10 -86,20 -88,30 C-66,22 -42,10 -12,4 Z" fill="#fffdf8" stroke="#2c241b" stroke-width="2.4"/>
+    <!-- Right wing -->
+    <path d="M8,-6 C38,-44 86,-56 116,-36 C98,-26 86,-22 74,-18 C92,-12 106,-4 112,8 C90,4 74,0 60,-2 C76,10 86,20 88,30 C66,22 42,10 12,4 Z" fill="#fffdf8" stroke="#2c241b" stroke-width="2.4"/>
+    <!-- Wing feather accent lines -->
+    <path d="M-24,-10 C-52,-26 -78,-32 -100,-30 M-22,-2 C-48,-12 -74,-12 -96,-4 M-18,4 C-42,6 -62,12 -78,20" fill="none" stroke="#c9bfb0" stroke-width="1.8"/>
+    <path d="M24,-10 C52,-26 78,-32 100,-30 M22,-2 C48,-12 74,-12 96,-4 M18,4 C42,6 62,12 78,20" fill="none" stroke="#c9bfb0" stroke-width="1.8"/>
+    <!-- Tail -->
+    <path d="M-12,18 L-24,52 L-8,46 L0,56 L8,46 L24,52 L12,18 Z" fill="#fffdf8" stroke="#2c241b" stroke-width="2.2"/>
+    <!-- Body -->
+    <ellipse cx="0" cy="4" rx="16" ry="22" fill="#fffdf8" stroke="#2c241b" stroke-width="2.4"/>
+    <!-- Neck & head -->
+    <path d="M-8,-14 C-10,-32 -4,-42 4,-42 C12,-42 15,-34 12,-24 C10,-18 8,-14 8,-14 Z" fill="#fffdf8" stroke="#2c241b" stroke-width="2.2"/>
+    <!-- Golden beak -->
+    <path d="M10,-36 C19,-36 24,-31 20,-26 C16,-28 12,-28 10,-28 Z" fill="#e5a93c" stroke="#2c241b" stroke-width="1.8"/>
+    <!-- Eye -->
+    <circle cx="5" cy="-34" r="2.2" fill="#2c241b"/>
+    <!-- Talons -->
+    <path d="M-7,22 L-14,34 M-14,34 L-20,36 M-14,34 L-12,40 M7,22 L14,34 M14,34 L20,36 M14,34 L12,40" stroke="#e5a93c" stroke-width="2.8"/>
+    <path d="M-7,22 L-14,34 M7,22 L14,34" stroke="#2c241b" stroke-width="1"/>
+  </g>
+
+    <rect x="0" y="0" width="800" height="600" fill="url(#parchmentVignette)" pointer-events="none"/>
+  </g>
+</svg>

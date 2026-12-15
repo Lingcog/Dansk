@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    
+  <linearGradient id="hdSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#9cc0cf"/>
+    <stop offset="48%" stop-color="#f5e3be"/>
+    <stop offset="100%" stop-color="#f6c77c"/>
+  </linearGradient>
+  <radialGradient id="hdGlow" cx="50%" cy="44%" r="42%">
+    <stop offset="0%" stop-color="#fff9df" stop-opacity="0.9"/>
+    <stop offset="100%" stop-color="#f6c77c" stop-opacity="0"/>
+  </radialGradient>
+
+    <radialGradient id="parchmentVignette" cx="50%" cy="50%" r="72%">
+      <stop offset="68%" stop-color="#f6ead4" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#3b2a1a" stop-opacity="0.24"/>
+    </radialGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    
+  <rect width="800" height="600" fill="url(#hdSky)"/>
+  <circle cx="400" cy="260" r="240" fill="url(#hdGlow)"/>
+  <circle cx="400" cy="248" r="46" fill="#fff8dc"/>
+  <g transform="translate(160,105) scale(0.9)" opacity="0.72">
+    <path d="M-70,12 C-72,-4 -54,-16 -36,-12 C-28,-30 2,-36 22,-22 C38,-28 62,-18 64,0 C76,2 82,14 70,22 L-64,22 C-76,22 -78,14 -70,12 Z" fill="#fff7e8"/>
+  </g>
+  <g transform="translate(640,102) scale(0.95)" opacity="0.72">
+    <path d="M-70,12 C-72,-4 -54,-16 -36,-12 C-28,-30 2,-36 22,-22 C38,-28 62,-18 64,0 C76,2 82,14 70,22 L-64,22 C-76,22 -78,14 -70,12 Z" fill="#fff7e8"/>
+  </g>
+  <!-- Three birds soaring toward three horizons -->
+  <path d="M193.2,178.6 Q202.8,166.6 210,175 Q217.2,166.6 226.8,178.6" fill="none" stroke="#2c241b" stroke-width="2"/>
+  <path d="M381.8,148.9 Q392.2,135.9 400,145 Q407.8,135.9 418.2,148.9" fill="none" stroke="#2c241b" stroke-width="2"/>
+  <path d="M578.2,178.6 Q587.8,166.6 595,175 Q602.2,166.6 611.8,178.6" fill="none" stroke="#2c241b" stroke-width="2"/>
+  <!-- Left misty hills, center green valley, right golden plains -->
+  <path d="M0,335 Q160,265 340,320 L340,600 L0,600 Z" fill="#7d9891" stroke="#2c241b" stroke-width="1.8"/>
+  <path d="M460,325 Q640,295 800,320 L800,600 L460,600 Z" fill="#d9b76a" stroke="#2c241b" stroke-width="1.8"/>
+  <path d="M240,340 Q400,305 560,340 L620,600 L180,600 Z" fill="#7c9f5b" stroke="#2c241b" stroke-width="1.8"/>
+  <!-- Silver river in the center valley -->
+  <path d="M392,324 C365,365 445,395 405,455 L442,455 C478,395 398,365 415,324 Z" fill="#8dc0cd" stroke="#2c241b" stroke-width="1.6"/>
+  <!-- Foreground overlook ridge -->
+  <path d="M0,470 Q400,420 800,470 L800,600 L0,600 Z" fill="#516d39" stroke="#2c241b" stroke-width="2.4"/>
+  <g transform="translate(75,555) scale(0.95)">
+    <path d="M-16,4 C-13,-24 -12,-58 -15,-84 L15,-84 C12,-58 13,-24 18,4 C9,1 -9,1 -16,4 Z" fill="#6b492e" stroke="#2c241b" stroke-width="2.2"/>
+    <path d="M-24,6 C-14,0 -10,-6 -8,-14 M26,6 C15,0 10,-6 8,-14" fill="none" stroke="#2c241b" stroke-width="2"/>
+    <path d="M-6,-72 L-28,-96 M6,-74 L30,-94" stroke="#6b492e" stroke-width="7"/>
+    <path d="M-6,-72 L-28,-96 M6,-74 L30,-94" stroke="#2c241b" stroke-width="2"/>
+    <g stroke="#2c241b" stroke-width="2.2">
+      <circle cx="-46" cy="-102" r="34" fill="#39522e"/>
+      <circle cx="48" cy="-100" r="34" fill="#39522e"/>
+      <circle cx="-22" cy="-136" r="38" fill="#587a46"/>
+      <circle cx="26" cy="-134" r="38" fill="#587a46"/>
+      <circle cx="0" cy="-154" r="40" fill="#7fa15a"/>
+      <circle cx="-2" cy="-112" r="42" fill="#587a46"/>
+      <ellipse cx="-14" cy="-152" rx="22" ry="14" fill="#7fa15a" stroke="none" opacity="0.65"/>
+      <ellipse cx="22" cy="-132" rx="18" ry="12" fill="#7fa15a" stroke="none" opacity="0.5"/>
+    </g>
+  </g>
+  <g transform="translate(725,555) scale(0.95)">
+    <path d="M-16,4 C-13,-24 -12,-58 -15,-84 L15,-84 C12,-58 13,-24 18,4 C9,1 -9,1 -16,4 Z" fill="#6b492e" stroke="#2c241b" stroke-width="2.2"/>
+    <path d="M-24,6 C-14,0 -10,-6 -8,-14 M26,6 C15,0 10,-6 8,-14" fill="none" stroke="#2c241b" stroke-width="2"/>
+    <path d="M-6,-72 L-28,-96 M6,-74 L30,-94" stroke="#6b492e" stroke-width="7"/>
+    <path d="M-6,-72 L-28,-96 M6,-74 L30,-94" stroke="#2c241b" stroke-width="2"/>
+    <g stroke="#2c241b" stroke-width="2.2">
+      <circle cx="-46" cy="-102" r="34" fill="#39522e"/>
+      <circle cx="48" cy="-100" r="34" fill="#39522e"/>
+      <circle cx="-22" cy="-136" r="38" fill="#587a46"/>
+      <circle cx="26" cy="-134" r="38" fill="#587a46"/>
+      <circle cx="0" cy="-154" r="40" fill="#7fa15a"/>
+      <circle cx="-2" cy="-112" r="42" fill="#587a46"/>
+      <ellipse cx="-14" cy="-152" rx="22" ry="14" fill="#7fa15a" stroke="none" opacity="0.65"/>
+      <ellipse cx="22" cy="-132" rx="18" ry="12" fill="#7fa15a" stroke="none" opacity="0.5"/>
+    </g>
+  </g>
+
+    <rect x="0" y="0" width="800" height="600" fill="url(#parchmentVignette)" pointer-events="none"/>
+  </g>
+</svg>

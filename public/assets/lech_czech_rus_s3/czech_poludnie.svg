@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    
+  <linearGradient id="cpSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#9dc3d4"/>
+    <stop offset="55%" stop-color="#f4e6c6"/>
+    <stop offset="100%" stop-color="#f7d08a"/>
+  </linearGradient>
+  <linearGradient id="cpHill1" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#8eab69"/>
+    <stop offset="100%" stop-color="#5a7c45"/>
+  </linearGradient>
+  <linearGradient id="cpHill2" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#9eb763"/>
+    <stop offset="100%" stop-color="#607e3d"/>
+  </linearGradient>
+
+    <radialGradient id="parchmentVignette" cx="50%" cy="50%" r="72%">
+      <stop offset="68%" stop-color="#f6ead4" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#3b2a1a" stop-opacity="0.24"/>
+    </radialGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    
+  <rect width="800" height="600" fill="url(#cpSky)"/>
+  <circle cx="620" cy="145" r="46" fill="#fff7da"/>
+  <g transform="translate(185,92) scale(0.95)" opacity="0.72">
+    <path d="M-70,12 C-72,-4 -54,-16 -36,-12 C-28,-30 2,-36 22,-22 C38,-28 62,-18 64,0 C76,2 82,14 70,22 L-64,22 C-76,22 -78,14 -70,12 Z" fill="#fff7e8"/>
+  </g>
+  <g transform="translate(475,82) scale(0.85)" opacity="0.72">
+    <path d="M-70,12 C-72,-4 -54,-16 -36,-12 C-28,-30 2,-36 22,-22 C38,-28 62,-18 64,0 C76,2 82,14 70,22 L-64,22 C-76,22 -78,14 -70,12 Z" fill="#fff7e8"/>
+  </g>
+  <!-- Rolling sunlit southern hills -->
+  <path d="M0,310 Q180,225 390,285 T800,275 L800,600 L0,600 Z" fill="url(#cpHill1)" stroke="#2c241b" stroke-width="2"/>
+  <path d="M0,400 Q260,335 510,385 T800,375 L800,600 L0,600 Z" fill="url(#cpHill2)" stroke="#2c241b" stroke-width="2.2"/>
+  <!-- Winding valley river -->
+  <path d="M470,295 C415,328 530,365 445,425 L498,425 C578,365 462,328 502,295 Z" fill="#82b8c7" stroke="#2c241b" stroke-width="1.6"/>
+  <!-- Sunlit hilltop settlement in distance -->
+  <g transform="translate(215, 286) scale(0.72)">
+    <g transform="translate(-36,0) scale(1)">
+    <rect x="-26" y="-28" width="52" height="30" fill="#b48453" stroke="#2c241b" stroke-width="2"/>
+    <line x1="-26" y1="-20" x2="26" y2="-20" stroke="#2c241b" stroke-width="1.2"/>
+    <line x1="-26" y1="-12" x2="26" y2="-12" stroke="#2c241b" stroke-width="1.2"/>
+    <line x1="-26" y1="-4" x2="26" y2="-4" stroke="#2c241b" stroke-width="1.2"/>
+    <rect x="-7" y="-16" width="14" height="18" fill="#5b3b22" stroke="#2c241b" stroke-width="1.8"/>
+    <rect x="11" y="-20" width="9" height="9" fill="#f7cf73" stroke="#2c241b" stroke-width="1.6"/>
+    <polygon points="-34,-26 0,-54 34,-26" fill="#4f6d8a" stroke="#2c241b" stroke-width="2.2"/>
+  </g>
+    <g transform="translate(36,6) scale(0.95)">
+    <rect x="-26" y="-28" width="52" height="30" fill="#b48453" stroke="#2c241b" stroke-width="2"/>
+    <line x1="-26" y1="-20" x2="26" y2="-20" stroke="#2c241b" stroke-width="1.2"/>
+    <line x1="-26" y1="-12" x2="26" y2="-12" stroke="#2c241b" stroke-width="1.2"/>
+    <line x1="-26" y1="-4" x2="26" y2="-4" stroke="#2c241b" stroke-width="1.2"/>
+    <rect x="-7" y="-16" width="14" height="18" fill="#5b3b22" stroke="#2c241b" stroke-width="1.8"/>
+    <rect x="11" y="-20" width="9" height="9" fill="#f7cf73" stroke="#2c241b" stroke-width="1.6"/>
+    <polygon points="-34,-26 0,-54 34,-26" fill="#4f6d8a" stroke="#2c241b" stroke-width="2.2"/>
+  </g>
+  </g>
+  <!-- Foreground ridge with Czech in blue cloak & followers -->
+  <path d="M0,490 Q400,445 800,505 L800,600 L0,600 Z" fill="#5b7a3d" stroke="#2c241b" stroke-width="2.4"/>
+  <g transform="translate(180,520) scale(0.92,0.92)">
+    <!-- Ox / horse silhouette -->
+    <g transform="translate(86, -2)">
+      <ellipse cx="0" cy="-22" rx="22" ry="12" fill="#8b6240" stroke="#2c241b" stroke-width="2"/>
+      <circle cx="22" cy="-30" r="8" fill="#8b6240" stroke="#2c241b" stroke-width="2"/>
+      <path d="M24,-36 C28,-42 32,-42 30,-35" fill="none" stroke="#e9dcc4" stroke-width="2.2"/>
+      <line x1="-14" y1="-12" x2="-16" y2="2" stroke="#2c241b" stroke-width="3.2"/>
+      <line x1="-4" y1="-10" x2="-4" y2="2" stroke="#2c241b" stroke-width="3.2"/>
+      <line x1="10" y1="-12" x2="12" y2="2" stroke="#2c241b" stroke-width="3.2"/>
+      <line x1="18" y1="-12" x2="20" y2="2" stroke="#2c241b" stroke-width="3.2"/>
+      <line x1="-20" y1="-22" x2="-42" y2="-18" stroke="#5a3a22" stroke-width="3"/>
+    </g>
+    <!-- Canvas hood -->
+    <path d="M-48,-24 C-48,-72 44,-72 44,-24 Z" fill="#f2e6cf" stroke="#2c241b" stroke-width="2.2"/>
+    <path d="M-24,-66 C-22,-48 -22,-34 -22,-24 M0,-70 C0,-50 0,-34 0,-24 M24,-66 C22,-48 22,-34 22,-24" fill="none" stroke="#c8b392" stroke-width="1.8"/>
+    <!-- Wooden bed -->
+    <rect x="-52" y="-26" width="100" height="16" rx="2" fill="#7c5231" stroke="#2c241b" stroke-width="2.2"/>
+    <line x1="-50" y1="-18" x2="46" y2="-18" stroke="#2c241b" stroke-width="1.4"/>
+    <!-- Wheels -->
+    <g transform="translate(-30,-8)">
+      <circle r="15" fill="#9a693f" stroke="#2c241b" stroke-width="2.4"/>
+      <circle r="11" fill="#e5d3b3" stroke="#2c241b" stroke-width="1.6"/>
+      <circle r="3" fill="#2c241b"/>
+      <line x1="-11" y1="0" x2="11" y2="0" stroke="#2c241b" stroke-width="1.5"/>
+      <line x1="0" y1="-11" x2="0" y2="11" stroke="#2c241b" stroke-width="1.5"/>
+      <line x1="-8" y1="-8" x2="8" y2="8" stroke="#2c241b" stroke-width="1.5"/>
+      <line x1="8" y1="-8" x2="-8" y2="8" stroke="#2c241b" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(26,-8)">
+      <circle r="15" fill="#9a693f" stroke="#2c241b" stroke-width="2.4"/>
+      <circle r="11" fill="#e5d3b3" stroke="#2c241b" stroke-width="1.6"/>
+      <circle r="3" fill="#2c241b"/>
+      <line x1="-11" y1="0" x2="11" y2="0" stroke="#2c241b" stroke-width="1.5"/>
+      <line x1="0" y1="-11" x2="0" y2="11" stroke="#2c241b" stroke-width="1.5"/>
+      <line x1="-8" y1="-8" x2="8" y2="8" stroke="#2c241b" stroke-width="1.5"/>
+      <line x1="8" y1="-8" x2="-8" y2="8" stroke="#2c241b" stroke-width="1.5"/>
+    </g>
+  </g>
+  <g transform="translate(445,535) scale(1.35,1.35)">
+    <line x1="20" y1="0" x2="24" y2="-92" stroke="#5b3b22" stroke-width="3.6"/><line x1="20" y1="0" x2="24" y2="-92" stroke="#2c241b" stroke-width="1.2"/>
+    <path d="M-7,-24 L-9,0 M7,-24 L9,0" stroke="#4a3524" stroke-width="5.5"/>
+    <path d="M-12,-60 L12,-60 L16,-20 L-16,-20 Z" fill="#ece0c6" stroke="#2c241b" stroke-width="2"/>
+    <path d="M-14,-62 C-22,-42 -24,-18 -20,-6 L18,-6 C22,-20 20,-44 14,-62 Z" fill="#2f5d8a" stroke="#2c241b" stroke-width="2.2"/>
+    <line x1="-13" y1="-38" x2="13" y2="-38" stroke="#c89b44" stroke-width="3"/>
+    <path d="M-8,-56 L-36,-66" stroke="#2f5d8a" stroke-width="8"/><path d="M-8,-56 L-36,-66" stroke="#2c241b" stroke-width="2"/>
+    <path d="M8,-56 L18,-36" stroke="#2f5d8a" stroke-width="7"/><path d="M8,-56 L18,-36" stroke="#2c241b" stroke-width="2"/>
+    <circle cx="0" cy="-73" r="10.5" fill="#f1cfa8" stroke="#2c241b" stroke-width="2"/>
+    <path d="M-11,-74 C-10,-87 10,-87 11,-74 C6,-78 -6,-78 -11,-74 Z" fill="#6b4528" stroke="#2c241b" stroke-width="1.8"/>
+  </g>
+  <g transform="translate(365,545) scale(1,1)">
+    
+    <path d="M-7,-24 L-9,0 M7,-24 L9,0" stroke="#4a3524" stroke-width="5.5"/>
+    <path d="M-12,-60 L12,-60 L16,-20 L-16,-20 Z" fill="#ece0c6" stroke="#2c241b" stroke-width="2"/>
+    <path d="M-14,-62 C-22,-42 -24,-18 -20,-6 L18,-6 C22,-20 20,-44 14,-62 Z" fill="#5a7852" stroke="#2c241b" stroke-width="2.2"/>
+    <line x1="-13" y1="-38" x2="13" y2="-38" stroke="#c89b44" stroke-width="3"/>
+    <path d="M-8,-56 L-18,-34" stroke="#5a7852" stroke-width="7"/><path d="M-8,-56 L-18,-34" stroke="#2c241b" stroke-width="2"/>
+    <path d="M8,-56 L18,-36" stroke="#5a7852" stroke-width="7"/><path d="M8,-56 L18,-36" stroke="#2c241b" stroke-width="2"/>
+    <circle cx="0" cy="-73" r="10.5" fill="#f1cfa8" stroke="#2c241b" stroke-width="2"/>
+    <path d="M-11,-74 C-10,-87 10,-87 11,-74 C6,-78 -6,-78 -11,-74 Z" fill="#6b4528" stroke="#2c241b" stroke-width="1.8"/>
+  </g>
+  <g transform="translate(715,555) scale(1.05)">
+    <path d="M-16,4 C-13,-24 -12,-58 -15,-84 L15,-84 C12,-58 13,-24 18,4 C9,1 -9,1 -16,4 Z" fill="#6b492e" stroke="#2c241b" stroke-width="2.2"/>
+    <path d="M-24,6 C-14,0 -10,-6 -8,-14 M26,6 C15,0 10,-6 8,-14" fill="none" stroke="#2c241b" stroke-width="2"/>
+    <path d="M-6,-72 L-28,-96 M6,-74 L30,-94" stroke="#6b492e" stroke-width="7"/>
+    <path d="M-6,-72 L-28,-96 M6,-74 L30,-94" stroke="#2c241b" stroke-width="2"/>
+    <g stroke="#2c241b" stroke-width="2.2">
+      <circle cx="-46" cy="-102" r="34" fill="#39522e"/>
+      <circle cx="48" cy="-100" r="34" fill="#39522e"/>
+      <circle cx="-22" cy="-136" r="38" fill="#587a46"/>
+      <circle cx="26" cy="-134" r="38" fill="#587a46"/>
+      <circle cx="0" cy="-154" r="40" fill="#7fa15a"/>
+      <circle cx="-2" cy="-112" r="42" fill="#587a46"/>
+      <ellipse cx="-14" cy="-152" rx="22" ry="14" fill="#7fa15a" stroke="none" opacity="0.65"/>
+      <ellipse cx="22" cy="-132" rx="18" ry="12" fill="#7fa15a" stroke="none" opacity="0.5"/>
+    </g>
+  </g>
+
+    <rect x="0" y="0" width="800" height="600" fill="url(#parchmentVignette)" pointer-events="none"/>
+  </g>
+</svg>

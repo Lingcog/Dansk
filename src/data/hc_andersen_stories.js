@@ -9995,9 +9995,9 @@ export const hcAndersenStories = [
                 "id": "gr1_adv4",
                 "diagramFocus": "grad_maade",
                 "line": 3,
-                "badge": "4/10 · Grad foran adjektiv (så / helt)",
-                "prompt": "Gradsord som **meget** og **ret** skruer op for styrken foran et adjektiv (*meget stort*). Hvilke to ord fra scenen passer i sætningen? »Det var ___ vidunderligt i stuen, og træet blev ___ vredt over haren.«",
-                "promptEn": "Degree words like **meget** and **ret** intensify an adjective (*meget stort*). Which two words from Scene 1 fit: »Det var ___ vidunderligt i stuen, og træet blev ___ vredt over haren.«?",
+                "badge": "4/10 · Grad foran adjektiv (nutid)",
+                "prompt": "I eventyret skruer **helt** og **så** op for styrken foran et adjektiv (*helt vidunderligt*, *så vredt*). Brug mønstret i Sofies hverdag: »Stuen er ___ kold i morges, og Sofie er ___ træt af radiatoren.«",
+                "promptEn": "In the fairy tale, **helt** and **så** intensify an adjective (*helt vidunderligt*, *så vredt*). Use the pattern in Sofie's everyday life: »Stuen er ___ kold i morges, og Sofie er ___ træt af radiatoren.«",
                 "options": [
                   "helt … så",
                   "ofte … ind",
@@ -10005,16 +10005,16 @@ export const hcAndersenStories = [
                   "spændt … ikke"
                 ],
                 "correct": 0,
-                "explanation": "**helt vidunderligt** og **så vredt** forstærker begge adjektivet efter dem.",
-                "explanationEn": "**helt** (completely) in **helt vidunderligt** (completely wonderful) and **så** (so) in **så vredt** (so angry) both intensify the following adjective."
+                "explanation": "**helt kold** og **så træt** forstærker begge adjektivet efter dem — præcis som i eventyret.",
+                "explanationEn": "**helt** (completely) in **helt kold** (completely cold) and **så** (so) in **så træt** (so tired) both intensify the following adjective."
               },
               {
                 "id": "gr1_adv6",
                 "diagramFocus": "grad_maade",
                 "line": 9,
-                "badge": "5/10 · Måde (hvordan?)",
-                "prompt": "Grantræet ville meget gerne høre, hvad der skete med træerne i stuen. Hvilket ord beskriver *hvordan* det spurgte? »Grantræet spurgte ___: 'Hvad sker der så?'«",
-                "promptEn": "**Grantræet** was eager to hear what happened to the trees in the parlor. Which word describes *how* it asked: »Grantræet spurgte ___: 'Hvad sker der så?'«?",
+                "badge": "5/10 · Måde (hvordan? · nutid)",
+                "prompt": "I eventyret beskriver et mådesadverbium, *hvordan* træet spurgte (*spurgte spændt*). Hvilket ord beskriver, hvordan Nadia reagerer, da hun venter på svar om et nyt job? »Nadia åbner mailen ___ og læser svaret.«",
+                "promptEn": "In the fairy tale, a manner adverb describes *how* the tree asked. Which word describes how Nadia reacts while waiting for news about a new job? »Nadia åbner mailen ___ og læser svaret.«",
                 "options": [
                   "spændt",
                   "ofte",
@@ -10022,16 +10022,16 @@ export const hcAndersenStories = [
                   "slet ikke"
                 ],
                 "correct": 0,
-                "explanation": "**spændt** beskriver måden, træet spurgte på (*hvordan?*).",
-                "explanationEn": "**spændt** (eagerly / excitedly) describes the manner in which the tree asked (*how?*)."
+                "explanation": "**spændt** beskriver måden, Nadia åbner mailen på (*hvordan?*).",
+                "explanationEn": "**spændt** (eagerly / excitedly) describes the manner in which Nadia opens the email (*how?*)."
               },
               {
                 "id": "gr1_adv5",
                 "diagramFocus": "smaaord",
                 "line": 3,
-                "badge": "6/10 · Småord: slet ikke",
-                "prompt": "Grantræet tænkte overhovedet ikke (0 %) på solen. Hvilket udtryk forstærker nægtelsen? »Det tænkte ___ på den varme sol.«",
-                "promptEn": "**Grantræet** did not think of the sun at all (0 %). Which expression strengthens the negation in: »Det tænkte ___ på den varme sol.«?",
+                "badge": "6/10 · Småord: slet ikke (nutid)",
+                "prompt": "I eventyret forstærker et udtryk nægtelsen helt ned til 0 %. Brug samme mønster om Sofies radiator: »Radiatoren i stuen virker ___ i dag — den er iskold.«",
+                "promptEn": "In the fairy tale, an expression intensifies negation all the way to 0 %. Use the same pattern about Sofie's radiator: »Radiatoren i stuen virker ___ i dag — den er iskold.«",
                 "options": [
                   "slet ikke",
                   "ofte",
@@ -10039,78 +10039,90 @@ export const hcAndersenStories = [
                   "spændt"
                 ],
                 "correct": 0,
-                "explanation": "**slet ikke** forstærker *ikke* til *overhovedet ikke* (0 %).",
-                "explanationEn": "**slet ikke** (not at all) intensifies *ikke* (not) to 0 %."
+                "explanation": "**slet ikke** forstærker *ikke* til *overhovedet ikke* (0 %) — radiatoren virker overhovedet ikke.",
+                "explanationEn": "**slet ikke** (not at all) intensifies *ikke* (not) to 0 % — the radiator does not work at all."
               },
               {
                 "id": "gr1_adv1",
                 "diagramFocus": "sted",
                 "line": 9,
                 "visualAnchor": "gr_s1_ind_varm_stue",
-                "badge": "7/10 · Sted: ind vs. inde",
-                "prompt": "På dansk viser kort form bevægelse (*ud, op*), mens lang form med **-e** viser, at man allerede er der (*ude, oppe*). Udfyld med *ind / inde*: »Træet bliver sat ___ i stuen, og om aftenen står det ___ i stuen.«",
-                "promptEn": "In Danish, the short form shows movement (*ud, op*), while the long form with **-e** shows you are already there (*ude, oppe*). Fill in with *ind / inde*: »Træet bliver sat ___ i stuen, og om aftenen står det ___ i stuen.«",
+                "badge": "7/10 · Sted: ud vs. ude (nutid)",
+                "prompt": "I eventyret viser kort form bevægelse (*sat ind*), mens lang form med **-e** viser, at man allerede er der (*står inde*). Brug reglen om Emil efter sprogskole: »Emil går ___ i parken efter skole, og nu sidder han ___ under de høje træer.«",
+                "promptEn": "In the fairy tale, the short form shows movement (*sat ind*), while the long form with **-e** shows you are already there (*står inde*). Apply the rule to Emil after language school: »Emil går ___ i parken efter skole, og nu sidder han ___ under de høje træer.«",
                 "options": [
-                  "ind … inde",
-                  "inde … ind",
-                  "ind … ind",
-                  "inde … inde"
+                  "ud … ude",
+                  "ude … ud",
+                  "ud … ud",
+                  "ude … ude"
                 ],
                 "correct": 0,
-                "explanation": "Først bevægelse (**sat ind** i stuen), derefter stilstand (**står inde** i stuen).",
-                "explanationEn": "First movement (**sat ind** = placed inside/into the parlor), then static location (**står inde** = stands inside the parlor)."
+                "explanation": "Først bevægelse (**går ud** i parken), derefter stilstand (**sidder ude** under træerne).",
+                "explanationEn": "First movement (**går ud** = goes out into the park), then static location (**sidder ude** = sits outside under the trees)."
               },
               {
                 "id": "gr1_adv8",
                 "diagramFocus": "sted_grad",
                 "line": 7,
                 "visualAnchor": "gr_s1_hvert_aar_voksede",
-                "badge": "8/10 · Nuancering: lige & lidt",
-                "prompt": "**lidt** dæmper en sammenligning (*lidt større*), mens **lige** præciserer en retning (*lige forbi*). Udfyld: »Hvert år blev træet ___ højere, og haren sprang ___ hen over toppen.«",
-                "promptEn": "**lidt** softens a comparative (*lidt større*), while **lige** sharpens a direction (*lige forbi*). Fill in: »Hvert år blev træet ___ højere, og haren sprang ___ hen over toppen.«",
+                "badge": "8/10 · Funktion: lige vs. ofte",
+                "prompt": "I eventyret bruger teksten både **ofte** (*kom ofte*) og **lige** (*sprang lige hen over*). Sammenlign nu to hverdagssætninger om Nadia: A) »Nadia gik **lige** forbi busstoppestedet.« og B) »Nadia gik **ofte** forbi busstoppestedet.« Hvad ændrer sig i betydningen, når vi skifter fra *ofte* til *lige*?",
+                "promptEn": "In the fairy tale, the text uses both **ofte** (*kom ofte*) and **lige** (*sprang lige hen over*). Now compare two everyday sentences about Nadia: A) »Nadia gik **lige** forbi busstoppestedet.« and B) »Nadia gik **ofte** forbi busstoppestedet.« What changes in meaning when we switch from *ofte* to *lige*?",
                 "options": [
-                  "lidt … lige",
-                  "lige … lidt",
-                  "helt … aldrig",
-                  "ofte … slet ikke"
+                  "»lige« præciserer afstanden eller øjeblikket (helt tæt på / netop), mens »ofte« viser en gentagen vane",
+                  "»lige« betyder, at det aldrig sker, mens »ofte« betyder én enkelt gang",
+                  "»lige« bruges kun i datid, mens »ofte« kun bruges i fremtid",
+                  "Der er ingen forskel — begge ord viser en fast vane hver dag"
+                ],
+                "optionsEn": [
+                  "»lige« sharpens the exact distance or moment (right past / just), while »ofte« shows a repeated habit",
+                  "»lige« means it never happens, while »ofte« means a single time",
+                  "»lige« is only used in past tense, while »ofte« is only used in future tense",
+                  "There is no difference — both words show a daily habit"
                 ],
                 "correct": 0,
-                "explanation": "**lidt højere** (en smule højere) og **lige hen over** (direkte/præcis hen over).",
-                "explanationEn": "**lidt højere** (a little taller) and **lige hen over** (right over)."
+                "explanation": "**lige** gør retningen eller tidspunktet helt præcist (*direkte forbi / netop nu*), mens **ofte** angiver hyppighed (*mange gange*).",
+                "explanationEn": "**lige** (right / just) makes the direction or moment exact (*right past / just now*), while **ofte** (often) expresses frequency (*many times*)."
               },
               {
                 "id": "gr1_adv9",
                 "diagramFocus": "smaaord",
                 "line": 5,
-                "badge": "9/10 · Placering af 'ikke' (inversion & 2 verber)",
-                "prompt": "I en hovedsætning med 2 verber og inversion står nægtelsen efter det bøjede verbum og subjektet — men **foran** sidste verbum (*»mere **har** vi **ikke** set«*). Hvilken sætning med *slet ikke* har rigtig ordstilling?",
-                "promptEn": "In a main clause with inversion and two verbs, the negation comes after the finite verb and subject — but **before** the last verb (*»mere har vi ikke set«*). Which sentence with *slet ikke* has the right word order?",
+                "badge": "9/10 · Funktion & ordstilling: slet ikke ved inversion",
+                "prompt": "I eventyret ser vi inversion med to verber (*»mere **har** vi **ikke** set«*). En kollega spørger Sofie, om hun kan lide en kold lejlighed. Hvilken hverdagssætning fremhæver *Det* først og placerer *slet ikke* korrekt?",
+                "promptEn": "In the fairy tale we see inversion with two verbs (*»mere har vi ikke set«*). A colleague asks Sofie if she likes a cold apartment. Which everyday sentence fronts *Det* and places *slet ikke* correctly?",
                 "options": [
-                  "Det kunne grantræet slet ikke lide.",
-                  "Det slet ikke kunne grantræet lide.",
-                  "Det kunne slet ikke grantræet lide.",
-                  "Det kunne grantræet lide slet ikke."
+                  "Det kan Sofie slet ikke lide.",
+                  "Det slet ikke kan Sofie lide.",
+                  "Det kan slet ikke Sofie lide.",
+                  "Det kan Sofie lide slet ikke."
                 ],
                 "correct": 0,
-                "explanation": "Rækkefølgen er: *Det* (1) + *kunne* (verbum 1) + *grantræet* (subjekt) + **slet ikke** + *lide* (verbum 2).",
-                "explanationEn": "The order is: *Det* (1) + *kunne* (could) + *grantræet* (the fir tree) + **slet ikke** (not at all) + *lide* (like)."
+                "explanation": "Når *Det* sættes forrest for at lægge tryk på emnet, låser dansk V2-ordstillingen rækkefølgen: *Det* (1) + *kan* (verbum 1) + *Sofie* (subjekt) + **slet ikke** + *lide* (verbum 2).",
+                "explanationEn": "Fronting *Det* (That) emphasizes the topic and locks Danish V2 order: *Det* (1) + *kan* (can) + *Sofie* (subject) + **slet ikke** (not at all) + *lide* (like)."
               },
               {
                 "id": "gr1_adv10",
                 "diagramFocus": "tid",
                 "line": 7,
-                "badge": "10/10 · Flerfunktionelt 'så' (grad, konsekvens & tid)",
-                "prompt": "Når **Så** starter sætningen som følge (= i så fald), skal verbet stå på **plads 2** (inversion). Fuldfør træets tanke: »Åh, bare jeg var et stort træ! ___«",
-                "promptEn": "When **Så** opens a sentence as a consequence (= in that case), the verb must be in **position 2** (inversion). Complete **træet**'s thought: »Åh, bare jeg var et stort træ! ___«",
+                "badge": "10/10 · Funktion: Så som følge vs. næste skridt i tid",
+                "prompt": "I eventyret bruger træet **Så** som følge af et ønske (*»Åh, bare jeg var et stort træ! **Så** kunne jeg se…«*). Sammenlign nu to hverdagssætninger: A) »Hvis bussen kommer nu, **så** når Nadia toget.« og B) »Først drikker Sofie kaffe. **Så** ringer hun til viceværten.« Hvad er funktionen af *så* i A sammenlignet med B?",
+                "promptEn": "In the fairy tale, the tree uses **Så** as the consequence of a wish (*»Åh, bare jeg var et stort træ! Så kunne jeg se…«*). Now compare two everyday sentences: A) »Hvis bussen kommer nu, **så** når Nadia toget.« and B) »Først drikker Sofie kaffe. **Så** ringer hun til viceværten.« What is the function of *så* in A compared to B?",
                 "options": [
-                  "Så kunne jeg se ud over hele verden.",
-                  "Så jeg kunne se ud over hele verden.",
-                  "Kunne så jeg se ud over hele verden.",
-                  "Så se kunne jeg ud over hele verden."
+                  "I A markerer »så« en følge af betingelsen (= i så fald), mens »så« i B markerer næste skridt i tid (= derefter)",
+                  "I A markerer »så« en modsætning ligesom »men«, mens »så« i B markerer årsag ligesom »fordi«",
+                  "I A er »så« et verbum (at se i datid), mens »så« i B er et adjektiv",
+                  "I både A og B betyder »så« altid »selvom«"
+                ],
+                "optionsEn": [
+                  "In A, »så« marks a consequence of the condition (= in that case), while in B »så« marks the next step in time (= then / next)",
+                  "In A, »så« marks a contrast like »men«, while in B »så« marks a reason like »fordi«",
+                  "In A, »så« is a verb (past tense of *at se*), while in B »så« is an adjective",
+                  "In both A and B, »så« always means »even though«"
                 ],
                 "correct": 0,
-                "explanation": "Med **Så** på plads 1 kommer det bøjede verbum på plads 2: **Så kunne jeg se ud over hele verden.**",
-                "explanationEn": "With **Så** (Then / In that case) in position 1, the finite verb goes in position 2: **Så kunne jeg se ud over hele verden** (then I could look out over the whole world)."
+                "explanation": "Ordet **så** skifter funktion efter sammenhængen: efter *hvis* betyder det **i så fald** (konsekvens), mens det efter *først* betyder **derefter** (tidsrækkefølge) — og udløser V2-inversion begge steder.",
+                "explanationEn": "**så** changes function by context: after *hvis* (if) it means **in that case** (consequence), while after *først* (first) it means **then / next** (time sequence) — triggering V2 inversion in both."
               }
             ]
           },
@@ -10176,9 +10188,9 @@ export const hcAndersenStories = [
                 "id": "gr1_pro5",
                 "diagramFocus": "objekt",
                 "line": 4,
-                "badge": "4/10 · Transfer: subjekt vs. objekt",
-                "prompt": "Ny sætning: »Børnene fandt mange bær. Grantræet hørte ___ tale ved rødderne.«",
-                "promptEn": "Choose the right pronoun for the blank in this new sentence:",
+                "badge": "4/10 · Transfer: subjekt vs. objekt (nutid)",
+                "prompt": "I eventyret skifter subjektet *de* til objektet **dem** efter et verbum (*børnene → hørte dem*). Brug mønstret i Emils hverdag: »Naboerne taler sammen ude i opgangen, og Emil hilser på ___.«",
+                "promptEn": "In the fairy tale, the subject *de* changes to object **dem** after a verb (*børnene → hørte dem*). Use the pattern in Emil's everyday life: »Naboerne taler sammen ude i opgangen, og Emil hilser på ___.«",
                 "options": [
                   "dem",
                   "de",
@@ -10186,51 +10198,51 @@ export const hcAndersenStories = [
                   "sig"
                 ],
                 "correct": 0,
-                "explanation": "Her er *Grantræet* subjektet, og børnene er objektet efter *hørte* — derfor **dem** (ikke *de*).",
-                "explanationEn": "*Grantræet* is the subject and **børnene** (the children) are the object after *hørte* (heard) — so **dem** (them), not *de* (they)."
+                "explanation": "Her er *Emil* subjektet, og naboerne er objektet efter *hilser på* — derfor **dem** (ikke *de*).",
+                "explanationEn": "*Emil* is the subject and **naboerne** (the neighbors) are the object after *hilser på* (greets) — so **dem** (them), not *de* (they)."
               },
               {
                 "id": "gr1_pro6",
                 "diagramFocus": "subjekt_objekt",
                 "line": 8,
-                "badge": "5/10 · Transfer: mig & vi",
-                "prompt": "Ny sætning: »Min ven mødte ___ i skoven i går, og ___ gik en lang tur sammen.«",
-                "promptEn": "Choose the right subject and object pronouns for the two blanks:",
+                "badge": "5/10 · Transfer: mig & vi (nutid)",
+                "prompt": "I eventyret ser vi både subjektform (*vi, du*) og objektform (*dig*). Brug mønstret om en hverdagssituation i parken: »Min kollega mødte ___ i parken i går, og ___ drak en kop kaffe sammen.«",
+                "promptEn": "In the fairy tale we see both subject form (*vi, du*) and object form (*dig*). Use the pattern in an everyday park situation: »Min kollega mødte ___ i parken i går, og ___ drak en kop kaffe sammen.«",
                 "options": [
-                  "mig ... vi",
-                  "jeg ... os",
-                  "mig ... os",
-                  "jeg ... vi"
+                  "mig … vi",
+                  "jeg … os",
+                  "mig … os",
+                  "jeg … vi"
                 ],
                 "correct": 0,
-                "explanation": "Først objektform efter *mødte* (**mig**), derefter subjektform før *gik* (**vi**).",
-                "explanationEn": "First object form after *mødte* (met): **mig** (me), then subject form before *gik* (walked): **vi** (we)."
+                "explanation": "Først objektform efter *mødte* (**mig**), derefter subjektform før *drak* (**vi**).",
+                "explanationEn": "First object form after *mødte* (met): **mig** (me), then subject form before *drak* (drank): **vi** (we)."
               },
               {
                 "id": "gr1_pro7",
-                "diagramFocus": "subjekt",
+                "diagramFocus": "refleksiv_eje",
                 "line": 7,
                 "visualAnchor": "gr_s1_hvert_aar_voksede",
-                "badge": "6/10 · Køn: hver/hvert & din/dit",
-                "prompt": "*hver / hvert* og *din / dit* følger navneordets køn: **en-ord** uden *-t* (*hver vinter, din ungdom*), **et-ord** med **-t** (*hvert træ, dit liv*). Udfyld ved *et år* og *et juletræ*: »___ år drømmer du om ___ eget store juletræ.«",
-                "promptEn": "*hver / hvert* and *din / dit* match the noun's gender: *en*-words without *-t* (*hver vinter, din ungdom*), *et*-words with **-t** (*hvert træ, dit liv*). Fill in for *et år* and *et juletræ*: »___ år drømmer du om ___ eget store juletræ.«",
+                "badge": "6/10 · Ejestedord: min/mit & din/dit (nutid)",
+                "prompt": "I eventyret følger ejestedordene navneordets køn (*din ungdom* = en-ord, *dit liv* = et-ord). Brug mønstret fra diagrammet i Sofies hverdag ved *en lejlighed* og *et vindue*: »Jeg elsker ___ lyse lejlighed, men ___ gamle vindue trænger til maling.«",
+                "promptEn": "In the fairy tale, possessive pronouns match the noun's gender (*din ungdom* = *en*-word, *dit liv* = *et*-word). Apply the pattern from the diagram to *en lejlighed* and *et vindue*: »Jeg elsker ___ lyse lejlighed, men ___ gamle vindue trænger til maling.«",
                 "options": [
-                  "Hvert … dit",
-                  "Hver … din",
-                  "Hvert … din",
-                  "Hver … dit"
+                  "min … mit",
+                  "mit … min",
+                  "mit … mit",
+                  "min … min"
                 ],
                 "correct": 0,
-                "explanation": "Både *et år* og *et juletræ* er et-ord → begge får **-t**: **Hvert år** og **dit eget store juletræ**.",
-                "explanationEn": "Both *et år* (year) and *et juletræ* (Christmas tree) are *et*-words → both take **-t**: **Hvert år** (every year) and **dit eget store juletræ** (your own big Christmas tree)."
+                "explanation": "*en lejlighed* er et en-ord (**min lyse lejlighed**), mens *et vindue* er et et-ord (**mit gamle vindue**).",
+                "explanationEn": "*en lejlighed* (apartment) is an *en*-word (**min lyse lejlighed** = my bright apartment), while *et vindue* (window) is an *et*-word (**mit gamle vindue** = my old window)."
               },
               {
                 "id": "gr1_pro2",
-                "diagramFocus": "subjekt_objekt",
+                "diagramFocus": "objekt_refleksiv",
                 "line": 4,
-                "badge": "7/10 · Refleksivt pronomen (sig)",
-                "prompt": "**sig** peger tilbage på subjektet selv, mens **dem** peger på andre. Udfyld sætningen: »Børnene satte ___ ved træet, og træet kiggede på ___.«",
-                "promptEn": "**sig** refers back to the subject itself, while **dem** refers to others. Fill in: »Børnene satte ___ ved træet, og træet kiggede på ___.«",
+                "badge": "7/10 · Refleksivt pronomen: sig vs. dem (nutid)",
+                "prompt": "I eventyret peger **sig** tilbage på subjektet selv (*børnene satte sig*), mens **dem** peger på andre. Brug mønstret om Nadia og passagererne: »Passagererne sætter ___ i bussen, og Nadia smiler til ___.«",
+                "promptEn": "In the fairy tale, **sig** refers back to the subject itself (*børnene satte sig*), while **dem** refers to others. Apply the pattern to Nadia and the passengers: »Passagererne sætter ___ i bussen, og Nadia smiler til ___.«",
                 "options": [
                   "sig … dem",
                   "dem … sig",
@@ -10238,67 +10250,77 @@ export const hcAndersenStories = [
                   "de … dem"
                 ],
                 "correct": 0,
-                "explanation": "Børnene satte **sig** selv (subjektet), og træet kiggede på **dem** (børnene = objekt, ikke træet selv).",
-                "explanationEn": "**Børnene** (the children) sat themselves down (**sig** = themselves), and **træet** looked at **dem** (them — others, not itself)."
+                "explanation": "Passagererne sætter **sig** selv (subjektet), og Nadia smiler til **dem** (passagererne = objekt, ikke Nadia selv).",
+                "explanationEn": "**Passagererne** (the passengers) sit down (**sig** = themselves), and Nadia smiles at **dem** (them — others, not herself)."
               },
               {
                 "id": "gr1_pro8",
-                "diagramFocus": "subjekt",
-                "line": 10,
-                "visualAnchor": "gr_s1_decemberdag_vogn",
-                "badge": "8/10 · Ubestemt pronomen: nogle vs. nogen",
-                "prompt": "I skriftsprog bruges **nogle** om et ubestemt antal i flertal (*nogle træer*), mens **nogen** bruges i spørgsmål og nægtelser (*Kom der nogen?*). Udfyld: »Kom der ___ mænd i går? Nej, men i dag kom der ___ mænd med økser.«",
-                "promptEn": "In written Danish, **nogle** is used for some/several in the plural (*nogle træer*), while **nogen** is used in questions and negations (*Kom der nogen?*). Fill in: »Kom der ___ mænd i går? Nej, men i dag kom der ___ mænd med økser.«",
+                "diagramFocus": "refleksiv_eje",
+                "line": 8,
+                "badge": "8/10 · Funktion: sin/sit vs. hans/hendes",
+                "prompt": "I eventyret peger **sig** tilbage på subjektet selv (*børnene satte sig*). På samme måde peger ejestedordet **sin/sit** tilbage på subjektet selv, mens **hans/hendes** peger på en anden. Sammenlign nu to hverdagssætninger om Sofie: A) »Sofie tager **sin** varme jakke på.« og B) »Sofie tager **hendes** varme jakke på.« Hvad ændrer sig i betydningen?",
+                "promptEn": "In the fairy tale, **sig** points back to the subject itself (*børnene satte sig*). Likewise, **sin/sit** points back to the subject itself, while **hans/hendes** points to someone else. Now compare two everyday sentences: A) »Sofie tager **sin** varme jakke på.« and B) »Sofie tager **hendes** varme jakke på.« What changes in meaning?",
                 "options": [
-                  "nogen … nogle",
-                  "nogle … nogen",
-                  "nogen … nogen",
-                  "nogle … nogle"
+                  "I A er det Sofies egen jakke (peger tilbage på subjektet), mens det i B er en anden kvindes jakke",
+                  "I A er jakken i flertal, mens den i B er i ental",
+                  "I A taler vi om fortiden, mens vi i B taler om fremtiden",
+                  "Der er ingen forskel — begge sætninger betyder Sofies egen jakke"
+                ],
+                "optionsEn": [
+                  "In A it is Sofie's own jacket (points back to the subject), whereas in B it is another woman's jacket",
+                  "In A the jacket is plural, whereas in B it is singular",
+                  "In A we talk about the past, whereas in B we talk about the future",
+                  "There is no difference — both sentences mean Sofie's own jacket"
                 ],
                 "correct": 0,
-                "explanation": "I spørgsmålet bruges **nogen** (*Kom der nogen mænd?*), og i den bekræftende flertalssætning **nogle** (*nogle mænd*).",
-                "explanationEn": "The question takes **nogen** (any: *Kom der nogen mænd?*), and the affirmative plural takes **nogle** (some: *nogle mænd*)."
+                "explanation": "**sin/sit** viser altid, at tingen tilhører **subjektet selv** (Sofies egen jakke), mens **hendes** peger på en **anden** kvinde.",
+                "explanationEn": "**sin/sit** (her own) always refers back to the **subject itself** (Sofie's own jacket), whereas **hendes** (her) refers to **another** woman."
               },
               {
                 "id": "gr1_pro9",
-                "diagramFocus": "subjekt",
-                "line": 1,
-                "visualAnchor": "gr_s1_stod_der_grantrae",
-                "badge": "9/10 · Foreløbigt subjekt (der)",
-                "prompt": "Når dansk præsenterer et nyt, ubestemt subjekt senere i sætningen, indsætter man **der** (*»Ude i skoven stod **der** et lille grantræ«*). Hvilken sætning om sommeren er rigtig på dansk?",
-                "promptEn": "When Danish introduces a new, indefinite subject later in the sentence, it inserts **der** (*»Ude i skoven stod der et lille grantræ«*). Which sentence about summer is correct in Danish?",
+                "diagramFocus": "subjekt_objekt",
+                "line": 4,
+                "badge": "9/10 · Funktion: subjekt vs. objekt forrest (V2)",
+                "prompt": "I eventyret viser subjektformen (*Han/De*), hvem der gør noget, mens objektformen (*ham/dem*) viser, hvem handlingen rammer. Sammenlign nu to hverdagssætninger om Emil og naboen: A) »**Han** hjælper naboen.« og B) »**Ham** hjælper naboen.« Hvad ændrer sig i, hvem der hjælper hvem?",
+                "promptEn": "In the fairy tale, the subject form (*Han/De*) shows the doer, while the object form (*ham/dem*) shows the receiver. Now compare two everyday sentences about Emil and his neighbor: A) »**Han** hjælper naboen.« and B) »**Ham** hjælper naboen.« What changes in who helps whom?",
                 "options": [
-                  "Om sommeren kom der børn ind i skoven.",
-                  "Om sommeren kom det børn ind i skoven.",
-                  "Om sommeren der kom børn ind i skoven.",
-                  "Om sommeren kom børn der ind i skoven."
+                  "I A er det ham, der hjælper naboen (subjekt), mens det i B er naboen, der hjælper ham (objekt forrest)",
+                  "I begge sætninger er det ham, der hjælper naboen — kun tonen er anderledes",
+                  "I A hjælper naboen ham, mens ingen hjælper hinanden i B",
+                  "I B er »Ham« flertal, mens »Han« i A er ental"
+                ],
+                "optionsEn": [
+                  "In A he helps the neighbor (subject), whereas in B the neighbor helps him (object fronted)",
+                  "In both sentences he helps the neighbor — only the tone is different",
+                  "In A the neighbor helps him, whereas nobody helps anyone in B",
+                  "In B »Ham« is plural, whereas »Han« in A is singular"
                 ],
                 "correct": 0,
-                "explanation": "Med *Om sommeren* på plads 1 kommer verbet på plads 2 og det foreløbige subjekt **der** lige efter: **Om sommeren kom der børn ind i skoven.**",
-                "explanationEn": "With *Om sommeren* (in summer) in position 1, the verb takes position 2 followed by **der** (there): **Om sommeren kom der børn ind i skoven**."
+                "explanation": "Selv når et ord står forrest i sætningen, afslører formen rollen: **Han** = subjekt (gør handlingen), **Ham** = objekt (handlingen rammer ham).",
+                "explanationEn": "Even when fronted at the start of the sentence, the form reveals the role: **Han** (he) = subject (doer), **Ham** (him) = object (receiver)."
               },
               {
                 "id": "gr1_pro10",
                 "diagramFocus": "subjekt_objekt",
                 "line": 5,
-                "badge": "10/10 · Sætnings-henvisende 'det'",
-                "prompt": "Sammenlign **Det** i sætning 2 (»**Det** havde en god plads«) med sætning 5 (»**Det** kunne grantræet slet ikke lide at høre«) og sætning 6 (»**det** gjorde træet så vredt!«). Hvad peger **det** tilbage på i sætning 5 og 6?",
-                "promptEn": "Compare **Det** in sentence 2 (»Det havde en god plads«) with sentences 5 (»Det kunne grantræet slet ikke lide at høre«) and 6 (»det gjorde træet så vredt!«). What does **det** refer back to in sentences 5 and 6?",
+                "badge": "10/10 · Funktion: sætnings-henvisende 'det'",
+                "prompt": "I eventyret peger **Det** i sætning 2 på et navneord (*et grantræ*), men i sætning 5 på en hel replik (*»**Det** kunne grantræet slet ikke lide at høre«*). Sammenlign nu to hverdagssætninger om Nadia: A) »Bussen kom ti minutter for sent. **Det** gør Nadia træt.« og B) »Nadia tager **det** første tog.« Hvad peger *det* på i A sammenlignet med B?",
+                "promptEn": "In the fairy tale, **Det** in sentence 2 refers to a noun (*et grantræ*), while in sentence 5 it refers to an entire quote (*»Det kunne grantræet slet ikke lide at høre«*). Now compare two everyday sentences about Nadia: A) »Bussen kom ti minutter for sent. **Det** gør Nadia træt.« and B) »Nadia tager **det** første tog.« What does *det* refer to in A compared to B?",
                 "options": [
-                  "En hel replik eller hændelse (hvad børnene sagde / at haren sprang over det) — ikke bare et enkelt navneord",
-                  "Selve grantræet i alle tre sætninger",
-                  "En lille hare i alle tre sætninger",
-                  "Kurvene med bær"
+                  "I A peger »Det« tilbage på hele hændelsen (at bussen var forsinket), mens »det« i B kun peger på ét navneord (*et tog*)",
+                  "I A peger »Det« på Nadia, mens »det« i B peger på ti minutter",
+                  "I begge sætninger peger »det« udelukkende på en bestemt person",
+                  "I A er »Det« et forholdsord, mens »det« i B er et verbum"
                 ],
                 "optionsEn": [
-                  "An entire quote or event (what **børnene** said / that **haren** jumped over it) — not just a single noun",
-                  "**Grantræet** itself in all three sentences",
-                  "**En lille hare** in all three sentences",
-                  "**Kurvene** with **bær**"
+                  "In A, »Det« refers back to the entire event (that the bus was late), while »det« in B only points to a single noun (*et tog*)",
+                  "In A, »Det« refers to Nadia, while »det« in B refers to ten minutes",
+                  "In both sentences »det« refers strictly to a specific person",
+                  "In A, »Det« is a preposition, while »det« in B is a verb"
                 ],
                 "correct": 0,
-                "explanation": "I sætning 2 peger **Det** på et navneord (*et grantræ*), men i sætning 5 og 6 peger **det** tilbage på en **hel replik eller begivenhed** — et vigtigt tekstsammenhængs-greb på dansk.",
-                "explanationEn": "In sentence 2 **Det** (it) refers to *et grantræ*, whereas in sentences 5–6 **det** (that/it) refers back to an **entire quote or event**."
+                "explanation": "I A samler **Det** hele den foregående sætning/hændelse op (tekstsammenhæng), mens **det** i B bare bestemmer ét konkret et-ord (*et tog*).",
+                "explanationEn": "In A, **Det** (That) sums up the entire preceding event (text cohesion), whereas **det** (the) in B simply specifies one concrete *et*-noun (*et tog* = a train)."
               }
             ]
           },

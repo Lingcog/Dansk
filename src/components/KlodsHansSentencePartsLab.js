@@ -977,6 +977,987 @@ const SMOK_WAWELSKI_PARTS_BY_SCENE = {
                 }
             ]
         }
+    ],
+    1: [
+        {
+            key: 'hvem_handling',
+            label: 'Hvem & Handling',
+            subLabel: 'Subjekt & verbum på polsk',
+            tasks: [
+                {
+                    id: 'sw2_hh_1',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele »Hvem«-klodsen (subjektet) i sætningen fra Del 2:',
+                    chunks: [
+                        { text: 'Wieczorem', role: 'tid' },
+                        { text: 'młody szewc Skuba', role: 'sub', isCorrect: true },
+                        { text: 'położył', role: 'vrb' },
+                        { text: 'białą owcę', role: 'np' }
+                    ],
+                    feedbackOk: 'Rigtigt: »młody szewc Skuba« (den unge skomager Skuba) er hele subjektet — derfor ender verbet »położył« (lagde) på hankønsendelsen -ł.',
+                    feedbackNo: 'Prøv igen — hvem er det, der lægger fåret foran hulen?'
+                },
+                {
+                    id: 'sw2_hh_2',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på »Hvad«-klodsen (objektet) i sætningen:',
+                    chunks: [
+                        { text: 'Skuba', role: 'sub' },
+                        { text: 'położył', role: 'vrb' },
+                        { text: 'białą owcę', role: 'np', isCorrect: true },
+                        { text: 'przed ciemną jaskinią', role: 'tid' }
+                    ],
+                    feedbackOk: 'Rigtigt: »białą owcę« (et hvidt får) er objektet i akkusativ hunkøn (-ą / -ę) efter »położył« (lagde).',
+                    feedbackNo: 'Prøv igen — hvad lagde Skuba foran den mørke hule?'
+                }
+            ]
+        },
+        {
+            key: 'navne_pakker',
+            label: 'Navne-pakker',
+            subLabel: 'Adjektiv + substantiv (køn/kasus)',
+            tasks: [
+                {
+                    id: 'sw2_np_1',
+                    kind: 'puzzle',
+                    instruction: 'Saml navne-pakken i hankøn (subjekt):',
+                    pieces: ['Skuba', 'szewc', 'młody'],
+                    answer: ['młody', 'szewc', 'Skuba'],
+                    feedbackOk: 'Rigtigt: »młody szewc Skuba« (den unge skomager Skuba) — adjektivet »młody« står foran substantivet i hankøn.',
+                    feedbackNo: 'Prøv igen: først adjektivet »młody« (ung), så »szewc« (skomager), så navnet »Skuba«.'
+                },
+                {
+                    id: 'sw2_np_2',
+                    kind: 'puzzle',
+                    instruction: 'Saml objekt-pakken i akkusativ hunkøn (læg mærke til -ą og -ę):',
+                    pieces: ['owcę', 'białą'],
+                    answer: ['białą', 'owcę'],
+                    feedbackOk: 'Rigtigt: »białą owcę« (et hvidt får) — i akkusativ hunkøn ender adjektivet på -ą og substantivet på -ę.',
+                    feedbackNo: 'Prøv igen: først adjektivet »białą« (hvidt), så substantivet »owcę« (får).'
+                },
+                {
+                    id: 'sw2_np_3',
+                    kind: 'puzzle',
+                    instruction: 'Saml stedpakken efter præpositionen »przed« (foran):',
+                    pieces: ['jaskinią', 'przed', 'ciemną'],
+                    answer: ['przed', 'ciemną', 'jaskinią'],
+                    feedbackOk: 'Rigtigt: »przed ciemną jaskinią« (foran den mørke hule) — efter »przed« får begge hunkønsord endelsen -ą.',
+                    feedbackNo: 'Prøv igen: præpositionen »przed« (foran) + »ciemną« (mørke) + »jaskinią« (hule).'
+                }
+            ]
+        },
+        {
+            key: 'sted_tid',
+            label: 'Tid & Sted',
+            subLabel: 'Polsk ordstilling uden fast V2',
+            tasks: [
+                {
+                    id: 'sw2_st_1',
+                    kind: 'v2_flip',
+                    instruction: 'På polsk har man IKKE tvungen V2 som på dansk! Når »Wieczorem« (om aftenen) står først, hvilken sætning er rigtig?',
+                    baseChunks: ['Skuba', 'położył', 'białą owcę przed jaskinią', 'Wieczorem'],
+                    choices: [
+                        { label: 'Wieczorem Skuba położył białą owcę przed jaskinią.', isCorrect: true },
+                        { label: 'Wieczorem położył białą owcę Skuba przed jaskinią.', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt! »Wieczorem Skuba położył białą owcę przed jaskinią.« — Tid + Subjekt + Verbum (polsk tillader SV direkte efter tidsleddet).',
+                    feedbackNo: 'Husk polsk ordstilling: efter »Wieczorem« (om aftenen) står subjektet »Skuba« lige foran verbet »położył« (lagde).'
+                }
+            ]
+        },
+        {
+            key: 'uddybninger',
+            label: 'Sammenhæng',
+            subLabel: 'bo / i / ale / kiedy',
+            tasks: [
+                {
+                    id: 'sw2_ud_1',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele årsags-leddet (indledt med »bo« = fordi):',
+                    chunks: [
+                        { text: 'Skuba nie użył miecza,', role: 'sub' },
+                        { text: 'bo miał mądry plan z żółtą siarką', role: 'ud', isCorrect: true }
+                    ],
+                    feedbackOk: 'Rigtigt: »bo miał mądry plan z żółtą siarką« (fordi han havde en klog plan med gult svovl) forklarer årsagen.',
+                    feedbackNo: 'Prøv igen — hvilket led begynder med bindeordet »bo« (fordi)?'
+                },
+                {
+                    id: 'sw2_ud_2',
+                    kind: 'merge_rel',
+                    instruction: 'Flet de to handlinger sammen med det rigtige polske bindeord:',
+                    leftSentence: 'Smok zobaczył białą owcę.',
+                    rightSentence: 'Szybko ją zjadł.',
+                    templateBefore: 'Smok zobaczył białą owcę ',
+                    templateAfter: ' szybko ją zjadł.',
+                    choices: [
+                        { label: 'i', isCorrect: true },
+                        { label: 'bo', isCorrect: false },
+                        { label: 'ale', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt: »i« (og) kobler »zobaczył« (så) og »zjadł« (spiste) sammen i én sammenhængende handling.',
+                    feedbackNo: 'Prøv igen — hvilket lille polsk bindeord betyder »og«?'
+                }
+            ]
+        }
+    ],
+    2: [
+        {
+            key: 'hvem_handling',
+            label: 'Hvem & Handling',
+            subLabel: 'Subjekt & verbum på polsk',
+            tasks: [
+                {
+                    id: 'sw3_hh_1',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele »Hvem«-klodsen (subjektet) i sætningen fra Del 3:',
+                    chunks: [
+                        { text: 'Nad rzeką Wisłą', role: 'tid' },
+                        { text: 'wielki smok', role: 'sub', isCorrect: true },
+                        { text: 'pił', role: 'vrb' },
+                        { text: 'zimną wodę', role: 'np' }
+                    ],
+                    feedbackOk: 'Rigtigt: »wielki smok« (den store drage) er subjektet — derfor har datidsverbet »pił« (drak) hankønsendelsen -ł.',
+                    feedbackNo: 'Prøv igen — hvem er det, der drikker koldt vand ved Wisła?'
+                },
+                {
+                    id: 'sw3_hh_2',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på »Hvad«-klodsen (objektet) i sætningen:',
+                    chunks: [
+                        { text: 'Smok', role: 'sub' },
+                        { text: 'pił', role: 'vrb' },
+                        { text: 'zimną wodę', role: 'np', isCorrect: true },
+                        { text: 'nad rzeką Wisłą', role: 'tid' }
+                    ],
+                    feedbackOk: 'Rigtigt: »zimną wodę« (koldt vand) er hele objekt-pakken for »pił« (drak).',
+                    feedbackNo: 'Prøv igen — hvad drak dragen ved floden?'
+                }
+            ]
+        },
+        {
+            key: 'navne_pakker',
+            label: 'Navne-pakker',
+            subLabel: 'Adjektiv + substantiv (køn/kasus)',
+            tasks: [
+                {
+                    id: 'sw3_np_1',
+                    kind: 'puzzle',
+                    instruction: 'Saml objekt-pakken i akkusativ hunkøn:',
+                    pieces: ['wodę', 'zimną'],
+                    answer: ['zimną', 'wodę'],
+                    feedbackOk: 'Rigtigt: »zimną wodę« (koldt vand) — adjektivet »zimną« (-ą) står før substantivet »wodę« (-ę).',
+                    feedbackNo: 'Prøv igen: først adjektivet »zimną« (koldt), så substantivet »wodę« (vand).'
+                },
+                {
+                    id: 'sw3_np_2',
+                    kind: 'puzzle',
+                    instruction: 'Saml stedpakken efter præpositionen »nad« (ved):',
+                    pieces: ['Wisłą', 'nad', 'rzeką'],
+                    answer: ['nad', 'rzeką', 'Wisłą'],
+                    feedbackOk: 'Rigtigt: »nad rzeką Wisłą« (ved floden Wisła) — efter »nad« får både »rzeką« og »Wisłą« endelsen -ą.',
+                    feedbackNo: 'Prøv igen: præpositionen »nad« (ved) + »rzeką« (floden) + »Wisłą«.'
+                },
+                {
+                    id: 'sw3_np_3',
+                    kind: 'puzzle',
+                    instruction: 'Saml navne-pakken i flertal fra fejringen i Kraków:',
+                    pieces: ['ludzie', 'szczęśliwi'],
+                    answer: ['szczęśliwi', 'ludzie'],
+                    feedbackOk: 'Rigtigt: »szczęśliwi ludzie« (lykkelige mennesker) — adjektivet har person-flertalsendelsen -i foran »ludzie«.',
+                    feedbackNo: 'Prøv igen: først adjektivet »szczęśliwi« (lykkelige), så substantivet »ludzie« (mennesker).'
+                }
+            ]
+        },
+        {
+            key: 'sted_tid',
+            label: 'Tid & Sted',
+            subLabel: 'Polsk ordstilling uden fast V2',
+            tasks: [
+                {
+                    id: 'sw3_st_1',
+                    kind: 'v2_flip',
+                    instruction: 'Flyt stedpakken »Nad rzeką Wisłą« forrest. Hvilken sætning følger naturlig polsk ordstilling (uden tvungen V2)?',
+                    baseChunks: ['Smok', 'pił', 'zimną wodę', 'Nad rzeką Wisłą'],
+                    choices: [
+                        { label: 'Nad rzeką Wisłą smok pił zimną wodę.', isCorrect: true },
+                        { label: 'Nad rzeką Wisłą zimną wodę pił smok pił.', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt! »Nad rzeką Wisłą smok pił zimną wodę.« (Sted + Subjekt + Verbum + Objekt — polsk beholder SV efter stedleddet).',
+                    feedbackNo: 'Prøv igen: efter »Nad rzeką Wisłą« (ved floden Wisła) kommer »smok« (dragen) + »pił« (drak) + »zimną wodę« (koldt vand).'
+                }
+            ]
+        },
+        {
+            key: 'uddybninger',
+            label: 'Sammenhæng',
+            subLabel: 'więc / bo / ale / kiedy',
+            tasks: [
+                {
+                    id: 'sw3_ud_1',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele følge-leddet (indledt med »więc« = derfor / så):',
+                    chunks: [
+                        { text: 'Smok wypił za dużo wody,', role: 'sub' },
+                        { text: 'więc pękł z głośnym hukiem', role: 'ud', isCorrect: true }
+                    ],
+                    feedbackOk: 'Rigtigt: »więc pękł z głośnym hukiem« (så den sprængtes med et højt brag) viser følgen af, at dragen drak for meget vand.',
+                    feedbackNo: 'Prøv igen — hvilket led begynder med bindeordet »więc« (derfor / så)?'
+                },
+                {
+                    id: 'sw3_ud_2',
+                    kind: 'merge_rel',
+                    instruction: 'Flet de to sætninger sammen med det rigtige polske årsags-bindeord:',
+                    leftSentence: 'Kraków znowu był bezpieczny.',
+                    rightSentence: 'Mądry Skuba uratował miasto.',
+                    templateBefore: 'Kraków znowu był bezpieczny, ',
+                    templateAfter: ' mądry Skuba uratował miasto.',
+                    choices: [
+                        { label: 'bo', isCorrect: true },
+                        { label: 'ale', isCorrect: false },
+                        { label: 'lub', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt: »bo« (fordi) forklarer årsagen — »mądry Skuba uratował miasto« (kloge Skuba reddede byen).',
+                    feedbackNo: 'Prøv igen — hvilket polsk bindeord betyder »fordi«?'
+                }
+            ]
+        }
+    ]
+};
+
+const BAZYLISZEK_PARTS_BY_SCENE = {
+    0: [
+        {
+            key: 'hvem_handling',
+            label: 'Hvem & Handling',
+            subLabel: 'Subjekt & verbum på polsk',
+            tasks: [
+                {
+                    id: 'bz1_hh_1',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele »Hvem«-klodsen (subjektet) i sætningen fra Del 1:',
+                    chunks: [
+                        { text: 'Pod starym domem', role: 'tid' },
+                        { text: 'straszny bazyliszek', role: 'sub', isCorrect: true },
+                        { text: 'mieszkał', role: 'vrb' },
+                        { text: 'w ciemnej piwnicy', role: 'tid' }
+                    ],
+                    feedbackOk: 'Rigtigt: »straszny bazyliszek« (den skræmmende basilisk) er hele subjektet — derfor ender datidsverbet »mieszkał« (boede) på hankønsendelsen -ł.',
+                    feedbackNo: 'Prøv igen — hvem er det, der bor i den mørke kælder under det gamle hus?'
+                },
+                {
+                    id: 'bz1_hh_2',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele »Hvad«-klodsen (objektet) i sætningen om borgernes frygt:',
+                    chunks: [
+                        { text: 'Mieszkańcy Starego Miasta', role: 'sub' },
+                        { text: 'omijali', role: 'vrb' },
+                        { text: 'tę mroczną uliczkę', role: 'np', isCorrect: true }
+                    ],
+                    feedbackOk: 'Rigtigt: »tę mroczną uliczkę« (denne mørke gyde) er objekt-pakken i akkusativ hunkøn (-ę / -ą / -ę) efter »omijali« (gik uden om).',
+                    feedbackNo: 'Prøv igen — hvad gik indbyggerne i den gamle bydel uden om?'
+                }
+            ]
+        },
+        {
+            key: 'navne_pakker',
+            label: 'Navne-pakker',
+            subLabel: 'Adjektiv + substantiv (køn/kasus)',
+            tasks: [
+                {
+                    id: 'bz1_np_1',
+                    kind: 'puzzle',
+                    instruction: 'Saml navne-pakken i hankøn (subjekt):',
+                    pieces: ['bazyliszek', 'straszny'],
+                    answer: ['straszny', 'bazyliszek'],
+                    feedbackOk: 'Rigtigt: »straszny bazyliszek« (en skræmmende basilisk) — adjektivet »straszny« (skræmmende) står foran substantivet i hankøn.',
+                    feedbackNo: 'Prøv igen: først adjektivet »straszny« (skræmmende), så substantivet »bazyliszek« (basilisk).'
+                },
+                {
+                    id: 'bz1_np_2',
+                    kind: 'puzzle',
+                    instruction: 'Saml stedpakken i lokativ hunkøn efter »w« (i):',
+                    pieces: ['piwnicy', 'w', 'ciemnej'],
+                    answer: ['w', 'ciemnej', 'piwnicy'],
+                    feedbackOk: 'Rigtigt: »w ciemnej piwnicy« (i den mørke kælder) — i lokativ hunkøn ender adjektivet på -ej (»ciemnej«) og substantivet på -y (»piwnicy«).',
+                    feedbackNo: 'Prøv igen: præpositionen »w« (i) + »ciemnej« (mørke) + »piwnicy« (kælder).'
+                },
+                {
+                    id: 'bz1_np_3',
+                    kind: 'puzzle',
+                    instruction: 'Saml stedpakken i instrumentalis hankøn efter »pod« (under):',
+                    pieces: ['domem', 'starym', 'pod'],
+                    answer: ['pod', 'starym', 'domem'],
+                    feedbackOk: 'Rigtigt: »pod starym domem« (under det gamle hus) — efter »pod« får hankønsadjektivet -ym og substantivet -em.',
+                    feedbackNo: 'Prøv igen: præpositionen »pod« (under) + »starym« (gamle) + »domem« (hus).'
+                }
+            ]
+        },
+        {
+            key: 'sted_tid',
+            label: 'Tid & Sted',
+            subLabel: 'Polsk ordstilling uden fast V2',
+            tasks: [
+                {
+                    id: 'bz1_st_1',
+                    kind: 'v2_flip',
+                    instruction: 'På polsk har man IKKE tvungen V2 som på dansk! Når »Pod starym domem« (under det gamle hus) står først, hvilken sætning er naturlig?',
+                    baseChunks: ['Straszny bazyliszek', 'mieszkał', 'w ciemnej piwnicy', 'Pod starym domem'],
+                    choices: [
+                        { label: 'Pod starym domem straszny bazyliszek mieszkał w ciemnej piwnicy.', isCorrect: true },
+                        { label: 'Pod starym domem w ciemnej piwnicy straszny mieszkał bazyliszek.', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt! »Pod starym domem straszny bazyliszek mieszkał w ciemnej piwnicy.« — Sted + Subjekt + Verbum (polsk tillader SV direkte efter stedleddet).',
+                    feedbackNo: 'Husk polsk ordstilling: efter »Pod starym domem« (under det gamle hus) kommer subjektet »straszny bazyliszek« direkte foran verbet »mieszkał« (boede).'
+                }
+            ]
+        },
+        {
+            key: 'uddybninger',
+            label: 'Sammenhæng',
+            subLabel: 'ponieważ / dlatego / który',
+            tasks: [
+                {
+                    id: 'bz1_ud_1',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele årsags-leddet (indledt med »ponieważ« = fordi):',
+                    chunks: [
+                        { text: 'Nikt nie schodził na dół,', role: 'sub' },
+                        { text: 'ponieważ spojrzenie potwora zamieniało ludzi w kamień', role: 'ud', isCorrect: true }
+                    ],
+                    feedbackOk: 'Rigtigt: »ponieważ spojrzenie potwora zamieniało ludzi w kamień« (fordi uhyrets blik forvandlede mennesker til sten) forklarer årsagen.',
+                    feedbackNo: 'Prøv igen — hvilket led begynder med bindeordet »ponieważ« (fordi)?'
+                },
+                {
+                    id: 'bz1_ud_2',
+                    kind: 'merge_rel',
+                    instruction: 'Flet de to sætninger sammen med det rigtige polske følge-bindeord (B1):',
+                    leftSentence: 'W piwnicy czaił się groźny potwór.',
+                    rightSentence: 'Uliczka była pusta nawet w dzień.',
+                    templateBefore: 'W piwnicy czaił się groźny potwór, ',
+                    templateAfter: ' uliczka była pusta nawet w dzień.',
+                    choices: [
+                        { label: 'dlatego', isCorrect: true },
+                        { label: 'ponieważ', isCorrect: false },
+                        { label: 'chociaż', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt: »dlatego« (derfor) viser konsekvensen — »uliczka była pusta« (gyden var tom).',
+                    feedbackNo: 'Prøv igen — hvilket polsk bindeord betyder »derfor«?'
+                }
+            ]
+        }
+    ],
+    1: [
+        {
+            key: 'hvem_handling',
+            label: 'Hvem & Handling',
+            subLabel: 'Subjekt & verbum på polsk',
+            tasks: [
+                {
+                    id: 'bz2_hh_1',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele »Hvem«-klodsen (subjektet) i sætningen fra Del 2:',
+                    chunks: [
+                        { text: 'Przed swoją twarzą', role: 'tid' },
+                        { text: 'mądry chłopiec', role: 'sub', isCorrect: true },
+                        { text: 'trzymał', role: 'vrb' },
+                        { text: 'wielkie lustro', role: 'np' }
+                    ],
+                    feedbackOk: 'Rigtigt: »mądry chłopiec« (den kloge dreng) er hele subjektet — derfor har datidsverbet »trzymał« (holdt) hankønsendelsen -ł.',
+                    feedbackNo: 'Prøv igen — hvem er det, der holder det store spejl foran sit ansigt?'
+                },
+                {
+                    id: 'bz2_hh_2',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele »Hvad«-klodsen (objektet) i sætningen:',
+                    chunks: [
+                        { text: 'Mądry chłopiec', role: 'sub' },
+                        { text: 'trzymał', role: 'vrb' },
+                        { text: 'wielkie lustro', role: 'np', isCorrect: true },
+                        { text: 'przed swoją twarzą', role: 'tid' }
+                    ],
+                    feedbackOk: 'Rigtigt: »wielkie lustro« (et stort spejl) er objektet i intetkøn for »trzymał« (holdt).',
+                    feedbackNo: 'Prøv igen — hvad holdt den kloge dreng foran sit ansigt?'
+                }
+            ]
+        },
+        {
+            key: 'navne_pakker',
+            label: 'Navne-pakker',
+            subLabel: 'Adjektiv + substantiv (køn/kasus)',
+            tasks: [
+                {
+                    id: 'bz2_np_1',
+                    kind: 'puzzle',
+                    instruction: 'Saml objekt-pakken i intetkøn (læg mærke til -e og -o):',
+                    pieces: ['lustro', 'wielkie'],
+                    answer: ['wielkie', 'lustro'],
+                    feedbackOk: 'Rigtigt: »wielkie lustro« (et stort spejl) — intetkøn har -e/-ie på adjektivet og -o på substantivet.',
+                    feedbackNo: 'Prøv igen: først adjektivet »wielkie« (stort), så substantivet »lustro« (spejl).'
+                },
+                {
+                    id: 'bz2_np_2',
+                    kind: 'puzzle',
+                    instruction: 'Saml stedpakken efter præpositionen »przed« (foran):',
+                    pieces: ['twarzą', 'przed', 'swoją'],
+                    answer: ['przed', 'swoją', 'twarzą'],
+                    feedbackOk: 'Rigtigt: »przed swoją twarzą« (foran sit eget ansigt) — »swoją« (sit eget) og »twarzą« (ansigt) får instrumentalis-endelsen -ą efter »przed«.',
+                    feedbackNo: 'Prøv igen: præpositionen »przed« (foran) + »swoją« (sit) + »twarzą« (ansigt).'
+                },
+                {
+                    id: 'bz2_np_3',
+                    kind: 'puzzle',
+                    instruction: 'Saml navne-pakken i hankøn (subjekt):',
+                    pieces: ['chłopiec', 'mądry'],
+                    answer: ['mądry', 'chłopiec'],
+                    feedbackOk: 'Rigtigt: »mądry chłopiec« (den kloge dreng) — adjektivet »mądry« (klog) står foran »chłopiec« (dreng).',
+                    feedbackNo: 'Prøv igen: først »mądry« (klog), så »chłopiec« (dreng).'
+                }
+            ]
+        },
+        {
+            key: 'sted_tid',
+            label: 'Tid & Sted',
+            subLabel: 'Polsk ordstilling uden fast V2',
+            tasks: [
+                {
+                    id: 'bz2_st_1',
+                    kind: 'v2_flip',
+                    instruction: 'Flyt stedpakken »Przed swoją twarzą« forrest. Hvilken sætning følger naturlig polsk ordstilling (uden tvungen V2)?',
+                    baseChunks: ['Mądry chłopiec', 'trzymał', 'wielkie lustro', 'Przed swoją twarzą'],
+                    choices: [
+                        { label: 'Przed swoją twarzą mądry chłopiec trzymał wielkie lustro.', isCorrect: true },
+                        { label: 'Przed swoją twarzą wielkie lustro trzymał mądry trzymał.', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt! »Przed swoją twarzą mądry chłopiec trzymał wielkie lustro.« (Sted + Subjekt + Verbum + Objekt).',
+                    feedbackNo: 'Prøv igen: efter »Przed swoją twarzą« (foran sit ansigt) kommer »mądry chłopiec« (den kloge dreng) + »trzymał« (holdt) + »wielkie lustro« (et stort spejl).'
+                }
+            ]
+        },
+        {
+            key: 'uddybninger',
+            label: 'Sammenhæng',
+            subLabel: 'chociaż / żeby / kiedy',
+            tasks: [
+                {
+                    id: 'bz2_ud_1',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele hensigts-leddet (indledt med »żeby« = for at):',
+                    chunks: [
+                        { text: 'Maciek zabrał wielkie lustro,', role: 'sub' },
+                        { text: 'żeby pokonać bazyliszka jego własną bronią', role: 'ud', isCorrect: true }
+                    ],
+                    feedbackOk: 'Rigtigt: »żeby pokonać bazyliszka jego własną bronią« (for at besejre basilisken med dens eget våben) angiver hensigten.',
+                    feedbackNo: 'Prøv igen — hvilket led begynder med bindeordet »żeby« (for at)?'
+                },
+                {
+                    id: 'bz2_ud_2',
+                    kind: 'merge_rel',
+                    instruction: 'Flet de to sætninger sammen med det rigtige polske indrømmelses-bindeord (B1):',
+                    leftSentence: 'W piwnicy było bardzo ciemno.',
+                    rightSentence: 'Chłopiec nie cofnął się ani o krok.',
+                    templateBefore: '',
+                    templateAfter: ' w piwnicy było bardzo ciemno, chłopiec nie cofnął się ani o krok.',
+                    choices: [
+                        { label: 'Chociaż', isCorrect: true },
+                        { label: 'Ponieważ', isCorrect: false },
+                        { label: 'Dlatego', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt: »Chociaż« (selvom) skaber kontrasten — »nie cofnął się ani o krok« (han veg ikke et eneste skridt tilbage).',
+                    feedbackNo: 'Prøv igen — hvilket polsk bindeord betyder »selvom«?'
+                }
+            ]
+        }
+    ],
+    2: [
+        {
+            key: 'hvem_handling',
+            label: 'Hvem & Handling',
+            subLabel: 'Subjekt & verbum på polsk',
+            tasks: [
+                {
+                    id: 'bz3_hh_1',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele »Hvem«-klodsen (subjektet) i sætningen fra Del 3:',
+                    chunks: [
+                        { text: 'Na jasnym rynku', role: 'tid' },
+                        { text: 'cała Warszawa', role: 'sub', isCorrect: true },
+                        { text: 'świętowała', role: 'vrb' },
+                        { text: 'odwagę Maćka', role: 'np' }
+                    ],
+                    feedbackOk: 'Rigtigt: »cała Warszawa« (hele Warszawa) er subjektet i hunkøn — derfor ender datidsverbet »świętowała« (fejrede) på hunkønsendelsen -ła.',
+                    feedbackNo: 'Prøv igen — hvem er det, der fejrer Macieks mod på det lyse torv?'
+                },
+                {
+                    id: 'bz3_hh_2',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele »Hvad«-klodsen (objektet) i sætningen:',
+                    chunks: [
+                        { text: 'Cała Warszawa', role: 'sub' },
+                        { text: 'świętowała', role: 'vrb' },
+                        { text: 'odwagę Maćka', role: 'np', isCorrect: true },
+                        { text: 'na jasnym rynku', role: 'tid' }
+                    ],
+                    feedbackOk: 'Rigtigt: »odwagę Maćka« (Macieks mod) er objektet — »odwagę« står i akkusativ hunkøn (-ę) og »Maćka« i genitiv (ejefald).',
+                    feedbackNo: 'Prøv igen — hvad fejrede hele Warszawa på det lyse torv?'
+                }
+            ]
+        },
+        {
+            key: 'navne_pakker',
+            label: 'Navne-pakker',
+            subLabel: 'Adjektiv + substantiv (køn/kasus)',
+            tasks: [
+                {
+                    id: 'bz3_np_1',
+                    kind: 'puzzle',
+                    instruction: 'Saml stedpakken i lokativ hankøn efter »na« (på):',
+                    pieces: ['rynku', 'na', 'jasnym'],
+                    answer: ['na', 'jasnym', 'rynku'],
+                    feedbackOk: 'Rigtigt: »na jasnym rynku« (på det lyse torv) — i lokativ hankøn får adjektivet -ym (»jasnym«) og substantivet -u (»rynku«).',
+                    feedbackNo: 'Prøv igen: præpositionen »na« (på) + »jasnym« (lyse) + »rynku« (torv).'
+                },
+                {
+                    id: 'bz3_np_2',
+                    kind: 'puzzle',
+                    instruction: 'Saml objekt-pakken med ejefald (hvem tilhører modet?):',
+                    pieces: ['Maćka', 'odwagę'],
+                    answer: ['odwagę', 'Maćka'],
+                    feedbackOk: 'Rigtigt: »odwagę Maćka« (Macieks mod) — på polsk står ejeren i genitiv (»Maćka«) lige efter tingen (»odwagę«).',
+                    feedbackNo: 'Prøv igen: først »odwagę« (modet), så »Maćka« (Macieks).'
+                },
+                {
+                    id: 'bz3_np_3',
+                    kind: 'puzzle',
+                    instruction: 'Saml subjekt-pakken i hunkøn (læg mærke til -a på begge ord):',
+                    pieces: ['Warszawa', 'cała'],
+                    answer: ['cała', 'Warszawa'],
+                    feedbackOk: 'Rigtigt: »cała Warszawa« (hele Warszawa) — både »cała« og »Warszawa« er hunkøn, og styrer »świętowała« (-ła).',
+                    feedbackNo: 'Prøv igen: først »cała« (hele), så »Warszawa«.'
+                }
+            ]
+        },
+        {
+            key: 'sted_tid',
+            label: 'Tid & Sted',
+            subLabel: 'Polsk ordstilling uden fast V2',
+            tasks: [
+                {
+                    id: 'bz3_st_1',
+                    kind: 'v2_flip',
+                    instruction: 'Flyt stedpakken »Na jasnym rynku« forrest. Hvilken sætning følger naturlig polsk ordstilling (uden tvungen V2)?',
+                    baseChunks: ['Cała Warszawa', 'świętowała', 'odwagę Maćka', 'Na jasnym rynku'],
+                    choices: [
+                        { label: 'Na jasnym rynku cała Warszawa świętowała odwagę Maćka.', isCorrect: true },
+                        { label: 'Na jasnym rynku odwagę Maćka cała świętowała Warszawa.', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt! »Na jasnym rynku cała Warszawa świętowała odwagę Maćka.« (Sted + Subjekt + Verbum + Objekt — polsk beholder SV efter stedleddet).',
+                    feedbackNo: 'Prøv igen: efter »Na jasnym rynku« (på det lyse torv) kommer »cała Warszawa« (hele Warszawa) + »świętowała« (fejrede) + »odwagę Maćka« (Macieks mod).'
+                }
+            ]
+        },
+        {
+            key: 'uddybninger',
+            label: 'Sammenhæng',
+            subLabel: 'kiedy / ponieważ / który',
+            tasks: [
+                {
+                    id: 'bz3_ud_1',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele tids-leddet (indledt med »kiedy« = da):',
+                    chunks: [
+                        { text: 'Kiedy potwór zobaczył własne odbicie,', role: 'ud', isCorrect: true },
+                        { text: 'natychmiast zamienił się w zimny kamień', role: 'sub' }
+                    ],
+                    feedbackOk: 'Rigtigt: »Kiedy potwór zobaczył własne odbicie« (da uhyret så sit eget spejlbillede) sætter tidspunktet for forvandlingen.',
+                    feedbackNo: 'Prøv igen — hvilket led begynder med bindeordet »Kiedy« (da)?'
+                },
+                {
+                    id: 'bz3_ud_2',
+                    kind: 'merge_rel',
+                    instruction: 'Flet de to sætninger sammen med det rigtige polske årsags-bindeord (B1):',
+                    leftSentence: 'Ludzie znowu spacerowali spokojnie po mieście.',
+                    rightSentence: 'Strach przed bazyliszkiem zniknął na zawsze.',
+                    templateBefore: 'Ludzie znowu spacerowali spokojnie po mieście, ',
+                    templateAfter: ' strach przed bazyliszkiem zniknął na zawsze.',
+                    choices: [
+                        { label: 'ponieważ', isCorrect: true },
+                        { label: 'chociaż', isCorrect: false },
+                        { label: 'żeby', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt: »ponieważ« (fordi) forklarer årsagen — »strach ... zniknął na zawsze« (frygten forsvandt for altid).',
+                    feedbackNo: 'Prøv igen — hvilket polsk bindeord betyder »fordi«?'
+                }
+            ]
+        }
+    ]
+};
+
+const LECH_CZECH_RUS_PARTS_BY_SCENE = {
+    0: [
+        {
+            key: 'hvem_handling',
+            label: 'Hvem & Handling',
+            subLabel: 'Subjekt & verbum (B2–C1)',
+            tasks: [
+                {
+                    id: 'lcr1_hh_1',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele »Hvem«-klodsen (subjektet i mandlig flertal) i sætningen fra Del 1:',
+                    chunks: [
+                        { text: 'Wśród puszcz', role: 'tid' },
+                        { text: 'trzej bracia', role: 'sub', isCorrect: true },
+                        { text: 'szukali', role: 'vrb' },
+                        { text: 'własnej ojczyzny', role: 'np' }
+                    ],
+                    feedbackOk: 'Rigtigt: »trzej bracia« (de tre brødre) er subjektet i mandlig flertal (męskoosobowy) — derfor ender datidsverbet »szukali« (søgte) på -li.',
+                    feedbackNo: 'Prøv igen — hvem er det, der søger et eget fædreland blandt urskovene?'
+                },
+                {
+                    id: 'lcr1_hh_2',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele »Hvad«-klodsen (objektet i genitiv efter »szukali« = søgte efter):',
+                    chunks: [
+                        { text: 'Trzej bracia', role: 'sub' },
+                        { text: 'szukali', role: 'vrb' },
+                        { text: 'własnej ojczyzny', role: 'np', isCorrect: true },
+                        { text: 'wśród puszcz', role: 'tid' }
+                    ],
+                    feedbackOk: 'Rigtigt: »własnej ojczyzny« (et eget fædreland) er objektet — verbet »szukać« (søge) styrer altid genitiv (-ej / -y i hunkøn).',
+                    feedbackNo: 'Prøv igen — hvad søgte de tre brødre blandt urskovene?'
+                }
+            ]
+        },
+        {
+            key: 'navne_pakker',
+            label: 'Navne-pakker',
+            subLabel: 'Kasus & styring (B2–C1)',
+            tasks: [
+                {
+                    id: 'lcr1_np_1',
+                    kind: 'puzzle',
+                    instruction: 'Saml subjekt-pakken i mandlig flertal (talord + substantiv):',
+                    pieces: ['bracia', 'trzej'],
+                    answer: ['trzej', 'bracia'],
+                    feedbackOk: 'Rigtigt: »trzej bracia« (de tre brødre) — talordet »trzej« bruges specifikt om mænd/personer i nominativ flertal og styrer flertalsverbet »szukali« (-li).',
+                    feedbackNo: 'Prøv igen: først talordet »trzej« (tre), så substantivet »bracia« (brødre).'
+                },
+                {
+                    id: 'lcr1_np_2',
+                    kind: 'puzzle',
+                    instruction: 'Saml objekt-pakken i genitiv hunkøn (efter »szukali« = søgte):',
+                    pieces: ['ojczyzny', 'własnej'],
+                    answer: ['własnej', 'ojczyzny'],
+                    feedbackOk: 'Rigtigt: »własnej ojczyzny« (et eget fædreland) — i genitiv hunkøn får adjektivet -ej (»własnej«) og substantivet -y (»ojczyzny«).',
+                    feedbackNo: 'Prøv igen: først »własnej« (eget), så »ojczyzny« (fædreland).'
+                },
+                {
+                    id: 'lcr1_np_3',
+                    kind: 'puzzle',
+                    instruction: 'Saml stedpakken i genitiv flertal efter »wśród« (blandt):',
+                    pieces: ['puszcz', 'wśród'],
+                    answer: ['wśród', 'puszcz'],
+                    feedbackOk: 'Rigtigt: »wśród puszcz« (blandt urskovene) — præpositionen »wśród« styrer altid genitiv, og »puszcz« er genitiv flertal af »puszcza« (urskov).',
+                    feedbackNo: 'Prøv igen: først præpositionen »wśród« (blandt), så »puszcz« (urskovene).'
+                }
+            ]
+        },
+        {
+            key: 'sted_tid',
+            label: 'Tid & Sted',
+            subLabel: 'Polsk ordstilling uden fast V2',
+            tasks: [
+                {
+                    id: 'lcr1_st_1',
+                    kind: 'v2_flip',
+                    instruction: 'På polsk har man IKKE tvungen V2 som på dansk! Når »Wśród puszcz« (blandt urskovene) står først, hvilken sætning følger naturlig polsk ordstilling?',
+                    baseChunks: ['Trzej bracia', 'szukali', 'własnej ojczyzny', 'Wśród puszcz'],
+                    choices: [
+                        { label: 'Wśród puszcz trzej bracia szukali własnej ojczyzny.', isCorrect: true },
+                        { label: 'Wśród puszcz własnej szukali trzej ojczyzny bracia.', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt! »Wśród puszcz trzej bracia szukali własnej ojczyzny.« — Sted + Subjekt + Verbum + Objekt (polsk beholder SV efter stedleddet).',
+                    feedbackNo: 'Husk polsk ordstilling: efter »Wśród puszcz« (blandt urskovene) kommer subjektet »trzej bracia« direkte foran verbet »szukali« (søgte).'
+                }
+            ]
+        },
+        {
+            key: 'uddybninger',
+            label: 'Sammenhæng',
+            subLabel: 'aby / dopóki / zanim (B2–C1)',
+            tasks: [
+                {
+                    id: 'lcr1_ud_1',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele hensigts-leddet (indledt med »aby« = for at):',
+                    chunks: [
+                        { text: 'Bracia wyruszyli w nieznane,', role: 'sub' },
+                        { text: 'aby odnaleźć ziemię zdolną wyżywić ich ludy', role: 'ud', isCorrect: true }
+                    ],
+                    feedbackOk: 'Rigtigt: »aby odnaleźć ziemię zdolną wyżywić ich ludy« (for at finde et land, der kunne brødføde deres folk) angiver målet med vandringen.',
+                    feedbackNo: 'Prøv igen — hvilket led begynder med bindeordet »aby« (for at)?'
+                },
+                {
+                    id: 'lcr1_ud_2',
+                    kind: 'merge_rel',
+                    instruction: 'Flet de to sætninger sammen med det rigtige polske kontrast-bindeord (B2–C1):',
+                    leftSentence: 'Wędrówka przez bezkresne bory była wyczerpująca.',
+                    rightSentence: 'Żaden z braci nie zwątpił w sens wyprawy.',
+                    templateBefore: '',
+                    templateAfter: ' wędrówka przez bezkresne bory była wyczerpująca, żaden z braci nie zwątpił w sens wyprawy.',
+                    choices: [
+                        { label: 'Mimo że', isCorrect: true },
+                        { label: 'Ponieważ', isCorrect: false },
+                        { label: 'Zanim', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt: »Mimo że« (selvom / til trods for at) skaber den skarpe B2–C1-kontrast til »nie zwątpił« (tvivlede ikke).',
+                    feedbackNo: 'Prøv igen — hvilket polsk bindeord betyder »selvom / til trods for at«?'
+                }
+            ]
+        }
+    ],
+    1: [
+        {
+            key: 'hvem_handling',
+            label: 'Hvem & Handling',
+            subLabel: 'Subjekt & refleksivt verbum',
+            tasks: [
+                {
+                    id: 'lcr2_hh_1',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele »Hvem«-klodsen (subjektet) i sætningen fra Del 2:',
+                    chunks: [
+                        { text: 'O zachodzie słońca', role: 'tid' },
+                        { text: 'biały orzeł', role: 'sub', isCorrect: true },
+                        { text: 'unosił się', role: 'vrb' },
+                        { text: 'nad starym dębem', role: 'tid' }
+                    ],
+                    feedbackOk: 'Rigtigt: »biały orzeł« (den hvide ørn) er subjektet i hankøn — derfor har datidsverbet »unosił się« (svævede) hankønsendelsen -ł.',
+                    feedbackNo: 'Prøv igen — hvem er det, der svæver over den gamle eg ved solnedgang?'
+                },
+                {
+                    id: 'lcr2_hh_2',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele sted-klodsen (hvor svævede ørnen?) i sætningen:',
+                    chunks: [
+                        { text: 'Biały orzeł', role: 'sub' },
+                        { text: 'unosił się', role: 'vrb' },
+                        { text: 'nad starym dębem', role: 'tid', isCorrect: true },
+                        { text: 'o zachodzie słońca', role: 'tid' }
+                    ],
+                    feedbackOk: 'Rigtigt: »nad starym dębem« (over den gamle eg) angiver stedet i instrumentalis hankøn (-ym / -em) efter »nad« (over).',
+                    feedbackNo: 'Prøv igen — hvor over landskabet svævede den hvide ørn?'
+                }
+            ]
+        },
+        {
+            key: 'navne_pakker',
+            label: 'Navne-pakker',
+            subLabel: 'Instrumentalis & lokativ (B2–C1)',
+            tasks: [
+                {
+                    id: 'lcr2_np_1',
+                    kind: 'puzzle',
+                    instruction: 'Saml stedpakken i instrumentalis hankøn efter »nad« (over):',
+                    pieces: ['dębem', 'starym', 'nad'],
+                    answer: ['nad', 'starym', 'dębem'],
+                    feedbackOk: 'Rigtigt: »nad starym dębem« (over den gamle eg) — efter »nad« får hankønsadjektivet -ym (»starym«) og substantivet -em (»dębem«).',
+                    feedbackNo: 'Prøv igen: præpositionen »nad« (over) + »starym« (gamle) + »dębem« (eg).'
+                },
+                {
+                    id: 'lcr2_np_2',
+                    kind: 'puzzle',
+                    instruction: 'Saml tidsudtrykket i lokativ + genitiv (ved solnedgang):',
+                    pieces: ['słońca', 'o', 'zachodzie'],
+                    answer: ['o', 'zachodzie', 'słońca'],
+                    feedbackOk: 'Rigtigt: »o zachodzie słońca« (ved solnedgang) — »o« styrer lokativ (»zachodzie«), og »słońca« (solens) står i genitiv.',
+                    feedbackNo: 'Prøv igen: præpositionen »o« (ved) + »zachodzie« (nedgang) + »słońca« (solens).'
+                },
+                {
+                    id: 'lcr2_np_3',
+                    kind: 'puzzle',
+                    instruction: 'Saml subjekt-pakken i hankøn (adjektiv + substantiv):',
+                    pieces: ['orzeł', 'biały'],
+                    answer: ['biały', 'orzeł'],
+                    feedbackOk: 'Rigtigt: »biały orzeł« (en hvid ørn) — adjektivet »biały« (hvid) står foran »orzeł« (ørn) i hankøn nominativ.',
+                    feedbackNo: 'Prøv igen: først »biały« (hvid), så »orzeł« (ørn).'
+                }
+            ]
+        },
+        {
+            key: 'sted_tid',
+            label: 'Tid & Sted',
+            subLabel: 'Polsk ordstilling uden fast V2',
+            tasks: [
+                {
+                    id: 'lcr2_st_1',
+                    kind: 'v2_flip',
+                    instruction: 'Flyt tidsleddet »O zachodzie słońca« forrest. Hvilken sætning følger naturlig polsk ordstilling (uden tvungen V2)?',
+                    baseChunks: ['Biały orzeł', 'unosił się', 'nad starym dębem', 'O zachodzie słońca'],
+                    choices: [
+                        { label: 'O zachodzie słońca biały orzeł unosił się nad starym dębem.', isCorrect: true },
+                        { label: 'O zachodzie słońca nad starym biały dębem unosił się orzeł.', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt! »O zachodzie słońca biały orzeł unosił się nad starym dębem.« (Tid + Subjekt + Verbum + Sted).',
+                    feedbackNo: 'Prøv igen: efter »O zachodzie słońca« (ved solnedgang) kommer »biały orzeł« (den hvide ørn) + »unosił się« (svævede) + »nad starym dębem« (over den gamle eg).'
+                }
+            ]
+        },
+        {
+            key: 'uddybninger',
+            label: 'Sammenhæng',
+            subLabel: 'gdy / skoro / na tle (B2–C1)',
+            tasks: [
+                {
+                    id: 'lcr2_ud_1',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele tids-leddet (indledt med »gdy« = da/idet):',
+                    chunks: [
+                        { text: 'Gdy ptak rozpostarł skrzydła na tle purpurowego nieba,', role: 'ud', isCorrect: true },
+                        { text: 'Lech rozpoznał w tym widoku pomyślny znak', role: 'sub' }
+                    ],
+                    feedbackOk: 'Rigtigt: »Gdy ptak rozpostarł skrzydła na tle purpurowego nieba« (da fuglen bredte vingerne ud mod den purpurrøde himmel) sætter øjeblikket for Lechs erkendelse.',
+                    feedbackNo: 'Prøv igen — hvilket led begynder med bindeordet »Gdy« (da)?'
+                },
+                {
+                    id: 'lcr2_ud_2',
+                    kind: 'merge_rel',
+                    instruction: 'Flet de to sætninger sammen med det rigtige polske årsags-bindeord (B2–C1):',
+                    leftSentence: 'Lech postanowił zakończyć tułaczkę właśnie na tej polanie.',
+                    rightSentence: 'Ujrzał gniazdo orła jako zapowiedź trwałej przyszłości.',
+                    templateBefore: 'Lech postanowił zakończyć tułaczkę właśnie na tej polanie, ',
+                    templateAfter: ' ujrzał gniazdo orła jako zapowiedź trwałej przyszłości.',
+                    choices: [
+                        { label: 'ponieważ', isCorrect: true },
+                        { label: 'chociaż', isCorrect: false },
+                        { label: 'zanim', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt: »ponieważ« (fordi) forklarer begrundelsen — »ujrzał gniazdo orła« (han fik øje på ørnens rede).',
+                    feedbackNo: 'Prøv igen — hvilket polsk bindeord betyder »fordi«?'
+                }
+            ]
+        }
+    ],
+    2: [
+        {
+            key: 'hvem_handling',
+            label: 'Hvem & Handling',
+            subLabel: 'Subjekt & fuldendt verbum',
+            tasks: [
+                {
+                    id: 'lcr3_hh_1',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele »Hvem«-klodsen (subjektet) i sætningen fra Del 3:',
+                    chunks: [
+                        { text: 'Na zielonym wzgórzu', role: 'tid' },
+                        { text: 'mądry Lech', role: 'sub', isCorrect: true },
+                        { text: 'założył', role: 'vrb' },
+                        { text: 'gród Gniezno', role: 'np' }
+                    ],
+                    feedbackOk: 'Rigtigt: »mądry Lech« (den kloge Lech) er subjektet i hankøn — derfor har det perfektive datidsverbum »założył« (grundlagde) endelsen -ł.',
+                    feedbackNo: 'Prøv igen — hvem er det, der grundlægger borgen Gniezno på den grønne høj?'
+                },
+                {
+                    id: 'lcr3_hh_2',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele »Hvad«-klodsen (objektet) i sætningen:',
+                    chunks: [
+                        { text: 'Mądry Lech', role: 'sub' },
+                        { text: 'założył', role: 'vrb' },
+                        { text: 'gród Gniezno', role: 'np', isCorrect: true },
+                        { text: 'na zielonym wzgórzu', role: 'tid' }
+                    ],
+                    feedbackOk: 'Rigtigt: »gród Gniezno« (borgen Gniezno) er objektet for »założył« (grundlagde) — navnet »Gniezno« er afledt af »gniazdo« (rede).',
+                    feedbackNo: 'Prøv igen — hvad grundlagde den kloge Lech på den grønne høj?'
+                }
+            ]
+        },
+        {
+            key: 'navne_pakker',
+            label: 'Navne-pakker',
+            subLabel: 'Lokativ intetkøn & apposition',
+            tasks: [
+                {
+                    id: 'lcr3_np_1',
+                    kind: 'puzzle',
+                    instruction: 'Saml stedpakken i lokativ intetkøn efter »na« (på):',
+                    pieces: ['wzgórzu', 'na', 'zielonym'],
+                    answer: ['na', 'zielonym', 'wzgórzu'],
+                    feedbackOk: 'Rigtigt: »na zielonym wzgórzu« (på den grønne høj) — i lokativ intetkøn får adjektivet -ym (»zielonym«) og substantivet -u (»wzgórzu«).',
+                    feedbackNo: 'Prøv igen: præpositionen »na« (på) + »zielonym« (grønne) + »wzgórzu« (høj).'
+                },
+                {
+                    id: 'lcr3_np_2',
+                    kind: 'puzzle',
+                    instruction: 'Saml objekt-pakken (substantiv + egennavn):',
+                    pieces: ['Gniezno', 'gród'],
+                    answer: ['gród', 'Gniezno'],
+                    feedbackOk: 'Rigtigt: »gród Gniezno« (borgen Gniezno) — på polsk står fællesnavnet »gród« (borg/befæstet by) foran egennavnet »Gniezno«.',
+                    feedbackNo: 'Prøv igen: først »gród« (borgen), så »Gniezno«.'
+                },
+                {
+                    id: 'lcr3_np_3',
+                    kind: 'puzzle',
+                    instruction: 'Saml subjekt-pakken i hankøn (adjektiv + egennavn):',
+                    pieces: ['Lech', 'mądry'],
+                    answer: ['mądry', 'Lech'],
+                    feedbackOk: 'Rigtigt: »mądry Lech« (den kloge Lech) — adjektivet »mądry« (klog) står foran navnet og styrer »założył« (-ł).',
+                    feedbackNo: 'Prøv igen: først »mądry« (klog), så »Lech«.'
+                }
+            ]
+        },
+        {
+            key: 'sted_tid',
+            label: 'Tid & Sted',
+            subLabel: 'Polsk ordstilling uden fast V2',
+            tasks: [
+                {
+                    id: 'lcr3_st_1',
+                    kind: 'v2_flip',
+                    instruction: 'Flyt stedpakken »Na zielonym wzgórzu« forrest. Hvilken sætning følger naturlig polsk ordstilling (uden tvungen V2)?',
+                    baseChunks: ['Mądry Lech', 'założył', 'gród Gniezno', 'Na zielonym wzgórzu'],
+                    choices: [
+                        { label: 'Na zielonym wzgórzu mądry Lech założył gród Gniezno.', isCorrect: true },
+                        { label: 'Na zielonym wzgórzu gród założył mądry Gniezno Lech.', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt! »Na zielonym wzgórzu mądry Lech założył gród Gniezno.« (Sted + Subjekt + Verbum + Objekt — polsk beholder SV efter stedleddet).',
+                    feedbackNo: 'Prøv igen: efter »Na zielonym wzgórzu« (på den grønne høj) kommer »mądry Lech« (den kloge Lech) + »założył« (grundlagde) + »gród Gniezno« (borgen Gniezno).'
+                }
+            ]
+        },
+        {
+            key: 'uddybninger',
+            label: 'Sammenhæng',
+            subLabel: 'podczas gdy / stąd / który (B2–C1)',
+            tasks: [
+                {
+                    id: 'lcr3_ud_1',
+                    kind: 'pick_chunk',
+                    instruction: 'Klik på hele kontrast-leddet (indledt med »podczas gdy« = mens/hvorimod):',
+                    chunks: [
+                        { text: 'Lech osiadł na północy,', role: 'sub' },
+                        { text: 'podczas gdy Czech i Rus powiedli swe plemiona na południe i wschód', role: 'ud', isCorrect: true }
+                    ],
+                    feedbackOk: 'Rigtigt: »podczas gdy Czech i Rus powiedli swe plemiona na południe i wschód« (hvorimod Czech og Rus førte deres stammer mod syd og øst) modstiller brødrenes veje.',
+                    feedbackNo: 'Prøv igen — hvilket led begynder med bindeordet »podczas gdy« (mens / hvorimod)?'
+                },
+                {
+                    id: 'lcr3_ud_2',
+                    kind: 'merge_rel',
+                    instruction: 'Flet de to sætninger sammen med det rigtige polske følge-bindeord (B2–C1):',
+                    leftSentence: 'Biały orzeł w czerwieni nieba stał się znakiem rozpoznawczym rodu.',
+                    rightSentence: 'Do dziś pozostaje on godłem Polski.',
+                    templateBefore: 'Biały orzeł w czerwieni nieba stał się znakiem rozpoznawczym rodu, ',
+                    templateAfter: ' do dziś pozostaje on godłem Polski.',
+                    choices: [
+                        { label: 'dlatego', isCorrect: true },
+                        { label: 'chociaż', isCorrect: false },
+                        { label: 'zanim', isCorrect: false }
+                    ],
+                    feedbackOk: 'Rigtigt: »dlatego« (derfor) forbinder årsagen med resultatet — »do dziś pozostaje on godłem Polski« (til i dag forbliver den Polens rigsvåben).',
+                    feedbackNo: 'Prøv igen — hvilket polsk bindeord betyder »derfor«?'
+                }
+            ]
+        }
     ]
 };
 
@@ -1193,9 +2174,13 @@ export function createSentencePartsLab({ storyId = 'klods_hans', sceneIndex = 0,
 
     const activeCategories = storyId === 'grantraeet'
         ? (GRANTRAEET_PARTS_BY_SCENE[sceneIndex] || GRANTRAEET_PARTS_BY_SCENE[0])
-        : (storyId === 'smok_wawelski'
-            ? (SMOK_WAWELSKI_PARTS_BY_SCENE[sceneIndex] || SMOK_WAWELSKI_PARTS_BY_SCENE[0])
-            : (sceneIndex === 1 ? SCENE_2_PARTS_CATEGORIES : PARTS_CATEGORIES));
+        : (storyId === 'lech_czech_rus'
+            ? (LECH_CZECH_RUS_PARTS_BY_SCENE[sceneIndex] || LECH_CZECH_RUS_PARTS_BY_SCENE[0])
+            : (storyId === 'bazyliszek'
+                ? (BAZYLISZEK_PARTS_BY_SCENE[sceneIndex] || BAZYLISZEK_PARTS_BY_SCENE[0])
+                : (storyId === 'smok_wawelski'
+                    ? (SMOK_WAWELSKI_PARTS_BY_SCENE[sceneIndex] || SMOK_WAWELSKI_PARTS_BY_SCENE[0])
+                    : (sceneIndex === 1 ? SCENE_2_PARTS_CATEGORIES : PARTS_CATEGORIES))));
     let activeCatKey = activeCategories[0].key;
     const stateMap = {};
 

@@ -172,8 +172,8 @@ export const grantraeetEn = {
       "e": "For living beings, the contrast is **ung** (young) ⟷ **gammel** (old) (cf. *ungdom* = youth ⟷ *alderdom* = old age)."
     },
     "gr1_adv1": {
-      "p": "In Danish, the short form shows movement (*ud, op*), while the long form with **-e** shows you are already there (*ude, oppe*). Fill in with *ind / inde*: »Træet bliver sat ___ i stuen, og om aftenen står det ___ i stuen.«",
-      "e": "First movement (**sat ind** = placed inside/into the parlor), then static location (**står inde** = stands inside the parlor)."
+      "p": "In the fairy tale, the short form shows movement (*sat ind*), while the long form with **-e** shows you are already there (*står inde*). Apply the rule to Emil after language school: »Emil går ___ i parken efter skole, og nu sidder han ___ under de høje træer.«",
+      "e": "First movement (**går ud** = goes out into the park), then static location (**sidder ude** = sits outside under the trees)."
     },
     "gr1_adv2": {
       "p": "**Haren** jumped from one side of the little tree to the other. Which directional phrase fits: »Haren sprang lige ___ det lille træ.«?",
@@ -184,24 +184,24 @@ export const grantraeetEn = {
       "e": "**ofte** (often) means many times — between *nogle gange* (sometimes) and *altid* (always)."
     },
     "gr1_adv4": {
-      "p": "Degree words like **meget** and **ret** intensify an adjective (*meget stort*). Which two words from Scene 1 fit: »Det var ___ vidunderligt i stuen, og træet blev ___ vredt over haren.«?",
-      "e": "**helt** (completely) in **helt vidunderligt** (completely wonderful) and **så** (so) in **så vredt** (so angry) both intensify the following adjective."
+      "p": "In the fairy tale, **helt** and **så** intensify an adjective (*helt vidunderligt*, *så vredt*). Use the pattern in Sofie's everyday life: »Stuen er ___ kold i morges, og Sofie er ___ træt af radiatoren.«",
+      "e": "**helt** (completely) in **helt kold** (completely cold) and **så** (so) in **så træt** (so tired) both intensify the following adjective."
     },
     "gr1_adv5": {
-      "p": "**Grantræet** did not think of the sun at all (0 %). Which expression strengthens the negation in: »Det tænkte ___ på den varme sol.«?",
-      "e": "**slet ikke** (not at all) intensifies *ikke* (not) to 0 %."
+      "p": "In the fairy tale, an expression intensifies negation all the way to 0 %. Use the same pattern about Sofie's radiator: »Radiatoren i stuen virker ___ i dag — den er iskold.«",
+      "e": "**slet ikke** (not at all) intensifies *ikke* (not) to 0 % — the radiator does not work at all."
     },
     "gr1_adv6": {
-      "p": "**Grantræet** was eager to hear what happened to the trees in the parlor. Which word describes *how* it asked: »Grantræet spurgte ___: 'Hvad sker der så?'«?",
-      "e": "**spændt** (eagerly / excitedly) describes the manner in which the tree asked (*how?*)."
+      "p": "In the fairy tale, a manner adverb describes *how* the tree asked. Which word describes how Nadia reacts while waiting for news about a new job? »Nadia åbner mailen ___ og læser svaret.«",
+      "e": "**spændt** (eagerly / excitedly) describes the manner in which Nadia opens the email (*how?*)."
     },
     "gr1_pro1": {
       "p": "For *et grantræ* (*et*-word) the text uses **Det**. What do we use for *en hare* (*en*-word)?",
       "e": "Neuter (*et*) nouns take **det** (it: *et grantræ → det*); common-gender (*en*) nouns take **den** (it: *en hare → den*)."
     },
     "gr1_pro2": {
-      "p": "**sig** refers back to the subject itself, while **dem** refers to others. Fill in: »Børnene satte ___ ved træet, og træet kiggede på ___.«",
-      "e": "**Børnene** (the children) sat themselves down (**sig** = themselves), and **træet** looked at **dem** (them — others, not itself)."
+      "p": "In the fairy tale, **sig** refers back to the subject itself (*børnene satte sig*), while **dem** refers to others. Apply the pattern to Nadia and the passengers: »Passagererne sætter ___ i bussen, og Nadia smiler til ___.«",
+      "e": "**Passagererne** (the passengers) sit down (**sig** = themselves), and Nadia smiles at **dem** (them — others, not herself)."
     },
     "gr1_pro3": {
       "p": "Before the verb Danish uses the subject form (*du*), and after the verb the object form (*dig*). Fill in: »___ skal glæde ___ over din ungdom!«",
@@ -212,12 +212,12 @@ export const grantraeetEn = {
       "e": "**Gråspurvene** (the sparrows) are the subject — so we use the subject form **vi** (we), not *os* (us)."
     },
     "gr1_pro5": {
-      "p": "Choose the right pronoun for the blank in this new sentence:",
-      "e": "*Grantræet* is the subject and **børnene** (the children) are the object after *hørte* (heard) — so **dem** (them), not *de* (they)."
+      "p": "In the fairy tale, the subject *de* changes to object **dem** after a verb (*børnene → hørte dem*). Use the pattern in Emil's everyday life: »Naboerne taler sammen ude i opgangen, og Emil hilser på ___.«",
+      "e": "*Emil* is the subject and **naboerne** (the neighbors) are the object after *hilser på* (greets) — so **dem** (them), not *de* (they)."
     },
     "gr1_pro6": {
-      "p": "Choose the right subject and object pronouns for the two blanks:",
-      "e": "First object form after *mødte* (met): **mig** (me), then subject form before *gik* (walked): **vi** (we)."
+      "p": "In the fairy tale we see both subject form (*vi, du*) and object form (*dig*). Use the pattern in an everyday park situation: »Min kollega mødte ___ i parken i går, og ___ drak en kop kaffe sammen.«",
+      "e": "First object form after *mødte* (met): **mig** (me), then subject form before *drak* (drank): **vi** (we)."
     },
     "gr1_conn1": {
       "p": "Choose the connector that shows a **contrast**: »Solstrålerne sagde: 'Glæd dig over din ungdom!' ___ grantræet lyttede ikke.«",
@@ -658,37 +658,61 @@ export const grantraeetEn = {
       "e": "In a straight main clause, **ikke** (not) goes right after the finite verb: **Grantræet lyttede ikke til vinden** (did not listen to the wind)."
     },
     "gr1_adv8": {
-      "p": "**lidt** softens a comparative (*lidt større*), while **lige** sharpens a direction (*lige forbi*). Fill in: »Hvert år blev træet ___ højere, og haren sprang ___ hen over toppen.«",
-      "e": "**lidt højere** (a little taller) and **lige hen over** (right over)."
+      "p": "In the fairy tale, the text uses both **ofte** (*kom ofte*) and **lige** (*sprang lige hen over*). Now compare two everyday sentences about Nadia: A) »Nadia gik **lige** forbi busstoppestedet.« and B) »Nadia gik **ofte** forbi busstoppestedet.« What changes in meaning when we switch from *ofte* to *lige*?",
+      "e": "**lige** (right / just) makes the direction or moment exact (*right past / just now*), while **ofte** (often) expresses frequency (*many times*).",
+      "o": [
+        "»lige« sharpens the exact distance or moment (right past / just), while »ofte« shows a repeated habit",
+        "»lige« means it never happens, while »ofte« means a single time",
+        "»lige« is only used in past tense, while »ofte« is only used in future tense",
+        "There is no difference — both words show a daily habit"
+      ]
     },
     "gr1_adv9": {
-      "p": "In a main clause with inversion and two verbs, the negation comes after the finite verb and subject — but **before** the last verb (*»mere har vi ikke set«*). Which sentence with *slet ikke* has the right word order?",
-      "e": "The order is: *Det* (1) + *kunne* (could) + *grantræet* (the fir tree) + **slet ikke** (not at all) + *lide* (like)."
+      "p": "In the fairy tale we see inversion with two verbs (*»mere har vi ikke set«*). A colleague asks Sofie if she likes a cold apartment. Which everyday sentence fronts *Det* and places *slet ikke* correctly?",
+      "e": "Fronting *Det* (That) emphasizes the topic and locks Danish V2 order: *Det* (1) + *kan* (can) + *Sofie* (subject) + **slet ikke** (not at all) + *lide* (like)."
     },
     "gr1_adv10": {
-      "p": "When **Så** opens a sentence as a consequence (= in that case), the verb must be in **position 2** (inversion). Complete **træet**'s thought: »Åh, bare jeg var et stort træ! ___«",
-      "e": "With **Så** (Then / In that case) in position 1, the finite verb goes in position 2: **Så kunne jeg se ud over hele verden** (then I could look out over the whole world)."
+      "p": "In the fairy tale, the tree uses **Så** as the consequence of a wish (*»Åh, bare jeg var et stort træ! Så kunne jeg se…«*). Now compare two everyday sentences: A) »Hvis bussen kommer nu, **så** når Nadia toget.« and B) »Først drikker Sofie kaffe. **Så** ringer hun til viceværten.« What is the function of *så* in A compared to B?",
+      "e": "**så** changes function by context: after *hvis* (if) it means **in that case** (consequence), while after *først* (first) it means **then / next** (time sequence) — triggering V2 inversion in both.",
+      "o": [
+        "In A, »så« marks a consequence of the condition (= in that case), while in B »så« marks the next step in time (= then / next)",
+        "In A, »så« marks a contrast like »men«, while in B »så« marks a reason like »fordi«",
+        "In A, »så« is a verb (past tense of *at se*), while in B »så« is an adjective",
+        "In both A and B, »så« always means »even though«"
+      ]
     },
     "gr1_pro7": {
-      "p": "*hver / hvert* and *din / dit* match the noun's gender: *en*-words without *-t* (*hver vinter, din ungdom*), *et*-words with **-t** (*hvert træ, dit liv*). Fill in for *et år* and *et juletræ*: »___ år drømmer du om ___ eget store juletræ.«",
-      "e": "Both *et år* (year) and *et juletræ* (Christmas tree) are *et*-words → both take **-t**: **Hvert år** (every year) and **dit eget store juletræ** (your own big Christmas tree)."
+      "p": "In the fairy tale, possessive pronouns match the noun's gender (*din ungdom* = *en*-word, *dit liv* = *et*-word). Apply the pattern from the diagram to *en lejlighed* and *et vindue*: »Jeg elsker ___ lyse lejlighed, men ___ gamle vindue trænger til maling.«",
+      "e": "*en lejlighed* (apartment) is an *en*-word (**min lyse lejlighed** = my bright apartment), while *et vindue* (window) is an *et*-word (**mit gamle vindue** = my old window)."
     },
     "gr1_pro8": {
-      "p": "In written Danish, **nogle** is used for some/several in the plural (*nogle træer*), while **nogen** is used in questions and negations (*Kom der nogen?*). Fill in: »Kom der ___ mænd i går? Nej, men i dag kom der ___ mænd med økser.«",
-      "e": "The question takes **nogen** (any: *Kom der nogen mænd?*), and the affirmative plural takes **nogle** (some: *nogle mænd*)."
+      "p": "In the fairy tale, **sig** points back to the subject itself (*børnene satte sig*). Likewise, **sin/sit** points back to the subject itself, while **hans/hendes** points to someone else. Now compare two everyday sentences: A) »Sofie tager **sin** varme jakke på.« and B) »Sofie tager **hendes** varme jakke på.« What changes in meaning?",
+      "e": "**sin/sit** (her own) always refers back to the **subject itself** (Sofie's own jacket), whereas **hendes** (her) refers to **another** woman.",
+      "o": [
+        "In A it is Sofie's own jacket (points back to the subject), whereas in B it is another woman's jacket",
+        "In A the jacket is plural, whereas in B it is singular",
+        "In A we talk about the past, whereas in B we talk about the future",
+        "There is no difference — both sentences mean Sofie's own jacket"
+      ]
     },
     "gr1_pro9": {
-      "p": "When Danish introduces a new, indefinite subject later in the sentence, it inserts **der** (*»Ude i skoven stod der et lille grantræ«*). Which sentence about summer is correct in Danish?",
-      "e": "With *Om sommeren* (in summer) in position 1, the verb takes position 2 followed by **der** (there): **Om sommeren kom der børn ind i skoven**."
+      "p": "In the fairy tale, the subject form (*Han/De*) shows the doer, while the object form (*ham/dem*) shows the receiver. Now compare two everyday sentences about Emil and his neighbor: A) »**Han** hjælper naboen.« and B) »**Ham** hjælper naboen.« What changes in who helps whom?",
+      "e": "Even when fronted at the start of the sentence, the form reveals the role: **Han** (he) = subject (doer), **Ham** (him) = object (receiver).",
+      "o": [
+        "In A he helps the neighbor (subject), whereas in B the neighbor helps him (object fronted)",
+        "In both sentences he helps the neighbor — only the tone is different",
+        "In A the neighbor helps him, whereas nobody helps anyone in B",
+        "In B »Ham« is plural, whereas »Han« in A is singular"
+      ]
     },
     "gr1_pro10": {
-      "p": "Compare **Det** in sentence 2 (»Det havde en god plads«) with sentences 5 (»Det kunne grantræet slet ikke lide at høre«) and 6 (»det gjorde træet så vredt!«). What does **det** refer back to in sentences 5 and 6?",
-      "e": "In sentence 2 **Det** (it) refers to *et grantræ*, whereas in sentences 5–6 **det** (that/it) refers back to an **entire quote or event**.",
+      "p": "In the fairy tale, **Det** in sentence 2 refers to a noun (*et grantræ*), while in sentence 5 it refers to an entire quote (*»Det kunne grantræet slet ikke lide at høre«*). Now compare two everyday sentences about Nadia: A) »Bussen kom ti minutter for sent. **Det** gør Nadia træt.« and B) »Nadia tager **det** første tog.« What does *det* refer to in A compared to B?",
+      "e": "In A, **Det** (That) sums up the entire preceding event (text cohesion), whereas **det** (the) in B simply specifies one concrete *et*-noun (*et tog* = a train).",
       "o": [
-        "An entire quote or event (what **børnene** said / that **haren** jumped over it) — not just a single noun",
-        "**Grantræet** itself in all three sentences",
-        "**En lille hare** in all three sentences",
-        "**Kurvene** with **bær**"
+        "In A, »Det« refers back to the entire event (that the bus was late), while »det« in B only points to a single noun (*et tog*)",
+        "In A, »Det« refers to Nadia, while »det« in B refers to ten minutes",
+        "In both sentences »det« refers strictly to a specific person",
+        "In A, »Det« is a preposition, while »det« in B is a verb"
       ]
     },
     "gr1_conn7": {

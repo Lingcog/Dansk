@@ -316,16 +316,140 @@ const GRANTRAEET_SCENES = {
     }
 };
 
-// Smok Wawelski (Polsk) nøglesætning for Del 1 med dansk støtte
+// Smok Wawelski (Polsk) nøglesætninger for Del 1, 2 og 3 med dansk støtte
 const SMOK_WAWELSKI_SCENES = {
     0: {
-        da: { backdrop: 'Codziennie rano', actor: 'smok', action: 'zjadał', receiver: 'białe owce', chips: ['białe', 'owce'] },
+        da: {
+            backdrop: 'Codziennie rano',
+            backdropQ: 'HVORNÅR?',
+            backdropFn: 'Tid',
+            actor: 'smok',
+            action: 'zjadał',
+            receiver: 'białe owce',
+            chips: ['białe', 'owce']
+        },
         en: { backdrop: 'Hver morgen', actor: 'dragen', action: 'spiste', receiver: 'hvide får' }
+    },
+    1: {
+        da: {
+            backdropSvo: 'przed ciemną jaskinią',
+            backdropSvoQ: 'HVOR?',
+            backdropSvoFn: 'Sted/Tid',
+            backdrop: 'Wieczorem',
+            backdropQ: 'HVORNÅR?',
+            backdropFn: 'Tid',
+            actor: 'Skuba',
+            keepActorCase: true,
+            action: 'położył',
+            receiverSvo: 'białą owcę',
+            receiver: 'białą owcę przed jaskinią',
+            chips: ['białą', 'owcę']
+        },
+        en: {
+            backdropSvo: 'foran den mørke hule',
+            backdrop: 'Om aftenen',
+            actor: 'Skuba',
+            action: 'lagde',
+            receiverSvo: 'et hvidt får',
+            receiver: 'et hvidt får foran hulen'
+        }
+    },
+    2: {
+        da: {
+            backdrop: 'Nad rzeką Wisłą',
+            backdropQ: 'HVOR?',
+            backdropFn: 'Sted',
+            actor: 'smok',
+            action: 'pił',
+            receiver: 'zimną wodę',
+            chips: ['zimną', 'wodę']
+        },
+        en: { backdrop: 'Ved floden Wisła', actor: 'dragen', action: 'drak', receiver: 'koldt vand' }
+    }
+};
+
+// Bazyliszek (Polsk B1) nøglesætninger for Del 1, 2 og 3 med dansk støtte
+const BAZYLISZEK_SCENES = {
+    0: {
+        da: {
+            backdrop: 'Pod starym domem',
+            backdropQ: 'HVOR?',
+            backdropFn: 'Sted',
+            actor: 'straszny bazyliszek',
+            action: 'mieszkał',
+            receiver: 'w ciemnej piwnicy',
+            chips: ['w ciemnej', 'piwnicy']
+        },
+        en: { backdrop: 'Under det gamle hus', actor: 'den skræmmende basilisk', action: 'boede', receiver: 'i den mørke kælder' }
+    },
+    1: {
+        da: {
+            backdrop: 'Przed swoją twarzą',
+            backdropQ: 'HVOR?',
+            backdropFn: 'Sted',
+            actor: 'mądry chłopiec',
+            action: 'trzymał',
+            receiver: 'wielkie lustro',
+            chips: ['wielkie', 'lustro']
+        },
+        en: { backdrop: 'Foran sit ansigt', actor: 'den kloge dreng', action: 'holdt', receiver: 'et stort spejl' }
+    },
+    2: {
+        da: {
+            backdrop: 'Na jasnym rynku',
+            backdropQ: 'HVOR?',
+            backdropFn: 'Sted',
+            actor: 'cała Warszawa',
+            action: 'świętowała',
+            receiver: 'odwagę Maćka',
+            chips: ['odwagę', 'Maćka']
+        },
+        en: { backdrop: 'På det lyse torv', actor: 'hele Warszawa', action: 'fejrede', receiver: 'Macieks mod' }
+    }
+};
+
+// Lech, Czech i Rus (Polsk B2–C1) nøglesætninger for Del 1, 2 og 3 med dansk støtte
+const LECH_CZECH_RUS_SCENES = {
+    0: {
+        da: {
+            backdrop: 'Wśród puszcz',
+            backdropQ: 'HVOR?',
+            backdropFn: 'Sted',
+            actor: 'trzej bracia',
+            action: 'szukali',
+            receiver: 'własnej ojczyzny',
+            chips: ['własnej', 'ojczyzny']
+        },
+        en: { backdrop: 'Blandt urskovene', actor: 'de tre brødre', action: 'søgte', receiver: 'et eget fædreland' }
+    },
+    1: {
+        da: {
+            backdrop: 'O zachodzie słońca',
+            backdropQ: 'HVORNÅR?',
+            backdropFn: 'Tid',
+            actor: 'biały orzeł',
+            action: 'unosił się',
+            receiver: 'nad starym dębem',
+            chips: ['nad starym', 'dębem']
+        },
+        en: { backdrop: 'Ved solnedgang', actor: 'en hvid ørn', action: 'svævede', receiver: 'over den gamle eg' }
+    },
+    2: {
+        da: {
+            backdrop: 'Na zielonym wzgórzu',
+            backdropQ: 'HVOR?',
+            backdropFn: 'Sted',
+            actor: 'mądry Lech',
+            action: 'założył',
+            receiver: 'gród Gniezno',
+            chips: ['gród', 'Gniezno']
+        },
+        en: { backdrop: 'På den grønne høj', actor: 'den kloge Lech', action: 'grundlagde', receiver: 'borgen Gniezno' }
     }
 };
 
 /**
- * Opretter Scenediagrammet (Nøglesætningsbroen) til Klods-Hans eller Grantræet.
+ * Opretter Scenediagrammet (Nøglesætningsbroen) til Klods-Hans, Grantræet eller polske eventyr.
  * Returnerer et DOM-element med metoden `setMode('ord' | 'saetningsdele')`.
  */
 export function createKeySentenceBridge({ storyId = 'klods_hans', sceneIndex = 0, lang = 'da', supportOn = true, onPickCategory = null, onPickPart = null, onSwitchLayer = null } = {}) {
@@ -336,9 +460,9 @@ export function createKeySentenceBridge({ storyId = 'klods_hans', sceneIndex = 0
     const userLang = (lang && STAGE_I18N[lang] && lang !== 'da') ? lang : 'en';
     let displayLang = supportOn ? userLang : 'da';
     const isGrantraeet = storyId === 'grantraeet';
-    const isSmok = storyId === 'smok_wawelski';
-    const isS2 = !isGrantraeet && !isSmok && sceneIndex === 1;
-    const isRightPackage = isS2 || isGrantraeet || isSmok;
+    const isPolish = storyId === 'smok_wawelski' || storyId === 'bazyliszek' || storyId === 'lech_czech_rus';
+    const isS2 = !isGrantraeet && !isPolish && sceneIndex === 1;
+    const isRightPackage = isS2 || isGrantraeet || isPolish;
     const spotId = `hcStageSpot_${storyId}_${sceneIndex}`;
     const floorId = `hcFloorGrad_${storyId}_${sceneIndex}`;
     const arrowId = `hcStageArrow_${storyId}_${sceneIndex}`;
@@ -348,42 +472,78 @@ export function createKeySentenceBridge({ storyId = 'klods_hans', sceneIndex = 0
 
     function render() {
         const isParts = mode === 'saetningsdele';
-        const t = isSmok ? (STAGE_I18N.da || STAGE_I18N.en) : (STAGE_I18N[displayLang] || STAGE_I18N.en);
-        const s2b = isSmok ? (SCENE_2_BLOCKS.da || SCENE_2_BLOCKS.en) : (SCENE_2_BLOCKS[displayLang] || SCENE_2_BLOCKS.en);
+        const t = isPolish ? (STAGE_I18N.da || STAGE_I18N.en) : (STAGE_I18N[displayLang] || STAGE_I18N.en);
+        const s2b = isPolish ? (SCENE_2_BLOCKS.da || SCENE_2_BLOCKS.en) : (SCENE_2_BLOCKS[displayLang] || SCENE_2_BLOCKS.en);
         const grScene = isGrantraeet
             ? (GRANTRAEET_SCENES[sceneIndex] || GRANTRAEET_SCENES[0])
-            : (isSmok ? (SMOK_WAWELSKI_SCENES[sceneIndex] || SMOK_WAWELSKI_SCENES[0]) : null);
-        const isNonDa = isSmok ? (displayLang !== 'da') : (displayLang !== 'da');
+            : (storyId === 'lech_czech_rus'
+                ? (LECH_CZECH_RUS_SCENES[sceneIndex] || LECH_CZECH_RUS_SCENES[0])
+                : (storyId === 'bazyliszek'
+                    ? (BAZYLISZEK_SCENES[sceneIndex] || BAZYLISZEK_SCENES[0])
+                    : (storyId === 'smok_wawelski'
+                        ? (SMOK_WAWELSKI_SCENES[sceneIndex] || SMOK_WAWELSKI_SCENES[0])
+                        : null)));
+        const isNonDa = displayLang !== 'da';
         const isRtl = RTL_LANGS.has(displayLang);
         const dirAttr = isRtl ? 'rtl' : 'ltr';
 
-        const daBackdropInv = grScene ? grScene.da.backdrop : (isS2 ? 'Så' : 'En dag');
+        const daBackdropInv = grScene
+            ? ((!isParts && grScene.da.backdropSvo) ? grScene.da.backdropSvo : grScene.da.backdrop)
+            : (isS2 ? 'Så' : 'En dag');
         const daActorInv = grScene ? grScene.da.actor : (isS2 ? 'han (dem)' : 'den gamle far');
         const daAction = grScene ? grScene.da.action : (isS2 ? 'viste' : 'fortalte');
-        const daReceiver = grScene ? grScene.da.receiver : (isS2 ? 'en død krage' : 'dem');
+        const daReceiver = grScene
+            ? ((!isParts && grScene.da.receiverSvo) ? grScene.da.receiverSvo : grScene.da.receiver)
+            : (isS2 ? 'en død krage' : 'dem');
         const rightChips = grScene ? grScene.da.chips : ['en', 'død', 'krage'];
 
-        // I Lag 1 (1. Ord): normal, ligefrem ordstilling (1. Subjekt -> 2. Verbum -> 3. Objekt -> 4. Tid)
-        // I Lag 2 (2. Sætningsdele): inversion med tid først (1. Tid -> 2. Verbum (V2) -> 3. Subjekt -> 4. Objekt)
+        const backdropQ = (isPolish && grScene)
+            ? ((!isParts && grScene.da.backdropSvoQ) ? grScene.da.backdropSvoQ : (grScene.da.backdropQ || t.backdrop.q))
+            : t.backdrop.q;
+        const backdropFn = (isPolish && grScene)
+            ? ((!isParts && grScene.da.backdropSvoFn) ? grScene.da.backdropSvoFn : (grScene.da.backdropFn || t.backdrop.fn))
+            : t.backdrop.fn;
+
+        // I Lag 1 (1. Ord): normal, ligefrem ordstilling (1. Subjekt -> 2. Verbum -> 3. Objekt -> 4. Tid/Sted)
+        // I Lag 2 (2. Sætningsdele):
+        //   - Dansk: inversion med tid først (1. Tid -> 2. Verbum (V2) -> 3. Subjekt -> 4. Objekt)
+        //   - Polsk (Smok / Bazyliszek): ingen tvungen V2 (1. Tid/Sted -> 2. Subjekt -> 3. Verbum -> 4. Objekt)
         const capFirst = (s) => s ? s.charAt(0).toUpperCase() + s.slice(1) : s;
         const lowFirst = (s) => s ? s.charAt(0).toLowerCase() + s.slice(1) : s;
         const daBackdrop = isParts ? daBackdropInv : lowFirst(daBackdropInv);
-        const daActor = isParts ? daActorInv : capFirst(daActorInv);
+        const daActor = (grScene && grScene.da.keepActorCase)
+            ? daActorInv
+            : (isParts ? daActorInv : capFirst(daActorInv));
 
         const posBackdrop = isParts ? '1' : '4';
-        const posActor = isParts ? '3' : '1';
-        const posAction = isParts ? 'V2' : '2';
+        const posActor = isParts ? (isPolish ? '2' : '3') : '1';
+        const posAction = isParts ? (isPolish ? '3' : 'V2') : '2';
         const posReceiver = isParts ? '4' : '3';
 
         const orderSlot1 = isParts ? { text: `1. ${daBackdrop}  →`, color: '#7dd3fc' } : { text: `1. ${daActor}  →`, color: '#86efac' };
-        const orderSlot2 = { text: `2. ${daAction}  →`, color: '#fca5a5' };
-        const orderSlot3 = isParts ? { text: `3. ${daActor}  →`, color: '#86efac' } : { text: `3. ${daReceiver}  →`, color: isRightPackage ? '#86efac' : '#f9a8d4' };
+        const orderSlot2 = (isParts && isPolish)
+            ? { text: `2. ${daActor}  →`, color: '#86efac' }
+            : { text: `2. ${daAction}  →`, color: '#fca5a5' };
+        const orderSlot3 = isParts
+            ? (isPolish ? { text: `3. ${daAction}  →`, color: '#fca5a5' } : { text: `3. ${daActor}  →`, color: '#86efac' })
+            : { text: `3. ${daReceiver}  →`, color: isRightPackage ? '#86efac' : '#f9a8d4' };
         const orderSlot4 = isParts ? { text: `4. ${daReceiver}`, color: isRightPackage ? '#86efac' : '#f9a8d4' } : { text: `4. ${daBackdrop}`, color: '#7dd3fc' };
 
-        const trBackdrop = grScene ? grScene.en.backdrop : (isS2 ? s2b.backdrop : t.backdrop.block);
+        const trBackdrop = grScene
+            ? ((!isParts && grScene.en.backdropSvo) ? grScene.en.backdropSvo : grScene.en.backdrop)
+            : (isS2 ? s2b.backdrop : t.backdrop.block);
         const trActor = grScene ? grScene.en.actor : (isS2 ? s2b.actor : t.actor.block);
         const trAction = grScene ? grScene.en.action : (isS2 ? s2b.action : t.action.block);
-        const trReceiver = grScene ? grScene.en.receiver : (isS2 ? s2b.receiver : t.receiver.block);
+        const trReceiver = grScene
+            ? ((!isParts && grScene.en.receiverSvo) ? grScene.en.receiverSvo : grScene.en.receiver)
+            : (isS2 ? s2b.receiver : t.receiver.block);
+
+        const orderLabelText = isPolish
+            ? (isParts ? 'Polsk (uden V2):' : 'Polsk (SVO):')
+            : t.orderLabel;
+        const footNoteText = isPolish
+            ? 'På polsk er grundrækkefølgen Person → Aktivitet → Modtager (SVO), og når tid eller sted (1) står først, behøver verbet ikke at stå på plads 2 som på dansk.'
+            : t.footNote;
 
         const rightQ = isRightPackage ? s2b.whatQ : t.receiver.q;
         const rightFn = isRightPackage ? s2b.thingLabel : t.receiver.fn;
@@ -444,8 +604,8 @@ export function createKeySentenceBridge({ storyId = 'klods_hans', sceneIndex = 0
                             <circle cx="484" cy="30" r="9" fill="rgba(56,189,248,0.18)" stroke="#38bdf8" stroke-width="1"/>
                             <text x="484" y="33.5" text-anchor="middle" fill="#bae6fd" font-size="9.5" font-weight="800">${posBackdrop}</text>
 
-                            <text x="320" y="30" text-anchor="middle" fill="#7dd3fc" font-size="9.8" font-weight="800" letter-spacing="0.04em">${t.backdrop.q}  ·  ${t.backdrop.fn}</text>
-                            <text x="320" y="${isParts && isNonDa ? 50 : 55}" text-anchor="middle" fill="#f8fafc" font-size="16" font-weight="800">${daBackdrop}</text>
+                            <text x="320" y="30" text-anchor="middle" fill="#7dd3fc" font-size="9.8" font-weight="800" letter-spacing="0.04em">${backdropQ}  ·  ${backdropFn}</text>
+                            <text x="320" y="${isParts && isNonDa ? 50 : 55}" text-anchor="middle" fill="#f8fafc" font-size="${daBackdrop.length > 18 ? 14 : 16}" font-weight="800">${daBackdrop}</text>
                             ${isParts && isNonDa ? `<text x="320" y="67" text-anchor="middle" fill="#94a3b8" font-size="11" font-weight="600">${trBackdrop}</text>` : ''}
                         </g>
 
@@ -463,8 +623,8 @@ export function createKeySentenceBridge({ storyId = 'klods_hans', sceneIndex = 0
                             <text x="131" y="135" text-anchor="middle" fill="#cbd5e1" font-size="9.5" font-weight="700">${t.actor.fn}</text>
 
                             ${isParts || isRightPackage ? `
-                                <text x="131" y="${isParts && isNonDa ? 165 : 173}" text-anchor="middle" fill="#f8fafc" font-size="16" font-weight="800">${daActor}</text>
-                                ${isParts && isNonDa ? `<text x="131" y="188" text-anchor="middle" fill="#cbd5e1" font-size="11.5" font-weight="600">${trActor}</text>` : ''}
+                                <text x="131" y="${isParts && isNonDa ? 165 : 173}" text-anchor="middle" fill="#f8fafc" font-size="${daActor.length > 15 ? 13.5 : 16}" font-weight="800">${daActor}</text>
+                                ${isParts && isNonDa ? `<text x="131" y="188" text-anchor="middle" fill="#cbd5e1" font-size="${trActor.length > 18 ? 10.2 : 11.5}" font-weight="600">${trActor}</text>` : ''}
                             ` : `
                                 <!-- I Scene 1 Ord-tilstand: 3 klikbare del-brikker (Bestemmer · Beskrivelse · Person) -->
                                 <g class="hc-stage-subchip" data-tab-key="substantiver">
@@ -497,7 +657,7 @@ export function createKeySentenceBridge({ storyId = 'klods_hans', sceneIndex = 0
 
                             <text x="326" y="121" text-anchor="middle" fill="#fca5a5" font-size="8.8" font-weight="800" letter-spacing="0.03em">${t.action.q}</text>
                             <text x="326" y="136" text-anchor="middle" fill="#e2e8f0" font-size="9.8" font-weight="700">${t.action.fn}</text>
-                            <text x="326" y="${isParts && isNonDa ? 166 : 174}" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="800">${daAction}</text>
+                            <text x="326" y="${isParts && isNonDa ? 166 : 174}" text-anchor="middle" fill="#ffffff" font-size="${daAction.length > 9 ? 15.5 : 18}" font-weight="800">${daAction}</text>
                             ${isParts && isNonDa ? `<text x="326" y="190" text-anchor="middle" fill="#fecaca" font-size="12" font-weight="600">${trAction}</text>` : ''}
                         </g>
 
@@ -514,7 +674,19 @@ export function createKeySentenceBridge({ storyId = 'klods_hans', sceneIndex = 0
                             <text x="520" y="121" text-anchor="middle" fill="${isRightPackage ? '#86efac' : '#f9a8d4'}" font-size="9.2" font-weight="800" letter-spacing="0.03em">${rightQ}</text>
                             <text x="520" y="135" text-anchor="middle" fill="#cbd5e1" font-size="9.5" font-weight="700">${rightFn}</text>
 
-                            ${!isParts && isRightPackage ? `
+                            ${!isParts && isRightPackage ? (rightChips.length === 2 ? `
+                                <!-- I Ord-tilstand (Polsk uden kendeord): 2 klikbare del-brikker (Beskrivelse · Ting) -->
+                                <g class="hc-stage-subchip" data-tab-key="adjektiver">
+                                    <rect x="440" y="146" width="76" height="48" rx="6" fill="#231f16" stroke="#fbbf24" stroke-width="1.3"/>
+                                    <text x="478" y="166" text-anchor="middle" fill="#fef3c7" font-size="12.5" font-weight="800">${rightChips[0]}</text>
+                                    <text x="478" y="182" text-anchor="middle" fill="#fcd34d" font-size="7.8">${t.wordRoles.adj}</text>
+                                </g>
+                                <g class="hc-stage-subchip" data-tab-key="substantiver">
+                                    <rect x="524" y="146" width="76" height="48" rx="6" fill="#15241c" stroke="#4ade80" stroke-width="1.3"/>
+                                    <text x="562" y="166" text-anchor="middle" fill="#dcfce7" font-size="12.5" font-weight="800">${rightChips[1]}</text>
+                                    <text x="562" y="182" text-anchor="middle" fill="#86efac" font-size="7.8">${s2b.thingLabel}</text>
+                                </g>
+                            ` : `
                                 <!-- I Ord-tilstand: 3 klikbare del-brikker (Bestemmer · Beskrivelse · Ting) -->
                                 <g class="hc-stage-subchip" data-tab-key="substantiver">
                                     <rect x="434" y="146" width="52" height="48" rx="6" fill="#1b2430" stroke="#64748b" stroke-width="1"/>
@@ -531,24 +703,34 @@ export function createKeySentenceBridge({ storyId = 'klods_hans', sceneIndex = 0
                                     <text x="579" y="166" text-anchor="middle" fill="#dcfce7" font-size="11.5" font-weight="800">${rightChips[2]}</text>
                                     <text x="579" y="182" text-anchor="middle" fill="#86efac" font-size="7.5">${s2b.thingLabel}</text>
                                 </g>
-                            ` : `
-                                <text x="520" y="${isParts && isNonDa ? 165 : 173}" text-anchor="middle" fill="#f8fafc" font-size="${isRightPackage ? 14.5 : 17}" font-weight="800">${daReceiver}</text>
-                                ${isParts && isNonDa ? `<text x="520" y="188" text-anchor="middle" fill="${isRightPackage ? '#bbf7d0' : '#fbcfe8'}" font-size="11.5" font-weight="600">${trReceiver}</text>` : ''}
+                            `) : `
+                                <text x="520" y="${isParts && isNonDa ? 165 : 173}" text-anchor="middle" fill="#f8fafc" font-size="${daReceiver.length > 18 ? 11.2 : (isRightPackage ? 14.5 : 17)}" font-weight="800">${daReceiver}</text>
+                                ${isParts && isNonDa ? `<text x="520" y="188" text-anchor="middle" fill="${isRightPackage ? '#bbf7d0' : '#fbcfe8'}" font-size="${trReceiver.length > 20 ? 10.2 : 11.5}" font-weight="600">${trReceiver}</text>` : ''}
                             `}
                         </g>
 
-                        <!-- SCENEKANT: Dansk ordstilling (normal i 1. Ord · inversion V2 i 2. Sætningsdele) -->
+                        <!-- SCENEKANT: Ordstilling (normal SVO i 1. Ord · inversion V2 / polsk uden V2 i 2. Sætningsdele) -->
                         <rect x="6" y="236" width="628" height="36" rx="9" fill="#131922" stroke="rgba(203,213,225,0.12)" stroke-width="1"/>
-                        <text x="18" y="258" fill="#94a3b8" font-size="9.6" font-weight="700">${t.orderLabel}</text>
-                        <text x="172" y="258" fill="${orderSlot1.color}" font-size="10.2" font-weight="700">${orderSlot1.text}</text>
-                        <text x="292" y="258" fill="${orderSlot2.color}" font-size="10.6" font-weight="800">${orderSlot2.text}</text>
-                        <text x="388" y="258" fill="${orderSlot3.color}" font-size="10.2" font-weight="700">${orderSlot3.text}</text>
-                        <text x="518" y="258" fill="${orderSlot4.color}" font-size="10.2" font-weight="700">${orderSlot4.text}</text>
+                        ${isPolish ? `
+                            <text x="18" y="258" font-size="9.0" font-weight="700">
+                                <tspan fill="#94a3b8">${orderLabelText}  </tspan>
+                                <tspan fill="${orderSlot1.color}">${orderSlot1.text}  </tspan>
+                                <tspan fill="${orderSlot2.color}" font-weight="800">${orderSlot2.text}  </tspan>
+                                <tspan fill="${orderSlot3.color}">${orderSlot3.text}  </tspan>
+                                <tspan fill="${orderSlot4.color}">${orderSlot4.text}</tspan>
+                            </text>
+                        ` : `
+                            <text x="18" y="258" fill="#94a3b8" font-size="9.6" font-weight="700">${orderLabelText}</text>
+                            <text x="172" y="258" fill="${orderSlot1.color}" font-size="10.2" font-weight="700">${orderSlot1.text}</text>
+                            <text x="292" y="258" fill="${orderSlot2.color}" font-size="10.6" font-weight="800">${orderSlot2.text}</text>
+                            <text x="388" y="258" fill="${orderSlot3.color}" font-size="10.2" font-weight="700">${orderSlot3.text}</text>
+                            <text x="518" y="258" fill="${orderSlot4.color}" font-size="10.2" font-weight="700">${orderSlot4.text}</text>
+                        `}
                     </svg>
                 </div>
 
                 <div class="hc-ks-foot" dir="${dirAttr}">
-                    <span>${t.footNote}</span>
+                    <span>${footNoteText}</span>
                     ${!isParts ? `<button type="button" class="hc-ks-jump-parts">2. Sætningsdele →</button>` : ''}
                 </div>
             `}

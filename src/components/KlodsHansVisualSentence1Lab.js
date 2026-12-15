@@ -13,6 +13,8 @@
 
 import { GRANTRAEET_VISUAL_NODES } from './GrantraeetVisualLab.js';
 import { SMOK_WAWELSKI_VISUAL_NODES } from './SmokWawelskiVisualLab.js';
+import { BAZYLISZEK_VISUAL_NODES } from './BazyliszekVisualLab.js';
+import { LECH_CZECH_RUS_VISUAL_NODES } from './LechCzechRusVisualLab.js';
 
 // ============================================================================
 // MONOKROME SVG-IKONER (Stram, redaktionel stil — nul emojis)
@@ -3306,6 +3308,8 @@ export function createSentence1VisualLab(vrimmelStageEl) {
             || SCENE_2_VISUAL_NODES.find(n => n.id === activeNodeId)
             || GRANTRAEET_VISUAL_NODES.find(n => n.id === activeNodeId)
             || SMOK_WAWELSKI_VISUAL_NODES.find(n => n.id === activeNodeId)
+            || BAZYLISZEK_VISUAL_NODES.find(n => n.id === activeNodeId)
+            || LECH_CZECH_RUS_VISUAL_NODES.find(n => n.id === activeNodeId)
             || SENTENCE_1_VISUAL_NODES[0];
         updateVrimmelOverlay(node);
 

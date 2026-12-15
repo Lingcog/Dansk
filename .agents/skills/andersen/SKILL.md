@@ -58,6 +58,8 @@ Formålet er en rolig **museums-/forlagsramme**, der fungerer på tværs af alle
 - **STRENG REGEL — Fravalg af emojis ("clutter AI"):**
   - Brug **aldrig** farvede Unicode-emojis (`🎨`, `📐`, `🎯`, `🔵`, `🟠`, `🔊`, `🎭`, `🏡`, osv.) i UI-knapper, forklaringsrammen, opgavefaner, diagrammer eller vrimlebillede-spotlights.
   - Brug i stedet **stramme monokrome SVG-ikoner** (`fill="none" stroke="currentColor" stroke-width="2"`).
+- **STRENG REGEL — Ingen dobbelt information (én kilde pr. visning):**
+  - Den samme information må **aldrig** stå to gange på skærmen (fx ordlister der først står inde i et SVG-diagram og derefter gentages som knap-tekster lige nedenunder, eller dobbelte instruktioner på dansk + støttesprog i Model B). Gør i stedet selve boksene i diagrammet direkte klikbare, så overflødige tekst- og knaprækker kan fjernes helt.
 
 ---
 
@@ -135,10 +137,14 @@ Reference-implementering: `src/components/KlodsHansVisualSentence1Lab.js` (*»fa
 
 ## 7. Opgaver til scenen — Rumligt Scenediagram + To-lags struktur (`1. Ord` & `2. Sætningsdele`)
 
-### 7.0 Tre pædagogiske kerneprincipper ved generering af *Opgaver til scenen* (OBLIGATORISK)
-1. **Naturlig progression (A1 → B2 uden niveau-mærkater):** Opgaverne i hver grammatikkategori vokser glidende i sværhedsgrad fra **A1 (DU1, modul 3)** i de første tre opgaver til **B-niveau (DU3, modul 4)** til sidst — uden synlige niveau-mærkater på opgavekortene.
-2. **Mønstret i spørgsmålet, aldrig svaret:** Spørgsmålet viser mønstret eller reglen med andre eksempler fra scenen, men selve svaret må aldrig stå i spørgsmålet.
-3. **Aktiv grammatikbrug frem for fagudtryk:** Opgaverne skal træne kursisten i selv at bruge grammatikken i konkrete danske sætninger og former — ikke være en gættekonkurrence i grammatiske fagudtryk (svarmulighederne er derfor som hovedregel rene danske sætninger/former uden `optionsEn`).
+### 7.0 Fire pædagogiske kerneprincipper ved generering af *Opgaver til scenen* (OBLIGATORISK)
+1. **Naturlig progression uden synlige niveau-mærkater:** Opgaverne i hver grammatikkategori vokser glidende i sværhedsgrad fra tryg begynderstart (fx A1 / DU1, modul 3 — eller det ønskede startniveau) til højere selvstændig anvendelse og refleksion til sidst — uden synlige niveau-mærkater på opgavekortene.
+2. **Mønstret i spørgsmålet, aldrig svaret:** Spørgsmålet viser mønstret eller reglen med eksempler fra eventyret, men selve svaret må aldrig stå i spørgsmålet eller kunne aflæses mekanisk.
+3. **Anti-kopiering & 3-lags opgaveprogression i HVER grammatikkategori (OBLIGATORISK):**
+   - **Lag A (`#1–#3` — Genkendelse i eventyret):** Kun de første 1–3 opgaver i en kategori må være direkte genkendelse/udfyldning ud fra selve eventyrteksten, så kursistens øje trygt fanger mønstret.
+   - **Lag B (`#4–#8` — Mønster-transfer til en NY nutidssituation):** Spørgsmålet præsenterer kort et mønster fra eventyrteksten, men **selve opgaven foregår i en ny, nutidig hverdagssituation** (gerne med personer og sætninger inspireret af *«Fra eventyr til nutiden»* — arbejde, bolig, transport, familie, venner). Kursisten kan **ikke** kopiere svaret oppe fra eventyret, men skal aktivt anvende mønstret — og mærker samtidig, at sproget lever i nutiden, ikke kun i eventyrverdenen.
+   - **Lag C (`#9–#11` / højeste sværhedsgrader — Grammatikkens FUNKTION med bro fra eventyret):** De sværeste opgaver spørger ikke blot *"hvilken form er det?"*, men ***"hvad er funktionen / betydningsforskellen ved denne grammatiske form?"*** — og skal altid starte med en kort, tydelig **bro til eventyrteksten** (fx et kort eksempel fra scenen), før formen sammenlignes i nutiden (fx bevægelse hen til vs. placering inde i, proces vs. afsluttet handling/aspekt, årsag ← vs. følge →, egenskab ved ting vs. måde at handle på, tidsskift mellem fortæller og direkte tale).
+4. **Aktiv grammatikbrug frem for tørre fagudtryk:** Opgaverne skal træne kursisten i at bruge og forstå grammatikkens funktion i levende sætninger — ikke være en gættekonkurrence i latinske fagtermer. Rene målsprogsformer/sætninger som svarmuligheder udelader `optionsEn`; kun forklarende funktionssvar i Lag C kan med fordel have `optionsEn` på støttesproget (hvor målsprogsord i citater stadig forbliver uoversatte).
 
 Inde i `.hc-tasks-drawer` → `.hc-section-tasks` møder kursisten først omskifteren **`1. Ord` / `2. Sætningsdele`** og lige under den et **rumligt Scenediagram** (nøglesætningsbro), som følger det aktive lag:
 

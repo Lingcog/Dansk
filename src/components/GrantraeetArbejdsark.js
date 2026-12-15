@@ -625,6 +625,10 @@ function injectArbejdsarkStyles() {
             .ga-scene-frame {
                 min-height: 145mm !important;
             }
+            .ga-print-root input::placeholder {
+                color: transparent !important;
+                opacity: 0 !important;
+            }
         }
     `;
     document.head.appendChild(style);
@@ -638,26 +642,21 @@ export function renderGrantraeetArbejdsark(container) {
     injectArbejdsarkStyles();
     const initialLang = (getLang() || 'da').toLowerCase();
     let activeLang = ALL_I18N[initialLang] ? initialLang : 'da';
-    let activePresetKey = 'del1';
+    let activePresetKey = 'blank';
 
     function render() {
         const t = ALL_I18N[activeLang] || ALL_I18N.da;
         const dir = RTL_LANGS.has(activeLang) ? 'rtl' : 'ltr';
-        const preset = PRESETS[activePresetKey] || PRESETS.blank;
-
-        const presetButtons = [
-            { key: 'blank', label: t.presetBlank },
-            { key: 'del1', label: t.presetDel1 },
-            { key: 'del2', label: t.presetDel2 },
-            { key: 'del3', label: t.presetDel3 }
-        ];
+        const preset = PRESETS.blank;
+        const isBlank = true;
+        const ph = (val) => (isBlank ? '' : escapeAttr(val));
 
         const wordCardsHtml = preset.words.map((w, idx) => `
             <div class="ga-word-card">
                 <div class="ga-wc-top">
                     <div class="ga-wc-word-wrap">
                         <span class="ga-wc-lbl">${t.wordLabel} ${idx + 1} · ${t.newWordLabel}</span>
-                        <input class="ga-wc-word-input" dir="ltr" type="text" value="${escapeAttr(w.word)}" placeholder="${escapeAttr(t.newWordPh)}" />
+                        <input class="ga-wc-word-input" dir="ltr" type="text" value="${escapeAttr(w.word)}" placeholder="${ph(t.newWordPh)}" />
                     </div>
                 </div>
                 <div class="ga-wc-pos-row" dir="ltr">
@@ -671,21 +670,21 @@ export function renderGrantraeetArbejdsark(container) {
                 <div class="ga-wc-two-col">
                     <div class="ga-wc-box">
                         <div class="ga-wc-lbl">${t.lblForm}</div>
-                        <input class="ga-wc-text-input" dir="ltr" type="text" value="${escapeAttr(w.form)}" placeholder="${escapeAttr(t.phForm)}" />
+                        <input class="ga-wc-text-input" dir="ltr" type="text" value="${escapeAttr(w.form)}" placeholder="${ph(t.phForm)}" />
                     </div>
                     <div class="ga-wc-box">
                         <div class="ga-wc-lbl">${t.lblSound}</div>
-                        <input class="ga-wc-text-input" dir="ltr" type="text" value="${escapeAttr(w.sound)}" placeholder="${escapeAttr(t.phSound)}" />
+                        <input class="ga-wc-text-input" dir="ltr" type="text" value="${escapeAttr(w.sound)}" placeholder="${ph(t.phSound)}" />
                     </div>
                 </div>
                 <div class="ga-wc-two-col">
                     <div class="ga-wc-box">
                         <div class="ga-wc-lbl">${t.lblSyn}</div>
-                        <input class="ga-wc-text-input" dir="ltr" type="text" value="${escapeAttr(w.syn)}" placeholder="${escapeAttr(t.phSyn)}" />
+                        <input class="ga-wc-text-input" dir="ltr" type="text" value="${escapeAttr(w.syn)}" placeholder="${ph(t.phSyn)}" />
                     </div>
                     <div class="ga-wc-box">
                         <div class="ga-wc-lbl">${t.lblAnt}</div>
-                        <input class="ga-wc-text-input" dir="ltr" type="text" value="${escapeAttr(w.ant)}" placeholder="${escapeAttr(t.phAnt)}" />
+                        <input class="ga-wc-text-input" dir="ltr" type="text" value="${escapeAttr(w.ant)}" placeholder="${ph(t.phAnt)}" />
                     </div>
                 </div>
                 <div class="ga-wc-bottom">
@@ -695,7 +694,7 @@ export function renderGrantraeetArbejdsark(container) {
                     <div class="ga-wc-right-stack">
                         <div class="ga-wc-box">
                             <div class="ga-wc-lbl">${t.lblColloc}</div>
-                            <input class="ga-wc-text-input" dir="ltr" type="text" value="${escapeAttr(w.collocation)}" placeholder="${escapeAttr(t.phColloc)}" />
+                            <input class="ga-wc-text-input" dir="ltr" type="text" value="${escapeAttr(w.collocation)}" placeholder="${ph(t.phColloc)}" />
                         </div>
                         <div class="ga-wc-box">
                             <div class="ga-wc-lbl">${t.lblNative}</div>
@@ -721,7 +720,7 @@ export function renderGrantraeetArbejdsark(container) {
                     ${SLOT_STYLES.map((s, sIdx) => `
                         <div class="ga-sent-slot" style="background:${s.bg}; border-color:${s.border};">
                             <div class="ga-sent-slot-q" dir="${dir}" style="color:${s.color};">${s.num}. ${t.slots[sIdx]}</div>
-                            <input class="ga-sent-slot-input" dir="ltr" type="text" value="${escapeAttr(values[sIdx] || '')}" placeholder="..." />
+                            <input class="ga-sent-slot-input" dir="ltr" type="text" value="${escapeAttr(values[sIdx] || '')}" placeholder="${ph('...')}" />
                         </div>
                     `).join('')}
                 </div>
@@ -732,9 +731,7 @@ export function renderGrantraeetArbejdsark(container) {
             <div class="ga-ws-wrap">
                 <div class="ga-ws-toolbar ga-no-print" dir="${dir}">
                     <div class="ga-ws-preset-group">
-                        ${presetButtons.map(p => `
-                            <button type="button" class="ga-ws-preset-btn ${p.key === activePresetKey ? 'active' : ''}" data-preset="${p.key}">${p.label}</button>
-                        `).join('')}
+                        <span class="ga-ws-preset-btn active" style="cursor:default;">${t.presetBlank}</span>
                     </div>
                     <div class="ga-ws-actions">
                         <label class="ga-ws-lang-wrap">
@@ -823,15 +820,15 @@ export function renderGrantraeetArbejdsark(container) {
                         <div class="ga-story-lines">
                             <div class="ga-story-line-row">
                                 <span class="ga-story-line-q">${t.storyQ1}</span>
-                                <input class="ga-story-line-input" dir="ltr" type="text" placeholder="${escapeAttr(t.writePh)}" />
+                                <input class="ga-story-line-input" dir="ltr" type="text" placeholder="${ph(t.writePh)}" />
                             </div>
                             <div class="ga-story-line-row">
                                 <span class="ga-story-line-q">${t.storyQ2}</span>
-                                <input class="ga-story-line-input" dir="ltr" type="text" placeholder="${escapeAttr(t.writePh)}" />
+                                <input class="ga-story-line-input" dir="ltr" type="text" placeholder="${ph(t.writePh)}" />
                             </div>
                             <div class="ga-story-line-row">
                                 <span class="ga-story-line-q">${t.storyQ3}</span>
-                                <input class="ga-story-line-input" dir="ltr" type="text" placeholder="${escapeAttr(t.writePh)}" />
+                                <input class="ga-story-line-input" dir="ltr" type="text" placeholder="${ph(t.writePh)}" />
                             </div>
                         </div>
 

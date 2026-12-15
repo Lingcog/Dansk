@@ -1,6 +1,7 @@
 import { getLang } from '../utils/i18n.js';
 import { getJuletraeetT, RTL_LANGS } from '../utils/juletraeet_translations.js';
 import { getJuletraeetTab4T } from '../utils/juletraeet_tab4_i18n.js';
+import { getJuletraeetSamtaleT } from '../utils/juletraeet_samtale_i18n.js';
 
 /**
  * SangJuletraeetPyntView.js
@@ -746,6 +747,57 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
         .jt-slot-chip.slot-active-2 { background: rgba(34, 197, 94, 0.25); border-color: #4ade80; color: #ffffff; }
         .jt-slot-chip.slot-active-3 { background: rgba(249, 115, 22, 0.25); border-color: #fb923c; color: #ffffff; }
         .jt-slot-chip.slot-active-4 { background: rgba(168, 85, 247, 0.25); border-color: #c084fc; color: #ffffff; }
+        .jt-samtale-intro-row {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+        .jt-samtale-tr-q {
+            margin: 0.3rem 0 0;
+            font-size: 0.86rem;
+            color: #94a3b8;
+            font-weight: 500;
+            line-height: 1.4;
+        }
+        .jt-assembled-tr {
+            margin-top: 0.45rem;
+            padding-top: 0.45rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            font-size: 0.9rem;
+            color: #94a3b8;
+            font-weight: 500;
+            line-height: 1.45;
+        }
+        .jt-slot-label-tr {
+            font-size: 0.78rem;
+            color: #94a3b8;
+            font-weight: 500;
+            margin-left: 0.35rem;
+        }
+        .jt-slot-chip {
+            text-align: left;
+            display: inline-flex;
+            flex-direction: column;
+            gap: 0.14rem;
+        }
+        .jt-chip-tr {
+            display: block;
+            font-size: 0.74rem;
+            font-weight: 400;
+            color: #94a3b8;
+            line-height: 1.3;
+        }
+        .jt-slot-chip[class*="slot-active-"] .jt-chip-tr {
+            color: rgba(255, 255, 255, 0.82);
+        }
+        .jt-panel[data-samtale-tr="off"] .jt-samtale-tr-q,
+        .jt-panel[data-samtale-tr="off"] .jt-assembled-tr,
+        .jt-panel[data-samtale-tr="off"] .jt-slot-label-tr,
+        .jt-panel[data-samtale-tr="off"] .jt-chip-tr {
+            display: none !important;
+        }
     `;
     viewContainer.appendChild(style);
 
@@ -1511,15 +1563,29 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
     panelSamtale.className = `jt-panel ${currentTab === 'tab_samtale' ? 'active' : ''}`;
     panelSamtale.dataset.panel = 'tab_samtale';
 
+    const tSam = getJuletraeetSamtaleT(lang);
+    let samtaleShowTr = Boolean(tSam);
+    panelSamtale.dataset.samtaleTr = samtaleShowTr ? 'on' : 'off';
+
     const samtaleIntro = document.createElement('div');
     samtaleIntro.className = 'jt-samtale-intro';
     samtaleIntro.innerHTML = `
-        <h2 ${dirAttr}>${lang === 'en' ? 'Build your own answers: December, traditions & winter light' : 'Byg dine egne svar: December, traditioner & vinterlys'}</h2>
-        <p ${dirAttr}>${lang === 'en'
-            ? 'Click the pieces in the 4 colored boxes to build a personal Danish answer, then listen and practice aloud.'
-            : 'Klik på brikkerne i de 4 farvede bokse for at sammensætte dit eget svar, og lyt til udtalen.'
-        }</p>
+        <div class="jt-samtale-intro-row">
+            <div>
+                <h2 ${dirAttr}>${tSam ? tSam.introTitle : 'Byg dine egne svar: December, traditioner & vinterlys'}</h2>
+                <p ${dirAttr}>${tSam ? tSam.introDesc : 'Klik på brikkerne i de 4 farvede bokse for at sammensætte dit eget svar, og lyt til udtalen.'}</p>
+            </div>
+            ${tSam ? `<button type="button" class="jt-pins-toggle" id="jt-samtale-tr-toggle" ${dirAttr}>${tSam.supportOn}</button>` : ''}
+        </div>
     `;
+    const trToggleBtn = samtaleIntro.querySelector('#jt-samtale-tr-toggle');
+    if (trToggleBtn && tSam) {
+        trToggleBtn.onclick = () => {
+            samtaleShowTr = !samtaleShowTr;
+            panelSamtale.dataset.samtaleTr = samtaleShowTr ? 'on' : 'off';
+            trToggleBtn.textContent = samtaleShowTr ? tSam.supportOn : tSam.daOnly;
+        };
+    }
     panelSamtale.appendChild(samtaleIntro);
 
     const samtalePuzzles = [
@@ -1714,8 +1780,9 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
         }
     ];
 
-    samtalePuzzles.forEach(pz => {
+    samtalePuzzles.forEach((pz, pzIdx) => {
         const currentChoices = [...pz.defaults];
+        const trPz = (tSam && Array.isArray(tSam.puzzles)) ? tSam.puzzles[pzIdx] : null;
         const card = document.createElement('div');
         card.className = 'jt-samtale-card';
 
@@ -1724,9 +1791,12 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
         head.innerHTML = `
             <div class="jt-samtale-qwrap">
                 <span class="jt-samtale-qnum">${pz.num}</span>
-                <h3 class="jt-chat-q jt-ltr">${pz.q}</h3>
+                <div>
+                    <h3 class="jt-chat-q jt-ltr">${pz.q}</h3>
+                    ${trPz && trPz.q ? `<p class="jt-samtale-tr-q" ${dirAttr}>${trPz.q}</p>` : ''}
+                </div>
             </div>
-            <button type="button" class="jt-audio-btn jt-speak-q">${monoSvgs.audio} <span>${lang === 'en' ? 'Listen to question' : 'Lyt til spørgsmål'}</span></button>
+            <button type="button" class="jt-audio-btn jt-speak-q">${monoSvgs.audio} <span>${tSam ? tSam.listenQ : 'Lyt til spørgsmål'}</span></button>
         `;
         head.querySelector('.jt-speak-q').onclick = (e) => speakDanish(pz.q, e.currentTarget, 0.88);
         card.appendChild(head);
@@ -1738,10 +1808,18 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
         assembledText.className = 'jt-assembled-text';
         assembledBox.appendChild(assembledText);
 
+        let assembledTr = null;
+        if (trPz) {
+            assembledTr = document.createElement('div');
+            assembledTr.className = 'jt-assembled-tr';
+            if (isRtl) assembledTr.setAttribute('dir', 'rtl');
+            assembledBox.appendChild(assembledTr);
+        }
+
         const actionsRow = document.createElement('div');
         actionsRow.className = 'jt-assembled-actions';
         actionsRow.innerHTML = `
-            <button type="button" class="jt-audio-btn jt-listen-ans">${monoSvgs.audio} <span>${lang === 'en' ? 'Listen to your answer' : 'Lyt til dit svar'}</span></button>
+            <button type="button" class="jt-audio-btn jt-listen-ans">${monoSvgs.audio} <span>${tSam ? tSam.listenAns : 'Lyt til dit svar'}</span></button>
             <button type="button" class="jt-audio-btn jt-listen-slow">${monoSvgs.audio} <span>${t.ui.slow}</span></button>
             <button type="button" class="jt-pins-toggle jt-reset-ans">${t.ui.reset}</button>
         `;
@@ -1754,9 +1832,11 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
         function getParts() {
             const parts = [];
             pz.slots.forEach((slot, sIdx) => {
-                const txt = slot.chips[currentChoices[sIdx]];
+                const cIdx = currentChoices[sIdx];
+                const txt = slot.chips[cIdx];
                 if (txt && txt !== '(ingen ekstra)') {
-                    parts.push({ text: txt, color: slot.color });
+                    const trTxt = (trPz && trPz.chips && trPz.chips[sIdx]) ? trPz.chips[sIdx][cIdx] : '';
+                    parts.push({ text: txt, trText: trTxt, color: slot.color });
                 }
             });
             return parts;
@@ -1775,25 +1855,39 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
                 html += '<span>.</span>';
             }
             assembledText.innerHTML = `»${html}«`;
+
+            if (assembledTr) {
+                const trParts = parts.map(p => p.trText).filter(Boolean);
+                let trSentence = trParts.join(' ').trim().replace(/\s+([.,!?;،。])/g, '$1');
+                if (trSentence && !/[.!?。؟]$/.test(trSentence)) trSentence += '.';
+                assembledTr.textContent = trSentence;
+            }
         }
 
         const chipGroups = [];
         pz.slots.forEach((slot, sIdx) => {
+            const trLabel = (trPz && trPz.labels && trPz.labels[sIdx]) ? trPz.labels[sIdx] : '';
+            const trChips = (trPz && trPz.chips && trPz.chips[sIdx]) ? trPz.chips[sIdx] : null;
             const row = document.createElement('div');
             row.className = 'jt-slot-row';
             row.innerHTML = `
                 <div class="jt-slot-head">
                     <span class="jt-slot-num jt-slot-num-${slot.color}">${sIdx + 1}</span>
                     <span class="jt-slot-label-${slot.color}">${slot.label}:</span>
+                    ${trLabel ? `<span class="jt-slot-label-tr" ${dirAttr}>${trLabel}</span>` : ''}
                 </div>
             `;
             const group = document.createElement('div');
             group.className = 'jt-slot-chips';
             slot.chips.forEach((cText, cIdx) => {
+                const trChipTxt = (trChips && trChips[cIdx]) ? trChips[cIdx] : '';
                 const btn = document.createElement('button');
                 btn.type = 'button';
                 btn.className = `jt-slot-chip ${currentChoices[sIdx] === cIdx ? `slot-active-${slot.color}` : ''}`;
-                btn.textContent = cText;
+                btn.innerHTML = `
+                    <span>${cText}</span>
+                    ${trChipTxt ? `<span class="jt-chip-tr" ${dirAttr}>${trChipTxt}</span>` : ''}
+                `;
                 btn.onclick = () => {
                     currentChoices[sIdx] = cIdx;
                     group.querySelectorAll('.jt-slot-chip').forEach((b, idx) => {

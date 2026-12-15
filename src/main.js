@@ -623,16 +623,6 @@ export function navigate(viewTarget, extraData = {}, skipHashUpdate = false) {
     viewTarget === 'sansning' ||
     viewTarget === 'tilstand_forvandling'
   ) {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'grammatik_sansning';
     const sub = extraData && extraData.subPath ? extraData.subPath.toLowerCase() : '';
     if (sub === 'vaere_blive' || sub === 'station1') {
@@ -697,380 +687,90 @@ export function navigate(viewTarget, extraData = {}, skipHashUpdate = false) {
       renderGrammatikSansningView(appDiv, navigate, extraData);
     }
   } else if (viewTarget === 'sansning_flade1' || viewTarget === 'flade1_substans' || viewTarget === 'sansning_substans') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_flade1';
     renderSansningFlade1SubstansView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_flade2' || viewTarget === 'flade1_dynamik' || viewTarget === 'flade2_dynamik') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_flade2';
     renderSansningFlade1DynamikView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_flade3' || viewTarget === 'flade2_rum_tid' || viewTarget === 'flade3_rum_tid') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_flade3';
     renderSansningFlade2RumTidView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_flade4' || viewTarget === 'flade3_modalitet' || viewTarget === 'flade4_modalitet') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_flade4';
     renderSansningFlade3ModalitetView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_flade5' || viewTarget === 'flade4_flow' || viewTarget === 'flade5_flow') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_flade5';
     renderSansningFlade4FlowView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_stof_enhed' || viewTarget === 'stof_enhed') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_stof_enhed';
     renderSansningStofEnhedView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_bestemthed' || viewTarget === 'bestemthed') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_bestemthed';
     renderSansningBestemthedView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_adjektiv_bestemthed' || viewTarget === 'adjektiv_bestemthed') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_adjektiv_bestemthed';
     renderSansningAdjektivBestemthedView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_aktivitet_til_ting' || viewTarget === 'aktivitet_til_ting') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_aktivitet_til_ting';
     renderSansningAktivitetTilTingView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_i_paa' || viewTarget === 'i_paa') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_i_paa';
     renderSansningIPaaView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_denne_den' || viewTarget === 'denne_den') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_denne_den';
     renderSansningDenneDenView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_sin_hans' || viewTarget === 'sin_hans') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_sin_hans';
     renderSansningSinHansView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_social_deiksis' || viewTarget === 'social_deiksis') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_social_deiksis';
     renderSansningSocialDeiksisView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_hypotese_datid' || viewTarget === 'hypotese_datid') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_hypotese_datid';
     renderSansningHypoteseDatidView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_form_masse' || viewTarget === 'form_masse') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_form_masse';
     renderSansningFormMasseView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_aspekt_maade' || viewTarget === 'aspekt_maade') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_aspekt_maade';
     renderSansningAspektMaadeView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_vaere_blive' || viewTarget === 'vaere_blive') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_vaere_blive';
     renderSansningVaereBliveView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_verber_tider' || viewTarget === 'sansning_tider') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_verber_tider';
     renderSansningVerberTiderView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_har_er') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_har_er';
     renderSansningHarErView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_kraft_hvile') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_kraft_hvile';
     renderSansningKraftHvileView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_rummet_taersklen' || viewTarget === 'rummet_taersklen') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_rummet_taersklen';
     renderSansningRummetTaersklenView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_sindet' || viewTarget === 'sindets_sansning') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_sindet';
     renderSansningSindetView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_fundament' || viewTarget === 'fundamentets_fasthed') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_fundament';
     renderSansningFundamentView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_evidens' || viewTarget === 'evidensens_kilde') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_evidens';
     renderSansningEvidensView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_modalverber' || viewTarget === 'modalverbernes_pres') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_modalverber';
     renderSansningModalverberView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_fremdrift' || viewTarget === 'uhindret_fremdrift') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_fremdrift';
     renderSansningFremdriftView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_modstand' || viewTarget === 'kraft_mod_modstand') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_modstand';
     renderSansningModstandView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_skilleveje' || viewTarget === 'valg_skilleveje') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_skilleveje';
     renderSansningSkillevejeView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_inversion' || viewTarget === 'saetningsdansen') {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
     appState.currentView = 'sansning_inversion';
     renderSansningInversionView(appDiv, navigate, extraData);
   } else if (

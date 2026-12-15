@@ -197,30 +197,54 @@ const LAB_SCENARIOS = [
 const HINGE_MODES = [
     {
         id: 'og',
-        label: 'OG (fremad)',
-        ruleBadge: 'Sideordning • Ingen inversion • "ikke" efter verbet',
-        build: (sc, neg) => neg
-            ? `Først stod det klart, at ${sc.causeNeg}, og ${sc.effectNeg}.`
-            : `${cap(sc.causePos)}, og ${sc.effectPos}.`,
-        explain: 'Jævn fremadskriden som to cyklister på samme lige cykelsti. Subjektet står lige efter "og", og et "ikke" bliver efter verbet.'
-    },
-    {
-        id: 'saa',
-        label: 'SÅ (let følge)',
-        ruleBadge: 'Sideordning • Ingen inversion • "ikke" efter verbet',
-        build: (sc, neg) => neg
-            ? `Sagen var, at ${sc.causeNeg}, så ${sc.effectNeg}.`
-            : `${cap(sc.causePos)}, så ${sc.effectPos}.`,
-        explain: 'Trykbølgen ruller blødt frem mod resultatet: efter bindeordet "så" kommer subjektet først (ikke inversion).'
-    },
-    {
-        id: 'derfor',
-        label: 'DERFOR (trykbølge + V2)',
-        ruleBadge: 'Adverbium forrest • Udløser V2-inversion!',
+        label: 'og',
+        ruleBadge: 'Normal ordstilling · ikke efter verbet',
         build: (sc, neg) => {
             if (sc.id === 'bus') {
                 return neg
-                    ? 'Bussen kørte ikke videre. Derfor nåede vi ikke mødet klokken ni.'
+                    ? 'Bussen kørte ikke videre, og vi nåede ikke mødet.'
+                    : 'Bussen punkterede i myldretiden, og vi gik gennem byen til fods.';
+            }
+            if (sc.id === 'skov') {
+                return neg
+                    ? 'Stien var ikke tørret efter regnen, og de løb ikke ned ad bakken.'
+                    : 'Regnen gjorde stien helt glat, og vandrerne gik forsigtigt langs bækken.';
+            }
+            return neg
+                ? 'Trafikken bremsede ikke cyklisterne, og hun behøvede ikke sætte foden på jorden.'
+                : 'Alle lyskryds viste grønt i træk, og hun cyklede let hele vejen til havnen.';
+        },
+        explain: 'To ting på samme linje. Subjektet står lige efter »og«, og »ikke« står efter verbet.'
+    },
+    {
+        id: 'saa',
+        label: 'så →',
+        ruleBadge: 'Resultat · ingen inversion · ikke efter verbet',
+        build: (sc, neg) => {
+            if (sc.id === 'bus') {
+                return neg
+                    ? 'Bussen kørte ikke videre, så vi nåede ikke mødet.'
+                    : 'Bussen punkterede i myldretiden, så vi gik gennem byen til fods.';
+            }
+            if (sc.id === 'skov') {
+                return neg
+                    ? 'Stien var ikke tørret efter regnen, så de løb ikke ned ad bakken.'
+                    : 'Regnen gjorde stien helt glat, så vandrerne gik forsigtigt langs bækken.';
+            }
+            return neg
+                ? 'Trafikken bremsede ikke cyklisterne, så hun behøvede ikke sætte foden på jorden.'
+                : 'Alle lyskryds viste grønt i træk, så hun cyklede let hele vejen til havnen.';
+        },
+        explain: 'Grunden først, resultatet bagefter. Efter »så« står subjektet først (ikke inversion).'
+    },
+    {
+        id: 'derfor',
+        label: 'derfor →',
+        ruleBadge: 'Resultat · verbet kommer før subjektet (V2)',
+        build: (sc, neg) => {
+            if (sc.id === 'bus') {
+                return neg
+                    ? 'Bussen kørte ikke videre. Derfor nåede vi ikke mødet.'
                     : 'Bussen punkterede i myldretiden. Derfor gik vi gennem byen til fods.';
             }
             if (sc.id === 'skov') {
@@ -230,18 +254,18 @@ const HINGE_MODES = [
             }
             return neg
                 ? 'Trafikken bremsede ikke cyklisterne. Derfor behøvede hun ikke sætte foden på jorden.'
-                : 'Alle lyskryds viste grønt i træk. Derfor fløj hun ubesværet hele vejen til havnen.';
+                : 'Alle lyskryds viste grønt i træk. Derfor cyklede hun let hele vejen til havnen.';
         },
-        explain: 'Når punktummets eller kommaets kraft rammer "Derfor", står verbet straks på plads 2: "Derfor + verbum + subjekt"!'
+        explain: 'Efter »Derfor« står verbet altid først: Derfor + verbum + subjekt (Derfor gik vi).'
     },
     {
         id: 'fordi',
-        label: 'FORDI (bakspejl)',
-        ruleBadge: 'Ledsætning • "ikke" hopper FØR verbet!',
+        label: '← fordi',
+        ruleBadge: 'Grunden bagefter · ikke står FØR verbet',
         build: (sc, neg) => {
             if (sc.id === 'bus') {
                 return neg
-                    ? 'Vi nåede ikke mødet klokken ni, fordi bussen ikke kørte videre.'
+                    ? 'Vi nåede ikke mødet, fordi bussen ikke kørte videre.'
                     : 'Vi gik gennem byen til fods, fordi bussen punkterede i myldretiden.';
             }
             if (sc.id === 'skov') {
@@ -251,18 +275,18 @@ const HINGE_MODES = [
             }
             return neg
                 ? 'Hun behøvede ikke sætte foden på jorden, fordi trafikken ikke bremsede cyklisterne.'
-                : 'Hun fløj ubesværet hele vejen til havnen, fordi alle lyskryds viste grønt i træk.';
+                : 'Hun cyklede let hele vejen til havnen, fordi alle lyskryds viste grønt i træk.';
         },
-        explain: 'Bakspejlet: Resultatet står først, og "fordi" åbner ledsætningen med årsagen. Læg mærke til "ikke" FØR verbet ved nægtelse!'
+        explain: 'Handlingen først, grunden bagefter. Efter »fordi« hopper »ikke« ind FØR verbet (fordi bussen ikke kørte).'
     },
     {
         id: 'for',
-        label: 'FOR (forklaring i tale)',
-        ruleBadge: 'Helsætning • Kan ikke stå først • "ikke" EFTER verbet',
+        label: '← for',
+        ruleBadge: 'Grunden bagefter · ikke står EFTER verbet',
         build: (sc, neg) => {
             if (sc.id === 'bus') {
                 return neg
-                    ? 'Vi nåede ikke mødet klokken ni, for bussen kørte ikke videre.'
+                    ? 'Vi nåede ikke mødet, for bussen kørte ikke videre.'
                     : 'Vi gik gennem byen til fods, for bussen punkterede i myldretiden.';
             }
             if (sc.id === 'skov') {
@@ -272,41 +296,62 @@ const HINGE_MODES = [
             }
             return neg
                 ? 'Hun behøvede ikke sætte foden på jorden, for trafikken bremsede ikke cyklisterne.'
-                : 'Hun fløj ubesværet hele vejen til havnen, for alle lyskryds viste grønt i træk.';
+                : 'Hun cyklede let hele vejen til havnen, for alle lyskryds viste grønt i træk.';
         },
-        explain: 'Samme bakspejls-retning som "fordi", men "for" laver en helsætning — så "ikke" står EFTER verbet ("bussen kørte ikke")!'
+        explain: 'Samme betydning som »fordi«, men »for« kan ikke stå først — og »ikke« bliver EFTER verbet (bussen kørte ikke).'
     }
 ];
 
 const QUIZ_QUESTIONS = [
     {
-        prompt: 'Du ser årsagen i bakspejlet: først punkteringen, så resultatet. Vælg den rigtige trykbølge fremad med V2-inversion:',
-        sentencePrefix: 'Cykelstien var spærret af vejarbejde.',
+        prompt: 'Vælg det ord, der bare lægger næste ting til:',
+        sentencePrefix: 'Fuglene sang i træerne,',
+        sentenceSuffix: 'vi spiste vores madpakke ved bækken.',
+        options: ['og', 'derfor', 'fordi', 'for'],
+        correct: 'og',
+        explanation: '»og« binder to ting sammen på samme linje.'
+    },
+    {
+        prompt: 'Grunden står først, og verbet »måtte« står lige efter hullet. Hvilket ord passer?',
+        sentencePrefix: 'Cykelstien var spærret.',
         sentenceSuffix: 'måtte vi køre en omvej gennem parken.',
         options: ['Derfor', 'Fordi', 'For', 'Og'],
         correct: 'Derfor',
-        explanation: 'Når årsagen står i den første sætning, driver "Derfor" konsekvensen frem og skubber verbet ("måtte") på plads 2.'
+        explanation: 'Grunden står først → »Derfor« peger frem mod resultatet og sætter verbet (måtte) før »vi«.'
     },
     {
-        prompt: 'Du vil bruge det bløde hverdagsord "så" efter en årsag i bytrafikken (uden inversion):',
+        prompt: 'En ven spørger: »Hvorfor har du mudder på støvlerne?« Hvordan starter dit svar?',
+        sentencePrefix: '',
+        sentenceSuffix: 'stien gennem skoven var helt våd!',
+        options: ['Fordi', 'For', 'Derfor', 'Så'],
+        correct: 'Fordi',
+        explanation: 'Man svarer altid på »Hvorfor?« med »Fordi …« — aldrig med »For …«.'
+    },
+    {
+        prompt: 'Grunden står først, og subjektet »hun« står før verbet. Hvilken fortsættelse passer?',
         sentencePrefix: 'Bussen holdt i kø på broen,',
         sentenceSuffix: 'af bussen og gik langs vandet.',
         options: ['så hun steg', 'derfor hun steg', 'fordi hun steg', 'for hun steg'],
         correct: 'så hun steg',
-        explanation: 'Efter bindeordet "så" kommer subjektet først ("så hun steg"). Efter "Derfor" skulle verbet stå først ("Derfor steg hun").'
+        explanation: 'Efter »så« kommer subjektet først (så hun steg). Efter »derfor« skal verbet stå først (derfor steg hun).'
     },
     {
-        prompt: 'En ven spørger: "Hvorfor har du mudder på støvlerne?" Hvordan starter du dit svar?',
-        sentencePrefix: '',
-        sentenceSuffix: 'stien gennem mosen var helt oversvømmet!',
-        options: ['Fordi', 'For', 'Derfor', 'Så'],
-        correct: 'Fordi',
-        explanation: 'Man svarer altid på "Hvorfor?" med "Fordi..." — aldrig med *"For..."!'
+        prompt: 'Find sætningen med rigtig ordstilling efter punktum:',
+        sentencePrefix: 'Broen var lukket for biler.',
+        sentenceSuffix: '',
+        options: [
+            'Derfor valgte mange cyklen i dag.',
+            'Derfor mange valgte cyklen i dag.',
+            'Derfor cyklen valgte mange i dag.',
+            'Derfor ikke mange valgte cyklen i dag.'
+        ],
+        correct: 'Derfor valgte mange cyklen i dag.',
+        explanation: 'Efter »Derfor« står verbet (valgte) altid før subjektet (mange).'
     },
     {
-        prompt: 'Test "ikke"-reglen i ledsætningen med "fordi" på vandreturen:',
+        prompt: 'Hvor står »ikke« i en ledsætning med grunden bagefter?',
         sentencePrefix: 'Vi gik tilbage til bilen,',
-        sentenceSuffix: 'med på ruten.',
+        sentenceSuffix: 'den dag.',
         options: [
             'fordi solen ikke skinnede',
             'fordi solen skinnede ikke',
@@ -314,31 +359,23 @@ const QUIZ_QUESTIONS = [
             'derfor solen ikke skinnede'
         ],
         correct: 'fordi solen ikke skinnede',
-        explanation: 'I en ledsætning efter "fordi" står centraladverbiet "ikke" FØR verbet: "fordi solen ikke skinnede".'
+        explanation: 'Efter »fordi« står »ikke« altid FØR verbet: fordi solen ikke skinnede.'
     },
     {
-        prompt: 'Nu samme betydning med "for" (helsætning): Hvor står "ikke"?',
-        sentencePrefix: 'Vi blev indenfor ved søen,',
+        prompt: 'Sammenlign »for« og »fordi« med nægtelse. Hvilken sætning er rigtig?',
+        sentencePrefix: 'Vi blev indenfor,',
         sentenceSuffix: 'til at bade.',
         options: [
             'for vandet var ikke varmt nok',
             'for vandet ikke var varmt nok',
             'derfor vandet var ikke varmt nok',
-            'og vandet ikke var varmt nok'
+            'fordi vandet var ikke varmt nok'
         ],
         correct: 'for vandet var ikke varmt nok',
-        explanation: '"For" forbinder to helsætninger, så i almindelig helsætnings-ordstilling bliver "ikke" stående EFTER verbet ("var ikke").'
+        explanation: 'Efter »for« er det en helsætning, så »ikke« bliver EFTER verbet (vandet var ikke).'
     },
     {
-        prompt: 'Vælg det bindeord der bare lægger næste naturlige scene på stien til i jævn fart:',
-        sentencePrefix: 'Fuglene sang i bøgetræerne,',
-        sentenceSuffix: 'vi spiste vores madpakke ved bækken.',
-        options: ['og', 'derfor', 'fordi', 'for'],
-        correct: 'og',
-        explanation: '"Og" skaber rolig, ubesværet fremadskriden fra det ene billede til det næste uden årsags- eller modsætningspres.'
-    },
-    {
-        prompt: 'Du starter hele sætningen med årsagen ("Fordi...") som forfelt. Hvad skal komme lige efter kommaet?',
+        prompt: 'Hele bisætningen står forrest (plads 1). Hvad skal komme lige efter kommaet?',
         sentencePrefix: 'Fordi toget var forsinket,',
         sentenceSuffix: 'hele vejen til skolen.',
         options: [
@@ -348,33 +385,20 @@ const QUIZ_QUESTIONS = [
             'fordi Maya løb'
         ],
         correct: 'løb Maya',
-        explanation: 'Hele fordi-ledsætningen fylder Plads 1! Derfor skal hovedsætningens verbum ("løb") ind på Plads 2 lige efter kommaet.'
+        explanation: 'Hele »Fordi toget var forsinket« er plads 1 — derfor står verbet (løb) på plads 2 lige efter kommaet.'
     },
     {
-        prompt: 'Find sætningen med korrekt ordstilling efter "Derfor":',
-        sentencePrefix: 'Broen var lukket for biler.',
+        prompt: 'Hvilket par viser rigtig brug af både »derfor« og »fordi«?',
+        sentencePrefix: 'Vælg det rigtige par:',
         sentenceSuffix: '',
         options: [
-            'Derfor valgte pendlerne cyklen i dag.',
-            'Derfor pendlerne valgte cyklen i dag.',
-            'Derfor cyklen valgte pendlerne i dag.',
-            'Derfor ikke pendlerne valgte cyklen i dag.'
+            'Det regner, derfor tager jeg jakke på. / Jeg tager jakke på, fordi det regner.',
+            'Det regner, fordi tager jeg jakke på. / Jeg tager jakke på, derfor det regner.',
+            'Det regner, derfor jeg tager jakke på. / Jeg tager jakke på, fordi regner det.',
+            'Det regner, for tager jeg jakke på. / Jeg tager jakke på, så det regner.'
         ],
-        correct: 'Derfor valgte pendlerne cyklen i dag.',
-        explanation: '"Derfor" på plads 1 tvinger verbet ("valgte") på plads 2 og subjektet ("pendlerne") på plads 3.'
-    },
-    {
-        prompt: 'Hvilken forskel beskriver "derfor" og "fordi" bedst?',
-        sentencePrefix: 'Vælg den præcise sammenhæng:',
-        sentenceSuffix: '',
-        options: [
-            '"Derfor" peger fremad mod resultatet; "fordi" ser i bakspejlet på årsagen.',
-            '"Derfor" ser tilbage på årsagen; "fordi" peger frem mod resultatet.',
-            'Begge bruges kun om fremtiden i bytrafikken.',
-            'Begge kræver altid, at "ikke" står efter verbet.'
-        ],
-        correct: '"Derfor" peger fremad mod resultatet; "fordi" ser i bakspejlet på årsagen.',
-        explanation: 'Årsag → Derfor + resultat. Resultat ← fordi + årsag.'
+        correct: 'Det regner, derfor tager jeg jakke på. / Jeg tager jakke på, fordi det regner.',
+        explanation: 'Grund → derfor + verbum. Handling ← fordi + subjekt.'
     }
 ];
 
@@ -387,10 +411,11 @@ export function renderSansningFremdriftView(container, navigateFn, extraData = {
     container.innerHTML = '';
 
     const backTarget = extraData.from === 'flade4' ? 'sansning_flade4' : 'grammatik_sansning';
-    const backLabel = extraData.from === 'flade4' ? '← Tilbage til hovedflade 4' : '← Tilbage til oversigt';
+    const backLabel = extraData.from === 'flade4' ? '← Tilbage til Hovedflade 5' : '← Tilbage til oversigt';
 
     let activeTab = 'lab';
     let pureMode = false;
+    let showMoreDetail = false;
     let selectedHotspotId = FREMDRIFT_HOTSPOTS[0].id;
     let activeScenarioId = LAB_SCENARIOS[0].id;
     let activeHingeId = HINGE_MODES[0].id;
@@ -399,6 +424,7 @@ export function renderSansningFremdriftView(container, navigateFn, extraData = {
     let quizScore = 0;
     let quizAnswered = false;
     let selectedOption = null;
+    const AUDIO_SVG = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:0.3rem;" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>`;
 
     const wrapper = document.createElement('div');
     wrapper.className = 'sansning-station-view';
@@ -565,16 +591,16 @@ export function renderSansningFremdriftView(container, navigateFn, extraData = {
             mainPanelHtml = `
                 <div class="contrast-canvas-card">
                     <div class="contrast-control-bar">
-                        <span class="contrast-hint">Klik i bytrafikken eller på vandrestien for at mærke bevægelsen fremad mod blikket i bakspejlet.</span>
+                        <span class="contrast-hint">Klik på et ord i billederne for at se forskellen.</span>
                         <button type="button" class="pure-toggle-btn ${pureMode ? 'active' : ''}" id="btn-pure-mode">
-                            ${pureMode ? 'Vis ledetråde' : 'Kun billeder (ren sansning)'}
+                            ${pureMode ? 'Vis ord' : 'Skjul ord'}
                         </button>
                     </div>
                     <div class="contrast-split-stage">
                         <div class="stage-half">
                             <div class="stage-half-header cool">
-                                <span>Fri fremdrift (grøn bølge & følge)</span>
-                                <span>og, derfor, så</span>
+                                <span>Fremad →</span>
+                                <span>og · derfor · så</span>
                             </div>
                             <div class="stage-img-wrap">
                                 <img src="${baseUrl}assets/sansning_fremdrift_venstre.jpg" alt="Grøn bølge på cykelsti, vandrere langs bækken og gul bybus" />
@@ -588,8 +614,8 @@ export function renderSansningFremdriftView(container, navigateFn, extraData = {
                         </div>
                         <div class="stage-half">
                             <div class="stage-half-header warm">
-                                <span>Blikket i bakspejlet (årsag bagud)</span>
-                                <span>fordi, for</span>
+                                <span>← Tilbage til grunden</span>
+                                <span>fordi · for</span>
                             </div>
                             <div class="stage-img-wrap">
                                 <img src="${baseUrl}assets/sansning_fremdrift_hoejre.jpg" alt="Bilist der kigger i bakspejlet mod punkteret bybus og mudret skovsti" />
@@ -613,41 +639,39 @@ export function renderSansningFremdriftView(container, navigateFn, extraData = {
 
                 <div class="ss-detail-card">
                     <div class="ss-detail-top">
-                        <span class="ss-detail-badge ${selectedHotspot.side === 'right' ? 'warm' : ''}">${selectedHotspot.badge}</span>
-                        <button type="button" class="ss-tts-btn" id="btn-tts-hotspot">🔊 Lyt til dansk</button>
+                        <span class="ss-detail-badge ${selectedHotspot.side === 'right' ? 'warm' : ''}">${selectedHotspot.word}</span>
+                        <div style="display:flex; gap:0.45rem; flex-wrap:wrap;">
+                            <button type="button" class="ss-tts-btn" id="btn-tts-hotspot">${AUDIO_SVG}Lyt</button>
+                            <button type="button" class="pure-toggle-btn" id="btn-more-detail">${showMoreDetail ? 'Skjul regel' : '? Hvorfor?'}</button>
+                        </div>
                     </div>
-                    <h2 style="margin:0 0 0.25rem; font-size:1.35rem; font-weight:900;">${selectedHotspot.title}</h2>
                     <div class="ss-detail-sentence ${selectedHotspot.side === 'right' ? 'warm' : ''}">
-                        "${selectedHotspot.sentence}"
-                    </div>
-                    <div class="ss-congruence-grid">
-                        <div class="ss-contrast-box naerhed">
-                            <strong>Mekanisk kraft</strong>
-                            ${selectedHotspot.mechDesc}
-                        </div>
-                        <div class="ss-contrast-box afstand">
-                            <strong>Ordstilling & kontrast</strong>
-                            ${selectedHotspot.contrastDesc}
-                        </div>
+                        »${selectedHotspot.sentence}«
                     </div>
                     <div class="ss-insp-aha">
-                        <strong>Aha-regel:</strong> ${selectedHotspot.aha}
+                        ${selectedHotspot.aha}
                     </div>
-                    <div class="ss-insp-languages">
-                        <span class="ss-lang-pill">🇬🇧 ${selectedHotspot.translation.en}</span>
-                        <span class="ss-lang-pill">🇩🇪 ${selectedHotspot.translation.de}</span>
-                        <span class="ss-lang-pill">🇪🇸 ${selectedHotspot.translation.es}</span>
-                        <span class="ss-lang-pill">🇸🇦 ${selectedHotspot.translation.ar}</span>
-                    </div>
+                    ${showMoreDetail ? `
+                        <div class="ss-congruence-grid" style="margin-top:0.75rem;">
+                            <div class="ss-contrast-box naerhed">
+                                <strong>Retning</strong>
+                                ${selectedHotspot.mechDesc}
+                            </div>
+                            <div class="ss-contrast-box afstand">
+                                <strong>Ordstilling</strong>
+                                ${selectedHotspot.contrastDesc}
+                            </div>
+                        </div>
+                    ` : ''}
                 </div>
             `;
         } else if (activeTab === 'lab') {
             const generatedSentence = hinge.build(scenario, negativeMode);
             mainPanelHtml = `
                 <div class="flow-lab-card">
-                    <h2 style="margin:0 0 0.35rem; font-size:1.4rem; font-weight:900;">Kæde- og ordstillings-lab</h2>
-                    <p style="margin:0 0 1rem; color:#FBD5D9; font-size:0.94rem;">
-                        Skift hængsel mellem trafik- og vandrescenarierne — og slå <strong>"ikke"-testen</strong> til for at se, om <em>ikke</em> står før eller efter verbet!
+                    <h2 style="margin:0 0 0.35rem; font-size:1.3rem; font-weight:800;">Prøv sætningen med og uden »ikke«</h2>
+                    <p style="margin:0 0 1rem; color:#FBD5D9; font-size:0.9rem;">
+                        Vælg situation og bindeord — og slå <strong>»ikke«</strong> til for at se, hvor »ikke« står.
                     </p>
 
                     <div class="flow-chip-row">
@@ -657,7 +681,7 @@ export function renderSansningFremdriftView(container, navigateFn, extraData = {
                             </button>
                         `).join('')}
                         <button type="button" class="flow-chip ${negativeMode ? 'active' : ''}" id="btn-toggle-neg">
-                            ${negativeMode ? 'Test med "ikke": Til' : 'Test med "ikke": Fra'}
+                            ${negativeMode ? 'Med »ikke«: Til' : 'Med »ikke«: Fra'}
                         </button>
                     </div>
 
@@ -672,10 +696,10 @@ export function renderSansningFremdriftView(container, navigateFn, extraData = {
                     <div class="flow-result-box">
                         <div style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;flex-wrap:wrap;">
                             <span class="ss-detail-badge ${hinge.id === 'fordi' || hinge.id === 'for' ? 'warm' : ''}">${hinge.ruleBadge}</span>
-                            <button type="button" class="ss-tts-btn" id="btn-tts-lab" data-say="${generatedSentence.replace(/"/g, '&quot;')}">🔊 Lyt til sætningen</button>
+                            <button type="button" class="ss-tts-btn" id="btn-tts-lab" data-say="${generatedSentence.replace(/"/g, '&quot;')}">${AUDIO_SVG}Lyt</button>
                         </div>
-                        <div class="flow-sentence">"${generatedSentence}"</div>
-                        <p style="margin:0;color:#FFE4E6;font-size:0.95rem;line-height:1.5;">${hinge.explain}</p>
+                        <div class="flow-sentence">»${generatedSentence}«</div>
+                        <p style="margin:0;color:#FFE4E6;font-size:0.92rem;line-height:1.5;">${hinge.explain}</p>
                     </div>
                 </div>
             `;
@@ -683,8 +707,8 @@ export function renderSansningFremdriftView(container, navigateFn, extraData = {
             if (quizIndex >= QUIZ_QUESTIONS.length) {
                 mainPanelHtml = `
                     <div class="ss-quiz-card" style="text-align:center;">
-                        <h2 style="margin:0 0 0.6rem;font-size:1.7rem;font-weight:900;">Fremdrifts-træningen fuldført!</h2>
-                        <p style="font-size:1.15rem;color:#FFE4E6;margin:0 0 1.2rem;">
+                        <h2 style="margin:0 0 0.6rem;font-size:1.5rem;font-weight:800;">Flot klaret!</h2>
+                        <p style="font-size:1.1rem;color:#FFE4E6;margin:0 0 1.2rem;">
                             Du fik <strong>${quizScore} ud af ${QUIZ_QUESTIONS.length}</strong> rigtige.
                         </p>
                         <button type="button" class="ss-quiz-next-btn" id="btn-quiz-restart">Prøv igen</button>
@@ -699,8 +723,8 @@ export function renderSansningFremdriftView(container, navigateFn, extraData = {
                 mainPanelHtml = `
                     <div class="ss-quiz-card">
                         <div class="ss-quiz-progress">
-                            <span>Spørgsmål ${quizIndex + 1} af ${QUIZ_QUESTIONS.length}</span>
-                            <span>Point: ${quizScore}</span>
+                            <span>${quizIndex + 1} / ${QUIZ_QUESTIONS.length}</span>
+                            <span>✓ ${quizScore}</span>
                         </div>
                         <p class="ss-quiz-prompt">${q.prompt}</p>
                         <div class="ss-quiz-target">
@@ -718,12 +742,12 @@ export function renderSansningFremdriftView(container, navigateFn, extraData = {
                         </div>
                         ${quizAnswered ? `
                             <div class="ss-quiz-feedback">
-                                <strong>${selectedOption === q.correct ? '✅ Grøn bølge!' : '💡 Kig i bakspejlet:'}</strong>
+                                <strong>${selectedOption === q.correct ? '✓ Rigtigt!' : 'Ikke helt:'}</strong>
                                 ${q.explanation}
                                 <div style="margin-top:0.75rem;display:flex;gap:0.6rem;flex-wrap:wrap;align-items:center;">
-                                    <button type="button" class="ss-tts-btn" id="btn-tts-quiz" data-say="${completedText.replace(/"/g, '&quot;')}">🔊 Hør hele sætningen</button>
+                                    <button type="button" class="ss-tts-btn" id="btn-tts-quiz" data-say="${completedText.replace(/"/g, '&quot;')}">${AUDIO_SVG}Lyt</button>
                                     <button type="button" class="ss-quiz-next-btn" style="margin-top:0;" id="btn-quiz-next">
-                                        ${quizIndex + 1 === QUIZ_QUESTIONS.length ? 'Se resultat →' : 'Næste spørgsmål →'}
+                                        ${quizIndex + 1 === QUIZ_QUESTIONS.length ? 'Se resultat →' : 'Næste →'}
                                     </button>
                                 </div>
                             </div>
@@ -736,18 +760,18 @@ export function renderSansningFremdriftView(container, navigateFn, extraData = {
         inner.innerHTML = `
             <div class="ss-top-bar">
                 <button type="button" class="ss-back-btn" id="btn-back-fremdrift">${backLabel}</button>
-                <span class="ss-station-badge">Station 4.1 • Uhindret fremdrift</span>
+                <span class="ss-station-badge">5.1 · Derfor eller fordi?</span>
             </div>
 
             <div class="ss-hero">
-                <h1>Uhindret fremdrift</h1>
-                <p>Fri bane i bytrafik og vandring i natur: mærk forskellen på grøn fremadskriden (<em>og</em>), trykbølgen mod følgen (<em>derfor / så</em>) og blikket i bakspejlet mod årsagen (<em>fordi / for</em>).</p>
+                <h1>Derfor eller fordi?</h1>
+                <p>Grunden først (<em>derfor / så</em>) eller grunden bagefter (<em>fordi / for</em>).</p>
             </div>
 
             <div class="ss-tabs-nav">
-                
-                <button type="button" class="ss-tab-btn ${activeTab === 'lab' ? 'active' : ''}" data-tab="lab">2. Kæde- & ikke-lab</button>
-                <button type="button" class="ss-tab-btn ${activeTab === 'quiz' ? 'active' : ''}" data-tab="quiz">3. Fremdrifts-træner</button>
+                <button type="button" class="ss-tab-btn ${activeTab === 'lab' ? 'active' : ''}" data-tab="lab">1. Byg &amp; test »ikke«</button>
+                <button type="button" class="ss-tab-btn ${activeTab === 'quiz' ? 'active' : ''}" data-tab="quiz">2. Øv selv</button>
+                <button type="button" class="ss-tab-btn ${activeTab === 'vrimmel' ? 'active' : ''}" data-tab="vrimmel">3. Billeder</button>
             </div>
 
             ${mainPanelHtml}
@@ -766,6 +790,14 @@ export function renderSansningFremdriftView(container, navigateFn, extraData = {
         if (pureBtn) {
             pureBtn.onclick = () => {
                 pureMode = !pureMode;
+                render();
+            };
+        }
+
+        const moreDetailBtn = inner.querySelector('#btn-more-detail');
+        if (moreDetailBtn) {
+            moreDetailBtn.onclick = () => {
+                showMoreDetail = !showMoreDetail;
                 render();
             };
         }

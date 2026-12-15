@@ -1,4 +1,5 @@
 import { baseUrl } from '../utils/config.js';
+import { SANSNING_SLIM_OVERRIDES } from '../utils/sansning_slim_config.js';
 
 /**
  * SansningIntegration.js
@@ -985,39 +986,68 @@ export const SANSNING_REALMS = {
                 num: '5.1',
                 route: 'sansning_fremdrift',
                 short: 'Derfor vs. fordi',
-                title: 'Uhindret fremdrift: Trykbølge fremad (derfor / så) vs. Blikket i bakspejlet (fordi / for)',
-                storyStep: 'Kapitel 1: Medvind eller bakspejl?',
-                storyTilstand: 'Det øsregner. Derfor tager Mads regnjakken på (Årsag ➔ Virkning).',
-                storyForvandling: 'Mads tager regnjakken på, fordi det øsregner (Virkning ⬅ Årsag).',
-                tactileTitle: 'Kausal-vektoren: Stempel fremad (DERFOR + V2) vs. Bakspejl bagud (FORDI + SVO)',
-                tactilePrompt: 'Vend årsags-pilen enten FREMAD i tidens retning (Årsag ➔ DERFOR ➔ Virkning) eller BAGUD i bakspejlet (Virkning ⬅ FORDI ⬅ Årsag):',
+                minimalist: true,
+                title: 'Derfor eller fordi?',
+                storyStep: 'Kapitel 1: Derfor eller fordi?',
+                storyTilstand: 'Det øsregner. Derfor tager Mads regnjakken på.',
+                storyForvandling: 'Mads tager regnjakken på, fordi det øsregner.',
+                tactileTitle: 'Derfor eller fordi?',
+                tactilePrompt: '',
+                quickTasks: [
+                    {
+                        prompt: 'Det er koldt, ___ tager Mads jakke på.',
+                        options: ['derfor', 'fordi'],
+                        correct: 0,
+                        targetMode: 0,
+                        ok: 'Rigtigt — grunden står først, og efter »derfor« kommer verbet (tager).',
+                        no: 'Kig på pilen ovenfor: grunden (Det er koldt) kommer først → brug »derfor«.'
+                    },
+                    {
+                        prompt: 'Mads tager regnjakken på, ___ det regner.',
+                        options: ['derfor', 'fordi'],
+                        correct: 1,
+                        targetMode: 1,
+                        ok: 'Rigtigt — her peger »fordi« tilbage på grunden (det regner).',
+                        no: 'Kig på pilen ovenfor: handlingen står først, og grunden kommer bagefter → brug »fordi«.'
+                    },
+                    {
+                        prompt: 'Hvilken ordstilling er rigtig efter »derfor«?',
+                        options: ['Det regner, derfor tager Mads jakke på.', 'Det regner, derfor Mads tager jakke på.'],
+                        correct: 0,
+                        targetMode: 0,
+                        ok: 'Rigtigt — efter »derfor« står verbet (tager) altid før personen (Mads).',
+                        no: 'Se det fremhævede felt i diagrammet: efter »derfor« kommer verbet (tager) før Mads.'
+                    }
+                ],
                 modes: [
                     {
                         id: 'frem_derfor',
-                        btnLabel: '🔵 Skyd fremad med tidens strøm (Årsag ➔ DERFOR + V2)',
-                        badge: 'Fremadrettet vektor ➔ Udløser V2-inversion!',
+                        btnLabel: 'derfor →',
+                        badge: '',
                         color: '#38bdf8',
                         slots: [
-                            { label: '1. Årsag', text: 'Det regner,', role: 'subj' },
-                            { label: 'Fremad-stempel', text: 'derfor tager', role: 'verb-cool' },
-                            { label: '2. Virkning (V-S)', text: 'Mads regnjakken på.', role: 'pred' }
+                            { label: 'Grund', text: 'Det regner,', role: 'subj' },
+                            { label: 'Fremad', text: 'derfor tager', role: 'verb-cool' },
+                            { label: 'Resultat', text: 'Mads regnjakken på.', role: 'pred' }
                         ],
+                        sentenceHtml: 'Det regner, <strong style="color:#7dd3fc;">derfor tager</strong> Mads regnjakken på.',
                         sentence: 'Det regner, derfor tager Mads regnjakken på.',
-                        explain: '<strong>DERFOR / SÅ (Medstrøms-vektor ➔):</strong> Du nævner årsagen først og skubber virkningen fremad. Da <em>derfor</em> står i forfeltet, skubber V2-fjederen verbet (<em>tager</em>) frem før <em>Mads</em>!',
+                        explain: 'Først grunden, så resultatet. Efter <strong>derfor</strong> står verbet lige efter (<em>derfor tager Mads</em>).',
                         svgType: 'causal_forward'
                     },
                     {
                         id: 'bagud_fordi',
-                        btnLabel: '🟠 Kig bagud i bakspejlet (Virkning ⬅ FORDI + Ledsætning)',
-                        badge: 'Bagudrettet vektor ⬅ Forklarer hvorfor',
+                        btnLabel: '← fordi',
+                        badge: '',
                         color: '#fb923c',
                         slots: [
-                            { label: '1. Virkning', text: 'Mads tager regnjakken på,', role: 'subj' },
-                            { label: 'Bakspejls-hængsel', text: 'fordi', role: 'verb-warm' },
-                            { label: '2. Årsag (S-V)', text: 'det regner.', role: 'obj-warm' }
+                            { label: 'Handling', text: 'Mads tager regnjakken på,', role: 'subj' },
+                            { label: 'Tilbage', text: 'fordi', role: 'verb-warm' },
+                            { label: 'Grund', text: 'det regner.', role: 'obj-warm' }
                         ],
+                        sentenceHtml: 'Mads tager regnjakken på, <strong style="color:#fdba74;">fordi</strong> det regner.',
                         sentence: 'Mads tager regnjakken på, fordi det regner.',
-                        explain: '<strong>FORDI / FOR (Bakspejls-vektor ⬅):</strong> Du starter med handlingen og kigger derefter bagud i bakspejlet for at hente årsagen.',
+                        explain: 'Først handlingen, så grunden. Efter <strong>fordi</strong> står personen/subjektet først (<em>fordi det regner</em>).',
                         svgType: 'causal_rearview'
                     }
                 ]
@@ -1025,40 +1055,69 @@ export const SANSNING_REALMS = {
             {
                 num: '5.2',
                 route: 'sansning_modstand',
-                short: 'Selvom & alligevel',
-                title: 'Kraft mod modstand: Regnmuren (selvom) & gennembruddet (alligevel / men)',
-                storyStep: 'Kapitel 2: Gennem regnmuren',
-                storyTilstand: 'Vejen er fri, så Mads ruller let derudad.',
-                storyForvandling: 'Selvom regnen pisker ned, cykler Mads alligevel videre!',
-                tactileTitle: 'Barriere-bryderen: Rejs modstandsmuren (SELVOM) og pløj igennem den (ALLIGEVEL)',
-                tactilePrompt: 'Rejs en fysisk forhindring på vejen og se, hvordan SELVOM bygger muren op, mens ALLIGEVEL bryder igennem den:',
+                short: 'Men & selvom',
+                minimalist: true,
+                title: 'Men eller selvom … alligevel?',
+                storyStep: 'Kapitel 2: Men eller selvom?',
+                storyTilstand: 'Solen skinner, men vinden er kold.',
+                storyForvandling: 'Selvom det stormer, cykler Mads alligevel.',
+                tactileTitle: 'Men eller selvom … alligevel?',
+                tactilePrompt: '',
+                quickTasks: [
+                    {
+                        prompt: 'Solen skinner, ___ vinden er kold.',
+                        options: ['men', 'selvom'],
+                        correct: 0,
+                        targetMode: 0,
+                        ok: 'Rigtigt — »men« sætter to modsætninger lige efter hinanden.',
+                        no: 'Kig på diagrammet: to korte hovedsætninger med retningsskift → brug »men«.'
+                    },
+                    {
+                        prompt: '___ det stormer, cykler Mads alligevel.',
+                        options: ['Men', 'Selvom'],
+                        correct: 1,
+                        targetMode: 1,
+                        ok: 'Rigtigt — »Selvom« starter med forhindringen, og »alligevel« viser, at han gør det trods alt.',
+                        no: 'Når forhindringen står først i sætningen, bruger dansk »Selvom«.'
+                    },
+                    {
+                        prompt: 'Hvilken ordstilling er rigtig efter »Selvom det regner,«?',
+                        options: ['Selvom det regner, går vi alligevel.', 'Selvom det regner, vi går alligevel.'],
+                        correct: 0,
+                        targetMode: 1,
+                        ok: 'Rigtigt — hele »Selvom det regner« er plads 1, så verbet (går) kommer på plads 2.',
+                        no: 'Se diagrammet ovenfor: lige efter kommaet kommer verbet (går) før personen (vi).'
+                    }
+                ],
                 modes: [
                     {
                         id: 'knaek_men',
-                        btnLabel: '🔵 Skarpt 90° retningsskift i krydset (MEN)',
-                        badge: 'Sideordnet kontrast • Vejen drejer brat',
+                        btnLabel: 'men ⇄',
+                        badge: '',
                         color: '#38bdf8',
                         slots: [
-                            { label: 'Forventning', text: 'Solen skinner,', role: 'subj' },
-                            { label: '90° Knæk-hængsel', text: 'men', role: 'verb-cool' },
-                            { label: 'Overraskelse', text: 'vinden er iskold.', role: 'pred' }
+                            { label: 'Først', text: 'Solen skinner,', role: 'subj' },
+                            { label: 'Skift', text: 'men', role: 'verb-cool' },
+                            { label: 'Modsætning', text: 'vinden er kold.', role: 'pred' }
                         ],
+                        sentenceHtml: 'Solen skinner, <strong style="color:#7dd3fc;">men</strong> vinden er iskold.',
                         sentence: 'Solen skinner, men vinden er iskold.',
-                        explain: '<strong>MEN (Det skarpe sving):</strong> To ligeværdige hovedsætninger, hvor den anden drejer i en uventet retning.',
+                        explain: '<strong>men</strong> vender retningen mellem to almindelige sætninger (ingen omvendt ordstilling).',
                         svgType: 'barrier_turn'
                     },
                     {
                         id: 'mur_selvom',
-                        btnLabel: '🟠 Bryd gennem Modstandsmuren (SELVOM ... ALLIGEVEL)',
-                        badge: 'Forhindring overvindes • Gennembrud + V2!',
+                        btnLabel: 'selvom … alligevel',
+                        badge: '',
                         color: '#fb923c',
                         slots: [
-                            { label: 'Muren (Forfelt)', text: 'Selvom det stormer,', role: 'obj-warm' },
-                            { label: 'V2-Verbum + Subjekt', text: 'cykler Mads', role: 'verb-warm' },
-                            { label: 'Gennembrudskraft', text: 'alligevel!', role: 'subj' }
+                            { label: 'Forhindring', text: 'Selvom det stormer,', role: 'obj-warm' },
+                            { label: 'Verbum + person', text: 'cykler Mads', role: 'verb-warm' },
+                            { label: 'Trods alt', text: 'alligevel!', role: 'subj' }
                         ],
+                        sentenceHtml: '<strong style="color:#fdba74;">Selvom</strong> det stormer, <strong style="color:#fde047;">cykler Mads</strong> alligevel!',
                         sentence: 'Selvom det stormer, cykler Mads alligevel!',
-                        explain: '<strong>SELVOM ... ALLIGEVEL:</strong> <em>Selvom</em> rejser en storm-mur, der burde stoppe Mads — men han pløjer lige igennem med <em>alligevel</em> (og ledsætningen i forfeltet udløser V2: <em>cykler Mads</em>)!',
+                        explain: '<strong>Selvom</strong> viser en forhindring, og <strong>alligevel</strong> viser, at handlingen sker trods alt — med verbet først efter kommaet (<em>cykler Mads</em>).',
                         svgType: 'barrier_break'
                     }
                 ]
@@ -1066,40 +1125,69 @@ export const SANSNING_REALMS = {
             {
                 num: '5.3',
                 route: 'sansning_skilleveje',
-                short: 'Hvis vs. eller',
-                title: 'Valg & skilleveje: Den hypotetiske hængebro (hvis ..., så ...) vs. Vejgaflen (eller)',
-                storyStep: 'Kapitel 3: Hængebroen og vejgaflen',
-                storyTilstand: 'Tager Mads kyststien eller skovvejen?',
-                storyForvandling: 'Hvis isen holder, så skyder han genvej over broen.',
-                tactileTitle: 'Hængebroen (HVIS ..., SÅ + V2) vs. Sporskiftet (ENTEN ... ELLER)',
-                tactilePrompt: 'Byg enten en betinget hængebro over kløften (HVIS) eller skift sporet ved en T-skillevej (ELLER):',
+                short: 'Hvis & eller',
+                minimalist: true,
+                title: 'Hvis eller enten … eller?',
+                storyStep: 'Kapitel 3: Hvis eller eller?',
+                storyTilstand: 'Hvis det regner, så tager Mads toget.',
+                storyForvandling: 'Enten cykler Mads, eller også tager han bussen.',
+                tactileTitle: 'Hvis eller enten … eller?',
+                tactilePrompt: '',
+                quickTasks: [
+                    {
+                        prompt: '___ det regner i morgen, tager Mads toget.',
+                        options: ['Hvis', 'Eller'],
+                        correct: 0,
+                        targetMode: 0,
+                        ok: 'Rigtigt — »Hvis« sætter en betingelse (kun i det tilfælde).',
+                        no: 'Kig på diagrammet: her er der en betingelse (bro) → brug »Hvis«.'
+                    },
+                    {
+                        prompt: 'Skal vi tage toget ___ bussen?',
+                        options: ['hvis', 'eller'],
+                        correct: 1,
+                        targetMode: 1,
+                        ok: 'Rigtigt — »eller« viser et valg mellem to muligheder.',
+                        no: 'Kig på diagrammet: to mulige veje (valg) → brug »eller«.'
+                    },
+                    {
+                        prompt: 'Hvilken ordstilling er rigtig efter »Hvis det regner,«?',
+                        options: ['Hvis det regner, tager Mads toget.', 'Hvis det regner, Mads tager toget.'],
+                        correct: 0,
+                        targetMode: 0,
+                        ok: 'Rigtigt — efter »Hvis det regner,« kommer verbet (tager) før Mads.',
+                        no: 'Se det gule felt i diagrammet: lige efter kommaet står verbet (tager) først.'
+                    }
+                ],
                 modes: [
                     {
                         id: 'haengebro_hvis',
-                        btnLabel: '🔵 Spænd Hængebroen over kløften (HVIS ..., SÅ + V2)',
-                        badge: 'Betingelse (Bro) ➔ Konsekvens på den anden side',
+                        btnLabel: 'hvis …, så →',
+                        badge: '',
                         color: '#38bdf8',
                         slots: [
-                            { label: 'Betingelses-bro (Plads 1)', text: 'Hvis det regner,', role: 'verb-cool' },
-                            { label: 'V2-Verbum + Subjekt', text: '(så) tager Mads', role: 'subj' },
-                            { label: 'Konsekvens', text: 'toget.', role: 'pred' }
+                            { label: 'Betingelse', text: 'Hvis det regner,', role: 'verb-cool' },
+                            { label: 'Verbum + person', text: '(så) tager Mads', role: 'subj' },
+                            { label: 'Resultat', text: 'toget.', role: 'pred' }
                         ],
+                        sentenceHtml: '<strong style="color:#7dd3fc;">Hvis</strong> det regner, <strong style="color:#fde047;">så tager Mads</strong> toget.',
                         sentence: 'Hvis det regner, så tager Mads toget.',
-                        explain: '<strong>HVIS ..., (SÅ) + V2:</strong> Du når kun over til konsekvensen, hvis betingelses-broen bærer — og når <em>Hvis...</em> står først, hopper verbet (<em>tager</em>) straks frem før subjektet!',
+                        explain: '<strong>Hvis</strong> sætter en betingelse. Når <em>Hvis …</em> står først, kommer verbet lige efter kommaet (<em>så tager Mads</em>).',
                         svgType: 'bridge_hvis'
                     },
                     {
                         id: 'gaffel_eller',
-                        btnLabel: '🟠 Skift sporet ved Vejgaflen (ENTEN ... ELLER)',
-                        badge: 'To alternative spor • Sideordnet valg',
+                        btnLabel: 'enten … eller ⑂',
+                        badge: '',
                         color: '#fb923c',
                         slots: [
-                            { label: 'Spor A', text: 'Enten cykler Mads,', role: 'subj' },
-                            { label: 'Sporskifte', text: 'eller også', role: 'verb-warm' },
-                            { label: 'Spor B', text: 'tager han bussen.', role: 'obj-warm' }
+                            { label: 'Valg A', text: 'Enten cykler Mads,', role: 'subj' },
+                            { label: 'Skillevej', text: 'eller også', role: 'verb-warm' },
+                            { label: 'Valg B', text: 'tager han bussen.', role: 'obj-warm' }
                         ],
+                        sentenceHtml: '<strong style="color:#fdba74;">Enten</strong> cykler Mads, <strong style="color:#fdba74;">eller også</strong> tager han bussen.',
                         sentence: 'Enten cykler Mads, eller også tager han bussen.',
-                        explain: '<strong>ELLER (Skillevejen):</strong> Vejen deler sig i to lige mulige spor — vælger du det ene, lukkes det andet.',
+                        explain: '<strong>Enten … eller</strong> viser et valg mellem to muligheder — man vælger den ene vej eller den anden.',
                         svgType: 'fork_eller'
                     }
                 ]
@@ -1107,40 +1195,69 @@ export const SANSNING_REALMS = {
             {
                 num: '5.4',
                 route: 'sansning_inversion',
-                short: 'V2-fjederen',
-                title: 'Sætningsdansen & V2-fjederen: Når Plads 1 fyldes, låses verbet på Plads 2!',
-                storyStep: 'Kapitel 4: Den danske V2-stålfjeder',
-                storyTilstand: 'Lige vej (S-V): [1. Mads] [2. cykler] på arbejde hver morgen.',
-                storyForvandling: 'Spændt V2-fjeder (X-V-S): [1. Hver morgen] [2. cykler ⚡] [3. Mads] på arbejde!',
-                tactileTitle: 'Den Fysiske V2-Stålfjeder: Skub Tid/Sted ind på Plads 1 og se Subjektet katapulteres til Plads 3!',
-                tactilePrompt: 'På dansk er Plads 2 svejset fast til en stålfjeder for det finitte verbum. Prøv at skubbe "Hver morgen" ind på Plads 1:',
+                short: 'Plads 2 (V2)',
+                minimalist: true,
+                title: 'Verbet står altid på plads 2',
+                storyStep: 'Kapitel 4: Verbet på plads 2',
+                storyTilstand: 'Mads cykler i parken hver morgen.',
+                storyForvandling: 'Hver morgen cykler Mads i parken.',
+                tactileTitle: 'Verbet står altid på plads 2',
+                tactilePrompt: '',
+                quickTasks: [
+                    {
+                        prompt: 'Start sætningen med »Hver morgen«:',
+                        options: ['Hver morgen cykler Mads i parken.', 'Hver morgen Mads cykler i parken.'],
+                        correct: 0,
+                        targetMode: 1,
+                        ok: 'Rigtigt — »Hver morgen« er plads 1, så verbet (cykler) står på plads 2.',
+                        no: 'Kig på det gule felt på plads 2: verbet (cykler) skal stå før Mads.'
+                    },
+                    {
+                        prompt: 'Start sætningen med stedet »I parken«:',
+                        options: ['I parken Mads cykler hver morgen.', 'I parken cykler Mads hver morgen.'],
+                        correct: 1,
+                        targetMode: 1,
+                        ok: 'Rigtigt — når et sted står på plads 1, bliver verbet (cykler) på plads 2.',
+                        no: 'Verbet (cykler) flytter aldrig fra plads 2 — »Mads« rykker over på plads 3.'
+                    },
+                    {
+                        prompt: 'Start sætningen med personen »Mads«:',
+                        options: ['Mads cykler i parken hver morgen.', 'Cykler Mads i parken hver morgen.'],
+                        correct: 0,
+                        targetMode: 0,
+                        ok: 'Rigtigt — når personen selv står på plads 1, er det normal ordstilling (Mads cykler).',
+                        no: 'Når personen står først i en almindelig sætning, står verbet bagefter (Mads cykler).'
+                    }
+                ],
                 modes: [
                     {
                         id: 'svo_hvile',
-                        btnLabel: '🔵 Normal start: Subjekt på Plads 1 (Fjederen hviler)',
-                        badge: 'Plads 1: Subjekt ➔ Plads 2: Verbum (SVO)',
+                        btnLabel: 'Person først (normal)',
+                        badge: '',
                         color: '#38bdf8',
                         slots: [
-                            { label: 'Plads 1 (Forfelt)', text: 'Mads (Subjekt)', role: 'subj' },
-                            { label: 'Plads 2 (V2-lås ⚡)', text: 'cykler (Verbum)', role: 'verb-cool' },
-                            { label: 'Plads 3 + Rest', text: 'i parken hver morgen.', role: 'pred' }
+                            { label: 'Plads 1', text: 'Mads', role: 'subj' },
+                            { label: 'Plads 2 (Verbum)', text: 'cykler', role: 'verb-cool' },
+                            { label: 'Resten', text: 'i parken hver morgen.', role: 'pred' }
                         ],
+                        sentenceHtml: '<strong style="color:#86efac;">Mads</strong> <strong style="color:#7dd3fc;">cykler</strong> i parken hver morgen.',
                         sentence: 'Mads cykler i parken hver morgen.',
-                        explain: '<strong>LIGE FREM (Subjekt på Plads 1):</strong> Når <em>Mads</em> selv står på Plads 1, står verbet <em>cykler</em> allerede trygt på sin elskede Plads 2.',
+                        explain: 'Når personen (<em>Mads</em>) står på plads 1, står verbet (<em>cykler</em>) allerede på plads 2.',
                         svgType: 'v2_spring_rest'
                     },
                     {
                         id: 'xvs_fjeder',
-                        btnLabel: '🟠 Skub "Hver morgen" ind på Plads 1 (Udløs V2-fjederen! ⚡)',
-                        badge: 'Plads 1: Tid/Sted ➔ Plads 2: Verbum ⚡ ➔ Plads 3: Subjekt!',
+                        btnLabel: 'Tid først (inversion)',
+                        badge: '',
                         color: '#fb923c',
                         slots: [
-                            { label: 'Plads 1 (Forfelt)', text: 'Hver morgen', role: 'obj-warm' },
-                            { label: 'Plads 2 (V2-fjeder ⚡)', text: 'cykler (Verbum!)', role: 'verb-warm' },
-                            { label: 'Plads 3 (Subjekt skubbet!)', text: 'Mads', role: 'subj' }
+                            { label: 'Plads 1 (Tid)', text: 'Hver morgen', role: 'obj-warm' },
+                            { label: 'Plads 2 (Verbum)', text: 'cykler', role: 'verb-warm' },
+                            { label: 'Plads 3 (Person)', text: 'Mads i parken.', role: 'subj' }
                         ],
+                        sentenceHtml: '<strong style="color:#fdba74;">Hver morgen</strong> <strong style="color:#fde047;">cykler</strong> <strong style="color:#86efac;">Mads</strong> i parken.',
                         sentence: 'Hver morgen cykler Mads i parken.',
-                        explain: '<strong>V2-FJEDEREN UDLØSES (Inversion):</strong> Så snart <em>Hver morgen</em> (eller en ledsætning) træder ind på Plads 1, er der kun plads til ÉN blok før verbet. V2-stålfjederen holder <strong>cykler</strong> låst på Plads 2 og katapulterer <strong>Mads</strong> om på Plads 3!',
+                        explain: 'Når tid eller sted flytter frem på plads 1, bliver verbet (<em>cykler</em>) stående på plads 2 — og <em>Mads</em> rykker til plads 3.',
                         svgType: 'v2_spring_fired'
                     }
                 ]
@@ -1839,66 +1956,52 @@ export function renderOverordnetVrimmelMaster(navigateFn) {
     const journeySteps = [
         {
             key: 'flade1',
-            badge: '1. Substans & Bestemthed',
-            title: 'Flade 1: Substans, form og bestemthed',
+            label: '1 · Ting & form',
             storySent: 'Fra varm kaffe og træ til en kop, koppen og den varme kop på bordet.',
-            grammarFocus: 'masse/form • stof/individ • en kop/koppen • huset/det røde hus',
             route: 'sansning_flade1'
         },
         {
             key: 'flade2',
-            badge: '2. Tilstand & Bevægelse',
-            title: 'Flade 2: Tilstand og bevægelse',
+            label: '2 · Ro & bevægelse',
             storySent: 'Kaffen bliver varm, Mads stiller koppen inde i stuen og går ud og hjem.',
-            grammarFocus: 'er/bliver • ligger/lægger • hjemme/hjem (-e/0) • har/er • aspekt',
             route: 'sansning_flade2'
         },
         {
             key: 'flade3',
-            badge: '3. Rum, Tid & Relationer',
-            title: 'Flade 3: Rum, tid og relationer',
+            label: '3 · Rum, tid & personer',
             storySent: 'Mads tager denne kop i hånden, tager sin jakke på og spørger høfligt.',
-            grammarFocus: 'i/på • denne/den • nutid/datid • sin/hans • høflig datidsbuffer',
             route: 'sansning_flade3'
         },
         {
             key: 'flade4',
-            badge: '4. Sindets Fundament',
-            title: 'Flade 4: Modalitet og evidens',
-            storySent: 'Han synes kaffen er god, og toget kommer helt sikkert (jo/nok).',
-            grammarFocus: 'sikkert/måske • jo/nok/vel/vist • synes/tror • skal/må/vil/kan',
+            label: '4 · Holdning & vilje',
+            storySent: 'Han synes kaffen er god, og toget kommer helt sikkert.',
             route: 'sansning_flade4'
         },
         {
             key: 'flade5',
-            badge: '5. Tankens Vej & Flow',
-            title: 'Flade 5: Kraftoverførsel & V2-flow',
+            label: '5 · Sammenhæng & ordstilling',
             storySent: 'Selvom det regner, cykler Mads alligevel, fordi han skal møde.',
-            grammarFocus: 'derfor/fordi • selvom/alligevel • hvis/eller • V2-stålfjederen',
             route: 'sansning_flade5'
         }
     ];
+
+    const audioSvg = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>`;
 
     function render() {
         const activeRealm = SANSNING_REALMS[selectedFladeKey];
         const activeJourney = journeySteps.find(j => j.key === selectedFladeKey) || journeySteps[0];
 
         box.innerHTML = `
-            <div class="si-mv-header">
-                <div>
-                    <div class="si-tl-kicker" style="margin-bottom:0.4rem;">Overordnet Vrimlebillede • De 5 Kognitive Zoner i Én Scene</div>
-                    <h2>Fra substansen på bordet over kroppens bevægelse og ud på landevejen</h2>
-                    <p>
-                        Klik på de <strong>5 kognitive zoner</strong> i vrimlebilledet (eller på de 5 kapitler nedenunder) for at se, hvordan dansk grammatik bygger verden op fra rå substans til tilstand/bevægelse, rum/tid, sindets holdning og sætningsflow:
-                    </p>
-                </div>
+            <div class="si-mv-header" style="align-items:center; margin-bottom:0.65rem;">
+                <p style="margin:0; font-size:0.9rem; color:#cbd5e1; font-weight:600;">Klik på en zone i billedet:</p>
                 <button type="button" class="si-realm-pill" id="si-mv-pure-btn">
-                    ${pureImage ? 'Vis de 5 zone-markeringer' : 'Vis rent vrimlebillede'}
+                    ${pureImage ? 'Vis punkter' : 'Skjul punkter'}
                 </button>
             </div>
 
             <div class="si-mv-canvas">
-                <img src="${baseUrl}assets/sansning_verden_vrimmel.jpg" alt="Overordnet vrimlebillede med de 4 kropslige hovedflader" onerror="this.src='${baseUrl}assets/sansning_vaere_venstre.jpg'" />
+                <img src="${baseUrl}assets/sansning_verden_vrimmel.jpg" alt="Vrimlebillede med de 5 grammatiske zoner" onerror="this.src='${baseUrl}assets/sansning_vaere_venstre.jpg'" />
                 ${!pureImage ? Object.values(SANSNING_REALMS).map(r => `
                     <button type="button"
                             class="si-mv-zone-hotspot ${r.id === selectedFladeKey ? 'active' : ''}"
@@ -1909,39 +2012,19 @@ export function renderOverordnetVrimmelMaster(navigateFn) {
                 `).join('') : ''}
             </div>
 
-            <div class="si-mv-inspector">
+            <div class="si-mv-inspector" style="padding:0.75rem 0.95rem;">
                 <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.65rem;">
-                    <div>
-                        <div style="font-size:0.76rem; font-weight:800; color:#7dd3fc; text-transform:uppercase; letter-spacing:0.04em;">
-                            ${activeRealm.zoneTitle}
-                        </div>
-                        <div style="font-size:1.1rem; font-weight:900; color:#ffffff; margin-top:0.15rem;">
-                            ${activeRealm.zoneQuestion}
-                        </div>
+                    <div style="font-size:1rem; font-weight:700; color:#f8fafc;">
+                        »${activeJourney.storySent}«
                     </div>
-                    <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
-                        <button type="button" class="si-realm-pill" id="si-mv-speak-btn">
-                            🔊 Lyt til kapitlet
-                        </button>
-                        <button type="button" class="si-realm-pill grounding-bridge-pill" id="si-mv-grounding-btn">
-                            🎈 ${activeRealm.groundingLabel}
+                    <div style="display:flex; gap:0.5rem; flex-wrap:wrap; align-items:center;">
+                        <button type="button" class="si-realm-pill" id="si-mv-speak-btn" style="display:inline-flex; align-items:center; gap:0.35rem;">
+                            ${audioSvg} <span>Lyt</span>
                         </button>
                         <button type="button" class="si-realm-pill active" id="si-mv-open-flade-btn">
-                            Åbn Hovedflade ${activeRealm.num} (${activeRealm.stations.length} stationer) →
+                            Åbn ${activeJourney.label} →
                         </button>
                     </div>
-                </div>
-
-                <div class="si-mv-journey-strip">
-                    ${journeySteps.map(step => `
-                        <div class="si-mv-journey-step ${step.key === selectedFladeKey ? 'active' : ''}" data-step-key="${step.key}">
-                            <div>
-                                <div style="font-size:0.74rem; font-weight:800; color:#38bdf8;">${step.badge}</div>
-                                <div style="font-size:0.92rem; font-weight:800; color:#ffffff; margin:0.2rem 0;">»${step.storySent}«</div>
-                            </div>
-                            <div style="font-size:0.75rem; color:#FFC9CD;">${step.grammarFocus}</div>
-                        </div>
-                    `).join('')}
                 </div>
             </div>
         `;
@@ -1958,19 +2041,8 @@ export function renderOverordnetVrimmelMaster(navigateFn) {
             };
         });
 
-        box.querySelectorAll('[data-step-key]').forEach(el => {
-            el.onclick = () => {
-                selectedFladeKey = el.getAttribute('data-step-key');
-                render();
-            };
-        });
-
         box.querySelector('#si-mv-speak-btn').onclick = () => {
             speakSansningDanish(activeJourney.storySent);
-        };
-
-        box.querySelector('#si-mv-grounding-btn').onclick = () => {
-            navigateFn(activeRealm.groundingRoute);
         };
 
         box.querySelector('#si-mv-open-flade-btn').onclick = () => {
@@ -2611,108 +2683,171 @@ function renderTactileSvgScene(svgType) {
                 </svg>
             `;
 
-        // 4.1 Derfor vs. Fordi
+        // 5.1 Derfor vs. Fordi (Nordisk minimalistisk visuel scene uden jargon)
         case 'causal_forward':
             return `
-                <svg viewBox="0 0 360 125" width="100%" height="125">
-                    <rect width="360" height="125" rx="12" fill="#0b1528"/>
-                    <text x="20" y="24" fill="#7dd3fc" font-size="11" font-weight="800">MEDSTRØMS-VEKTOR FREMAD: Årsag ➔ DERFOR (+ V2) ➔ Virkning</text>
-                    <rect x="30" y="54" width="92" height="40" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
-                    <text x="76" y="78" text-anchor="middle" fill="#fff" font-size="11" font-weight="800">1. Årsag</text>
-                    <path d="M 130 74 L 222 74" stroke="#38bdf8" stroke-width="4"/>
-                    <polygon points="222,67 236,74 222,81" fill="#38bdf8"/>
-                    <text x="180" y="63" text-anchor="middle" fill="#fde047" font-size="11" font-weight="900">DERFOR ➔</text>
-                    <rect x="242" y="54" width="92" height="40" rx="8" fill="#0284c7" stroke="#7dd3fc" stroke-width="2"/>
-                    <text x="288" y="78" text-anchor="middle" fill="#fff" font-size="11" font-weight="900">2. Virkning</text>
+                <svg viewBox="0 0 380 120" width="100%" height="120" role="img" aria-label="Det regner, derfor tager Mads jakke på">
+                    <rect width="380" height="120" rx="12" fill="#0f172a"/>
+                    <!-- Venstre: Regnsky (Grund) -->
+                    <rect x="14" y="18" width="114" height="84" rx="11" fill="#151f33" stroke="rgba(148,163,184,0.28)" stroke-width="1.4"/>
+                    <g transform="translate(50, 26)" stroke="#7dd3fc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M 10 22 H 32 A 7 7 0 0 0 33 8 A 10 10 0 0 0 14 6 A 7 7 0 0 0 10 22 Z" fill="rgba(56,189,248,0.16)"/>
+                        <line x1="15" y1="27" x2="13" y2="33"/>
+                        <line x1="22" y1="27" x2="20" y2="33"/>
+                        <line x1="29" y1="27" x2="27" y2="33"/>
+                    </g>
+                    <text x="71" y="84" text-anchor="middle" fill="#e2e8f0" font-size="11.5" font-weight="700">Det regner</text>
+
+                    <!-- Midte: Fremad-pil med varm-gul fokus-ring -->
+                    <rect x="140" y="28" width="96" height="58" rx="11" fill="rgba(251,191,36,0.09)" stroke="#fbbf24" stroke-width="2.2"/>
+                    <text x="188" y="49" text-anchor="middle" fill="#fde047" font-size="12" font-weight="900">derfor</text>
+                    <path d="M 154 64 L 214 64" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
+                    <polygon points="212,58 224,64 212,70" fill="#38bdf8"/>
+                    <text x="188" y="79" text-anchor="middle" fill="#7dd3fc" font-size="9.5" font-weight="700">+ verbum (tager)</text>
+
+                    <!-- Højre: Regnjakke (Resultat) -->
+                    <rect x="248" y="18" width="118" height="84" rx="11" fill="rgba(2,132,199,0.22)" stroke="#38bdf8" stroke-width="1.8"/>
+                    <g transform="translate(289, 25)" stroke="#bae6fd" stroke-width="2" fill="rgba(56,189,248,0.18)" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M 12 6 L 4 12 L 8 19 L 11 16 L 11 32 L 25 32 L 25 16 L 28 19 L 32 12 L 24 6 L 21 9 H 15 Z"/>
+                        <line x1="18" y1="9" x2="18" y2="32"/>
+                    </g>
+                    <text x="307" y="84" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">tager Mads jakke på</text>
                 </svg>
             `;
         case 'causal_rearview':
             return `
-                <svg viewBox="0 0 360 125" width="100%" height="125">
-                    <rect width="360" height="125" rx="12" fill="#1a1118"/>
-                    <text x="20" y="24" fill="#fdba74" font-size="11" font-weight="800">BAKSPEJLS-VEKTOR BAGUD: Virkning ⬅ FORDI ⬅ Årsag</text>
-                    <rect x="30" y="54" width="92" height="40" rx="8" fill="#ea580c" stroke="#fed7aa" stroke-width="2"/>
-                    <text x="76" y="78" text-anchor="middle" fill="#fff" font-size="11" font-weight="900">1. Virkning</text>
-                    <path d="M 230 74 L 138 74" stroke="#fb923c" stroke-width="4"/>
-                    <polygon points="138,67 124,74 138,81" fill="#fb923c"/>
-                    <text x="180" y="63" text-anchor="middle" fill="#fde047" font-size="11" font-weight="900">⬅ FORDI</text>
-                    <rect x="242" y="54" width="92" height="40" rx="8" fill="#1e293b" stroke="#fb923c" stroke-width="2"/>
-                    <text x="288" y="78" text-anchor="middle" fill="#fff" font-size="11" font-weight="800">2. Årsag</text>
+                <svg viewBox="0 0 380 120" width="100%" height="120" role="img" aria-label="Mads tager jakke på, fordi det regner">
+                    <rect width="380" height="120" rx="12" fill="#171219"/>
+                    <!-- Venstre: Regnjakke (Handling) -->
+                    <rect x="14" y="18" width="118" height="84" rx="11" fill="rgba(234,88,12,0.22)" stroke="#fb923c" stroke-width="1.8"/>
+                    <g transform="translate(55, 25)" stroke="#fed7aa" stroke-width="2" fill="rgba(251,146,60,0.18)" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M 12 6 L 4 12 L 8 19 L 11 16 L 11 32 L 25 32 L 25 16 L 28 19 L 32 12 L 24 6 L 21 9 H 15 Z"/>
+                        <line x1="18" y1="9" x2="18" y2="32"/>
+                    </g>
+                    <text x="73" y="84" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">Mads tager jakke på</text>
+
+                    <!-- Midte: Tilbage-pil med varm-gul fokus-ring -->
+                    <rect x="144" y="28" width="96" height="58" rx="11" fill="rgba(251,191,36,0.09)" stroke="#fbbf24" stroke-width="2.2"/>
+                    <text x="192" y="49" text-anchor="middle" fill="#fde047" font-size="12" font-weight="900">fordi</text>
+                    <path d="M 226 64 L 166 64" stroke="#fb923c" stroke-width="3.2" stroke-linecap="round"/>
+                    <polygon points="168,58 156,64 168,70" fill="#fb923c"/>
+                    <text x="192" y="79" text-anchor="middle" fill="#fdba74" font-size="9.5" font-weight="700">+ subjekt (det)</text>
+
+                    <!-- Højre: Regnsky (Grund) -->
+                    <rect x="252" y="18" width="114" height="84" rx="11" fill="#1f1722" stroke="rgba(251,146,60,0.32)" stroke-width="1.4"/>
+                    <g transform="translate(288, 26)" stroke="#fdba74" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M 10 22 H 32 A 7 7 0 0 0 33 8 A 10 10 0 0 0 14 6 A 7 7 0 0 0 10 22 Z" fill="rgba(251,146,60,0.16)"/>
+                        <line x1="15" y1="27" x2="13" y2="33"/>
+                        <line x1="22" y1="27" x2="20" y2="33"/>
+                        <line x1="29" y1="27" x2="27" y2="33"/>
+                    </g>
+                    <text x="309" y="84" text-anchor="middle" fill="#e2e8f0" font-size="11.5" font-weight="700">det regner</text>
                 </svg>
             `;
 
-        // 4.2 Men vs. Selvom/Alligevel
+        // 5.2 Men vs. Selvom/Alligevel
         case 'barrier_turn':
             return `
-                <svg viewBox="0 0 360 125" width="100%" height="125">
-                    <rect width="360" height="125" rx="12" fill="#0b1528"/>
-                    <text x="20" y="24" fill="#7dd3fc" font-size="11" font-weight="800">90° RETNINGSKNÆK (MEN): Vejen drejer brat i krydset</text>
-                    <path d="M 55 92 L 185 92 L 185 45" fill="none" stroke="#38bdf8" stroke-width="5" stroke-linecap="round"/>
-                    <polygon points="178,48 185,34 192,48" fill="#38bdf8"/>
-                    <text x="245" y="72" fill="#7dd3fc" font-size="12" font-weight="900">Knæk: ... MEN vinden er kold</text>
+                <svg viewBox="0 0 380 120" width="100%" height="120" role="img" aria-label="Solen skinner, men vinden er iskold">
+                    <rect width="380" height="120" rx="12" fill="#0f172a"/>
+                    <rect x="16" y="26" width="114" height="68" rx="11" fill="#151f33" stroke="rgba(148,163,184,0.28)" stroke-width="1.4"/>
+                    <text x="73" y="65" text-anchor="middle" fill="#e2e8f0" font-size="11.5" font-weight="700">Solen skinner</text>
+
+                    <rect x="144" y="30" width="90" height="58" rx="11" fill="rgba(251,191,36,0.09)" stroke="#fbbf24" stroke-width="2.2"/>
+                    <text x="189" y="53" text-anchor="middle" fill="#fde047" font-size="12.5" font-weight="900">men</text>
+                    <path d="M 164 68 L 210 68 M 204 63 L 211 68 L 204 73" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M 210 75 L 164 75 M 170 70 L 163 75 L 170 80" fill="none" stroke="#f472b6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+                    <rect x="248" y="26" width="116" height="68" rx="11" fill="rgba(2,132,199,0.22)" stroke="#38bdf8" stroke-width="1.8"/>
+                    <text x="306" y="65" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="800">vinden er kold</text>
                 </svg>
             `;
         case 'barrier_break':
             return `
-                <svg viewBox="0 0 360 125" width="100%" height="125">
-                    <rect width="360" height="125" rx="12" fill="#1a1118"/>
-                    <text x="20" y="24" fill="#fdba74" font-size="11" font-weight="800">GENNEMBRUD (SELVOM ... ALLIGEVEL): Pløjer gennem muren!</text>
-                    <rect x="165" y="38" width="22" height="68" rx="4" fill="rgba(239,68,68,0.45)" stroke="#ef4444" stroke-width="2" stroke-dasharray="4,3"/>
-                    <path d="M 55 74 L 295 74" stroke="#fde047" stroke-width="5"/>
-                    <polygon points="295,66 312,74 295,82" fill="#fde047"/>
-                    <text x="105" y="60" text-anchor="middle" fill="#fca5a5" font-size="10.5" font-weight="900">SELVOM (Mur)</text>
-                    <text x="255" y="60" text-anchor="middle" fill="#4ade80" font-size="11" font-weight="900">ALLIGEVEL! ⚡</text>
+                <svg viewBox="0 0 380 120" width="100%" height="120" role="img" aria-label="Selvom det stormer, cykler Mads alligevel">
+                    <rect width="380" height="120" rx="12" fill="#171219"/>
+                    <rect x="16" y="24" width="126" height="72" rx="11" fill="rgba(239,68,68,0.16)" stroke="#f87171" stroke-width="1.6" stroke-dasharray="4,3"/>
+                    <text x="79" y="53" text-anchor="middle" fill="#fca5a5" font-size="11" font-weight="800">Selvom</text>
+                    <text x="79" y="72" text-anchor="middle" fill="#f1f5f9" font-size="11" font-weight="700">det stormer,</text>
+
+                    <path d="M 150 60 L 194 60" stroke="#fbbf24" stroke-width="3.2" stroke-linecap="round"/>
+                    <polygon points="192,54 204,60 192,66" fill="#fbbf24"/>
+
+                    <rect x="210" y="20" width="154" height="80" rx="11" fill="rgba(251,191,36,0.09)" stroke="#fbbf24" stroke-width="2.2"/>
+                    <text x="287" y="52" text-anchor="middle" fill="#fde047" font-size="12" font-weight="900">cykler Mads</text>
+                    <text x="287" y="72" text-anchor="middle" fill="#86efac" font-size="11.5" font-weight="800">alligevel</text>
+                    <text x="287" y="90" text-anchor="middle" fill="#94a3b8" font-size="9">verbum først (V2)</text>
                 </svg>
             `;
 
-        // 4.3 Hvis vs. Eller
+        // 5.3 Hvis vs. Eller
         case 'bridge_hvis':
             return `
-                <svg viewBox="0 0 360 125" width="100%" height="125">
-                    <rect width="360" height="125" rx="12" fill="#0b1528"/>
-                    <text x="20" y="24" fill="#7dd3fc" font-size="11" font-weight="800">BETINGELSES-HÆNGEBROEN (HVIS ..., SÅ + V2)</text>
-                    <path d="M 55 78 Q 180 48 305 78" fill="none" stroke="#38bdf8" stroke-width="4"/>
-                    <text x="180" y="96" text-anchor="middle" fill="#7dd3fc" font-size="11.5" font-weight="900">Hvis broen holder ➔ så tager Mads toget</text>
+                <svg viewBox="0 0 380 120" width="100%" height="120" role="img" aria-label="Hvis det regner, så tager Mads toget">
+                    <rect width="380" height="120" rx="12" fill="#0f172a"/>
+                    <rect x="16" y="24" width="126" height="72" rx="11" fill="#151f33" stroke="#38bdf8" stroke-width="1.6"/>
+                    <text x="79" y="53" text-anchor="middle" fill="#7dd3fc" font-size="11.5" font-weight="800">Hvis</text>
+                    <text x="79" y="72" text-anchor="middle" fill="#f1f5f9" font-size="11" font-weight="700">det regner,</text>
+
+                    <path d="M 148 60 Q 178 36 204 60" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="200,53 210,62 197,64" fill="#38bdf8"/>
+
+                    <rect x="214" y="20" width="150" height="80" rx="11" fill="rgba(251,191,36,0.09)" stroke="#fbbf24" stroke-width="2.2"/>
+                    <text x="289" y="52" text-anchor="middle" fill="#fde047" font-size="11.5" font-weight="900">(så) tager Mads</text>
+                    <text x="289" y="71" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">toget</text>
+                    <text x="289" y="90" text-anchor="middle" fill="#94a3b8" font-size="9">verbum først (V2)</text>
                 </svg>
             `;
         case 'fork_eller':
             return `
-                <svg viewBox="0 0 360 125" width="100%" height="125">
-                    <rect width="360" height="125" rx="12" fill="#1a1118"/>
-                    <text x="20" y="24" fill="#fdba74" font-size="11" font-weight="800">SPORSKIFTET VED VEJGAFLEN (ENTEN ... ELLER)</text>
-                    <path d="M 55 75 L 155 75 L 275 48 M 155 75 L 275 100" fill="none" stroke="#fb923c" stroke-width="4" stroke-linecap="round"/>
-                    <text x="312" y="52" text-anchor="middle" fill="#fde047" font-size="11" font-weight="900">Spor A</text>
-                    <text x="312" y="103" text-anchor="middle" fill="#fdba74" font-size="11" font-weight="900">Spor B</text>
+                <svg viewBox="0 0 380 120" width="100%" height="120" role="img" aria-label="Enten cykler Mads, eller også tager han bussen">
+                    <rect width="380" height="120" rx="12" fill="#171219"/>
+                    <rect x="16" y="34" width="94" height="52" rx="11" fill="rgba(251,191,36,0.09)" stroke="#fbbf24" stroke-width="2.2"/>
+                    <text x="63" y="56" text-anchor="middle" fill="#fde047" font-size="11.5" font-weight="900">enten /</text>
+                    <text x="63" y="73" text-anchor="middle" fill="#fde047" font-size="11.5" font-weight="900">eller</text>
+
+                    <path d="M 116 60 L 166 60 L 214 36 M 166 60 L 214 84" fill="none" stroke="#fb923c" stroke-width="3.2" stroke-linecap="round"/>
+                    <rect x="220" y="16" width="144" height="36" rx="9" fill="rgba(251,146,60,0.2)" stroke="#fb923c" stroke-width="1.6"/>
+                    <text x="292" y="39" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">cykler Mads</text>
+                    <rect x="220" y="68" width="144" height="36" rx="9" fill="#1f1722" stroke="rgba(251,146,60,0.45)" stroke-width="1.6"/>
+                    <text x="292" y="91" text-anchor="middle" fill="#fed7aa" font-size="11" font-weight="800">tager han bussen</text>
                 </svg>
             `;
 
-        // 4.4 Den Fysiske V2-Stålfjeder (Sætningsdansen)
+        // 5.4 Verbet på plads 2 (V2)
         case 'v2_spring_rest':
             return `
-                <svg viewBox="0 0 360 125" width="100%" height="125">
-                    <rect width="360" height="125" rx="12" fill="#0b1528"/>
-                    <text x="20" y="23" fill="#7dd3fc" font-size="11" font-weight="800">PLADS 1 = SUBJEKT ➔ V2-FJEDEREN HVILER I LIGESVÆGT</text>
-                    <rect x="24" y="42" width="96" height="44" rx="8" fill="rgba(22,163,74,0.25)" stroke="#4ade80" stroke-width="2.5"/>
-                    <text x="72" y="68" text-anchor="middle" fill="#86efac" font-size="11.5" font-weight="900">1. Mads (S)</text>
-                    <rect x="132" y="42" width="96" height="44" rx="8" fill="rgba(2,132,199,0.3)" stroke="#38bdf8" stroke-width="2.5"/>
-                    <text x="180" y="68" text-anchor="middle" fill="#fff" font-size="11.5" font-weight="900">2. cykler (V2)</text>
-                    <rect x="240" y="42" width="96" height="44" rx="8" fill="#1e293b" stroke="#64748b" stroke-width="1.5"/>
-                    <text x="288" y="68" text-anchor="middle" fill="#cbd5e1" font-size="11">3. i parken</text>
+                <svg viewBox="0 0 380 120" width="100%" height="120" role="img" aria-label="1. Mads · 2. cykler · 3. i parken">
+                    <rect width="380" height="120" rx="12" fill="#0f172a"/>
+                    <rect x="16" y="28" width="106" height="64" rx="10" fill="rgba(22,163,74,0.22)" stroke="#4ade80" stroke-width="1.8"/>
+                    <text x="69" y="50" text-anchor="middle" fill="#86efac" font-size="9.5" font-weight="700">PLADS 1</text>
+                    <text x="69" y="72" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="800">Mads</text>
+
+                    <rect x="136" y="22" width="108" height="76" rx="11" fill="rgba(251,191,36,0.09)" stroke="#fbbf24" stroke-width="2.4"/>
+                    <text x="190" y="45" text-anchor="middle" fill="#fde047" font-size="9.5" font-weight="800">PLADS 2 (V2)</text>
+                    <text x="190" y="70" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="900">cykler</text>
+
+                    <rect x="258" y="28" width="106" height="64" rx="10" fill="#151f33" stroke="rgba(148,163,184,0.3)" stroke-width="1.4"/>
+                    <text x="311" y="50" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-weight="700">RESTEN</text>
+                    <text x="311" y="72" text-anchor="middle" fill="#cbd5e1" font-size="11.5" font-weight="700">i parken</text>
                 </svg>
             `;
         default: // 'v2_spring_fired'
             return `
-                <svg viewBox="0 0 360 125" width="100%" height="125">
-                    <rect width="360" height="125" rx="12" fill="#1a1118"/>
-                    <text x="20" y="23" fill="#fde047" font-size="11" font-weight="800">⚡ V2-FJEDEREN UDLØST! Verbet LÅSES på Plads 2 ➔ Subjekt til Plads 3!</text>
-                    <rect x="24" y="42" width="96" height="44" rx="8" fill="rgba(234,88,12,0.3)" stroke="#fb923c" stroke-width="2.5"/>
-                    <text x="72" y="68" text-anchor="middle" fill="#fed7aa" font-size="11" font-weight="900">1. Hver morgen</text>
-                    <rect x="132" y="42" width="96" height="44" rx="8" fill="rgba(239,68,68,0.35)" stroke="#fde047" stroke-width="3"/>
-                    <text x="180" y="68" text-anchor="middle" fill="#fde047" font-size="11.5" font-weight="900">2. cykler ⚡</text>
-                    <!-- Katapult-bue fra Plads 1 over Plads 2 til Plads 3 -->
-                    <path d="M 85 40 Q 180 14 275 40" fill="none" stroke="#4ade80" stroke-width="2.5" stroke-dasharray="4,3"/>
-                    <rect x="240" y="42" width="96" height="44" rx="8" fill="rgba(22,163,74,0.3)" stroke="#4ade80" stroke-width="2.5"/>
-                    <text x="288" y="68" text-anchor="middle" fill="#86efac" font-size="11.5" font-weight="900">3. Mads (S!)</text>
+                <svg viewBox="0 0 380 120" width="100%" height="120" role="img" aria-label="1. Hver morgen · 2. cykler · 3. Mads">
+                    <rect width="380" height="120" rx="12" fill="#171219"/>
+                    <rect x="16" y="28" width="106" height="64" rx="10" fill="rgba(234,88,12,0.24)" stroke="#fb923c" stroke-width="1.8"/>
+                    <text x="69" y="50" text-anchor="middle" fill="#fdba74" font-size="9.5" font-weight="700">PLADS 1 (TID)</text>
+                    <text x="69" y="72" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="800">Hver morgen</text>
+
+                    <rect x="136" y="22" width="108" height="76" rx="11" fill="rgba(251,191,36,0.12)" stroke="#fbbf24" stroke-width="2.6"/>
+                    <text x="190" y="45" text-anchor="middle" fill="#fde047" font-size="9.5" font-weight="900">PLADS 2 (V2)</text>
+                    <text x="190" y="70" text-anchor="middle" fill="#fde047" font-size="13" font-weight="900">cykler</text>
+
+                    <path d="M 80 26 Q 190 4 300 26" fill="none" stroke="#4ade80" stroke-width="2.2" stroke-dasharray="4,3"/>
+                    <rect x="258" y="28" width="106" height="64" rx="10" fill="rgba(22,163,74,0.22)" stroke="#4ade80" stroke-width="1.8"/>
+                    <text x="311" y="50" text-anchor="middle" fill="#86efac" font-size="9.5" font-weight="700">PLADS 3</text>
+                    <text x="311" y="72" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="800">Mads</text>
                 </svg>
             `;
     }
@@ -2731,6 +2866,9 @@ export function renderSansningTactileLab(fladeId, navigateFn, initialStationIdx 
 
     let stIdx = Math.max(0, Math.min(initialStationIdx, flade.stations.length - 1));
     let modeIdx = 0;
+    let showWhy = false;
+    let quickIdx = 0;
+    let quickChoice = null;
 
     function flashLab() {
         lab.classList.remove('pulse-glow');
@@ -2744,6 +2882,146 @@ export function renderSansningTactileLab(fladeId, navigateFn, initialStationIdx 
         const mode = st.modes[modeIdx] || st.modes[0];
 
         const cleanLabel = (s) => (s || '').replace(/^[\u{1F300}-\u{1FAFF}\u2600-\u27BF]+\s*/u, '');
+        const slim = SANSNING_SLIM_OVERRIDES[st.num] || null;
+        const displayTitle = (slim && slim.title) ? slim.title : st.tactileTitle;
+
+        if (true) {
+            const qtList = (slim && slim.quickTasks) ? slim.quickTasks : (st.quickTasks || []);
+            const curQt = qtList[quickIdx] || null;
+            const audioSvg = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>`;
+
+            lab.innerHTML = `
+                <div class="si-tl-top" style="margin-bottom:0.65rem;">
+                    <h2 style="margin:0; font-size:1.25rem; font-weight:800; color:#f8fafc;">${displayTitle}</h2>
+                    ${!compactForStation ? `
+                        <div class="si-tl-station-tabs">
+                            ${flade.stations.map((s, idx) => `
+                                <button type="button" class="si-tl-st-tab ${idx === stIdx ? 'active' : ''}" data-tl-st="${idx}">
+                                    ${s.num} ${s.short}
+                                </button>
+                            `).join('')}
+                        </div>
+                    ` : ''}
+                </div>
+
+                <!-- Enkle, visuelle skifteknapper -->
+                <div style="display:flex; gap:0.55rem; flex-wrap:wrap; margin-bottom:0.75rem;">
+                    ${st.modes.map((m, idx) => {
+                        const lbl = (slim && slim.btnLabels && slim.btnLabels[idx]) ? slim.btnLabels[idx] : cleanLabel(m.btnLabel);
+                        return `
+                        <button type="button" class="si-tl-action-btn ${idx === modeIdx ? 'active' : ''}" data-tl-mode="${idx}" style="flex:1; min-width:130px; text-align:center; padding:0.65rem 1rem; font-size:0.98rem; font-weight:800;">
+                            ${lbl}
+                        </button>
+                    `;
+                    }).join('')}
+                </div>
+
+                <!-- Visuel scene + én ren sætning -->
+                <div class="si-tl-stage-frame" style="margin:0 0 0.85rem;">
+                    <div class="si-tl-svg-wrap">
+                        ${renderTactileSvgScene(mode.svgType)}
+                    </div>
+                    <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.6rem; margin-top:0.7rem; padding:0.6rem 0.85rem; background:rgba(15,23,42,0.88); border-radius:11px; border:1px solid rgba(148,163,184,0.2);">
+                        <div style="font-size:1.02rem; color:#f8fafc; font-weight:600;">${mode.sentenceHtml || mode.sentence}</div>
+                        <div style="display:flex; gap:0.45rem; align-items:center;">
+                            <button type="button" class="si-realm-pill" id="si-tl-speak-btn" style="display:inline-flex; align-items:center; gap:0.35rem;">${audioSvg} <span>Lyt</span></button>
+                            <button type="button" class="si-realm-pill" id="si-tl-why-btn" style="border-color:rgba(251,191,36,0.45); color:#fde68a;">${showWhy ? 'Skjul regel' : '? Hvorfor?'}</button>
+                        </div>
+                    </div>
+                    ${showWhy ? `
+                        <div style="margin-top:0.55rem; padding:0.6rem 0.85rem; border-left:3px solid ${mode.color}; background:rgba(15,23,42,0.7); border-radius:8px; font-size:0.88rem; color:#cbd5e1; line-height:1.45;">
+                            ${mode.explain}
+                        </div>
+                    ` : ''}
+                </div>
+
+                <!-- Prøv selv: 3 hurtige klik-opgaver direkte under diagrammet -->
+                ${curQt ? `
+                    <div style="background:rgba(15,23,42,0.78); border:1px solid rgba(148,163,184,0.22); border-radius:14px; padding:0.85rem 1rem; margin-bottom:0.85rem;">
+                        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.45rem;">
+                            <span style="font-size:0.76rem; font-weight:800; color:#fbbf24; text-transform:uppercase; letter-spacing:0.05em;">Prøv selv</span>
+                            <span style="font-size:0.78rem; font-weight:700; color:#94a3b8;">${quickIdx + 1} / ${qtList.length}</span>
+                        </div>
+                        <div style="font-size:1rem; font-weight:700; color:#f8fafc; margin-bottom:0.65rem;">${curQt.prompt}</div>
+                        <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
+                            ${curQt.options.map((opt, oIdx) => {
+                                let stStyle = 'background:#1e293b; border:1.5px solid rgba(148,163,184,0.32); color:#f8fafc;';
+                                if (quickChoice !== null) {
+                                    if (oIdx === curQt.correct) stStyle = 'background:rgba(22,163,74,0.25); border:1.5px solid #4ade80; color:#bbf7d0;';
+                                    else if (oIdx === quickChoice) stStyle = 'background:rgba(220,38,38,0.22); border:1.5px solid #f87171; color:#fecaca;';
+                                }
+                                return `<button type="button" data-qt-opt="${oIdx}" style="${stStyle} border-radius:10px; padding:0.5rem 0.95rem; font-size:0.92rem; font-weight:800; cursor:pointer;">${opt}</button>`;
+                            }).join('')}
+                        </div>
+                        ${quickChoice !== null ? `
+                            <div style="margin-top:0.6rem; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; font-size:0.86rem; color:${quickChoice === curQt.correct ? '#86efac' : '#fde68a'};">
+                                <span>${quickChoice === curQt.correct ? `✓ ${curQt.ok}` : curQt.no}</span>
+                                <button type="button" class="si-realm-pill active" id="si-qt-next" style="padding:0.32rem 0.75rem; font-size:0.8rem;">
+                                    ${quickIdx < qtList.length - 1 ? 'Næste →' : 'Prøv igen ↻'}
+                                </button>
+                            </div>
+                        ` : ''}
+                    </div>
+                ` : ''}
+
+                <div style="display:flex; justify-content:flex-end; gap:0.5rem; flex-wrap:wrap;">
+                    ${!compactForStation ? `
+                        <button type="button" class="si-realm-pill active" id="si-tl-open-station">
+                            Træn ${st.num} i dybden →
+                        </button>
+                    ` : ''}
+                </div>
+            `;
+
+            lab.querySelectorAll('[data-tl-st]').forEach(btn => {
+                btn.onclick = () => {
+                    stIdx = parseInt(btn.getAttribute('data-tl-st'), 10);
+                    modeIdx = 0;
+                    showWhy = false;
+                    quickIdx = 0;
+                    quickChoice = null;
+                    render();
+                    flashLab();
+                };
+            });
+            lab.querySelectorAll('[data-tl-mode]').forEach(btn => {
+                btn.onclick = () => {
+                    modeIdx = parseInt(btn.getAttribute('data-tl-mode'), 10);
+                    render();
+                    flashLab();
+                    const curMode = flade.stations[stIdx].modes[modeIdx];
+                    if (curMode) speakSansningDanish(curMode.sentence);
+                };
+            });
+            const speakBtn = lab.querySelector('#si-tl-speak-btn');
+            if (speakBtn) speakBtn.onclick = () => speakSansningDanish(mode.sentence);
+            const whyBtn = lab.querySelector('#si-tl-why-btn');
+            if (whyBtn) whyBtn.onclick = () => { showWhy = !showWhy; render(); };
+
+            lab.querySelectorAll('[data-qt-opt]').forEach(btn => {
+                btn.onclick = () => {
+                    if (quickChoice !== null) return;
+                    const picked = parseInt(btn.getAttribute('data-qt-opt'), 10);
+                    quickChoice = picked;
+                    if (picked !== curQt.correct && typeof curQt.targetMode === 'number') {
+                        modeIdx = curQt.targetMode;
+                        flashLab();
+                    }
+                    render();
+                };
+            });
+            const nextQtBtn = lab.querySelector('#si-qt-next');
+            if (nextQtBtn) {
+                nextQtBtn.onclick = () => {
+                    quickIdx = (quickIdx + 1) % qtList.length;
+                    quickChoice = null;
+                    render();
+                };
+            }
+            const openStBtn = lab.querySelector('#si-tl-open-station');
+            if (openStBtn) openStBtn.onclick = () => navigateFn(st.route);
+            return;
+        }
 
         lab.innerHTML = `
             <div class="si-tl-top">

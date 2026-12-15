@@ -291,110 +291,94 @@ export function renderGrammatikSansningView(container, navigateFn, extraData = {
     const hero = document.createElement('div');
     hero.className = 'gs-hero';
     hero.innerHTML = `
-        <div class="gs-hero-badge">Fænomenologisk og sanselig grammatik</div>
         <h1>Grammatik og min sansning af verden</h1>
-        <p>
-            Udforsk det danske sprog gennem kroppens fire koncentriske måder at sanse virkeligheden på —
-            fra håndens kraft ved bordet over rummets tærskel og føddernes fundament ud til vejen og sætningshængslerne.
-        </p>
+        <p>Forstå dansk grammatik visuelt gennem enkle diagrammer, billeder og korte øvelser.</p>
     `;
     viewContainer.appendChild(hero);
 
     // 3. Overordnet 4-Zoners Krops- & Verdens-Vrimlebillede + Den Røde Tråd
     viewContainer.appendChild(renderOverordnetVrimmelMaster(navigateFn));
 
-    // 5. De 5 Kognitive Hovedflader (Model B: Fra substans til bevægelse, rum/tid, sind og flow)
+    // 5. De 5 Hovedflader — rene, indbydende hverdagskort
     const realmsSection = document.createElement('div');
     realmsSection.className = 'gs-realms-section';
     realmsSection.innerHTML = `
-        <div class="gs-section-header">
-            <div>
-                <h2>Appens 5 kognitive hovedflader (Model B)</h2>
-                <p>Fra substansen og tingenes grænser (Flade 1) til tilstand og bevægelse (Flade 2), rum og tid (Flade 3), sindets fundament (Flade 4) og sætningsflow (Flade 5).</p>
-            </div>
-        </div>
         <div class="gs-hovedflader-grid">
             <div class="gs-hovedflade-card active-flade" id="btn-open-flade1">
                 <div>
-                    <span class="gs-hf-tag ready">Aktiv • 4 stationer + Taktilt Lab</span>
-                    <h3 class="gs-hf-title">Flade 1: Substans, form og bestemthed</h3>
-                    <p class="gs-hf-sub">Tingene i verden: Stof vs. enhed, ubestemt søgekegle vs. bestemt spotlight og adjektiv-kilen.</p>
+                    <span class="gs-hf-tag ready">1 · Ting &amp; form</span>
+                    <h3 class="gs-hf-title">Nyt eller kendt?</h3>
+                    <p class="gs-hf-sub">Tællelige ting, stof, bestemt form og adjektiver.</p>
                     <ul class="gs-hf-bullets">
-                        <li>1.1 Masse vs. form (kaffe/mel vs. en kop/to boller)</li>
-                        <li>1.2 Stof vs. individ (træ/et træ • fisk/en fisk • meget/mange)</li>
-                        <li>1.3 Ubestemt vs. bestemt (en kop/stole vs. koppen/stolene)</li>
-                        <li>1.4 Adjektiv-kilen (huset vs. det røde hus)</li>
+                        <li>1.1 kaffe vs. en kop</li>
+                        <li>1.2 meget vs. mange</li>
+                        <li>1.3 en kop vs. koppen</li>
+                        <li>1.4 huset vs. det røde hus</li>
                     </ul>
                 </div>
-                <button class="gs-hf-btn">
-                    Åbn hovedflade 1 →
-                </button>
+                <button class="gs-hf-btn">Åbn →</button>
             </div>
 
             <div class="gs-hovedflade-card active-flade" id="btn-open-flade2">
                 <div>
-                    <span class="gs-hf-tag ready">Aktiv • 5 stationer + Taktilt Lab</span>
-                    <h3 class="gs-hf-title">Flade 2: Tilstand og bevægelse</h3>
-                    <p class="gs-hf-sub">Hvad sker der med tingene og kroppen? Hvile i ro vs. kraft, tærskelskift, faseovergang og tempo.</p>
+                    <span class="gs-hf-tag ready">2 · Ro &amp; bevægelse</span>
+                    <h3 class="gs-hf-title">Stille eller i bevægelse?</h3>
+                    <p class="gs-hf-sub">Tilstand, skift, retning og førnutid.</p>
                     <ul class="gs-hf-bullets">
-                        <li>2.1 Være vs. blive (tilstand i ro vs. faseovergang)</li>
-                        <li>2.2 Ligge vs. lægge (hvile 0 N vs. håndens kraft)</li>
-                        <li>2.3 Hjemme vs. hjem (-e-hvile i rummet vs. bevægelse over tærsklen)</li>
-                        <li>2.4 Har vs. er i førnutid (proces-motor vs. grænseskift)</li>
-                        <li>2.5 Aspekt og fart (sidder og læser vs. sætter sig til)</li>
+                        <li>2.1 er vs. bliver</li>
+                        <li>2.2 ligger vs. lægger</li>
+                        <li>2.3 hjemme vs. hjem</li>
+                        <li>2.4 har vs. er</li>
+                        <li>2.5 sidder og … vs. sætter sig</li>
                     </ul>
                 </div>
-                <button class="gs-hf-btn">
-                    Åbn hovedflade 2 →
-                </button>
+                <button class="gs-hf-btn">Åbn →</button>
             </div>
 
             <div class="gs-hovedflade-card active-flade" id="btn-open-flade3">
                 <div>
-                    <span class="gs-hf-tag ready">Aktiv • 5 stationer + Taktilt Lab</span>
-                    <h3 class="gs-hf-title">Flade 3: Rum, tid og relationer</h3>
-                    <p class="gs-hf-sub">Hvor står mit kamera? Nærhed i hånden vs. afstand i kikkerten.</p>
+                    <span class="gs-hf-tag ready">3 · Rum, tid &amp; personer</span>
+                    <h3 class="gs-hf-title">Tæt på eller langt væk?</h3>
+                    <p class="gs-hf-sub">Sted, tid, høflighed og ejestedord.</p>
                     <ul class="gs-hf-bullets">
-                        <li>3.1 I vs. på (3D-hulen vs. 2D-fladen)</li>
-                        <li>3.2 Denne vs. den (gribehånden vs. pegefingeren)</li>
-                        <li>3.3 Nutid vs. datid (nu-scenen vs. kikkerten)</li>
-                        <li>3.4 Sin vs. hans (refleksiv elastik vs. pil udad)</li>
-                        <li>3.5 Social deiksis (nærhed vs. høflig datidsbuffer)</li>
+                        <li>3.1 i vs. på</li>
+                        <li>3.2 denne vs. den</li>
+                        <li>3.3 nutid vs. datid</li>
+                        <li>3.4 sin vs. hans</li>
+                        <li>3.5 høflige spørgsmål</li>
                     </ul>
                 </div>
-                <button class="gs-hf-btn">
-                    Åbn hovedflade 3 →
-                </button>
+                <button class="gs-hf-btn">Åbn →</button>
             </div>
 
             <div class="gs-hovedflade-card active-flade" id="btn-open-flade4">
                 <div>
-                    <span class="gs-hf-tag ready">Aktiv • 4 stationer + Taktilt Lab</span>
-                    <h3 class="gs-hf-title">Flade 4: Sindets fundament og holdning</h3>
-                    <p class="gs-hf-sub">Hvor fast er grunden under mine fødder? Vished, kilde, sansning og modalt pres.</p>
+                    <span class="gs-hf-tag ready">4 · Holdning &amp; vilje</span>
+                    <h3 class="gs-hf-title">Hvor sikker er jeg?</h3>
+                    <p class="gs-hf-sub">Sikkerhed, småord, mening og modalverber.</p>
                     <ul class="gs-hf-bullets">
-                        <li>4.1 Klippegrund vs. tynd is (sikkert, formentlig, måske)</li>
-                        <li>4.2 Evidensens kilde: jo, nok, vel, vist</li>
-                        <li>4.3 Kroppens sansning vs. tankegæt: synes vs. tror</li>
-                        <li>4.4 Modalverbernes pres: skal, vil, må, kan</li>
+                        <li>4.1 sikkert · formentlig · måske</li>
+                        <li>4.2 jo · nok · vel · vist</li>
+                        <li>4.3 synes vs. tror</li>
+                        <li>4.4 skal · vil · må · kan</li>
                     </ul>
                 </div>
-                <button class="gs-hf-btn">Åbn hovedflade 4 →</button>
+                <button class="gs-hf-btn">Åbn →</button>
             </div>
 
             <div class="gs-hovedflade-card active-flade" id="btn-open-flade5">
                 <div>
-                    <span class="gs-hf-tag ready">Aktiv • 4 stationer + Taktilt Lab</span>
-                    <h3 class="gs-hf-title">Flade 5: Tankens vej og tekstflow</h3>
-                    <p class="gs-hf-sub">Hængslerne mellem scenerne. Årsag, modstand, skilleveje og V2-sætningsdans.</p>
+                    <span class="gs-hf-tag ready">5 · Sammenhæng &amp; ordstilling</span>
+                    <h3 class="gs-hf-title">Hvorfor sker det?</h3>
+                    <p class="gs-hf-sub">Årsag, modsætning, valg og verbet på plads 2.</p>
                     <ul class="gs-hf-bullets">
-                        <li>5.1 Uhindret fremdrift: og, derfor / så, fordi / for</li>
-                        <li>5.2 Kraft mod modstand: selvom, alligevel & men</li>
-                        <li>5.3 Valg & skilleveje: hvis (hængebro) vs. eller</li>
-                        <li>5.4 Sætningsdansen & V2-fjederen (felt 1–3)</li>
+                        <li>5.1 derfor vs. fordi</li>
+                        <li>5.2 men vs. selvom … alligevel</li>
+                        <li>5.3 hvis vs. eller</li>
+                        <li>5.4 verbet på plads 2 (V2)</li>
                     </ul>
                 </div>
-                <button class="gs-hf-btn">Åbn hovedflade 5 →</button>
+                <button class="gs-hf-btn">Åbn →</button>
             </div>
         </div>
     `;

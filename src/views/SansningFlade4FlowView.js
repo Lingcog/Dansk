@@ -777,17 +777,17 @@ export function renderSansningFlade4FlowView(container, navigateFn, extraData = 
         {
             num: '5.1',
             id: 'sansning_fremdrift',
-            tag: 'Bytrafik & vandresti',
+            tag: 'Årsag & følge',
             accent: '#38bdf8',
-            title: 'Uhindret fremdrift: og, derfor / så & fordi / for',
-            sub: 'Jævn fremadskriden gennem grønt lys (og), trykbølgen fremad (derfor / så) og blikket i bakspejlet mod årsagen bag os (fordi / for).',
+            title: 'Derfor eller fordi?',
+            sub: 'Grunden først (derfor / så) eller grunden bagefter (fordi / for).',
             leftImg: `${baseUrl}assets/sansning_fremdrift_venstre.jpg`,
             rightImg: `${baseUrl}assets/sansning_fremdrift_hoejre.jpg`,
-            leftLabel: 'Fremad (og, derfor, så)',
-            rightLabel: 'Bakspejl (fordi, for)',
+            leftLabel: 'Fremad (derfor, så)',
+            rightLabel: 'Tilbage (fordi, for)',
             leftEx: 'Bussen punkterede. Derfor gik vi.',
             rightEx: 'Vi gik, fordi bussen punkterede.',
-            vrimmelBadge: 'Kæde- og ordstillings-lab'
+            vrimmelBadge: 'Byg & øv'
         },
         {
             num: '5.2',
@@ -901,65 +901,6 @@ export function renderSansningFlade4FlowView(container, navigateFn, extraData = 
     renderShowcaseStage();
     // Vrimlebillede-showcase fjernet — taktile diagrammer er i hovedrollen
 
-    const divider = document.createElement('div');
-    divider.className = 'gs-section-divider';
-    divider.innerHTML = `
-        <h2>Alle 4 stationer i Hovedflade 5 (Tankens Vej & Flow)</h2>
-        <p>Vælg en station og mærk kraftoverførslen i sætningerne</p>
-    `;
-    viewContainer.appendChild(divider);
-
-    const grid = document.createElement('div');
-    grid.className = 'gs-stations-grid';
-
-    stations.forEach(s => {
-        const card = document.createElement('div');
-        card.className = 'gs-station-card';
-        card.style.setProperty('--station-accent', s.accent);
-        card.innerHTML = `
-            <div>
-                <div class="gs-card-split-preview">
-                    <div class="gs-card-preview-half left">
-                        <img class="gs-card-preview-img" src="${s.leftImg}" alt="${s.leftLabel}" loading="lazy">
-                        <span class="gs-card-preview-label">${s.leftLabel}</span>
-                    </div>
-                    <div class="gs-card-preview-divider">
-                        <span class="gs-card-preview-badge">vs.</span>
-                    </div>
-                    <div class="gs-card-preview-half right">
-                        <img class="gs-card-preview-img" src="${s.rightImg}" alt="${s.rightLabel}" loading="lazy">
-                        <span class="gs-card-preview-label">${s.rightLabel}</span>
-                    </div>
-                </div>
-                <div class="gs-station-head">
-                    <span class="gs-station-number">Station ${s.num}</span>
-                    <span class="gs-station-tag">${s.tag}</span>
-                </div>
-                <h3 class="gs-station-title">${s.title}</h3>
-                <p class="gs-station-sub">${s.sub}</p>
-            </div>
-            <div>
-                <div class="gs-station-contrast-box">
-                    <div class="gs-contrast-row">
-                        <span class="gs-contrast-label tilstand">Venstre:</span>
-                        <span class="gs-contrast-sent">${s.leftEx}</span>
-                    </div>
-                    <div class="gs-contrast-row">
-                        <span class="gs-contrast-label forvandling">Højre:</span>
-                        <span class="gs-contrast-sent">${s.rightEx}</span>
-                    </div>
-                </div>
-                <div class="gs-station-footer">
-                    <span class="gs-station-badge-vrimmel">${s.vrimmelBadge}</span>
-                    <button class="gs-station-enter-btn">Udforsk station →</button>
-                </div>
-            </div>
-        `;
-        card.onclick = () => navigateFn(s.id, { from: 'flade4' });
-        grid.appendChild(card);
-    });
-
-    viewContainer.appendChild(grid);
-    // footerBridge fjernet (undgår dobbelt navigation)
+    // Oversigtskortene er fjernet — det interaktive diagram øverst har allerede alle 4 stationer (5.1–5.4) og direkte link til dybdetræning.
     container.appendChild(viewContainer);
 }

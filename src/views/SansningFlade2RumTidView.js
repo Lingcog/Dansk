@@ -800,6 +800,21 @@ export function renderSansningFlade2RumTidView(container, navigateFn, extraData 
         },
         {
             num: '3.2',
+            id: 'sansning_praepositionsverber',
+            tag: 'Greb vs. fokus',
+            accent: '#fbbf24',
+            title: 'Præpositionsverber: bygge huset vs. bygge på huset',
+            sub: 'Direkte greb om hele objektet (helhed & resultat) over for rettet fokus og kontakt (på / til: vente på, tænke på, lytte til).',
+            leftImg: `${baseUrl}assets/sansning_i_venstre.jpg`,
+            rightImg: `${baseUrl}assets/sansning_paa_hoejre.jpg`,
+            leftLabel: 'Direkte greb (Helhed)',
+            rightLabel: '+ PÅ / TIL (Proces & fokus)',
+            leftEx: 'De byggede huset',
+            rightEx: 'De byggede på huset / venter på bussen',
+            vrimmelBadge: 'Greb vs. Fokus & faste broer'
+        },
+        {
+            num: '3.3',
             id: 'sansning_denne_den',
             tag: 'Hånd vs. pegefinger',
             accent: '#60a5fa',
@@ -812,21 +827,6 @@ export function renderSansningFlade2RumTidView(container, navigateFn, extraData 
             leftEx: 'Jeg læser denne bog',
             rightEx: 'Se på den røde bil',
             vrimmelBadge: '5 par på vrimlebillede'
-        },
-        {
-            num: '3.3',
-            id: 'sansning_social_deiksis',
-            tag: 'Social distance',
-            accent: '#f472b6',
-            title: 'Social deiksis: nærhed vs. buffer',
-            sub: 'Hvordan dansk bruger nutid til nære relationer ("Hvad vil du have?") og datidsbuffer til høflig afstand ("Var der andet?").',
-            leftImg: `${baseUrl}assets/sansning_social_naerhed_venstre.jpg`,
-            rightImg: `${baseUrl}assets/sansning_social_afstand_hoejre.jpg`,
-            leftLabel: 'Direkte nærhed',
-            rightLabel: 'Høflighedsbuffer',
-            leftEx: 'Hvad vil du have?',
-            rightEx: 'Var der andet?',
-            vrimmelBadge: 'Café- og diskscener'
         },
         {
             num: '3.4',
@@ -860,6 +860,21 @@ export function renderSansningFlade2RumTidView(container, navigateFn, extraData 
         },
         {
             num: '3.6',
+            id: 'sansning_social_deiksis',
+            tag: 'Social distance',
+            accent: '#f472b6',
+            title: 'Social deiksis: nærhed vs. buffer',
+            sub: 'Hvordan dansk bruger nutid til nære relationer ("Hvad vil du have?") og datidsbuffer til høflig afstand ("Var der andet?").',
+            leftImg: `${baseUrl}assets/sansning_social_naerhed_venstre.jpg`,
+            rightImg: `${baseUrl}assets/sansning_social_afstand_hoejre.jpg`,
+            leftLabel: 'Direkte nærhed',
+            rightLabel: 'Høflighedsbuffer',
+            leftEx: 'Hvad vil du have?',
+            rightEx: 'Var der andet?',
+            vrimmelBadge: 'Café- og diskscener'
+        },
+        {
+            num: '3.7',
             id: 'sansning_hypotese_datid',
             tag: 'Virkelighed vs. ønske',
             accent: '#fb923c',

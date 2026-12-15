@@ -327,9 +327,10 @@ export function renderGrammatikSansningView(container, navigateFn, extraData = {
                     <ul class="gs-hf-bullets">
                         <li>2.1 er vs. bliver</li>
                         <li>2.2 ligger vs. lægger</li>
-                        <li>2.3 hjemme vs. hjem</li>
-                        <li>2.4 har vs. er</li>
-                        <li>2.5 sidder og … vs. sætter sig</li>
+                        <li>2.3 sidder og … vs. sætter sig</li>
+                        <li>2.4 hjemme vs. hjem</li>
+                        <li>2.5 partikelverber &amp; tryk</li>
+                        <li>2.6 har vs. er</li>
                     </ul>
                 </div>
                 <button class="gs-hf-btn">Åbn →</button>
@@ -339,13 +340,15 @@ export function renderGrammatikSansningView(container, navigateFn, extraData = {
                 <div>
                     <span class="gs-hf-tag ready">3 · Rum, tid &amp; personer</span>
                     <h3 class="gs-hf-title">Tæt på eller langt væk?</h3>
-                    <p class="gs-hf-sub">Sted, tid, høflighed og ejestedord.</p>
+                    <p class="gs-hf-sub">Sted, ejestedord, tid, høflighed og ønske.</p>
                     <ul class="gs-hf-bullets">
                         <li>3.1 i vs. på</li>
-                        <li>3.2 denne vs. den</li>
-                        <li>3.3 nutid vs. datid</li>
+                        <li>3.2 fokus &amp; kontakt (præpositionsverber)</li>
+                        <li>3.3 denne vs. den</li>
                         <li>3.4 sin vs. hans</li>
-                        <li>3.5 høflige spørgsmål</li>
+                        <li>3.5 nutid vs. datid</li>
+                        <li>3.6 høflige spørgsmål</li>
+                        <li>3.7 virkelighed vs. ønske</li>
                     </ul>
                 </div>
                 <button class="gs-hf-btn">Åbn →</button>
@@ -355,12 +358,12 @@ export function renderGrammatikSansningView(container, navigateFn, extraData = {
                 <div>
                     <span class="gs-hf-tag ready">4 · Holdning &amp; vilje</span>
                     <h3 class="gs-hf-title">Hvor sikker er jeg?</h3>
-                    <p class="gs-hf-sub">Sikkerhed, småord, mening og modalverber.</p>
+                    <p class="gs-hf-sub">Mening, modalverber, sikkerhed og småord.</p>
                     <ul class="gs-hf-bullets">
-                        <li>4.1 sikkert · formentlig · måske</li>
-                        <li>4.2 jo · nok · vel · vist</li>
-                        <li>4.3 synes vs. tror</li>
-                        <li>4.4 skal · vil · må · kan</li>
+                        <li>4.1 synes vs. tror</li>
+                        <li>4.2 skal · vil · må · kan</li>
+                        <li>4.3 sikkert · formentlig · måske</li>
+                        <li>4.4 jo · nok · vel · vist</li>
                     </ul>
                 </div>
                 <button class="gs-hf-btn">Åbn →</button>
@@ -370,12 +373,12 @@ export function renderGrammatikSansningView(container, navigateFn, extraData = {
                 <div>
                     <span class="gs-hf-tag ready">5 · Sammenhæng &amp; ordstilling</span>
                     <h3 class="gs-hf-title">Hvorfor sker det?</h3>
-                    <p class="gs-hf-sub">Årsag, modsætning, valg og verbet på plads 2.</p>
+                    <p class="gs-hf-sub">Verbet på plads 2, årsag, modsætning og valg.</p>
                     <ul class="gs-hf-bullets">
-                        <li>5.1 derfor vs. fordi</li>
-                        <li>5.2 men vs. selvom … alligevel</li>
-                        <li>5.3 hvis vs. eller</li>
-                        <li>5.4 verbet på plads 2 (V2)</li>
+                        <li>5.1 verbet på plads 2 (V2)</li>
+                        <li>5.2 derfor vs. fordi</li>
+                        <li>5.3 men vs. selvom … alligevel</li>
+                        <li>5.4 hvis vs. eller</li>
                     </ul>
                 </div>
                 <button class="gs-hf-btn">Åbn →</button>

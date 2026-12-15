@@ -813,7 +813,7 @@ export function renderSansningFormMasseView(container, navigateFn, extraData = {
 
     const badge = document.createElement('span');
     badge.className = 'ss-station-badge';
-    badge.innerHTML = `Station 1.3 • Form og masse`;
+    badge.innerHTML = `Station 1.1 • Form og masse`;
     topBar.appendChild(badge);
 
     viewContainer.appendChild(topBar);

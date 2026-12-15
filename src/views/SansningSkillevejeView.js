@@ -682,7 +682,7 @@ export function renderSansningSkillevejeView(container, navigateFn, extraData = 
         inner.innerHTML = `
             <div class="ss-top-bar">
                 <button type="button" class="ss-back-btn" id="btn-back-skilleveje">${backLabel}</button>
-                <span class="ss-station-badge">Station 4.3 • Valg & skilleveje</span>
+                <span class="ss-station-badge">Station 5.4 • Valg & skilleveje</span>
             </div>
 
             <div class="ss-hero">

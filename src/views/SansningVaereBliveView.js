@@ -860,7 +860,7 @@ export function renderSansningVaereBliveView(container, navigateFn, extraData = 
 
     const badge = document.createElement('span');
     badge.className = 'ss-station-badge';
-    badge.innerHTML = `Station 1.1 • Væren og tilblivelse`;
+    badge.innerHTML = `Station 2.1 • Væren og tilblivelse`;
     topBar.appendChild(badge);
 
     viewContainer.appendChild(topBar);

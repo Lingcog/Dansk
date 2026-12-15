@@ -889,9 +889,27 @@ export function renderSansningFlade1DynamikView(container, navigateFn, extraData
             rightCaption: 'Jeg lægger bogen / stiller vasen med håndkraft'
         },
         {
+            id: 'aspekt_maade',
+            route: 'sansning_aspekt_maade',
+            num: '2.3',
+            tag: 'Aspekt og fart',
+            title: 'Kroppens dvælen vs. retningsskift og fart',
+            sub: 'Uafgrænset dvælen ("ligger og læser") og roligt tempo vs. bevidst retningsskift ("sætter sig til") og høj fart.',
+            accent: '#8b5cf6',
+            tilstandLabel: 'Dvælen og roligt',
+            tilstandSent: 'Mads ligger og læser / går langsomt.',
+            forvandlingLabel: 'Retningsskift og fart',
+            forvandlingSent: 'Mads sætter sig til at læse / løber hurtigt.',
+            vrimmel: 'Havestuen og terrassen',
+            leftImg: 'assets/sansning_aspekt_venstre.jpg',
+            rightImg: 'assets/sansning_aspekt_hoejre.jpg',
+            leftCaption: 'Mads ligger og læser i ro / går langsomt',
+            rightCaption: 'Mads sætter sig til at læse / løber hurtigt'
+        },
+        {
             id: 'rummet_taersklen',
             route: 'sansning_rummet_taersklen',
-            num: '2.3',
+            num: '2.4',
             tag: 'Rummet & tærsklen',
             title: 'Rummet og tærsklen: hjemme vs. hjem / inde vs. ind',
             sub: 'På dansk afslører det lille bogstav -e, om du er i ro i rummet (hjemme, inde, ude, oppe, nede), eller om din krop krydser tærsklen i en retningsbevægelse (hjem, ind, ud, op, ned).',
@@ -907,9 +925,27 @@ export function renderSansningFlade1DynamikView(container, navigateFn, extraData
             rightCaption: 'Bevægelse over tærsklen uden -e: hjem, ind, ud, op, ned'
         },
         {
+            id: 'partikelverber',
+            route: 'sansning_partikelverber',
+            num: '2.5',
+            tag: 'Retnings-magneten',
+            title: 'Partikelverber & tryk (lukke ’op · skrue ’ned · stå ’af)',
+            sub: 'Når retningsord smelter sammen med et verbum, skaber de en ny handling — og partiklen overtager trykket.',
+            accent: '#fbbf24',
+            tilstandLabel: 'Verbum alene',
+            tilstandSent: "Han 'lukker døren.",
+            forvandlingLabel: 'Med partikel (+ tryk)',
+            forvandlingSent: "Han lukker 'op / Vi står 'af.",
+            vrimmel: 'Retnings-magneten & enhedstryk',
+            leftImg: 'assets/sansning_rummet_venstre.jpg',
+            rightImg: 'assets/sansning_rummet_hoejre.jpg',
+            leftCaption: "Verbum alene: Han 'lukker døren",
+            rightCaption: "Partikel tager trykket: Han lukker 'op"
+        },
+        {
             id: 'har_er',
             route: 'sansning_har_er',
-            num: '2.4',
+            num: '2.6',
             tag: 'Førnutid',
             title: 'Aktivitet vs. tilstandsskift (har vs. er)',
             sub: 'Har (motoren der arbejder på stedet: har løbet ude) vs. Er (den nye tilstand og flyttede grænse: er løbet ud / er malet).',
@@ -923,24 +959,6 @@ export function renderSansningFlade1DynamikView(container, navigateFn, extraData
             rightImg: 'assets/sansning_har_er_hoejre.jpg',
             leftCaption: 'Malerne har malet facaden (processen)',
             rightCaption: 'Huset er nymalet nu (det færdige resultat)'
-        },
-        {
-            id: 'aspekt_maade',
-            route: 'sansning_aspekt_maade',
-            num: '2.5',
-            tag: 'Aspekt og fart',
-            title: 'Kroppens dvælen vs. retningsskift og fart',
-            sub: 'Uafgrænset dvælen ("ligger og læser") og roligt tempo vs. bevidst retningsskift ("sætter sig til") og høj fart.',
-            accent: '#8b5cf6',
-            tilstandLabel: 'Dvælen og roligt',
-            tilstandSent: 'Mads ligger og læser / går langsomt.',
-            forvandlingLabel: 'Retningsskift og fart',
-            forvandlingSent: 'Mads sætter sig til at læse / løber hurtigt.',
-            vrimmel: 'Havestuen og terrassen',
-            leftImg: 'assets/sansning_aspekt_venstre.jpg',
-            rightImg: 'assets/sansning_aspekt_hoejre.jpg',
-            leftCaption: 'Mads ligger og læser i ro / går langsomt',
-            rightCaption: 'Mads sætter sig til at læse / løber hurtigt'
         }
     ];
 

@@ -1202,7 +1202,7 @@ export function renderSansningFundamentView(container, navigateFn, extraData = {
         inner.innerHTML = `
             <div class="ss-top-bar">
                 <button type="button" class="ss-back-btn" id="btn-back-fundament">${backLabel}</button>
-                <span class="ss-station-badge">Station 3.1 • Fundamentets fasthed</span>
+                <span class="ss-station-badge">Station 4.3 • Fundamentets fasthed</span>
             </div>
 
             <div class="ss-hero">

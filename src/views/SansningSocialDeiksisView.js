@@ -686,7 +686,7 @@ export function renderSansningSocialDeiksisView(container, navigateFn, extraData
 
     const stationBadge = document.createElement('span');
     stationBadge.className = 'ss-station-badge';
-    stationBadge.textContent = 'Station 2.6 • Social deiksis';
+    stationBadge.textContent = 'Station 3.6 • Social deiksis';
     topBar.appendChild(stationBadge);
     viewContainer.appendChild(topBar);
 

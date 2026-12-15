@@ -723,7 +723,7 @@ export function renderSansningIPaaView(container, navigateFn, extraData = {}) {
 
     const stationBadge = document.createElement('span');
     stationBadge.className = 'ss-station-badge';
-    stationBadge.textContent = 'Station 2.1 • Præpositioner: i vs. på';
+    stationBadge.textContent = 'Station 3.1 • Præpositioner: i vs. på';
     topBar.appendChild(stationBadge);
     viewContainer.appendChild(topBar);
 

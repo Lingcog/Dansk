@@ -1,5 +1,52 @@
 import { baseUrl } from '../utils/config.js';
-import { SANSNING_SLIM_OVERRIDES } from '../utils/sansning_slim_config.js';
+import { SANSNING_SLIM_OVERRIDES, SANSNING_PATH_AND_BRIDGES } from '../utils/sansning_slim_config.js';
+
+const SANSNING_DONE_KEY = 'sansning_completed_stations_v1';
+function getCompletedStationsSet() {
+    try {
+        const raw = typeof sessionStorage !== 'undefined' ? sessionStorage.getItem(SANSNING_DONE_KEY) : null;
+        return new Set(raw ? JSON.parse(raw) : []);
+    } catch {
+        return new Set();
+    }
+}
+function markSansningStationDone(num) {
+    if (!num) return;
+    try {
+        const set = getCompletedStationsSet();
+        set.add(num);
+        if (typeof sessionStorage !== 'undefined') {
+            sessionStorage.setItem(SANSNING_DONE_KEY, JSON.stringify([...set]));
+        }
+    } catch { /* ignore */ }
+}
+function isSansningStationDone(num) {
+    return getCompletedStationsSet().has(num);
+}
+
+function renderSansningVisualPathHtml(flade, activeIdx, attrName = 'data-tl-st') {
+    const cfg = SANSNING_PATH_AND_BRIDGES[flade.id];
+    const labels = (cfg && cfg.pathLabels) || flade.stations.map(s => s.short);
+    const doneSet = getCompletedStationsSet();
+    const checkSvg = `<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>`;
+    return `
+        <div class="si-visual-path" role="navigation" aria-label="Visuel sti i ${flade.shortTitle}">
+            ${flade.stations.map((s, idx) => {
+                const isActive = idx === activeIdx;
+                const isDone = doneSet.has(s.num);
+                const label = labels[idx] || s.short;
+                const val = attrName === 'data-fb-nav' ? s.route : idx;
+                return `
+                    <button type="button" class="si-vp-step ${isActive ? 'active' : ''} ${isDone ? 'done' : ''}" ${attrName}="${val}">
+                        <span class="si-vp-num">${isDone && !isActive ? checkSvg : s.num}</span>
+                        <span>${label}</span>
+                    </button>
+                    ${idx < flade.stations.length - 1 ? '<span class="si-vp-arrow" aria-hidden="true">→</span>' : ''}
+                `;
+            }).join('')}
+        </div>
+    `;
+}
 
 /**
  * SansningIntegration.js
@@ -349,10 +396,51 @@ export const SANSNING_REALMS = {
             },
             {
                 num: '2.3',
+                route: 'sansning_aspekt_maade',
+                short: 'Aspekt & fart',
+                title: 'Kroppens dvælen vs. retningsskift og fart (sidder og læser vs. sætter sig til)',
+                storyStep: 'Kapitel 3: Varig tilstand vs. brat bevægelse',
+                storyTilstand: 'Mads sidder og drikker kaffe i roligt tempo.',
+                storyForvandling: 'Mads sætter sig til at arbejde hurtigt.',
+                tactileTitle: 'Aspekt-bølgen: Uafgrænset dvælen (sidder og...) vs. Igangsættelse (sætter sig til...)',
+                tactilePrompt: 'Dansk har ikke engelsk "-ing", men bruger i stedet kroppens hvileverber som et dvælende kamera:',
+                modes: [
+                    {
+                        id: 'dvaelen',
+                        btnLabel: '🔵 Dvæl i tilstanden (SIDDER OG / LIGGER OG)',
+                        badge: 'Uafgrænset varighed (durativt aspekt)',
+                        color: '#38bdf8',
+                        slots: [
+                            { label: 'Subjekt', text: 'Mads', role: 'subj' },
+                            { label: 'Dvæle-ramme', text: 'sidder og drikker', role: 'verb-cool' },
+                            { label: 'Rolig måde', text: 'kaffe langsomt.', role: 'pred' }
+                        ],
+                        sentence: 'Mads sidder og drikker kaffe langsomt.',
+                        explain: '<strong>SIDDER / LIGGER / STÅR + OG + VERBUM:</strong> To hvileverber koblet med <em>og</em> skaber en rolig, igangværende filmscene uden start- eller slutpunkt.',
+                        svgType: 'aspect_wave'
+                    },
+                    {
+                        id: 'igangsaet',
+                        btnLabel: '🟠 Skift retning & sæt i gang (SÆTTER SIG TIL AT)',
+                        badge: 'Brat igangsættelse (inkoativt omslag)',
+                        color: '#fb923c',
+                        slots: [
+                            { label: 'Subjekt', text: 'Mads', role: 'subj' },
+                            { label: 'Start-katapult', text: 'sætter sig til at', role: 'verb-warm' },
+                            { label: 'Handling i fart', text: 'arbejde hurtigt.', role: 'obj-warm' }
+                        ],
+                        sentence: 'Mads sætter sig til at arbejde hurtigt.',
+                        explain: '<strong>SÆTTER SIG TIL AT / GÅR I GANG MED:</strong> Kroppen skifter position og skyder en ny handling i gang med et tydeligt startpunkt.',
+                        svgType: 'aspect_launch'
+                    }
+                ]
+            },
+            {
+                num: '2.4',
                 route: 'sansning_rummet_taersklen',
                 short: 'Hjemme vs. hjem (-e/0)',
                 title: 'Rummet og tærsklen: Ro i zonen (-e) vs. Retning over dørtrinet (kort form)',
-                storyStep: 'Kapitel 3: Hvile i rummet (-e) vs. over dørtrinet (0)',
+                storyStep: 'Kapitel 4: Hvile i rummet (-e) vs. over dørtrinet (0)',
                 storyTilstand: 'Vi bliver hjemme, og bogen ligger inde i stuen.',
                 storyForvandling: 'Nu går vi ud ad døren og bærer bogen ind og tager hjem.',
                 tactileTitle: 'Dørtærskel-låsen: Hængelåsen "-E" i hvile vs. Foden der krydser tærsklen (0)',
@@ -389,11 +477,84 @@ export const SANSNING_REALMS = {
                 ]
             },
             {
-                num: '2.4',
+                num: '2.5',
+                route: 'sansning_partikelverber',
+                short: 'Partikelverber',
+                title: 'Partikelverber & tryk: Verbum alene vs. + op / + ned / + af',
+                storyStep: 'Kapitel 5: Retnings-magneten og enhedstryk',
+                storyTilstand: "Han 'lukker døren (verbet bærer trykket).",
+                storyForvandling: "Han lukker 'op, skruer 'ned og står 'af (partiklen overtager trykket).",
+                tactileTitle: 'Partikelverber & tryk (lukke ’op · skrue ’ned · stå ’af)',
+                tactilePrompt: 'Klik på en retningsbrik og se hvordan retningen smelter sammen med verbet og overtager trykket:',
+                modes: [
+                    {
+                        id: 'particle_base',
+                        btnLabel: 'Verbum alene',
+                        badge: 'Ingen pil • Rolig ramme',
+                        color: '#38bdf8',
+                        slots: [
+                            { label: 'Subjekt', text: 'Han', role: 'subj' },
+                            { label: 'Trykstærkt verbum', text: "'lukker", role: 'verb-cool' },
+                            { label: 'Objekt', text: 'døren.', role: 'pred' }
+                        ],
+                        sentenceHtml: `Han <strong style="color:#fbbf24;">'lukker</strong> døren. <span style="color:#94a3b8; font-size:0.86rem;">(Døren går i)</span>`,
+                        sentence: 'Han lukker døren.',
+                        explain: '<strong>Verbum alene:</strong> Verbet selv bærer trykket (<em>\'lukker</em>), og handlingen forbliver inden for sin egen ramme.',
+                        svgType: 'particle_base'
+                    },
+                    {
+                        id: 'particle_op',
+                        btnLabel: '+ OP ↑',
+                        badge: 'Åbning / helt færdig',
+                        color: '#fbbf24',
+                        slots: [
+                            { label: 'Subjekt', text: 'Han', role: 'subj' },
+                            { label: 'Tryksvagt verbum', text: '₀lukker', role: 'pred' },
+                            { label: 'Trykstærk partikel', text: "'op ↑", role: 'verb-warm' }
+                        ],
+                        sentenceHtml: `Han <span style="color:#94a3b8;">₀lukker</span> <strong style="color:#fbbf24;">'op</strong>. &nbsp;·&nbsp; Hun <span style="color:#94a3b8;">₀spiser</span> <strong style="color:#fbbf24;">'op</strong>.`,
+                        sentence: 'Han lukker op. Hun spiser op.',
+                        explain: '<strong>+ OP (↑):</strong> Bryder en lukket ramme (<em>lukke \'op</em>) eller viser, at noget når sin grænse helt til kanten (<em>spise \'op, give \'op</em>). Partiklen overtager trykket.',
+                        svgType: 'particle_op'
+                    },
+                    {
+                        id: 'particle_ned',
+                        btnLabel: '+ NED ↓',
+                        badge: 'Sænke / fastholde',
+                        color: '#34d399',
+                        slots: [
+                            { label: 'Subjekt', text: 'Hun', role: 'subj' },
+                            { label: 'Tryksvagt verbum', text: '₀skruer', role: 'pred' },
+                            { label: 'Trykstærk partikel', text: "'ned ↓", role: 'verb-warm' }
+                        ],
+                        sentenceHtml: `Hun <span style="color:#94a3b8;">₀skruer</span> <strong style="color:#fbbf24;">'ned</strong>. &nbsp;·&nbsp; Han <span style="color:#94a3b8;">₀skriver</span> <strong style="color:#fbbf24;">'ned</strong>.`,
+                        sentence: 'Hun skruer ned. Han skriver ned.',
+                        explain: '<strong>+ NED (↓):</strong> Sænker et niveau (<em>skrue \'ned</em>) eller fastholder noget på en flade, så det ikke forsvinder (<em>skrive \'ned</em>). Partiklen bærer trykket.',
+                        svgType: 'particle_ned'
+                    },
+                    {
+                        id: 'particle_af',
+                        btnLabel: '+ AF ↘',
+                        badge: 'Adskillelse / slippe',
+                        color: '#fb923c',
+                        slots: [
+                            { label: 'Subjekt', text: 'Vi', role: 'subj' },
+                            { label: 'Tryksvagt verbum', text: '₀står', role: 'pred' },
+                            { label: 'Trykstærk partikel', text: "'af ↘", role: 'verb-warm' }
+                        ],
+                        sentenceHtml: `Vi <span style="color:#94a3b8;">₀står</span> <strong style="color:#fbbf24;">'af</strong>. &nbsp;·&nbsp; Jeg <span style="color:#94a3b8;">₀tager</span> jakken <strong style="color:#fbbf24;">'af</strong>.`,
+                        sentence: 'Vi står af. Jeg tager jakken af.',
+                        explain: '<strong>+ AF (↘):</strong> To elementer slipper hinanden — man træder fri af bussen (<em>stå \'af</em>) eller løfter jakken væk fra skuldrene (<em>tage jakken \'af</em>).',
+                        svgType: 'particle_af'
+                    }
+                ]
+            },
+            {
+                num: '2.6',
                 route: 'sansning_har_er',
                 short: 'Har vs. er',
                 title: 'Aktivitet på stedet vs. tilstandsskift i førnutid (har løbet ude vs. er løbet ud)',
-                storyStep: 'Kapitel 4: Proces-motoren vs. grænseskiftet',
+                storyStep: 'Kapitel 6: Proces-motoren vs. grænseskiftet',
                 storyTilstand: 'Mads har cyklet rundt ude i parken (og har drukket kaffe).',
                 storyForvandling: 'Mads er cyklet ud i parken og hjem (og kaffen er drukket).',
                 tactileTitle: 'Proces-motoren (HAR + -e) vs. Grænse- & Tilstandsskiftet (ER + kort form)',
@@ -426,47 +587,6 @@ export const SANSNING_REALMS = {
                         sentence: 'Mads er cyklet ud i parken og hjem.',
                         explain: '<strong>ER + førnutid:</strong> Subjektet har krydset en grænse fra sted A til sted B (<em>er gået ind, er rejst ud, er cyklet hjem</em>) eller skiftet tilstand (<em>er vågnet, er smeltet</em>)!',
                         svgType: 'threshold_er'
-                    }
-                ]
-            },
-            {
-                num: '2.5',
-                route: 'sansning_aspekt_maade',
-                short: 'Aspekt & fart',
-                title: 'Kroppens dvælen vs. retningsskift og fart (sidder og læser vs. sætter sig til)',
-                storyStep: 'Kapitel 5: Varig tilstand vs. brat bevægelse',
-                storyTilstand: 'Mads sidder og drikker kaffe i roligt tempo.',
-                storyForvandling: 'Mads sætter sig til at arbejde hurtigt.',
-                tactileTitle: 'Aspekt-bølgen: Uafgrænset dvælen (sidder og...) vs. Igangsættelse (sætter sig til...)',
-                tactilePrompt: 'Dansk har ikke engelsk "-ing", men bruger i stedet kroppens hvileverber som et dvælende kamera:',
-                modes: [
-                    {
-                        id: 'dvaelen',
-                        btnLabel: '🔵 Dvæl i tilstanden (SIDDER OG / LIGGER OG)',
-                        badge: 'Uafgrænset varighed (durativt aspekt)',
-                        color: '#38bdf8',
-                        slots: [
-                            { label: 'Subjekt', text: 'Mads', role: 'subj' },
-                            { label: 'Dvæle-ramme', text: 'sidder og drikker', role: 'verb-cool' },
-                            { label: 'Rolig måde', text: 'kaffe langsomt.', role: 'pred' }
-                        ],
-                        sentence: 'Mads sidder og drikker kaffe langsomt.',
-                        explain: '<strong>SIDDER / LIGGER / STÅR + OG + VERBUM:</strong> To hvileverber koblet med <em>og</em> skaber en rolig, igangværende filmscene uden start- eller slutpunkt.',
-                        svgType: 'aspect_wave'
-                    },
-                    {
-                        id: 'igangsaet',
-                        btnLabel: '🟠 Skift retning & sæt i gang (SÆTTER SIG TIL AT)',
-                        badge: 'Brat igangsættelse (inkoativt omslag)',
-                        color: '#fb923c',
-                        slots: [
-                            { label: 'Subjekt', text: 'Mads', role: 'subj' },
-                            { label: 'Start-katapult', text: 'sætter sig til at', role: 'verb-warm' },
-                            { label: 'Handling i fart', text: 'arbejde hurtigt.', role: 'obj-warm' }
-                        ],
-                        sentence: 'Mads sætter sig til at arbejde hurtigt.',
-                        explain: '<strong>SÆTTER SIG TIL AT / GÅR I GANG MED:</strong> Kroppen skifter position og skyder en ny handling i gang med et tydeligt startpunkt.',
-                        svgType: 'aspect_launch'
                     }
                 ]
             }
@@ -533,10 +653,53 @@ export const SANSNING_REALMS = {
             },
             {
                 num: '3.2',
+                route: 'sansning_praepositionsverber',
+                short: 'Fokus & kontakt',
+                title: 'Griber du hele tingen – eller retter du fokus? (Præpositionsverber)',
+                storyStep: 'Kapitel 2: Greb vs. fokus og mentale broer',
+                storyTilstand: 'De byggede huset. (Helhed & resultat — huset står færdigt.)',
+                storyForvandling: 'De byggede på huset. · Jeg venter på bussen og tænker på dig.',
+                tactileTitle: 'Griber du hele tingen – eller retter du fokus?',
+                tactilePrompt: 'Skift mellem direkte greb om hele objektet (uden præposition) og rettet fokus / proces (med på eller til):',
+                modes: [
+                    {
+                        id: 'prep_greb',
+                        btnLabel: 'Direkte greb (Helhed)',
+                        badge: 'HELHED & RESULTAT — Verbet griber direkte om tingen',
+                        color: '#38bdf8',
+                        slots: [
+                            { label: 'Subjekt', text: 'De', role: 'subj' },
+                            { label: 'Direkte greb', text: 'byggede', role: 'verb-cool' },
+                            { label: 'Færdig helhed', text: 'huset.', role: 'pred' }
+                        ],
+                        sentenceHtml: `De byggede <strong style="color:#7dd3fc;">huset</strong>. <span style="color:#94a3b8; font-size:0.86rem;">(Resultat: Huset er færdigt.)</span>`,
+                        sentence: 'De byggede huset.',
+                        explain: '<strong>Direkte greb (uden præposition):</strong> Verbet omslutter hele objektet som ét samlet, færdigt resultat (<em>byggede huset, så filmen, hørte et brag</em>).',
+                        svgType: 'prep_greb'
+                    },
+                    {
+                        id: 'prep_fokus',
+                        btnLabel: '+ PÅ / TIL (Proces & fokus)',
+                        badge: 'KONTAKT & PROCES — Præpositionen retter din opmærksomhed',
+                        color: '#fbbf24',
+                        slots: [
+                            { label: 'Subjekt + Verbum', text: 'De byggede', role: 'subj' },
+                            { label: 'Fokus-bro', text: 'på', role: 'verb-warm' },
+                            { label: 'Proces / mål', text: 'huset (arbejdet er i gang).', role: 'obj-warm' }
+                        ],
+                        sentenceHtml: `De byggede <strong style="color:#fbbf24;">på huset</strong>. <span style="color:#94a3b8; font-size:0.86rem;">(Proces · tænke på · vente på · lytte til)</span>`,
+                        sentence: 'De byggede på huset.',
+                        explain: '<strong>Rettet fokus (+ på / til):</strong> Handlingen er i gang som en proces eller rettet mod et mål (<em>byggede på huset, så på billedet, hørte på foredraget, venter på bussen, lytter til musik</em>).',
+                        svgType: 'prep_fokus'
+                    }
+                ]
+            },
+            {
+                num: '3.3',
                 route: 'sansning_denne_den',
                 short: 'Denne vs. den',
                 title: 'Pronominal deiksis: denne/dette (i hånden) vs. den/det (derovre)',
-                storyStep: 'Kapitel 2: Gribehånden vs. pegefingeren',
+                storyStep: 'Kapitel 3: Gribehånden vs. pegefingeren',
                 storyTilstand: 'Jeg drikker af denne kop her i min hånd.',
                 storyForvandling: 'Kan du se den bil derovre på den anden side af gaden?',
                 tactileTitle: 'Kamera-afstand: Inde i gribehånden (DENNE) vs. Ud med pegefingeren (DEN)',
@@ -569,47 +732,6 @@ export const SANSNING_REALMS = {
                         sentence: 'Se på den kop derovre på hylden.',
                         explain: '<strong>DEN / DET / DE (+ derovre):</strong> Tingen ligger uden for din rækkevidde — du må strække armen og pege gennem rummet.',
                         svgType: 'deixis_far'
-                    }
-                ]
-            },
-            {
-                num: '3.3',
-                route: 'sansning_social_deiksis',
-                short: 'Social deiksis',
-                title: 'Social deiksis: Direkte nutids-nærhed vs. høflig datids-buffer',
-                storyStep: 'Kapitel 3: Samtalen hos bageren',
-                storyTilstand: 'Til vennen: "Hvad vil du have til kaffen?"',
-                storyForvandling: 'Til kunden: "Var der andet? Kunne du tænke dig en bolle?"',
-                tactileTitle: 'Høfligheds-bufferen: Tæt social kontakt (NUTID) vs. Blød træde-et-skridt-tilbage-buffer (DATID)',
-                tactilePrompt: 'Se hvordan dansk bruger tids-afstand (datid) som en blød luftpude, så man ikke træder for tæt på en fremmed:',
-                modes: [
-                    {
-                        id: 'social_naer',
-                        btnLabel: '🔵 Direkte nærhed blandt venner (NUTID: vil / kan)',
-                        badge: '0 m social buffer • Direkte her-og-nu',
-                        color: '#38bdf8',
-                        slots: [
-                            { label: 'Nutids-verbum', text: 'Vil', role: 'verb-cool' },
-                            { label: 'Samtalepartner', text: 'du have', role: 'subj' },
-                            { label: 'Tilbud', text: 'en kop kaffe mere?', role: 'pred' }
-                        ],
-                        sentence: 'Vil du have en kop kaffe mere?',
-                        explain: '<strong>DIREKTE NUTID:</strong> Mellem familie og venner er vi allerede i samme intime rum — nutid (<em>Vil du..., Kan du...</em>) føles varmt og ligefremt.',
-                        svgType: 'social_close'
-                    },
-                    {
-                        id: 'social_buffer',
-                        btnLabel: '🟠 Indsæt høflig luftpude (DATIDS-BUFFER: ville / kunne / var)',
-                        badge: 'Høflig afstand • Ingen socialt pres',
-                        color: '#fb923c',
-                        slots: [
-                            { label: 'Datids-buffer', text: 'Kunne du måske', role: 'verb-warm' },
-                            { label: 'Bøn / Service', text: 'hjælpe mig —', role: 'subj' },
-                            { label: 'Ekspedient-datid', text: 'var der andet?', role: 'obj-warm' }
-                        ],
-                        sentence: 'Kunne du måske hjælpe mig — var der andet?',
-                        explain: '<strong>DATID SOM HØFLIGHEDSBUFFER:</strong> Ved at træde et lille skridt bagud i tid (<em>Kunne du..., Ville det være muligt..., Var der andet?</em>) giver du modtageren plads til at trække vejret frit.',
-                        svgType: 'social_buffer'
                     }
                 ]
             },
@@ -697,10 +819,51 @@ export const SANSNING_REALMS = {
             },
             {
                 num: '3.6',
+                route: 'sansning_social_deiksis',
+                short: 'Social deiksis',
+                title: 'Social deiksis: Direkte nutids-nærhed vs. høflig datids-buffer',
+                storyStep: 'Kapitel 6: Samtalen hos bageren',
+                storyTilstand: 'Til vennen: "Hvad vil du have til kaffen?"',
+                storyForvandling: 'Til kunden: "Var der andet? Kunne du tænke dig en bolle?"',
+                tactileTitle: 'Høfligheds-bufferen: Tæt social kontakt (NUTID) vs. Blød træde-et-skridt-tilbage-buffer (DATID)',
+                tactilePrompt: 'Se hvordan dansk bruger tids-afstand (datid) som en blød luftpude, så man ikke træder for tæt på en fremmed:',
+                modes: [
+                    {
+                        id: 'social_naer',
+                        btnLabel: '🔵 Direkte nærhed blandt venner (NUTID: vil / kan)',
+                        badge: '0 m social buffer • Direkte her-og-nu',
+                        color: '#38bdf8',
+                        slots: [
+                            { label: 'Nutids-verbum', text: 'Vil', role: 'verb-cool' },
+                            { label: 'Samtalepartner', text: 'du have', role: 'subj' },
+                            { label: 'Tilbud', text: 'en kop kaffe mere?', role: 'pred' }
+                        ],
+                        sentence: 'Vil du have en kop kaffe mere?',
+                        explain: '<strong>DIREKTE NUTID:</strong> Mellem familie og venner er vi allerede i samme intime rum — nutid (<em>Vil du..., Kan du...</em>) føles varmt og ligefremt.',
+                        svgType: 'social_close'
+                    },
+                    {
+                        id: 'social_buffer',
+                        btnLabel: '🟠 Indsæt høflig luftpude (DATIDS-BUFFER: ville / kunne / var)',
+                        badge: 'Høflig afstand • Ingen socialt pres',
+                        color: '#fb923c',
+                        slots: [
+                            { label: 'Datids-buffer', text: 'Kunne du måske', role: 'verb-warm' },
+                            { label: 'Bøn / Service', text: 'hjælpe mig —', role: 'subj' },
+                            { label: 'Ekspedient-datid', text: 'var der andet?', role: 'obj-warm' }
+                        ],
+                        sentence: 'Kunne du måske hjælpe mig — var der andet?',
+                        explain: '<strong>DATID SOM HØFLIGHEDSBUFFER:</strong> Ved at træde et lille skridt bagud i tid (<em>Kunne du..., Ville det være muligt..., Var der andet?</em>) giver du modtageren plads til at trække vejret frit.',
+                        svgType: 'social_buffer'
+                    }
+                ]
+            },
+            {
+                num: '3.7',
                 route: 'sansning_hypotese_datid',
                 short: 'Forestilling & hypoteser',
                 title: 'Forestilling og hypoteser: Virkelighed (nutid) vs. ønske & afstand (datid)',
-                storyStep: 'Kapitel 6: Drømmen om huset ved havet',
+                storyStep: 'Kapitel 7: Drømmen om huset ved havet',
                 storyTilstand: 'Realistisk plan: "Hvis jeg har tid i morgen, kommer jeg forbi."',
                 storyForvandling: 'Forestilling & ønske: "Hvis jeg havde tid, ville jeg rejse jorden rundt."',
                 tactileTitle: 'Virkelighedens afstand: Nutid (fast grund) · Datid (ønske/hypotese) · Førdatid (dobbelt afstand)',
@@ -772,10 +935,92 @@ export const SANSNING_REALMS = {
         stations: [
             {
                 num: '4.1',
+                route: 'sansning_sindet',
+                short: 'Synes vs. tror',
+                title: 'Sindets sansning: Kroppens smag/oplevelse (synes) vs. Hovedets gæt (tror)',
+                storyStep: 'Kapitel 1: Tungen eller panden?',
+                storyTilstand: 'Mads har drukket en tår: "Jeg synes, kaffen er virkelig god!"',
+                storyForvandling: 'Mads kigger på skyerne: "Jeg tror, det begynder at regne."',
+                tactileTitle: 'Krop- vs. Pande-scanneren: Direkte sansning i kroppen (SYNES) vs. Tanke-gæt i panden (TROR)',
+                tactilePrompt: 'Vælg hvor i kroppen oplevelsen sidder — har dine egne sanser (tunge, øjne, hud) mærket det, eller gætter hjernen?',
+                modes: [
+                    {
+                        id: 'krop_synes',
+                        btnLabel: '🔵 Aktivér Tunge, Øjne & Mave: Direkte sanset (JEG SYNES)',
+                        badge: '100% Egen sanseoplevelse • Kan ikke modbevises',
+                        color: '#38bdf8',
+                        slots: [
+                            { label: 'Sanse-anker', text: 'Jeg synes,', role: 'verb-cool' },
+                            { label: 'Selv-oplevet emne', text: 'denne kaffe smager', role: 'subj' },
+                            { label: 'Smagsdom', text: 'fantastisk!', role: 'pred' }
+                        ],
+                        sentence: 'Jeg synes, denne kaffe smager fantastisk!',
+                        explain: '<strong>JEG SYNES (Kroppens sanser):</strong> Kaffen har rørt din egen tunge, eller filmen er set med dine egne øjne. Det er din personlige sanseoplevelse.',
+                        svgType: 'mind_synes'
+                    },
+                    {
+                        id: 'pande_tror',
+                        btnLabel: '🟠 Aktivér Pandens Tankeboble: Uafprøvet gæt (JEG TROR)',
+                        badge: 'Mental prognose uden direkte sansning • Fakta-gæt',
+                        color: '#fb923c',
+                        slots: [
+                            { label: 'Tanke-anker', text: 'Jeg tror,', role: 'verb-warm' },
+                            { label: 'Uset/fremtidigt faktum', text: 'det bliver regnvejr', role: 'obj-warm' },
+                            { label: 'Tid', text: 'i eftermiddag.', role: 'pred' }
+                        ],
+                        sentence: 'Jeg tror, det bliver regnvejr i eftermiddag.',
+                        explain: '<strong>JEG TROR (Pandens gæt):</strong> Du har IKKE smagt kaffen endnu eller kigger ind i fremtiden/fakta, du ikke har sanset direkte.',
+                        svgType: 'mind_tror'
+                    }
+                ]
+            },
+            {
+                num: '4.2',
+                route: 'sansning_modalverber',
+                short: 'Skal, vil, må, kan',
+                title: 'Modalverbernes kraftfelt: Indre vilje/evne (vil/kan) vs. Ydre pres/tilladelse (skal/må)',
+                storyStep: 'Kapitel 2: Kræfterne der styrer dagen',
+                storyTilstand: 'Jeg vil gerne lære dansk, og jeg kan cykle.',
+                storyForvandling: 'Jeg skal møde klokken otte, og man må ikke parkere her.',
+                tactileTitle: 'Force Dynamics (Talmy): Indre hjerte/muskel (VIL / KAN) vs. Ydre rygvind/portvagt (SKAL / MÅ)',
+                tactilePrompt: 'Skift mellem en kraft, der udspringer indefra din egen krop (vil/kan), og en kraft eller bom, der møder dig udefra (skal/må):',
+                modes: [
+                    {
+                        id: 'indre_vil_kan',
+                        btnLabel: '🔵 Tænd Indre Drivkraft & Muskel (VIL / KAN)',
+                        badge: 'Kilde: Indefra kroppen (Lyst & Kapacitet)',
+                        color: '#38bdf8',
+                        slots: [
+                            { label: 'Subjekt', text: 'Mads', role: 'subj' },
+                            { label: 'Indre modal-motor', text: 'vil gerne / kan', role: 'verb-cool' },
+                            { label: 'Infinitiv (mental projektion)', text: 'tale dansk.', role: 'pred' }
+                        ],
+                        sentence: 'Mads vil gerne tale dansk.',
+                        explain: '<strong>VIL (Indre hjerte-motor) & KAN (Indre kapacitet):</strong> Kraften udspringer indefra subjektet selv — intet ydre pres tvinger ham.',
+                        svgType: 'modal_internal'
+                    },
+                    {
+                        id: 'ydre_skal_maa',
+                        btnLabel: '🟠 Påfør Ydre Pres eller Løft Bommen (SKAL / MÅ)',
+                        badge: 'Kilde: Udefra samfundet, uret eller portvagten',
+                        color: '#fb923c',
+                        slots: [
+                            { label: 'Subjekt', text: 'Mads', role: 'subj' },
+                            { label: 'Ydre modal-kraft', text: 'skal / må', role: 'verb-warm' },
+                            { label: 'Infinitiv', text: 'møde klokken otte.', role: 'obj-warm' }
+                        ],
+                        sentence: 'Mads skal møde klokken otte.',
+                        explain: '<strong>SKAL (Ydre pres/aftale) & MÅ (Portvagtens bom løftes/sænkes):</strong> Kraften kommer udefra (chefen, loven, uret eller en tilladelse).',
+                        svgType: 'modal_external'
+                    }
+                ]
+            },
+            {
+                num: '4.3',
                 route: 'sansning_fundament',
                 short: 'Klippe vs. tynd is',
                 title: 'Fundamentets fasthed: Klippegrund (sikkert) → Plankebro (formentlig) → Tynd is (måske/næppe)',
-                storyStep: 'Kapitel 1: Underlaget under fødderne',
+                storyStep: 'Kapitel 3: Underlaget under fødderne',
                 storyTilstand: 'Mads når helt sikkert toget klokken otte.',
                 storyForvandling: 'Mads når måske (eller næppe) bussen i snevejret.',
                 tactileTitle: 'Underlags-barometeret: Granitklippe (100%) vs. Gyngende planke (70%) vs. Tynd is (25%)',
@@ -826,11 +1071,11 @@ export const SANSNING_REALMS = {
                 ]
             },
             {
-                num: '4.2',
+                num: '4.4',
                 route: 'sansning_evidens',
                 short: 'Nok, jo, vel, vist',
                 title: 'Evidensens kilde: Fælles bål (jo), egen mave (nok), udstrakt hånd (vel) & ydre rygte (vist)',
-                storyStep: 'Kapitel 2: Hvorfra strømmer din viden?',
+                storyStep: 'Kapitel 4: Hvorfra strømmer din viden?',
                 storyTilstand: 'Det er jo fredag (det ved vi begge), og toget kommer nok om lidt.',
                 storyForvandling: 'Lokomotivføreren er vist syg (det hørte jeg et rygte om).',
                 tactileTitle: 'Evidens-radaren: Fælles grund (JO) vs. Egen mave (NOK) vs. Ydre rygte-fugl (VIST)',
@@ -879,88 +1124,6 @@ export const SANSNING_REALMS = {
                         svgType: 'evidens_vist'
                     }
                 ]
-            },
-            {
-                num: '4.3',
-                route: 'sansning_sindet',
-                short: 'Synes vs. tror',
-                title: 'Sindets sansning: Kroppens smag/oplevelse (synes) vs. Hovedets gæt (tror)',
-                storyStep: 'Kapitel 3: Tungen eller panden?',
-                storyTilstand: 'Mads har drukket en tår: "Jeg synes, kaffen er virkelig god!"',
-                storyForvandling: 'Mads kigger på skyerne: "Jeg tror, det begynder at regne."',
-                tactileTitle: 'Krop- vs. Pande-scanneren: Direkte sansning i kroppen (SYNES) vs. Tanke-gæt i panden (TROR)',
-                tactilePrompt: 'Vælg hvor i kroppen oplevelsen sidder — har dine egne sanser (tunge, øjne, hud) mærket det, eller gætter hjernen?',
-                modes: [
-                    {
-                        id: 'krop_synes',
-                        btnLabel: '🔵 Aktivér Tunge, Øjne & Mave: Direkte sanset (JEG SYNES)',
-                        badge: '100% Egen sanseoplevelse • Kan ikke modbevises',
-                        color: '#38bdf8',
-                        slots: [
-                            { label: 'Sanse-anker', text: 'Jeg synes,', role: 'verb-cool' },
-                            { label: 'Selv-oplevet emne', text: 'denne kaffe smager', role: 'subj' },
-                            { label: 'Smagsdom', text: 'fantastisk!', role: 'pred' }
-                        ],
-                        sentence: 'Jeg synes, denne kaffe smager fantastisk!',
-                        explain: '<strong>JEG SYNES (Kroppens sanser):</strong> Kaffen har rørt din egen tunge, eller filmen er set med dine egne øjne. Det er din personlige sanseoplevelse.',
-                        svgType: 'mind_synes'
-                    },
-                    {
-                        id: 'pande_tror',
-                        btnLabel: '🟠 Aktivér Pandens Tankeboble: Uafprøvet gæt (JEG TROR)',
-                        badge: 'Mental prognose uden direkte sansning • Fakta-gæt',
-                        color: '#fb923c',
-                        slots: [
-                            { label: 'Tanke-anker', text: 'Jeg tror,', role: 'verb-warm' },
-                            { label: 'Uset/fremtidigt faktum', text: 'det bliver regnvejr', role: 'obj-warm' },
-                            { label: 'Tid', text: 'i eftermiddag.', role: 'pred' }
-                        ],
-                        sentence: 'Jeg tror, det bliver regnvejr i eftermiddag.',
-                        explain: '<strong>JEG TROR (Pandens gæt):</strong> Du har IKKE smagt kaffen endnu eller kigger ind i fremtiden/fakta, du ikke har sanset direkte.',
-                        svgType: 'mind_tror'
-                    }
-                ]
-            },
-            {
-                num: '4.4',
-                route: 'sansning_modalverber',
-                short: 'Skal, vil, må, kan',
-                title: 'Modalverbernes kraftfelt: Indre vilje/evne (vil/kan) vs. Ydre pres/tilladelse (skal/må)',
-                storyStep: 'Kapitel 4: Kræfterne der styrer dagen',
-                storyTilstand: 'Jeg vil gerne lære dansk, og jeg kan cykle.',
-                storyForvandling: 'Jeg skal møde klokken otte, og man må ikke parkere her.',
-                tactileTitle: 'Force Dynamics (Talmy): Indre hjerte/muskel (VIL / KAN) vs. Ydre rygvind/portvagt (SKAL / MÅ)',
-                tactilePrompt: 'Skift mellem en kraft, der udspringer indefra din egen krop (vil/kan), og en kraft eller bom, der møder dig udefra (skal/må):',
-                modes: [
-                    {
-                        id: 'indre_vil_kan',
-                        btnLabel: '🔵 Tænd Indre Drivkraft & Muskel (VIL / KAN)',
-                        badge: 'Kilde: Indefra kroppen (Lyst & Kapacitet)',
-                        color: '#38bdf8',
-                        slots: [
-                            { label: 'Subjekt', text: 'Mads', role: 'subj' },
-                            { label: 'Indre modal-motor', text: 'vil gerne / kan', role: 'verb-cool' },
-                            { label: 'Infinitiv (mental projektion)', text: 'tale dansk.', role: 'pred' }
-                        ],
-                        sentence: 'Mads vil gerne tale dansk.',
-                        explain: '<strong>VIL (Indre hjerte-motor) & KAN (Indre kapacitet):</strong> Kraften udspringer indefra subjektet selv — intet ydre pres tvinger ham.',
-                        svgType: 'modal_internal'
-                    },
-                    {
-                        id: 'ydre_skal_maa',
-                        btnLabel: '🟠 Påfør Ydre Pres eller Løft Bommen (SKAL / MÅ)',
-                        badge: 'Kilde: Udefra samfundet, uret eller portvagten',
-                        color: '#fb923c',
-                        slots: [
-                            { label: 'Subjekt', text: 'Mads', role: 'subj' },
-                            { label: 'Ydre modal-kraft', text: 'skal / må', role: 'verb-warm' },
-                            { label: 'Infinitiv', text: 'møde klokken otte.', role: 'obj-warm' }
-                        ],
-                        sentence: 'Mads skal møde klokken otte.',
-                        explain: '<strong>SKAL (Ydre pres/aftale) & MÅ (Portvagtens bom løftes/sænkes):</strong> Kraften kommer udefra (chefen, loven, uret eller en tilladelse).',
-                        svgType: 'modal_external'
-                    }
-                ]
             }
         ]
     },
@@ -984,11 +1147,81 @@ export const SANSNING_REALMS = {
         stations: [
             {
                 num: '5.1',
+                route: 'sansning_inversion',
+                short: 'Plads 2 (V2)',
+                minimalist: true,
+                title: 'Verbet står altid på plads 2',
+                storyStep: 'Kapitel 1: Verbet på plads 2',
+                storyTilstand: 'Mads cykler i parken hver morgen.',
+                storyForvandling: 'Hver morgen cykler Mads i parken.',
+                tactileTitle: 'Verbet står altid på plads 2',
+                tactilePrompt: '',
+                quickTasks: [
+                    {
+                        prompt: 'Start sætningen med »Hver morgen«:',
+                        options: ['Hver morgen cykler Mads i parken.', 'Hver morgen Mads cykler i parken.'],
+                        correct: 0,
+                        targetMode: 1,
+                        ok: 'Rigtigt — »Hver morgen« er plads 1, så verbet (cykler) står på plads 2.',
+                        no: 'Kig på det gule felt på plads 2: verbet (cykler) skal stå før Mads.'
+                    },
+                    {
+                        prompt: 'Start sætningen med stedet »I parken«:',
+                        options: ['I parken Mads cykler hver morgen.', 'I parken cykler Mads hver morgen.'],
+                        correct: 1,
+                        targetMode: 1,
+                        ok: 'Rigtigt — når et sted står på plads 1, bliver verbet (cykler) på plads 2.',
+                        no: 'Verbet (cykler) flytter aldrig fra plads 2 — »Mads« rykker over på plads 3.'
+                    },
+                    {
+                        prompt: 'Start sætningen med personen »Mads«:',
+                        options: ['Mads cykler i parken hver morgen.', 'Cykler Mads i parken hver morgen.'],
+                        correct: 0,
+                        targetMode: 0,
+                        ok: 'Rigtigt — når personen selv står på plads 1, er det normal ordstilling (Mads cykler).',
+                        no: 'Når personen står først i en almindelig sætning, står verbet bagefter (Mads cykler).'
+                    }
+                ],
+                modes: [
+                    {
+                        id: 'svo_hvile',
+                        btnLabel: 'Person først (normal)',
+                        badge: '',
+                        color: '#38bdf8',
+                        slots: [
+                            { label: 'Plads 1', text: 'Mads', role: 'subj' },
+                            { label: 'Plads 2 (Verbum)', text: 'cykler', role: 'verb-cool' },
+                            { label: 'Resten', text: 'i parken hver morgen.', role: 'pred' }
+                        ],
+                        sentenceHtml: '<strong style="color:#86efac;">Mads</strong> <strong style="color:#7dd3fc;">cykler</strong> i parken hver morgen.',
+                        sentence: 'Mads cykler i parken hver morgen.',
+                        explain: 'Når personen (<em>Mads</em>) står på plads 1, står verbet (<em>cykler</em>) allerede på plads 2.',
+                        svgType: 'v2_spring_rest'
+                    },
+                    {
+                        id: 'xvs_fjeder',
+                        btnLabel: 'Tid først (inversion)',
+                        badge: '',
+                        color: '#fb923c',
+                        slots: [
+                            { label: 'Plads 1 (Tid)', text: 'Hver morgen', role: 'obj-warm' },
+                            { label: 'Plads 2 (Verbum)', text: 'cykler', role: 'verb-warm' },
+                            { label: 'Plads 3 (Person)', text: 'Mads i parken.', role: 'subj' }
+                        ],
+                        sentenceHtml: '<strong style="color:#fdba74;">Hver morgen</strong> <strong style="color:#fde047;">cykler</strong> <strong style="color:#86efac;">Mads</strong> i parken.',
+                        sentence: 'Hver morgen cykler Mads i parken.',
+                        explain: 'Når tid eller sted flytter frem på plads 1, bliver verbet (<em>cykler</em>) stående på plads 2 — og <em>Mads</em> rykker til plads 3.',
+                        svgType: 'v2_spring_fired'
+                    }
+                ]
+            },
+            {
+                num: '5.2',
                 route: 'sansning_fremdrift',
                 short: 'Derfor vs. fordi',
                 minimalist: true,
                 title: 'Derfor eller fordi?',
-                storyStep: 'Kapitel 1: Derfor eller fordi?',
+                storyStep: 'Kapitel 2: Derfor eller fordi?',
                 storyTilstand: 'Det øsregner. Derfor tager Mads regnjakken på.',
                 storyForvandling: 'Mads tager regnjakken på, fordi det øsregner.',
                 tactileTitle: 'Derfor eller fordi?',
@@ -1053,12 +1286,12 @@ export const SANSNING_REALMS = {
                 ]
             },
             {
-                num: '5.2',
+                num: '5.3',
                 route: 'sansning_modstand',
                 short: 'Men & selvom',
                 minimalist: true,
                 title: 'Men eller selvom … alligevel?',
-                storyStep: 'Kapitel 2: Men eller selvom?',
+                storyStep: 'Kapitel 3: Men eller selvom?',
                 storyTilstand: 'Solen skinner, men vinden er kold.',
                 storyForvandling: 'Selvom det stormer, cykler Mads alligevel.',
                 tactileTitle: 'Men eller selvom … alligevel?',
@@ -1123,12 +1356,12 @@ export const SANSNING_REALMS = {
                 ]
             },
             {
-                num: '5.3',
+                num: '5.4',
                 route: 'sansning_skilleveje',
                 short: 'Hvis & eller',
                 minimalist: true,
                 title: 'Hvis eller enten … eller?',
-                storyStep: 'Kapitel 3: Hvis eller eller?',
+                storyStep: 'Kapitel 4: Hvis eller eller?',
                 storyTilstand: 'Hvis det regner, så tager Mads toget.',
                 storyForvandling: 'Enten cykler Mads, eller også tager han bussen.',
                 tactileTitle: 'Hvis eller enten … eller?',
@@ -1189,76 +1422,6 @@ export const SANSNING_REALMS = {
                         sentence: 'Enten cykler Mads, eller også tager han bussen.',
                         explain: '<strong>Enten … eller</strong> viser et valg mellem to muligheder — man vælger den ene vej eller den anden.',
                         svgType: 'fork_eller'
-                    }
-                ]
-            },
-            {
-                num: '5.4',
-                route: 'sansning_inversion',
-                short: 'Plads 2 (V2)',
-                minimalist: true,
-                title: 'Verbet står altid på plads 2',
-                storyStep: 'Kapitel 4: Verbet på plads 2',
-                storyTilstand: 'Mads cykler i parken hver morgen.',
-                storyForvandling: 'Hver morgen cykler Mads i parken.',
-                tactileTitle: 'Verbet står altid på plads 2',
-                tactilePrompt: '',
-                quickTasks: [
-                    {
-                        prompt: 'Start sætningen med »Hver morgen«:',
-                        options: ['Hver morgen cykler Mads i parken.', 'Hver morgen Mads cykler i parken.'],
-                        correct: 0,
-                        targetMode: 1,
-                        ok: 'Rigtigt — »Hver morgen« er plads 1, så verbet (cykler) står på plads 2.',
-                        no: 'Kig på det gule felt på plads 2: verbet (cykler) skal stå før Mads.'
-                    },
-                    {
-                        prompt: 'Start sætningen med stedet »I parken«:',
-                        options: ['I parken Mads cykler hver morgen.', 'I parken cykler Mads hver morgen.'],
-                        correct: 1,
-                        targetMode: 1,
-                        ok: 'Rigtigt — når et sted står på plads 1, bliver verbet (cykler) på plads 2.',
-                        no: 'Verbet (cykler) flytter aldrig fra plads 2 — »Mads« rykker over på plads 3.'
-                    },
-                    {
-                        prompt: 'Start sætningen med personen »Mads«:',
-                        options: ['Mads cykler i parken hver morgen.', 'Cykler Mads i parken hver morgen.'],
-                        correct: 0,
-                        targetMode: 0,
-                        ok: 'Rigtigt — når personen selv står på plads 1, er det normal ordstilling (Mads cykler).',
-                        no: 'Når personen står først i en almindelig sætning, står verbet bagefter (Mads cykler).'
-                    }
-                ],
-                modes: [
-                    {
-                        id: 'svo_hvile',
-                        btnLabel: 'Person først (normal)',
-                        badge: '',
-                        color: '#38bdf8',
-                        slots: [
-                            { label: 'Plads 1', text: 'Mads', role: 'subj' },
-                            { label: 'Plads 2 (Verbum)', text: 'cykler', role: 'verb-cool' },
-                            { label: 'Resten', text: 'i parken hver morgen.', role: 'pred' }
-                        ],
-                        sentenceHtml: '<strong style="color:#86efac;">Mads</strong> <strong style="color:#7dd3fc;">cykler</strong> i parken hver morgen.',
-                        sentence: 'Mads cykler i parken hver morgen.',
-                        explain: 'Når personen (<em>Mads</em>) står på plads 1, står verbet (<em>cykler</em>) allerede på plads 2.',
-                        svgType: 'v2_spring_rest'
-                    },
-                    {
-                        id: 'xvs_fjeder',
-                        btnLabel: 'Tid først (inversion)',
-                        badge: '',
-                        color: '#fb923c',
-                        slots: [
-                            { label: 'Plads 1 (Tid)', text: 'Hver morgen', role: 'obj-warm' },
-                            { label: 'Plads 2 (Verbum)', text: 'cykler', role: 'verb-warm' },
-                            { label: 'Plads 3 (Person)', text: 'Mads i parken.', role: 'subj' }
-                        ],
-                        sentenceHtml: '<strong style="color:#fdba74;">Hver morgen</strong> <strong style="color:#fde047;">cykler</strong> <strong style="color:#86efac;">Mads</strong> i parken.',
-                        sentence: 'Hver morgen cykler Mads i parken.',
-                        explain: 'Når tid eller sted flytter frem på plads 1, bliver verbet (<em>cykler</em>) stående på plads 2 — og <em>Mads</em> rykker til plads 3.',
-                        svgType: 'v2_spring_fired'
                     }
                 ]
             }
@@ -1708,13 +1871,99 @@ export function injectSansningIntegrationStyles() {
             background: #151a21;
             border: 1px solid rgba(203, 213, 225, 0.13);
             border-radius: 14px;
-            padding: 0.9rem 1.15rem;
+            padding: 1.05rem 1.2rem;
             margin-top: 1.6rem;
             display: flex;
-            justify-content: space-between;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+        .si-visual-path {
+            display: flex;
             align-items: center;
             flex-wrap: wrap;
-            gap: 0.75rem;
+            gap: 0.32rem;
+        }
+        .si-vp-step {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            background: #1a212b;
+            border: 1px solid rgba(203, 213, 225, 0.16);
+            color: #94a3b8;
+            border-radius: 999px;
+            padding: 0.28rem 0.65rem;
+            font-size: 0.78rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+        }
+        .si-vp-step:hover {
+            background: rgba(255, 255, 255, 0.07);
+            border-color: rgba(203, 213, 225, 0.35);
+            color: #f1f5f9;
+        }
+        .si-vp-step.done {
+            border-color: rgba(74, 222, 128, 0.38);
+            color: #bbf7d0;
+        }
+        .si-vp-step.active {
+            background: #e2e8f0;
+            border-color: #e2e8f0;
+            color: #0f172a;
+        }
+        .si-vp-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.72rem;
+            font-weight: 800;
+            opacity: 0.85;
+        }
+        .si-vp-arrow {
+            color: #475569;
+            font-size: 0.8rem;
+            font-weight: 700;
+            user-select: none;
+        }
+        .si-bridge-reveal {
+            background: rgba(43, 110, 120, 0.16);
+            border: 1px solid rgba(76, 155, 166, 0.42);
+            border-left: 3px solid #5eead4;
+            border-radius: 12px;
+            padding: 0.85rem 1.05rem;
+            margin-bottom: 0.8rem;
+            animation: siBridgeFadeIn 0.28s ease;
+        }
+        .si-bridge-reveal.ending {
+            background: rgba(22, 163, 74, 0.14);
+            border-color: rgba(74, 222, 128, 0.4);
+            border-left-color: #4ade80;
+        }
+        .si-bridge-kicker {
+            font-size: 0.72rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: #7ec4ce;
+            margin-bottom: 0.3rem;
+        }
+        .si-bridge-reveal.ending .si-bridge-kicker {
+            color: #86efac;
+        }
+        .si-bridge-text {
+            margin: 0;
+            font-size: 0.94rem;
+            line-height: 1.5;
+            color: #e2e8f0;
+        }
+        .si-bridge-text em {
+            color: #f8fafc;
+            font-style: italic;
+            font-weight: 600;
+        }
+        @keyframes siBridgeFadeIn {
+            from { opacity: 0; transform: translateY(4px); }
+            to { opacity: 1; transform: translateY(0); }
         }
 
         /* ================================================================== */
@@ -2375,6 +2624,65 @@ function renderTactileSvgScene(svgType) {
                 </svg>
             `;
 
+        // 2.5 Retnings-magneten (Partikelverber & tryk)
+        case 'particle_base':
+            return `
+                <svg viewBox="0 0 360 125" width="100%" height="125">
+                    <rect width="360" height="125" rx="12" fill="#0f141b"/>
+                    <rect x="26" y="38" width="114" height="44" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+                    <text x="83" y="65" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="800">'LUKKER</text>
+                    <circle cx="248" cy="60" r="30" fill="rgba(56,189,248,0.12)" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 4"/>
+                    <rect x="236" y="42" width="24" height="36" rx="3" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/>
+                    <circle cx="255" cy="60" r="2.2" fill="#7dd3fc"/>
+                    <text x="248" y="109" text-anchor="middle" fill="#94a3b8" font-size="11" font-weight="700">Verbum alene — rolig ramme</text>
+                </svg>
+            `;
+        case 'particle_op':
+            return `
+                <svg viewBox="0 0 360 125" width="100%" height="125">
+                    <rect width="360" height="125" rx="12" fill="#0f141b"/>
+                    <rect x="22" y="38" width="84" height="44" rx="10" fill="#1a212b" stroke="#475569" stroke-width="1.5"/>
+                    <text x="64" y="65" text-anchor="middle" fill="#94a3b8" font-size="12.5" font-weight="700">₀lukker</text>
+                    <rect x="110" y="38" width="72" height="44" rx="10" fill="rgba(251,191,36,0.2)" stroke="#fbbf24" stroke-width="2.2"/>
+                    <text x="146" y="65" text-anchor="middle" fill="#fde68a" font-size="13.5" font-weight="900">'OP ↑</text>
+                    <path d="M238 86 L238 40 L274 40" fill="none" stroke="#5eead4" stroke-width="2.4" stroke-linecap="round"/>
+                    <path d="M274 40 L302 26" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round"/>
+                    <line x1="266" y1="82" x2="266" y2="46" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+                    <polyline points="258,54 266,44 274,54" fill="none" stroke="#fbbf24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <text x="268" y="109" text-anchor="middle" fill="#99f6e4" font-size="11" font-weight="700">Åbner rammen / tømmes helt</text>
+                </svg>
+            `;
+        case 'particle_ned':
+            return `
+                <svg viewBox="0 0 360 125" width="100%" height="125">
+                    <rect width="360" height="125" rx="12" fill="#0f141b"/>
+                    <rect x="22" y="38" width="84" height="44" rx="10" fill="#1a212b" stroke="#475569" stroke-width="1.5"/>
+                    <text x="64" y="65" text-anchor="middle" fill="#94a3b8" font-size="12.5" font-weight="700">₀skruer</text>
+                    <rect x="110" y="38" width="76" height="44" rx="10" fill="rgba(251,191,36,0.2)" stroke="#fbbf24" stroke-width="2.2"/>
+                    <text x="148" y="65" text-anchor="middle" fill="#fde68a" font-size="13.5" font-weight="900">'NED ↓</text>
+                    <line x1="222" y1="84" x2="326" y2="84" stroke="#5eead4" stroke-width="2.4" stroke-linecap="round"/>
+                    <path d="M226 44 Q238 28 250 44 T274 60 T298 72 T322 79" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round"/>
+                    <line x1="274" y1="34" x2="274" y2="72" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+                    <polyline points="266,64 274,74 282,64" fill="none" stroke="#fbbf24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <text x="274" y="109" text-anchor="middle" fill="#99f6e4" font-size="11" font-weight="700">Sænker niveau / låser på flade</text>
+                </svg>
+            `;
+        case 'particle_af':
+            return `
+                <svg viewBox="0 0 360 125" width="100%" height="125">
+                    <rect width="360" height="125" rx="12" fill="#0f141b"/>
+                    <rect x="22" y="38" width="80" height="44" rx="10" fill="#1a212b" stroke="#475569" stroke-width="1.5"/>
+                    <text x="62" y="65" text-anchor="middle" fill="#94a3b8" font-size="12.5" font-weight="700">₀står</text>
+                    <rect x="106" y="38" width="72" height="44" rx="10" fill="rgba(251,191,36,0.2)" stroke="#fbbf24" stroke-width="2.2"/>
+                    <text x="142" y="65" text-anchor="middle" fill="#fde68a" font-size="13.5" font-weight="900">'AF ↘</text>
+                    <rect x="216" y="40" width="42" height="32" rx="6" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/>
+                    <circle cx="306" cy="74" r="13" fill="rgba(251,191,36,0.18)" stroke="#fbbf24" stroke-width="2.2"/>
+                    <line x1="264" y1="54" x2="292" y2="68" stroke="#fbbf24" stroke-width="2.8" stroke-linecap="round"/>
+                    <polyline points="282,70 294,69 288,59" fill="none" stroke="#fbbf24" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                    <text x="268" y="109" text-anchor="middle" fill="#99f6e4" font-size="11" font-weight="700">Slipper hinanden (adskillelse)</text>
+                </svg>
+            `;
+
         // 2.1 Kasse-folderen (I vs. PÅ)
         case 'box_3d_i':
             return `
@@ -2398,6 +2706,33 @@ function renderTactileSvgScene(svgType) {
                     <circle cx="180" cy="68" r="15" fill="#fb923c"/>
                     <text x="180" y="72" text-anchor="middle" fill="#fff" font-size="10" font-weight="900">KAT</text>
                     <text x="180" y="114" text-anchor="middle" fill="#fdba74" font-size="11.5" font-weight="900">Kun en flade under: PÅ kassen • PÅ bordet • PÅ Fyn</text>
+                </svg>
+            `;
+
+        // 3.2 Greb vs. Fokus (Præpositionsverber)
+        case 'prep_greb':
+            return `
+                <svg viewBox="0 0 360 125" width="100%" height="125">
+                    <rect width="360" height="125" rx="12" fill="#0f141b"/>
+                    <rect x="108" y="16" width="144" height="76" rx="14" fill="rgba(56,189,248,0.14)" stroke="#38bdf8" stroke-width="2.4"/>
+                    <polygon points="180,26 144,52 216,52" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/>
+                    <rect x="152" y="52" width="56" height="30" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/>
+                    <rect x="173" y="62" width="14" height="20" fill="#38bdf8" opacity="0.5"/>
+                    <text x="180" y="110" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="800">HELHED & RESULTAT — direkte greb (byggede huset)</text>
+                </svg>
+            `;
+        case 'prep_fokus':
+            return `
+                <svg viewBox="0 0 360 125" width="100%" height="125">
+                    <rect width="360" height="125" rx="12" fill="#0f141b"/>
+                    <circle cx="68" cy="58" r="14" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+                    <text x="68" y="62" text-anchor="middle" fill="#fde68a" font-size="9.5" font-weight="800">DE</text>
+                    <polygon points="86,56 206,30 206,84" fill="rgba(251,191,36,0.14)"/>
+                    <line x1="88" y1="58" x2="198" y2="58" stroke="#fbbf24" stroke-width="2.4" stroke-dasharray="6 4"/>
+                    <polyline points="190,51 200,58 190,65" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    <polyline points="214,52 250,28 286,52" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="5 4"/>
+                    <rect x="222" y="52" width="56" height="30" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
+                    <text x="180" y="110" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="800">KONTAKT & PROCES — rettet fokus (byggede på huset)</text>
                 </svg>
             `;
 
@@ -2890,18 +3225,18 @@ export function renderSansningTactileLab(fladeId, navigateFn, initialStationIdx 
             const curQt = qtList[quickIdx] || null;
             const audioSvg = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>`;
 
+            const pathCfg = SANSNING_PATH_AND_BRIDGES[flade.id] || null;
+            const bridgeInfo = (pathCfg && pathCfg.bridges && pathCfg.bridges[st.num]) ? pathCfg.bridges[st.num] : null;
+            const isStationFinishedNow = (qtList.length > 0 && quickIdx === qtList.length - 1 && quickChoice !== null) || isSansningStationDone(st.num);
+            const nextSt = stIdx < flade.stations.length - 1 ? flade.stations[stIdx + 1] : null;
+            const fladeOrder = ['flade1', 'flade2', 'flade3', 'flade4', 'flade5'];
+            const curFIdx = fladeOrder.indexOf(flade.id);
+            const nextFlade = curFIdx >= 0 && curFIdx < fladeOrder.length - 1 ? SANSNING_REALMS[fladeOrder[curFIdx + 1]] : null;
+
             lab.innerHTML = `
-                <div class="si-tl-top" style="margin-bottom:0.65rem;">
+                <div class="si-tl-top" style="margin-bottom:0.65rem; flex-direction:column; align-items:flex-start; gap:0.55rem;">
+                    ${!compactForStation ? renderSansningVisualPathHtml(flade, stIdx, 'data-tl-st') : ''}
                     <h2 style="margin:0; font-size:1.25rem; font-weight:800; color:#f8fafc;">${displayTitle}</h2>
-                    ${!compactForStation ? `
-                        <div class="si-tl-station-tabs">
-                            ${flade.stations.map((s, idx) => `
-                                <button type="button" class="si-tl-st-tab ${idx === stIdx ? 'active' : ''}" data-tl-st="${idx}">
-                                    ${s.num} ${s.short}
-                                </button>
-                            `).join('')}
-                        </div>
-                    ` : ''}
                 </div>
 
                 <!-- Enkle, visuelle skifteknapper -->
@@ -2935,7 +3270,7 @@ export function renderSansningTactileLab(fladeId, navigateFn, initialStationIdx 
                     ` : ''}
                 </div>
 
-                <!-- Prøv selv: 3 hurtige klik-opgaver direkte under diagrammet -->
+                <!-- Prøv selv: hurtige klik-opgaver direkte under diagrammet -->
                 ${curQt ? `
                     <div style="background:rgba(15,23,42,0.78); border:1px solid rgba(148,163,184,0.22); border-radius:14px; padding:0.85rem 1rem; margin-bottom:0.85rem;">
                         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.45rem;">
@@ -2964,12 +3299,37 @@ export function renderSansningTactileLab(fladeId, navigateFn, initialStationIdx 
                     </div>
                 ` : ''}
 
+                <!-- 2-linjers overgangsbro / afslutningskort (vises når stationen er gennemført) -->
+                ${isStationFinishedNow && bridgeInfo ? `
+                    <div class="si-bridge-reveal ${bridgeInfo.isEnding ? 'ending' : ''}">
+                        <div class="si-bridge-kicker">
+                            ${bridgeInfo.isEnding
+                                ? `Afslutning på ${flade.shortTitle}`
+                                : `Videre fra ${st.num} til ${nextSt ? nextSt.num : ''}`}
+                        </div>
+                        <p class="si-bridge-text">${bridgeInfo.text}</p>
+                    </div>
+                ` : ''}
+
                 <div style="display:flex; justify-content:flex-end; gap:0.5rem; flex-wrap:wrap;">
                     ${!compactForStation ? `
-                        <button type="button" class="si-realm-pill active" id="si-tl-open-station">
+                        <button type="button" class="si-realm-pill ${isStationFinishedNow ? '' : 'active'}" id="si-tl-open-station">
                             Træn ${st.num} i dybden →
                         </button>
                     ` : ''}
+                    ${isStationFinishedNow ? (
+                        nextSt
+                            ? `<button type="button" class="si-realm-pill active" id="si-tl-next-station" style="background:#2b6e78 !important; border-color:#3d8b96 !important; color:#ffffff !important;">
+                                   Næste station: ${nextSt.num} ${pathCfg && pathCfg.pathLabels[stIdx + 1] ? pathCfg.pathLabels[stIdx + 1] : nextSt.short} →
+                               </button>`
+                            : (nextFlade
+                                ? `<button type="button" class="si-realm-pill active" id="si-tl-next-flade" style="background:#2b6e78 !important; border-color:#3d8b96 !important; color:#ffffff !important;">
+                                       Videre til ${nextFlade.shortTitle} →
+                                   </button>`
+                                : `<button type="button" class="si-realm-pill active" id="si-tl-to-overview" style="background:#2b6e78 !important; border-color:#3d8b96 !important; color:#ffffff !important;">
+                                       Tilbage til oversigten →
+                                   </button>`)
+                    ) : ''}
                 </div>
             `;
 
@@ -3003,6 +3363,9 @@ export function renderSansningTactileLab(fladeId, navigateFn, initialStationIdx 
                     if (quickChoice !== null) return;
                     const picked = parseInt(btn.getAttribute('data-qt-opt'), 10);
                     quickChoice = picked;
+                    if (quickIdx === qtList.length - 1) {
+                        markSansningStationDone(st.num);
+                    }
                     if (picked !== curQt.correct && typeof curQt.targetMode === 'number') {
                         modeIdx = curQt.targetMode;
                         flashLab();
@@ -3020,6 +3383,26 @@ export function renderSansningTactileLab(fladeId, navigateFn, initialStationIdx 
             }
             const openStBtn = lab.querySelector('#si-tl-open-station');
             if (openStBtn) openStBtn.onclick = () => navigateFn(st.route);
+            const nextStBtn = lab.querySelector('#si-tl-next-station');
+            if (nextStBtn && nextSt) {
+                nextStBtn.onclick = () => {
+                    if (compactForStation) {
+                        navigateFn(nextSt.route);
+                    } else {
+                        stIdx = stIdx + 1;
+                        modeIdx = 0;
+                        showWhy = false;
+                        quickIdx = 0;
+                        quickChoice = null;
+                        render();
+                        flashLab();
+                    }
+                };
+            }
+            const nextFladeBtn = lab.querySelector('#si-tl-next-flade');
+            if (nextFladeBtn && nextFlade) nextFladeBtn.onclick = () => navigateFn(nextFlade.route);
+            const toOverviewBtn = lab.querySelector('#si-tl-to-overview');
+            if (toOverviewBtn) toOverviewBtn.onclick = () => navigateFn('grammatik_sansning');
             return;
         }
 
@@ -3155,38 +3538,52 @@ export function renderSansningFooterBridge(fladeId, navigateFn, activeStationRou
 
     if (activeStationRoute) {
         const stIdx = flade.stations.findIndex(s => s.route === activeStationRoute);
+        const curSt = stIdx >= 0 ? flade.stations[stIdx] : null;
         const prevSt = stIdx > 0 ? flade.stations[stIdx - 1] : null;
         const nextSt = stIdx >= 0 && stIdx < flade.stations.length - 1 ? flade.stations[stIdx + 1] : null;
+        const pathCfg = SANSNING_PATH_AND_BRIDGES[flade.id] || null;
+        const bridgeInfo = (curSt && pathCfg && pathCfg.bridges && pathCfg.bridges[curSt.num]) ? pathCfg.bridges[curSt.num] : null;
+        const nextLabel = nextSt && pathCfg && pathCfg.pathLabels[stIdx + 1] ? pathCfg.pathLabels[stIdx + 1] : (nextSt ? nextSt.short : '');
 
         footer.innerHTML = `
-            <div>
-                <div style="font-size:0.75rem; font-weight:800; color:#7dd3fc; text-transform:uppercase;">Den røde tråd i Hovedflade ${flade.num}</div>
-                <div style="font-size:0.95rem; font-weight:800; color:#ffffff; margin-top:0.15rem;">
-                    ${nextSt ? `Næste kapitel i kæden: Station ${nextSt.num} — ${nextSt.title}` : `Du har gennemført alle ${flade.stations.length} stationer i Hovedflade ${flade.num}!`}
+            ${renderSansningVisualPathHtml(flade, stIdx, 'data-fb-nav')}
+            ${bridgeInfo ? `
+                <div class="si-bridge-reveal ${bridgeInfo.isEnding ? 'ending' : ''}" style="margin-bottom:0;">
+                    <div class="si-bridge-kicker">
+                        ${bridgeInfo.isEnding
+                            ? `Afslutning på ${flade.shortTitle}`
+                            : `Videre fra ${curSt.num} til ${nextSt ? nextSt.num : ''}`}
+                    </div>
+                    <p class="si-bridge-text">${bridgeInfo.text}</p>
                 </div>
-            </div>
-            <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
-                ${prevSt ? `<button type="button" class="si-realm-pill" data-fb-nav="${prevSt.route}">← ${prevSt.num} ${prevSt.short}</button>` : ''}
-                <button type="button" class="si-realm-pill" data-fb-nav="${flade.route}">Oversigt for Hovedflade ${flade.num}</button>
-                ${nextSt
-                    ? `<button type="button" class="si-realm-pill active" data-fb-nav="${nextSt.route}">Næste station: ${nextSt.num} ${nextSt.short} →</button>`
-                    : (nextFlade
-                        ? `<button type="button" class="si-realm-pill active" data-fb-nav="${nextFlade.route}">Videre til ${nextFlade.shortTitle} →</button>`
-                        : `<button type="button" class="si-realm-pill grounding-bridge-pill" data-fb-nav="grounding">🎈 Gå til Grounding-kæden →</button>`)}
+            ` : ''}
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; flex-wrap:wrap;">
+                <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+                    ${prevSt ? `<button type="button" class="si-realm-pill" data-fb-nav="${prevSt.route}">← ${prevSt.num} ${prevSt.short}</button>` : ''}
+                    <button type="button" class="si-realm-pill" data-fb-nav="${flade.route}">Oversigt for ${flade.shortTitle}</button>
+                </div>
+                <div>
+                    ${nextSt
+                        ? `<button type="button" class="si-realm-pill active" data-fb-nav="${nextSt.route}">Næste station: ${nextSt.num} ${nextLabel} →</button>`
+                        : (nextFlade
+                            ? `<button type="button" class="si-realm-pill active" data-fb-nav="${nextFlade.route}">Videre til ${nextFlade.shortTitle} →</button>`
+                            : `<button type="button" class="si-realm-pill active" data-fb-nav="grammatik_sansning">Tilbage til oversigten →</button>`)}
+                </div>
             </div>
         `;
     } else {
         footer.innerHTML = `
-            <div>
-                <div style="font-size:0.75rem; font-weight:800; color:#7dd3fc; text-transform:uppercase;">Fortsæt rejsen gennem de 5 kognitive hovedflader</div>
-                <div style="font-size:0.95rem; font-weight:800; color:#ffffff; margin-top:0.15rem;">
-                    ${nextFlade ? `Næste kognitive cirkel: ${nextFlade.fullTitle}` : 'Alle 5 kognitive hovedflader er forbundet med Grounding-kæden'}
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.75rem;">
+                <div>
+                    <div style="font-size:0.75rem; font-weight:800; color:#7ec4ce; text-transform:uppercase;">Fortsæt gennem de 5 hovedflader</div>
+                    <div style="font-size:0.95rem; font-weight:800; color:#ffffff; margin-top:0.15rem;">
+                        ${nextFlade ? `Næste hovedflade: ${nextFlade.shortTitle}` : 'Alle 5 hovedflader er gennemført'}
+                    </div>
                 </div>
-            </div>
-            <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
-                <button type="button" class="si-realm-pill" data-fb-nav="grammatik_sansning">🧭 Tilbage til Krops-kompasset</button>
-                <button type="button" class="si-realm-pill grounding-bridge-pill" data-fb-nav="${flade.groundingRoute}">🎈 ${flade.groundingLabel}</button>
-                ${nextFlade ? `<button type="button" class="si-realm-pill active" data-fb-nav="${nextFlade.route}">Videre til ${nextFlade.shortTitle} →</button>` : ''}
+                <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+                    <button type="button" class="si-realm-pill" data-fb-nav="grammatik_sansning">Oversigt</button>
+                    ${nextFlade ? `<button type="button" class="si-realm-pill active" data-fb-nav="${nextFlade.route}">Videre til ${nextFlade.shortTitle} →</button>` : ''}
+                </div>
             </div>
         `;
     }
@@ -3210,6 +3607,7 @@ function getStationRouteFromHash() {
     const sub = parts[2] || '';
     const aliasMap = {
         i_paa: 'sansning_i_paa',
+        praepositionsverber: 'sansning_praepositionsverber',
         denne_den: 'sansning_denne_den',
         sin_hans: 'sansning_sin_hans',
         social_deiksis: 'sansning_social_deiksis',
@@ -3221,6 +3619,7 @@ function getStationRouteFromHash() {
         aktivitet_til_ting: 'sansning_aktivitet_til_ting',
         aspekt_maade: 'sansning_aspekt_maade',
         vaere_blive: 'sansning_vaere_blive',
+        partikelverber: 'sansning_partikelverber',
         sansning_tider: 'sansning_verber_tider',
         verbernes_tider: 'sansning_verber_tider',
         verber_tider_4: 'sansning_verber_tider',

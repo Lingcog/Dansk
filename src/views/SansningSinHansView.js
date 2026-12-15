@@ -701,7 +701,7 @@ export function renderSansningSinHansView(container, navigateFn, extraData = {})
 
     const stationBadge = document.createElement('span');
     stationBadge.className = 'ss-station-badge';
-    stationBadge.textContent = 'Station 2.5 • Kroppens sfære';
+    stationBadge.textContent = 'Station 3.4 • Kroppens sfære';
     topBar.appendChild(stationBadge);
     viewContainer.appendChild(topBar);
 

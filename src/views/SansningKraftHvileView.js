@@ -752,7 +752,7 @@ export function renderSansningKraftHvileView(container, navigateFn, extraData = 
 
     const badge = document.createElement('span');
     badge.className = 'ss-station-badge';
-    badge.innerHTML = `Station 1.2 • Kroppens kraft vs. tingens hvile`;
+    badge.innerHTML = `Station 2.2 • Kroppens kraft vs. tingens hvile`;
     topBar.appendChild(badge);
 
     viewContainer.appendChild(topBar);

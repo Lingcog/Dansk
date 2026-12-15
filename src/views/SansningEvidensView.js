@@ -143,7 +143,7 @@ const EVIDENS_HOTSPOTS = [
             ar: 'يبدو أنها / حسب الظاهر'
         },
         sourceDesc: 'Du står udenfor og gætter ud fra et løst ydre indtryk uden at have talt direkte med hende.',
-        contrastDesc: 'Sammenlign med "tydeligvis" (station 3.1): ved "vist" er du meget mere usikker og trækker let på skuldrene.',
+        contrastDesc: 'Sammenlign med "tydeligvis" (station 4.3): ved "vist" er du meget mere usikker og trækker let på skuldrene.',
         aha: 'Brug "vist" i daglig tale, når du vil undgå at lyde påståelig — det beskytter dig mod at love for meget!'
     }
 ];
@@ -706,7 +706,7 @@ export function renderSansningEvidensView(container, navigateFn, extraData = {})
         inner.innerHTML = `
             <div class="ss-top-bar">
                 <button type="button" class="ss-back-btn" id="btn-back-evidens">${backLabel}</button>
-                <span class="ss-station-badge">Station 3.2 • Evidensens kilde</span>
+                <span class="ss-station-badge">Station 4.4 • Evidensens kilde</span>
             </div>
 
             <div class="ss-hero">

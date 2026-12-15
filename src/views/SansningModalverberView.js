@@ -691,7 +691,7 @@ export function renderSansningModalverberView(container, navigateFn, extraData =
         inner.innerHTML = `
             <div class="ss-top-bar">
                 <button type="button" class="ss-back-btn" id="btn-back-modal">${backLabel}</button>
-                <span class="ss-station-badge">Station 3.4 • Modalverbernes pres</span>
+                <span class="ss-station-badge">Station 4.2 • Modalverbernes pres</span>
             </div>
 
             <div class="ss-hero">

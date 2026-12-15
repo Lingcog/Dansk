@@ -68,6 +68,8 @@ export function renderDagensOpgaveView(container, navigateFn) {
             descKey: 'grammatikSansningDesc',
             fallbackTitle: 'Grammatik og min sansning af verden',
             fallbackDesc: 'Forstå dansk grammatik visuelt gennem enkle diagrammer, billeder og korte øvelser.',
+            comingSoon: true,
+            comingSoonLabel: 'Under udvikling',
             action: () => navigateFn('grammatik_sansning')
         },
         {

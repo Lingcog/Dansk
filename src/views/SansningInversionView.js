@@ -750,7 +750,7 @@ export function renderSansningInversionView(container, navigateFn, extraData = {
         inner.innerHTML = `
             <div class="ss-top-bar">
                 <button type="button" class="ss-back-btn" id="btn-back-inversion">${backLabel}</button>
-                <span class="ss-station-badge">Station 4.4 • Sætningsdansen (inversion)</span>
+                <span class="ss-station-badge">Station 5.1 • Sætningsdansen (inversion)</span>
             </div>
 
             <div class="ss-hero">

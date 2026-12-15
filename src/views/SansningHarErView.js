@@ -747,7 +747,7 @@ export function renderSansningHarErView(container, navigateFn, extraData = {}) {
 
     const badge = document.createElement('span');
     badge.className = 'ss-station-badge';
-    badge.innerHTML = `Station 1.4 • Aktivitet vs. resultat (har vs. er)`;
+    badge.innerHTML = `Station 2.6 • Aktivitet vs. resultat (har vs. er)`;
     topBar.appendChild(badge);
 
     viewContainer.appendChild(topBar);

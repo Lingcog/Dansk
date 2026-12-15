@@ -619,7 +619,7 @@ export function renderSansningDenneDenView(container, navigateFn, extraData = {}
 
     const stationBadge = document.createElement('span');
     stationBadge.className = 'ss-station-badge';
-    stationBadge.textContent = 'Station 2.2 • Pronominal deiksis';
+    stationBadge.textContent = 'Station 3.3 • Pronominal deiksis';
     topBar.appendChild(stationBadge);
     viewContainer.appendChild(topBar);
 

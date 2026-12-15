@@ -763,7 +763,7 @@ export function renderSansningAspektMaadeView(container, navigateFn, extraData =
 
     const badge = document.createElement('span');
     badge.className = 'ss-station-badge';
-    badge.innerHTML = `Station 1.5 • Aspekt og måde`;
+    badge.innerHTML = `Station 2.3 • Aspekt og måde`;
     topBar.appendChild(badge);
 
     viewContainer.appendChild(topBar);

@@ -764,8 +764,8 @@ export function renderSansningSindetView(container, navigateFn, extraData = {}) 
     const badge = document.createElement('span');
     badge.className = 'ss-station-badge';
     badge.innerHTML = (extraData && extraData.from === 'flade3')
-        ? `Station 3.3 • Sindets sansning`
-        : `Station 6 • Sindets sansning`;
+        ? `Station 4.1 • Sindets sansning`
+        : `Station 4.1 • Sindets sansning`;
     topBar.appendChild(badge);
 
     viewContainer.appendChild(topBar);

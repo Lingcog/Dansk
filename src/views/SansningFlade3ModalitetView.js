@@ -776,36 +776,6 @@ export function renderSansningFlade3ModalitetView(container, navigateFn, extraDa
     const stations = [
         {
             num: '4.1',
-            id: 'sansning_fundament',
-            tag: 'Klippegrund vs. tynd is',
-            accent: '#38bdf8',
-            title: 'Fundamentets fasthed (sikkert → måske → næppe)',
-            sub: 'Fra urokkelig klippegrund (sikkert, selvfølgelig, tydeligvis) over gyngende planker (sandsynligvis, formentlig, antagelig) til tynd is (måske, muligvis, næppe).',
-            leftImg: `${baseUrl}assets/sansning_fundament_venstre.jpg`,
-            rightImg: `${baseUrl}assets/sansning_fundament_hoejre.jpg`,
-            leftLabel: 'Klippegrund (100%)',
-            rightLabel: 'Gyngende & tynd is',
-            leftEx: 'Han når det helt sikkert',
-            rightEx: 'Han når det formentlig / næppe',
-            vrimmelBadge: 'Interaktivt is/klippe-termometer'
-        },
-        {
-            num: '4.2',
-            id: 'sansning_evidens',
-            tag: 'DU2/DU3-partikler',
-            accent: '#f59e0b',
-            title: 'Evidensens kilde: nok, jo, vel, vist & sgu',
-            sub: 'Hvorfra strømmer din viden? Fra egen mave (nok / sgu), fra vores fælles grund (jo / vel) eller fra et ydre rygte gennem byen (vist / efter sigende).',
-            leftImg: `${baseUrl}assets/sansning_evidens_venstre.jpg`,
-            rightImg: `${baseUrl}assets/sansning_evidens_hoejre.jpg`,
-            leftLabel: 'Mave & fælles (nok, jo)',
-            rightLabel: 'Ydre rygte (vist)',
-            leftEx: 'Det er jo fredag • Han klarer det nok',
-            rightEx: 'Han er vist syg • Efter sigende...',
-            vrimmelBadge: 'Kilde-kompas & partikel-træner'
-        },
-        {
-            num: '4.3',
             id: 'sansning_sindet',
             tag: 'Krop vs. hoved',
             accent: '#a78bfa',
@@ -820,7 +790,7 @@ export function renderSansningFlade3ModalitetView(container, navigateFn, extraDa
             vrimmelBadge: 'Dobbelt vrimlebillede & værksted'
         },
         {
-            num: '4.4',
+            num: '4.2',
             id: 'sansning_modalverber',
             tag: 'Kraftfelt & pres',
             accent: '#f472b6',
@@ -833,6 +803,36 @@ export function renderSansningFlade3ModalitetView(container, navigateFn, extraDa
             leftEx: 'Jeg vil lære dansk • Jeg kan løfte',
             rightEx: 'Jeg skal møde kl. 8 • Du må gerne',
             vrimmelBadge: 'Kraftfelt-simulator & quiz'
+        },
+        {
+            num: '4.3',
+            id: 'sansning_fundament',
+            tag: 'Klippegrund vs. tynd is',
+            accent: '#38bdf8',
+            title: 'Fundamentets fasthed (sikkert → måske → næppe)',
+            sub: 'Fra urokkelig klippegrund (sikkert, selvfølgelig, tydeligvis) over gyngende planker (sandsynligvis, formentlig, antagelig) til tynd is (måske, muligvis, næppe).',
+            leftImg: `${baseUrl}assets/sansning_fundament_venstre.jpg`,
+            rightImg: `${baseUrl}assets/sansning_fundament_hoejre.jpg`,
+            leftLabel: 'Klippegrund (100%)',
+            rightLabel: 'Gyngende & tynd is',
+            leftEx: 'Han når det helt sikkert',
+            rightEx: 'Han når det formentlig / næppe',
+            vrimmelBadge: 'Interaktivt is/klippe-termometer'
+        },
+        {
+            num: '4.4',
+            id: 'sansning_evidens',
+            tag: 'DU2/DU3-partikler',
+            accent: '#f59e0b',
+            title: 'Evidensens kilde: nok, jo, vel, vist & sgu',
+            sub: 'Hvorfra strømmer din viden? Fra egen mave (nok / sgu), fra vores fælles grund (jo / vel) eller fra et ydre rygte gennem byen (vist / efter sigende).',
+            leftImg: `${baseUrl}assets/sansning_evidens_venstre.jpg`,
+            rightImg: `${baseUrl}assets/sansning_evidens_hoejre.jpg`,
+            leftLabel: 'Mave & fælles (nok, jo)',
+            rightLabel: 'Ydre rygte (vist)',
+            leftEx: 'Det er jo fredag • Han klarer det nok',
+            rightEx: 'Han er vist syg • Efter sigende...',
+            vrimmelBadge: 'Kilde-kompas & partikel-træner'
         }
     ];
 

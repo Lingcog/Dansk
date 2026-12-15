@@ -778,7 +778,7 @@ export function renderSansningVerberTiderView(container, navigateFn, extraData =
 
     const badge = document.createElement('span');
     badge.className = 'ss-station-badge';
-    badge.innerHTML = `Station 2.3 • Tempus og tidens rum`;
+    badge.innerHTML = `Station 3.5 • Tempus og tidens rum`;
     topBar.appendChild(badge);
 
     viewContainer.appendChild(topBar);

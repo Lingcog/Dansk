@@ -776,6 +776,21 @@ export function renderSansningFlade4FlowView(container, navigateFn, extraData = 
     const stations = [
         {
             num: '5.1',
+            id: 'sansning_inversion',
+            tag: 'V2-fjederen i dans',
+            accent: '#f472b6',
+            title: 'Sætningsdansen: inversion & felt 1–3',
+            sub: 'Fjederen der skubber verbet ind på plads 2 hver gang tid, sted eller ledsætning træder frem på plads 1 — så subjektet må danse bagved.',
+            leftImg: `${baseUrl}assets/sansning_inversion_venstre.svg`,
+            rightImg: `${baseUrl}assets/sansning_inversion_hoejre.svg`,
+            leftLabel: 'Lige frem (subjekt + verbum)',
+            rightLabel: 'V2-dans (forfelt + verbum + subjekt)',
+            leftEx: 'Jeg cykler i parken i dag.',
+            rightEx: 'I dag cykler jeg i parken.',
+            vrimmelBadge: 'V2-fjeder-dansegulv & quiz'
+        },
+        {
+            num: '5.2',
             id: 'sansning_fremdrift',
             tag: 'Årsag & følge',
             accent: '#38bdf8',
@@ -790,7 +805,7 @@ export function renderSansningFlade4FlowView(container, navigateFn, extraData = 
             vrimmelBadge: 'Byg & øv'
         },
         {
-            num: '5.2',
+            num: '5.3',
             id: 'sansning_modstand',
             tag: 'Muren vs. gennembruddet',
             accent: '#f59e0b',
@@ -805,7 +820,7 @@ export function renderSansningFlade4FlowView(container, navigateFn, extraData = 
             vrimmelBadge: 'Modstands-værksted & quiz'
         },
         {
-            num: '5.3',
+            num: '5.4',
             id: 'sansning_skilleveje',
             tag: 'Hængebro & vejgaffel',
             accent: '#a78bfa',
@@ -818,21 +833,6 @@ export function renderSansningFlade4FlowView(container, navigateFn, extraData = 
             leftEx: 'Hvis vi krydser broen, når vi hytten.',
             rightEx: 'Kyststi eller skovvej — sporvogn eller cykel?',
             vrimmelBadge: 'Hængebro- & skillevejs-lab'
-        },
-        {
-            num: '5.4',
-            id: 'sansning_inversion',
-            tag: 'V2-fjederen i dans',
-            accent: '#f472b6',
-            title: 'Sætningsdansen: inversion & felt 1–3',
-            sub: 'Fjederen der skubber verbet ind på plads 2 hver gang tid, sted eller ledsætning træder frem på plads 1 — så subjektet må danse bagved.',
-            leftImg: `${baseUrl}assets/sansning_inversion_venstre.svg`,
-            rightImg: `${baseUrl}assets/sansning_inversion_hoejre.svg`,
-            leftLabel: 'Lige frem (subjekt + verbum)',
-            rightLabel: 'V2-dans (forfelt + verbum + subjekt)',
-            leftEx: 'Jeg cykler i parken i dag.',
-            rightEx: 'I dag cykler jeg i parken.',
-            vrimmelBadge: 'V2-fjeder-dansegulv & quiz'
         }
     ];
 

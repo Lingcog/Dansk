@@ -760,7 +760,7 @@ export function renderSansningFremdriftView(container, navigateFn, extraData = {
         inner.innerHTML = `
             <div class="ss-top-bar">
                 <button type="button" class="ss-back-btn" id="btn-back-fremdrift">${backLabel}</button>
-                <span class="ss-station-badge">5.1 · Derfor eller fordi?</span>
+                <span class="ss-station-badge">5.2 · Derfor eller fordi?</span>
             </div>
 
             <div class="ss-hero">

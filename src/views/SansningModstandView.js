@@ -667,7 +667,7 @@ export function renderSansningModstandView(container, navigateFn, extraData = {}
         inner.innerHTML = `
             <div class="ss-top-bar">
                 <button type="button" class="ss-back-btn" id="btn-back-modstand">${backLabel}</button>
-                <span class="ss-station-badge">Station 4.2 • Kraft mod modstand</span>
+                <span class="ss-station-badge">Station 5.3 • Kraft mod modstand</span>
             </div>
 
             <div class="ss-hero">

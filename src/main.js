@@ -128,6 +128,8 @@ import { renderVerberKraftHvileView } from './views/VerberKraftHvileView.js';
 import { renderVerberLiggerLaeserView } from './views/VerberLiggerLaeserView.js';
 import { renderGrammatikSansningView } from './views/GrammatikSansningView.js';
 import { renderSansningFlade1SubstansView } from './views/SansningFlade1SubstansView.js';
+import { renderSansningPartikelverberView } from './views/SansningPartikelverberView.js';
+import { renderSansningPraepositionsverberView } from './views/SansningPraepositionsverberView.js';
 import { renderSansningStofEnhedView } from './views/SansningStofEnhedView.js';
 import { renderSansningBestemthedView } from './views/SansningBestemthedView.js';
 import { renderSansningAdjektivBestemthedView } from './views/SansningAdjektivBestemthedView.js';
@@ -619,6 +621,29 @@ export function navigate(viewTarget, extraData = {}, skipHashUpdate = false) {
     appState.currentView = 'punktet_og_broen';
     renderPunktetOgBroenView(appDiv, navigate, extraData);
   } else if (
+    (viewTarget === 'grammatik_sansning' ||
+      viewTarget === 'sansning' ||
+      viewTarget === 'tilstand_forvandling' ||
+      viewTarget.startsWith('sansning_') ||
+      [
+        'flade1_substans', 'flade1_dynamik', 'flade2_dynamik', 'flade2_rum_tid', 'flade3_rum_tid',
+        'flade3_modalitet', 'flade4_modalitet', 'flade4_flow', 'flade5_flow',
+        'stof_enhed', 'bestemthed', 'adjektiv_bestemthed', 'aktivitet_til_ting',
+        'i_paa', 'praepositionsverber', 'denne_den', 'sin_hans', 'social_deiksis', 'hypotese_datid',
+        'form_masse', 'aspekt_maade', 'vaere_blive', 'rummet_taersklen', 'partikelverber',
+        'sindets_sansning', 'fundamentets_fasthed', 'evidensens_kilde', 'modalverbernes_pres',
+        'uhindret_fremdrift', 'kraft_mod_modstand', 'valg_skilleveje', 'saetningsdansen'
+      ].includes(viewTarget)) &&
+    !(typeof window !== 'undefined' && (
+      window.location.hostname === 'localhost' ||
+      window.location.hostname === '127.0.0.1' ||
+      window.location.hostname === '0.0.0.0' ||
+      window.location.hostname.endsWith('.local')
+    ))
+  ) {
+    navigate('dagens_opgave', {}, true);
+    return;
+  } else if (
     viewTarget === 'grammatik_sansning' ||
     viewTarget === 'sansning' ||
     viewTarget === 'tilstand_forvandling'
@@ -647,6 +672,8 @@ export function navigate(viewTarget, extraData = {}, skipHashUpdate = false) {
       renderSansningAktivitetTilTingView(appDiv, navigate, extraData);
     } else if (sub === 'i_paa' || sub === 'station2_1') {
       renderSansningIPaaView(appDiv, navigate, extraData);
+    } else if (sub === 'praepositionsverber' || sub === 'station3_2') {
+      renderSansningPraepositionsverberView(appDiv, navigate, extraData);
     } else if (sub === 'denne_den' || sub === 'station2_2') {
       renderSansningDenneDenView(appDiv, navigate, extraData);
     } else if (sub === 'sin_hans' || sub === 'station2_5') {
@@ -667,6 +694,8 @@ export function navigate(viewTarget, extraData = {}, skipHashUpdate = false) {
       renderSansningKraftHvileView(appDiv, navigate, extraData);
     } else if (sub === 'rummet_taersklen' || sub === 'taersklen' || sub === 'station5') {
       renderSansningRummetTaersklenView(appDiv, navigate, extraData);
+    } else if (sub === 'partikelverber' || sub === 'station2_5') {
+      renderSansningPartikelverberView(appDiv, navigate, extraData);
     } else if (sub === 'sindets_sansning' || sub === 'sindet' || sub === 'station6') {
       renderSansningSindetView(appDiv, navigate, extraData);
     } else if (sub === 'fundament' || sub === 'station3_1') {
@@ -716,6 +745,9 @@ export function navigate(viewTarget, extraData = {}, skipHashUpdate = false) {
   } else if (viewTarget === 'sansning_i_paa' || viewTarget === 'i_paa') {
     appState.currentView = 'sansning_i_paa';
     renderSansningIPaaView(appDiv, navigate, extraData);
+  } else if (viewTarget === 'sansning_praepositionsverber' || viewTarget === 'praepositionsverber') {
+    appState.currentView = 'sansning_praepositionsverber';
+    renderSansningPraepositionsverberView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_denne_den' || viewTarget === 'denne_den') {
     appState.currentView = 'sansning_denne_den';
     renderSansningDenneDenView(appDiv, navigate, extraData);
@@ -749,6 +781,9 @@ export function navigate(viewTarget, extraData = {}, skipHashUpdate = false) {
   } else if (viewTarget === 'sansning_rummet_taersklen' || viewTarget === 'rummet_taersklen') {
     appState.currentView = 'sansning_rummet_taersklen';
     renderSansningRummetTaersklenView(appDiv, navigate, extraData);
+  } else if (viewTarget === 'sansning_partikelverber' || viewTarget === 'partikelverber') {
+    appState.currentView = 'sansning_partikelverber';
+    renderSansningPartikelverberView(appDiv, navigate, extraData);
   } else if (viewTarget === 'sansning_sindet' || viewTarget === 'sindets_sansning') {
     appState.currentView = 'sansning_sindet';
     renderSansningSindetView(appDiv, navigate, extraData);

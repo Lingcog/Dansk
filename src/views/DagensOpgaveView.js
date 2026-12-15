@@ -67,9 +67,7 @@ export function renderDagensOpgaveView(container, navigateFn) {
             titleKey: 'grammatikSansningTitle',
             descKey: 'grammatikSansningDesc',
             fallbackTitle: 'Grammatik og min sansning af verden',
-            fallbackDesc: 'Oplev hvordan sproget former virkeligheden: Væren & Stilstand vs. Tilblivelse & Forvandling med interaktive vrimlebilleder.',
-            comingSoon: true,
-            comingSoonLabel: 'Under udvikling',
+            fallbackDesc: 'Forstå dansk grammatik visuelt gennem enkle diagrammer, billeder og korte øvelser.',
             action: () => navigateFn('grammatik_sansning')
         },
         {

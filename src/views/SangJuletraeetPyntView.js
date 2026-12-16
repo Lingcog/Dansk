@@ -672,11 +672,34 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
             margin: 0;
         }
         .jt-assembled-box {
-            background: #0b1220;
-            border: 1.5px solid rgba(56, 189, 248, 0.3);
+            position: sticky;
+            top: 0.65rem;
+            z-index: 20;
+            background: rgba(11, 18, 32, 0.96);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1.5px solid rgba(56, 189, 248, 0.42);
             border-radius: 12px;
             padding: 0.85rem 1rem;
             margin-bottom: 0.9rem;
+            box-shadow: 0 10px 26px rgba(2, 6, 23, 0.55);
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+        .jt-assembled-box.jt-just-updated {
+            border-color: rgba(125, 211, 252, 0.9);
+            box-shadow: 0 10px 28px rgba(14, 165, 233, 0.28);
+        }
+        @media (max-width: 640px) {
+            .jt-assembled-box {
+                top: 0.4rem;
+                padding: 0.7rem 0.85rem;
+                max-height: 42vh;
+                overflow-y: auto;
+            }
+            .jt-assembled-text {
+                font-size: 0.96rem;
+                line-height: 1.5;
+            }
         }
         .jt-assembled-text {
             font-size: 1.05rem;
@@ -1894,6 +1917,10 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
                         b.className = `jt-slot-chip ${idx === cIdx ? `slot-active-${slot.color}` : ''}`;
                     });
                     updateDisplay();
+                    assembledBox.classList.remove('jt-just-updated');
+                    void assembledBox.offsetWidth;
+                    assembledBox.classList.add('jt-just-updated');
+                    setTimeout(() => assembledBox.classList.remove('jt-just-updated'), 450);
                 };
                 group.appendChild(btn);
             });

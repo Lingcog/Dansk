@@ -614,7 +614,7 @@ function injectStyles() {
 // ============================================================================
 // HOVEDKOMPONENT: MIN SPROGSKOLE (8 FANER · 6 MINDMAP-BOKSE · 18 SPROG + RTL)
 // ============================================================================
-export function renderMinSprogskoleView(container, navigateFn) {
+export function renderMinSprogskoleView(container, navigateFn, extraData = {}) {
     injectStyles();
     ensureOrdstillingColorStyles();
     container.innerHTML = '';
@@ -623,11 +623,31 @@ export function renderMinSprogskoleView(container, navigateFn) {
     const MINDMAP_KEY = 'lingcog_min_sprogskole_mm_v1';
     const UDTALE_KEY = 'lingcog_min_sprogskole_udtale_v1';
 
-    let activeTab = 'tab1';
+    const validTabs = ['tab1', 'tab2', 'tab3', 'tab4', 'tab5', 'tab6', 'tab7', 'tab8'];
+    const subParts = String(extraData?.subPath || '').split('/').filter(Boolean).map(p => {
+        try { return decodeURIComponent(p); } catch { return p; }
+    });
+    const findSprogskoleWord = (q) => {
+        if (!q) return null;
+        const norm = String(q).trim().toLowerCase();
+        return WORDS.find(w =>
+            String(w.id || '').toLowerCase() === norm ||
+            String(w.clean || '').toLowerCase() === norm ||
+            String(w.word || '').toLowerCase() === norm ||
+            String(w.num) === norm
+        ) || null;
+    };
+    const sub0 = subParts[0] || '';
+    const sub1 = subParts[1] || '';
+    const sub0Norm = sub0 === 'tab_vrimmel' ? 'tab1' : sub0;
+    const isSub0Tab = validTabs.includes(sub0Norm);
+    const deepWord = findSprogskoleWord(isSub0Tab ? (sub1 || extraData?.focusWord) : (sub0 || extraData?.focusWord));
+
+    let activeTab = isSub0Tab ? sub0Norm : 'tab1';
 
     // Fane 1 state
     let activeFilter = 'all';
-    let selectedWordId = WORDS[0].id;
+    let selectedWordId = deepWord ? deepWord.id : WORDS[0].id;
     let sortIdx = 0;
     let sortScore = 0;
     let sortFeedback = null;
@@ -765,6 +785,12 @@ export function renderMinSprogskoleView(container, navigateFn) {
         viewContainer.innerHTML = '';
         const lang = getLang() || 'da';
         const rtlAttr = isMsRtl(lang) ? ' dir="rtl"' : '';
+        const targetHash = activeTab === 'tab1'
+            ? `#/${lang}/mit_hverdagsliv_sprogskole/tab_vrimmel/${encodeURIComponent(selectedWordId)}`
+            : `#/${lang}/mit_hverdagsliv_sprogskole/${activeTab}`;
+        if (window.location.hash !== targetHash) {
+            history.replaceState(null, '', targetHash);
+        }
 
         // Top bar
         const topBar = document.createElement('div');

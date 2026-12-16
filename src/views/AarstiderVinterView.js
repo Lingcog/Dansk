@@ -991,9 +991,25 @@ export function renderAarstiderVinterView(container, navigateFn, extraData = {})
         { id: 'tab_tryk', icon: '🎯', label: avT('tab_7', lang) }
     ];
 
-    let currentTab = extraData?.subPath && tabs.some(t => t.id === extraData.subPath)
-        ? extraData.subPath
-        : 'tab_vrimmel';
+    const subParts = String(extraData?.subPath || '').split('/').filter(Boolean).map(p => {
+        try { return decodeURIComponent(p); } catch { return p; }
+    });
+    const findVinterWord = (q) => {
+        if (!q) return null;
+        const norm = String(q).trim().toLowerCase();
+        return VINTER_WORDS.find(w =>
+            String(w.id || '').toLowerCase() === norm ||
+            String(w.clean || '').toLowerCase() === norm ||
+            String(w.word || '').toLowerCase() === norm ||
+            String(w.num) === norm
+        ) || null;
+    };
+    const sub0 = subParts[0] || '';
+    const sub1 = subParts[1] || '';
+    const isSub0Tab = tabs.some(t => t.id === sub0);
+    const deepWord = findVinterWord(isSub0Tab ? (sub1 || extraData?.focusWord) : (sub0 || extraData?.focusWord));
+
+    let currentTab = isSub0Tab ? sub0 : 'tab_vrimmel';
 
     const tabsMenu = document.createElement('div');
     tabsMenu.className = 'vinter-tabs';
@@ -1011,10 +1027,19 @@ export function renderAarstiderVinterView(container, navigateFn, extraData = {})
     const panelsHolder = document.createElement('div');
     viewContainer.appendChild(panelsHolder);
 
+    function syncVinterWordUrl(wordObj, push = false) {
+        const curLang = getLang();
+        const slug = wordObj ? `/${encodeURIComponent(wordObj.id)}` : '';
+        const targetHash = `#/${curLang}/mit_hverdagsliv_aarstider/${currentTab}${currentTab === 'tab_vrimmel' ? slug : ''}`;
+        if (window.location.hash !== targetHash) {
+            if (push) history.pushState(null, '', targetHash);
+            else history.replaceState(null, '', targetHash);
+        }
+    }
+
     function switchTab(tabId) {
         currentTab = tabId;
-        const lang = getLang();
-        history.pushState(null, '', `#/${lang}/mit_hverdagsliv_aarstider/${tabId}`);
+        syncVinterWordUrl(tabId === 'tab_vrimmel' ? selectedWord : null, true);
         tabsMenu.querySelectorAll('.vinter-tab-btn').forEach(b => {
             b.classList.toggle('active', b.dataset.tab === tabId);
         });
@@ -1035,7 +1060,7 @@ export function renderAarstiderVinterView(container, navigateFn, extraData = {})
     // =========================================================================
     const panel1 = makePanel('tab_vrimmel');
     let activeFilter = 'alle';
-    let selectedWord = VINTER_WORDS[0];
+    let selectedWord = deepWord || VINTER_WORDS[0];
 
     const card1 = document.createElement('div');
     card1.className = 'vinter-card';
@@ -1102,6 +1127,7 @@ export function renderAarstiderVinterView(container, navigateFn, extraData = {})
                 selectedWord = w;
                 renderWordDetail(w);
                 renderPins();
+                syncVinterWordUrl(w, false);
             };
             pinsLayer.appendChild(btn);
         });
@@ -1118,6 +1144,12 @@ export function renderAarstiderVinterView(container, navigateFn, extraData = {})
 
     renderWordDetail(selectedWord);
     renderPins();
+    if (currentTab === 'tab_vrimmel') {
+        syncVinterWordUrl(selectedWord, false);
+        if (deepWord) {
+            requestAnimationFrame(() => detailBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' }));
+        }
+    }
     panel1.appendChild(card1);
 
     // Ordklasse-sortering i bunden af Fane 1

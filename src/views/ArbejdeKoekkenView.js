@@ -1538,9 +1538,26 @@ export function renderArbejdeKoekkenView(container, navigateFn, extraData = {}) 
     ];
     attachArbejdeEmojiCleaner(viewContainer);
 
-    let currentTab = extraData?.subPath && tabs.some(t => t.id === extraData.subPath)
-        ? extraData.subPath
-        : 'tab_vrimmel';
+    const subParts = String(extraData?.subPath || '').split('/').filter(Boolean).map(p => {
+        try { return decodeURIComponent(p); } catch { return p; }
+    });
+    const findKitchenWord = (q) => {
+        if (!q) return null;
+        const norm = String(q).trim().toLowerCase();
+        return KITCHEN_WORDS.find(w =>
+            String(w.id || '').toLowerCase() === norm ||
+            String(w.clean || '').toLowerCase() === norm ||
+            String(w.word || '').toLowerCase() === norm ||
+            String(w.num) === norm
+        ) || null;
+    };
+    const sub0 = subParts[0] || '';
+    const sub1 = subParts[1] || '';
+    const isSub0Tab = tabs.some(t => t.id === sub0);
+    const deepWord = findKitchenWord(isSub0Tab ? (sub1 || extraData?.focusWord) : (sub0 || extraData?.focusWord));
+
+    let currentTab = isSub0Tab ? sub0 : 'tab_vrimmel';
+    let activeKitchenWord = deepWord || KITCHEN_WORDS[0];
 
     tabs.forEach(t => {
         const btn = document.createElement('button');
@@ -1555,10 +1572,19 @@ export function renderArbejdeKoekkenView(container, navigateFn, extraData = {}) 
     const panelsHolder = document.createElement('div');
     viewContainer.appendChild(panelsHolder);
 
+    function syncKkWordUrl(wordObj, push = false) {
+        const curLang = getLang() || 'da';
+        const slug = wordObj ? `/${encodeURIComponent(wordObj.id)}` : '';
+        const targetHash = `#/${curLang}/mit_hverdagsliv_arbejde_koekken/${currentTab}${currentTab === 'tab_vrimmel' ? slug : ''}`;
+        if (window.location.hash !== targetHash) {
+            if (push) history.pushState(null, '', targetHash);
+            else history.replaceState(null, '', targetHash);
+        }
+    }
+
     function switchTab(tabId) {
         currentTab = tabId;
-        const lang = getLang();
-        history.pushState(null, '', `#/${lang}/mit_hverdagsliv_arbejde_koekken/${tabId}`);
+        syncKkWordUrl(tabId === 'tab_vrimmel' ? activeKitchenWord : null, true);
         tabsMenu.querySelectorAll('.kk-tab-btn').forEach(b => {
             b.classList.toggle('active', b.dataset.tab === tabId);
         });
@@ -1699,7 +1725,9 @@ export function renderArbejdeKoekkenView(container, navigateFn, extraData = {}) 
         spot.textContent = item.num;
         spot.title = `${item.num}. ${item.word} (${CLASS_META[item.wordClass].short})`;
         spot.onclick = () => {
+            activeKitchenWord = item;
             selectWordItem(item);
+            syncKkWordUrl(item, false);
             speakDanish(item.word);
         };
         stage.appendChild(spot);
@@ -1711,13 +1739,21 @@ export function renderArbejdeKoekkenView(container, navigateFn, extraData = {}) 
         pill.style.borderLeft = `3px solid ${CLASS_META[item.wordClass].color}`;
         pill.textContent = `${item.num}. ${item.word}`;
         pill.onclick = () => {
+            activeKitchenWord = item;
             selectWordItem(item);
+            syncKkWordUrl(item, false);
             speakDanish(item.word);
         };
         quickBar.appendChild(pill);
     });
 
-    selectWordItem(KITCHEN_WORDS[0]);
+    selectWordItem(activeKitchenWord);
+    if (currentTab === 'tab_vrimmel') {
+        syncKkWordUrl(activeKitchenWord, false);
+        if (deepWord) {
+            requestAnimationFrame(() => detailBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' }));
+        }
+    }
 
     viewport.appendChild(stage);
     vrimmelCard.appendChild(viewport);

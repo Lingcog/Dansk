@@ -1422,9 +1422,26 @@ export function renderMinBoligView(container, navigateFn, extraData = {}) {
         { id: 'tab_del2_dialog', label: renumberTab(mbT('tab_5', lang), 8) }
     ];
 
-    let currentTab = extraData?.subPath && tabs.some(t => t.id === extraData.subPath)
-        ? extraData.subPath
-        : 'tab_vrimmel';
+    const subParts = String(extraData?.subPath || '').split('/').filter(Boolean).map(p => {
+        try { return decodeURIComponent(p); } catch { return p; }
+    });
+    const findBoligWord = (q) => {
+        if (!q) return null;
+        const norm = String(q).trim().toLowerCase();
+        return BOLIG_WORDS.find(w =>
+            String(w.id || '').toLowerCase() === norm ||
+            String(w.clean || '').toLowerCase() === norm ||
+            String(w.shortLabel || '').toLowerCase() === norm ||
+            String(w.word || '').toLowerCase() === norm ||
+            String(w.num) === norm
+        ) || null;
+    };
+    const sub0 = subParts[0] || '';
+    const sub1 = subParts[1] || '';
+    const isSub0Tab = tabs.some(t => t.id === sub0);
+    const deepWord = findBoligWord(isSub0Tab ? (sub1 || extraData?.focusWord) : (sub0 || extraData?.focusWord));
+
+    let currentTab = isSub0Tab ? sub0 : 'tab_vrimmel';
 
     const tabsMenu = document.createElement('div');
     tabsMenu.className = 'mb-tabs';
@@ -1446,10 +1463,19 @@ export function renderMinBoligView(container, navigateFn, extraData = {}) {
     let refreshMindmapBuilder = null;
     let udtaleTabEl = null;
 
+    function syncBoligWordUrl(wordObj, push = false) {
+        const activeLang = getLang() || 'da';
+        const slug = wordObj ? `/${encodeURIComponent(wordObj.id)}` : '';
+        const targetHash = `#/${activeLang}/mit_hverdagsliv_bolig/${currentTab}${currentTab === 'tab_vrimmel' ? slug : ''}`;
+        if (window.location.hash !== targetHash) {
+            if (push) history.pushState(null, '', targetHash);
+            else history.replaceState(null, '', targetHash);
+        }
+    }
+
     function switchTab(tabId) {
         currentTab = tabId;
-        const activeLang = getLang() || 'da';
-        history.pushState(null, '', `#/${activeLang}/mit_hverdagsliv_bolig/${tabId}`);
+        syncBoligWordUrl(tabId === 'tab_vrimmel' ? selectedWord : null, true);
         tabsMenu.querySelectorAll('.mb-tab-btn').forEach(b => {
             b.classList.toggle('active', b.dataset.tab === tabId);
         });
@@ -1476,7 +1502,7 @@ export function renderMinBoligView(container, navigateFn, extraData = {}) {
     // =========================================================================
     const panel1 = makePanel('tab_vrimmel');
     let activeBoxFilter = 'alle';
-    let selectedWord = BOLIG_WORDS[0];
+    let selectedWord = deepWord || BOLIG_WORDS[0];
     let compactPins = true;
     let showSortDrill = false;
 
@@ -1574,6 +1600,7 @@ export function renderMinBoligView(container, navigateFn, extraData = {}) {
                 selectedWord = w;
                 renderWordDetail(w);
                 renderPegefelter();
+                syncBoligWordUrl(w, false);
             };
             pegefelterLayer.appendChild(btn);
         });
@@ -1590,6 +1617,12 @@ export function renderMinBoligView(container, navigateFn, extraData = {}) {
 
     renderWordDetail(selectedWord);
     renderPegefelter();
+    if (currentTab === 'tab_vrimmel') {
+        syncBoligWordUrl(selectedWord, false);
+        if (deepWord) {
+            requestAnimationFrame(() => detailBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' }));
+        }
+    }
     panel1.appendChild(card1);
 
     // Valgfri 6-Boks Mindmap-sortering (sammenklappet som standard)

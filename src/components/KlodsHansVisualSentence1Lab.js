@@ -926,6 +926,57 @@ function renderCustomDiagram(variant) {
                 <path d="M 150 58 C 150 38, 190 38, 190 64 C 190 80, 174 84, 174 96 C 174 106, 162 112, 154 106" fill="none" stroke="#e2e8f0" stroke-width="3.2" stroke-linecap="round"/>
                 <path d="M 162 62 C 162 52, 178 52, 178 65 C 178 74, 166 76, 166 86" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round"/>
             </svg>`;
+        case 'gr_s1_mere_ikke_set_diag':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <!-- Øje (se / set) -->
+                <path d="M 54 66 Q 130 16, 206 66 Q 130 116, 54 66 Z" fill="rgba(56,189,248,0.14)" stroke="#7dd3fc" stroke-width="3" stroke-linejoin="round"/>
+                <circle cx="130" cy="66" r="20" fill="rgba(56,189,248,0.28)" stroke="#38bdf8" stroke-width="2.6"/>
+                <circle cx="130" cy="66" r="8" fill="#f8fafc"/>
+                <!-- Stort tydeligt rødt kryds hen over øjet -->
+                <line x1="66" y1="24" x2="194" y2="108" stroke="#f87171" stroke-width="4.8" stroke-linecap="round" stroke-opacity="0.9"/>
+                <line x1="194" y1="24" x2="66" y2="108" stroke="#f87171" stroke-width="4.8" stroke-linecap="round" stroke-opacity="0.9"/>
+                <!-- Mærkat -->
+                <text x="130" y="135" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="800">mere har vi ikke set</text>
+            </svg>`;
+        case 'gr_s1_en_dag_diag':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <text x="130" y="34" text-anchor="middle" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">mange dage</text>
+                <!-- Række af 7 dage i kalenderen -->
+                <rect x="24" y="48" width="24" height="28" rx="5" fill="#1e293b" stroke="#475569" stroke-width="1.6"/>
+                <rect x="56" y="48" width="24" height="28" rx="5" fill="#1e293b" stroke="#475569" stroke-width="1.6"/>
+                <rect x="88" y="48" width="24" height="28" rx="5" fill="#1e293b" stroke="#475569" stroke-width="1.6"/>
+                <rect x="120" y="48" width="24" height="28" rx="5" fill="#1e293b" stroke="#475569" stroke-width="1.6"/>
+                <!-- Den ene udvalgte dag (lyser guld op) -->
+                <rect x="150" y="44" width="28" height="36" rx="6" fill="rgba(251,191,36,0.28)" stroke="#fbbf24" stroke-width="2.6"/>
+                <circle cx="164" cy="62" r="5.5" fill="#fde047"/>
+                <rect x="186" y="48" width="24" height="28" rx="5" fill="#1e293b" stroke="#475569" stroke-width="1.6"/>
+                <rect x="218" y="48" width="24" height="28" rx="5" fill="#1e293b" stroke="#475569" stroke-width="1.6"/>
+                <!-- Pil op til den ene dag + mærkat -->
+                <line x1="164" y1="112" x2="164" y2="88" stroke="#fbbf24" stroke-width="2.8" stroke-linecap="round"/>
+                <polygon points="158,92 164,82 170,92" fill="#fbbf24"/>
+                <text x="164" y="132" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="800">én dag</text>
+            </svg>`;
+        case 'gr_s1_lyttede_ikke_diag':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <!-- Indkommende lydbølger mod øret -->
+                <path d="M 62 48 A 24 24 0 0 1 62 84" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round"/>
+                <path d="M 80 39 A 35 35 0 0 1 80 93" fill="none" stroke="#7dd3fc" stroke-width="2.6" stroke-linecap="round"/>
+                <path d="M 98 32 A 44 44 0 0 1 98 100" fill="none" stroke="#bae6fd" stroke-width="2.8" stroke-linecap="round"/>
+                <!-- Pil ind mod øret -->
+                <path d="M 112 66 L 132 66" stroke="#7ec4ce" stroke-width="2.4" stroke-linecap="round"/>
+                <polygon points="128,60 138,66 128,72" fill="#7ec4ce"/>
+                <!-- Minimalistisk øre -->
+                <path d="M 150 50 C 150 32, 188 32, 188 56 C 188 71, 173 75, 173 86 C 173 95, 162 101, 154 95" fill="none" stroke="#e2e8f0" stroke-width="3" stroke-linecap="round"/>
+                <path d="M 162 54 C 162 45, 176 45, 176 57 C 176 65, 166 67, 166 76" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+                <!-- Stort tydeligt kryds hen over -->
+                <line x1="56" y1="24" x2="202" y2="106" stroke="#f87171" stroke-width="4.5" stroke-linecap="round" stroke-opacity="0.88"/>
+                <line x1="202" y1="24" x2="56" y2="106" stroke="#f87171" stroke-width="4.5" stroke-linecap="round" stroke-opacity="0.88"/>
+                <!-- Mærkat -->
+                <text x="130" y="134" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800">lyttede ikke</text>
+            </svg>`;
         case 'gr_hoere_mute':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
                 <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
@@ -978,34 +1029,27 @@ function renderCustomDiagram(variant) {
         case 'gr_igen_repeat':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
                 <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
-                <circle cx="76" cy="84" r="18" fill="rgba(148,163,184,0.18)" stroke="#94a3b8" stroke-width="2.2"/>
-                <text x="76" y="89" text-anchor="middle" fill="#cbd5e1" font-size="13" font-weight="800">1</text>
-                <circle cx="184" cy="84" r="22" fill="rgba(56,189,248,0.28)" stroke="#38bdf8" stroke-width="3"/>
-                <text x="184" y="90" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="900">2</text>
-                <path d="M 88 60 Q 130 16, 174 56" fill="none" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round"/>
-                <polygon points="165,58 180,62 175,46" fill="#38bdf8"/>
-                <path d="M 170 108 Q 130 138, 92 108" fill="none" stroke="#7dd3fc" stroke-width="2.2" stroke-dasharray="4 4" stroke-linecap="round"/>
-                <polygon points="98,104 86,105 93,115" fill="#7dd3fc"/>
+                <circle cx="76" cy="76" r="18" fill="rgba(148,163,184,0.18)" stroke="#94a3b8" stroke-width="2.2"/>
+                <text x="76" y="81" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800">1</text>
+                <circle cx="184" cy="76" r="22" fill="rgba(56,189,248,0.28)" stroke="#38bdf8" stroke-width="3"/>
+                <text x="184" y="82" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="900">2</text>
+                <path d="M 88 52 Q 130 10, 174 48" fill="none" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round"/>
+                <polygon points="165,50 180,54 175,38" fill="#38bdf8"/>
+                <path d="M 170 100 Q 130 124, 92 100" fill="none" stroke="#7dd3fc" stroke-width="2.2" stroke-dasharray="4 4" stroke-linecap="round"/>
+                <polygon points="98,96 86,97 93,107" fill="#7dd3fc"/>
+                <text x="130" y="140" text-anchor="middle" fill="#7dd3fc" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800">igen</text>
             </svg>`;
         case 'gr_pronoun_det_den':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
                 <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
-                <!-- Række 1: et træ <- det -->
-                <rect x="20" y="22" width="84" height="42" rx="10" fill="rgba(74,222,128,0.18)" stroke="#4ade80" stroke-width="2"/>
-                <polygon points="40,32 30,52 50,52" fill="#4ade80"/>
-                <text x="74" y="47" text-anchor="middle" fill="#bbf7d0" font-size="12" font-weight="800">et træ</text>
-                <path d="M 164 43 L 114 43" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/>
-                <polygon points="118,37 106,43 118,49" fill="#7dd3fc"/>
-                <rect x="168" y="22" width="72" height="42" rx="10" fill="rgba(56,189,248,0.28)" stroke="#38bdf8" stroke-width="2.5"/>
-                <text x="204" y="48" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="900">det</text>
-                <!-- Række 2: en stjerne <- den -->
-                <rect x="20" y="84" width="84" height="42" rx="10" fill="rgba(251,191,36,0.18)" stroke="#fbbf24" stroke-width="2"/>
-                <polygon points="39,94 42,102 50,102 44,107 46,115 39,110 32,115 34,107 28,102 36,102" fill="#fbbf24"/>
-                <text x="76" y="109" text-anchor="middle" fill="#fef08a" font-size="11.5" font-weight="800">en gave</text>
-                <path d="M 164 105 L 114 105" stroke="#c084fc" stroke-width="3" stroke-linecap="round"/>
-                <polygon points="118,99 106,105 118,111" fill="#c084fc"/>
-                <rect x="168" y="84" width="72" height="42" rx="10" fill="rgba(168,85,247,0.28)" stroke="#c084fc" stroke-width="2.5"/>
-                <text x="204" y="110" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="900">den</text>
+                <!-- Kun: et træ <- det -->
+                <rect x="20" y="50" width="92" height="50" rx="11" fill="rgba(74,222,128,0.18)" stroke="#4ade80" stroke-width="2.2"/>
+                <polygon points="42,62 31,86 53,86" fill="#4ade80"/>
+                <text x="80" y="80" text-anchor="middle" fill="#bbf7d0" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800">et træ</text>
+                <path d="M 164 75 L 122 75" stroke="#7dd3fc" stroke-width="3.2" stroke-linecap="round"/>
+                <polygon points="126,69 114,75 126,81" fill="#7dd3fc"/>
+                <rect x="168" y="50" width="72" height="50" rx="11" fill="rgba(56,189,248,0.28)" stroke="#38bdf8" stroke-width="2.5"/>
+                <text x="204" y="81" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="900">det</text>
             </svg>`;
         case 'gr_helt_oppe_toppen':
             return `<svg viewBox="0 0 260 92" class="kh-pure-diagram" style="margin-top:0.45rem; aspect-ratio:auto; height:88px;" aria-hidden="true">
@@ -1042,19 +1086,20 @@ function renderCustomDiagram(variant) {
         case 'gr_straale':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
                 <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
-                <circle cx="130" cy="75" r="46" fill="rgba(251,191,36,0.14)"/>
-                <circle cx="130" cy="75" r="26" fill="rgba(251,191,36,0.32)"/>
-                <polygon points="130,44 138,65 160,65 142,78 149,100 130,87 111,100 118,78 100,65 122,65" fill="#fbbf24" stroke="#fef08a" stroke-width="2"/>
-                <g stroke="#fde047" stroke-width="3" stroke-linecap="round">
-                    <line x1="130" y1="12" x2="130" y2="30"/>
-                    <line x1="130" y1="120" x2="130" y2="138"/>
-                    <line x1="62" y1="75" x2="84" y2="75"/>
-                    <line x1="176" y1="75" x2="198" y2="75"/>
-                    <line x1="82" y1="30" x2="96" y2="44"/>
-                    <line x1="164" y1="106" x2="178" y2="120"/>
-                    <line x1="178" y1="30" x2="164" y2="44"/>
-                    <line x1="96" y1="106" x2="82" y2="120"/>
+                <circle cx="130" cy="66" r="42" fill="rgba(251,191,36,0.14)"/>
+                <circle cx="130" cy="66" r="24" fill="rgba(251,191,36,0.32)"/>
+                <polygon points="130,38 137,57 157,57 141,69 147,89 130,77 113,89 119,69 103,57 123,57" fill="#fbbf24" stroke="#fef08a" stroke-width="2"/>
+                <g stroke="#fde047" stroke-width="2.8" stroke-linecap="round">
+                    <line x1="130" y1="10" x2="130" y2="26"/>
+                    <line x1="130" y1="106" x2="130" y2="118"/>
+                    <line x1="68" y1="66" x2="88" y2="66"/>
+                    <line x1="172" y1="66" x2="192" y2="66"/>
+                    <line x1="86" y1="24" x2="98" y2="36"/>
+                    <line x1="162" y1="96" x2="174" y2="108"/>
+                    <line x1="174" y1="24" x2="162" y2="36"/>
+                    <line x1="98" y1="96" x2="86" y2="108"/>
                 </g>
+                <text x="130" y="140" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800">stråle</text>
             </svg>`;
         case 'gr_de_ref_piger':
             return `<svg viewBox="0 0 260 66" class="kh-pure-diagram" style="margin-top:0.45rem; aspect-ratio:auto; height:64px;" aria-hidden="true">
@@ -1086,76 +1131,84 @@ function renderCustomDiagram(variant) {
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
                 <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
                 <!-- Trin 1: Neutral -->
-                <circle cx="52" cy="96" r="18" fill="rgba(148,163,184,0.15)" stroke="#64748b" stroke-width="2"/>
-                <circle cx="46" cy="92" r="2" fill="#94a3b8"/><circle cx="58" cy="92" r="2" fill="#94a3b8"/>
-                <line x1="46" y1="103" x2="58" y2="103" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="52" cy="88" r="18" fill="rgba(148,163,184,0.15)" stroke="#64748b" stroke-width="2"/>
+                <circle cx="46" cy="84" r="2" fill="#94a3b8"/><circle cx="58" cy="84" r="2" fill="#94a3b8"/>
+                <line x1="46" y1="95" x2="58" y2="95" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
                 <!-- Trin 2: Glad -->
-                <circle cx="122" cy="82" r="22" fill="rgba(74,222,128,0.18)" stroke="#4ade80" stroke-width="2.2"/>
-                <circle cx="115" cy="77" r="2.5" fill="#86efac"/><circle cx="129" cy="77" r="2.5" fill="#86efac"/>
-                <path d="M 113 88 Q 122 97, 131 88" fill="none" stroke="#86efac" stroke-width="2.4" stroke-linecap="round"/>
+                <circle cx="122" cy="76" r="22" fill="rgba(74,222,128,0.18)" stroke="#4ade80" stroke-width="2.2"/>
+                <circle cx="115" cy="71" r="2.5" fill="#86efac"/><circle cx="129" cy="71" r="2.5" fill="#86efac"/>
+                <path d="M 113 82 Q 122 91, 131 82" fill="none" stroke="#86efac" stroke-width="2.4" stroke-linecap="round"/>
+                <text x="122" y="138" text-anchor="middle" fill="#86efac" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">glad</text>
                 <!-- Trin 3: Vidunderligt! (maksimal glæde + stjerner) -->
-                <circle cx="198" cy="66" r="30" fill="rgba(251,191,36,0.28)" stroke="#fbbf24" stroke-width="3"/>
-                <circle cx="188" cy="58" r="3.2" fill="#fef08a"/><circle cx="208" cy="58" r="3.2" fill="#fef08a"/>
-                <path d="M 184 72 Q 198 88, 212 72 Z" fill="#fde047"/>
-                <polygon points="198,14 201,22 209,22 203,26 205,34 198,29 191,34 193,26 187,22 195,22" fill="#fbbf24"/>
-                <polygon points="236,36 238,42 244,42 239,45 241,51 236,47 231,51 233,45 228,42 234,42" fill="#7dd3fc"/>
-                <path d="M 74 96 L 94 86 M 148 78 L 162 72" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 2"/>
+                <circle cx="198" cy="64" r="28" fill="rgba(251,191,36,0.28)" stroke="#fbbf24" stroke-width="3"/>
+                <circle cx="188" cy="56" r="3" fill="#fef08a"/><circle cx="208" cy="56" r="3" fill="#fef08a"/>
+                <path d="M 184 70 Q 198 85, 212 70 Z" fill="#fde047"/>
+                <polygon points="198,12 201,20 209,20 203,24 205,32 198,27 191,32 193,24 187,20 195,20" fill="#fbbf24"/>
+                <polygon points="236,34 238,40 244,40 239,43 241,49 236,45 231,49 233,43 228,40 234,40" fill="#7dd3fc"/>
+                <path d="M 74 88 L 94 80 M 148 72 L 164 68" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 2"/>
+                <text x="198" y="138" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">vidunderligt!</text>
             </svg>`;
         case 'gr_ryste':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
                 <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
-                <polygon points="130,28 106,68 118,68 96,106 164,106 142,68 154,68" fill="rgba(74,222,128,0.3)" stroke="#4ade80" stroke-width="2.4"/>
-                <line x1="130" y1="106" x2="130" y2="124" stroke="#86efac" stroke-width="4" stroke-linecap="round"/>
+                <polygon points="130,20 106,58 118,58 96,94 164,94 142,58 154,58" fill="rgba(74,222,128,0.3)" stroke="#4ade80" stroke-width="2.4"/>
+                <line x1="130" y1="94" x2="130" y2="110" stroke="#86efac" stroke-width="4" stroke-linecap="round"/>
                 <!-- Ryste-buer venstre -->
-                <path d="M 86 48 Q 74 72, 84 96" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
-                <path d="M 70 42 Q 56 72, 68 102" fill="none" stroke="#7dd3fc" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round"/>
+                <path d="M 86 40 Q 74 64, 84 86" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+                <path d="M 70 34 Q 56 64, 68 92" fill="none" stroke="#7dd3fc" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round"/>
                 <!-- Ryste-buer højre -->
-                <path d="M 174 48 Q 186 72, 176 96" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
-                <path d="M 190 42 Q 204 72, 192 102" fill="none" stroke="#7dd3fc" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round"/>
+                <path d="M 174 40 Q 186 64, 176 86" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+                <path d="M 190 34 Q 204 64, 192 92" fill="none" stroke="#7dd3fc" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round"/>
                 <!-- Dobbeltpil frem og tilbage -->
-                <path d="M 96 136 L 164 136" stroke="#fbbf24" stroke-width="2.5"/>
-                <polygon points="100,131 90,136 100,141" fill="#fbbf24"/>
-                <polygon points="160,131 170,136 160,141" fill="#fbbf24"/>
+                <path d="M 96 120 L 164 120" stroke="#fbbf24" stroke-width="2.5"/>
+                <polygon points="100,115 90,120 100,125" fill="#fbbf24"/>
+                <polygon points="160,115 170,120 160,125" fill="#fbbf24"/>
+                <text x="130" y="142" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">rystede</text>
             </svg>`;
         case 'gr_ondt':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
                 <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
                 <!-- Brændende gnist / smerte-stjerne -->
-                <polygon points="94,32 104,58 130,52 110,72 132,92 104,88 94,116 84,88 56,92 78,72 58,52 84,58" fill="rgba(239,68,68,0.35)" stroke="#ef4444" stroke-width="2.6"/>
-                <circle cx="94" cy="74" r="10" fill="#fbbf24"/>
+                <polygon points="94,24 104,50 130,44 110,64 132,84 104,80 94,108 84,80 56,84 78,64 58,44 84,50" fill="rgba(239,68,68,0.35)" stroke="#ef4444" stroke-width="2.6"/>
+                <circle cx="94" cy="66" r="10" fill="#fbbf24"/>
                 <!-- Smerte-ansigt (Av!) -->
-                <circle cx="188" cy="76" r="30" fill="rgba(239,68,68,0.16)" stroke="#f87171" stroke-width="2.5"/>
-                <path d="M 174 66 L 182 72 L 174 78" fill="none" stroke="#fca5a5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M 202 66 L 194 72 L 202 78" fill="none" stroke="#fca5a5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M 176 92 Q 188 82, 200 92" fill="none" stroke="#fca5a5" stroke-width="2.8" stroke-linecap="round"/>
+                <circle cx="188" cy="68" r="28" fill="rgba(239,68,68,0.16)" stroke="#f87171" stroke-width="2.5"/>
+                <path d="M 174 58 L 182 64 L 174 70" fill="none" stroke="#fca5a5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M 202 58 L 194 64 L 202 70" fill="none" stroke="#fca5a5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M 176 84 Q 188 74, 200 84" fill="none" stroke="#fca5a5" stroke-width="2.8" stroke-linecap="round"/>
+                <text x="140" y="138" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800">ondt!</text>
             </svg>`;
         case 'gr_pludselig':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
                 <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
                 <!-- Rolig linje -->
-                <line x1="22" y1="88" x2="146" y2="88" stroke="#64748b" stroke-width="3" stroke-dasharray="6 5" stroke-linecap="round"/>
-                <circle cx="48" cy="88" r="5" fill="#94a3b8"/>
-                <circle cx="96" cy="88" r="5" fill="#94a3b8"/>
+                <line x1="22" y1="80" x2="146" y2="80" stroke="#64748b" stroke-width="3" stroke-dasharray="6 5" stroke-linecap="round"/>
+                <circle cx="48" cy="80" r="5" fill="#94a3b8"/>
+                <circle cx="96" cy="80" r="5" fill="#94a3b8"/>
+                <text x="76" y="136" text-anchor="middle" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">rolig</text>
                 <!-- Skarpt lyn / pludseligt udbrud -->
-                <polygon points="178,22 152,78 176,78 164,128 212,64 186,64" fill="#fbbf24" stroke="#fef08a" stroke-width="2.2" stroke-linejoin="round"/>
-                <circle cx="222" cy="40" r="5" fill="#f87171"/>
-                <line x1="222" y1="54" x2="222" y2="90" stroke="#f87171" stroke-width="4.5" stroke-linecap="round"/>
-                <circle cx="222" cy="104" r="3.5" fill="#f87171"/>
+                <polygon points="178,18 152,72 176,72 164,118 212,58 186,58" fill="#fbbf24" stroke="#fef08a" stroke-width="2.2" stroke-linejoin="round"/>
+                <circle cx="222" cy="36" r="5" fill="#f87171"/>
+                <line x1="222" y1="50" x2="222" y2="84" stroke="#f87171" stroke-width="4.5" stroke-linecap="round"/>
+                <circle cx="222" cy="96" r="3.5" fill="#f87171"/>
+                <text x="190" y="136" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">pludselig!</text>
             </svg>`;
         case 'gr_stille_lyd_ring':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
                 <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
                 <!-- Venstre (nedtonet): Larm / tale -->
                 <g opacity="0.38">
-                    <polygon points="34,66 48,66 62,52 62,98 48,84 34,84" fill="#94a3b8"/>
-                    <path d="M 72 62 Q 82 75, 72 88" fill="none" stroke="#94a3b8" stroke-width="2.5"/>
-                    <path d="M 82 52 Q 96 75, 82 98" fill="none" stroke="#94a3b8" stroke-width="2.5"/>
+                    <polygon points="34,58 48,58 62,44 62,90 48,76 34,76" fill="#94a3b8"/>
+                    <path d="M 72 54 Q 82 67, 72 80" fill="none" stroke="#94a3b8" stroke-width="2.5"/>
+                    <path d="M 82 44 Q 96 67, 82 90" fill="none" stroke="#94a3b8" stroke-width="2.5"/>
                 </g>
+                <text x="62" y="136" text-anchor="middle" fill="#64748b" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">lyd</text>
                 <!-- Højre (FREMHÆVET MED TYDELIG RING): Helt stille / 0 lyd -->
-                <circle cx="178" cy="75" r="46" fill="rgba(56,189,248,0.16)" stroke="#38bdf8" stroke-width="4"/>
-                <polygon points="150,66 164,66 178,52 178,98 164,84 150,84" fill="#7dd3fc"/>
-                <line x1="190" y1="62" x2="210" y2="88" stroke="#f87171" stroke-width="4" stroke-linecap="round"/>
-                <line x1="210" y1="62" x2="190" y2="88" stroke="#f87171" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="178" cy="67" r="42" fill="rgba(56,189,248,0.16)" stroke="#38bdf8" stroke-width="3.6"/>
+                <polygon points="152,58 164,58 176,46 176,88 164,76 152,76" fill="#7dd3fc"/>
+                <line x1="188" y1="54" x2="206" y2="80" stroke="#f87171" stroke-width="4" stroke-linecap="round"/>
+                <line x1="206" y1="54" x2="188" y2="80" stroke="#f87171" stroke-width="4" stroke-linecap="round"/>
+                <text x="178" y="136" text-anchor="middle" fill="#7dd3fc" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">stille (ingen lyd)</text>
             </svg>`;
         case 'gr_jublede_loud':
             return `<svg viewBox="0 0 260 88" class="kh-pure-diagram" style="margin-top:0.45rem; aspect-ratio:auto; height:84px;" aria-hidden="true">
@@ -1179,15 +1232,16 @@ function renderCustomDiagram(variant) {
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
                 <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
                 <!-- Grantræ i fuldstændig ro -->
-                <polygon points="130,22 106,62 118,62 96,100 164,100 142,62 154,62" fill="rgba(74,222,128,0.3)" stroke="#4ade80" stroke-width="2.4"/>
-                <line x1="130" y1="100" x2="130" y2="114" stroke="#86efac" stroke-width="4"/>
-                <line x1="74" y1="114" x2="186" y2="114" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
+                <polygon points="130,16 106,54 118,54 96,90 164,90 142,54 154,54" fill="rgba(74,222,128,0.3)" stroke="#4ade80" stroke-width="2.4"/>
+                <line x1="130" y1="90" x2="130" y2="104" stroke="#86efac" stroke-width="4"/>
+                <line x1="74" y1="104" x2="186" y2="104" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
                 <!-- Overstreget bevægelsespil = INGEN BEVÆGELSE -->
-                <path d="M 88 132 L 172 132" stroke="#94a3b8" stroke-width="2.4"/>
-                <polygon points="94,127 82,132 94,137" fill="#94a3b8"/>
-                <polygon points="166,127 178,132 166,137" fill="#94a3b8"/>
-                <line x1="112" y1="120" x2="148" y2="144" stroke="#ef4444" stroke-width="4" stroke-linecap="round"/>
-                <line x1="148" y1="120" x2="112" y2="144" stroke="#ef4444" stroke-width="4" stroke-linecap="round"/>
+                <path d="M 88 120 L 172 120" stroke="#94a3b8" stroke-width="2.4"/>
+                <polygon points="94,115 82,120 94,125" fill="#94a3b8"/>
+                <polygon points="166,115 178,120 166,125" fill="#94a3b8"/>
+                <line x1="112" y1="110" x2="148" y2="130" stroke="#ef4444" stroke-width="3.6" stroke-linecap="round"/>
+                <line x1="148" y1="110" x2="112" y2="130" stroke="#ef4444" stroke-width="3.6" stroke-linecap="round"/>
+                <text x="130" y="145" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">helt stille</text>
             </svg>`;
         case 'gr_i_morgen_future':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
@@ -1210,22 +1264,34 @@ function renderCustomDiagram(variant) {
                 <!-- 1: Fin -->
                 <rect x="24" y="76" width="56" height="48" rx="8" fill="rgba(148,163,184,0.16)" stroke="#64748b" stroke-width="2"/>
                 <polygon points="52,86 55,94 63,94 57,99 59,107 52,102 45,107 47,99 41,94 49,94" fill="#cbd5e1"/>
-                <text x="52" y="140" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-weight="800">fin</text>
+                <text x="52" y="141" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">fin</text>
                 <!-- Pil -->
                 <path d="M 86 96 L 98 86" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
                 <!-- 2: Finere -->
                 <rect x="102" y="54" width="56" height="70" rx="8" fill="rgba(56,189,248,0.2)" stroke="#38bdf8" stroke-width="2.5"/>
                 <polygon points="120,76 123,84 131,84 125,89 127,97 120,92 113,97 115,89 109,84 117,84" fill="#7dd3fc"/>
                 <polygon points="142,64 145,72 153,72 147,77 149,85 142,80 135,85 137,77 131,72 139,72" fill="#7dd3fc"/>
-                <text x="130" y="140" text-anchor="middle" fill="#7dd3fc" font-size="9.5" font-weight="900">finere</text>
+                <text x="130" y="141" text-anchor="middle" fill="#7dd3fc" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="900">finere</text>
                 <!-- Pil -->
                 <path d="M 164 76 L 176 62" stroke="#fbbf24" stroke-width="2.8" stroke-linecap="round"/>
-                <!-- 3: Endnu finere! -->
+                <!-- 3: Finest -->
                 <rect x="180" y="26" width="60" height="98" rx="8" fill="rgba(251,191,36,0.24)" stroke="#fbbf24" stroke-width="3"/>
                 <polygon points="210,36 213,44 221,44 215,49 217,57 210,52 203,57 205,49 199,44 207,44" fill="#fbbf24"/>
                 <polygon points="198,66 201,74 209,74 203,79 205,87 198,82 191,87 193,79 187,74 195,74" fill="#fde047"/>
                 <polygon points="222,66 225,74 233,74 227,79 229,87 222,82 215,87 217,79 211,74 219,74" fill="#fde047"/>
-                <text x="210" y="140" text-anchor="middle" fill="#fef08a" font-size="9.5" font-weight="900">endnu finere</text>
+                <text x="210" y="141" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="900">finest</text>
+            </svg>`;
+        case 'gr_s2_hundrede_lys':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <!-- Samme mængdediagram som i "hængte" (2x3 farvede prikker) -->
+                <circle cx="84" cy="48" r="12" fill="#f87171"/>
+                <circle cx="130" cy="48" r="12" fill="#fbbf24"/>
+                <circle cx="176" cy="48" r="12" fill="#4ade80"/>
+                <circle cx="84" cy="88" r="12" fill="#fbbf24"/>
+                <circle cx="130" cy="88" r="12" fill="#7dd3fc"/>
+                <circle cx="176" cy="88" r="12" fill="#f87171"/>
+                <text x="130" y="134" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="900">100 lys</text>
             </svg>`;
         case 'gr_slet_ikke_x':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
@@ -1246,19 +1312,22 @@ function renderCustomDiagram(variant) {
         case 'gr_eller_valg':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
                 <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
-                <!-- Valg mellem 2 ting (gaffel-pil + ?) -->
-                <circle cx="44" cy="75" r="14" fill="rgba(56,189,248,0.22)" stroke="#38bdf8" stroke-width="2.5"/>
-                <text x="44" y="81" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="900">?</text>
-                <path d="M 60 72 Q 108 42, 162 42" fill="none" stroke="#fbbf24" stroke-width="3.2" stroke-linecap="round"/>
-                <polygon points="156,35 170,42 156,49" fill="#fbbf24"/>
-                <path d="M 60 78 Q 108 108, 162 108" fill="none" stroke="#4ade80" stroke-width="3.2" stroke-linecap="round"/>
-                <polygon points="156,101 170,108 156,115" fill="#4ade80"/>
+                <!-- Valg mellem 2 ting (gaffel-pil + eller) -->
+                <circle cx="38" cy="75" r="14" fill="rgba(56,189,248,0.22)" stroke="#38bdf8" stroke-width="2.5"/>
+                <text x="38" y="81" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="900">?</text>
+                <path d="M 54 71 Q 100 42, 152 42" fill="none" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+                <polygon points="146,35 160,42 146,49" fill="#fbbf24"/>
+                <path d="M 54 79 Q 100 108, 152 108" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+                <polygon points="146,101 160,108 146,115" fill="#4ade80"/>
+                <text x="108" y="80" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800">eller</text>
                 <!-- Mulighed A (sol) -->
-                <circle cx="204" cy="42" r="20" fill="rgba(251,191,36,0.25)" stroke="#fbbf24" stroke-width="2.5"/>
-                <circle cx="204" cy="42" r="8" fill="#fde047"/>
-                <!-- Mulighed B (luft / blad) -->
-                <rect x="184" y="88" width="40" height="40" rx="10" fill="rgba(74,222,128,0.22)" stroke="#4ade80" stroke-width="2.5"/>
-                <circle cx="204" cy="108" r="8" fill="#86efac"/>
+                <rect x="166" y="22" width="78" height="40" rx="12" fill="rgba(251,191,36,0.2)" stroke="#fbbf24" stroke-width="2"/>
+                <circle cx="186" cy="42" r="7" fill="#fde047"/>
+                <text x="218" y="46" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">sol</text>
+                <!-- Mulighed B (luft) -->
+                <rect x="166" y="88" width="78" height="40" rx="12" fill="rgba(74,222,128,0.18)" stroke="#4ade80" stroke-width="2"/>
+                <path d="M 178 108 Q 186 102, 194 108" fill="none" stroke="#7dd3fc" stroke-width="2.4" stroke-linecap="round"/>
+                <text x="218" y="112" text-anchor="middle" fill="#bbf7d0" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">luft</text>
             </svg>`;
         case 'gr_hvad_sker_der_saa':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
@@ -1319,130 +1388,152 @@ function renderCustomDiagram(variant) {
                 <ellipse cx="220" cy="92" rx="7" ry="5" transform="rotate(-18 220 92)" fill="#4ade80"/>
                 <line x1="226" y1="90" x2="226" y2="62" stroke="#4ade80" stroke-width="2.8"/>
                 <path d="M 226 62 Q 238 66, 236 76" fill="none" stroke="#4ade80" stroke-width="2.8" stroke-linecap="round"/>
+                <text x="166" y="138" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="800">julesange</text>
             </svg>`;
         case 'gr_naeste_morgen':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
                 <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
                 <!-- Aften/nat (måne) til venstre -->
-                <rect x="16" y="24" width="88" height="102" rx="10" fill="rgba(30,41,59,0.7)" stroke="#475569" stroke-width="2"/>
-                <path d="M 64 52 A 16 16 0 1 0 76 76 A 12 12 0 1 1 64 52 Z" fill="#94a3b8"/>
-                <circle cx="40" cy="52" r="2" fill="#cbd5e1"/><circle cx="82" cy="48" r="2" fill="#cbd5e1"/>
+                <rect x="16" y="18" width="88" height="110" rx="10" fill="rgba(30,41,59,0.7)" stroke="#475569" stroke-width="2"/>
+                <path d="M 64 44 A 16 16 0 1 0 76 68 A 12 12 0 1 1 64 44 Z" fill="#94a3b8"/>
+                <circle cx="40" cy="44" r="2" fill="#cbd5e1"/><circle cx="82" cy="40" r="2" fill="#cbd5e1"/>
+                <text x="60" y="114" text-anchor="middle" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">nat</text>
                 <!-- Pil til næste morgen -->
-                <line x1="110" y1="75" x2="140" y2="75" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round"/>
-                <polygon points="136,68 148,75 136,82" fill="#38bdf8"/>
+                <line x1="110" y1="73" x2="140" y2="73" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round"/>
+                <polygon points="136,66 148,73 136,80" fill="#38bdf8"/>
                 <!-- Næste morgen (solopgang) til højre -->
-                <rect x="154" y="24" width="90" height="102" rx="10" fill="rgba(251,191,36,0.16)" stroke="#fbbf24" stroke-width="2.5"/>
-                <line x1="168" y1="88" x2="230" y2="88" stroke="#fbbf24" stroke-width="2.2"/>
-                <path d="M 181 88 A 18 18 0 0 1 217 88 Z" fill="#fbbf24"/>
-                <line x1="199" y1="52" x2="199" y2="62" stroke="#fde047" stroke-width="2.4" stroke-linecap="round"/>
-                <line x1="176" y1="62" x2="183" y2="68" stroke="#fde047" stroke-width="2.4" stroke-linecap="round"/>
-                <line x1="222" y1="62" x2="215" y2="68" stroke="#fde047" stroke-width="2.4" stroke-linecap="round"/>
+                <rect x="154" y="18" width="90" height="110" rx="10" fill="rgba(251,191,36,0.16)" stroke="#fbbf24" stroke-width="2.5"/>
+                <line x1="168" y1="80" x2="230" y2="80" stroke="#fbbf24" stroke-width="2.2"/>
+                <path d="M 181 80 A 18 18 0 0 1 217 80 Z" fill="#fbbf24"/>
+                <line x1="199" y1="44" x2="199" y2="54" stroke="#fde047" stroke-width="2.4" stroke-linecap="round"/>
+                <line x1="176" y1="54" x2="183" y2="60" stroke="#fde047" stroke-width="2.4" stroke-linecap="round"/>
+                <line x1="222" y1="54" x2="215" y2="60" stroke="#fde047" stroke-width="2.4" stroke-linecap="round"/>
+                <text x="199" y="114" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">næste morgen</text>
             </svg>`;
         case 'gr_trae_taenke_spm':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
                 <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
                 <!-- Grantræ til venstre -->
-                <polygon points="62,56 42,96 52,96 34,128 90,128 72,96 82,96" fill="rgba(74,222,128,0.34)" stroke="#4ade80" stroke-width="2.2"/>
-                <line x1="62" y1="128" x2="62" y2="140" stroke="#86efac" stroke-width="3.5"/>
+                <polygon points="60,44 42,80 51,80 34,112 86,112 69,80 78,80" fill="rgba(74,222,128,0.34)" stroke="#4ade80" stroke-width="2.2"/>
+                <line x1="60" y1="112" x2="60" y2="122" stroke="#86efac" stroke-width="3.5"/>
+                <text x="60" y="140" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">tænkte</text>
                 <!-- Tankeboble med stort spørgsmålstegn -->
-                <circle cx="98" cy="86" r="4" fill="#cbd5e1"/>
-                <circle cx="112" cy="74" r="6" fill="#e2e8f0"/>
-                <rect x="128" y="24" width="106" height="78" rx="34" fill="rgba(56,189,248,0.16)" stroke="#7dd3fc" stroke-width="2.8"/>
-                <text x="181" y="79" text-anchor="middle" fill="#fde047" font-size="46" font-weight="900">?</text>
+                <circle cx="96" cy="78" r="4" fill="#cbd5e1"/>
+                <circle cx="110" cy="66" r="6" fill="#e2e8f0"/>
+                <rect x="124" y="18" width="116" height="82" rx="32" fill="rgba(56,189,248,0.16)" stroke="#7dd3fc" stroke-width="2.6"/>
+                <text x="182" y="72" text-anchor="middle" fill="#fde047" font-family="system-ui, -apple-system, sans-serif" font-size="42" font-weight="900">?</text>
+                <text x="182" y="124" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">Hvad betyder det?</text>
             </svg>`;
         case 'gr_hvem_er_du':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
                 <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
                 <!-- Spørger (lille prik) peger på ukendt person/væsen med ? -->
-                <circle cx="48" cy="96" r="12" fill="rgba(148,163,184,0.3)" stroke="#cbd5e1" stroke-width="2.2"/>
-                <line x1="68" y1="88" x2="124" y2="76" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
-                <polygon points="118,70 132,74 121,84" fill="#38bdf8"/>
+                <circle cx="48" cy="84" r="12" fill="rgba(148,163,184,0.3)" stroke="#cbd5e1" stroke-width="2.2"/>
+                <line x1="68" y1="76" x2="124" y2="66" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
+                <polygon points="118,60 132,64 121,74" fill="#38bdf8"/>
                 <!-- Ukendt figur med stort ? -->
-                <circle cx="182" cy="54" r="24" fill="rgba(251,191,36,0.18)" stroke="#fbbf24" stroke-width="2.6"/>
-                <path d="M 146 124 C 146 92, 218 92, 218 124" fill="rgba(251,191,36,0.14)" stroke="#fbbf24" stroke-width="2.6" stroke-linecap="round"/>
-                <text x="182" y="64" text-anchor="middle" fill="#fde047" font-size="28" font-weight="900">?</text>
+                <circle cx="182" cy="46" r="22" fill="rgba(251,191,36,0.18)" stroke="#fbbf24" stroke-width="2.6"/>
+                <path d="M 148 110 C 148 80, 216 80, 216 110" fill="rgba(251,191,36,0.14)" stroke="#fbbf24" stroke-width="2.6" stroke-linecap="round"/>
+                <text x="182" y="55" text-anchor="middle" fill="#fde047" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="900">?</text>
+                <text x="130" y="138" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="800">Hvem er du?</text>
             </svg>`;
         case 'gr_hvor_fra':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
                 <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
                 <!-- Ukendt oprindelsessted (?) -->
-                <rect x="22" y="40" width="70" height="70" rx="14" fill="rgba(251,191,36,0.16)" stroke="#fbbf24" stroke-width="2.6" stroke-dasharray="5 3"/>
-                <text x="57" y="88" text-anchor="middle" fill="#fde047" font-size="36" font-weight="900">?</text>
+                <rect x="22" y="30" width="70" height="68" rx="14" fill="rgba(251,191,36,0.16)" stroke="#fbbf24" stroke-width="2.6" stroke-dasharray="5 3"/>
+                <text x="57" y="76" text-anchor="middle" fill="#fde047" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="900">?</text>
+                <text x="57" y="128" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">hvor fra?</text>
                 <!-- Pil FRA (?) HEN TIL (HER) -->
-                <line x1="100" y1="75" x2="164" y2="75" stroke="#38bdf8" stroke-width="3.8" stroke-linecap="round"/>
-                <polygon points="158,66 174,75 158,84" fill="#38bdf8"/>
+                <line x1="100" y1="64" x2="164" y2="64" stroke="#38bdf8" stroke-width="3.8" stroke-linecap="round"/>
+                <polygon points="158,55 174,64 158,73" fill="#38bdf8"/>
                 <!-- Her (nuværende sted) -->
-                <circle cx="206" cy="75" r="24" fill="rgba(74,222,128,0.22)" stroke="#4ade80" stroke-width="2.6"/>
-                <circle cx="206" cy="75" r="8" fill="#4ade80"/>
+                <circle cx="206" cy="64" r="24" fill="rgba(74,222,128,0.22)" stroke="#4ade80" stroke-width="2.6"/>
+                <circle cx="206" cy="64" r="8" fill="#4ade80"/>
+                <text x="206" y="128" text-anchor="middle" fill="#86efac" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">her</text>
             </svg>`;
         case 'gr_trae_smiley_datid':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
                 <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
                 <!-- Grantræ til venstre -->
-                <polygon points="56,36 38,72 48,72 30,104 82,104 64,72 74,72" fill="rgba(202,138,4,0.4)" stroke="#eab308" stroke-width="2.2"/>
+                <polygon points="54,28 38,62 47,62 30,94 78,94 61,62 70,62" fill="rgba(202,138,4,0.4)" stroke="#eab308" stroke-width="2.2"/>
                 <!-- Tankeboble med glad smiley -->
-                <circle cx="92" cy="64" r="3.5" fill="#cbd5e1"/>
-                <circle cx="106" cy="54" r="5" fill="#e2e8f0"/>
-                <rect x="122" y="14" width="114" height="74" rx="34" fill="rgba(251,191,36,0.16)" stroke="#fbbf24" stroke-width="2.6"/>
-                <circle cx="179" cy="51" r="24" fill="rgba(251,191,36,0.3)" stroke="#fde047" stroke-width="2.4"/>
-                <circle cx="170" cy="45" r="2.8" fill="#fef08a"/><circle cx="188" cy="45" r="2.8" fill="#fef08a"/>
-                <path d="M 168 57 Q 179 68, 190 57" fill="none" stroke="#fef08a" stroke-width="2.8" stroke-linecap="round"/>
-                <!-- Datidspil <- nederst -->
-                <line x1="226" y1="126" x2="72" y2="126" stroke="#f87171" stroke-width="3.4" stroke-linecap="round"/>
-                <polygon points="78,119 62,126 78,133" fill="#f87171"/>
-                <circle cx="52" cy="126" r="8" fill="#ef4444" stroke="#fca5a5" stroke-width="2"/>
+                <circle cx="90" cy="58" r="3.5" fill="#cbd5e1"/>
+                <circle cx="104" cy="48" r="5" fill="#e2e8f0"/>
+                <rect x="120" y="12" width="116" height="72" rx="32" fill="rgba(251,191,36,0.16)" stroke="#fbbf24" stroke-width="2.4"/>
+                <circle cx="178" cy="42" r="20" fill="rgba(251,191,36,0.3)" stroke="#fde047" stroke-width="2.2"/>
+                <circle cx="171" cy="37" r="2.4" fill="#fef08a"/><circle cx="185" cy="37" r="2.4" fill="#fef08a"/>
+                <path d="M 169 47 Q 178 56, 187 47" fill="none" stroke="#fef08a" stroke-width="2.4" stroke-linecap="round"/>
+                <text x="178" y="76" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">glædet mig</text>
+                <!-- Datidspil før <- nu nederst -->
+                <line x1="226" y1="114" x2="76" y2="114" stroke="#f87171" stroke-width="3.2" stroke-linecap="round"/>
+                <polygon points="82,108 68,114 82,120" fill="#f87171"/>
+                <circle cx="58" cy="114" r="7" fill="#ef4444" stroke="#fca5a5" stroke-width="1.8"/>
+                <line x1="226" y1="102" x2="226" y2="126" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 2"/>
+                <text x="64" y="140" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">før</text>
+                <text x="226" y="140" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">nu</text>
             </svg>`;
         case 'gr_dejlige_tider_boble':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
                 <defs>
                     <clipPath id="grDejligeClip">
-                        <rect x="106" y="12" width="138" height="82" rx="22"/>
+                        <rect x="106" y="10" width="138" height="78" rx="20"/>
                     </clipPath>
                 </defs>
                 <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
                 <!-- Grantræet til venstre -->
-                <polygon points="44,36 28,70 36,70 22,102 66,102 52,70 60,70" fill="rgba(202,138,4,0.42)" stroke="#eab308" stroke-width="2"/>
+                <polygon points="44,28 28,60 36,60 22,92 66,92 52,60 60,60" fill="rgba(202,138,4,0.42)" stroke="#eab308" stroke-width="2"/>
                 <!-- Tankeboble med illustration af træets liv indeni -->
-                <circle cx="76" cy="64" r="3.5" fill="#cbd5e1"/>
-                <circle cx="90" cy="54" r="5" fill="#e2e8f0"/>
-                <image href="assets/grantraeet_scene1.jpg" x="106" y="12" width="138" height="82" preserveAspectRatio="xMidYMid slice" clip-path="url(#grDejligeClip)"/>
-                <rect x="106" y="12" width="138" height="82" rx="22" fill="none" stroke="#7dd3fc" stroke-width="2.6"/>
-                <!-- Datidspil <- nedenunder med glad smiley for enden -->
-                <line x1="230" y1="124" x2="88" y2="124" stroke="#f87171" stroke-width="3.5" stroke-linecap="round"/>
-                <polygon points="94,117 78,124 94,131" fill="#f87171"/>
-                <circle cx="54" cy="124" r="18" fill="rgba(251,191,36,0.3)" stroke="#fbbf24" stroke-width="2.4"/>
-                <circle cx="48" cy="120" r="2.2" fill="#fef08a"/><circle cx="60" cy="120" r="2.2" fill="#fef08a"/>
-                <path d="M 46 128 Q 54 136, 62 128" fill="none" stroke="#fef08a" stroke-width="2.4" stroke-linecap="round"/>
+                <circle cx="76" cy="56" r="3.5" fill="#cbd5e1"/>
+                <circle cx="90" cy="46" r="5" fill="#e2e8f0"/>
+                <image href="assets/grantraeet_scene1.jpg" x="106" y="10" width="138" height="78" preserveAspectRatio="xMidYMid slice" clip-path="url(#grDejligeClip)"/>
+                <rect x="106" y="64" width="138" height="24" fill="rgba(6, 15, 28, 0.80)" clip-path="url(#grDejligeClip)"/>
+                <text x="175" y="80" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">dejlige tider</text>
+                <rect x="106" y="10" width="138" height="78" rx="20" fill="none" stroke="#7dd3fc" stroke-width="2.4"/>
+                <!-- Datidspil før <- nu nedenunder -->
+                <line x1="230" y1="116" x2="90" y2="116" stroke="#f87171" stroke-width="3.2" stroke-linecap="round"/>
+                <polygon points="96,110 82,116 96,122" fill="#f87171"/>
+                <circle cx="54" cy="116" r="15" fill="rgba(251,191,36,0.3)" stroke="#fbbf24" stroke-width="2.2"/>
+                <circle cx="49" cy="113" r="2" fill="#fef08a"/><circle cx="59" cy="113" r="2" fill="#fef08a"/>
+                <path d="M 47 119 Q 54 126, 61 119" fill="none" stroke="#fef08a" stroke-width="2.2" stroke-linecap="round"/>
+                <line x1="230" y1="104" x2="230" y2="128" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 2"/>
+                <text x="104" y="142" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">før</text>
+                <text x="230" y="142" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">nu</text>
             </svg>`;
         case 'gr_saa_paa_sig_selv':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
                 <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
                 <!-- Grantræet i midten (gule/visne grene) -->
-                <polygon points="104,26 84,64 94,64 74,104 134,104 114,64 124,64" fill="rgba(202,138,4,0.38)" stroke="#eab308" stroke-width="2.4"/>
+                <polygon points="104,18 84,54 94,54 74,92 134,92 114,54 124,54" fill="rgba(202,138,4,0.38)" stroke="#eab308" stroke-width="2.4"/>
                 <!-- Øje på træet -->
-                <path d="M 92 54 Q 104 44, 116 54 Q 104 64, 92 54 Z" fill="#0f172a" stroke="#7dd3fc" stroke-width="2"/>
-                <circle cx="104" cy="54" r="3.5" fill="#38bdf8"/>
+                <path d="M 92 46 Q 104 36, 116 46 Q 104 56, 92 46 Z" fill="#0f172a" stroke="#7dd3fc" stroke-width="2"/>
+                <circle cx="104" cy="46" r="3.5" fill="#38bdf8"/>
                 <!-- Refleksiv blik-pil der buer ud og peger direkte tilbage på sig selv -->
-                <path d="M 122 52 C 194 26, 206 106, 136 92" fill="none" stroke="#38bdf8" stroke-width="3.6" stroke-linecap="round"/>
-                <polygon points="142,84 126,90 139,99" fill="#38bdf8"/>
-                <!-- Datidspil <- nederst -->
-                <line x1="226" y1="128" x2="72" y2="128" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
-                <polygon points="78,122 64,128 78,134" fill="#f87171"/>
-                <circle cx="54" cy="128" r="7" fill="#ef4444" stroke="#fca5a5" stroke-width="1.8"/>
+                <path d="M 122 44 C 194 20, 206 94, 136 82" fill="none" stroke="#38bdf8" stroke-width="3.4" stroke-linecap="round"/>
+                <polygon points="142,74 126,80 139,89" fill="#38bdf8"/>
+                <text x="188" y="34" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">sig selv</text>
+                <!-- Datidspil før <- nu nederst -->
+                <line x1="226" y1="116" x2="72" y2="116" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
+                <polygon points="78,110 64,116 78,122" fill="#f87171"/>
+                <circle cx="54" cy="116" r="6.5" fill="#ef4444" stroke="#fca5a5" stroke-width="1.8"/>
+                <line x1="226" y1="104" x2="226" y2="128" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 2"/>
+                <text x="64" y="142" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">så (før)</text>
+                <text x="226" y="142" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">nu</text>
             </svg>`;
         case 'gr_der_stage':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
                 <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
-                <rect x="26" y="22" width="208" height="106" rx="12" fill="rgba(126,196,206,0.08)" stroke="#7ec4ce" stroke-width="2" stroke-dasharray="5 4"/>
+                <rect x="26" y="14" width="208" height="102" rx="12" fill="rgba(126,196,206,0.08)" stroke="#7ec4ce" stroke-width="2" stroke-dasharray="5 4"/>
                 <!-- Ting 1: Grantræ -->
-                <polygon points="74,46 56,82 66,82 50,108 98,108 82,82 92,82" fill="rgba(74,222,128,0.28)" stroke="#4ade80" stroke-width="2"/>
-                <line x1="74" y1="108" x2="74" y2="118" stroke="#86efac" stroke-width="3"/>
+                <polygon points="74,38 56,74 66,74 50,100 98,100 82,74 92,74" fill="rgba(74,222,128,0.28)" stroke="#4ade80" stroke-width="2"/>
+                <line x1="74" y1="100" x2="74" y2="108" stroke="#86efac" stroke-width="3"/>
                 <!-- Ting 2: Sol / objekt -->
-                <circle cx="136" cy="54" r="13" fill="rgba(251,191,36,0.26)" stroke="#fbbf24" stroke-width="2"/>
-                <rect x="122" y="84" width="28" height="24" rx="4" fill="rgba(56,189,248,0.2)" stroke="#38bdf8" stroke-width="2"/>
+                <circle cx="136" cy="46" r="13" fill="rgba(251,191,36,0.26)" stroke="#fbbf24" stroke-width="2"/>
+                <rect x="122" y="76" width="28" height="24" rx="4" fill="rgba(56,189,248,0.2)" stroke="#38bdf8" stroke-width="2"/>
                 <!-- Person -->
-                <circle cx="192" cy="64" r="11" fill="none" stroke="#e2e8f0" stroke-width="2.2"/>
-                <path d="M 176 106 C 176 88, 208 88, 208 106" fill="none" stroke="#e2e8f0" stroke-width="2.2" stroke-linecap="round"/>
+                <circle cx="192" cy="56" r="11" fill="none" stroke="#e2e8f0" stroke-width="2.2"/>
+                <path d="M 176 98 C 176 80, 208 80, 208 98" fill="none" stroke="#e2e8f0" stroke-width="2.2" stroke-linecap="round"/>
+                <text x="130" y="138" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="800">der</text>
             </svg>`;
         case 'gr_havde_own':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
@@ -1456,29 +1547,32 @@ function renderCustomDiagram(variant) {
         case 'gr_frisk_luft':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
                 <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
-                <path d="M 38 52 Q 86 36, 134 52 T 218 46" fill="none" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/>
-                <path d="M 48 78 Q 102 64, 152 78 T 226 74" fill="none" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
-                <path d="M 34 104 Q 88 92, 140 104 T 212 98" fill="none" stroke="#7ec4ce" stroke-width="2.6" stroke-linecap="round"/>
-                <ellipse cx="196" cy="48" rx="9" ry="4.5" transform="rotate(-18 196 48)" fill="#4ade80"/>
-                <ellipse cx="168" cy="100" rx="8" ry="4" transform="rotate(14 168 100)" fill="#86efac"/>
+                <path d="M 38 42 Q 86 26, 134 42 T 218 36" fill="none" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/>
+                <path d="M 48 68 Q 102 54, 152 68 T 226 64" fill="none" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
+                <path d="M 34 94 Q 88 82, 140 94 T 212 88" fill="none" stroke="#7ec4ce" stroke-width="2.6" stroke-linecap="round"/>
+                <ellipse cx="196" cy="38" rx="9" ry="4.5" transform="rotate(-18 196 38)" fill="#4ade80"/>
+                <ellipse cx="168" cy="90" rx="8" ry="4" transform="rotate(14 168 90)" fill="#86efac"/>
+                <text x="130" y="132" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800">frisk luft</text>
             </svg>`;
         case 'gr_rundt_omkring':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
                 <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
-                <circle cx="130" cy="75" r="46" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 4"/>
-                <circle cx="130" cy="75" r="11" fill="#4ade80" stroke="#bbf7d0" stroke-width="2"/>
-                <circle cx="130" cy="29" r="7" fill="#7ec4ce"/><circle cx="170" cy="52" r="7" fill="#7ec4ce"/>
-                <circle cx="170" cy="98" r="7" fill="#7ec4ce"/><circle cx="130" cy="121" r="7" fill="#7ec4ce"/>
-                <circle cx="90" cy="98" r="7" fill="#7ec4ce"/><circle cx="90" cy="52" r="7" fill="#7ec4ce"/>
+                <circle cx="130" cy="68" r="42" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 4"/>
+                <circle cx="130" cy="68" r="10" fill="#4ade80" stroke="#bbf7d0" stroke-width="2"/>
+                <circle cx="130" cy="26" r="6.5" fill="#7ec4ce"/><circle cx="166" cy="47" r="6.5" fill="#7ec4ce"/>
+                <circle cx="166" cy="89" r="6.5" fill="#7ec4ce"/><circle cx="130" cy="110" r="6.5" fill="#7ec4ce"/>
+                <circle cx="94" cy="89" r="6.5" fill="#7ec4ce"/><circle cx="94" cy="47" r="6.5" fill="#7ec4ce"/>
+                <text x="130" y="140" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">rundt om</text>
             </svg>`;
         case 'gr_men_contrast':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
                 <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
-                <line x1="130" y1="32" x2="130" y2="118" stroke="#64748b" stroke-width="2.5" stroke-dasharray="4 4"/>
-                <path d="M 116 62 L 56 62" stroke="#7ec4ce" stroke-width="3.5" stroke-linecap="round"/>
-                <polygon points="62,54 46,62 62,70" fill="#7ec4ce"/>
-                <path d="M 144 88 L 204 88" stroke="#fbbf24" stroke-width="3.5" stroke-linecap="round"/>
-                <polygon points="198,80 214,88 198,96" fill="#fbbf24"/>
+                <line x1="130" y1="24" x2="130" y2="108" stroke="#64748b" stroke-width="2.5" stroke-dasharray="4 4"/>
+                <path d="M 116 54 L 56 54" stroke="#7ec4ce" stroke-width="3.5" stroke-linecap="round"/>
+                <polygon points="62,46 46,54 62,62" fill="#7ec4ce"/>
+                <path d="M 144 80 L 204 80" stroke="#fbbf24" stroke-width="3.5" stroke-linecap="round"/>
+                <polygon points="198,72 214,80 198,88" fill="#fbbf24"/>
+                <text x="130" y="136" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800">men</text>
             </svg>`;
         case 'gr_travlt':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
@@ -1504,15 +1598,64 @@ function renderCustomDiagram(variant) {
                 <polygon points="136,68 150,75 136,82" fill="#7ec4ce"/>
                 <circle cx="190" cy="75" r="28" fill="rgba(74,222,128,0.26)" stroke="#4ade80" stroke-width="2.8"/>
             </svg>`;
+        case 'gr_s1_ud_over_hele_verden_bubble':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <defs>
+                    <clipPath id="gr-verden-bubble-clip">
+                        <rect x="82" y="12" width="168" height="124" rx="18"/>
+                    </clipPath>
+                </defs>
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <!-- Lille træ der drømmer (samme figur som i "bare jeg var") -->
+                <polygon points="32,74 18,118 46,118" fill="#4ade80" stroke="#fde047" stroke-width="1.4"/>
+                <text x="32" y="135" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="800">nu (lille)</text>
+                <!-- Tankeboble-prikker -->
+                <circle cx="56" cy="96" r="3.6" fill="#cbd5e1"/>
+                <circle cx="69" cy="84" r="5.5" fill="#e2e8f0"/>
+                <!-- Billedet af hele verden inde i tankeboblen -->
+                <image href="assets/grantraeet_s1/hele_verden.jpg" x="82" y="12" width="168" height="124" preserveAspectRatio="xMidYMid slice" clip-path="url(#gr-verden-bubble-clip)"/>
+                <rect x="82" y="108" width="168" height="28" fill="rgba(6, 15, 28, 0.82)" clip-path="url(#gr-verden-bubble-clip)"/>
+                <text x="166" y="126" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">ud over hele verden</text>
+                <rect x="82" y="12" width="168" height="124" rx="18" fill="none" stroke="#7dd3fc" stroke-width="2.4"/>
+            </svg>`;
+        case 'gr_s1_taenkte_bubble':
+            return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
+                <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
+                <!-- Det lille grantræ der tænker -->
+                <polygon points="36,72 22,114 50,114" fill="#4ade80" stroke="#fde047" stroke-width="1.4"/>
+                <text x="36" y="132" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">tænkte</text>
+                <!-- Tankeboble-prikker -->
+                <circle cx="62" cy="88" r="4" fill="#7ec4ce"/>
+                <circle cx="75" cy="76" r="6" fill="#7ec4ce"/>
+                <!-- Tankeboble med diagrammet fra "Det havde en god plads" -->
+                <rect x="86" y="14" width="164" height="106" rx="22" fill="rgba(126,196,206,0.12)" stroke="#7ec4ce" stroke-width="2"/>
+                <!-- Mini-diagram: det -> sol, frisk luft, god plads -->
+                <circle cx="112" cy="67" r="12" fill="#15803d" stroke="#fde047" stroke-width="1.8"/>
+                <polygon points="112,59 106,73 118,73" fill="#86efac"/>
+                <line x1="125" y1="62" x2="156" y2="42" stroke="#4ade80" stroke-width="2"/>
+                <line x1="125" y1="67" x2="156" y2="67" stroke="#4ade80" stroke-width="2"/>
+                <line x1="125" y1="72" x2="156" y2="92" stroke="#4ade80" stroke-width="2"/>
+                <circle cx="166" cy="42" r="5" fill="#fbbf24"/>
+                <text x="176" y="46" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">sol</text>
+                <path d="M 160 67 Q 166 62, 172 67" fill="none" stroke="#7dd3fc" stroke-width="2.2" stroke-linecap="round"/>
+                <text x="176" y="71" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">frisk luft</text>
+                <rect x="160" y="87" width="12" height="9" rx="2" fill="rgba(74,222,128,0.45)" stroke="#4ade80" stroke-width="1.4"/>
+                <text x="176" y="96" fill="#86efac" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">god plads</text>
+                <!-- Stort tydeligt kryds hen over tankeboblen -->
+                <line x1="100" y1="26" x2="236" y2="108" stroke="#f87171" stroke-width="4.2" stroke-linecap="round" stroke-opacity="0.82"/>
+                <line x1="236" y1="26" x2="100" y2="108" stroke="#f87171" stroke-width="4.2" stroke-linecap="round" stroke-opacity="0.82"/>
+                <text x="168" y="138" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">slet ikke</text>
+            </svg>`;
         case 'gr_taenkte_bubble':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
                 <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
-                <circle cx="76" cy="96" r="18" fill="none" stroke="#cbd5e1" stroke-width="2.4"/>
-                <path d="M 52 134 C 52 116, 100 116, 100 134" fill="none" stroke="#cbd5e1" stroke-width="2.4" stroke-linecap="round"/>
-                <circle cx="108" cy="78" r="5" fill="#7ec4ce"/>
-                <circle cx="124" cy="64" r="7.5" fill="#7ec4ce"/>
-                <ellipse cx="172" cy="48" rx="44" ry="26" fill="rgba(126,196,206,0.18)" stroke="#7ec4ce" stroke-width="2.4"/>
-                <polygon points="172,33 160,57 184,57" fill="#4ade80"/>
+                <circle cx="76" cy="84" r="16" fill="none" stroke="#cbd5e1" stroke-width="2.4"/>
+                <path d="M 54 118 C 54 102, 98 102, 98 118" fill="none" stroke="#cbd5e1" stroke-width="2.4" stroke-linecap="round"/>
+                <text x="76" y="138" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">tænkte</text>
+                <circle cx="108" cy="74" r="5" fill="#7ec4ce"/>
+                <circle cx="124" cy="60" r="7.5" fill="#7ec4ce"/>
+                <ellipse cx="172" cy="46" rx="44" ry="26" fill="rgba(126,196,206,0.18)" stroke="#7ec4ce" stroke-width="2.4"/>
+                <polygon points="172,31 160,55 184,55" fill="#4ade80"/>
             </svg>`;
         case 'gr_grow_bars':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
@@ -1557,17 +1700,19 @@ function renderCustomDiagram(variant) {
         case 'gr_dir_in':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
                 <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
-                <rect x="124" y="42" width="90" height="66" rx="10" fill="rgba(56,189,248,0.14)" stroke="#38bdf8" stroke-width="2.4"/>
-                <circle cx="169" cy="75" r="14" fill="rgba(56,189,248,0.35)" stroke="#bae6fd" stroke-width="2.5"/>
-                <path d="M 48 75 L 146 75" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/>
-                <polygon points="140,68 152,75 140,82" fill="#7dd3fc"/>
+                <rect x="124" y="34" width="90" height="66" rx="10" fill="rgba(56,189,248,0.14)" stroke="#38bdf8" stroke-width="2.4"/>
+                <circle cx="169" cy="67" r="14" fill="rgba(56,189,248,0.35)" stroke="#bae6fd" stroke-width="2.5"/>
+                <path d="M 48 67 L 146 67" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/>
+                <polygon points="140,60 152,67 140,74" fill="#7dd3fc"/>
+                <text x="130" y="134" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">ind / inde</text>
             </svg>`;
         case 'gr_many_dots':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
                 <rect x="0" y="0" width="260" height="150" fill="#141a22"/>
-                <circle cx="84" cy="52" r="11" fill="#7ec4ce"/><circle cx="116" cy="48" r="11" fill="#7ec4ce"/><circle cx="148" cy="52" r="11" fill="#7ec4ce"/><circle cx="178" cy="56" r="11" fill="#7ec4ce"/>
-                <circle cx="96" cy="82" r="11" fill="#bae6fd"/><circle cx="130" cy="78" r="11" fill="#bae6fd"/><circle cx="164" cy="84" r="11" fill="#bae6fd"/>
-                <circle cx="112" cy="108" r="11" fill="#7ec4ce"/><circle cx="148" cy="108" r="11" fill="#7ec4ce"/>
+                <circle cx="84" cy="44" r="10.5" fill="#7ec4ce"/><circle cx="116" cy="40" r="10.5" fill="#7ec4ce"/><circle cx="148" cy="44" r="10.5" fill="#7ec4ce"/><circle cx="178" cy="48" r="10.5" fill="#7ec4ce"/>
+                <circle cx="96" cy="74" r="10.5" fill="#bae6fd"/><circle cx="130" cy="70" r="10.5" fill="#bae6fd"/><circle cx="164" cy="76" r="10.5" fill="#bae6fd"/>
+                <circle cx="112" cy="100" r="10.5" fill="#7ec4ce"/><circle cx="148" cy="100" r="10.5" fill="#7ec4ce"/>
+                <text x="130" y="136" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">mange / alle</text>
             </svg>`;
         case 'gr_one_dot':
             return `<svg viewBox="0 0 260 150" class="kh-pure-diagram" aria-hidden="true">
@@ -1727,13 +1872,14 @@ function renderCustomDiagram(variant) {
             return `
                 <svg viewBox="0 0 240 150" width="100%" style="display:block; aspect-ratio:16/10; border-radius:9px;" aria-hidden="true">
                     <rect width="240" height="150" rx="9" fill="#0b1326"/>
-                    <circle cx="105" cy="54" r="16" fill="rgba(56,189,248,0.22)" stroke="#38bdf8" stroke-width="3"/>
-                    <path d="M 80 124 Q 105 84 130 124" fill="rgba(56,189,248,0.18)" stroke="#38bdf8" stroke-width="3"/>
-                    <polygon points="92,32 97,20 105,28 113,20 118,32" fill="#fde047"/>
-                    <line x1="142" y1="74" x2="142" y2="34" stroke="#fde047" stroke-width="3.5" stroke-linecap="round"/>
-                    <polygon points="135,38 142,24 149,38" fill="#fde047"/>
-                    <path d="M 164 46 Q 178 62 164 78" fill="none" stroke="#fde047" stroke-width="3" stroke-linecap="round"/>
-                    <path d="M 176 38 Q 196 62 176 86" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
+                    <circle cx="105" cy="50" r="15" fill="rgba(56,189,248,0.22)" stroke="#38bdf8" stroke-width="3"/>
+                    <path d="M 80 114 Q 105 78 130 114" fill="rgba(56,189,248,0.18)" stroke="#38bdf8" stroke-width="3"/>
+                    <polygon points="92,28 97,16 105,24 113,16 118,28" fill="#fde047"/>
+                    <line x1="142" y1="70" x2="142" y2="30" stroke="#fde047" stroke-width="3.5" stroke-linecap="round"/>
+                    <polygon points="135,34 142,20 149,34" fill="#fde047"/>
+                    <path d="M 164 42 Q 178 58 164 74" fill="none" stroke="#fde047" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M 176 34 Q 196 58 176 82" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
+                    <text x="120" y="139" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="800">stolt</text>
                 </svg>
             `;
         case 's3_genert':
@@ -1744,6 +1890,38 @@ function renderCustomDiagram(variant) {
                     <path d="M 96 126 Q 115 104 134 126" fill="none" stroke="#94a3b8" stroke-width="2.5"/>
                     <line x1="154" y1="54" x2="154" y2="94" stroke="#fb923c" stroke-width="3" stroke-linecap="round"/>
                     <polygon points="147,90 154,104 161,90" fill="#fb923c"/>
+                </svg>
+            `;
+        case 'gr_s1_vred_smiley':
+            return `
+                <svg viewBox="0 0 240 150" width="100%" style="display:block; aspect-ratio:16/10; border-radius:9px;" aria-hidden="true">
+                    <rect width="240" height="150" rx="9" fill="#141a22"/>
+                    <!-- Vredt ansigt -->
+                    <circle cx="120" cy="64" r="38" fill="rgba(239,68,68,0.18)" stroke="#f87171" stroke-width="3.2"/>
+                    <!-- Rynkede øjenbryn -->
+                    <line x1="97" y1="48" x2="113" y2="56" stroke="#fca5a5" stroke-width="3.4" stroke-linecap="round"/>
+                    <line x1="143" y1="48" x2="127" y2="56" stroke="#fca5a5" stroke-width="3.4" stroke-linecap="round"/>
+                    <!-- Øjne -->
+                    <circle cx="106" cy="61" r="3.8" fill="#fef2f2"/>
+                    <circle cx="134" cy="61" r="3.8" fill="#fef2f2"/>
+                    <!-- Sur mund -->
+                    <path d="M 103 84 Q 120 71, 137 84" fill="none" stroke="#f87171" stroke-width="3.4" stroke-linecap="round"/>
+                    <!-- Mærkat -->
+                    <text x="120" y="130" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800">vred / vredt</text>
+                </svg>
+            `;
+        case 'gr_s1_sagde_lytte':
+            return `
+                <svg viewBox="0 0 240 150" width="100%" style="display:block; aspect-ratio:16/10; border-radius:9px;" aria-hidden="true">
+                    <rect width="240" height="150" rx="9" fill="#0b1326"/>
+                    <circle cx="52" cy="68" r="18" fill="rgba(56,189,248,0.22)" stroke="#38bdf8" stroke-width="3"/>
+                    <path d="M 82 50 Q 96 68 82 86" fill="none" stroke="#fde047" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M 94 38 Q 114 68 94 98" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
+                    <text x="86" y="128" text-anchor="middle" fill="#fde047" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800">sagde</text>
+                    <circle cx="156" cy="46" r="12" fill="rgba(253,224,71,0.2)" stroke="#fde047" stroke-width="2.4"/>
+                    <circle cx="192" cy="74" r="15" fill="rgba(56,189,248,0.2)" stroke="#38bdf8" stroke-width="2.4"/>
+                    <circle cx="154" cy="96" r="10.5" fill="rgba(43,110,120,0.4)" stroke="#7ec4ce" stroke-width="2.4"/>
+                    <text x="172" y="128" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800">lytte</text>
                 </svg>
             `;
         case 's3_kan_tale':
@@ -2235,19 +2413,23 @@ const HYBRID_DIAGRAM_IDS = new Set([
     'tager_til_slottet', 'hest_vs_ged',
     // Grantræet Del 1 hybrid-chunks (billede + grammatisk overlay)
     'gr_s1_ude_i_skoven', 'gr_s1_vinterskov', 'gr_s1_stod_der_grantrae', 'gr_s1_havde_god_plads',
-    'gr_s1_rundt_omkring_graner', 'gr_s1_travlt_blive_stort', 'gr_s1_kom_boern_kurve',
+    'gr_s1_rundt_omkring_graner', 'gr_s1_travlt_blive_stort', 'gr_s1_kom_boern_kurve', 'gr_s1_satte', 'gr_s1_skov_solskin', 'gr_s1_ungdom', 'gr_s1_vidunderligt', 'gr_s1_lagde',
     'gr_s1_ligesom_gamle_traeer', 'gr_s1_hare_sprang_over', 'gr_s1_hvert_aar_voksede',
     'gr_s1_bare_stort_trae', 'gr_s1_bliver_faeldet', 'gr_s1_ind_varm_stue',
-    // Grantræet Del 2 hybrid-chunks (billede + grammatisk overlay)
+    // Grantræet Del 2 hybrid-chunks (billede + grammatisk overlay / ren label-strip)
     'gr_s2_vaagnede', 'gr_s2_balje_sand', 'gr_s2_kom_begyndte',
     'gr_s2_haengte_satte', 'gr_s2_helt_oppe_toppen', 'gr_s2_de_piger',
     'gr_s2_de_lys', 'gr_s2_roeg_kvist', 'gr_s2_det_kvist', 'gr_s2_doere',
     'gr_s2_jublede', 'gr_s2_boern_dans', 'gr_s2_gave_zoom',
-    // Grantræet Del 3 hybrid-chunks (billede + grammatisk overlay)
+    'gr_s2_varm_stue', 'gr_s2_taepper', 'gr_s2_malerier', 'gr_s2_piger',
+    'gr_s2_kurve', 'gr_s2_pynt_detalje', 'gr_s2_grantraeet_rent',
+    'gr_s2_guldstjerne', 'gr_s2_sang',
+    // Grantræet Del 3 hybrid-chunks (billede + grammatisk overlay / ren label-strip)
     'gr_s3_tjenestefolk_tog', 'gr_s3_slaebte_op_loft', 'gr_s3_aldrig_sollys', 'gr_s3_planter_ude_igen',
     'gr_s3_dagene_gik_ensomt', 'gr_s3_fortalte_mus', 'gr_s3_set_meget', 'gr_s3_vaeret_lykkelig',
     'gr_s3_foraar_endelig', 'gr_s3_trak_ned_gaard', 'gr_s3_gule_visne_grene', 'gr_s3_livet_igen_jubel',
-    'gr_s3_drenge_danset_jul', 'gr_s3_rev_stjerne_af', 'gr_s3_sukkede_stille', 'gr_s3_forbi_suk', 'gr_s3_karl_oekse'
+    'gr_s3_drenge_danset_jul', 'gr_s3_rev_stjerne_af', 'gr_s3_sukkede_stille', 'gr_s3_forbi_suk', 'gr_s3_karl_oekse',
+    'gr_s3_vinter', 'gr_s3_paa_loftet', 'gr_s3_lyse_gaard'
 ]);
 
 function renderHybridOverlaySvg(nodeId, side) {
@@ -2330,671 +2512,984 @@ function renderHybridOverlaySvg(nodeId, side) {
                 `;
 
         case 'gr_s1_ude_i_skoven':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.86)"/>
+                    <!-- Hus/ramme (inde) til venstre med mærkat -->
+                    <rect x="14" y="107" width="56" height="32" rx="5" fill="rgba(148,163,184,0.16)" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 3"/>
+                    <text x="42" y="127" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">inde</text>
+                    <!-- Træer + mærkat (ude i skoven) til højre — ingen bevægelsespil -->
+                    <polygon points="104,104 94,134 114,134" fill="#4ade80"/>
+                    <polygon points="124,101 112,134 136,134" fill="#22c55e" stroke="#fde047" stroke-width="1.4"/>
+                    <rect x="142" y="111" width="88" height="24" rx="6" fill="rgba(34, 197, 94, 0.22)" stroke="#4ade80" stroke-width="1.3"/>
+                    <text x="186" y="127" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">ude i skoven</text>
+                </svg>
+            ` : '';
+
         case 'gr_s1_vinterskov':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
-                    <!-- Hus/ramme (inde) til venstre -->
-                    <rect x="26" y="112" width="38" height="28" rx="4" fill="rgba(148,163,184,0.16)" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 3"/>
-                    <!-- Pil UD -->
-                    <line x1="72" y1="126" x2="132" y2="126" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round"/>
-                    <polygon points="128,119 142,126 128,133" fill="#38bdf8"/>
-                    <!-- Træer UDE til højre -->
-                    <polygon points="168,111 157,138 179,138" fill="#4ade80"/>
-                    <polygon points="196,108 183,138 209,138" fill="#22c55e" stroke="#fde047" stroke-width="1.5"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.86)"/>
+                    <rect x="12" y="107" width="52" height="32" rx="5" fill="rgba(148,163,184,0.16)" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 3"/>
+                    <text x="38" y="127" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">inde</text>
+                    <polygon points="94,104 85,134 103,134" fill="#93c5fd"/>
+                    <polygon points="113,101 102,134 124,134" fill="#38bdf8" stroke="#e0f2fe" stroke-width="1.3"/>
+                    <rect x="130" y="111" width="100" height="24" rx="6" fill="rgba(56, 189, 248, 0.2)" stroke="#7dd3fc" stroke-width="1.3"/>
+                    <text x="180" y="127" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">i skoven · vinter</text>
                 </svg>
             ` : '';
 
         case 'gr_s1_stod_der_grantrae':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
-                    <!-- Scene-ramme (der) med grantræ -->
-                    <rect x="18" y="109" width="76" height="34" rx="7" fill="rgba(126,196,206,0.14)" stroke="#7ec4ce" stroke-width="2" stroke-dasharray="4 3"/>
-                    <polygon points="44,114 34,136 54,136" fill="#4ade80"/>
-                    <circle cx="74" cy="126" r="7" fill="#fde047"/>
-                    <!-- Datidspil <- -->
-                    <line x1="212" y1="126" x2="122" y2="126" stroke="#f87171" stroke-width="3.2" stroke-linecap="round"/>
-                    <polygon points="128,119 114,126 128,133" fill="#f87171"/>
-                    <circle cx="110" cy="126" r="7" fill="#ef4444" stroke="#fca5a5" stroke-width="1.8"/>
-                    <line x1="212" y1="112" x2="212" y2="140" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 2"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.86)"/>
+                    <!-- Scene-ramme med det lille grantræ + mærkat -->
+                    <rect x="10" y="103" width="108" height="40" rx="6" fill="rgba(126,196,206,0.14)" stroke="#7ec4ce" stroke-width="1.8" stroke-dasharray="4 3"/>
+                    <polygon points="26,110 17,135 35,135" fill="#4ade80" stroke="#fde047" stroke-width="1.1"/>
+                    <text x="76" y="121" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">et lille</text>
+                    <text x="76" y="134" text-anchor="middle" fill="#86efac" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">grantræ</text>
+                    <!-- Enkel tidslinje: stod (før) <- nu -->
+                    <text x="164" y="112" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="800">stod (før)</text>
+                    <text x="218" y="112" text-anchor="middle" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">nu</text>
+                    <line x1="218" y1="118" x2="218" y2="140" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 2"/>
+                    <line x1="214" y1="129" x2="152" y2="129" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="156,123 144,129 156,135" fill="#f87171"/>
+                    <circle cx="139" cy="129" r="5.5" fill="#ef4444" stroke="#fca5a5" stroke-width="1.6"/>
                 </svg>
             ` : '';
 
         case 'gr_s1_havde_god_plads':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.86)"/>
                     <!-- Grantræet (det) -->
-                    <circle cx="46" cy="126" r="13" fill="#15803d" stroke="#fde047" stroke-width="2.5"/>
-                    <polygon points="46,117 39,132 53,132" fill="#86efac"/>
-                    <!-- 3 forbindelseslinjer (havde: sol, luft, plads) -->
-                    <line x1="60" y1="120" x2="132" y2="112" stroke="#4ade80" stroke-width="2.8"/>
-                    <line x1="60" y1="126" x2="132" y2="126" stroke="#4ade80" stroke-width="2.8"/>
-                    <line x1="60" y1="132" x2="132" y2="140" stroke="#4ade80" stroke-width="2.8"/>
-                    <!-- 3 goder -->
-                    <circle cx="146" cy="112" r="6" fill="#fbbf24"/>
-                    <path d="M 140 126 Q 148 122, 156 126" fill="none" stroke="#7dd3fc" stroke-width="2.5" stroke-linecap="round"/>
-                    <rect x="140" y="135" width="14" height="10" rx="2" fill="rgba(74,222,128,0.45)" stroke="#4ade80" stroke-width="1.5"/>
-                    <!-- 3 gule prikker (samme signatur som far, som havde 3 sønner) -->
-                    <circle cx="186" cy="126" r="4.5" fill="#fde047"/>
-                    <circle cx="202" cy="126" r="4.5" fill="#fde047"/>
-                    <circle cx="218" cy="126" r="4.5" fill="#fde047"/>
+                    <circle cx="34" cy="119" r="12" fill="#15803d" stroke="#fde047" stroke-width="2"/>
+                    <polygon points="34,111 28,125 40,125" fill="#86efac"/>
+                    <text x="34" y="143" text-anchor="middle" fill="#fde047" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="800">det</text>
+                    <!-- 3 forbindelseslinjer med klare mærkater -->
+                    <line x1="48" y1="114" x2="108" y2="108" stroke="#4ade80" stroke-width="2.2"/>
+                    <line x1="48" y1="119" x2="108" y2="123" stroke="#4ade80" stroke-width="2.2"/>
+                    <line x1="48" y1="124" x2="108" y2="138" stroke="#4ade80" stroke-width="2.2"/>
+                    <circle cx="120" cy="108" r="5" fill="#fbbf24"/>
+                    <text x="131" y="111.5" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">sol</text>
+                    <path d="M 114 123 Q 120 119, 126 123" fill="none" stroke="#7dd3fc" stroke-width="2.2" stroke-linecap="round"/>
+                    <text x="131" y="126.5" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">frisk luft</text>
+                    <rect x="114" y="133" width="12" height="9" rx="2" fill="rgba(74,222,128,0.45)" stroke="#4ade80" stroke-width="1.4"/>
+                    <text x="131" y="141.5" fill="#86efac" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">god plads</text>
                 </svg>
             ` : '';
 
         case 'gr_s1_rundt_omkring_graner':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.86)"/>
                     <!-- Lille træ i centrum omgivet af større træer -->
-                    <circle cx="74" cy="126" r="20" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 3"/>
-                    <polygon points="74,119 69,131 79,131" fill="#fde047"/>
-                    <circle cx="52" cy="126" r="5" fill="#4ade80"/>
-                    <circle cx="96" cy="126" r="5" fill="#4ade80"/>
-                    <circle cx="62" cy="109" r="5" fill="#4ade80"/>
-                    <circle cx="86" cy="109" r="5" fill="#4ade80"/>
-                    <circle cx="62" cy="143" r="5" fill="#4ade80"/>
-                    <circle cx="86" cy="143" r="5" fill="#4ade80"/>
+                    <circle cx="52" cy="117" r="15" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="4 3"/>
+                    <polygon points="52,111 48,121 56,121" fill="#fde047"/>
+                    <circle cx="36" cy="117" r="3.5" fill="#4ade80"/>
+                    <circle cx="68" cy="117" r="3.5" fill="#4ade80"/>
+                    <circle cx="44" cy="104" r="3.5" fill="#4ade80"/>
+                    <circle cx="60" cy="104" r="3.5" fill="#4ade80"/>
+                    <circle cx="44" cy="130" r="3.5" fill="#4ade80"/>
+                    <circle cx="60" cy="130" r="3.5" fill="#4ade80"/>
+                    <text x="52" y="145" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">rundt omkring</text>
                     <!-- Størrelseskontrast til højre -->
-                    <polygon points="148,125 142,138 154,138" fill="#fde047"/>
-                    <polygon points="174,113 164,138 184,138" fill="#4ade80"/>
-                    <polygon points="204,108 192,138 216,138" fill="#22c55e"/>
+                    <polygon points="122,120 116,133 128,133" fill="#fde047"/>
+                    <text x="122" y="145" text-anchor="middle" fill="#fde047" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">lille</text>
+                    <polygon points="162,107 153,133 171,133" fill="#4ade80"/>
+                    <polygon points="188,102 177,133 199,133" fill="#22c55e"/>
+                    <text x="178" y="145" text-anchor="middle" fill="#86efac" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">større graner</text>
                 </svg>
             ` : '';
 
         case 'gr_s1_travlt_blive_stort':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
-                    <!-- Hurtige fremad-pile (travlt) -->
-                    <path d="M 24 126 L 68 126" stroke="#f97316" stroke-width="3.2" stroke-linecap="round"/>
-                    <polygon points="62,119 74,126 62,133" fill="#f97316"/>
-                    <polygon points="78,119 90,126 78,133" fill="#fbbf24"/>
-                    <!-- 3 stigende vækst-søjler (blive stort) -->
-                    <rect x="114" y="128" width="20" height="14" rx="3" fill="rgba(148,163,184,0.45)" stroke="#94a3b8" stroke-width="1.5"/>
-                    <rect x="148" y="119" width="22" height="23" rx="3" fill="rgba(56,189,248,0.5)" stroke="#38bdf8" stroke-width="1.8"/>
-                    <rect x="184" y="108" width="26" height="34" rx="4" fill="rgba(74,222,128,0.6)" stroke="#4ade80" stroke-width="2.2"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.86)"/>
+                    <!-- Hurtige fremad-pile + mærkat -->
+                    <path d="M 16 118 L 56 118" stroke="#f97316" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="52,112 63,118 52,124" fill="#f97316"/>
+                    <polygon points="66,112 77,118 66,124" fill="#fbbf24"/>
+                    <text x="46" y="141" text-anchor="middle" fill="#fdba74" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">travlt</text>
+                    <!-- 3 stigende vækst-søjler med lille -> stort -->
+                    <rect x="104" y="120" width="24" height="13" rx="3" fill="rgba(148,163,184,0.45)" stroke="#94a3b8" stroke-width="1.4"/>
+                    <text x="116" y="144" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">lille</text>
+                    <rect x="142" y="111" width="24" height="22" rx="3" fill="rgba(56,189,248,0.5)" stroke="#38bdf8" stroke-width="1.6"/>
+                    <rect x="180" y="102" width="34" height="31" rx="4" fill="rgba(74,222,128,0.55)" stroke="#4ade80" stroke-width="2"/>
+                    <text x="197" y="144" text-anchor="middle" fill="#86efac" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="800">stort</text>
                 </svg>
             ` : '';
 
         case 'gr_s1_kom_boern_kurve':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
-                    <!-- Ind-pil ind i skov -->
-                    <line x1="18" y1="126" x2="62" y2="126" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
-                    <polygon points="58,119 70,126 58,133" fill="#38bdf8"/>
-                    <rect x="74" y="111" width="32" height="30" rx="5" fill="rgba(74,222,128,0.18)" stroke="#4ade80" stroke-width="2"/>
-                    <!-- Fyldt kurv (6 bær) -->
-                    <circle cx="134" cy="120" r="4.5" fill="#f87171"/>
-                    <circle cx="146" cy="120" r="4.5" fill="#f87171"/>
-                    <circle cx="158" cy="120" r="4.5" fill="#f87171"/>
-                    <circle cx="134" cy="133" r="4.5" fill="#fbbf24"/>
-                    <circle cx="146" cy="133" r="4.5" fill="#fbbf24"/>
-                    <circle cx="158" cy="133" r="4.5" fill="#fbbf24"/>
-                    <!-- Datidspil <- -->
-                    <line x1="222" y1="126" x2="188" y2="126" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
-                    <polygon points="193,120 181,126 193,132" fill="#f87171"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.86)"/>
+                    <!-- Ind-pil ind i skov + mærkat -->
+                    <line x1="14" y1="118" x2="54" y2="118" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="50,112 61,118 50,124" fill="#38bdf8"/>
+                    <rect x="65" y="104" width="34" height="28" rx="5" fill="rgba(74,222,128,0.18)" stroke="#4ade80" stroke-width="1.8"/>
+                    <polygon points="82,109 74,126 90,126" fill="#4ade80"/>
+                    <text x="54" y="144" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="800">kom ind</text>
+                    <!-- Fyldt kurv med bær + mærkat -->
+                    <rect x="134" y="104" width="66" height="28" rx="6" fill="rgba(251,191,36,0.12)" stroke="#fbbf24" stroke-width="1.6"/>
+                    <circle cx="151" cy="113" r="4" fill="#f87171"/>
+                    <circle cx="167" cy="113" r="4" fill="#f87171"/>
+                    <circle cx="183" cy="113" r="4" fill="#f87171"/>
+                    <circle cx="151" cy="124" r="4" fill="#fbbf24"/>
+                    <circle cx="167" cy="124" r="4" fill="#fbbf24"/>
+                    <circle cx="183" cy="124" r="4" fill="#fbbf24"/>
+                    <text x="167" y="144" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="800">fulde af bær</text>
+                </svg>
+            ` : '';
+
+        case 'gr_s1_satte':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.86)"/>
+                    <!-- Børn (de) der sætter sig ned ved træet -->
+                    <circle cx="26" cy="112" r="5" fill="#fde047"/>
+                    <path d="M 19 130 Q 26 121, 33 130" fill="none" stroke="#fde047" stroke-width="2.2" stroke-linecap="round"/>
+                    <path d="M 42 108 Q 52 114, 52 126" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round"/>
+                    <polygon points="47,122 52,131 57,122" fill="#38bdf8"/>
+                    <text x="40" y="144" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">de satte sig</text>
+                    <!-- Ved træet -->
+                    <polygon points="108,104 98,132 118,132" fill="#4ade80" stroke="#fde047" stroke-width="1.2"/>
+                    <text x="108" y="144" text-anchor="middle" fill="#86efac" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">ved træet</text>
+                    <!-- Tidslinje: før <- nu -->
+                    <text x="176" y="112" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">før</text>
+                    <text x="220" y="112" text-anchor="middle" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">nu</text>
+                    <line x1="220" y1="118" x2="220" y2="138" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 2"/>
+                    <line x1="216" y1="128" x2="176" y2="128" stroke="#f87171" stroke-width="2.8" stroke-linecap="round"/>
+                    <polygon points="180,122 169,128 180,134" fill="#f87171"/>
+                    <circle cx="164" cy="128" r="4.8" fill="#ef4444" stroke="#fca5a5" stroke-width="1.4"/>
+                </svg>
+            ` : '';
+
+        case 'gr_s1_skov_solskin':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="108" width="240" height="42" fill="rgba(6, 15, 28, 0.84)"/>
+                    <circle cx="54" cy="129" r="9" fill="#fbbf24" stroke="#fef08a" stroke-width="1.6"/>
+                    <line x1="54" y1="115" x2="54" y2="112" stroke="#fde047" stroke-width="1.8" stroke-linecap="round"/>
+                    <line x1="54" y1="143" x2="54" y2="146" stroke="#fde047" stroke-width="1.8" stroke-linecap="round"/>
+                    <line x1="40" y1="129" x2="37" y2="129" stroke="#fde047" stroke-width="1.8" stroke-linecap="round"/>
+                    <line x1="68" y1="129" x2="71" y2="129" stroke="#fde047" stroke-width="1.8" stroke-linecap="round"/>
+                    <text x="142" y="133" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">varm sol · solskin</text>
+                </svg>
+            ` : '';
+
+        case 'gr_s1_ungdom':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="108" width="240" height="42" fill="rgba(6, 15, 28, 0.84)"/>
+                    <polygon points="62,115 52,140 72,140" fill="#4ade80" stroke="#fde047" stroke-width="1.3"/>
+                    <rect x="82" y="117" width="104" height="24" rx="6" fill="rgba(34, 197, 94, 0.22)" stroke="#4ade80" stroke-width="1.3"/>
+                    <text x="134" y="133" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">ungdom</text>
+                </svg>
+            ` : '';
+
+        case 'gr_s1_vidunderligt':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.86)"/>
+                    <!-- 3-trins glædesskala fra vidunderligt-diagrammet -->
+                    <circle cx="28" cy="126" r="9" fill="rgba(148,163,184,0.18)" stroke="#64748b" stroke-width="1.6"/>
+                    <circle cx="25" cy="124" r="1.3" fill="#94a3b8"/><circle cx="31" cy="124" r="1.3" fill="#94a3b8"/>
+                    <line x1="25" y1="129" x2="31" y2="129" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round"/>
+
+                    <circle cx="58" cy="123" r="11" fill="rgba(74,222,128,0.2)" stroke="#4ade80" stroke-width="1.8"/>
+                    <circle cx="54.5" cy="120.5" r="1.5" fill="#86efac"/><circle cx="61.5" cy="120.5" r="1.5" fill="#86efac"/>
+                    <path d="M 53.5 126 Q 58 130.5, 62.5 126" fill="none" stroke="#86efac" stroke-width="1.6" stroke-linecap="round"/>
+
+                    <circle cx="96" cy="120" r="14" fill="rgba(251,191,36,0.3)" stroke="#fbbf24" stroke-width="2.2"/>
+                    <circle cx="91.5" cy="116.5" r="1.8" fill="#fef08a"/><circle cx="100.5" cy="116.5" r="1.8" fill="#fef08a"/>
+                    <path d="M 89.5 122.5 Q 96 129.5, 102.5 122.5 Z" fill="#fde047"/>
+                    <polygon points="113,102 115,107 120,107 116,110 117.5,115 113,112 108.5,115 110,110 106,107 111,107" fill="#fbbf24"/>
+                    <!-- Mærkat -->
+                    <text x="176" y="120" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">helt</text>
+                    <text x="176" y="135" text-anchor="middle" fill="#fde047" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">vidunderligt!</text>
+                </svg>
+            ` : '';
+
+        case 'gr_s1_lagde':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.86)"/>
+                    <!-- Ned-pil der lægger træet vandret på vognen -->
+                    <line x1="60" y1="103" x2="60" y2="117" stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round"/>
+                    <polygon points="55,114 60,122 65,114" fill="#38bdf8"/>
+                    <!-- Vandret træ på vogn -->
+                    <rect x="26" y="124" width="68" height="9" rx="3.5" fill="rgba(74,222,128,0.65)" stroke="#4ade80" stroke-width="1.6"/>
+                    <line x1="20" y1="135" x2="100" y2="135" stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round"/>
+                    <circle cx="34" cy="141" r="4" fill="none" stroke="#fbbf24" stroke-width="1.8"/>
+                    <circle cx="86" cy="141" r="4" fill="none" stroke="#fbbf24" stroke-width="1.8"/>
+                    <!-- Mærkater -->
+                    <text x="172" y="120" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">lagde (før)</text>
+                    <text x="172" y="136" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">på vognen</text>
                 </svg>
             ` : '';
 
         case 'gr_s1_ligesom_gamle_traeer':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
-                    <!-- Gradvis vækst op til samme størrelse som det store gamle træ -->
-                    <polygon points="32,126 24,142 40,142" fill="rgba(56,189,248,0.45)" stroke="#7dd3fc" stroke-width="1.5"/>
-                    <path d="M 44 134 L 58 128" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round"/>
-                    <polygon points="72,118 61,142 83,142" fill="rgba(56,189,248,0.65)" stroke="#7dd3fc" stroke-width="1.8"/>
-                    <path d="M 88 128 L 102 122" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round"/>
-                    <polygon points="122,108 108,142 136,142" fill="rgba(56,189,248,0.85)" stroke="#7dd3fc" stroke-width="2"/>
-                    <!-- Lighedstegn = gammelt stort træ -->
-                    <line x1="146" y1="122" x2="168" y2="122" stroke="#fde047" stroke-width="3.6" stroke-linecap="round"/>
-                    <line x1="146" y1="132" x2="168" y2="132" stroke="#fde047" stroke-width="3.6" stroke-linecap="round"/>
-                    <polygon points="198,108 184,142 212,142" fill="rgba(74,222,128,0.65)" stroke="#4ade80" stroke-width="2"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.86)"/>
+                    <polygon points="24,119 17,134 31,134" fill="rgba(56,189,248,0.5)" stroke="#7dd3fc" stroke-width="1.3"/>
+                    <polygon points="54,104 42,134 66,134" fill="rgba(56,189,248,0.85)" stroke="#7dd3fc" stroke-width="1.8"/>
+                    <text x="54" y="145" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">stort</text>
+                    <!-- Lighedstegn + ligesom -->
+                    <line x1="94" y1="117" x2="116" y2="117" stroke="#fde047" stroke-width="3.2" stroke-linecap="round"/>
+                    <line x1="94" y1="125" x2="116" y2="125" stroke="#fde047" stroke-width="3.2" stroke-linecap="round"/>
+                    <text x="105" y="145" text-anchor="middle" fill="#fde047" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">ligesom</text>
+                    <!-- Gammelt stort træ -->
+                    <polygon points="182,102 169,134 195,134" fill="rgba(74,222,128,0.65)" stroke="#4ade80" stroke-width="1.8"/>
+                    <text x="182" y="145" text-anchor="middle" fill="#86efac" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">de gamle træer</text>
                 </svg>
             ` : '';
 
         case 'gr_s1_bare_stort_trae':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
-                    <!-- Lille træ der drømmer (tankeboble) om at være et stort træ -->
-                    <polygon points="44,124 35,142 53,142" fill="#4ade80"/>
-                    <circle cx="66" cy="134" r="3" fill="#cbd5e1"/>
-                    <circle cx="78" cy="128" r="4.5" fill="#e2e8f0"/>
-                    <rect x="92" y="107" width="128" height="38" rx="18" fill="rgba(56,189,248,0.18)" stroke="#7dd3fc" stroke-width="2.2"/>
-                    <polygon points="156,111 142,140 170,140" fill="rgba(251,191,36,0.72)" stroke="#fde047" stroke-width="2"/>
-                    <circle cx="192" cy="120" r="3.5" fill="#fde047"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.86)"/>
+                    <polygon points="34,116 25,134 43,134" fill="#4ade80"/>
+                    <text x="34" y="145" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">nu (lille)</text>
+                    <circle cx="58" cy="127" r="2.8" fill="#cbd5e1"/>
+                    <circle cx="69" cy="122" r="4" fill="#e2e8f0"/>
+                    <rect x="80" y="102" width="150" height="40" rx="16" fill="rgba(56,189,248,0.16)" stroke="#7dd3fc" stroke-width="1.8"/>
+                    <polygon points="103,107 93,134 113,134" fill="rgba(251,191,36,0.75)" stroke="#fde047" stroke-width="1.6"/>
+                    <text x="168" y="119" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">drøm:</text>
+                    <text x="168" y="133" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">et stort træ</text>
                 </svg>
             ` : '';
 
         case 'gr_s1_bliver_faeldet':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
-                    <!-- Passiv handling: udefra -> træ fældes (stamme vælter) -->
-                    <line x1="24" y1="126" x2="80" y2="126" stroke="#f87171" stroke-width="3.5" stroke-linecap="round"/>
-                    <polygon points="74,119 88,126 74,133" fill="#f87171"/>
-                    <polygon points="116,110 104,140 128,140" fill="rgba(74,222,128,0.35)" stroke="#4ade80" stroke-width="1.8" stroke-dasharray="3 2"/>
-                    <path d="M 134 118 Q 160 112, 174 134" fill="none" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
-                    <polygon points="167,133 179,140 179,126" fill="#fbbf24"/>
-                    <rect x="184" y="130" width="38" height="10" rx="3" fill="rgba(74,222,128,0.65)" stroke="#4ade80" stroke-width="1.8"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.86)"/>
+                    <!-- Kraft udefra -->
+                    <line x1="16" y1="118" x2="62" y2="118" stroke="#f87171" stroke-width="3.2" stroke-linecap="round"/>
+                    <polygon points="58,112 69,118 58,124" fill="#f87171"/>
+                    <text x="42" y="142" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">udefra</text>
+                    <!-- Stående træ -> vælter -->
+                    <polygon points="94,104 84,132 104,132" fill="rgba(74,222,128,0.3)" stroke="#4ade80" stroke-width="1.5" stroke-dasharray="3 2"/>
+                    <path d="M 108 110 Q 130 106, 140 124" fill="none" stroke="#fbbf24" stroke-width="2.6" stroke-linecap="round"/>
+                    <polygon points="134,123 144,129 144,117" fill="#fbbf24"/>
+                    <rect x="148" y="122" width="32" height="9" rx="3" fill="rgba(74,222,128,0.65)" stroke="#4ade80" stroke-width="1.5"/>
+                    <text x="164" y="144" text-anchor="middle" fill="#86efac" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="800">bliver fældet</text>
                 </svg>
             ` : '';
 
         case 'gr_s1_ind_varm_stue':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
-                    <!-- Pil IND i varm stue (husramme med varm glød) -->
-                    <polygon points="36,112 26,138 46,138" fill="#4ade80"/>
-                    <line x1="56" y1="126" x2="118" y2="126" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round"/>
-                    <polygon points="112,119 126,126 112,133" fill="#38bdf8"/>
-                    <rect x="134" y="109" width="76" height="34" rx="7" fill="rgba(251,191,36,0.2)" stroke="#fbbf24" stroke-width="2.4"/>
-                    <polygon points="172,114 162,137 182,137" fill="#4ade80" stroke="#fde047" stroke-width="1.5"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.86)"/>
+                    <polygon points="28,107 19,132 37,132" fill="#4ade80"/>
+                    <text x="28" y="144" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">ude</text>
+                    <text x="76" y="113" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">sat ind i</text>
+                    <line x1="48" y1="122" x2="98" y2="122" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
+                    <polygon points="94,116 105,122 94,128" fill="#38bdf8"/>
+                    <rect x="114" y="103" width="116" height="40" rx="7" fill="rgba(251,191,36,0.18)" stroke="#fbbf24" stroke-width="2"/>
+                    <polygon points="132,110 124,134 140,134" fill="#4ade80" stroke="#fde047" stroke-width="1.2"/>
+                    <text x="184" y="127" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">en varm stue</text>
                 </svg>
             ` : '';
 
         case 'gr_s1_hare_sprang_over':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
-                    <!-- Gentagelsesprikker (ofte) -->
-                    <circle cx="24" cy="126" r="4" fill="#fde047"/>
-                    <circle cx="38" cy="126" r="4" fill="#fde047"/>
-                    <circle cx="52" cy="126" r="4" fill="#fde047"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.86)"/>
+                    <!-- Gentagelse (ofte) -->
+                    <circle cx="20" cy="122" r="3.5" fill="#fde047"/>
+                    <circle cx="32" cy="122" r="3.5" fill="#fde047"/>
+                    <circle cx="44" cy="122" r="3.5" fill="#fde047"/>
+                    <text x="32" y="142" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">ofte</text>
                     <!-- Bue-pil HEN OVER det lille træ -->
-                    <polygon points="136,122 126,142 146,142" fill="#4ade80"/>
-                    <path d="M 80 138 Q 136 96, 192 134" fill="none" stroke="#7dd3fc" stroke-width="3.5" stroke-linecap="round"/>
-                    <polygon points="184,137 199,138 193,124" fill="#7dd3fc"/>
+                    <text x="148" y="107" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="800">hen over</text>
+                    <path d="M 88 134 Q 148 100, 204 130" fill="none" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="197,133 210,133 204,121" fill="#7dd3fc"/>
+                    <polygon points="148,118 140,134 156,134" fill="#4ade80"/>
+                    <text x="148" y="145" text-anchor="middle" fill="#86efac" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">det lille træ</text>
                 </svg>
             ` : '';
 
         case 'gr_s1_hvert_aar_voksede':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
-                    <!-- Årshjul / gentagelses-cirkel (hvert år) -->
-                    <path d="M 48 112 A 14 14 0 1 1 36 130" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
-                    <polygon points="44,107 54,113 44,118" fill="#38bdf8"/>
-                    <!-- 4 jævnt stigende vækst-trin (voksede lidt højere) -->
-                    <rect x="96" y="132" width="20" height="10" rx="2.5" fill="rgba(74,222,128,0.35)" stroke="#4ade80" stroke-width="1.5"/>
-                    <rect x="126" y="125" width="20" height="17" rx="2.5" fill="rgba(74,222,128,0.5)" stroke="#4ade80" stroke-width="1.5"/>
-                    <rect x="156" y="117" width="20" height="25" rx="2.5" fill="rgba(74,222,128,0.68)" stroke="#4ade80" stroke-width="1.8"/>
-                    <rect x="186" y="108" width="22" height="34" rx="3" fill="rgba(251,191,36,0.72)" stroke="#fde047" stroke-width="2"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.86)"/>
+                    <!-- Årshjul + mærkat -->
+                    <path d="M 46 106 A 12 12 0 1 1 35 121" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round"/>
+                    <polygon points="43,102 52,107 43,112" fill="#38bdf8"/>
+                    <text x="44" y="144" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">hvert år</text>
+                    <!-- 4 jævnt stigende vækst-trin med mærkater -->
+                    <rect x="92" y="124" width="20" height="9" rx="2" fill="rgba(74,222,128,0.35)" stroke="#4ade80" stroke-width="1.3"/>
+                    <text x="102" y="144" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="800">år 1</text>
+                    <rect x="122" y="118" width="20" height="15" rx="2" fill="rgba(74,222,128,0.5)" stroke="#4ade80" stroke-width="1.4"/>
+                    <rect x="152" y="111" width="20" height="22" rx="2" fill="rgba(74,222,128,0.68)" stroke="#4ade80" stroke-width="1.6"/>
+                    <rect x="182" y="102" width="26" height="31" rx="3" fill="rgba(251,191,36,0.72)" stroke="#fde047" stroke-width="1.8"/>
+                    <text x="195" y="144" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">højere</text>
                 </svg>
             ` : '';
 
         // --- GRANTRÆET DEL 2 HYBRID-OVERLAYS ---
         case 'gr_s2_vaagnede':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
-                    <!-- Gentagelse (igen: 1 -> 2) -->
-                    <circle cx="34" cy="126" r="9" fill="rgba(148,163,184,0.25)" stroke="#94a3b8" stroke-width="1.8"/>
-                    <path d="M 44 118 Q 62 106, 80 118" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round"/>
-                    <polygon points="75,119 85,121 81,111" fill="#38bdf8"/>
-                    <circle cx="88" cy="126" r="11" fill="rgba(56,189,248,0.35)" stroke="#7dd3fc" stroke-width="2.2"/>
-                    <!-- Datidspil <- -->
-                    <line x1="216" y1="126" x2="136" y2="126" stroke="#f87171" stroke-width="3.2" stroke-linecap="round"/>
-                    <polygon points="142,119 128,126 142,133" fill="#f87171"/>
-                    <circle cx="122" cy="126" r="7" fill="#ef4444" stroke="#fca5a5" stroke-width="1.8"/>
-                    <line x1="216" y1="112" x2="216" y2="140" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 2"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
+                    <!-- Gentagelse (igen) -->
+                    <circle cx="28" cy="116" r="7" fill="rgba(148,163,184,0.25)" stroke="#94a3b8" stroke-width="1.6"/>
+                    <path d="M 36 110 Q 52 99, 68 110" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round"/>
+                    <polygon points="63,111 72,113 69,104" fill="#38bdf8"/>
+                    <circle cx="78" cy="116" r="8.5" fill="rgba(56,189,248,0.35)" stroke="#7dd3fc" stroke-width="2"/>
+                    <text x="53" y="141" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">igen</text>
+                    <!-- Datidspil før <- nu -->
+                    <line x1="214" y1="116" x2="138" y2="116" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="144,110 132,116 144,122" fill="#f87171"/>
+                    <circle cx="126" cy="116" r="6" fill="#ef4444" stroke="#fca5a5" stroke-width="1.6"/>
+                    <line x1="214" y1="104" x2="214" y2="128" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 2"/>
+                    <text x="148" y="141" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">vågnede (før)</text>
+                    <text x="214" y="141" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">nu</text>
                 </svg>
             ` : '';
 
         case 'gr_s2_balje_sand':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
                     <!-- Træ sat ned i balje -->
-                    <polygon points="54,108 44,124 64,124" fill="#4ade80"/>
-                    <path d="M 54 125 L 54 134" stroke="#38bdf8" stroke-width="2.6"/>
-                    <path d="M 36 130 L 42 144 L 66 144 L 72 130 Z" fill="rgba(251,191,36,0.3)" stroke="#fbbf24" stroke-width="2"/>
-                    <!-- Datidspil <- -->
-                    <line x1="214" y1="126" x2="122" y2="126" stroke="#f87171" stroke-width="3.2" stroke-linecap="round"/>
-                    <polygon points="128,119 114,126 128,133" fill="#f87171"/>
-                    <circle cx="108" cy="126" r="7" fill="#ef4444" stroke="#fca5a5" stroke-width="1.8"/>
+                    <polygon points="52,101 44,114 60,114" fill="#4ade80"/>
+                    <path d="M 38 115 L 43 128 L 61 128 L 66 115 Z" fill="rgba(251,191,36,0.32)" stroke="#fbbf24" stroke-width="1.8"/>
+                    <text x="52" y="143" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">i en balje</text>
+                    <!-- Datidspil før <- nu -->
+                    <line x1="214" y1="116" x2="128" y2="116" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="134,110 122,116 134,122" fill="#f87171"/>
+                    <circle cx="116" cy="116" r="6" fill="#ef4444" stroke="#fca5a5" stroke-width="1.6"/>
+                    <line x1="214" y1="104" x2="214" y2="128" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 2"/>
+                    <text x="142" y="143" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">sat (før)</text>
+                    <text x="214" y="143" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">nu</text>
                 </svg>
             ` : '';
 
         case 'gr_s2_kom_begyndte':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
-                    <!-- 2 piger + ind-pil -> [stue] -->
-                    <circle cx="28" cy="120" r="6" fill="#4ade80"/><circle cx="44" cy="120" r="6" fill="#4ade80"/>
-                    <line x1="56" y1="126" x2="104" y2="126" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
-                    <polygon points="98,119 112,126 98,133" fill="#38bdf8"/>
-                    <rect x="116" y="112" width="32" height="28" rx="5" fill="rgba(74,222,128,0.16)" stroke="#4ade80" stroke-width="2"/>
-                    <!-- Datidspil <- -->
-                    <line x1="222" y1="126" x2="176" y2="126" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
-                    <polygon points="182,120 170,126 182,132" fill="#f87171"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
+                    <!-- 2 piger -> ind i stuen -->
+                    <circle cx="30" cy="114" r="5.5" fill="#4ade80"/><circle cx="45" cy="114" r="5.5" fill="#4ade80"/>
+                    <text x="38" y="142" text-anchor="middle" fill="#bbf7d0" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">to piger</text>
+                    <line x1="62" y1="115" x2="128" y2="115" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="122,109 135,115 122,121" fill="#38bdf8"/>
+                    <text x="98" y="142" text-anchor="middle" fill="#7dd3fc" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">kom ind</text>
+                    <rect x="144" y="102" width="76" height="25" rx="5" fill="rgba(74,222,128,0.18)" stroke="#4ade80" stroke-width="1.8"/>
+                    <text x="182" y="119" text-anchor="middle" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="800">i stuen</text>
+                    <text x="182" y="142" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">begyndte</text>
                 </svg>
             ` : '';
 
         case 'gr_s2_haengte_satte':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
-                    <!-- Mange pynteprikker (over hundrede) -->
-                    <circle cx="28" cy="118" r="4.5" fill="#f87171"/><circle cx="44" cy="118" r="4.5" fill="#fbbf24"/><circle cx="60" cy="118" r="4.5" fill="#4ade80"/>
-                    <circle cx="28" cy="134" r="4.5" fill="#fbbf24"/><circle cx="44" cy="134" r="4.5" fill="#7dd3fc"/><circle cx="60" cy="134" r="4.5" fill="#f87171"/>
-                    <line x1="74" y1="126" x2="112" y2="126" stroke="#fde047" stroke-width="3" stroke-linecap="round"/>
-                    <polygon points="108,120 120,126 108,132" fill="#fde047"/>
-                    <polygon points="136,110 124,140 148,140" fill="rgba(74,222,128,0.45)" stroke="#4ade80" stroke-width="2"/>
-                    <!-- Datidspil <- -->
-                    <line x1="222" y1="126" x2="176" y2="126" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
-                    <polygon points="182,120 170,126 182,132" fill="#f87171"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
+                    <!-- Mange pynteprikker (over 100) -> på træet -->
+                    <circle cx="28" cy="110" r="4" fill="#f87171"/><circle cx="44" cy="110" r="4" fill="#fbbf24"/><circle cx="60" cy="110" r="4" fill="#4ade80"/>
+                    <circle cx="28" cy="123" r="4" fill="#fbbf24"/><circle cx="44" cy="123" r="4" fill="#7dd3fc"/><circle cx="60" cy="123" r="4" fill="#f87171"/>
+                    <text x="44" y="142" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">over 100</text>
+                    <line x1="76" y1="116" x2="122" y2="116" stroke="#fde047" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="117,110 129,116 117,122" fill="#fde047"/>
+                    <text x="102" y="142" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">hængte op</text>
+                    <polygon points="154,101 142,128 166,128" fill="rgba(74,222,128,0.45)" stroke="#4ade80" stroke-width="1.8"/>
+                    <text x="154" y="142" text-anchor="middle" fill="#86efac" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">træet</text>
+                    <!-- Datidspil før <- nu -->
+                    <line x1="224" y1="116" x2="188" y2="116" stroke="#f87171" stroke-width="2.6" stroke-linecap="round"/>
+                    <polygon points="193,111 182,116 193,121" fill="#f87171"/>
+                    <text x="206" y="142" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">før</text>
                 </svg>
             ` : '';
 
         case 'gr_s2_helt_oppe_toppen':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
-                    <!-- Lille træ fra bund til spids med ring omkring toppen -->
-                    <polygon points="74,116 60,144 88,144" fill="rgba(74,222,128,0.38)" stroke="#4ade80" stroke-width="1.8"/>
-                    <circle cx="74" cy="112" r="8" fill="none" stroke="#fbbf24" stroke-width="2.2" stroke-dasharray="3 2"/>
-                    <circle cx="74" cy="112" r="3.5" fill="#fde047"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
+                    <!-- Lille træ med ring omkring toppen -->
+                    <polygon points="64,110 50,134 78,134" fill="rgba(74,222,128,0.38)" stroke="#4ade80" stroke-width="1.8"/>
+                    <circle cx="64" cy="107" r="7.5" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="3 2"/>
+                    <circle cx="64" cy="107" r="3" fill="#fde047"/>
+                    <text x="64" y="146" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">i toppen</text>
                     <!-- Op-pil helt op til toppen -->
-                    <line x1="156" y1="142" x2="156" y2="116" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round"/>
-                    <polygon points="149,120 156,107 163,120" fill="#38bdf8"/>
-                    <line x1="146" y1="112" x2="90" y2="112" stroke="#fbbf24" stroke-width="2.4" stroke-dasharray="4 3"/>
+                    <line x1="154" y1="134" x2="154" y2="108" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
+                    <polygon points="147,112 154,100 161,112" fill="#38bdf8"/>
+                    <line x1="142" y1="107" x2="78" y2="107" stroke="#fbbf24" stroke-width="2.2" stroke-dasharray="4 3"/>
+                    <text x="154" y="146" text-anchor="middle" fill="#7dd3fc" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">helt oppe</text>
                 </svg>
             ` : '';
 
         case 'gr_s2_de_piger':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
-                    <circle cx="42" cy="119" r="7" fill="none" stroke="#4ade80" stroke-width="2.2"/>
-                    <path d="M 32 140 C 32 130, 52 130, 52 140" fill="none" stroke="#4ade80" stroke-width="2.2"/>
-                    <circle cx="70" cy="119" r="7" fill="none" stroke="#4ade80" stroke-width="2.2"/>
-                    <path d="M 60 140 C 60 130, 80 130, 80 140" fill="none" stroke="#4ade80" stroke-width="2.2"/>
-                    <line x1="150" y1="126" x2="98" y2="126" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
-                    <polygon points="104,119 90,126 104,133" fill="#38bdf8"/>
-                    <rect x="158" y="110" width="62" height="32" rx="8" fill="rgba(56,189,248,0.32)" stroke="#38bdf8" stroke-width="2.2"/>
-                    <text x="189" y="131" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="900">de (1)</text>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
+                    <circle cx="38" cy="110" r="6" fill="none" stroke="#4ade80" stroke-width="2"/>
+                    <path d="M 29 128 C 29 119, 47 119, 47 128" fill="none" stroke="#4ade80" stroke-width="2"/>
+                    <circle cx="64" cy="110" r="6" fill="none" stroke="#4ade80" stroke-width="2"/>
+                    <path d="M 55 128 C 55 119, 73 119, 73 128" fill="none" stroke="#4ade80" stroke-width="2"/>
+                    <text x="51" y="143" text-anchor="middle" fill="#bbf7d0" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">to piger</text>
+                    <line x1="152" y1="118" x2="96" y2="118" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="102,112 88,118 102,124" fill="#38bdf8"/>
+                    <rect x="160" y="104" width="58" height="28" rx="8" fill="rgba(56,189,248,0.32)" stroke="#38bdf8" stroke-width="2.2"/>
+                    <text x="189" y="123" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="900">de</text>
                 </svg>
             ` : '';
 
         case 'gr_s2_de_lys':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
-                    <rect x="18" y="110" width="62" height="32" rx="8" fill="rgba(251,191,36,0.3)" stroke="#fbbf24" stroke-width="2.2"/>
-                    <text x="49" y="131" text-anchor="middle" fill="#fef08a" font-size="12.5" font-weight="900">de (2)</text>
-                    <line x1="88" y1="126" x2="140" y2="126" stroke="#fbbf24" stroke-width="3.2" stroke-linecap="round"/>
-                    <polygon points="134,119 148,126 134,133" fill="#fbbf24"/>
-                    <rect x="164" y="122" width="7" height="19" rx="1.5" fill="#e2e8f0"/><ellipse cx="167.5" cy="115" rx="3.5" ry="5.5" fill="#fbbf24"/>
-                    <rect x="186" y="122" width="7" height="19" rx="1.5" fill="#e2e8f0"/><ellipse cx="189.5" cy="115" rx="3.5" ry="5.5" fill="#fbbf24"/>
-                    <rect x="208" y="122" width="7" height="19" rx="1.5" fill="#e2e8f0"/><ellipse cx="211.5" cy="115" rx="3.5" ry="5.5" fill="#fbbf24"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
+                    <rect x="20" y="104" width="58" height="28" rx="8" fill="rgba(251,191,36,0.3)" stroke="#fbbf24" stroke-width="2.2"/>
+                    <text x="49" y="123" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="900">de</text>
+                    <line x1="86" y1="118" x2="140" y2="118" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="134,112 148,118 134,124" fill="#fbbf24"/>
+                    <rect x="164" y="114" width="6" height="16" rx="1.5" fill="#e2e8f0"/><ellipse cx="167" cy="108" rx="3" ry="4.5" fill="#fbbf24"/>
+                    <rect x="186" y="114" width="6" height="16" rx="1.5" fill="#e2e8f0"/><ellipse cx="189" cy="108" rx="3" ry="4.5" fill="#fbbf24"/>
+                    <rect x="208" y="114" width="6" height="16" rx="1.5" fill="#e2e8f0"/><ellipse cx="211" cy="108" rx="3" ry="4.5" fill="#fbbf24"/>
+                    <text x="189" y="143" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">små lys</text>
                 </svg>
             ` : '';
 
         case 'gr_s2_roeg_kvist':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
                     <!-- Gnist på kvist -->
-                    <polygon points="56,108 62,120 74,118 65,127 74,138 62,135 56,145 50,135 38,138 47,127 38,118 50,120" fill="rgba(239,68,68,0.45)" stroke="#ef4444" stroke-width="2"/>
-                    <circle cx="56" cy="127" r="4.5" fill="#fde047"/>
-                    <!-- Datidspil <- -->
-                    <line x1="214" y1="126" x2="118" y2="126" stroke="#f87171" stroke-width="3.2" stroke-linecap="round"/>
-                    <polygon points="124,119 110,126 124,133" fill="#f87171"/>
-                    <circle cx="104" cy="126" r="7" fill="#ef4444" stroke="#fca5a5" stroke-width="1.8"/>
+                    <polygon points="56,101 61,111 71,109 64,117 71,126 61,123 56,132 51,123 41,126 48,117 41,109 51,111" fill="rgba(239,68,68,0.45)" stroke="#ef4444" stroke-width="1.8"/>
+                    <circle cx="56" cy="117" r="4" fill="#fde047"/>
+                    <text x="58" y="144" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">brændte kvist</text>
+                    <!-- Datidspil før <- nu -->
+                    <line x1="214" y1="116" x2="134" y2="116" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="140,110 128,116 140,122" fill="#f87171"/>
+                    <circle cx="122" cy="116" r="6" fill="#ef4444" stroke="#fca5a5" stroke-width="1.6"/>
+                    <line x1="214" y1="104" x2="214" y2="128" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 2"/>
+                    <text x="144" y="144" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">før</text>
+                    <text x="214" y="144" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">nu</text>
                 </svg>
             ` : '';
 
         case 'gr_s2_det_kvist':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
                     <!-- Gnist på kvist <- det -->
-                    <polygon points="56,108 62,120 74,118 65,127 74,138 62,135 56,145 50,135 38,138 47,127 38,118 50,120" fill="rgba(239,68,68,0.45)" stroke="#ef4444" stroke-width="2"/>
-                    <circle cx="56" cy="127" r="4.5" fill="#fde047"/>
-                    <line x1="150" y1="126" x2="90" y2="126" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
-                    <polygon points="96,119 82,126 96,133" fill="#38bdf8"/>
-                    <rect x="158" y="110" width="60" height="32" rx="8" fill="rgba(56,189,248,0.32)" stroke="#38bdf8" stroke-width="2.2"/>
-                    <text x="188" y="131" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="900">det</text>
+                    <polygon points="56,101 61,111 71,109 64,117 71,126 61,123 56,132 51,123 41,126 48,117 41,109 51,111" fill="rgba(239,68,68,0.45)" stroke="#ef4444" stroke-width="1.8"/>
+                    <circle cx="56" cy="117" r="4" fill="#fde047"/>
+                    <text x="56" y="144" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">brændt kvist</text>
+                    <line x1="152" y1="118" x2="94" y2="118" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="100,112 86,118 100,124" fill="#38bdf8"/>
+                    <rect x="160" y="104" width="58" height="28" rx="8" fill="rgba(56,189,248,0.32)" stroke="#38bdf8" stroke-width="2.2"/>
+                    <text x="189" y="123" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="900">det</text>
                 </svg>
             ` : '';
 
         case 'gr_s2_doere':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
                     <!-- Dobbeltdøre der går op til begge sider -->
-                    <rect x="48" y="110" width="24" height="32" rx="3" fill="rgba(56,189,248,0.22)" stroke="#7dd3fc" stroke-width="2"/>
-                    <rect x="76" y="110" width="24" height="32" rx="3" fill="rgba(56,189,248,0.22)" stroke="#7dd3fc" stroke-width="2"/>
-                    <path d="M 44 126 L 22 126" stroke="#fde047" stroke-width="3" stroke-linecap="round"/>
-                    <polygon points="27,120 16,126 27,132" fill="#fde047"/>
-                    <path d="M 104 126 L 126 126" stroke="#fde047" stroke-width="3" stroke-linecap="round"/>
-                    <polygon points="121,120 132,126 121,132" fill="#fde047"/>
-                    <!-- Datidspil <- -->
-                    <line x1="222" y1="126" x2="168" y2="126" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
-                    <polygon points="174,120 162,126 174,132" fill="#f87171"/>
+                    <rect x="52" y="103" width="22" height="26" rx="3" fill="rgba(56,189,248,0.22)" stroke="#7dd3fc" stroke-width="1.8"/>
+                    <rect x="78" y="103" width="22" height="26" rx="3" fill="rgba(56,189,248,0.22)" stroke="#7dd3fc" stroke-width="1.8"/>
+                    <path d="M 48 116 L 26 116" stroke="#fde047" stroke-width="2.8" stroke-linecap="round"/>
+                    <polygon points="31,111 20,116 31,121" fill="#fde047"/>
+                    <path d="M 104 116 L 126 116" stroke="#fde047" stroke-width="2.8" stroke-linecap="round"/>
+                    <polygon points="121,111 132,116 121,121" fill="#fde047"/>
+                    <text x="76" y="143" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">dørene gik op</text>
+                    <!-- Datidspil før <- nu -->
+                    <line x1="220" y1="116" x2="168" y2="116" stroke="#f87171" stroke-width="2.8" stroke-linecap="round"/>
+                    <polygon points="174,111 162,116 174,121" fill="#f87171"/>
+                    <line x1="220" y1="105" x2="220" y2="127" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 2"/>
+                    <text x="176" y="143" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">før</text>
+                    <text x="220" y="143" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">nu</text>
                 </svg>
             ` : '';
 
         case 'gr_s2_jublede':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
                     <!-- Lille tale << KRAFTIG JUBEL! -->
-                    <g opacity="0.42">
-                        <circle cx="24" cy="126" r="7" fill="none" stroke="#94a3b8" stroke-width="1.8"/>
-                        <path d="M 36 121 Q 41 126, 36 131" fill="none" stroke="#94a3b8" stroke-width="1.8"/>
+                    <g opacity="0.45">
+                        <circle cx="28" cy="116" r="6" fill="none" stroke="#94a3b8" stroke-width="1.8"/>
+                        <path d="M 38 111 Q 43 116, 38 121" fill="none" stroke="#94a3b8" stroke-width="1.8"/>
                     </g>
-                    <text x="64" y="131" text-anchor="middle" fill="#64748b" font-size="13" font-weight="900">&lt;&lt;</text>
-                    <circle cx="96" cy="126" r="10" fill="rgba(251,191,36,0.3)" stroke="#fbbf24" stroke-width="2.5"/>
-                    <path d="M 114 117 Q 123 126, 114 135" fill="none" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
-                    <path d="M 128 112 Q 140 126, 128 140" fill="none" stroke="#f97316" stroke-width="3.6" stroke-linecap="round"/>
-                    <path d="M 144 107 Q 158 126, 144 145" fill="none" stroke="#ef4444" stroke-width="4.2" stroke-linecap="round"/>
-                    <path d="M 162 104 Q 178 126, 162 148" fill="none" stroke="#f87171" stroke-width="4.6" stroke-linecap="round"/>
-                    <line x1="204" y1="108" x2="204" y2="132" stroke="#fde047" stroke-width="4.5" stroke-linecap="round"/>
-                    <circle cx="204" cy="141" r="3.5" fill="#fde047"/>
+                    <text x="34" y="142" text-anchor="middle" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">stille</text>
+                    <text x="68" y="121" text-anchor="middle" fill="#64748b" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="900">&lt;&lt;</text>
+                    <circle cx="98" cy="116" r="8.5" fill="rgba(251,191,36,0.3)" stroke="#fbbf24" stroke-width="2.2"/>
+                    <path d="M 114 109 Q 122 116, 114 123" fill="none" stroke="#fbbf24" stroke-width="2.6" stroke-linecap="round"/>
+                    <path d="M 128 105 Q 138 116, 128 127" fill="none" stroke="#f97316" stroke-width="3.2" stroke-linecap="round"/>
+                    <path d="M 144 101 Q 156 116, 144 131" fill="none" stroke="#ef4444" stroke-width="3.6" stroke-linecap="round"/>
+                    <line x1="196" y1="101" x2="196" y2="120" stroke="#fde047" stroke-width="4" stroke-linecap="round"/>
+                    <circle cx="196" cy="127" r="3" fill="#fde047"/>
+                    <text x="150" y="142" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="800">jublede højt!</text>
                 </svg>
             ` : '';
 
         case 'gr_s2_boern_dans':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
+                    <!-- Dans rundt om træet (cirkel-pil) -->
+                    <ellipse cx="64" cy="116" rx="32" ry="13" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-dasharray="5 3"/>
+                    <polygon points="64,104 56,123 72,123" fill="#4ade80"/>
+                    <polygon points="92,111 100,117 90,121" fill="#38bdf8"/>
+                    <text x="64" y="143" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">dansede rundt</text>
+                    <!-- Datidspil før <- nu -->
+                    <line x1="216" y1="116" x2="140" y2="116" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="146,110 134,116 146,122" fill="#f87171"/>
+                    <circle cx="128" cy="116" r="6" fill="#ef4444" stroke="#fca5a5" stroke-width="1.6"/>
+                    <line x1="216" y1="104" x2="216" y2="128" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 2"/>
+                    <text x="148" y="143" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">før</text>
+                    <text x="216" y="143" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">nu</text>
+                </svg>
+            ` : '';
+
         case 'gr_s3_drenge_danset_jul':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
                     <!-- Dans rundt om træet (cirkel-pil) -->
-                    <ellipse cx="64" cy="127" rx="34" ry="15" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-dasharray="5 3"/>
-                    <polygon points="64,113 55,134 73,134" fill="#4ade80"/>
-                    <polygon points="94,121 102,128 92,132" fill="#38bdf8"/>
-                    <!-- Datidspil <- -->
-                    <line x1="218" y1="126" x2="140" y2="126" stroke="#f87171" stroke-width="3.2" stroke-linecap="round"/>
-                    <polygon points="146,119 132,126 146,133" fill="#f87171"/>
-                    <circle cx="126" cy="126" r="7" fill="#ef4444" stroke="#fca5a5" stroke-width="1.8"/>
+                    <ellipse cx="64" cy="116" rx="32" ry="13" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-dasharray="5 3"/>
+                    <polygon points="64,104 56,123 72,123" fill="#4ade80"/>
+                    <polygon points="92,111 100,117 90,121" fill="#38bdf8"/>
+                    <text x="64" y="143" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">danset rundt</text>
+                    <!-- Datidspil før <- nu -->
+                    <line x1="216" y1="116" x2="140" y2="116" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="146,110 134,116 146,122" fill="#f87171"/>
+                    <circle cx="128" cy="116" r="6" fill="#ef4444" stroke="#fca5a5" stroke-width="1.6"/>
+                    <line x1="216" y1="104" x2="216" y2="128" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 2"/>
+                    <text x="148" y="143" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">før</text>
+                    <text x="216" y="143" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">nu</text>
                 </svg>
             ` : '';
 
         case 'gr_s2_gave_zoom':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
                     <!-- Den ene gave efter den anden (1 -> 2 -> 3 + ned-pil) -->
-                    <rect x="24" y="116" width="22" height="22" rx="3" fill="rgba(248,113,113,0.35)" stroke="#f87171" stroke-width="2"/>
-                    <line x1="52" y1="127" x2="66" y2="127" stroke="#fde047" stroke-width="2.5"/>
-                    <rect x="72" y="116" width="22" height="22" rx="3" fill="rgba(251,191,36,0.35)" stroke="#fbbf24" stroke-width="2"/>
-                    <line x1="100" y1="127" x2="114" y2="127" stroke="#fde047" stroke-width="2.5"/>
-                    <rect x="120" y="116" width="22" height="22" rx="3" fill="rgba(74,222,128,0.35)" stroke="#4ade80" stroke-width="2"/>
+                    <rect x="20" y="105" width="22" height="20" rx="3" fill="rgba(248,113,113,0.35)" stroke="#f87171" stroke-width="1.8"/>
+                    <text x="31" y="119" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="900">1</text>
+                    <line x1="46" y1="115" x2="60" y2="115" stroke="#fde047" stroke-width="2.2"/>
+                    <rect x="64" y="105" width="22" height="20" rx="3" fill="rgba(251,191,36,0.35)" stroke="#fbbf24" stroke-width="1.8"/>
+                    <text x="75" y="119" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="900">2</text>
+                    <line x1="90" y1="115" x2="104" y2="115" stroke="#fde047" stroke-width="2.2"/>
+                    <rect x="108" y="105" width="22" height="20" rx="3" fill="rgba(74,222,128,0.35)" stroke="#4ade80" stroke-width="1.8"/>
+                    <text x="119" y="119" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="900">3</text>
+                    <text x="75" y="142" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">én efter én</text>
                     <!-- Ned-pil fra grenene -->
-                    <line x1="186" y1="109" x2="186" y2="134" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
-                    <polygon points="179,130 186,143 193,130" fill="#38bdf8"/>
+                    <line x1="184" y1="102" x2="184" y2="122" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="178,119 184,129 190,119" fill="#38bdf8"/>
+                    <text x="184" y="142" text-anchor="middle" fill="#7dd3fc" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">tog ned</text>
+                </svg>
+            ` : '';
+
+        // --- GRANTRÆET DEL 2 RENE BILLEDBOKSE (bund-mærkat) ---
+        case 'gr_s2_varm_stue':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="118" width="240" height="32" fill="rgba(6, 15, 28, 0.80)"/>
+                    <text x="120" y="139" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">en stor, varm stue</text>
+                </svg>
+            ` : '';
+
+        case 'gr_s2_taepper':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="118" width="240" height="32" fill="rgba(6, 15, 28, 0.80)"/>
+                    <text x="120" y="139" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">bløde tæpper</text>
+                </svg>
+            ` : '';
+
+        case 'gr_s2_malerier':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="118" width="240" height="32" fill="rgba(6, 15, 28, 0.80)"/>
+                    <text x="120" y="139" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">fine malerier</text>
+                </svg>
+            ` : '';
+
+        case 'gr_s2_piger':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="118" width="240" height="32" fill="rgba(6, 15, 28, 0.80)"/>
+                    <text x="120" y="139" text-anchor="middle" fill="#bbf7d0" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">to piger</text>
+                </svg>
+            ` : '';
+
+        case 'gr_s2_kurve':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="118" width="240" height="32" fill="rgba(6, 15, 28, 0.80)"/>
+                    <text x="120" y="139" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">store kurve</text>
+                </svg>
+            ` : '';
+
+        case 'gr_s2_pynt_detalje':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="118" width="240" height="32" fill="rgba(6, 15, 28, 0.82)"/>
+                    <text x="120" y="139" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">papirhjerter · æbler · nødder</text>
+                </svg>
+            ` : '';
+
+        case 'gr_s2_grantraeet_rent':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="118" width="240" height="32" fill="rgba(6, 15, 28, 0.80)"/>
+                    <text x="120" y="139" text-anchor="middle" fill="#86efac" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">grantræet</text>
+                </svg>
+            ` : '';
+
+        case 'gr_s2_guldstjerne':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="118" width="240" height="32" fill="rgba(6, 15, 28, 0.82)"/>
+                    <text x="120" y="139" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">guldstjerne &amp; tændte lys</text>
+                </svg>
+            ` : '';
+
+        case 'gr_s2_sang':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="118" width="240" height="32" fill="rgba(6, 15, 28, 0.80)"/>
+                    <text x="120" y="139" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">sang julesange</text>
                 </svg>
             ` : '';
 
         // --- GRANTRÆET DEL 3 HYBRID-OVERLAYS ---
         case 'gr_s3_tjenestefolk_tog':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
                     <!-- Stue -> ud-pil med træ -->
-                    <rect x="18" y="110" width="38" height="30" rx="5" fill="rgba(251,191,36,0.16)" stroke="#fbbf24" stroke-width="2"/>
-                    <line x1="62" y1="126" x2="112" y2="126" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
-                    <polygon points="106,119 120,126 106,133" fill="#38bdf8"/>
-                    <polygon points="140,111 129,138 151,138" fill="#4ade80"/>
-                    <!-- Datidspil <- -->
-                    <line x1="222" y1="126" x2="176" y2="126" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
-                    <polygon points="182,120 170,126 182,132" fill="#f87171"/>
+                    <rect x="16" y="103" width="38" height="24" rx="5" fill="rgba(251,191,36,0.16)" stroke="#fbbf24" stroke-width="1.8"/>
+                    <text x="35" y="142" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">stuen</text>
+                    <line x1="60" y1="115" x2="108" y2="115" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="103,109 116,115 103,121" fill="#38bdf8"/>
+                    <polygon points="134,102 124,126 144,126" fill="#4ade80"/>
+                    <text x="108" y="142" text-anchor="middle" fill="#7dd3fc" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">tog træet</text>
+                    <!-- Datidspil før <- nu -->
+                    <line x1="222" y1="115" x2="174" y2="115" stroke="#f87171" stroke-width="2.8" stroke-linecap="round"/>
+                    <polygon points="180,110 168,115 180,120" fill="#f87171"/>
+                    <line x1="222" y1="104" x2="222" y2="126" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 2"/>
+                    <text x="180" y="142" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">før</text>
+                    <text x="222" y="142" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">nu</text>
                 </svg>
             ` : '';
 
         case 'gr_s3_foraar_endelig':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
-                    <!-- Gradvis ankomst trin for trin indtil det endelig er der -->
-                    <circle cx="26" cy="126" r="4" fill="#64748b"/>
-                    <line x1="36" y1="126" x2="54" y2="126" stroke="#64748b" stroke-width="2" stroke-dasharray="3 2"/>
-                    <circle cx="66" cy="126" r="6" fill="#94a3b8"/>
-                    <line x1="78" y1="126" x2="98" y2="126" stroke="#7dd3fc" stroke-width="2.4" stroke-dasharray="3 2"/>
-                    <circle cx="112" cy="126" r="8.5" fill="#38bdf8"/>
-                    <line x1="126" y1="126" x2="156" y2="126" stroke="#fbbf24" stroke-width="3.2" stroke-linecap="round"/>
-                    <polygon points="150,119 164,126 150,133" fill="#fbbf24"/>
-                    <!-- Endelig her! (forårssol) -->
-                    <circle cx="194" cy="126" r="14" fill="rgba(251,191,36,0.38)" stroke="#fde047" stroke-width="2.6"/>
-                    <circle cx="194" cy="126" r="6" fill="#fde047"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
+                    <!-- Gradvis ankomst trin for trin indtil foråret endelig er der -->
+                    <circle cx="24" cy="116" r="3.8" fill="#64748b"/>
+                    <line x1="34" y1="116" x2="52" y2="116" stroke="#64748b" stroke-width="2" stroke-dasharray="3 2"/>
+                    <circle cx="64" cy="116" r="5.5" fill="#94a3b8"/>
+                    <line x1="76" y1="116" x2="96" y2="116" stroke="#7dd3fc" stroke-width="2.4" stroke-dasharray="3 2"/>
+                    <circle cx="110" cy="116" r="7.5" fill="#38bdf8"/>
+                    <line x1="124" y1="116" x2="152" y2="116" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="146,110 160,116 146,122" fill="#fbbf24"/>
+                    <text x="72" y="142" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">endelig</text>
+                    <!-- Forårssol -->
+                    <circle cx="192" cy="116" r="12" fill="rgba(251,191,36,0.38)" stroke="#fde047" stroke-width="2.4"/>
+                    <circle cx="192" cy="116" r="5" fill="#fde047"/>
+                    <text x="192" y="142" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">foråret kom</text>
                 </svg>
             ` : '';
 
         case 'gr_s3_sukkede_stille':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
                     <!-- Stille suk-bue nedad fra træet -->
-                    <polygon points="48,110 36,140 60,140" fill="rgba(202,138,4,0.5)" stroke="#eab308" stroke-width="2"/>
-                    <path d="M 68 118 Q 102 114, 118 136" fill="none" stroke="#7dd3fc" stroke-width="3" stroke-dasharray="4 3" stroke-linecap="round"/>
-                    <polygon points="111,135 122,142 123,129" fill="#7dd3fc"/>
-                    <!-- Datidspil <- -->
-                    <line x1="220" y1="126" x2="152" y2="126" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
-                    <polygon points="158,120 146,126 158,132" fill="#f87171"/>
+                    <polygon points="44,102 33,128 55,128" fill="rgba(202,138,4,0.5)" stroke="#eab308" stroke-width="1.8"/>
+                    <path d="M 62 110 Q 94 106, 108 125" fill="none" stroke="#7dd3fc" stroke-width="2.8" stroke-dasharray="4 3" stroke-linecap="round"/>
+                    <polygon points="102,124 112,130 113,119" fill="#7dd3fc"/>
+                    <text x="72" y="143" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">sukkede stille</text>
+                    <!-- Datidspil før <- nu -->
+                    <line x1="220" y1="116" x2="156" y2="116" stroke="#f87171" stroke-width="2.8" stroke-linecap="round"/>
+                    <polygon points="162,111 150,116 162,121" fill="#f87171"/>
+                    <line x1="220" y1="104" x2="220" y2="128" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 2"/>
+                    <text x="164" y="143" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">før</text>
+                    <text x="220" y="143" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">nu</text>
                 </svg>
             ` : '';
 
         case 'gr_s3_slaebte_op_loft':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
                     <!-- Trappe op til mørkt loft -->
-                    <polyline points="20,140 36,140 36,130 52,130 52,120 68,120 68,110 86,110" fill="none" stroke="#94a3b8" stroke-width="2.4"/>
-                    <path d="M 24 132 L 74 108" stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round"/>
-                    <polygon points="68,106 80,106 73,115" fill="#38bdf8"/>
-                    <!-- Aldrig sollys (overstreget sol) -->
-                    <circle cx="128" cy="126" r="11" fill="rgba(251,191,36,0.2)" stroke="#fbbf24" stroke-width="2"/>
-                    <line x1="114" y1="138" x2="142" y2="114" stroke="#ef4444" stroke-width="3.2" stroke-linecap="round"/>
-                    <!-- Datidspil <- -->
-                    <line x1="222" y1="126" x2="174" y2="126" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
-                    <polygon points="180,120 168,126 180,132" fill="#f87171"/>
+                    <polyline points="18,128 34,128 34,120 50,120 50,112 66,112 66,104 82,104" fill="none" stroke="#94a3b8" stroke-width="2.2"/>
+                    <path d="M 22 122 L 70 102" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round"/>
+                    <polygon points="65,100 76,100 70,108" fill="#38bdf8"/>
+                    <text x="54" y="143" text-anchor="middle" fill="#7dd3fc" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">op på loftet</text>
+                    <!-- Overstreget sol -->
+                    <circle cx="128" cy="115" r="9.5" fill="rgba(251,191,36,0.2)" stroke="#fbbf24" stroke-width="1.8"/>
+                    <line x1="116" y1="126" x2="140" y2="104" stroke="#ef4444" stroke-width="3" stroke-linecap="round"/>
+                    <text x="128" y="143" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">mørkt</text>
+                    <!-- Datidspil før <- nu -->
+                    <line x1="222" y1="115" x2="176" y2="115" stroke="#f87171" stroke-width="2.8" stroke-linecap="round"/>
+                    <polygon points="182,110 170,115 182,120" fill="#f87171"/>
+                    <line x1="222" y1="104" x2="222" y2="126" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 2"/>
+                    <text x="182" y="143" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">før</text>
+                    <text x="222" y="143" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">nu</text>
                 </svg>
             ` : '';
 
         case 'gr_s3_planter_ude_igen':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
                     <!-- Fremtidspil -> forår + plante ude igen -->
-                    <line x1="24" y1="126" x2="88" y2="126" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
-                    <polygon points="82,119 96,126 82,133" fill="#38bdf8"/>
-                    <polygon points="124,109 112,138 136,138" fill="#4ade80" stroke="#86efac" stroke-width="1.5"/>
-                    <line x1="106" y1="138" x2="142" y2="138" stroke="#fbbf24" stroke-width="2.5"/>
+                    <line x1="20" y1="116" x2="78" y2="116" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="73,110 86,116 73,122" fill="#38bdf8"/>
+                    <text x="52" y="142" text-anchor="middle" fill="#7dd3fc" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">til foråret</text>
+                    <polygon points="122,101 111,126 133,126" fill="#4ade80" stroke="#86efac" stroke-width="1.5"/>
+                    <line x1="105" y1="126" x2="139" y2="126" stroke="#fbbf24" stroke-width="2.2"/>
+                    <text x="122" y="142" text-anchor="middle" fill="#86efac" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">planter ude</text>
                     <!-- Gentagelsesloop (igen) -->
-                    <path d="M 186 112 A 14 14 0 1 1 174 130" fill="none" stroke="#fde047" stroke-width="2.8" stroke-linecap="round"/>
-                    <polygon points="182,107 192,113 182,118" fill="#fde047"/>
+                    <path d="M 192 104 A 12 12 0 1 1 181 120" fill="none" stroke="#fde047" stroke-width="2.6" stroke-linecap="round"/>
+                    <polygon points="188,99 197,105 188,110" fill="#fde047"/>
+                    <text x="190" y="142" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">igen</text>
                 </svg>
             ` : '';
 
         case 'gr_s3_dagene_gik_ensomt':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
-                    <!-- Dage der går (• • • ->) indtil lille mus (?) -->
-                    <circle cx="28" cy="126" r="4.5" fill="#64748b"/>
-                    <circle cx="50" cy="126" r="4.5" fill="#94a3b8"/>
-                    <circle cx="72" cy="126" r="4.5" fill="#cbd5e1"/>
-                    <line x1="84" y1="126" x2="132" y2="126" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
-                    <polygon points="126,120 138,126 126,132" fill="#38bdf8"/>
-                    <!-- Lille mus + spørgsmålstegn -->
-                    <ellipse cx="164" cy="130" rx="12" ry="8" fill="rgba(148,163,184,0.45)" stroke="#e2e8f0" stroke-width="2"/>
-                    <circle cx="155" cy="122" r="4" fill="#cbd5e1"/>
-                    <text x="202" y="133" text-anchor="middle" fill="#fde047" font-size="22" font-weight="900">?</text>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
+                    <!-- Dage der går -> indtil lille mus -->
+                    <circle cx="24" cy="116" r="4" fill="#64748b"/>
+                    <circle cx="44" cy="116" r="4" fill="#94a3b8"/>
+                    <circle cx="64" cy="116" r="4" fill="#cbd5e1"/>
+                    <line x1="76" y1="116" x2="120" y2="116" stroke="#38bdf8" stroke-width="2.8" stroke-linecap="round"/>
+                    <polygon points="114,110 126,116 114,122" fill="#38bdf8"/>
+                    <text x="72" y="142" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">dagene gik</text>
+                    <!-- Lille mus + ? -->
+                    <ellipse cx="162" cy="118" rx="11" ry="7" fill="rgba(148,163,184,0.45)" stroke="#e2e8f0" stroke-width="1.8"/>
+                    <circle cx="154" cy="111" r="3.5" fill="#cbd5e1"/>
+                    <text x="198" y="123" text-anchor="middle" fill="#fde047" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="900">?</text>
+                    <text x="176" y="142" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">lille mus</text>
                 </svg>
             ` : '';
 
         case 'gr_s3_fortalte_mus':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.80)"/>
-                    <!-- Træet fortæller -> 3 linjer (skov, solskin, stjerne) -->
-                    <circle cx="44" cy="126" r="13" fill="#15803d" stroke="#fde047" stroke-width="2.2"/>
-                    <polygon points="44,117 37,132 51,132" fill="#86efac"/>
-                    <line x1="58" y1="120" x2="132" y2="112" stroke="#7dd3fc" stroke-width="2.6"/>
-                    <line x1="58" y1="126" x2="132" y2="126" stroke="#7dd3fc" stroke-width="2.6"/>
-                    <line x1="58" y1="132" x2="132" y2="140" stroke="#7dd3fc" stroke-width="2.6"/>
-                    <polygon points="148,106 142,118 154,118" fill="#4ade80"/>
-                    <circle cx="148" cy="126" r="5.5" fill="#fbbf24"/>
-                    <polygon points="148,134 150,139 155,139 151,142 152,147 148,144 144,147 145,142 141,139 146,139" fill="#fde047"/>
-                    <!-- 3 gule prikker (minder) -->
-                    <circle cx="186" cy="126" r="4.5" fill="#fde047"/>
-                    <circle cx="202" cy="126" r="4.5" fill="#fde047"/>
-                    <circle cx="218" cy="126" r="4.5" fill="#fde047"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
+                    <!-- Træet fortæller -> skov, sol, jul -->
+                    <circle cx="38" cy="116" r="11" fill="#15803d" stroke="#fde047" stroke-width="2"/>
+                    <polygon points="38,108 32,121 44,121" fill="#86efac"/>
+                    <text x="38" y="142" text-anchor="middle" fill="#86efac" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">fortalte</text>
+                    <line x1="54" y1="112" x2="108" y2="106" stroke="#7dd3fc" stroke-width="2.2"/>
+                    <line x1="54" y1="116" x2="108" y2="116" stroke="#7dd3fc" stroke-width="2.2"/>
+                    <line x1="54" y1="120" x2="108" y2="126" stroke="#7dd3fc" stroke-width="2.2"/>
+                    <polygon points="126,102 120,113 132,113" fill="#4ade80"/>
+                    <circle cx="164" cy="114" r="5.5" fill="#fbbf24"/>
+                    <polygon points="202,107 204,112 209,112 205,115 206,120 202,117 198,120 199,115 195,112 200,112" fill="#fde047"/>
+                    <text x="164" y="142" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">skov · sol · jul</text>
                 </svg>
             ` : '';
 
         case 'gr_s3_aldrig_sollys':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
                     <rect x="0" y="0" width="240" height="150" fill="rgba(6, 15, 28, 0.25)"/>
-                    <line x1="28" y1="18" x2="212" y2="132" stroke="#ef4444" stroke-width="10" stroke-linecap="round"/>
-                    <line x1="212" y1="18" x2="28" y2="132" stroke="#ef4444" stroke-width="10" stroke-linecap="round"/>
+                    <line x1="36" y1="16" x2="204" y2="112" stroke="#ef4444" stroke-width="9" stroke-linecap="round"/>
+                    <line x1="204" y1="16" x2="36" y2="112" stroke="#ef4444" stroke-width="9" stroke-linecap="round"/>
+                    <rect x="0" y="118" width="240" height="32" fill="rgba(6, 15, 28, 0.84)"/>
+                    <text x="120" y="139" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">aldrig sollys</text>
                 </svg>
             ` : '';
 
         case 'gr_s3_set_meget':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
-                    <!-- Stort åbent øje -> ser mange oplevelser (skov, sol, stjerne) + ! -->
-                    <path d="M 18 126 Q 44 106, 70 126 Q 44 146, 18 126 Z" fill="rgba(56,189,248,0.22)" stroke="#7dd3fc" stroke-width="2.4"/>
-                    <circle cx="44" cy="126" r="7" fill="#38bdf8"/>
-                    <line x1="78" y1="126" x2="108" y2="126" stroke="#fde047" stroke-width="2.8" stroke-linecap="round"/>
-                    <polygon points="103,120 114,126 103,132" fill="#fde047"/>
-                    <polygon points="130,113 122,137 138,137" fill="#4ade80"/>
-                    <circle cx="158" cy="126" r="8" fill="#fbbf24"/>
-                    <polygon points="186,114 189,122 197,122 191,127 193,135 186,130 179,135 181,127 175,122 183,122" fill="#fde047"/>
-                    <line x1="216" y1="110" x2="216" y2="130" stroke="#f87171" stroke-width="4" stroke-linecap="round"/>
-                    <circle cx="216" cy="139" r="3" fill="#f87171"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
+                    <!-- Øje -> ser mange oplevelser (skov, sol, stjerne) + ! -->
+                    <path d="M 18 115 Q 42 98, 66 115 Q 42 132, 18 115 Z" fill="rgba(56,189,248,0.22)" stroke="#7dd3fc" stroke-width="2.2"/>
+                    <circle cx="42" cy="115" r="6" fill="#38bdf8"/>
+                    <text x="42" y="142" text-anchor="middle" fill="#7dd3fc" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">set</text>
+                    <line x1="74" y1="115" x2="102" y2="115" stroke="#fde047" stroke-width="2.6" stroke-linecap="round"/>
+                    <polygon points="97,110 108,115 97,120" fill="#fde047"/>
+                    <polygon points="126,104 118,125 134,125" fill="#4ade80"/>
+                    <circle cx="156" cy="115" r="7" fill="#fbbf24"/>
+                    <polygon points="186,104 189,112 197,112 191,117 193,125 186,120 179,125 181,117 175,112 183,112" fill="#fde047"/>
+                    <line x1="216" y1="102" x2="216" y2="119" stroke="#f87171" stroke-width="3.6" stroke-linecap="round"/>
+                    <circle cx="216" cy="126" r="2.6" fill="#f87171"/>
+                    <text x="166" y="142" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="800">meget!</text>
                 </svg>
             ` : '';
 
         case 'gr_s3_vaeret_lykkelig':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
-                    <!-- Strålende glad smiley + stjerne + datidspil <- -->
-                    <circle cx="54" cy="126" r="17" fill="rgba(251,191,36,0.32)" stroke="#fbbf24" stroke-width="2.5"/>
-                    <circle cx="48" cy="122" r="2.2" fill="#fef08a"/><circle cx="60" cy="122" r="2.2" fill="#fef08a"/>
-                    <path d="M 46 130 Q 54 139, 62 130 Z" fill="#fde047"/>
-                    <polygon points="94,114 96,120 102,120 97,124 99,130 94,126 89,130 91,124 86,120 92,120" fill="#7dd3fc"/>
-                    <line x1="220" y1="126" x2="134" y2="126" stroke="#f87171" stroke-width="3.2" stroke-linecap="round"/>
-                    <polygon points="140,119 126,126 140,133" fill="#f87171"/>
-                    <circle cx="120" cy="126" r="6.5" fill="#ef4444" stroke="#fca5a5" stroke-width="1.8"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
+                    <!-- Strålende glad smiley + datidspil før <- nu -->
+                    <circle cx="50" cy="115" r="14" fill="rgba(251,191,36,0.32)" stroke="#fbbf24" stroke-width="2.2"/>
+                    <circle cx="45" cy="112" r="2" fill="#fef08a"/><circle cx="55" cy="112" r="2" fill="#fef08a"/>
+                    <path d="M 43 119 Q 50 126, 57 119 Z" fill="#fde047"/>
+                    <text x="50" y="143" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">lykkelig!</text>
+                    <line x1="216" y1="115" x2="128" y2="115" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="134,109 122,115 134,121" fill="#f87171"/>
+                    <circle cx="116" cy="115" r="6" fill="#ef4444" stroke="#fca5a5" stroke-width="1.6"/>
+                    <line x1="216" y1="104" x2="216" y2="126" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 2"/>
+                    <text x="136" y="143" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">før</text>
+                    <text x="216" y="143" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">nu</text>
                 </svg>
             ` : '';
 
         case 'gr_s3_dejlige_tider':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
-                    <!-- Tankeboble med sol + smil + flueben + datid <- -->
-                    <rect x="18" y="108" width="106" height="36" rx="16" fill="rgba(74,222,128,0.16)" stroke="#4ade80" stroke-width="2"/>
-                    <circle cx="44" cy="126" r="8" fill="#fbbf24"/>
-                    <path d="M 68 126 L 76 134 L 94 116" fill="none" stroke="#4ade80" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-                    <polygon points="108,118 110,123 115,123 111,126 112,131 108,128 104,131 105,126 101,123 106,123" fill="#fde047"/>
-                    <line x1="220" y1="126" x2="146" y2="126" stroke="#f87171" stroke-width="3.2" stroke-linecap="round"/>
-                    <polygon points="152,119 138,126 152,133" fill="#f87171"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
+                    <rect x="16" y="102" width="102" height="28" rx="14" fill="rgba(74,222,128,0.16)" stroke="#4ade80" stroke-width="1.8"/>
+                    <circle cx="40" cy="116" r="7" fill="#fbbf24"/>
+                    <path d="M 62 116 L 70 123 L 86 108" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <text x="67" y="143" text-anchor="middle" fill="#86efac" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">dejlige tider</text>
+                    <line x1="218" y1="116" x2="148" y2="116" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="154,110 142,116 154,122" fill="#f87171"/>
+                    <line x1="218" y1="104" x2="218" y2="128" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 2"/>
+                    <text x="156" y="143" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">før</text>
+                    <text x="218" y="143" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">nu</text>
                 </svg>
             ` : '';
 
         case 'gr_s3_trak_ned_gaard':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
-                    <!-- Trappe NEDAD med grantræ der slæbes ned -->
-                    <polyline points="20,110 40,110 40,120 60,120 60,130 80,130 80,140 104,140" fill="none" stroke="#94a3b8" stroke-width="2.4"/>
-                    <path d="M 38 106 L 94 134" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
-                    <polygon points="87,138 101,137 93,125" fill="#38bdf8"/>
-                    <polygon points="128,118 118,142 138,142" fill="rgba(202,138,4,0.65)" stroke="#eab308" stroke-width="1.8"/>
-                    <!-- Datidspil <- -->
-                    <line x1="222" y1="126" x2="168" y2="126" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
-                    <polygon points="174,120 162,126 174,132" fill="#f87171"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
+                    <!-- Trappe NEDAD med grantræ -->
+                    <polyline points="18,104 38,104 38,112 58,112 58,120 78,120 78,128 100,128" fill="none" stroke="#94a3b8" stroke-width="2.2"/>
+                    <path d="M 36 101 L 90 124" stroke="#38bdf8" stroke-width="2.8" stroke-linecap="round"/>
+                    <polygon points="84,127 96,127 90,117" fill="#38bdf8"/>
+                    <polygon points="122,107 113,128 131,128" fill="rgba(202,138,4,0.65)" stroke="#eab308" stroke-width="1.6"/>
+                    <text x="72" y="143" text-anchor="middle" fill="#7dd3fc" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">trak ned</text>
+                    <!-- Datidspil før <- nu -->
+                    <line x1="220" y1="115" x2="164" y2="115" stroke="#f87171" stroke-width="2.8" stroke-linecap="round"/>
+                    <polygon points="170,110 158,115 170,120" fill="#f87171"/>
+                    <line x1="220" y1="104" x2="220" y2="126" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 2"/>
+                    <text x="172" y="143" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">før</text>
+                    <text x="220" y="143" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">nu</text>
                 </svg>
             ` : '';
 
         case 'gr_s3_livet_igen_jubel':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
-                    <!-- Gradvis vækst (livet begynder igen) -->
-                    <rect x="18" y="132" width="16" height="10" rx="2" fill="rgba(74,222,128,0.4)" stroke="#4ade80" stroke-width="1.5"/>
-                    <rect x="40" y="122" width="18" height="20" rx="2" fill="rgba(74,222,128,0.65)" stroke="#4ade80" stroke-width="1.8"/>
-                    <rect x="64" y="110" width="20" height="32" rx="3" fill="rgba(251,191,36,0.75)" stroke="#fde047" stroke-width="2"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
+                    <!-- Gradvis vækst (livet) -->
+                    <rect x="18" y="120" width="14" height="9" rx="2" fill="rgba(74,222,128,0.4)" stroke="#4ade80" stroke-width="1.4"/>
+                    <rect x="38" y="112" width="16" height="17" rx="2" fill="rgba(74,222,128,0.65)" stroke="#4ade80" stroke-width="1.6"/>
+                    <rect x="60" y="102" width="18" height="27" rx="2.5" fill="rgba(251,191,36,0.75)" stroke="#fde047" stroke-width="1.8"/>
+                    <text x="48" y="143" text-anchor="middle" fill="#86efac" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">livet</text>
                     <!-- Loop (igen) -->
-                    <path d="M 116 112 A 13 13 0 1 1 104 128" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round"/>
-                    <polygon points="112,107 122,113 112,118" fill="#38bdf8"/>
-                    <!-- Kraftige jubel-bølger + ! -->
-                    <path d="M 150 116 Q 160 126, 150 136" fill="none" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
-                    <path d="M 164 110 Q 178 126, 164 142" fill="none" stroke="#f97316" stroke-width="3.6" stroke-linecap="round"/>
-                    <path d="M 180 106 Q 196 126, 180 146" fill="none" stroke="#ef4444" stroke-width="4.2" stroke-linecap="round"/>
-                    <line x1="214" y1="108" x2="214" y2="130" stroke="#fde047" stroke-width="4.5" stroke-linecap="round"/>
-                    <circle cx="214" cy="140" r="3.5" fill="#fde047"/>
+                    <path d="M 114 104 A 11 11 0 1 1 103 118" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round"/>
+                    <polygon points="110,100 119,105 110,109" fill="#38bdf8"/>
+                    <text x="112" y="143" text-anchor="middle" fill="#7dd3fc" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">igen</text>
+                    <!-- Jubel-bølger + ! -->
+                    <path d="M 150 108 Q 158 116, 150 124" fill="none" stroke="#fbbf24" stroke-width="2.6" stroke-linecap="round"/>
+                    <path d="M 164 104 Q 174 116, 164 128" fill="none" stroke="#f97316" stroke-width="3.2" stroke-linecap="round"/>
+                    <line x1="204" y1="102" x2="204" y2="119" stroke="#fde047" stroke-width="3.8" stroke-linecap="round"/>
+                    <circle cx="204" cy="126" r="2.8" fill="#fde047"/>
+                    <text x="180" y="143" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">jublede!</text>
                 </svg>
             ` : '';
 
         case 'gr_s3_gule_visne_grene':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
-                    <!-- Tilstandsforandring: grønt træ -> gult, vissent træ -->
-                    <polygon points="56,108 42,140 70,140" fill="rgba(74,222,128,0.55)" stroke="#4ade80" stroke-width="2"/>
-                    <line x1="84" y1="126" x2="148" y2="126" stroke="#fbbf24" stroke-width="3.2" stroke-linecap="round"/>
-                    <polygon points="142,119 156,126 142,133" fill="#fbbf24"/>
-                    <polygon points="186,108 172,140 200,140" fill="rgba(202,138,4,0.55)" stroke="#eab308" stroke-width="2" stroke-dasharray="4 2"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
+                    <!-- Tilstandsforandring: grøn -> gul & vissen -->
+                    <polygon points="56,101 44,128 68,128" fill="rgba(74,222,128,0.55)" stroke="#4ade80" stroke-width="1.8"/>
+                    <text x="56" y="143" text-anchor="middle" fill="#86efac" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">grøn</text>
+                    <line x1="84" y1="115" x2="146" y2="115" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="140,109 154,115 140,121" fill="#fbbf24"/>
+                    <polygon points="184,101 172,128 196,128" fill="rgba(202,138,4,0.55)" stroke="#eab308" stroke-width="1.8" stroke-dasharray="4 2"/>
+                    <text x="184" y="143" text-anchor="middle" fill="#fde047" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">gul &amp; vissen</text>
                 </svg>
             ` : '';
 
         case 'gr_s3_rev_stjerne_af':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
                     <!-- Stjerne revet af toppen -->
-                    <polygon points="48,112 36,142 60,142" fill="rgba(202,138,4,0.45)" stroke="#eab308" stroke-width="2"/>
-                    <line x1="64" y1="118" x2="114" y2="118" stroke="#f87171" stroke-width="3.2" stroke-linecap="round"/>
-                    <polygon points="108,112 120,118 108,124" fill="#f87171"/>
-                    <polygon points="138,108 141,116 149,116 143,121 145,129 138,124 131,129 133,121 127,116 135,116" fill="#fbbf24"/>
+                    <polygon points="44,104 34,129 54,129" fill="rgba(202,138,4,0.45)" stroke="#eab308" stroke-width="1.8"/>
+                    <line x1="60" y1="112" x2="106" y2="112" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
+                    <polygon points="101,106 113,112 101,118" fill="#f87171"/>
+                    <polygon points="130,102 133,110 141,110 135,115 137,123 130,118 123,123 125,115 119,110 127,110" fill="#fbbf24"/>
+                    <text x="86" y="143" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">rev af</text>
                     <!-- Råbe-bølger -->
-                    <path d="M 176 116 Q 186 126, 176 136" fill="none" stroke="#fbbf24" stroke-width="2.8" stroke-linecap="round"/>
-                    <path d="M 188 110 Q 202 126, 188 142" fill="none" stroke="#f97316" stroke-width="3.4" stroke-linecap="round"/>
-                    <path d="M 202 106 Q 218 126, 202 146" fill="none" stroke="#ef4444" stroke-width="3.8" stroke-linecap="round"/>
+                    <path d="M 174 108 Q 182 116, 174 124" fill="none" stroke="#fbbf24" stroke-width="2.6" stroke-linecap="round"/>
+                    <path d="M 186 104 Q 198 116, 186 128" fill="none" stroke="#f97316" stroke-width="3.2" stroke-linecap="round"/>
+                    <path d="M 200 100 Q 214 116, 200 132" fill="none" stroke="#ef4444" stroke-width="3.6" stroke-linecap="round"/>
+                    <text x="192" y="143" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">råbte!</text>
                 </svg>
             ` : '';
 
         case 'gr_s3_forbi_suk':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
                     <!-- Tidslinje der slutter brat (Forbi!) -->
-                    <line x1="24" y1="126" x2="136" y2="126" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
-                    <circle cx="136" cy="126" r="6" fill="#ef4444"/>
-                    <line x1="150" y1="108" x2="150" y2="144" stroke="#ef4444" stroke-width="4" stroke-linecap="round"/>
+                    <line x1="24" y1="115" x2="132" y2="115" stroke="#94a3b8" stroke-width="2.8" stroke-linecap="round"/>
+                    <circle cx="132" cy="115" r="5.5" fill="#ef4444"/>
+                    <line x1="146" y1="101" x2="146" y2="129" stroke="#ef4444" stroke-width="3.6" stroke-linecap="round"/>
                     <!-- Nedadgående suk-bue -->
-                    <path d="M 174 114 Q 198 114, 206 136" fill="none" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/>
-                    <polygon points="199,134 209,143 212,130" fill="#7dd3fc"/>
+                    <path d="M 172 106 Q 194 106, 202 124" fill="none" stroke="#7dd3fc" stroke-width="2.8" stroke-linecap="round"/>
+                    <polygon points="196,122 204,130 207,119" fill="#7dd3fc"/>
+                    <text x="120" y="143" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">forbi, forbi!</text>
                 </svg>
             ` : '';
 
         case 'gr_s3_karl_oekse':
             return isLeft ? `
-                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-                    <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.82)"/>
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.84)"/>
                     <!-- Hel stamme -> hugget i små stykker -->
-                    <rect x="20" y="120" width="46" height="12" rx="3" fill="rgba(202,138,4,0.55)" stroke="#eab308" stroke-width="2"/>
-                    <line x1="74" y1="126" x2="106" y2="126" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
-                    <polygon points="100,120 112,126 100,132" fill="#f87171"/>
-                    <rect x="118" y="120" width="12" height="12" rx="2" fill="#eab308"/>
-                    <rect x="135" y="120" width="12" height="12" rx="2" fill="#eab308"/>
-                    <rect x="152" y="120" width="12" height="12" rx="2" fill="#eab308"/>
-                    <!-- Datidspil <- -->
-                    <line x1="224" y1="126" x2="184" y2="126" stroke="#f87171" stroke-width="3" stroke-linecap="round"/>
-                    <polygon points="190,120 178,126 190,132" fill="#f87171"/>
+                    <rect x="18" y="110" width="40" height="11" rx="3" fill="rgba(202,138,4,0.55)" stroke="#eab308" stroke-width="1.8"/>
+                    <line x1="64" y1="115" x2="94" y2="115" stroke="#f87171" stroke-width="2.8" stroke-linecap="round"/>
+                    <polygon points="89,110 100,115 89,120" fill="#f87171"/>
+                    <rect x="106" y="110" width="11" height="11" rx="2" fill="#eab308"/>
+                    <rect x="121" y="110" width="11" height="11" rx="2" fill="#eab308"/>
+                    <rect x="136" y="110" width="11" height="11" rx="2" fill="#eab308"/>
+                    <text x="82" y="143" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">huggede i stykker</text>
+                    <!-- Datidspil før <- nu -->
+                    <line x1="222" y1="115" x2="174" y2="115" stroke="#f87171" stroke-width="2.8" stroke-linecap="round"/>
+                    <polygon points="180,110 168,115 180,120" fill="#f87171"/>
+                    <line x1="222" y1="104" x2="222" y2="126" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 2"/>
+                    <text x="180" y="143" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">før</text>
+                    <text x="222" y="143" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">nu</text>
+                </svg>
+            ` : '';
+
+        // --- GRANTRÆET DEL 3 RENE BILLEDBOKSE (bund-mærkat) ---
+        case 'gr_s3_vinter':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="118" width="240" height="32" fill="rgba(6, 15, 28, 0.80)"/>
+                    <text x="120" y="139" text-anchor="middle" fill="#bae6fd" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">vinter</text>
+                </svg>
+            ` : '';
+
+        case 'gr_s3_paa_loftet':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="118" width="240" height="32" fill="rgba(6, 15, 28, 0.80)"/>
+                    <text x="120" y="139" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">på loftet</text>
+                </svg>
+            ` : '';
+
+        case 'gr_s3_lyse_gaard':
+            return isLeft ? `
+                <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                    <rect x="0" y="118" width="240" height="32" fill="rgba(6, 15, 28, 0.80)"/>
+                    <text x="120" y="139" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">den lyse gård</text>
                 </svg>
             ` : '';
 
@@ -3333,13 +3828,17 @@ export function createSentence1VisualLab(vrimmelStageEl) {
                 </div>
             `);
 
+        const isGrantraeetCleanBox = Boolean(node && typeof node.id === 'string' && (node.id.startsWith('gr_s1_') || node.id.startsWith('gr_s2_') || node.id.startsWith('gr_s3_')));
+
         host.innerHTML = `
             <div class="kh-s1-lab-wrap mode-hybrid">
-                <div class="kh-s1-top-bar">
-                    <span class="kh-s1-active-pill">
-                        ${node.icon}
-                        <span>${node.chipLabel}</span>
-                    </span>
+                <div class="kh-s1-top-bar" ${isGrantraeetCleanBox ? 'style="justify-content: flex-end;"' : ''}>
+                    ${isGrantraeetCleanBox ? '' : `
+                        <span class="kh-s1-active-pill">
+                            ${node.icon}
+                            <span>${node.chipLabel}</span>
+                        </span>
+                    `}
                     <button type="button" class="kh-s1-close-btn" id="kh-s1-close-btn">
                         ${ICON_CLOSE}
                         <span>Luk</span>
@@ -3348,7 +3847,7 @@ export function createSentence1VisualLab(vrimmelStageEl) {
 
                 <div class="kh-s1-dichotomy-grid" ${!hasRight ? 'style="grid-template-columns: minmax(0, 340px); justify-content: center;"' : ''}>
                     <div class="kh-s1-pic-card" id="kh-s1-left-pic">
-                        <div class="kh-s1-card-title">${ICON_DOT_SOLID}<span>${node.leftTitle}</span></div>
+                        ${(node.hideLeftTitle || isGrantraeetCleanBox) ? '' : `<div class="kh-s1-card-title">${ICON_DOT_SOLID}<span>${node.leftTitle}</span></div>`}
                         ${leftMedia}
                     </div>
                     ${hasRight ? `

@@ -102,21 +102,34 @@ Formålet er en rolig **museums-/forlagsramme**, der fungerer på tværs af alle
 
 ---
 
-## 5. Visuel Forklaringsramme (Hybrid-chunk-princippet: Illustration + Diagram-overlay for et større tekststykke)
+## 5. Visuel Forklaringsramme (Hybrid-chunk-princippet med danske mærkater — DU1/DU2-valideret)
 
-Reference-implementering: `src/components/KlodsHansVisualSentence1Lab.js` (*»far, som havde tre sønner«*) og `src/components/GrantraeetVisualLab.js`.
+Reference-implementering: `src/components/KlodsHansVisualSentence1Lab.js` og `src/components/GrantraeetVisualLab.js` (Del 1).
 
-- **HOVEDREGEL — Hybrid illustration + diagram for større tekststykker (chunks):**
-  - Forklaringsbokse skal **fortrinsvis være en kombination af en eventyr-illustration og et halvtransparent, ordløst SVG-diagram-overlay** lagt direkte over den nederste tredjedel af billedet (`renderHybridOverlaySvg` i `KlodsHansVisualSentence1Lab.js`).
-  - Forklaringsboksen skal **fortrinsvis gælde et større, sammenhængende tekststykke (en meningsbærende chunk / frase)** — fx *»far, som havde tre sønner«*, *»Ude i skoven«*, *»stod der et lille, smukt grantræ«*, *»helt oppe i toppen satte de en stor guldstjerne«* eller *»trak det gamle grantræ ned«* — **ikke** fragmenterede, isolerede småords-bokse (*på*, *op*, *store*, *bliver*, *ind*).
-  - Billedet forankrer den konkrete virkelighed i scenen, mens overlay-diagrammet visualiserer den usynlige grammatiske relation (fx datidspil `←`, fremtidspil `→`, påpegende pil, rumlig retning, mængde/vækst eller lydstyrke) uden ord.
-  - Undgå unødige vs.-kontrastbilleder, når et enkelt fokuseret billede + diagram-overlay allerede forklarer udtrykket klart.
-  - **Tidspile-konvention:** Datidspile peger **altid mod venstre (`←`)** (tilbage i fortiden); fremtidspile peger **altid mod højre (`→`)**.
+Bygger på **6 faste principper**, der gør forklaringsboksene umiddelbart forståelige for både DU1- og DU2-kursister:
+
+1. **Korte danske mærkater direkte på symbolerne (slut med "ordløse gåder"):**
+   - Hvert grafisk element i det halvtransparente SVG-diagram-overlay (`renderHybridOverlaySvg`, nederst på billedet med `preserveAspectRatio="xMidYMax meet"`) eller rene SVG-diagram skal bære **1–3 korte, tydelige danske mærkater** direkte på eller lige ved symbolet (fx `[ inde ]` · `ude i skoven`, `stod (før) ← nu`, `sol · frisk luft · god plads`, `hvert år`, `sagde` / `lytte`, `mange dage` → `én dag`).
+   - Forklaringsboksene forbliver **100 % dansk (0 % oversættelse)** — mærkaterne er korte danske hverdagsord, der forankrer billedet uden at blive til lange forklaringer.
+2. **Ingen dobbelt overskrift oven over billedet/diagrammet:**
+   - Fjern både top-pilen (`chipLabel`) og kort-overskriften (`leftTitle`) over billedet/diagrammet, når diagrammet selv bærer de danske mærkater (`hideLeftTitle: true` / `isGrantraeetPart1`). Kun `Luk`-knappen og selve billedet/diagrammet vises, så øjet går direkte til billedet.
+3. **Ingen `vs.`-billeder (modsat-kolonner) i forklaringsboksene:**
+   - Vis **kun ét rent 1-spalte-kort** af det, der faktisk står i sætningen — ingen 2-spalte `vs.`-modsatbilleder (fx *varm sol vs. kold sne* eller *glad vs. vred*), som forvirrer kursisten i læsesituationen.
+4. **Ingen parentes-bemærkninger eller meta-sprog:**
+   - Ingen parentes-forklaringer som `(talebølger)`, `(ude ⟷ inde)`, `(passiv handling)` eller `(negation ✕)` i boks-etiketter eller titler.
+5. **Visuel præcision: Kun pil ved ægte bevægelse — og rødt kryds (`✕`) ved negation:**
+   - **Ingen bevægelsespile ved sted/ro** (fx `ude i skoven`, `i skoven · vinter`). Brug kun bevægelsespile, når der faktisk sker en bevægelse/handling (`kom ind`, `sat ind i en varm stue`, `hen over`, `lagde på vognen`).
+   - **Negation:** Vis det benægtede billedindhold/diagram med et stort, tydeligt rødt **kryds (`✕`)** direkte hen over (fx `tænkte` → kryds over *sol/frisk luft/god plads*; `lyttede ikke` → kryds over *øre + lydbølger*; `mere har vi ikke set` → kryds over *øje*).
+   - **Tidspile-konvention:** Datidspile peger **altid mod venstre (`←`)** med mærkatet `før` ← `nu`; fremtidspile peger **altid mod højre (`→`)**.
+6. **Saml naturlige chunks, fjern støjende enkeltords-bokse og brug scene-tro billeder:**
+   - Forklaringsboksen skal gælde **sammenhængende, meningsbærende tekststykker (chunks)** — fx *»de satte sig ved træet«*, *»lyttede ikke«*, *»nogle træer bliver fældet«*, *»sat ind i en varm stue«*, *»mere har vi ikke set«*, *»Det var helt vidunderligt!«* og *»unge grantræ«*.
+   - Fjern støjende enkeltords-bokse uden pædagogisk gevinst (fx `hvor`, `lille` i *lille hare*, `små` i *små gråspurve*, `stor` i *stor vogn*).
+   - Billederne skal matche historiens faktiske sted, årstid og udviklingstrin i scenen (fx det halvvoksne træ i den grønne skov fra vrimlebillede nr. 3 til `ungdom` og `gråspurvene`, og juletræet i stuen til `Det var helt vidunderligt!`).
 - **On-demand & 100 % synk med teksten:**
   - Forklaringsrammen dukker **kun** op ved klik på et ord i teksten, og lukker automatisk ved klik på **«Jeg forstår sætningen – Næste sætning»**.
   - **Ingen oplæsning**, **ingen bund-opgaver** og **ingen meta-badges** inde i forklaringsrammen.
   - Ved enhver omskrivning af eventyrteksten skal forældede klik-noder ryddes op, så alle noder i forklaringsboksen svarer 100 % til den faktiske tekst.
-- **Forbindelse til vrimlebilledet:** Valgte udtryk tænder pulserende petrol-spotlight-ringe (`.kh-vrimmel-spotlight-ring`) på vrimlebilledet.
+- **Forbindelse til vrimlebilledet:** Valgte udtryk tænder petrol-spotlight-ringe (`.kh-vrimmel-spotlight-ring`) på vrimlebilledet.
 
 ---
 

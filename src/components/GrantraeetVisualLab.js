@@ -20,7 +20,8 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_TREE,
         chipLabel: 'Ude i skoven',
         matchTokens: ['ude', 'skoven', 'skov'],
-        leftTitle: 'Ude i skoven (ude ⟷ inde)',
+        leftTitle: 'Ude i skoven',
+        hideLeftTitle: true,
         leftImg: 'assets/grantraeet_s1/solskin_skov.jpg',
         vrimmelSpot: { x: 17, y: 30, radius: 15, label: 'Ude i skoven' }
     },
@@ -30,7 +31,8 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_TREE,
         chipLabel: 'stod der et lille, smukt grantræ',
         matchTokens: ['stod', 'stå', 'der', 'grantræ', 'grantræet', 'lille', 'smukt', 'sødt'],
-        leftTitle: 'Stod der et lille grantræ (der + datid ←)',
+        leftTitle: 'Stod der et lille grantræ',
+        hideLeftTitle: true,
         leftImg: 'assets/grantraeet_s1/lille_trae.jpg',
         vrimmelSpot: { x: 17, y: 68, radius: 14, label: 'Stod der et lille grantræ' }
     },
@@ -40,7 +42,8 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_SUN,
         chipLabel: 'Det havde en god plads',
         matchTokens: ['havde', 'har', 'god', 'plads'],
-        leftTitle: 'Det havde en god plads (sol, luft & plads)',
+        leftTitle: 'Det havde en god plads',
+        hideLeftTitle: true,
         leftImg: 'assets/grantraeet_s1/solskin_skov.jpg',
         vrimmelSpot: { x: 17, y: 52, radius: 15, label: 'En god plads' }
     },
@@ -51,6 +54,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         chipLabel: 'rundt omkring voksede mange større graner',
         matchTokens: ['rundt', 'omkring', 'mange', 'større', 'graner', 'fyrretræer'],
         leftTitle: 'Rundt omkring voksede mange større graner',
+        hideLeftTitle: true,
         leftImg: 'assets/grantraeet_s1/solskin_skov.jpg',
         vrimmelSpot: { x: 30, y: 40, radius: 15, label: 'Større graner rundt omkring' }
     },
@@ -60,7 +64,8 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_CLOCK,
         chipLabel: 'havde så travlt med at blive stort',
         matchTokens: ['travlt', 'travl', 'blive', 'bliver', 'stort'],
-        leftTitle: 'Havde så travlt med at blive stort (vækst)',
+        leftTitle: 'Havde så travlt med at blive stort',
+        hideLeftTitle: true,
         leftImg: 'assets/grantraeet_scene1.jpg',
         vrimmelSpot: { x: 50, y: 52, radius: 16, label: 'Travlt med at blive stort' }
     },
@@ -70,7 +75,8 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_TREE,
         chipLabel: 'kom der børn ind med kurve fulde af bær',
         matchTokens: ['kom', 'komme', 'ind', 'børn', 'barn', 'kurve', 'kurv', 'fulde', 'fuld', 'bær'],
-        leftTitle: 'Kom ind med kurve fulde af bær (ind + fyldt + datid ←)',
+        leftTitle: 'Kom ind med kurve fulde af bær',
+        hideLeftTitle: true,
         leftImg: 'assets/grantraeet_s1/boern_baer.jpg',
         vrimmelSpot: { x: 17, y: 72, radius: 15, label: 'Børn med kurve fulde af bær' }
     },
@@ -80,7 +86,8 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_TREE,
         chipLabel: 'stort ligesom de gamle træer',
         matchTokens: ['ligesom', 'gamle', 'træer'],
-        leftTitle: 'Stort ligesom de gamle træer (=)',
+        leftTitle: 'Stort ligesom de gamle træer',
+        hideLeftTitle: true,
         leftImg: 'assets/grantraeet_s1/stort_trae_oekser.jpg',
         vrimmelSpot: { x: 84, y: 45, radius: 15, label: 'Ligesom de gamle træer' }
     },
@@ -90,7 +97,8 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_LINK,
         chipLabel: 'sprang lige hen over det lille træ',
         matchTokens: ['ofte', 'hare', 'sprang', 'springe', 'lige', 'hen', 'over'],
-        leftTitle: 'Sprang lige hen over træet (ofte + over ↷)',
+        leftTitle: 'Sprang lige hen over træet',
+        hideLeftTitle: true,
         leftImg: 'assets/grantraeet_s1/hare_sne.jpg',
         vrimmelSpot: { x: 49, y: 35, radius: 14, label: 'Haren sprang hen over' }
     },
@@ -100,7 +108,8 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_CLOCK,
         chipLabel: 'Hvert år voksede det lidt højere',
         matchTokens: ['hvert', 'hver', 'år', 'voksede', 'vokse', 'lidt', 'højere'],
-        leftTitle: 'Hvert år voksede det lidt højere (↻ + trappe)',
+        leftTitle: 'Hvert år voksede det lidt højere',
+        hideLeftTitle: true,
         leftImg: 'assets/grantraeet_scene1.jpg',
         vrimmelSpot: { x: 50, y: 72, radius: 16, label: 'Voksede lidt højere hvert år' }
     },
@@ -108,13 +117,12 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s1_ungdom',
         scene: 0,
         icon: ICON_TREE,
-        chipLabel: 'ungdom / unge ⟷ alderdom',
+        chipLabel: 'ungdom / unge',
         matchTokens: ['ungdom', 'unge', 'ung'],
-        leftTitle: 'Ungdom / ung (friskt, ungt træ)',
-        leftImg: 'assets/grantraeet_s1/lille_trae.jpg',
-        rightTitle: 'Alderdom (gammelt, vissent træ)',
-        rightImg: 'assets/grantraeet_s3/lys_gaard.jpg',
-        vrimmelSpot: { x: 17, y: 68, radius: 13, label: 'Din ungdom' }
+        leftTitle: 'Ungdom / ung',
+        hideLeftTitle: true,
+        leftImg: 'assets/grantraeet_s1/ungdom_trae.jpg',
+        vrimmelSpot: { x: 50, y: 74, radius: 14, label: 'ungdom' }
     },
     {
         id: 'gr_s1_solstraaler',
@@ -129,13 +137,13 @@ export const GRANTRAEET_VISUAL_NODES = [
     {
         id: 'gr_s1_satte',
         scene: 0,
-        icon: ICON_CLOCK,
-        chipLabel: 'satte sig (datid)',
+        icon: ICON_TREE,
+        chipLabel: 'de satte sig ved træet',
         matchTokens: ['satte', 'sat', 'sætte'],
-        leftTitle: 'Satte sig ved træet (datid ←)',
+        leftTitle: 'De satte sig ved træet',
+        hideLeftTitle: true,
         leftImg: 'assets/grantraeet_s1/boern_baer.jpg',
-        leftBelowDiagramType: 'gr_past_left_arrow',
-        vrimmelSpot: { x: 17, y: 72, radius: 14, label: 'Satte sig ved træet' }
+        vrimmelSpot: { x: 17, y: 72, radius: 14, label: 'De satte sig ved træet' }
     },
     {
         id: 'gr_s1_vinterskov',
@@ -143,7 +151,8 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_TREE,
         chipLabel: 'i skoven om vinteren',
         matchTokens: [],
-        leftTitle: 'Ude i vinterskoven (ude ⟷ inde)',
+        leftTitle: 'Ude i vinterskoven',
+        hideLeftTitle: true,
         leftImg: 'assets/grantraeet_s1/vinterskov_zoom.jpg',
         vrimmelSpot: { x: 49, y: 26, radius: 15, label: 'Vinterskoven' }
     },
@@ -161,9 +170,9 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s1_slet_ikke_x',
         scene: 0,
         icon: ICON_LINK,
-        chipLabel: 'slet ikke (kryds over alternativer)',
+        chipLabel: 'slet ikke',
         matchTokens: [],
-        leftTitle: 'Slet ikke (✕ over alle alternativer)',
+        leftTitle: 'Slet ikke',
         leftDiagramType: 'gr_slet_ikke_x',
         vrimmelSpot: { x: 17, y: 68, radius: 12, label: 'Slet ikke' }
     },
@@ -171,9 +180,9 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s1_eller_valg',
         scene: 0,
         icon: ICON_LINK,
-        chipLabel: 'eller (valg mellem to ting)',
+        chipLabel: 'eller',
         matchTokens: ['eller'],
-        leftTitle: 'Eller (valg mellem A og B)',
+        leftTitle: 'Eller',
         leftDiagramType: 'gr_eller_valg',
         vrimmelSpot: { x: 17, y: 68, radius: 12, label: 'Eller (valg)' }
     },
@@ -183,7 +192,8 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_SPEECH,
         chipLabel: 'Åh, bare jeg var et stort træ',
         matchTokens: [],
-        leftTitle: '»Åh, bare jeg var et stort træ« (tankeboble)',
+        leftTitle: '»Åh, bare jeg var et stort træ«',
+        hideLeftTitle: true,
         leftImg: 'assets/grantraeet_s1/stort_trae_oekser.jpg',
         vrimmelSpot: { x: 84, y: 45, radius: 15, label: 'Drøm om at være stor' }
     },
@@ -194,6 +204,8 @@ export const GRANTRAEET_VISUAL_NODES = [
         chipLabel: 'ud over hele verden',
         matchTokens: ['verden', 'hele'],
         leftTitle: 'Ud over hele verden',
+        hideLeftTitle: true,
+        leftDiagramType: 'gr_s1_ud_over_hele_verden_bubble',
         leftImg: 'assets/grantraeet_s1/hele_verden.jpg',
         vrimmelSpot: { x: 84, y: 18, radius: 15, label: 'Ud over hele verden' }
     },
@@ -203,7 +215,8 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_TREE,
         chipLabel: 'bliver fældet',
         matchTokens: ['fældet', 'fældede', 'fælde'],
-        leftTitle: 'Bliver fældet (passiv handling)',
+        leftTitle: 'Bliver fældet',
+        hideLeftTitle: true,
         leftImg: 'assets/grantraeet_s1/stort_trae_oekser.jpg',
         vrimmelSpot: { x: 84, y: 65, radius: 15, label: 'Bliver fældet' }
     },
@@ -213,7 +226,8 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_STAR,
         chipLabel: 'ind i en varm stue',
         matchTokens: [],
-        leftTitle: 'Ind i en varm stue (→ [🏠])',
+        leftTitle: 'Ind i en varm stue',
+        hideLeftTitle: true,
         leftImg: 'assets/grantraeet_s2/juletrae_stue.jpg',
         vrimmelSpot: { x: 50, y: 48, radius: 15, label: 'Ind i en varm stue' }
     },
@@ -224,8 +238,41 @@ export const GRANTRAEET_VISUAL_NODES = [
         chipLabel: 'Grantræet & gråspurvene',
         matchTokens: [],
         leftTitle: 'Gråspurvene taler med grantræet',
-        leftImg: 'assets/grantraeet_s1/hare_sne.jpg',
-        vrimmelSpot: { x: 61, y: 63, radius: 14, label: 'Gråspurvene & grantræet' }
+        leftImg: 'assets/grantraeet_s1/ungdom_trae.jpg',
+        vrimmelSpot: { x: 50, y: 74, radius: 14, label: 'Grantræet & gråspurvene' }
+    },
+    {
+        id: 'gr_s1_en_dag',
+        scene: 0,
+        icon: ICON_CLOCK,
+        chipLabel: 'en dag',
+        matchTokens: [],
+        leftTitle: 'En dag',
+        hideLeftTitle: true,
+        leftDiagramType: 'gr_s1_en_dag_diag',
+        vrimmelSpot: { x: 60, y: 64, radius: 12, label: 'En dag' }
+    },
+    {
+        id: 'gr_s1_mere_ikke_set',
+        scene: 0,
+        icon: ICON_LINK,
+        chipLabel: 'mere har vi ikke set',
+        matchTokens: [],
+        leftTitle: 'Mere har vi ikke set',
+        hideLeftTitle: true,
+        leftDiagramType: 'gr_s1_mere_ikke_set_diag',
+        vrimmelSpot: { x: 60, y: 64, radius: 12, label: 'Mere har vi ikke set' }
+    },
+    {
+        id: 'gr_s1_lagde',
+        scene: 0,
+        icon: ICON_TREE,
+        chipLabel: 'lagde det på vognen',
+        matchTokens: [],
+        leftTitle: 'Lagde det på vognen',
+        hideLeftTitle: true,
+        leftImg: 'assets/grantraeet_s1/vogn_hest.jpg',
+        vrimmelSpot: { x: 82, y: 48, radius: 14, label: 'Lagde det på vognen' }
     },
     {
         id: 'gr_s1_hvad_sker_der_saa',
@@ -233,7 +280,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_SPEECH,
         chipLabel: 'Hvad sker der så?',
         matchTokens: [],
-        leftTitle: 'Hvad sker der så? (→ → → ?)',
+        leftTitle: 'Hvad sker der så?',
         leftDiagramType: 'gr_hvad_sker_der_saa',
         vrimmelSpot: { x: 61, y: 63, radius: 13, label: 'Hvad sker der så?' }
     },
@@ -241,9 +288,9 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s1_ikke_negation',
         scene: 0,
         icon: ICON_LINK,
-        chipLabel: 'ikke (negation ✕)',
+        chipLabel: 'ikke',
         matchTokens: [],
-        leftTitle: 'Ikke (negation ✕)',
+        leftTitle: 'Ikke',
         leftDiagramType: 'gr_ikke_negation',
         vrimmelSpot: { x: 61, y: 63, radius: 12, label: 'Ikke (negation)' }
     },
@@ -251,10 +298,11 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s1_vidunderligt',
         scene: 0,
         icon: ICON_SUN,
-        chipLabel: 'vidunderligt',
+        chipLabel: 'Det var helt vidunderligt',
         matchTokens: ['vidunderligt'],
-        leftTitle: 'Vidunderligt! (maksimal glæde)',
-        leftDiagramType: 'gr_vidunderligt',
+        leftTitle: 'Det var helt vidunderligt!',
+        hideLeftTitle: true,
+        leftImg: 'assets/grantraeet_s2/juletrae_stue.jpg',
         vrimmelSpot: { x: 50, y: 48, radius: 13, label: 'Vidunderligt!' }
     },
     {
@@ -263,10 +311,8 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_LINK,
         chipLabel: 'slet ikke lide',
         matchTokens: ['slet', 'ikke', 'lide'],
-        leftTitle: 'Slet ikke lide (✕)',
+        leftTitle: 'Slet ikke lide',
         leftDiagramType: 's4_ked',
-        rightTitle: 'Godt lide (✓)',
-        rightDiagramType: 's4_glad',
         vrimmelSpot: { x: 17, y: 68, radius: 12, label: 'Slet ikke lide' }
     },
     {
@@ -275,19 +321,28 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_SPEECH,
         chipLabel: 'høre / lyttede',
         matchTokens: ['høre', 'lyttede', 'lytte'],
-        leftTitle: 'Hører / lytter (øre + lyd)',
+        leftTitle: 'Hører / lytter',
         leftDiagramType: 'gr_hoere_ear',
-        rightTitle: 'Hører ikke / lukker ørerne',
-        rightDiagramType: 'gr_hoere_mute',
         vrimmelSpot: { x: 17, y: 68, radius: 12, label: 'Høre / lytte' }
+    },
+    {
+        id: 'gr_s1_lyttede_ikke',
+        scene: 0,
+        icon: ICON_SPEECH,
+        chipLabel: 'lyttede ikke',
+        matchTokens: [],
+        leftTitle: 'Lyttede ikke',
+        hideLeftTitle: true,
+        leftDiagramType: 'gr_s1_lyttede_ikke_diag',
+        vrimmelSpot: { x: 50, y: 74, radius: 12, label: 'lyttede ikke' }
     },
     {
         id: 'gr_s1_om',
         scene: 0,
         icon: ICON_CLOCK,
-        chipLabel: 'om (årstid / tidsrum)',
+        chipLabel: 'om',
         matchTokens: ['om'],
-        leftTitle: 'Om vinteren / om sommeren (årstid)',
+        leftTitle: 'Om vinteren / om sommeren',
         leftDiagramType: 'gr_om_season',
         vrimmelSpot: { x: 50, y: 50, radius: 13, label: 'Årstid' }
     },
@@ -295,19 +350,17 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s1_saa',
         scene: 0,
         icon: ICON_LINK,
-        chipLabel: 'så (stærk grad)',
+        chipLabel: 'så',
         matchTokens: ['så'],
-        leftTitle: 'Så! (meget stærk grad)',
+        leftTitle: 'Så!',
         leftDiagramType: 'gr_saa_degree',
-        rightTitle: 'Lidt',
-        rightDiagramType: 'gr_one_dot',
         vrimmelSpot: { x: 50, y: 62, radius: 12, label: 'Stærk grad' }
     },
     {
         id: 'gr_s1_det_trae',
         scene: 0,
         icon: ICON_TREE,
-        chipLabel: 'det (= grantræet)',
+        chipLabel: 'det',
         matchTokens: ['det'],
         leftTitle: 'Det peger tilbage på grantræet',
         leftImg: 'assets/grantraeet_s1/lille_trae.jpg',
@@ -327,9 +380,9 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s1_men',
         scene: 0,
         icon: ICON_LINK,
-        chipLabel: 'men (modsætning)',
+        chipLabel: 'men',
         matchTokens: ['men'],
-        leftTitle: 'Men (skifter retning / modsætning)',
+        leftTitle: 'Men',
         leftDiagramType: 'gr_men_contrast',
         vrimmelSpot: { x: 17, y: 68, radius: 12, label: 'Men' }
     },
@@ -339,8 +392,9 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_SPEECH,
         chipLabel: 'tænkte',
         matchTokens: ['tænkte', 'tænke'],
-        leftTitle: 'Tænker (inde i hovedet)',
-        leftDiagramType: 'gr_taenkte_bubble',
+        leftTitle: 'Tænkte slet ikke på sol, luft & plads',
+        hideLeftTitle: true,
+        leftDiagramType: 'gr_s1_taenkte_bubble',
         vrimmelSpot: { x: 17, y: 68, radius: 12, label: 'Tænkte' }
     },
     {
@@ -351,20 +405,17 @@ export const GRANTRAEET_VISUAL_NODES = [
         matchTokens: ['voksede', 'vokse', 'højere', 'større', 'stort', 'stor', 'graner', 'fyrretræer', 'gamle'],
         leftTitle: 'Vokser højere og større',
         leftDiagramType: 'gr_grow_bars',
-        rightTitle: 'Forbliver lille',
-        rightDiagramType: 'gr_stay_small',
         vrimmelSpot: { x: 50, y: 62, radius: 14, label: 'Vokser hvert år' }
     },
     {
         id: 'gr_s1_skov_solskin',
         scene: 0,
         icon: ICON_SUN,
-        chipLabel: 'varm sol og sommer',
+        chipLabel: 'solskin i skoven',
         matchTokens: ['solskin', 'sol', 'varme', 'varm', 'sommeren', 'sommer'],
-        leftTitle: 'Varm sol & sommer',
+        leftTitle: 'Solskin i skoven',
+        hideLeftTitle: true,
         leftImg: 'assets/grantraeet_s1/solskin_skov.jpg',
-        rightTitle: 'Kold sne & vinter',
-        rightImg: 'assets/grantraeet_s1/hare_sne.jpg',
         vrimmelSpot: { x: 17, y: 30, radius: 15, label: 'Solskin i skoven' }
     },
     {
@@ -375,8 +426,6 @@ export const GRANTRAEET_VISUAL_NODES = [
         matchTokens: ['vinteren', 'vinter', 'sneen', 'sne', 'hvid', 'kold', 'hare', 'sprang', 'springe'],
         leftTitle: 'Vinter: haren springer i sneen',
         leftImg: 'assets/grantraeet_s1/hare_sne.jpg',
-        rightTitle: 'Sommer uden sne',
-        rightImg: 'assets/grantraeet_s1/lille_trae.jpg',
         vrimmelSpot: { x: 49, y: 35, radius: 13, label: 'Haren springer over' }
     },
     {
@@ -387,7 +436,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         matchTokens: ['gråspurve', 'gråspurvene', 'gråspurv'],
         leftTitle: 'Gråspurvene kvidrer i grenen',
         leftImg: 'assets/grantraeet_s1/graaspurve.jpg',
-        vrimmelSpot: { x: 61, y: 44, radius: 11, label: 'Gråspurvene' }
+        vrimmelSpot: { x: 60, y: 64, radius: 12, label: 'Gråspurvene' }
     },
     {
         id: 'gr_s1_varm_stue_pyntet',
@@ -397,8 +446,6 @@ export const GRANTRAEET_VISUAL_NODES = [
         matchTokens: ['stue', 'pyntet', 'pynte', 'dejligste', 'dejlig', 'ting', 'vidunderligt', 'vidunderlig'],
         leftTitle: 'Pyntet i en varm stue',
         leftImg: 'assets/grantraeet_s2/juletrae_stue.jpg',
-        rightTitle: 'Ude i den kolde skov',
-        rightImg: 'assets/grantraeet_s1/hare_sne.jpg',
         vrimmelSpot: { x: 61, y: 44, radius: 12, label: 'Gråspurvenes fortælling' }
     },
     {
@@ -409,8 +456,6 @@ export const GRANTRAEET_VISUAL_NODES = [
         matchTokens: ['decemberdag', 'mænd', 'mand', 'skarpe', 'skarp', 'økser', 'økse', 'fældede', 'fældet', 'fælde', 'lagde', 'lægge'],
         leftTitle: 'Fældet med skarpe økser',
         leftImg: 'assets/grantraeet_s1/stort_trae_oekser.jpg',
-        rightTitle: 'Står stadig i skoven',
-        rightImg: 'assets/grantraeet_s1/lille_trae.jpg',
         vrimmelSpot: { x: 84, y: 68, radius: 15, label: 'Mænd med økser' }
     },
     {
@@ -427,36 +472,30 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s1_retning_rum',
         scene: 0,
         icon: ICON_LINK,
-        chipLabel: 'ude / ud ⟷ ind / i',
+        chipLabel: 'ude / ud',
         matchTokens: ['ude', 'ud', 'ind', 'hen', 'ved', 'i', 'på', 'lige'],
         leftTitle: 'Ude / ud af rammen',
         leftDiagramType: 'gr_dir_out',
-        rightTitle: 'Ind / inde i rammen',
-        rightDiagramType: 'gr_dir_in',
         vrimmelSpot: { x: 17, y: 68, radius: 12, label: 'Sted og retning' }
     },
     {
         id: 'gr_s1_antal_mange',
         scene: 0,
         icon: ICON_LINK,
-        chipLabel: 'mange / fulde ⟷ én / lidt',
+        chipLabel: 'mange / fulde',
         matchTokens: ['mange', 'fulde', 'fuld', 'nogle', 'mere', 'lidt'],
         leftTitle: 'Mange / fuld',
         leftDiagramType: 'gr_many_dots',
-        rightTitle: 'Kun én / lidt',
-        rightDiagramType: 'gr_one_dot',
         vrimmelSpot: { x: 17, y: 72, radius: 12, label: 'Antal' }
     },
     {
         id: 'gr_s1_tid_gentagelse',
         scene: 0,
         icon: ICON_CLOCK,
-        chipLabel: 'ofte / hvert år ⟷ én dag',
+        chipLabel: 'ofte / hvert år',
         matchTokens: ['ofte', 'hvert', 'hver', 'år', 'dag'],
-        leftTitle: 'Ofte / hvert år (gentagelse)',
+        leftTitle: 'Ofte / hvert år',
         leftDiagramType: 's2_all_days',
-        rightTitle: 'Én enkelt dag',
-        rightDiagramType: 's2_one_day',
         vrimmelSpot: { x: 50, y: 50, radius: 14, label: 'Tidens gang' }
     },
     {
@@ -465,29 +504,39 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_SPEECH,
         chipLabel: 'sagde / fortalte / spurgte',
         matchTokens: ['sagde', 'sige', 'fortalte', 'fortælle', 'spurgte', 'spørge', 'svarede', 'svare', 'sukkede', 'sukke'],
-        leftTitle: 'Taler / siger (talebølger)',
-        leftDiagramType: 's3_kan_tale',
+        leftTitle: 'Taler / siger',
+        hideLeftTitle: true,
+        leftDiagramType: 'gr_s1_sagde_lytte',
         vrimmelSpot: { x: 17, y: 68, radius: 12, label: 'Taler' }
     },
     {
         id: 'gr_s1_foelelser',
         scene: 0,
         icon: ICON_SUN,
-        chipLabel: 'glæd dig ⟷ vred',
-        matchTokens: ['vredt', 'vred', 'glæd', 'glæde', 'spændt'],
+        chipLabel: 'glad / glæd dig',
+        matchTokens: ['glæd', 'glæde', 'spændt'],
         leftTitle: 'Glad / glæder sig',
         leftDiagramType: 's4_glad',
-        rightTitle: 'Vred / utilfreds',
-        rightDiagramType: 's4_ked',
         vrimmelSpot: { x: 50, y: 62, radius: 12, label: 'Følelser' }
+    },
+    {
+        id: 'gr_s1_vredt',
+        scene: 0,
+        icon: ICON_LINK,
+        chipLabel: 'vred / vredt',
+        matchTokens: ['vredt', 'vred'],
+        leftTitle: 'Vred / vredt',
+        hideLeftTitle: true,
+        leftDiagramType: 'gr_s1_vred_smiley',
+        vrimmelSpot: { x: 50, y: 62, radius: 12, label: 'Vredt' }
     },
     {
         id: 'gr_s1_tid_verber',
         scene: 0,
         icon: ICON_CLOCK,
-        chipLabel: 'handling i datid (←)',
+        chipLabel: 'handling i datid',
         matchTokens: ['lå', 'ligge', 'var', 'er', 'set', 'se', 'sker', 'ske', 'gjorde', 'gøre', 'ville', 'kunne', 'være'],
-        leftTitle: 'Datid (tilbage i fortiden ←)',
+        leftTitle: 'Datid',
         leftDiagramType: 'gr_past_timeline_full',
         vrimmelSpot: { x: 50, y: 50, radius: 12, label: 'Datid' }
     },
@@ -496,11 +545,9 @@ export const GRANTRAEET_VISUAL_NODES = [
         scene: 0,
         icon: ICON_LINK,
         chipLabel: 'peger på person',
-        matchTokens: ['de', 'dem', 'sig', 'jeg', 'dig', 'din', 'vi', 'hvad', 'hvor'],
+        matchTokens: ['de', 'dem', 'sig', 'jeg', 'dig', 'din', 'vi', 'hvad'],
         leftTitle: 'Peger på person / ting',
         leftDiagramType: 's2_give_to',
-        rightTitle: 'Alene (uden reference)',
-        rightDiagramType: 's7_udenfor',
         vrimmelSpot: { x: 17, y: 68, radius: 12, label: 'Reference' }
     },
     // --- SCENE 2: JULEAFTEN I STUEN (sætning 1–8 finpudset, datidspile ←, fremtidspile →) ---
@@ -510,7 +557,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_CLOCK,
         chipLabel: 'vågnede først igen inde i stuen',
         matchTokens: ['vågnede', 'vågne'],
-        leftTitle: 'Vågnede først igen inde i stuen (igen + datid ←)',
+        leftTitle: 'Vågnede først igen inde i stuen',
         leftImg: 'assets/grantraeet_s2/juletrae_stue.jpg',
         vrimmelSpot: { x: 50, y: 48, radius: 15, label: 'Vågnede i stuen' }
     },
@@ -518,9 +565,9 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s2_igen',
         scene: 1,
         icon: ICON_CLOCK,
-        chipLabel: 'igen (en gang til)',
+        chipLabel: 'igen',
         matchTokens: ['igen'],
-        leftTitle: 'Igen (1 → 2 · gentagelse)',
+        leftTitle: 'Igen',
         leftDiagramType: 'gr_igen_repeat',
         vrimmelSpot: { x: 50, y: 48, radius: 13, label: 'Igen' }
     },
@@ -532,8 +579,6 @@ export const GRANTRAEET_VISUAL_NODES = [
         matchTokens: ['grantræet', 'juletræet', 'træet', 'stor', 'varm', 'stue', 'stuen'],
         leftTitle: 'Varm juleaften-stue',
         leftImg: 'assets/grantraeet_s2/juletrae_stue.jpg',
-        rightTitle: 'Kold vinterskov',
-        rightImg: 'assets/grantraeet_s1/hare_sne.jpg',
         vrimmelSpot: { x: 50, y: 48, radius: 16, label: 'Den varme stue' }
     },
     {
@@ -560,11 +605,11 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s2_pronoun_det_den',
         scene: 1,
         icon: ICON_LINK,
-        chipLabel: 'det / den (peger tilbage)',
+        chipLabel: 'det',
         matchTokens: ['det', 'den'],
-        leftTitle: 'Påpegende pronomen: et træ ← det · en gave ← den',
+        leftTitle: 'et træ ← det',
         leftDiagramType: 'gr_pronoun_det_den',
-        vrimmelSpot: { x: 50, y: 55, radius: 14, label: 'det / den' }
+        vrimmelSpot: { x: 50, y: 55, radius: 14, label: 'et træ ← det' }
     },
     {
         id: 'gr_s2_balje_sand',
@@ -572,7 +617,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_TREE,
         chipLabel: 'blev sat i en stor balje med sand',
         matchTokens: ['balje', 'sand'],
-        leftTitle: 'Blev sat i en stor balje med sand (datid ←)',
+        leftTitle: 'Blev sat i en stor balje med sand',
         leftImg: 'assets/grantraeet_s2/balje_sand.jpg',
         vrimmelSpot: { x: 50, y: 82, radius: 14, label: 'Baljen med sand' }
     },
@@ -602,7 +647,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_CLOCK,
         chipLabel: 'kom to piger ind og begyndte',
         matchTokens: ['kom', 'komme', 'begyndte', 'begynde'],
-        leftTitle: 'Kom ind og begyndte (ind + datid ←)',
+        leftTitle: 'Kom ind og begyndte',
         leftImg: 'assets/grantraeet_s2/piger_kurve.jpg',
         vrimmelSpot: { x: 20, y: 58, radius: 14, label: 'Kom ind med kurve' }
     },
@@ -612,7 +657,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_STAR,
         chipLabel: 'papirhjerter, røde æbler og nødder',
         matchTokens: ['pynte', 'pyntet', 'grenene', 'gren', 'papirhjerter', 'papirhjerte', 'røde', 'rød', 'æbler', 'æble', 'forgyldte', 'forgyldt', 'nødder', 'nød', 'små', 'gaver'],
-        leftTitle: 'Pyntede grene (hjerter, æbler, nødder)',
+        leftTitle: 'Pyntede grene',
         leftImg: 'assets/grantraeet_s2/pynt_detalje.jpg',
         vrimmelSpot: { x: 50, y: 48, radius: 14, label: 'Pynt på grenene' }
     },
@@ -632,7 +677,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_CLOCK,
         chipLabel: 'hængte over hundrede lys og pynt op',
         matchTokens: ['hængte', 'hænge', 'satte', 'sat'],
-        leftTitle: 'Hængte over hundrede små lys og pynt (datid ←)',
+        leftTitle: 'Hængte over hundrede små lys og pynt',
         leftImg: 'assets/grantraeet_s2/pynt_detalje.jpg',
         vrimmelSpot: { x: 50, y: 48, radius: 13, label: 'Hængte pynt på træet' }
     },
@@ -650,9 +695,9 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s2_skal_future',
         scene: 1,
         icon: ICON_CLOCK,
-        chipLabel: 'skal (fremtid →)',
+        chipLabel: 'skal',
         matchTokens: ['skal'],
-        leftTitle: 'Skal (fremtid →)',
+        leftTitle: 'Skal',
         leftDiagramType: 'gr_skal_future',
         vrimmelSpot: { x: 50, y: 36, radius: 12, label: 'Skal (fremtid)' }
     },
@@ -660,7 +705,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s2_det_kvist',
         scene: 1,
         icon: ICON_LINK,
-        chipLabel: 'det (= den brændte kvist)',
+        chipLabel: 'det',
         matchTokens: [],
         leftTitle: '»det« henviser til den brændte kvist',
         leftImg: 'assets/grantraeet_s2/roeg_kvist.jpg',
@@ -670,9 +715,9 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s2_julesange_mund',
         scene: 1,
         icon: ICON_SPEECH,
-        chipLabel: 'julesange (mund + toner)',
+        chipLabel: 'julesange',
         matchTokens: ['julesange', 'julesang'],
-        leftTitle: 'Julesange (toner fra munden)',
+        leftTitle: 'Julesange',
         leftDiagramType: 'gr_mund_toner',
         vrimmelSpot: { x: 78, y: 68, radius: 14, label: 'Julesange' }
     },
@@ -700,9 +745,9 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s2_i_aften_vs',
         scene: 1,
         icon: ICON_CLOCK,
-        chipLabel: 'morgen ⟷ i aften (fremtid →)',
+        chipLabel: 'morgen',
         matchTokens: ['aften'],
-        leftTitle: 'Morgen ⟷ I aften (fremtid →)',
+        leftTitle: 'Morgen',
         leftDiagramType: 'gr_morgen_vs_aften_future',
         vrimmelSpot: { x: 35, y: 24, radius: 13, label: 'I aften' }
     },
@@ -712,7 +757,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_SUN,
         chipLabel: 'stråle',
         matchTokens: ['stråle'],
-        leftTitle: 'Stråle (lyser kraftigt ud)',
+        leftTitle: 'Stråle',
         leftDiagramType: 'gr_straale',
         vrimmelSpot: { x: 50, y: 36, radius: 14, label: 'Stråle' }
     },
@@ -720,9 +765,9 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s2_de_piger',
         scene: 1,
         icon: ICON_LINK,
-        chipLabel: 'de (1) → de to piger',
+        chipLabel: 'de → de to piger',
         matchTokens: [],
-        leftTitle: '»de« (1) henviser til de to piger',
+        leftTitle: '»de« henviser til de to piger',
         leftImg: 'assets/grantraeet_s2/piger_kurve.jpg',
         vrimmelSpot: { x: 20, y: 50, radius: 14, label: 'de = de to piger' }
     },
@@ -730,9 +775,9 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s2_de_lys',
         scene: 1,
         icon: ICON_LINK,
-        chipLabel: 'de (2) → de små lys',
+        chipLabel: 'de → de små lys',
         matchTokens: [],
-        leftTitle: '»de« (2) henviser til de små lys',
+        leftTitle: '»de« henviser til de små lys',
         leftImg: 'assets/grantraeet_s2/stjerne_lys.jpg',
         vrimmelSpot: { x: 50, y: 26, radius: 14, label: 'de = de små lys' }
     },
@@ -740,9 +785,9 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s2_vidunderligt',
         scene: 1,
         icon: ICON_SUN,
-        chipLabel: 'vidunderligt (højeste glæde)',
+        chipLabel: 'vidunderligt',
         matchTokens: ['vidunderligt', 'overvældet', 'følelser', 'følelse'],
-        leftTitle: 'Vidunderligt! (maksimal glæde)',
+        leftTitle: 'Vidunderligt!',
         leftDiagramType: 'gr_vidunderligt',
         vrimmelSpot: { x: 50, y: 48, radius: 13, label: 'Vidunderligt!' }
     },
@@ -750,9 +795,9 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s2_ryste',
         scene: 1,
         icon: ICON_TREE,
-        chipLabel: 'rystede (datid)',
+        chipLabel: 'rystede',
         matchTokens: ['rystede', 'ryste'],
-        leftTitle: 'Rystede (bevægede sig frem og tilbage · datid ←)',
+        leftTitle: 'Rystede',
         leftDiagramType: 'gr_ryste',
         leftBelowDiagramType: 'gr_past_left_arrow',
         vrimmelSpot: { x: 50, y: 52, radius: 13, label: 'Rystede' }
@@ -763,7 +808,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_SPEECH,
         chipLabel: 'et af lysene brændte en kvist',
         matchTokens: ['brændte', 'brænde', 'kvist'],
-        leftTitle: 'Et lys brændte en kvist (datid ←)',
+        leftTitle: 'Et lys brændte en kvist',
         leftImg: 'assets/grantraeet_s2/roeg_kvist.jpg',
         vrimmelSpot: { x: 35, y: 52, radius: 11, label: 'Røg fra en kvist' }
     },
@@ -771,9 +816,9 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s2_ondt',
         scene: 1,
         icon: ICON_SPEECH,
-        chipLabel: 'ondt (smerte · av!)',
+        chipLabel: 'ondt',
         matchTokens: ['ondt', 'ond', 'av'],
-        leftTitle: 'Ondt! (smerte / svier)',
+        leftTitle: 'Ondt!',
         leftDiagramType: 'gr_ondt',
         vrimmelSpot: { x: 35, y: 52, radius: 11, label: 'Gjorde ondt' }
     },
@@ -781,9 +826,9 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s2_pludselig',
         scene: 1,
         icon: ICON_CLOCK,
-        chipLabel: 'pludselig (lige med ét)',
+        chipLabel: 'pludselig',
         matchTokens: ['pludselig'],
-        leftTitle: 'Pludselig! (stille → med ét ⚡)',
+        leftTitle: 'Pludselig!',
         leftDiagramType: 'gr_pludselig',
         vrimmelSpot: { x: 85, y: 44, radius: 13, label: 'Pludselig' }
     },
@@ -793,7 +838,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_TREE,
         chipLabel: 'gik de store døre op',
         matchTokens: ['døre', 'dør', 'gik', 'gå'],
-        leftTitle: 'Gik de store døre op (datid ←)',
+        leftTitle: 'Gik de store døre op',
         leftImg: 'assets/grantraeet_s2/aabne_doere.jpg',
         vrimmelSpot: { x: 85, y: 44, radius: 14, label: 'Gik de store døre op' }
     },
@@ -803,7 +848,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_TREE,
         chipLabel: 'børnene dansede rundt om juletræet',
         matchTokens: ['flok', 'glade', 'glad', 'børn', 'børnene', 'løb', 'løbe', 'dansede', 'danse', 'tog', 'tage'],
-        leftTitle: 'Børnene dansede rundt om juletræet (↻ + datid ←)',
+        leftTitle: 'Børnene dansede rundt om juletræet',
         leftImg: 'assets/grantraeet_s2/boern_dans.jpg',
         vrimmelSpot: { x: 78, y: 68, radius: 16, label: 'Børnene danser' }
     },
@@ -815,8 +860,6 @@ export const GRANTRAEET_VISUAL_NODES = [
         matchTokens: ['sang', 'synge'],
         leftTitle: 'Synger sange',
         leftImg: 'assets/klods_hans_s1/synger_sange.jpg',
-        rightTitle: 'Ingen sange (0)',
-        rightDiagramType: 's4_ingen_sange',
         vrimmelSpot: { x: 78, y: 68, radius: 15, label: 'Sang' }
     },
     {
@@ -825,7 +868,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_SPEECH,
         chipLabel: 'jublede højt',
         matchTokens: ['jublede', 'juble', 'højt'],
-        leftTitle: 'Jublede højt! (meget kraftigere end tale)',
+        leftTitle: 'Jublede højt!',
         leftImg: 'assets/grantraeet_s2/barn_jubler.jpg',
         vrimmelSpot: { x: 68, y: 68, radius: 12, label: 'Jublede højt' }
     },
@@ -833,9 +876,9 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s2_stille_lyd',
         scene: 1,
         icon: ICON_SPEECH,
-        chipLabel: 'stille (ingen lyd ○)',
+        chipLabel: 'stille',
         matchTokens: ['stille'],
-        leftTitle: 'Helt stille — ingen lyd (fremhævet med ring)',
+        leftTitle: 'Helt stille — ingen lyd',
         leftDiagramType: 'gr_stille_lyd_ring',
         vrimmelSpot: { x: 78, y: 68, radius: 13, label: 'Helt stille (lyd)' }
     },
@@ -843,9 +886,9 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s2_stille_no_move',
         scene: 1,
         icon: ICON_TREE,
-        chipLabel: 'stille (ingen bevægelse)',
+        chipLabel: 'stille',
         matchTokens: [],
-        leftTitle: 'Stod helt stille (ingen bevægelse)',
+        leftTitle: 'Stod helt stille',
         leftDiagramType: 'gr_stille_no_move',
         vrimmelSpot: { x: 50, y: 55, radius: 14, label: 'Stod helt stille' }
     },
@@ -853,12 +896,10 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s2_sagde',
         scene: 1,
         icon: ICON_SPEECH,
-        chipLabel: 'sagde (talebølger)',
+        chipLabel: 'sagde',
         matchTokens: ['sagde', 'sige'],
-        leftTitle: 'Sagde (talebølger)',
-        leftDiagramType: 's3_kan_tale',
-        rightTitle: 'Helt stille',
-        rightDiagramType: 's2_ikke_sagt',
+        leftTitle: 'Sagde',
+        leftDiagramType: 'gr_s1_sagde_lytte',
         vrimmelSpot: { x: 20, y: 58, radius: 12, label: 'Pigerne sagde' }
     },
     {
@@ -867,7 +908,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_SPEECH,
         chipLabel: 'tænkte',
         matchTokens: ['tænkte', 'tænke'],
-        leftTitle: 'Tænker (inde i hovedet)',
+        leftTitle: 'Tænker',
         leftDiagramType: 'gr_taenkte_bubble',
         vrimmelSpot: { x: 50, y: 48, radius: 12, label: 'Tænkte stolt' }
     },
@@ -877,19 +918,17 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_STAR,
         chipLabel: 'stolt',
         matchTokens: ['stolt'],
-        leftTitle: 'Stolt (løfter hovedet)',
+        leftTitle: 'Stolt',
         leftDiagramType: 's3_stolt',
-        rightTitle: 'Genert / stille',
-        rightDiagramType: 's3_genert',
         vrimmelSpot: { x: 50, y: 48, radius: 13, label: 'Tænkte stolt' }
     },
     {
         id: 'gr_s2_i_morgen',
         scene: 1,
         icon: ICON_CLOCK,
-        chipLabel: 'I morgen (fremtid →)',
+        chipLabel: 'I morgen',
         matchTokens: ['morgen'],
-        leftTitle: 'I morgen (fremtid →)',
+        leftTitle: 'I morgen',
         leftDiagramType: 'gr_i_morgen_future',
         vrimmelSpot: { x: 50, y: 24, radius: 13, label: 'I morgen' }
     },
@@ -897,11 +936,21 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s2_finere',
         scene: 1,
         icon: ICON_STAR,
-        chipLabel: 'finere / endnu finere',
+        chipLabel: 'finere',
         matchTokens: ['finere', 'endnu'],
-        leftTitle: 'Fin → finere → endnu finere',
+        leftTitle: 'Fin → finere → finest',
         leftDiagramType: 'gr_finere_comp',
-        vrimmelSpot: { x: 50, y: 48, radius: 12, label: 'Endnu finere' }
+        vrimmelSpot: { x: 50, y: 48, radius: 12, label: 'Fin → finere → finest' }
+    },
+    {
+        id: 'gr_s2_hundrede_lys',
+        scene: 1,
+        icon: ICON_STAR,
+        chipLabel: '100 små lys',
+        matchTokens: ['hundrede'],
+        leftTitle: '100 lys',
+        leftDiagramType: 'gr_s2_hundrede_lys',
+        vrimmelSpot: { x: 50, y: 48, radius: 12, label: '100 lys' }
     },
     {
         id: 'gr_s2_rundt',
@@ -909,7 +958,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_LINK,
         chipLabel: 'rundt om juletræet',
         matchTokens: ['rundt', 'om'],
-        leftTitle: 'Rundt om juletræet (cirkel)',
+        leftTitle: 'Rundt om juletræet',
         leftDiagramType: 'gr_rundt_omkring',
         vrimmelSpot: { x: 50, y: 68, radius: 15, label: 'Dansede rundt om' }
     },
@@ -917,44 +966,40 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s2_ind_inde',
         scene: 1,
         icon: ICON_LINK,
-        chipLabel: 'ind / inde ⟷ ud / ude',
+        chipLabel: 'ind / inde',
         matchTokens: ['ind', 'inde', 'ned', 'i', 'fra', 'over'],
         leftTitle: 'Ind / inde i stuen',
         leftDiagramType: 'gr_dir_in',
-        rightTitle: 'Ud / ude i skoven',
-        rightDiagramType: 'gr_dir_out',
         vrimmelSpot: { x: 50, y: 48, radius: 12, label: 'Inde i stuen' }
     },
     {
         id: 'gr_s2_antal_grad',
         scene: 1,
         icon: ICON_LINK,
-        chipLabel: 'hundrede / alle / helt',
-        matchTokens: ['hundrede', 'alle', 'helt', 'lidt'],
-        leftTitle: 'Mange / alle / helt (100 %)',
+        chipLabel: 'alle / helt',
+        matchTokens: ['alle', 'helt', 'lidt'],
+        leftTitle: 'Mange / alle / helt',
         leftDiagramType: 'gr_many_dots',
-        rightTitle: 'Kun én / lidt',
-        rightDiagramType: 'gr_one_dot',
         vrimmelSpot: { x: 50, y: 48, radius: 12, label: 'Mange lys' }
     },
     {
         id: 'gr_s2_tid_datid',
         scene: 1,
         icon: ICON_CLOCK,
-        chipLabel: 'datid (←) / tid',
+        chipLabel: 'datid / tid',
         matchTokens: ['stod', 'blev', 'bliver', 'var', 'gjorde', 'skal', 'øjeblik', 'først', 'før', 'efter', 'måske'],
-        leftTitle: 'Datid (tilbage i fortiden ←)',
+        leftTitle: 'Datid',
         leftDiagramType: 'gr_past_timeline_full',
         vrimmelSpot: { x: 50, y: 48, radius: 12, label: 'Tid i scenen' }
     },
-    // --- SCENE 3: PÅ LOFTET OG UDE I GÅRDEN (finpudset sætning 1–8 med hybrid-overlays) ---
+    // --- SCENE 3: PÅ LOFTET OG UDE I GÅRDEN (opdateret efter de 6 @andersen-principper) ---
     {
         id: 'gr_s3_naeste_morgen',
         scene: 2,
         icon: ICON_CLOCK,
         chipLabel: 'Næste morgen',
         matchTokens: ['næste', 'morgen'],
-        leftTitle: 'Næste morgen (nat ──→ solopgang)',
+        leftTitle: 'Næste morgen',
         leftDiagramType: 'gr_naeste_morgen',
         vrimmelSpot: { x: 25, y: 24, radius: 13, label: 'Næste morgen' }
     },
@@ -962,9 +1007,9 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s3_der_sted',
         scene: 2,
         icon: ICON_LINK,
-        chipLabel: 'der (henviser til sted)',
+        chipLabel: 'der',
         matchTokens: [],
-        leftTitle: 'Der (henviser til stedet — loftet)',
+        leftTitle: 'Der på loftet',
         leftDiagramType: 'gr_der_stage',
         vrimmelSpot: { x: 25, y: 42, radius: 13, label: 'Der på loftet' }
     },
@@ -974,7 +1019,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_SUN,
         chipLabel: 'aldrig kom sollys',
         matchTokens: ['aldrig', 'sollys'],
-        leftTitle: 'Aldrig kom sollys (✕ over sollyset)',
+        leftTitle: 'Aldrig kom sollys',
         leftImg: 'assets/grantraeet_s1/solstraaler_zoom.jpg',
         vrimmelSpot: { x: 25, y: 30, radius: 14, label: 'Aldrig sollys' }
     },
@@ -984,7 +1029,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_TREE,
         chipLabel: 'tjenestefolkene ind i stuen, tog træet',
         matchTokens: ['tjenestefolkene', 'tjenestefolk', 'stuen', 'tog'],
-        leftTitle: 'Tjenestefolkene tog træet ud af stuen (datid ←)',
+        leftTitle: 'Tjenestefolkene tog træet ud af stuen',
         leftImg: 'assets/grantraeet_s3/tjenestefolk_slaeber.jpg',
         vrimmelSpot: { x: 25, y: 42, radius: 15, label: 'Tjenestefolkene tog træet' }
     },
@@ -994,7 +1039,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_CLOCK,
         chipLabel: 'slæbte det op ad trappen til et mørkt loft',
         matchTokens: ['slæbte', 'slæbe', 'op', 'trappen', 'trappe', 'mørkt', 'mørke', 'mørk', 'loft', 'hjørne'],
-        leftTitle: 'Slæbte det op til et mørkt loft (datid ←)',
+        leftTitle: 'Slæbte det op til et mørkt loft',
         leftImg: 'assets/grantraeet_s3/moerkt_loft.jpg',
         vrimmelSpot: { x: 25, y: 42, radius: 16, label: 'Det mørke loft' }
     },
@@ -1006,7 +1051,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         matchTokens: ['betyder', 'betyde'],
         leftTitle: '»Hvad betyder det her?« tænkte grantræet',
         leftDiagramType: 'gr_trae_taenke_spm',
-        vrimmelSpot: { x: 25, y: 42, radius: 14, label: 'Tænkte grantræet (?)' }
+        vrimmelSpot: { x: 25, y: 42, radius: 14, label: 'Tænkte grantræet' }
     },
     {
         id: 'gr_s3_vinter',
@@ -1014,7 +1059,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_TREE,
         chipLabel: 'vinter',
         matchTokens: ['vinter'],
-        leftTitle: 'Vinter (sne i skoven)',
+        leftTitle: 'Vinter',
         leftImg: 'assets/grantraeet_s1/vinterskov_zoom.jpg',
         vrimmelSpot: { x: 25, y: 42, radius: 14, label: 'Vinter' }
     },
@@ -1022,9 +1067,9 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s3_planter_ude_igen',
         scene: 2,
         icon: ICON_TREE,
-        chipLabel: 'til foråret planter de mig sikkert ude igen',
-        matchTokens: ['planter', 'plante', 'sikkert', 'ude', 'igen', 'nok'],
-        leftTitle: 'Til foråret planter de mig ude igen (fremtid → + ↻)',
+        chipLabel: 'foråret planter de mig sikkert ude igen',
+        matchTokens: ['planter', 'plante', 'sikkert', 'ude', 'igen'],
+        leftTitle: 'Til foråret planter de mig ude igen',
         leftImg: 'assets/grantraeet_s1/solskin_skov.jpg',
         vrimmelSpot: { x: 25, y: 42, radius: 14, label: 'Planter ude igen' }
     },
@@ -1034,7 +1079,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_TREE,
         chipLabel: 'på loftet',
         matchTokens: ['loftet'],
-        leftTitle: 'På loftet (træet i mørke)',
+        leftTitle: 'På loftet',
         leftImg: 'assets/grantraeet_s3/loft_uden_mus.jpg',
         vrimmelSpot: { x: 25, y: 42, radius: 15, label: 'På loftet' }
     },
@@ -1044,7 +1089,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_SPEECH,
         chipLabel: '»Hvem er du?«',
         matchTokens: ['hvem'],
-        leftTitle: '»Hvem er du?« (ukendt figur ?)',
+        leftTitle: '»Hvem er du?«',
         leftDiagramType: 'gr_hvem_er_du',
         vrimmelSpot: { x: 28, y: 80, radius: 14, label: 'Hvem er du?' }
     },
@@ -1054,7 +1099,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_LINK,
         chipLabel: '»Hvor kommer du fra?«',
         matchTokens: [],
-        leftTitle: '»Hvor kommer du fra?« (? ──→ her)',
+        leftTitle: '»Hvor kommer du fra?«',
         leftDiagramType: 'gr_hvor_fra',
         vrimmelSpot: { x: 28, y: 80, radius: 14, label: 'Hvor kommer du fra?' }
     },
@@ -1064,7 +1109,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_CLOCK,
         chipLabel: 'Dagene gik, indtil en lille mus kiggede frem',
         matchTokens: ['dagene', 'dag', 'gik', 'ensomt', 'ensom', 'indtil', 'lille', 'mus', 'kiggede', 'kigge', 'frem', 'spurgte'],
-        leftTitle: 'Dagene gik, indtil en lille mus kiggede frem (• • • → ?)',
+        leftTitle: 'Dagene gik, indtil en lille mus kiggede frem',
         leftImg: 'assets/grantraeet_s3/mus_loft.jpg',
         vrimmelSpot: { x: 28, y: 80, radius: 15, label: 'Lille mus på loftet' }
     },
@@ -1073,10 +1118,20 @@ export const GRANTRAEET_VISUAL_NODES = [
         scene: 2,
         icon: ICON_SPEECH,
         chipLabel: 'Grantræet fortalte om skoven, solskinnet og juleaften',
-        matchTokens: ['fortalte', 'glad', 'grønne', 'grøn', 'skov', 'solskinnet', 'solskin', 'smukke', 'smuk', 'juleaften', 'lys', 'stjerne'],
+        matchTokens: ['fortalte', 'glad', 'grønne', 'grøn', 'skov', 'solskinnet', 'solskin'],
         leftTitle: 'Grantræet fortalte om skov, solskin og juleaften',
         leftImg: 'assets/grantraeet_s3/mus_loft.jpg',
         vrimmelSpot: { x: 28, y: 80, radius: 15, label: 'Fortalte musene' }
+    },
+    {
+        id: 'gr_s3_juleaften_stue',
+        scene: 2,
+        icon: ICON_STAR,
+        chipLabel: 'smukke juleaften med lys og stjerne',
+        matchTokens: ['smukke', 'smuk', 'juleaften', 'lys', 'stjerne'],
+        leftTitle: 'Smukke juleaften med lys og stjerne',
+        leftImg: 'assets/grantraeet_s2/juletrae_stue.jpg',
+        vrimmelSpot: { x: 50, y: 48, radius: 15, label: 'Juleaften med lys og stjerne' }
     },
     {
         id: 'gr_s3_set_meget',
@@ -1084,7 +1139,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_SPEECH,
         chipLabel: 'musene sagde: »Nej, hvor har du set meget!«',
         matchTokens: ['musene', 'sagde', 'set', 'meget'],
-        leftTitle: '»Nej, hvor har du set meget!« (👁 → 🌲 ☀ ★ !)',
+        leftTitle: '»Nej, hvor har du set meget!«',
         leftImg: 'assets/grantraeet_s3/mus_loft.jpg',
         vrimmelSpot: { x: 28, y: 80, radius: 15, label: 'Set meget!' }
     },
@@ -1094,7 +1149,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_SUN,
         chipLabel: '»Hvor har du været lykkelig!«',
         matchTokens: ['været', 'lykkelig'],
-        leftTitle: '»Hvor har du været lykkelig!« (☺ + datid ←)',
+        leftTitle: '»Hvor har du været lykkelig!«',
         leftImg: 'assets/grantraeet_s2/juletrae_stue.jpg',
         vrimmelSpot: { x: 50, y: 48, radius: 15, label: 'Været lykkelig!' }
     },
@@ -1104,7 +1159,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_SUN,
         chipLabel: '»Ja, det var faktisk dejlige tider.«',
         matchTokens: ['tænkte', 'faktisk', 'dejlige', 'dejlig', 'tider', 'tid'],
-        leftTitle: '»Ja, det var faktisk dejlige tider.« (træets liv + datid ← ☺)',
+        leftTitle: '»Ja, det var faktisk dejlige tider.«',
         leftDiagramType: 'gr_dejlige_tider_boble',
         vrimmelSpot: { x: 50, y: 50, radius: 15, label: 'Dejlige tider' }
     },
@@ -1114,7 +1169,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_SUN,
         chipLabel: 'Da foråret endelig kom',
         matchTokens: ['foråret', 'forår', 'endelig'],
-        leftTitle: 'Da foråret endelig kom (gradvist • · ◉ → ☀)',
+        leftTitle: 'Da foråret endelig kom',
         leftImg: 'assets/grantraeet_s3/foraar_natur_zoom.jpg',
         vrimmelSpot: { x: 74, y: 26, radius: 15, label: 'Foråret kom' }
     },
@@ -1124,7 +1179,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_SUN,
         chipLabel: 'trak det gamle grantræ ned',
         matchTokens: ['kom', 'åbnede', 'åbne', 'loftsdøren', 'loftsdør', 'mænd', 'trak', 'trække', 'ned'],
-        leftTitle: 'Trak det gamle grantræ ned ad trapperne (↘ + datid ←)',
+        leftTitle: 'Trak det gamle grantræ ned ad trapperne',
         leftImg: 'assets/grantraeet_s3/lys_gaard.jpg',
         vrimmelSpot: { x: 75, y: 65, radius: 16, label: 'Trak ned ad trapperne' }
     },
@@ -1144,7 +1199,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_SPEECH,
         chipLabel: '»Nu begynder livet igen!« jublede træet',
         matchTokens: ['begynder', 'begynde', 'livet', 'liv', 'jublede'],
-        leftTitle: '»Nu begynder livet igen!« jublede træet (vækst + jubel!)',
+        leftTitle: '»Nu begynder livet igen!« jublede træet',
         leftImg: 'assets/grantraeet_s2/barn_jubler.jpg',
         vrimmelSpot: { x: 75, y: 65, radius: 15, label: 'Livet begynder igen!' }
     },
@@ -1154,7 +1209,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_LINK,
         chipLabel: 'da det så på sig selv',
         matchTokens: ['selv', 'sig'],
-        leftTitle: 'Da det så på sig selv (blik tilbage på sig selv ↺ · datid ←)',
+        leftTitle: 'Da det så på sig selv',
         leftDiagramType: 'gr_saa_paa_sig_selv',
         vrimmelSpot: { x: 75, y: 65, radius: 14, label: 'Så på sig selv' }
     },
@@ -1164,7 +1219,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_TREE,
         chipLabel: 'alle grene var blevet gule og visne',
         matchTokens: ['så', 'grene', 'gren', 'blevet', 'gule', 'gul', 'visne', 'vissen', 'gamle', 'gammel', 'grimme', 'grim'],
-        leftTitle: 'Var blevet gule og visne (grøn ──→ gul/vissen)',
+        leftTitle: 'Var blevet gule og visne',
         leftImg: 'assets/grantraeet_s3/lys_gaard.jpg',
         vrimmelSpot: { x: 75, y: 65, radius: 15, label: 'Gule og visne grene' }
     },
@@ -1174,7 +1229,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_TREE,
         chipLabel: 'små drenge, der havde danset rundt om træet til jul',
         matchTokens: ['små', 'drenge', 'dreng', 'danset', 'rundt', 'jul'],
-        leftTitle: 'Drenge, der havde danset rundt om træet til jul (↻ + datid ←)',
+        leftTitle: 'Drenge, der havde danset rundt om træet til jul',
         leftImg: 'assets/grantraeet_s2/boern_dans.jpg',
         vrimmelSpot: { x: 66, y: 54, radius: 15, label: 'Danset rundt om træet' }
     },
@@ -1194,7 +1249,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_SPEECH,
         chipLabel: '»Havde jeg bare glædet mig, mens jeg kunne.«',
         matchTokens: ['glædet', 'glæde', 'kunne', 'bare'],
-        leftTitle: '»Havde jeg bare glædet mig, mens jeg kunne.« (☺ + datid ←)',
+        leftTitle: '»Havde jeg bare glædet mig, mens jeg kunne.«',
         leftDiagramType: 'gr_trae_smiley_datid',
         vrimmelSpot: { x: 75, y: 65, radius: 15, label: 'Havde jeg bare glædet mig' }
     },
@@ -1204,7 +1259,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_SPEECH,
         chipLabel: 'Da sukkede grantræet stille',
         matchTokens: ['sukkede', 'stille', 'forårssolen'],
-        leftTitle: 'Da sukkede grantræet stille (⤵ + datid ←)',
+        leftTitle: 'Da sukkede grantræet stille',
         leftImg: 'assets/grantraeet_s3/lys_gaard.jpg',
         vrimmelSpot: { x: 75, y: 65, radius: 15, label: 'Sukkede stille' }
     },
@@ -1214,7 +1269,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_CLOCK,
         chipLabel: 'Forbi, forbi!',
         matchTokens: ['forbi'],
-        leftTitle: 'Forbi, forbi! (tidslinje stopper |)',
+        leftTitle: 'Forbi, forbi!',
         leftImg: 'assets/grantraeet_s3/lys_gaard.jpg',
         vrimmelSpot: { x: 75, y: 65, radius: 15, label: 'Forbi, forbi!' }
     },
@@ -1224,7 +1279,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_TREE,
         chipLabel: 'huggede træet i små stykker',
         matchTokens: ['karlen', 'karl', 'huggede', 'hugge', 'stykker', 'stykke', 'træet', 'grantræet'],
-        leftTitle: 'Karlen huggede træet i små stykker (datid ←)',
+        leftTitle: 'Karlen huggede træet i små stykker',
         leftImg: 'assets/grantraeet_s3/karl_oekse.jpg',
         vrimmelSpot: { x: 89, y: 48, radius: 13, label: 'Karlen med øksen' }
     },
@@ -1232,11 +1287,11 @@ export const GRANTRAEET_VISUAL_NODES = [
         id: 'gr_s3_men',
         scene: 2,
         icon: ICON_LINK,
-        chipLabel: 'men (modsætning)',
+        chipLabel: 'men',
         matchTokens: ['men'],
-        leftTitle: 'Men (skifter retning / modsætning ⇄)',
+        leftTitle: 'Men',
         leftDiagramType: 'gr_men_contrast',
-        vrimmelSpot: { x: 76, y: 60, radius: 13, label: 'Men (modsætning)' }
+        vrimmelSpot: { x: 76, y: 60, radius: 13, label: 'Men' }
     }
 ];
 
@@ -1278,8 +1333,11 @@ export function findGrantraeetVisualNode(sectionIndex, token, lineIndex = -1, to
         if (lineIndex === 2 && (rawText === 'så' || rawText === 'travlt' || rawText === 'blive' || rawText === 'stort')) {
             return byId('gr_s1_travlt_blive_stort');
         }
-        // Sætning 4 (lineIndex 3): fjern boks til "træet"
-        if (lineIndex === 3 && rawText === 'træet') return null;
+        // Sætning 4 (lineIndex 3): "kom der børn ind med kurve fulde af bær", "de satte sig ved træet", fjern boks til "hvor"
+        if (lineIndex === 3 && rawText === 'hvor') return null;
+        if (lineIndex === 3 && (rawText === 'de' || rawText === 'satte' || rawText === 'sig' || rawText === 'ved' || rawText === 'træet')) {
+            return byId('gr_s1_satte');
+        }
         if (lineIndex === 3 && (rawText === 'kom' || rawText === 'der' || rawText === 'børn' || rawText === 'ind' || rawText === 'kurve' || rawText === 'fulde' || rawText === 'bær')) {
             return byId('gr_s1_kom_boern_kurve');
         }
@@ -1287,8 +1345,9 @@ export function findGrantraeetVisualNode(sectionIndex, token, lineIndex = -1, to
         if (lineIndex === 4 && (rawText === 'stort' || rawText === 'ligesom' || rawText === 'gamle' || rawText === 'træer')) {
             return byId('gr_s1_ligesom_gamle_traeer');
         }
-        // Sætning 6 (lineIndex 5): vinterskov, fjern "kom", lille træ om vinteren, hare over
+        // Sætning 6 (lineIndex 5): vinterskov, fjern "kom" og "lille" i "lille hare", lille træ om vinteren, hare over
         if (lineIndex === 5 && rawText === 'kom') return null;
+        if (lineIndex === 5 && rawText === 'lille' && tokenIndex < 16) return null;
         if (lineIndex === 5 && rawText === 'skoven') return byId('gr_s1_vinterskov');
         if (lineIndex === 5 && (rawText === 'lille' || rawText === 'træ' || rawText === 'træet')) {
             return byId('gr_s1_lille_trae_vinter');
@@ -1306,14 +1365,26 @@ export function findGrantraeetVisualNode(sectionIndex, token, lineIndex = -1, to
         if (lineIndex === 6 && (rawText === 'hvert' || rawText === 'år' || rawText === 'voksede' || rawText === 'lidt' || rawText === 'højere')) {
             return byId('gr_s1_hvert_aar_voksede');
         }
-        // Sætning 9 (lineIndex 8): bliver fældet, ind i en varm stue, Grantræet (hare+gråspurve), Hvad sker der så?, ikke (negation), vidunderligt
+        // Sætning 8 (lineIndex 7): saml "lyttede ikke" i én boks med kryds over lytte-diagrammet
+        if (lineIndex === 7 && (rawText === 'lyttede' || rawText === 'ikke')) {
+            return byId('gr_s1_lyttede_ikke');
+        }
+        // Sætning 9 (lineIndex 8): "En dag", fjern "små", "nogle træer bliver fældet", "sat ind i en varm stue", Grantræet, Hvad sker der så?, "mere har vi ikke set", "Det var helt vidunderligt"
         if (lineIndex === 8) {
-            if (rawText === 'bliver' || rawText === 'fældet') return byId('gr_s1_bliver_faeldet');
-            if (rawText === 'ind' || rawText === 'i' || rawText === 'varm' || rawText === 'stue') return byId('gr_s1_ind_varm_stue');
+            if ((rawText === 'en' && tokenIndex === 0) || rawText === 'dag') return byId('gr_s1_en_dag');
+            if (rawText === 'små') return null;
+            if (rawText === 'nogle' || rawText === 'træer' || rawText === 'bliver' || rawText === 'fældet') return byId('gr_s1_bliver_faeldet');
+            if (rawText === 'sat' || rawText === 'ind' || rawText === 'i' || rawText === 'varm' || rawText === 'stue') return byId('gr_s1_ind_varm_stue');
             if (rawText === 'grantræet') return byId('gr_s1_graaspurve_trae');
             if (rawText === 'hvad' || rawText === 'sker' || rawText === 'der' || rawText === 'så') return byId('gr_s1_hvad_sker_der_saa');
-            if (rawText === 'ikke') return byId('gr_s1_ikke_negation');
-            if (rawText === 'vidunderligt') return byId('gr_s1_vidunderligt');
+            if (rawText === 'mere' || rawText === 'har' || rawText === 'vi' || rawText === 'ikke' || rawText === 'set') return byId('gr_s1_mere_ikke_set');
+            if (rawText === 'det' || rawText === 'var' || rawText === 'helt' || rawText === 'vidunderligt') return byId('gr_s1_vidunderligt');
+        }
+        // Sætning 10 (lineIndex 9): "unge grantræ" -> gr_s1_ungdom, fjern "stor", "lagde" -> gr_s1_lagde
+        if (lineIndex === 9) {
+            if (rawText === 'unge' || rawText === 'grantræ') return byId('gr_s1_ungdom');
+            if (rawText === 'stor') return null;
+            if (rawText === 'lagde') return byId('gr_s1_lagde');
         }
     }
 
@@ -1349,30 +1420,33 @@ export function findGrantraeetVisualNode(sectionIndex, token, lineIndex = -1, to
         if (lineIndex === 6 && rawText === 'julesange') {
             return byId('gr_s2_julesange_mund');
         }
-        // Sætning 8 (lineIndex 7): "Grantræet" uden vs-billede, "stille" = ikke-bevægelse, "morgen" = fremtid
+        // Sætning 8 (lineIndex 7): "Grantræet" uden vs-billede, "stille" = ikke-bevægelse, "morgen" = fremtid, "endnu finere" -> gr_s2_finere
         if (lineIndex === 7) {
             if (rawText === 'grantræet') return byId('gr_s2_grantraeet_rent');
             if (rawText === 'stille') return byId('gr_s2_stille_no_move');
             if (rawText === 'morgen') return byId('gr_s2_i_morgen');
+            if (rawText === 'finere' || rawText === 'endnu') return byId('gr_s2_finere');
         }
+        if (rawText === 'finere') return byId('gr_s2_finere');
     }
 
     // Kontekstspecifikke regler for Grantræet Del 3 (sectionIndex === 2)
     if (sectionIndex === 2) {
-        // Sætning 1 (lineIndex 0): næste morgen, tjenestefolkene tog træet, der kun i opgave (null i tekst), aldrig kom sollys
+        // Sætning 1 (lineIndex 0): næste morgen, "kom tjenestefolkene ind i stuen, tog træet", der kun i opgave (null i tekst), aldrig kom sollys
         if (lineIndex === 0) {
             if (rawText === 'næste' || rawText === 'morgen') return byId('gr_s3_naeste_morgen');
-            if (tokenIndex >= 6 && tokenIndex <= 16) return byId('gr_s3_tjenestefolk_tog');
+            if (tokenIndex >= 4 && tokenIndex <= 16) return byId('gr_s3_tjenestefolk_tog');
             if (rawText === 'der') return null;
             if (tokenIndex >= 42 && (rawText === 'aldrig' || rawText === 'kom' || rawText === 'sollys')) {
                 return byId('gr_s3_aldrig_sollys');
             }
         }
-        // Sætning 2 (lineIndex 1): "Hvad betyder det her? tænkte grantræet" + vinter-billede
+        // Sætning 2 (lineIndex 1): "Hvad betyder det her? tænkte grantræet", fjern "nok", "vinter", og "foråret planter de mig sikkert ude igen" -> gr_s3_planter_ude_igen
         if (lineIndex === 1) {
             if (tokenIndex <= 11) return byId('gr_s3_hvad_betyder');
+            if (rawText === 'nok') return null;
             if (rawText === 'vinter') return byId('gr_s3_vinter');
-            if (tokenIndex >= 29) return byId('gr_s3_vinter');
+            if (tokenIndex >= 31 && tokenIndex <= 43) return byId('gr_s3_planter_ude_igen');
         }
         // Sætning 3 (lineIndex 2): "på loftet" (uden mus), "Hvem er du?", "hvor kommer du fra?"
         if (lineIndex === 2) {
@@ -1380,9 +1454,10 @@ export function findGrantraeetVisualNode(sectionIndex, token, lineIndex = -1, to
             if (tokenIndex >= 32 && tokenIndex <= 36) return byId('gr_s3_hvem_er_du');
             if (tokenIndex >= 40 && tokenIndex <= 46) return byId('gr_s3_hvor_fra');
         }
-        // Sætning 4 (lineIndex 3): hele "Grantræet fortalte..." + 3 overraskelses-chunks
+        // Sætning 4 (lineIndex 3): "Grantræet fortalte..." + "smukke juleaften med lys og stjerne" (rent billede uden tekst) + 3 overraskelses-chunks
         if (lineIndex === 3) {
-            if (tokenIndex <= 34) return byId('gr_s3_fortalte_mus');
+            if (tokenIndex >= 24 && tokenIndex <= 34) return byId('gr_s3_juleaften_stue');
+            if (tokenIndex <= 22) return byId('gr_s3_fortalte_mus');
             if (tokenIndex >= 38 && tokenIndex <= 52) return byId('gr_s3_set_meget');
             if (tokenIndex >= 54 && tokenIndex <= 62) return byId('gr_s3_vaeret_lykkelig');
             if (tokenIndex >= 66) return byId('gr_s3_dejlige_tider');

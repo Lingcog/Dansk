@@ -73,6 +73,15 @@ export function renderDagensOpgaveView(container, navigateFn) {
             action: () => navigateFn('grammatik_sansning')
         },
         {
+            icon: '🧭',
+            svgIcon: dsSvgIcons.bookOpen(22),
+            titleKey: 'ordSansningTitle',
+            descKey: 'ordSansningDesc',
+            fallbackTitle: 'Ord og min sansning af verden',
+            fallbackDesc: '60 højfrekvente verber i 12 sansefelter med panoramabilleder, visuelle målere, partikelværksted og Ordbogs-grenen.',
+            action: () => navigateFn('ord_sansning')
+        },
+        {
             icon: '⚡',
             svgIcon: dsSvgIcons.activity(22),
             titleKey: 'verberGrammatikTitle',

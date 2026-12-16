@@ -2154,9 +2154,14 @@ export function renderSansningGlobalNav(activeRealmId, navigateFn, activeStation
                     </button>
                 `).join('')}
             </div>
-            <button type="button" class="si-realm-pill grounding-bridge-pill" id="si-btn-grounding-chain">
-                🎈 Taktil Grounding-kæde →
-            </button>
+            <div style="display:flex; gap:0.45rem; flex-wrap:wrap;">
+                <button type="button" class="si-realm-pill grounding-bridge-pill" id="si-btn-ord-sansning" style="border-color:rgba(76,155,166,0.45); color:#7ec4ce;">
+                    Ord &amp; sansning →
+                </button>
+                <button type="button" class="si-realm-pill grounding-bridge-pill" id="si-btn-grounding-chain">
+                    Taktil Grounding-kæde →
+                </button>
+            </div>
         </div>
         ${currentFlade ? `
             <div class="si-stations-subrow">
@@ -2181,6 +2186,9 @@ export function renderSansningGlobalNav(activeRealmId, navigateFn, activeStation
     nav.querySelectorAll('[data-st-route]').forEach(btn => {
         btn.onclick = () => navigateFn(btn.getAttribute('data-st-route'));
     });
+
+    const ordBtn = nav.querySelector('#si-btn-ord-sansning');
+    if (ordBtn) ordBtn.onclick = () => navigateFn('ord_sansning');
 
     const groundingBtn = nav.querySelector('#si-btn-grounding-chain');
     if (groundingBtn) {

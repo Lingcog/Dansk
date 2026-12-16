@@ -130,6 +130,7 @@ import { renderGrammatikSansningView } from './views/GrammatikSansningView.js';
 import { renderSansningFlade1SubstansView } from './views/SansningFlade1SubstansView.js';
 import { renderSansningPartikelverberView } from './views/SansningPartikelverberView.js';
 import { renderSansningPraepositionsverberView } from './views/SansningPraepositionsverberView.js';
+import { renderOrdSansningView } from './views/OrdSansningView.js';
 import { renderSansningStofEnhedView } from './views/SansningStofEnhedView.js';
 import { renderSansningBestemthedView } from './views/SansningBestemthedView.js';
 import { renderSansningAdjektivBestemthedView } from './views/SansningAdjektivBestemthedView.js';
@@ -643,6 +644,9 @@ export function navigate(viewTarget, extraData = {}, skipHashUpdate = false) {
   ) {
     navigate('dagens_opgave', {}, true);
     return;
+  } else if (viewTarget === 'ord_sansning') {
+    appState.currentView = 'ord_sansning';
+    renderOrdSansningView(appDiv, navigate, extraData);
   } else if (
     viewTarget === 'grammatik_sansning' ||
     viewTarget === 'sansning' ||

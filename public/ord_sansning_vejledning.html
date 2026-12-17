@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brugervejledning — Ord og min sansning af verden</title>
+    <style>
+        :root {
+            --bg-canvas: #101419;
+            --bg-surface: #151a21;
+            --bg-elevated: #1a212b;
+            --border-subtle: rgba(203, 213, 225, 0.13);
+            --border-strong: rgba(203, 213, 225, 0.24);
+            --text-primary: #e2e8f0;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+            --accent: #2b6e78;
+            --accent-hover: #35838f;
+            --accent-border: #4c9ba6;
+            --accent-light: #7ec4ce;
+            --gold: #fbbf24;
+            --mint: #5eead4;
+        }
+
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            margin: 0;
+            background: var(--bg-canvas);
+            color: var(--text-primary);
+            font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .guide-shell {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 2.25rem 1.5rem 5rem;
+        }
+
+        /* Topbar */
+        .guide-topbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            padding-bottom: 1.2rem;
+            margin-bottom: 2rem;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .guide-brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: var(--accent-light);
+        }
+
+        .guide-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+        }
+
+        .guide-nav a {
+            text-decoration: none;
+            color: var(--text-secondary);
+            background: var(--bg-elevated);
+            border: 1px solid var(--border-subtle);
+            border-radius: 999px;
+            padding: 0.32rem 0.78rem;
+            font-size: 0.8rem;
+            font-weight: 600;
+            transition: border-color 0.15s ease, color 0.15s ease;
+        }
+
+        .guide-nav a:hover {
+            border-color: var(--accent-border);
+            color: var(--text-primary);
+        }
+
+        .guide-nav a.is-primary {
+            background: var(--accent);
+            border-color: var(--accent-border);
+            color: #ffffff;
+        }
+
+        /* Hero */
+        .guide-hero {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 16px;
+            padding: 2rem 2rem 1.85rem;
+            margin-bottom: 2.25rem;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            font-size: 0.74rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--accent-light);
+            margin-bottom: 0.7rem;
+        }
+
+        h1 {
+            margin: 0 0 0.85rem;
+            font-size: clamp(1.6rem, 3.2vw, 2.2rem);
+            line-height: 1.2;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            color: #f8fafc;
+        }
+
+        .hero-lead {
+            margin: 0 0 1.2rem;
+            font-size: 1.03rem;
+            color: var(--text-primary);
+            max-width: 72ch;
+        }
+
+        .callout {
+            background: var(--bg-elevated);
+            border: 1px solid var(--border-subtle);
+            border-left: 3px solid var(--gold);
+            border-radius: 10px;
+            padding: 1rem 1.2rem;
+            font-size: 0.94rem;
+            color: var(--text-secondary);
+        }
+
+        .callout strong { color: #f8fafc; }
+
+        /* Sektioner */
+        section.guide-section {
+            margin-bottom: 2.75rem;
+        }
+
+        .section-head {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin-bottom: 1.2rem;
+            padding-bottom: 0.65rem;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        h2 {
+            margin: 0;
+            font-size: 1.32rem;
+            font-weight: 800;
+            color: #f8fafc;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+        }
+
+        .section-tag {
+            font-size: 0.74rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent-light);
+        }
+
+        /* 3 Forskningskort */
+        .research-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+            gap: 1rem;
+        }
+
+        .research-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-top: 3px solid var(--accent-border);
+            border-radius: 14px;
+            padding: 1.2rem 1.25rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.55rem;
+        }
+
+        .research-card.is-gold { border-top-color: var(--gold); }
+        .research-card.is-mint { border-top-color: var(--mint); }
+
+        .research-kicker {
+            font-size: 0.72rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent-light);
+        }
+
+        .research-card.is-gold .research-kicker { color: #fde68a; }
+        .research-card.is-mint .research-kicker { color: #99f6e4; }
+
+        .research-card h3 {
+            margin: 0;
+            font-size: 1.04rem;
+            font-weight: 800;
+            color: #f8fafc;
+            line-height: 1.3;
+        }
+
+        .research-card p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        .research-cite {
+            margin-top: auto;
+            padding-top: 0.55rem;
+            border-top: 1px solid var(--border-subtle);
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+
+        /* 3 Funktionskort med screenshots */
+        .feature-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .feature-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 16px;
+            overflow: hidden;
+        }
+
+        .feature-body {
+            padding: 1.35rem 1.45rem 1.1rem;
+        }
+
+        .feature-meta {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.72rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            padding: 0.22rem 0.65rem;
+            border-radius: 999px;
+            background: rgba(43, 110, 120, 0.25);
+            border: 1px solid var(--accent-border);
+            color: var(--accent-light);
+        }
+
+        .feature-link {
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: var(--accent-light);
+            text-decoration: none;
+        }
+
+        .feature-link:hover { text-decoration: underline; }
+
+        .feature-card h3 {
+            margin: 0 0 0.45rem;
+            font-size: 1.14rem;
+            font-weight: 800;
+            color: #f8fafc;
+        }
+
+        .feature-card p {
+            margin: 0 0 0.7rem;
+            font-size: 0.93rem;
+            color: var(--text-secondary);
+            max-width: 74ch;
+        }
+
+        .feature-research-pill {
+            display: inline-block;
+            font-size: 0.8rem;
+            color: #cbd5e1;
+            background: var(--bg-elevated);
+            border: 1px solid var(--border-subtle);
+            border-left: 3px solid var(--mint);
+            border-radius: 8px;
+            padding: 0.45rem 0.75rem;
+        }
+
+        .feature-shot-wrap {
+            background: #0b0f14;
+            border-top: 1px solid var(--border-subtle);
+            padding: 1rem 1.2rem 1.2rem;
+        }
+
+        .feature-shot {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 10px;
+            border: 1px solid var(--border-strong);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+        }
+
+        /* Andre funktioner */
+        .other-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+            gap: 0.85rem;
+        }
+
+        .other-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            padding: 1rem 1.15rem;
+        }
+
+        .other-card h3 {
+            margin: 0 0 0.3rem;
+            font-size: 0.96rem;
+            font-weight: 800;
+            color: #f8fafc;
+        }
+
+        .other-card p {
+            margin: 0;
+            font-size: 0.86rem;
+            color: var(--text-secondary);
+            line-height: 1.5;
+        }
+
+        /* Bund-footer */
+        .guide-footer {
+            margin-top: 2.5rem;
+            padding-top: 1.25rem;
+            border-top: 1px solid var(--border-subtle);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            font-size: 0.84rem;
+            color: var(--text-muted);
+        }
+
+        .btn-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            text-decoration: none;
+            background: var(--accent);
+            border: 1px solid var(--accent-border);
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 0.86rem;
+            padding: 0.5rem 1rem;
+            border-radius: 999px;
+        }
+
+        .btn-back:hover { background: var(--accent-hover); }
+
+        @media print {
+            body { background: #ffffff; color: #0f172a; }
+            .guide-nav, .btn-back { display: none; }
+            .guide-hero, .research-card, .feature-card, .other-card {
+                background: #ffffff;
+                border-color: #cbd5e1;
+                break-inside: avoid;
+            }
+            h1, h2, h3, .callout strong { color: #0f172a; }
+            .hero-lead, p, .callout { color: #334155; }
+        }
+    </style>
+</head>
+<body>
+    <div class="guide-shell">
+        <header class="guide-topbar">
+            <div class="guide-brand">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                </svg>
+                <span>Underviservejledning · Ord og min sansning af verden</span>
+            </div>
+            <nav class="guide-nav" aria-label="Genveje i vejledningen">
+                <a href="#forskning">Forskning (3)</a>
+                <a href="#trin3">Trin 3 i praksis (3)</a>
+                <a href="#andre">Andre funktioner</a>
+                <a href="./#/da/ord_sansning/ordbog/udforsk" class="is-primary">Åbn Trin 3 i appen →</a>
+            </nav>
+        </header>
+
+        <!-- INDLEDNING -->
+        <section class="guide-hero">
+            <div class="eyebrow">Hvorfor glemmer kursister ord, de allerede har slået op ti gange?</div>
+            <h1>Fra flade gloselister til kropslig sprogfornemmelse</h1>
+            <p class="hero-lead">
+                En kursist forstår uden besvær <em>»Han holder koppen i hånden«</em> — men går i stå, når danskerne siger
+                <em>»Bussen holder ved stationen«</em>, <em>»Isen holder«</em>, <em>»De holder avis«</em> eller <em>»Vi holder fest«</em>.
+                I ordbogen ligner det ti tilfældige betydninger, der skal terpes udenad.
+            </p>
+            <div class="callout">
+                <strong>Nøglen i denne flade:</strong> Alle knep gælder i ordtilegnelse — især de små, konkrete historier om,
+                hvordan et ords betydninger hænger sammen i kroppen. Når kursisten mærker, at man <em>»holder sammen på«</em> en fest i tid,
+                ligesom hånden holder om en kop, falder brikken på plads. Ordet bliver ikke længere en glose, men et levende billede, der hænger fast.
+            </div>
+        </section>
+
+        <!-- 3 FORSKNINGSRESULTATER -->
+        <section class="guide-section" id="forskning">
+            <div class="section-head">
+                <h2>1. Hvorfor det virker — 3 centrale forskningsresultater</h2>
+                <span class="section-tag">Kognitiv lingvistik &amp; hukommelse</span>
+            </div>
+            <div class="research-grid">
+                <article class="research-card is-gold">
+                    <span class="research-kicker">1 · Kognitiv motivation</span>
+                    <h3>Billedlige broer slår gloselister</h3>
+                    <p>
+                        Kontrollerede undervisningsforsøg viser, at kursister, der får en kort, konkret billedhistorie mellem et ords fysiske
+                        grundbetydning og dets overførte brug, husker <strong>signifikant flere udtryk</strong> — og bliver bedre til at afkode
+                        helt nye udtryk, de aldrig har mødt før.
+                    </p>
+                    <div class="research-cite">Frank Boers (2000) · Boers &amp; Lindstromberg (2008)</div>
+                </article>
+
+                <article class="research-card is-mint">
+                    <span class="research-kicker">2 · Dual Coding Theory</span>
+                    <h3>Dobbelt hukommelsesspor i hjernen</h3>
+                    <p>
+                        Hjernen lagrer sprog i to forbundne systemer: et <strong>verbalt</strong> (ordet) og et <strong>sanseligt/billedligt</strong>
+                        (greb, bevægelse, retning). Når et abstrakt udtryk kobles til en konkret kropslig scene, kodes det i begge systemer samtidigt —
+                        det giver to indgange til genkaldelse.
+                    </p>
+                    <div class="research-cite">Allan Paivio (1971, 1986, 2007)</div>
+                </article>
+
+                <article class="research-card">
+                    <span class="research-kicker">3 · Motiverede netværk</span>
+                    <h3>Én kernescene frem for ti løse gloser</h3>
+                    <p>
+                        Ordbøger opstiller fler-betydningsord (polysemi) som flade lister. Forskning i andetsprogstilegnelse dokumenterer,
+                        at højfrekvente verber og præpositioner læres langt mere stabilt, når betydningerne præsenteres som et
+                        <strong>sammenhængende netværk</strong> ud fra én kropslig kernescene.
+                    </p>
+                    <div class="research-cite">Andrea Tyler &amp; Vyvyan Evans (2003) · Tyler (2012)</div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 3 VIGTIGSTE FUNKTIONER I TRIN 3 -->
+        <section class="guide-section" id="trin3">
+            <div class="section-head">
+                <h2>2. De 3 vigtigste funktioner i Trin 3 (Ordbogs-grenen)</h2>
+                <span class="section-tag">Direkte fra teori til praksis</span>
+            </div>
+
+            <div class="feature-stack">
+                <!-- Funktion 1 -->
+                <article class="feature-card">
+                    <div class="feature-body">
+                        <div class="feature-meta">
+                            <span class="feature-badge">Funktion 1 · Udforsk alle 60 ord</span>
+                            <a class="feature-link" href="./#/da/ord_sansning/ordbog/udforsk/holde">Åbn »holde« i appen ↗</a>
+                        </div>
+                        <h3>Fra fysisk ankersætning til betydningsnetværk og DDO</h3>
+                        <p>
+                            Kursisten vælger et af de 60 kropslige kerneverber — fx <em>holde</em> — og ser med det samme det konkrete udgangspunkt
+                            (<em>»Han holder koppen i hånden«</em>) sammen med visuelle diagrammer for, hvordan ordet vokser til nye betydninger,
+                            plus et direkte klik ind i <strong>Den Danske Ordbog</strong>.
+                        </p>
+                        <div class="feature-research-pill">
+                            <strong>Understøtter forskningen:</strong> Omsætter <em>Tyler &amp; Evans'</em> motiverede netværk og <em>Paivios</em> Dual Coding til ét samlet opslagskort.
+                        </div>
+                    </div>
+                    <div class="feature-shot-wrap">
+                        <img class="feature-shot" src="assets/ord_sansning_guide/trin3_udforsk.png" alt="Skærmbillede af Trin 3: 1. Udforsk alle 60 ord med ordet holde og DDO-bro" />
+                    </div>
+                </article>
+
+                <!-- Funktion 2 -->
+                <article class="feature-card">
+                    <div class="feature-body">
+                        <div class="feature-meta">
+                            <span class="feature-badge">Funktion 2 · Byg broen</span>
+                            <a class="feature-link" href="./#/da/ord_sansning/ordbog/baneB">Prøv »Byg broen« i appen ↗</a>
+                        </div>
+                        <h3>Vælg det rigtige kropsverbum ind i en overført hverdagssætning</h3>
+                        <p>
+                            Her er verbet skjult i et hul (fx <em>»Det er et stort forslag — jeg skal lige <strong>____</strong> på det til i morgen«</em>).
+                            Kursisten vælger mellem <strong>3 kropslige naboverber</strong> (fx <em>tygge</em>, <em>sluge</em>, <em>nippe</em>) ud fra den fysiske kraft,
+                            der passer i tankeverdenen — uden at kunne "matche" på ordlighed. Hver opgave slutter med en kort billedhistorie og dansk oplæsning.
+                        </p>
+                        <div class="feature-research-pill">
+                            <strong>Understøtter forskningen:</strong> Skaber <em>Boers'</em> kognitive motivation og dyb bearbejdning — kursisten opdager selv broen frem for at gætte på fagtermer.
+                        </div>
+                    </div>
+                    <div class="feature-shot-wrap">
+                        <img class="feature-shot" src="assets/ord_sansning_guide/trin3_broen.png" alt="Skærmbillede af Trin 3: 3. Byg broen med kropsligt udgangspunkt og overførte valg" />
+                    </div>
+                </article>
+
+                <!-- Funktion 3 -->
+                <article class="feature-card">
+                    <div class="feature-body">
+                        <div class="feature-meta">
+                            <span class="feature-badge">Funktion 3 · Mærk kraften i ordet</span>
+                            <a class="feature-link" href="./#/da/ord_sansning/ordbog/baneA">Prøv »Mærk kraften i ordet« (8 ord) i appen ↗</a>
+                        </div>
+                        <h3>Alle 10 DDO-betydninger samlet i 4 kropslige kræfter — uden fagjargon</h3>
+                        <p>
+                            I stedet for at tvinge kursisten til at rubricere i lingvistiske kasser viser denne øvelse de <strong>4 konkrete kræfter</strong>
+                            i et greb (<em>fastholde</em>, <em>stoppe bevægelse</em>, <em>tåle pres over tid</em> og <em>have hos sig</em>) og lader kursisten mærke,
+                            hvilken kraft der stadig lever i autentiske hverdagssætninger fra DDO bet. 1–10.
+                        </p>
+                        <div class="feature-research-pill">
+                            <strong>Understøtter forskningen:</strong> Følger <em>Boers &amp; Lindstrombergs</em> pointe om, at konkrete kropsbilleder og små historier huskes langt bedre end abstrakte grammatiske etiketter.
+                        </div>
+                    </div>
+                    <div class="feature-shot-wrap">
+                        <img class="feature-shot" src="assets/ord_sansning_guide/trin3_kraft.png" alt="Skærmbillede af Trin 3: Mærk kraften i holde baseret på DDO betydning 1-10" />
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ANDRE FUNKTIONER -->
+        <section class="guide-section" id="andre">
+            <div class="section-head">
+                <h2>3. Andre funktioner på fladen</h2>
+                <span class="section-tag">Hele forløbet fra Trin 1 til Trin 3</span>
+            </div>
+            <div class="other-grid">
+                <div class="other-card">
+                    <h3>Trin 1 · De 12 sansefelter (60 verber)</h3>
+                    <p>Nordiske panoramabilleder med interaktivt vrimlebillede (<em>Udforsk</em> &amp; <em>Gæt</em>), 5-trins intensitetsskalaer og sporjagt i hverdagsscener.</p>
+                </div>
+                <div class="other-card">
+                    <h3>Trin 2 · Partikelværkstedet (11 kerneverber)</h3>
+                    <p>3-runders mikro-træning for hvert verbum (<em>1. Fysisk → 2. Udvidet → 3. Overført</em>) med tryk på partiklen, grønne prikker for fremdrift og blandet træning.</p>
+                </div>
+                <div class="other-card">
+                    <h3>1½-min. visuel introvideo m. danske undertekster</h3>
+                    <p>Indbygget kortvideo i Trin 3 med synkroniserede danske undertekster, der forklarer hvordan ord vandrer fra krop til tanke — ideel som fælles start på holdet.</p>
+                </div>
+                <div class="other-card">
+                    <h3>Ordbogs-detektiv (5 DDO-missioner)</h3>
+                    <p>Træner kursisten i selv at slå op i Den Danske Ordbog og finde den konkrete kropslige kerne i autentiske ordbogsartikler.</p>
+                </div>
+                <div class="other-card">
+                    <h3>Dansk oplæsning i hele fladen</h3>
+                    <p>Alle ankersætninger og eksempler kan aflyttes direkte, så kursisten kobler udtale, tryk og kropsbillede samtidigt.</p>
+                </div>
+                <div class="other-card">
+                    <h3>Dybe links til undervisningen</h3>
+                    <p>Hvert sansefelt, hvert partikelverbum og hver fane i Trin 3 har sin egen URL — let at sende til kursisterne som hjemmeopgave eller fælles gennemgang.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="guide-footer">
+            <span>Ord og min sansning af verden · Gratisapp (Dansk som andetsprog)</span>
+            <a class="btn-back" href="./#/da/ord_sansning/ordbog/udforsk">← Tilbage til Trin 3 i appen</a>
+        </footer>
+    </div>
+</body>
+</html>

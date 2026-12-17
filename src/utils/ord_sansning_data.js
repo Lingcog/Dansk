@@ -2684,9 +2684,165 @@ export const ORD_PARTIKEL_VAERKSTED = {
 // TRIN 3: INTERAKTIVT ORDBOGS-VÆRKSTED (3 TRÆNINGSBANER)
 // =============================================================================
 export const ORD_ORDBOG_VAERKSTED = {
-    hvorfor: 'Når et sprog udvikler nye betydninger, følger det tre faste stier: <strong>Krop → Tanke (metafor)</strong> flytter en fysisk handling over i tanken, <strong>Nabo i scenen (metonymi)</strong> lader en del af situationen stå for helheden, og <strong>Del → Helhed (meronymi)</strong> zoomer ind på de enkelte trin i handlingen.',
+    hvorfor: 'I ordbogen ligner et enkelt verbum ofte 10–15 løse betydninger — men i kroppen hænger de sammen. Når du mærker den fysiske kraft i grundhandlingen (fx <em>grebet</em> i <strong>holde</strong> eller <em>skridtet</em> i <strong>gå</strong>), kan du se den lille historie bag hver ny betydning og huske den uden udenadslære.',
 
-    // Bane A: Hvilken vej gik ordet? (metafor | metonymi | meronymi)
+    // Bane A (Spor C): Mærk kraften i ordet — 8 højfrekvente kerneverber direkte fra DDO
+    kraftOrd: [
+        {
+            id: 'holde',
+            ord: 'holde',
+            anker: 'Han holder koppen i hånden.',
+            ddoRange: 'DDO bet. 1–10',
+            ddoUrl: 'https://ordnet.dk/ddo/ordbog/holde',
+            kraefter: [
+                { id: 'fastholde', icon: 'grip', color: '#38bdf8', title: 'Fastholde (ikke give slip)', ddo: 'DDO bet. 1, 2, 3, 7', ex: 'holde koppen · holde orden · holde fest / tale' },
+                { id: 'stoppe', icon: 'stop', color: '#fbbf24', title: 'Stoppe bevægelse', ddo: 'DDO bet. 4, 5, 6', ex: 'holde op · bussen holder · holde mund' },
+                { id: 'taale', icon: 'load', color: '#4ade80', title: 'Tåle pres over tid', ddo: 'DDO bet. 10', ex: 'isen holder · løftet holder · mælken holder sig' },
+                { id: 'hos_sig', icon: 'keep', color: '#c084fc', title: 'Have hos sig (varetægt)', ddo: 'DDO bet. 8, 9', ex: 'holde husdyr · holde avis · holde bil' }
+            ],
+            opgaver: [
+                { ddo: 'DDO bet. 5', citat: 'Bussen <strong>holder</strong> lige ude foran stationen.', svar: 'stoppe', feedback: 'Før i tiden holdt kusken i tøjlerne, så hesten stoppede. I dag mærker vi stadig den samme kraft: bevægelsen er bremset helt ned.' },
+                { ddo: 'DDO bet. 10', citat: 'Tror du, isen på søen <strong>holder</strong>, hvis vi går ud på den?', svar: 'taale', feedback: 'Et stærkt greb giver ikke efter under vægt. Her mærker man modstanden mod pres — præcis som når et løfte »holder«.' },
+                { ddo: 'DDO bet. 9', citat: 'Mine bedsteforældre <strong>holder</strong> stadig en papiravis hver morgen.', svar: 'hos_sig', feedback: 'Det man holder tæt hos sig, har man fast i sin husholdning — ligesom at holde høns eller holde bil.' },
+                { ddo: 'DDO bet. 2', citat: 'På lørdag <strong>holder</strong> vi en lille fest for naboerne.', svar: 'fastholde', feedback: 'Ligesom hånden holder sammen om koppen, holder værten sammen på rammen og stemningen hele aftenen.' }
+            ]
+        },
+        {
+            id: 'gaa',
+            ord: 'gå',
+            anker: 'Hun går stille ned ad gaden.',
+            ddoRange: 'DDO bet. 1–12',
+            ddoUrl: 'https://ordnet.dk/ddo/ordbog/g%C3%A5',
+            kraefter: [
+                { id: 'skridt', icon: 'step', color: '#38bdf8', title: 'Skridt fremad i rummet', ddo: 'DDO bet. 1, 3, 6', ex: 'gå en tur · gå til lægen · gå sin vej' },
+                { id: 'tid', icon: 'flow', color: '#fbbf24', title: 'Tid & forløb (bevæger sig)', ddo: 'DDO bet. 4, 5', ex: 'tiden går · det går godt · dagen gik hurtigt' },
+                { id: 'linje', icon: 'line', color: '#4ade80', title: 'Linje & udstrækning', ddo: 'DDO bet. 7, 9', ex: 'vejen går mod nord · grænsen går her' },
+                { id: 'tilstand', icon: 'shift', color: '#c084fc', title: 'Skifte tilstand / bære i hverdagen', ddo: 'DDO bet. 2, 8, 12', ex: 'gå i stykker · gå i sort tøj · gå og tænke' }
+            ],
+            opgaver: [
+                { ddo: 'DDO bet. 5', citat: 'Ferien <strong>gik</strong> alt for hurtigt i år.', svar: 'tid', feedback: 'Vi oplever tiden som noget, der bevæger sig forbi os skridt for skridt — ligesom fødderne på en sti.' },
+                { ddo: 'DDO bet. 9', citat: 'Den gamle cykelsti <strong>går</strong> hele vejen langs fjorden.', svar: 'linje', feedback: 'Stien bevæger sig ikke selv, men øjet »går« langs dens linje fra startpunkt til slutpunkt.' },
+                { ddo: 'DDO bet. 12', citat: 'Han <strong>går</strong> næsten altid i mørkeblå skjorter.', svar: 'tilstand', feedback: 'Det tøj man har på, følger med hvert eneste skridt i hverdagen — derfor siger dansk »at gå i« tøj.' },
+                { ddo: 'DDO bet. 3', citat: 'I eftermiddag skal jeg <strong>gå</strong> til tandlægen.', svar: 'skridt', feedback: 'Her er vi tæt på selve den fysiske bevægelse hen til et bestemt sted for at gøre noget.' }
+            ]
+        },
+        {
+            id: 'staa',
+            ord: 'stå',
+            anker: 'Han står oprejst ved vinduet.',
+            ddoRange: 'DDO bet. 1–13',
+            ddoUrl: 'https://ordnet.dk/ddo/ordbog/st%C3%A5',
+            kraefter: [
+                { id: 'plads', icon: 'pillar', color: '#38bdf8', title: 'Oprejst på en fast plads', ddo: 'DDO bet. 1, 3', ex: 'stå i kø · koppen står på bordet · huset står der' },
+                { id: 'skrift', icon: 'text', color: '#fbbf24', title: 'Fastholdt på tryk / i skrift', ddo: 'DDO bet. 4', ex: 'hvad står der i brevet? · prisen står på skiltet' },
+                { id: 'stand', icon: 'load', color: '#4ade80', title: 'Holde stand mod pres', ddo: 'DDO bet. 5, 6', ex: 'stå ved sit ord · stå stærkt i gruppen' },
+                { id: 'stige', icon: 'rise', color: '#c084fc', title: 'Stige, strømme eller finde sted', ddo: 'DDO bet. 7, 8, 10', ex: 'stå på bussen · røgen står op · festen står i haven' }
+            ],
+            opgaver: [
+                { ddo: 'DDO bet. 4', citat: 'Hvad <strong>står</strong> der egentlig på skiltet ved indgangen?', svar: 'skrift', feedback: 'Ordene på et skilt eller en side »står« fast på deres plads — de flytter sig ikke, når man kigger på dem.' },
+                { ddo: 'DDO bet. 5', citat: 'Selvom de andre er uenige, <strong>står</strong> hun fast ved sin mening.', svar: 'stand', feedback: 'Ligesom kroppen planter fødderne i jorden og ikke vælter, holder hun sin holdning oprejst under pres.' },
+                { ddo: 'DDO bet. 8', citat: 'Dampen <strong>stod</strong> tykt op fra gryden i køkkenet.', svar: 'stige', feedback: 'Når damp, røg eller lys rejser sig lodret i luften i stor mængde, danner det en slags oprejst søjle.' },
+                { ddo: 'DDO bet. 3', citat: 'Den blå kande <strong>står</strong> på øverste hylde i skabet.', svar: 'plads', feedback: 'Genstande med en bund hviler lodret og stabilt på fladen — præcis som en oprejst krop.' }
+            ]
+        },
+        {
+            id: 'tage',
+            ord: 'tage',
+            anker: 'Han tager nøglen fra bordet.',
+            ddoRange: 'DDO bet. 1–15',
+            ddoUrl: 'https://ordnet.dk/ddo/ordbog/tage',
+            kraefter: [
+                { id: 'flytte', icon: 'grip', color: '#38bdf8', title: 'Gribe, flytte eller fjerne', ddo: 'DDO bet. 1, 2, 4', ex: 'tage bogen · tage jakken af · politiet tog tyven' },
+                { id: 'ind_i', icon: 'keep', color: '#fbbf24', title: 'Føre ind i sig (mad, plads, ansvar)', ddo: 'DDO bet. 6, 8, 10', ex: 'tage en kop kaffe · bilen tager 5 · tage ansvaret' },
+                { id: 'vaelge', icon: 'pick', color: '#4ade80', title: 'Vælge blandt muligheder', ddo: 'DDO bet. 5, 13', ex: 'tage bussen · tage det blå par sko' },
+                { id: 'taale', icon: 'load', color: '#c084fc', title: 'Tåle & reagere på noget', ddo: 'DDO bet. 9, 14, 15', ex: 'tage det roligt · tage imod kritik · han tog det pænt' }
+            ],
+            opgaver: [
+                { ddo: 'DDO bet. 13', citat: 'Det regner — jeg tror, vi <strong>tager</strong> bussen i dag.', svar: 'vaelge', feedback: 'Når hånden rækker ud og griber én ting ud af flere, bliver det samme billede til at vælge én mulighed.' },
+                { ddo: 'DDO bet. 8', citat: 'Den lille elbil <strong>tager</strong> desværre kun fire passagerer.', svar: 'ind_i', feedback: 'Ligesom kroppen tager mad ind, »tager« et rum eller en bil mennesker ind inden for sine rammer.' },
+                { ddo: 'DDO bet. 14', citat: 'Hun <strong>tog</strong> den svære besked utroligt roligt.', svar: 'taale', feedback: 'At »tage« en besked eller kritik er som at tage imod et kast med hænderne uden at tabe balancen.' },
+                { ddo: 'DDO bet. 4', citat: 'Kan du ikke <strong>tage</strong> skoene af i gangen?', svar: 'flytte', feedback: 'Hånden griber fat om noget og fjerner det fra det sted, hvor det har siddet.' }
+            ]
+        },
+        {
+            id: 'se',
+            ord: 'se',
+            anker: 'Jeg ser fuglene i træet.',
+            ddoRange: 'DDO bet. 1–13',
+            ddoUrl: 'https://ordnet.dk/ddo/ordbog/se',
+            kraefter: [
+                { id: 'oeje', icon: 'eye', color: '#38bdf8', title: 'Opfatte med øjnene', ddo: 'DDO bet. 1, 2, 3', ex: 'se solen · se en film · se ud ad vinduet' },
+                { id: 'forstaa', icon: 'bulb', color: '#fbbf24', title: 'Forstå & gennemskue', ddo: 'DDO bet. 4, 5, 7', ex: 'jeg ser, hvad du mener · se på problemet' },
+                { id: 'moede', icon: 'keep', color: '#4ade80', title: 'Opleve & mødes med nogen', ddo: 'DDO bet. 6, 8', ex: 'han har set meget i livet · vi ses i morgen' },
+                { id: 'passe', icon: 'pillar', color: '#c084fc', title: 'Passe på & afvente', ddo: 'DDO bet. 9, 11', ex: 'se til børnene · lad os se tiden an' }
+            ],
+            opgaver: [
+                { ddo: 'DDO bet. 5', citat: 'Nu <strong>ser</strong> jeg endelig, hvorfor regnestykket ikke stemte!', svar: 'forstaa', feedback: 'Når lyset falder på en sag i tanken, bliver den tydelig — på dansk er »at se« tæt forbundet med »at forstå«.' },
+                { ddo: 'DDO bet. 8', citat: 'Jeg skal <strong>se</strong> min gamle studiekammerat i aften.', svar: 'moede', feedback: 'Når man mødes ansigt til ansigt, ser man hinanden — derfor står »se« for selve mødet.' },
+                { ddo: 'DDO bet. 9', citat: 'Kan du lige <strong>se</strong> til suppen, mens jeg henter brødet?', svar: 'passe', feedback: 'Et vågent blik på gryden eller barnet betyder, at man holder øje og sørger for, at alt er i orden.' },
+                { ddo: 'DDO bet. 3', citat: 'Vi sad i sofaen og <strong>så</strong> en god dokumentar i går.', svar: 'oeje', feedback: 'Her retter man øjnene bevidst og koncentreret mod billederne over længere tid.' }
+            ]
+        },
+        {
+            id: 'loebe',
+            ord: 'løbe',
+            anker: 'Han løber hurtigt gennem parken.',
+            ddoRange: 'DDO bet. 1–6',
+            ddoUrl: 'https://ordnet.dk/ddo/ordbog/l%C3%B8be',
+            kraefter: [
+                { id: 'fart', icon: 'step', color: '#38bdf8', title: 'Fart med kroppen', ddo: 'DDO bet. 1, 2', ex: 'løbe en tur · løbe på skøjter / ski' },
+                { id: 'vaeske', icon: 'flow', color: '#fbbf24', title: 'Væske i jævn strøm', ddo: 'DDO bet. 3', ex: 'vandet løber · næsen løber · tårerne løber' },
+                { id: 'forloeb', icon: 'line', color: '#4ade80', title: 'Linje, vej eller tid i forløb', ddo: 'DDO bet. 4', ex: 'stien løber langs kysten · kontrakten løber i 2 år' },
+                { id: 'oploes', icon: 'shift', color: '#c084fc', title: 'Gå i opløsning (tråd/maske)', ddo: 'DDO bet. 6', ex: 'strømpen er løbet · masken løber' }
+            ],
+            opgaver: [
+                { ddo: 'DDO bet. 3', citat: 'Du glemte at lukke hanen — vandet <strong>løber</strong> stadig i køkkenet.', svar: 'vaeske', feedback: 'Vandet bevæger sig hurtigt og uafbrudt fremad i en strøm — samme jævne fart som et løb.' },
+                { ddo: 'DDO bet. 4', citat: 'Mit abonnement <strong>løber</strong> automatisk videre til næste måned.', svar: 'forloeb', feedback: 'En aftale eller vej har et sammenhængende forløb fremad, som om den »løber« langs en linje.' },
+                { ddo: 'DDO bet. 6', citat: 'Øv, min strømpebuks er <strong>løbet</strong> hele vejen ned ad benet.', svar: 'oploes', feedback: 'Når én maske slipper, »løber« tråden hurtigt nedad i ét langt, ustoppeligt træk.' },
+                { ddo: 'DDO bet. 2', citat: 'Om vinteren elsker børnene at <strong>løbe</strong> på skøjter.', svar: 'fart', feedback: 'Kroppen glider hurtigt og let fremad i afsæt — præcis som når man løber til fods.' }
+            ]
+        },
+        {
+            id: 'saette',
+            ord: 'sætte',
+            anker: 'Hun sætter koppen på bordet.',
+            ddoRange: 'DDO bet. 1–8',
+            ddoUrl: 'https://ordnet.dk/ddo/ordbog/s%C3%A6tte',
+            kraefter: [
+                { id: 'plads', icon: 'pillar', color: '#38bdf8', title: 'Anbringe fast et sted', ddo: 'DDO bet. 1, 2, 3', ex: 'sætte koppen · sætte sig ned · sætte penge i banken' },
+                { id: 'graense', icon: 'stop', color: '#fbbf24', title: 'Fastlægge grænse eller mål', ddo: 'DDO bet. 4', ex: 'sætte en grænse · sætte sig et mål · sætte en frist' },
+                { id: 'niveau', icon: 'rise', color: '#4ade80', title: 'Flytte et niveau op eller ned', ddo: 'DDO bet. 5', ex: 'sætte prisen ned · sætte farten op' },
+                { id: 'igang', icon: 'shift', color: '#c084fc', title: 'Sætte i gang eller skabe form', ddo: 'DDO bet. 6, 7, 8', ex: 'sætte maskinen i gang · træet sætter knopper' }
+            ],
+            opgaver: [
+                { ddo: 'DDO bet. 4', citat: 'Det er vigtigt at kunne <strong>sætte</strong> klare grænser på sit arbejde.', svar: 'graense', feedback: 'Ligesom man sætter en pæl fast i jorden, placerer man en tydelig linje, som andre ikke må krydse.' },
+                { ddo: 'DDO bet. 5', citat: 'Butikken har <strong>sat</strong> prisen på vinterjakker ned med 30 procent.', svar: 'niveau', feedback: 'Prisen forestiller vi os på en lodret skala — at »sætte ned« er at anbringe den et trin lavere.' },
+                { ddo: 'DDO bet. 8', citat: 'Allerede i marts begynder frugttræerne at <strong>sætte</strong> knopper.', svar: 'igang', feedback: 'Træet anbringer små nye knopper på grenene — en ny vækst sættes synligt i verden.' },
+                { ddo: 'DDO bet. 3', citat: 'Hver måned <strong>sætter</strong> han et lille beløb ind på sin opsparing.', svar: 'plads', feedback: 'Penge »sættes« i banken på en fast, sikker plads — samme billede som at sætte en ting på hylden.' }
+            ]
+        },
+        {
+            id: 'traekke',
+            ord: 'trække',
+            anker: 'Han trækker den tunge kuffert efter sig.',
+            ddoRange: 'DDO bet. 1–15',
+            ddoUrl: 'https://ordnet.dk/ddo/ordbog/tr%C3%A6kke',
+            kraefter: [
+                { id: 'hive', icon: 'grip', color: '#38bdf8', title: 'Hive, føre eller fjerne med kraft', ddo: 'DDO bet. 1, 6, 11', ex: 'trække døren op · trække et nummer · trække penge' },
+                { id: 'straekke', icon: 'line', color: '#fbbf24', title: 'Strække ud i rum eller tid', ddo: 'DDO bet. 3, 4, 12', ex: 'trække en streg · mødet trækker ud · skyer trækker' },
+                { id: 'smag', icon: 'flow', color: '#4ade80', title: 'Suge til sig / give smag', ddo: 'DDO bet. 10', ex: 'teen skal trække i 4 min · suppen trækker smag' },
+                { id: 'lokke', icon: 'pick', color: '#c084fc', title: 'Lokke folk til eller blæse ind', ddo: 'DDO bet. 13, 15', ex: 'koncerten trækker mange · det trækker fra vinduet' }
+            ],
+            opgaver: [
+                { ddo: 'DDO bet. 10', citat: 'Lad teen <strong>trække</strong> i fire minutter, før du tager posen op.', svar: 'smag', feedback: 'Vandet »trækker« langsomt smagen og farven ud af tebladene, som en stille indre kraft.' },
+                { ddo: 'DDO bet. 4', citat: 'Mødet <strong>trak</strong> ud, så vi kom først hjem klokken seks.', svar: 'straekke', feedback: 'Ligesom en elastik der trækkes længere, bliver mødet trukket ud i længden på tidslinjen.' },
+                { ddo: 'DDO bet. 13', citat: 'Den gratis sommerkoncert <strong>trækker</strong> altid mange mennesker til parken.', svar: 'lokke', feedback: 'Musikken virker som en usynlig magnetisk kraft, der fører folk hen mod samme sted.' },
+                { ddo: 'DDO bet. 11', citat: 'Beløbet bliver først <strong>trukket</strong> fra din konto, når pakken sendes.', svar: 'hive', feedback: 'Ligesom man trækker en ting ud af en skuffe, fjernes pengene ud fra kontoen.' }
+            ]
+        }
+    ],
+
+    // Bane A (legacy): Hvilken vej gik ordet? (metafor | metonymi | meronymi)
     baneA: [
         {
             ord: 'gribe',
@@ -2738,79 +2894,103 @@ export const ORD_ORDBOG_VAERKSTED = {
         }
     ],
 
-    // Bane B: Byg broen (Konkret → Overført med samme kropslige logik)
+    // Bane B (Model 2): Byg broen — sæt det rigtige kropsverbum ind i hullet (____)
     baneB: [
         {
-            ord: 'tygge',
-            konkret: 'Han <strong>tygger</strong> rugbrødet grundigt, før han synker det.',
+            felt: 'Smag & mund',
+            saetning: 'Det er et stort forslag — jeg skal lige ____ på det til i morgen.',
             valg: [
-                'Jeg skal lige <strong>tygge på</strong> din idé, før jeg svarer.',
-                'Han <strong>løber</strong> tør for kaffe i morgen.',
-                'Hun <strong>kigger</strong> ud ad vinduet i toget.'
+                { ord: 'tygge', kraft: 'bearbejde noget grundigt og langsomt' },
+                { ord: 'sluge', kraft: 'tage noget hurtigt ind i én stor bid' },
+                { ord: 'nippe', kraft: 'kun lige smage forsigtigt på overfladen' }
             ],
             correct: 0,
-            speak: 'Jeg skal lige tygge på din idé, før jeg svarer.',
-            feedback: 'Samme kropslige logik: at bearbejde noget langsomt og grundigt — først i munden, derefter i tanken.'
+            speak: 'Det er et stort forslag — jeg skal lige tygge på det til i morgen.',
+            feedback: 'At <strong>tygge</strong> er at bearbejde noget grundigt over tid — præcis som når man tænker et vigtigt forslag igennem.'
         },
         {
-            ord: 'klemme',
-            konkret: 'Han <strong>klemmer</strong> citronen hårdt fra begge sider.',
+            felt: 'Berøring & greb',
+            saetning: 'Da drømmejobbet blev slået op, måtte hun ____ chancen med det samme.',
             valg: [
-                'Hun <strong>hvisker</strong> et svar til sin nabo.',
-                'Virksomheden sidder i en svær <strong>klemme</strong> efter krisen.',
-                'De <strong>slentrer</strong> roligt gennem parken.'
+                { ord: 'slippe', kraft: 'åbne hånden og lade noget gå' },
+                { ord: 'gribe', kraft: 'fange noget i fart, før det forsvinder' },
+                { ord: 'klemme', kraft: 'presse hårdt sammen med lukket hånd' }
             ],
             correct: 1,
-            speak: 'Virksomheden sidder i en svær klemme efter krisen.',
-            feedback: 'Samme kropslige logik: pres fra begge sider — først fysisk om citronen, derefter i en presset situation.'
+            speak: 'Da drømmejobbet blev slået op, måtte hun gribe chancen med det samme.',
+            feedback: 'At <strong>gribe</strong> kræver fart og timing — ligesom når man fanger en bold i luften, fanger man en god mulighed i nuet.'
         },
         {
-            ord: 'slippe',
-            konkret: 'Barnet åbner hånden og <strong>slipper</strong> ballonen.',
+            felt: 'Smag & mund',
+            saetning: 'Krimien var så spændende, at han ____ hele bogen på én weekend.',
             valg: [
-                'Nu kan jeg endelig <strong>slippe</strong> den gamle bekymring.',
-                'Han <strong>stirer</strong> direkte på skærmen.',
-                'De <strong>traver</strong> ti kilometer gennem skoven.'
+                { ord: 'tyggede', kraft: 'bearbejdede noget langsomt bid for bid' },
+                { ord: 'smagte', kraft: 'prøvede forsigtigt en lille smule' },
+                { ord: 'slugte', kraft: 'tog det hele ind hurtigt uden at stoppe op' }
+            ],
+            correct: 2,
+            speak: 'Krimien var så spændende, at han slugte hele bogen på én weekend.',
+            feedback: 'At <strong>sluge</strong> er at tage noget hurtigt og ivrigt ind — ligesom en sulten krop, der spiser i store bidder.'
+        },
+        {
+            felt: 'Kraft & tryk',
+            saetning: 'Mødet ____ desværre ud, så vi kom først hjem klokken seks.',
+            valg: [
+                { ord: 'skubbede', kraft: 'pressede noget væk fra sig med et stød' },
+                { ord: 'trak', kraft: 'førte noget længere ud langs en linje' },
+                { ord: 'løftede', kraft: 'hævede noget op fra underlaget' }
+            ],
+            correct: 1,
+            speak: 'Mødet trak desværre ud, så vi kom først hjem klokken seks.',
+            feedback: 'Ligesom en elastik, der <strong>trækkes</strong> længere, bliver mødet trukket ud i længden på tidslinjen (DDO bet. 4).'
+        },
+        {
+            felt: 'Synet & blikket',
+            saetning: 'Når man kigger på budgettet, kan man tydeligt ____, hvor pengene forsvinder hen.',
+            valg: [
+                { ord: 'se', kraft: 'få et klart og samlet overblik' },
+                { ord: 'stirre', kraft: 'holde blikket stift og ubevægeligt på ét punkt' },
+                { ord: 'skimte', kraft: 'ane noget svagt i mørke eller tåge' }
             ],
             correct: 0,
-            speak: 'Nu kan jeg endelig slippe den gamle bekymring.',
-            feedback: 'Samme kropslige logik: at fjerne grebet og lade noget flyve væk — først ballonen, derefter bekymringen.'
+            speak: 'Når man kigger på budgettet, kan man tydeligt se, hvor pengene forsvinder hen.',
+            feedback: 'At <strong>se</strong> bruges på dansk direkte om at forstå en sammenhæng klart (DDO bet. 5).'
         },
         {
-            ord: 'skimte',
-            konkret: 'Vi kan kun lige <strong>skimte</strong> fyrtårnet gennem den tætte tåge.',
+            felt: 'Berøring & greb',
+            saetning: 'Hvis du lover at komme klokken otte, må du også ____ dit ord.',
             valg: [
-                'Hun <strong>løfter</strong> kufferten op på hylden.',
-                'Jeg kan <strong>skimte</strong> en mulig løsning på problemet.',
-                'Han <strong>råber</strong> hendes navn over pladsen.'
+                { ord: 'røre', kraft: 'strejfe overfladen helt let' },
+                { ord: 'kaste', kraft: 'sende noget af sted gennem luften' },
+                { ord: 'holde', kraft: 'fastholde stabilt uden at give slip' }
             ],
-            correct: 1,
-            speak: 'Jeg kan skimte en mulig løsning på problemet.',
-            feedback: 'Samme kropslige logik: et svagt, uklart omrids på afstand — først i tågen, derefter i fremtiden.'
+            correct: 2,
+            speak: 'Hvis du lover at komme klokken otte, må du også holde dit ord.',
+            feedback: 'Ligesom hånden <strong>holder</strong> koppen stabilt uden at slippe, holder man fast i sit løfte.'
         },
         {
-            ord: 'hvile',
-            konkret: 'Han lægger sig ned og <strong>hviler</strong> benene efter turen.',
+            felt: 'Kropsholdning',
+            saetning: 'Selvom de andre var uenige, valgte hun at ____ fast ved sin beslutning.',
             valg: [
-                'Hele ansvaret <strong>hviler</strong> nu på hendes skuldre.',
-                'Hun <strong>nipper</strong> forsigtigt til den varme te.',
-                'Han <strong>trækker</strong> døren ind mod sig.'
+                { ord: 'stå', kraft: 'plante fødderne oprejst og holde stand mod pres' },
+                { ord: 'ligge', kraft: 'hvile vandret og passivt på et underlag' },
+                { ord: 'hvile', kraft: 'slappe af og samle nye kræfter' }
             ],
             correct: 0,
-            speak: 'Hele ansvaret hviler nu på hendes skuldre.',
-            feedback: 'Samme kropslige logik: en tyngde der ligger roligt og fast på en flade — først kroppen, derefter ansvaret.'
+            speak: 'Selvom de andre var uenige, valgte hun at stå fast ved sin beslutning.',
+            feedback: 'At <strong>stå</strong> oprejst uden at vælte bliver i tanken til at fastholde sin holdning under pres (DDO bet. 5).'
         },
         {
-            ord: 'kaste',
-            konkret: 'Hun svinger armen og <strong>kaster</strong> bolden gennem luften.',
+            felt: 'Placering',
+            saetning: 'For at få ro i hverdagen lærte han at ____ tydelige grænser på arbejdet.',
             valg: [
-                'De <strong>smager</strong> på suppen i køkkenet.',
-                'Den nye rapport <strong>kaster</strong> lys over hele sagen.',
-                'Han <strong>mumler</strong> et kort svar.'
+                { ord: 'hente', kraft: 'gå hen efter noget og tage det med tilbage' },
+                { ord: 'flytte', kraft: 'ændre placeringen fra ét sted til et andet' },
+                { ord: 'sætte', kraft: 'anbringe noget fast på en bestemt plads' }
             ],
-            correct: 1,
-            speak: 'Den nye rapport kaster lys over hele sagen.',
-            feedback: 'Samme kropslige logik: at sende noget hurtigt hen over en afstand — først bolden, derefter lys og indsigt.'
+            correct: 2,
+            speak: 'For at få ro i hverdagen lærte han at sætte tydelige grænser på arbejdet.',
+            feedback: 'Ligesom man <strong>sætter</strong> en pæl fast i jorden, fastlægger man en klar linje, som andre respekterer (DDO bet. 4).'
         }
     ],
 

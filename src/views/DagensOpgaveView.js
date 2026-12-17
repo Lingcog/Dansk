@@ -67,7 +67,7 @@ export function renderDagensOpgaveView(container, navigateFn) {
             titleKey: 'grammatikSansningTitle',
             descKey: 'grammatikSansningDesc',
             fallbackTitle: 'Grammatik og min sansning af verden',
-            fallbackDesc: 'Forstå dansk grammatik visuelt gennem enkle diagrammer, billeder og korte øvelser.',
+            fallbackDesc: 'Mærk hvorfor dansk grammatik giver mening i kroppen — se forskellen på i og på, sin og hans, være og blive, så reglerne sætter sig uden udenadslære.',
             comingSoon: true,
             comingSoonLabel: 'Under udvikling',
             action: () => navigateFn('grammatik_sansning')
@@ -78,7 +78,9 @@ export function renderDagensOpgaveView(container, navigateFn) {
             titleKey: 'ordSansningTitle',
             descKey: 'ordSansningDesc',
             fallbackTitle: 'Ord og min sansning af verden',
-            fallbackDesc: '60 højfrekvente verber i 12 sansefelter med panoramabilleder, visuelle målere, partikelværksted og Ordbogs-grenen.',
+            fallbackDesc: 'Hvorfor kan man både »holde en kop«, »holde fest« og »holde avis«? Mærk den fysiske kraft i 60 danske kerneverber — fra kropssprog til faste udtryk og ordbog.',
+            comingSoon: true,
+            comingSoonLabel: 'Under udvikling',
             action: () => navigateFn('ord_sansning')
         },
         {

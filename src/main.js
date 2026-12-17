@@ -623,6 +623,7 @@ export function navigate(viewTarget, extraData = {}, skipHashUpdate = false) {
     renderPunktetOgBroenView(appDiv, navigate, extraData);
   } else if (
     (viewTarget === 'grammatik_sansning' ||
+      viewTarget === 'ord_sansning' ||
       viewTarget === 'sansning' ||
       viewTarget === 'tilstand_forvandling' ||
       viewTarget.startsWith('sansning_') ||

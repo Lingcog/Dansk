@@ -292,7 +292,7 @@ export function renderGrammatikSansningView(container, navigateFn, extraData = {
     hero.className = 'gs-hero';
     hero.innerHTML = `
         <h1>Grammatik og min sansning af verden</h1>
-        <p>Forstå dansk grammatik visuelt gennem enkle diagrammer, billeder og korte øvelser.</p>
+        <p>Glem tørre regler og udenadslære. Her mærker du dansk grammatik i kroppen — fra ro og bevægelse til nærhed, tid og retning — gennem levende billeder og små interaktive øjeblikke.</p>
     `;
     viewContainer.appendChild(hero);
 

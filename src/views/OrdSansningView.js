@@ -608,17 +608,16 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
     }
 
     // Ordbogs-værksted state (Trin 3)
-    let portalSubTab = 'udforsk'; // 'udforsk' | 'baneA' | 'baneB' | 'baneC' | 'forsoeg'
+    let portalSubTab = 'udforsk'; // 'udforsk' | 'baneA' | 'baneB' | 'baneC'
     let portalShowWhy = false;
     let portalShowVideo = false;
     let portalVideoSubDa = true;
     let portalQuery = '';
     let portalOpenLemma = null;
     let portalActiveBranch = 'metafor'; // 'metafor' | 'metonymi' | 'meronymi'
-    let protoVariant = 'A'; // 'A' | 'B'
-    let protoAChoice = null;
-    let protoBChoice = null;
 
+    let baWordIdx = 0;
+    const baCompletedWords = new Set();
     let baIdx = 0, baChoice = null, baScore = 0, baDone = false;
     let bbIdx = 0, bbChoice = null, bbScore = 0, bbDone = false;
     let bcIdx = 0, bcChoice = null, bcScore = 0, bcDone = false;
@@ -1536,54 +1535,152 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
                 ` : `<div style="color:#94a3b8; font-size:0.9rem;">Ingen ord matchede søgningen.</div>`}
             `;
         } else if (portalSubTab === 'baneA') {
-            const list = ORD_ORDBOG_VAERKSTED.baneA;
-            if (baDone) {
-                subBody = `
-                    <div class="os-q-box" style="border-color:rgba(74,222,128,0.4);">
-                        <div class="os-q-meta"><span style="color:#86efac; text-transform:uppercase;">Bane gennemført</span><span>${baScore} / ${list.length} rigtige</span></div>
-                        <p style="margin:0 0 0.85rem; color:#e2e8f0; font-size:0.94rem;">Du kan nu genkende de tre måder danske ord vokser på i betydning.</p>
-                        <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
-                            <button type="button" class="os-pill" id="os-ba-retry">Prøv igen ↻</button>
-                            <button type="button" class="os-pill primary" data-portal-sub="baneB">Videre til: Byg broen →</button>
+            const renderKraftIconSvg = (icon, color) => {
+                switch (icon) {
+                    case 'grip':
+                        return `<svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true"><circle cx="14" cy="14" r="5" fill="${color}33" stroke="${color}" stroke-width="2"/><path d="M5 14a9 9 0 0 1 9-9M23 14a9 9 0 0 1-9 9" stroke="${color}" stroke-width="2" stroke-linecap="round"/><path d="M9 5L14 5L14 9M19 23L14 23L14 19" stroke="${color}" stroke-width="1.8" stroke-linecap="round"/></svg>`;
+                    case 'stop':
+                        return `<svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true"><line x1="4" y1="14" x2="17" y2="14" stroke="${color}" stroke-width="2.4" stroke-linecap="round"/><polygon points="14,10 19,14 14,18" fill="${color}"/><line x1="21" y1="6" x2="21" y2="22" stroke="#f87171" stroke-width="3" stroke-linecap="round"/></svg>`;
+                    case 'load':
+                        return `<svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true"><line x1="5" y1="18" x2="23" y2="18" stroke="${color}" stroke-width="3" stroke-linecap="round"/><line x1="14" y1="5" x2="14" y2="14" stroke="${color}" stroke-width="2.2" stroke-linecap="round"/><polygon points="10.5,12 14,16 17.5,12" fill="${color}"/><line x1="8" y1="18" x2="8" y2="23" stroke="${color}" stroke-width="2.2" stroke-linecap="round"/><line x1="20" y1="18" x2="20" y2="23" stroke="${color}" stroke-width="2.2" stroke-linecap="round"/></svg>`;
+                    case 'keep':
+                        return `<svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true"><rect x="5" y="7" width="18" height="14" rx="4" fill="${color}26" stroke="${color}" stroke-width="2"/><circle cx="14" cy="14" r="3.5" fill="${color}"/></svg>`;
+                    case 'step':
+                        return `<svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M4 18h14" stroke="${color}" stroke-width="2.4" stroke-linecap="round"/><polygon points="16,13.5 23,18 16,22.5" fill="${color}"/><circle cx="9" cy="10" r="3.2" fill="${color}44" stroke="${color}" stroke-width="1.8"/></svg>`;
+                    case 'flow':
+                        return `<svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M4 11c3-3 6 3 9 0s6 3 11 0" stroke="${color}" stroke-width="2.3" stroke-linecap="round"/><path d="M4 18c3-3 6 3 9 0s6 3 11 0" stroke="${color}" stroke-width="2.3" stroke-linecap="round" opacity="0.7"/></svg>`;
+                    case 'line':
+                        return `<svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true"><circle cx="6" cy="18" r="3" fill="${color}"/><circle cx="22" cy="10" r="3" fill="${color}"/><path d="M8.5 16.8L19.5 11.2" stroke="${color}" stroke-width="2.4" stroke-dasharray="3 2"/></svg>`;
+                    case 'shift':
+                        return `<svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true"><circle cx="8" cy="14" r="4" fill="none" stroke="#94a3b8" stroke-width="2"/><path d="M13 14h6" stroke="${color}" stroke-width="2.2" stroke-linecap="round"/><circle cx="21" cy="14" r="4" fill="${color}44" stroke="${color}" stroke-width="2"/></svg>`;
+                    case 'pillar':
+                        return `<svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true"><line x1="5" y1="22" x2="23" y2="22" stroke="${color}" stroke-width="2.4" stroke-linecap="round"/><rect x="11" y="7" width="6" height="15" rx="2" fill="${color}33" stroke="${color}" stroke-width="2"/></svg>`;
+                    case 'text':
+                        return `<svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true"><rect x="5" y="5" width="18" height="18" rx="3" fill="${color}1f" stroke="${color}" stroke-width="2"/><line x1="9" y1="11" x2="19" y2="11" stroke="${color}" stroke-width="2" stroke-linecap="round"/><line x1="9" y1="16" x2="16" y2="16" stroke="${color}" stroke-width="2" stroke-linecap="round"/></svg>`;
+                    case 'rise':
+                        return `<svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true"><line x1="14" y1="22" x2="14" y2="8" stroke="${color}" stroke-width="2.6" stroke-linecap="round"/><polygon points="9.5,11 14,5 18.5,11" fill="${color}"/></svg>`;
+                    case 'pick':
+                        return `<svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true"><circle cx="7" cy="14" r="2.6" fill="#64748b"/><circle cx="14" cy="14" r="4.2" fill="${color}44" stroke="${color}" stroke-width="2.2"/><circle cx="21" cy="14" r="2.6" fill="#64748b"/></svg>`;
+                    case 'eye':
+                        return `<svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M4 14s4-6 10-6 10 6 10 6-4 6-10 6-10-6-10-6z" fill="${color}22" stroke="${color}" stroke-width="2"/><circle cx="14" cy="14" r="3" fill="${color}"/></svg>`;
+                    case 'bulb':
+                        return `<svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true"><circle cx="14" cy="12" r="5.5" fill="${color}28" stroke="${color}" stroke-width="2"/><line x1="11" y1="20" x2="17" y2="20" stroke="${color}" stroke-width="2" stroke-linecap="round"/><line x1="12" y1="23" x2="16" y2="23" stroke="${color}" stroke-width="2" stroke-linecap="round"/></svg>`;
+                    default:
+                        return `<svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true"><circle cx="14" cy="14" r="6" fill="${color}33" stroke="${color}" stroke-width="2"/></svg>`;
+                }
+            };
+
+            const kraftOrd = ORD_ORDBOG_VAERKSTED.kraftOrd;
+            const curWord = kraftOrd[baWordIdx] || kraftOrd[0];
+            const opgList = curWord.opgaver;
+            const nextWordIdx = (baWordIdx + 1) % kraftOrd.length;
+            const nextWord = kraftOrd[nextWordIdx];
+
+            subBody = `
+                <div class="os-stage" style="border-color:rgba(94,234,212,0.28);">
+                    <!-- Ord-vælger (8 kerneverber fra DDO) -->
+                    <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.85rem;">
+                        <div>
+                            <div style="font-size:0.72rem; font-weight:800; text-transform:uppercase; letter-spacing:0.05em; color:#5eead4;">Vælg et kerneverbum (${baCompletedWords.size} / ${kraftOrd.length} gennemført)</div>
+                            <div style="font-size:0.88rem; color:#cbd5e1;">Mærk de 4 fysiske kræfter bag ordets betydninger i Den Danske Ordbog.</div>
                         </div>
                     </div>
-                `;
-            } else {
-                const item = list[baIdx];
-                const isOk = baChoice === item.svar;
-                subBody = `
-                    <div class="os-q-box">
-                        <div class="os-q-meta">
-                            <span style="color:#fbbf24; text-transform:uppercase; letter-spacing:0.05em;">Hvilken vej gik ordet »${item.ord}«?</span>
-                            <span>${baIdx + 1} / ${list.length}</span>
-                        </div>
-                        <div class="os-q-prompt" style="font-size:1.08rem;">${item.citat}</div>
-                        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(175px, 1fr)); gap:0.6rem;">
-                            ${branchDefs.map(b => {
-                                let border = 'rgba(203,213,225,0.22)';
-                                let bg = '#1a212b';
-                                if (baChoice !== null) {
-                                    if (b.id === item.svar) { border = '#4ade80'; bg = 'rgba(22,163,74,0.2)'; }
-                                    else if (b.id === baChoice) { border = '#f87171'; bg = 'rgba(220,38,38,0.18)'; }
-                                }
-                                return `
-                                    <button type="button" data-ba-opt="${b.id}" ${baChoice !== null ? 'disabled' : ''} style="background:${bg}; border:1.5px solid ${border}; border-radius:12px; padding:0.75rem; cursor:pointer; text-align:center;">
-                                        ${renderBranchSvg(b.id)}
-                                        <div style="font-size:0.9rem; font-weight:800; color:#f8fafc; margin-top:0.35rem;">${b.title}</div>
-                                        <div style="font-size:0.75rem; color:#94a3b8;">${b.sub}</div>
-                                    </button>
-                                `;
-                            }).join('')}
-                        </div>
-                        ${baChoice !== null ? `
-                            <div style="margin-top:0.8rem; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.55rem; font-size:0.88rem; color:${isOk ? '#86efac' : '#fde68a'};">
-                                <span>${isOk ? '✓ ' : ''}${item.feedback}</span>
-                                <button type="button" class="os-pill primary" id="os-ba-next">${baIdx < list.length - 1 ? 'Næste →' : 'Se resultat →'}</button>
+                    <div style="display:flex; flex-wrap:wrap; gap:0.42rem; margin-bottom:1rem;">
+                        ${kraftOrd.map((w, idx) => {
+                            const isAct = idx === baWordIdx;
+                            const isDone = baCompletedWords.has(w.id);
+                            return `
+                                <button type="button" class="os-pill ${isAct ? 'active' : ''}" data-ba-word="${idx}" style="display:inline-flex; align-items:center; gap:0.4rem;">
+                                    <span>${w.ord}</span>
+                                    <span style="width:7px; height:7px; border-radius:50%; background:${isDone ? '#4ade80' : (isAct ? 'rgba(15,23,42,0.25)' : 'rgba(148,163,184,0.3)')}; display:inline-block;"></span>
+                                </button>
+                            `;
+                        }).join('')}
+                    </div>
+
+                    <!-- 1. Udforsk: De 4 kræfter for det valgte ord -->
+                    <div style="background:#151a21; border:1px solid rgba(94,234,212,0.22); border-radius:12px; padding:1rem; margin-bottom:0.95rem;">
+                        <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.65rem;">
+                            <div>
+                                <div style="font-size:0.74rem; font-weight:800; text-transform:uppercase; letter-spacing:0.05em; color:#5eead4;">1. Udforsk · De 4 kræfter i »${curWord.ord}« (${curWord.ddoRange})</div>
+                                <div style="font-size:0.86rem; color:#cbd5e1; margin-top:0.15rem;">Grundbillede: <strong>»${curWord.anker}«</strong></div>
                             </div>
-                        ` : ''}
+                            <div style="display:flex; gap:0.45rem; flex-wrap:wrap; align-items:center;">
+                                <button type="button" class="os-pill" data-portal-speak="${curWord.anker}" style="padding:0.28rem 0.65rem; font-size:0.78rem;">${audioSvg} <span>Lyt</span></button>
+                                <a href="${curWord.ddoUrl}" target="_blank" rel="noopener noreferrer" class="os-pill" style="text-decoration:none; padding:0.28rem 0.7rem; font-size:0.78rem; border-color:rgba(125,211,252,0.4); color:#7dd3fc;">Åbn »${curWord.ord}« i DDO ↗</a>
+                            </div>
+                        </div>
+                        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(215px, 1fr)); gap:0.6rem;">
+                            ${curWord.kraefter.map(k => `
+                                <div style="background:#0f141b; border:1px solid rgba(203,213,225,0.14); border-left:3px solid ${k.color}; border-radius:10px; padding:0.7rem 0.8rem;">
+                                    <div style="display:flex; align-items:center; gap:0.5rem; margin-bottom:0.3rem;">
+                                        ${renderKraftIconSvg(k.icon, k.color)}
+                                        <div>
+                                            <div style="font-size:0.86rem; font-weight:800; color:#f8fafc;">${k.title}</div>
+                                            <div style="font-size:0.7rem; font-weight:700; color:${k.color};">${k.ddo}</div>
+                                        </div>
+                                    </div>
+                                    <div style="font-size:0.78rem; color:#94a3b8; line-height:1.4;">${k.ex}</div>
+                                </div>
+                            `).join('')}
+                        </div>
                     </div>
-                `;
-            }
+
+                    <!-- 2. Øvelse: 4 opgaver for det valgte ord -->
+                    ${baDone ? `
+                        <div class="os-q-box" style="margin-bottom:0; border-color:rgba(74,222,128,0.4);">
+                            <div class="os-q-meta">
+                                <span style="color:#86efac; text-transform:uppercase;">»${curWord.ord}« gennemført</span>
+                                <span>${baScore} / ${opgList.length} rigtige</span>
+                            </div>
+                            <p style="margin:0 0 0.85rem; color:#e2e8f0; font-size:0.93rem;">Du mærkede den kropslige kraft bag alle fire betydninger af <strong>»${curWord.ord}«</strong> i DDO.</p>
+                            <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+                                <button type="button" class="os-pill" id="os-ba-retry">Prøv »${curWord.ord}« igen ↻</button>
+                                <button type="button" class="os-pill primary" id="os-ba-next-word">Næste ord: »${nextWord.ord}« →</button>
+                                <button type="button" class="os-pill" data-portal-sub="baneB">Videre til: Byg broen →</button>
+                            </div>
+                        </div>
+                    ` : (() => {
+                        const q = opgList[baIdx];
+                        const isOk = baChoice === q.svar;
+                        return `
+                            <div class="os-q-box" style="margin-bottom:0;">
+                                <div class="os-q-meta">
+                                    <span style="color:#5eead4; text-transform:uppercase; letter-spacing:0.05em;">2. Øvelse · Hvilken kraft i »${curWord.ord}« kan du mærke?</span>
+                                    <span>${baIdx + 1} / ${opgList.length} · ${q.ddo}</span>
+                                </div>
+                                <div class="os-q-prompt" style="font-size:1.06rem;">${q.citat}</div>
+                                <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:0.55rem;">
+                                    ${curWord.kraefter.map(k => {
+                                        let border = 'rgba(203,213,225,0.22)';
+                                        let bg = '#151a21';
+                                        if (baChoice !== null) {
+                                            if (k.id === q.svar) { border = '#4ade80'; bg = 'rgba(22,163,74,0.2)'; }
+                                            else if (k.id === baChoice) { border = '#f87171'; bg = 'rgba(220,38,38,0.16)'; }
+                                        }
+                                        return `
+                                            <button type="button" data-ba-opt="${k.id}" ${baChoice !== null ? 'disabled' : ''}
+                                                style="background:${bg}; border:1.5px solid ${border}; border-radius:11px; padding:0.7rem 0.75rem; cursor:pointer; text-align:left; display:flex; align-items:center; gap:0.55rem;">
+                                                <span style="flex-shrink:0;">${renderKraftIconSvg(k.icon, k.color)}</span>
+                                                <span>
+                                                    <span style="display:block; font-size:0.86rem; font-weight:800; color:#f8fafc;">${k.title}</span>
+                                                    <span style="display:block; font-size:0.72rem; color:#94a3b8;">${k.ddo}</span>
+                                                </span>
+                                            </button>
+                                        `;
+                                    }).join('')}
+                                </div>
+                                ${baChoice !== null ? `
+                                    <div style="margin-top:0.8rem; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.55rem; font-size:0.88rem; color:${isOk ? '#86efac' : '#fde68a'};">
+                                        <span>${isOk ? '✓ Præcis! ' : ''}${q.feedback}</span>
+                                        <button type="button" class="os-pill primary" id="os-ba-next">${baIdx < opgList.length - 1 ? 'Næste →' : 'Se resultat →'}</button>
+                                    </div>
+                                ` : ''}
+                            </div>
+                        `;
+                    })()}
+                </div>
+            `;
         } else if (portalSubTab === 'baneB') {
             const list = ORD_ORDBOG_VAERKSTED.baneB;
             if (bbDone) {
@@ -1600,17 +1697,20 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
             } else {
                 const item = list[bbIdx];
                 const isOk = bbChoice === item.correct;
+                const filledSentence = bbChoice !== null
+                    ? item.saetning.replace('____', `<strong style="color:#4ade80; text-decoration:underline; text-underline-offset:3px;">${item.valg[item.correct].ord}</strong>`)
+                    : item.saetning.replace('____', `<span style="display:inline-block; min-width:4.5rem; border-bottom:2px solid #38bdf8; color:#7dd3fc; text-align:center; font-weight:800;">____</span>`);
                 subBody = `
                     <div class="os-q-box">
                         <div class="os-q-meta">
-                            <span style="color:#fbbf24; text-transform:uppercase; letter-spacing:0.05em;">Byg broen · Samme kropslige logik</span>
+                            <span style="color:#fbbf24; text-transform:uppercase; letter-spacing:0.05em;">Byg broen · ${item.felt}</span>
                             <span>${bbIdx + 1} / ${list.length}</span>
                         </div>
-                        <div style="background:#151a21; border:1px solid rgba(56,189,248,0.35); border-left:3px solid #38bdf8; border-radius:10px; padding:0.75rem 0.95rem; margin-bottom:0.85rem;">
-                            <div style="font-size:0.72rem; font-weight:800; color:#7dd3fc; text-transform:uppercase; margin-bottom:0.2rem;">Kropsligt udgangspunkt (${item.ord})</div>
-                            <div style="font-size:1rem; color:#f8fafc; font-weight:700;">${item.konkret}</div>
+                        <div style="background:#151a21; border:1px solid rgba(56,189,248,0.35); border-left:3px solid #38bdf8; border-radius:10px; padding:0.85rem 1rem; margin-bottom:0.85rem;">
+                            <div style="font-size:0.72rem; font-weight:800; color:#7dd3fc; text-transform:uppercase; margin-bottom:0.25rem;">Overført hverdagssætning</div>
+                            <div style="font-size:1.06rem; color:#f8fafc; font-weight:700; line-height:1.5;">${filledSentence}</div>
                         </div>
-                        <div style="font-size:0.84rem; color:#94a3b8; margin-bottom:0.55rem;">Hvilken sætning bruger den samme kropslige logik i overført betydning?</div>
+                        <div style="font-size:0.84rem; color:#94a3b8; margin-bottom:0.55rem;">Hvilket kropsverbum passer ind i hullet — ud fra den fysiske kraft?</div>
                         <div style="display:flex; flex-direction:column; gap:0.5rem;">
                             ${item.valg.map((v, idx) => {
                                 let cls = 'os-opt-btn';
@@ -1618,12 +1718,17 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
                                     if (idx === item.correct) cls += ' ok';
                                     else if (idx === bbChoice) cls += ' no';
                                 }
-                                return `<button type="button" class="${cls}" style="text-align:left;" data-bb-opt="${idx}" ${bbChoice !== null ? 'disabled' : ''}>${v}</button>`;
+                                return `
+                                    <button type="button" class="${cls}" style="text-align:left; display:flex; align-items:baseline; justify-content:space-between; flex-wrap:wrap; gap:0.45rem;" data-bb-opt="${idx}" ${bbChoice !== null ? 'disabled' : ''}>
+                                        <span style="font-size:0.98rem; font-weight:800; color:#f8fafc;">${v.ord}</span>
+                                        <span style="font-size:0.82rem; color:#94a3b8; font-weight:500;">${v.kraft}</span>
+                                    </button>
+                                `;
                             }).join('')}
                         </div>
                         ${bbChoice !== null ? `
                             <div style="margin-top:0.8rem; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.55rem; font-size:0.88rem; color:${isOk ? '#86efac' : '#fde68a'};">
-                                <span>${isOk ? '✓ ' : ''}${item.feedback}</span>
+                                <span>${isOk ? '✓ Præcis! ' : ''}${item.feedback}</span>
                                 <div style="display:flex; gap:0.45rem; align-items:center;">
                                     <button type="button" class="os-pill" id="os-bb-speak" data-speak="${item.speak}">${audioSvg} <span>Lyt</span></button>
                                     <button type="button" class="os-pill primary" id="os-bb-next">${bbIdx < list.length - 1 ? 'Næste →' : 'Se resultat →'}</button>
@@ -1678,141 +1783,6 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
                     </div>
                 `;
             }
-        } else if (portalSubTab === 'forsoeg') {
-            const protoAOpts = [
-                'Gøre præcis det, man har lovet — uden at bryde aftalen',
-                'Tale meget højt og længe på et møde',
-                'Skrive en lang besked på papir'
-            ];
-            const protoBOpts = [
-                { id: 'metafor', title: 'Billede · Ny verden (Metafor)', sub: 'Handlingen flytter fra fysiske ting til tanker/aftaler' },
-                { id: 'metonymi', title: 'Samme scene · Kropsdel (Metonymi)', sub: 'Kropsdelen i scenen (øjet) står for opmærksomheden' }
-            ];
-            subBody = `
-                <div class="os-stage" style="border-color:rgba(251,191,36,0.35);">
-                    <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.55rem; margin-bottom:0.9rem;">
-                        <div>
-                            <div style="font-size:0.72rem; font-weight:800; text-transform:uppercase; letter-spacing:0.05em; color:#fbbf24;">Prototype på ét ord: »holde«</div>
-                            <div style="font-size:0.92rem; color:#cbd5e1;">Skift mellem de to udgaver og mærk forskellen på både diagram og øvelse.</div>
-                        </div>
-                        <div style="display:flex; gap:0.45rem; flex-wrap:wrap;">
-                            <button type="button" class="os-pill ${protoVariant === 'A' ? 'active' : ''}" data-proto-var="A">Forslag A · Ordbogs-træ + Afkod</button>
-                            <button type="button" class="os-pill ${protoVariant === 'B' ? 'active' : ''}" data-proto-var="B">Forslag B · 2-vejs (Billede vs. Scene)</button>
-                        </div>
-                    </div>
-
-                    ${protoVariant === 'A' ? `
-                        <!-- FORSLAG A: ORDBOGS-TRÆET -->
-                        <div style="background:#151a21; border:1px solid rgba(203,213,225,0.14); border-radius:12px; padding:1rem; margin-bottom:0.9rem;">
-                            <div style="font-size:0.74rem; font-weight:800; text-transform:uppercase; letter-spacing:0.05em; color:#7ec4ce; margin-bottom:0.65rem;">1. Udforsk · Ordbogs-træet for »holde«</div>
-                            <svg viewBox="0 0 640 195" width="100%" style="max-width:640px; display:block; margin:0 auto 0.5rem;">
-                                <!-- Roden (venstre) -->
-                                <rect x="10" y="64" width="195" height="68" rx="12" fill="rgba(56,189,248,0.12)" stroke="#38bdf8" stroke-width="2"/>
-                                <text x="24" y="86" fill="#38bdf8" font-family="system-ui,sans-serif" font-size="11" font-weight="800">RODEN · KROPPEN</text>
-                                <text x="24" y="106" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="13.5" font-weight="800">Han holder koppen</text>
-                                <text x="24" y="122" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="11.5">stabilt greb — giver ikke slip</text>
-
-                                <!-- Grene -->
-                                <path d="M205 90 C255 90 250 44 300 44" fill="none" stroke="#5eead4" stroke-width="2.4"/>
-                                <path d="M205 106 C255 106 250 148 300 148" fill="none" stroke="#fbbf24" stroke-width="2.4"/>
-
-                                <!-- Gren 1: Overført -->
-                                <rect x="300" y="12" width="328" height="68" rx="12" fill="rgba(94,234,212,0.1)" stroke="#5eead4" stroke-width="1.8"/>
-                                <text x="316" y="34" fill="#5eead4" font-family="system-ui,sans-serif" font-size="11" font-weight="800">GREN 1 · OVERFØRT BILLEDE (DDO bet. 2)</text>
-                                <text x="316" y="54" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="13.5" font-weight="800">Han holder sit løfte / sit ord</text>
-                                <text x="316" y="70" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="11.5">samme faste greb — blot om en aftale</text>
-
-                                <!-- Gren 2: Fast udtryk -->
-                                <rect x="300" y="114" width="328" height="68" rx="12" fill="rgba(251,191,36,0.1)" stroke="#fbbf24" stroke-width="1.8"/>
-                                <text x="316" y="136" fill="#fbbf24" font-family="system-ui,sans-serif" font-size="11" font-weight="800">GREN 2 · FAST UDTRYK I HVERDAGEN</text>
-                                <text x="316" y="156" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="13.5" font-weight="800">Kan du holde øje med kufferten?</text>
-                                <text x="316" y="172" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="11.5">blikket fastholder tingen i stedet for hånden</text>
-                            </svg>
-                        </div>
-
-                        <div class="os-q-box" style="margin-bottom:0;">
-                            <div class="os-q-meta">
-                                <span style="color:#fbbf24; text-transform:uppercase; letter-spacing:0.05em;">2. Øvelse (Forslag A) · Afkod udtrykket ud fra grundbilledet</span>
-                                <span>Ingen fag-etiketter</span>
-                            </div>
-                            <div style="background:#151a21; border:1px solid rgba(56,189,248,0.28); border-left:3px solid #38bdf8; border-radius:9px; padding:0.5rem 0.8rem; margin-bottom:0.75rem; font-size:0.84rem; color:#bae6fd;">
-                                Grundbillede (<strong>holde</strong>): Stabil fastholdelse med hånden — man giver ikke slip.
-                            </div>
-                            <div class="os-q-prompt">Hun <strong>holder altid sit ord</strong>, når hun har lovet noget.<br><span style="font-size:0.86rem; color:#94a3b8; font-weight:600;">Hvad betyder »holder sit ord« her?</span></div>
-                            <div style="display:flex; flex-direction:column; gap:0.5rem;">
-                                ${protoAOpts.map((txt, idx) => {
-                                    let cls = 'os-opt-btn';
-                                    if (protoAChoice !== null) {
-                                        if (idx === 0) cls += ' ok';
-                                        else if (idx === protoAChoice) cls += ' no';
-                                    }
-                                    return `<button type="button" class="${cls}" style="text-align:left;" data-proto-a-opt="${idx}" ${protoAChoice !== null ? 'disabled' : ''}>${txt}</button>`;
-                                }).join('')}
-                            </div>
-                            ${protoAChoice !== null ? `
-                                <div style="margin-top:0.75rem; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; font-size:0.88rem; color:${protoAChoice === 0 ? '#86efac' : '#fde68a'};">
-                                    <span>${protoAChoice === 0 ? '✓ Præcis! ' : ''}Ligesom hånden ikke slipper koppen, slipper man ikke sit løfte.</span>
-                                    <button type="button" class="os-pill" id="os-proto-a-reset">Prøv igen ↻</button>
-                                </div>
-                            ` : ''}
-                        </div>
-                    ` : `
-                        <!-- FORSLAG B: 2-VEJS KONTRAST (BILLEDE VS. SAMME SCENE) -->
-                        <div style="background:#151a21; border:1px solid rgba(203,213,225,0.14); border-radius:12px; padding:1rem; margin-bottom:0.9rem;">
-                            <div style="font-size:0.74rem; font-weight:800; text-transform:uppercase; letter-spacing:0.05em; color:#7ec4ce; margin-bottom:0.65rem;">1. Udforsk · 2 veje for »holde« (uden Meronymi)</div>
-                            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:0.75rem;">
-                                <div style="background:#0f141b; border:1px solid rgba(251,191,36,0.32); border-radius:11px; padding:0.85rem;">
-                                    ${renderBranchSvg('metafor')}
-                                    <div style="font-size:0.78rem; font-weight:800; color:#fbbf24; text-transform:uppercase; margin-top:0.45rem;">Vej 1 · Billede (Ny verden)</div>
-                                    <div style="font-size:0.95rem; font-weight:800; color:#f8fafc; margin:0.25rem 0;">at holde et løfte</div>
-                                    <div style="font-size:0.82rem; color:#94a3b8;">Springer fra <strong>hånd + kop</strong> til en helt anden verden: <strong>aftaler &amp; tillid</strong>.</div>
-                                </div>
-                                <div style="background:#0f141b; border:1px solid rgba(94,234,212,0.32); border-radius:11px; padding:0.85rem;">
-                                    ${renderBranchSvg('metonymi')}
-                                    <div style="font-size:0.78rem; font-weight:800; color:#5eead4; text-transform:uppercase; margin-top:0.45rem;">Vej 2 · Samme scene (Kropsdel)</div>
-                                    <div style="font-size:0.95rem; font-weight:800; color:#f8fafc; margin:0.25rem 0;">at holde øje med kufferten</div>
-                                    <div style="font-size:0.82rem; color:#94a3b8;">Bliver i <strong>samme fysiske scene</strong> — øjet står for hele din opmærksomhed.</div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="os-q-box" style="margin-bottom:0;">
-                            <div class="os-q-meta">
-                                <span style="color:#fbbf24; text-transform:uppercase; letter-spacing:0.05em;">2. Øvelse (Forslag B) · Billede eller samme scene?</span>
-                                <span>2-vejs kontrast</span>
-                            </div>
-                            <div style="background:#151a21; border:1px solid rgba(94,234,212,0.28); border-left:3px solid #5eead4; border-radius:9px; padding:0.5rem 0.8rem; margin-bottom:0.75rem; font-size:0.84rem; color:#cbd5e1;">
-                                Kontrolspørgsmål: Flytter ordet til en helt ny verden — eller bliver vi i samme fysiske scene (kropsdel står for handlingen)?
-                            </div>
-                            <div class="os-q-prompt">Kan du <strong>holde øje med</strong> kufferten, mens jeg køber billet?</div>
-                            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:0.6rem;">
-                                ${protoBOpts.map(opt => {
-                                    let border = 'rgba(203,213,225,0.22)';
-                                    let bg = '#151a21';
-                                    if (protoBChoice !== null) {
-                                        if (opt.id === 'metonymi') { border = '#4ade80'; bg = 'rgba(22,163,74,0.18)'; }
-                                        else if (opt.id === protoBChoice) { border = '#f87171'; bg = 'rgba(220,38,38,0.16)'; }
-                                    }
-                                    return `
-                                        <button type="button" data-proto-b-opt="${opt.id}" ${protoBChoice !== null ? 'disabled' : ''}
-                                            style="background:${bg}; border:1.5px solid ${border}; border-radius:12px; padding:0.75rem; cursor:pointer; text-align:center;">
-                                            ${renderBranchSvg(opt.id)}
-                                            <div style="font-size:0.88rem; font-weight:800; color:#f8fafc; margin-top:0.4rem;">${opt.title}</div>
-                                            <div style="font-size:0.76rem; color:#94a3b8; margin-top:0.2rem;">${opt.sub}</div>
-                                        </button>
-                                    `;
-                                }).join('')}
-                            </div>
-                            ${protoBChoice !== null ? `
-                                <div style="margin-top:0.75rem; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; font-size:0.88rem; color:${protoBChoice === 'metonymi' ? '#86efac' : '#fde68a'};">
-                                    <span>${protoBChoice === 'metonymi' ? '✓ Rigtigt! ' : ''}Vi er i samme fysiske scene — dit øje står direkte for din opmærksomhed.</span>
-                                    <button type="button" class="os-pill" id="os-proto-b-reset">Prøv igen ↻</button>
-                                </div>
-                            ` : ''}
-                        </div>
-                    `}
-                </div>
-            `;
         }
 
         const playSvg = `<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>`;
@@ -1825,6 +1795,9 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
                         <p class="os-sub">Træn øjet i at se, hvordan konkrete kropsord vokser til nye betydninger og faste vendinger.</p>
                     </div>
                     <div style="display:flex; gap:0.45rem; flex-wrap:wrap;">
+                        <a href="${baseUrl}ord_sansning_vejledning.html" target="_blank" rel="noopener noreferrer" class="os-pill" style="text-decoration:none; border-color:rgba(126,196,206,0.5); color:#bae6fd;">
+                            <span>Brugervejledning ↗</span>
+                        </a>
                         <button type="button" class="os-pill ${portalShowVideo ? 'active' : ''}" id="os-portal-video-toggle" style="border-color:rgba(94,234,212,0.48); color:#99f6e4;">
                             ${playSvg} <span>${portalShowVideo ? 'Skjul introvideo' : 'Se 1½-min. introduktion'}</span>
                         </button>
@@ -1838,12 +1811,12 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
                     <div style="margin-bottom:0.95rem; background:#0f141b; border:1px solid rgba(94,234,212,0.3); border-radius:14px; padding:0.95rem; display:grid; grid-template-columns:minmax(200px, 260px) 1fr; gap:1rem; align-items:start;">
                         <div>
                             <video id="os-trin3-video" controls playsinline preload="metadata"
-                                src="${baseUrl}assets/ord_sansning_trin3_intro.mp4"
+                                src="${baseUrl}assets/ord_sansning_trin3_intro.mp4?v=2"
                                 style="width:100%; max-height:420px; border-radius:11px; background:#000; display:block; border:1px solid rgba(203,213,225,0.16);"></video>
                         </div>
                         <div style="display:flex; flex-direction:column; gap:0.75rem;">
                             <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.45rem;">
-                                <span style="font-size:0.74rem; font-weight:800; text-transform:uppercase; letter-spacing:0.05em; color:#5eead4;">Visuel nøgle til de 3 stier (1:33)</span>
+                                <span style="font-size:0.74rem; font-weight:800; text-transform:uppercase; letter-spacing:0.05em; color:#5eead4;">Sådan vokser danske ord fra kroppen (1:27)</span>
                                 <button type="button" class="os-pill ${portalVideoSubDa ? 'active' : ''}" id="os-portal-video-sub" style="padding:0.25rem 0.65rem; font-size:0.76rem;">
                                     Dansk undertekst: ${portalVideoSubDa ? 'Til' : 'Fra'}
                                 </button>
@@ -1854,14 +1827,17 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
                                 </div>
                             ` : ''}
                             <div style="display:flex; flex-direction:column; gap:0.4rem; font-size:0.84rem; color:#cbd5e1; line-height:1.45;">
-                                <div style="background:#151a21; border-radius:9px; padding:0.5rem 0.75rem; border-left:3px solid #fbbf24;">
-                                    <strong style="color:#fde68a;">1. Krop → Tanke (Metafor):</strong> Handlingen springer til en ny verden (<em>gribe bolden → gribe chancen</em>).
+                                <div style="background:#151a21; border-radius:9px; padding:0.45rem 0.75rem; border-left:3px solid #38bdf8;">
+                                    <strong style="color:#7dd3fc;">1. Fastholde:</strong> Grebet om koppen bliver til <em>holde fest</em> og <em>holde et løfte</em>.
                                 </div>
-                                <div style="background:#151a21; border-radius:9px; padding:0.5rem 0.75rem; border-left:3px solid #5eead4;">
-                                    <strong style="color:#99f6e4;">2. Nabo i scenen (Metonymi):</strong> Samme fysiske scene — kropsdelen står for helheden (<em>holde øje med kufferten</em>).
+                                <div style="background:#151a21; border-radius:9px; padding:0.45rem 0.75rem; border-left:3px solid #fbbf24;">
+                                    <strong style="color:#fde68a;">2. Stoppe bevægelse:</strong> Som tøjler, der bremser hesten → <em>bussen holder</em> og <em>holde mund</em>.
                                 </div>
-                                <div style="background:#151a21; border-radius:9px; padding:0.5rem 0.75rem; border-left:3px solid #38bdf8;">
-                                    <strong style="color:#bae6fd;">3. Del → Helhed (Meronymi):</strong> Slowmotion-trin i selve handlingen (<em>kaste: sving → åben hånd → bue</em>).
+                                <div style="background:#151a21; border-radius:9px; padding:0.45rem 0.75rem; border-left:3px solid #4ade80;">
+                                    <strong style="color:#86efac;">3. Tåle pres:</strong> Et stærkt greb giver ikke efter → <em>isen holder</em> og <em>aftalen holder</em>.
+                                </div>
+                                <div style="background:#151a21; border-radius:9px; padding:0.45rem 0.75rem; border-left:3px solid #c084fc;">
+                                    <strong style="color:#d8b4fe;">4. Have hos sig:</strong> Det du passer på i din husholdning → <em>holde husdyr</em> og <em>holde avis</em>.
                                 </div>
                             </div>
                         </div>
@@ -1876,10 +1852,9 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
 
                 <div class="os-steps-nav" style="margin-bottom:0.95rem;" role="tablist">
                     <button type="button" class="os-pill ${portalSubTab === 'udforsk' ? 'active' : ''}" data-portal-sub="udforsk">1. Udforsk alle 60 ord</button>
-                    <button type="button" class="os-pill ${portalSubTab === 'baneA' ? 'active' : ''}" data-portal-sub="baneA">2. Hvilken vej gik ordet? (8)</button>
-                    <button type="button" class="os-pill ${portalSubTab === 'baneB' ? 'active' : ''}" data-portal-sub="baneB">3. Byg broen (6)</button>
+                    <button type="button" class="os-pill ${portalSubTab === 'baneA' ? 'active' : ''}" data-portal-sub="baneA">2. Mærk kraften i ordet (8 ord)</button>
+                    <button type="button" class="os-pill ${portalSubTab === 'baneB' ? 'active' : ''}" data-portal-sub="baneB">3. Byg broen (8)</button>
                     <button type="button" class="os-pill ${portalSubTab === 'baneC' ? 'active' : ''}" data-portal-sub="baneC">4. Ordbogs-detektiv (5)</button>
-                    <button type="button" class="os-pill ${portalSubTab === 'forsoeg' ? 'active' : ''}" data-portal-sub="forsoeg" style="border-color:rgba(251,191,36,0.45); color:#fde68a;">Forsøg på »holde«: A vs. B</button>
                 </div>
 
                 ${subBody}
@@ -1975,10 +1950,15 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
         if (p0 === 'ordbog' || p0 === 'trin3') {
             activeStep = 'trin3';
             const subLower = p1.toLowerCase();
-            if (subLower === 'banea') portalSubTab = 'baneA';
+            if (subLower === 'banea' || subLower === 'forsoeg' || subLower === 'kraft') {
+                portalSubTab = 'baneA';
+                if (p2) {
+                    const foundW = ORD_ORDBOG_VAERKSTED.kraftOrd.findIndex(w => w.id === p2.toLowerCase() || w.ord.toLowerCase() === p2.toLowerCase());
+                    if (foundW >= 0) { baWordIdx = foundW; baIdx = 0; baChoice = null; baScore = 0; baDone = false; }
+                }
+            }
             else if (subLower === 'baneb') portalSubTab = 'baneB';
             else if (subLower === 'banec') portalSubTab = 'baneC';
-            else if (subLower === 'forsoeg') portalSubTab = 'forsoeg';
             else portalSubTab = 'udforsk';
             if (portalSubTab === 'udforsk' && p2) {
                 portalOpenLemma = p2;
@@ -2027,9 +2007,9 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
 
             <!-- Hero -->
             <div class="os-card" style="padding-bottom:1.1rem;">
-                <span class="os-hero-badge">Søsterflade · 60 højfrekvente verber</span>
+                <span class="os-hero-badge">Søsterflade · 60 kropslige kerneverber</span>
                 <h1 class="os-h1">Ord og min sansning af verden</h1>
-                <p class="os-sub">Oplev hvordan danske ord mærkes i kroppen — fra retning, kraft og blik i 12 sansefelter til partikelverber og direkte bro til Den Danske Ordbog.</p>
+                <p class="os-sub">Hvorfor kan man både »holde en kop«, »holde fest« og »tygge på en idé«? Opdag den kropslige kraft bag 60 danske kerneverber — og se hvordan ét fysisk greb åbner hele ordbogen.</p>
             </div>
 
             <!-- Tretrins-sti -->
@@ -2422,17 +2402,20 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
         const trin3SubEl = wrap.querySelector('#os-trin3-sub-da');
         if (trin3VideoEl && trin3SubEl) {
             const daCues = [
-                [0, 6.8, 'Når du slår et almindeligt dansk udsagnsord op i ordbogen, ser du ofte 3 til 5 helt forskellige betydninger.'],
-                [6.8, 12.2, 'At lære dem udenad føles som rent gætværk — men der findes faktisk et fast visuelt mønster.'],
-                [12.2, 21.0, 'Tag en konkret fysisk handling som »gribe«. Herfra vandrer ordbogs-betydningerne ad tre forudsigelige stier.'],
-                [21.0, 26.8, 'Sti 1 (Metafor) springer fra fysiske ting over i den usynlige verden af tanker og tid.'],
-                [26.8, 37.2, 'Du starter med »hun griber bolden« — men grebet flytter ind i tanken og bliver til »hun griber chancen«.'],
-                [37.2, 43.8, 'Sti 2 (Metonymi) bliver i præcis den samme fysiske scene, men én kropsdel står for hele handlingen.'],
-                [43.8, 51.4, 'Som i »at holde øje med kufferten« — her står øjet bogstaveligt talt for hele din opmærksomhed.'],
-                [51.4, 57.5, 'Sti 3 (Meronymi) zoomer ind og deler handlingen op i synlige fysiske trin i slowmotion.'],
-                [57.5, 69.0, 'Ord som »at kaste« eller »at røre« deles op i deres synlige dele: et sving med armen, eller let fingerspids-kontakt.'],
-                [69.0, 79.4, 'Så enhver ny ordbogs-betydning er enten et spring til en ny verden, en nabo i samme scene, eller handlingens trin i slowmotion.'],
-                [79.4, 94.0, 'Og den store ordbogsartikel for »gribe« er ikke tilfældige gloser — det er én fysisk kropshandling, kortlagt visuelt for dig.']
+                [0, 4.5, 'På dansk giver et udsagnsord som »holde« helt mening, når man holder en kop.'],
+                [4.5, 11.6, 'Så viser ordbogen 10 helt forskellige betydninger: bussen holder, isen holder, vi holder fest —'],
+                [11.6, 18.2, 'det virker umuligt at lære udenad. Men alle 10 betydninger vokser ud af fire enkle fysiske kræfter,'],
+                [18.2, 25.2, 'der starter i ét håndgreb. Kraft 1 er at holde ting sammen — grebet om koppen bliver til'],
+                [25.2, 31.6, 'at holde en fest sammen i tid (»holde fest«) eller holde et løfte intakt (»holde et løfte«).'],
+                [31.6, 37.6, 'Kraft 2 stopper bevægelse. Hvordan stopper et greb en bus? Tænk på at trække hårdt tilbage i'],
+                [37.6, 43.8, 'en hests tøjler. Den bremse-kraft giver os »bussen holder« og »holde mund« — at stoppe med at tale.'],
+                [43.8, 49.4, 'Kraft 3 modstår pres oppefra. Et stærkt greb giver ikke efter — og det skaber direkte'],
+                [49.4, 56.2, '»isen holder« og »aftalen holder«. Kraft 4 holder ting tæt i din varetægt.'],
+                [56.2, 61.0, 'Det du passer på, hører til din husholdning — som »holde husdyr« og »holde avis«.'],
+                [61.0, 67.8, 'Den samme kropslige logik åbner andre danske verber: at tygge brød bliver til at tænke langsomt over en idé —'],
+                [67.8, 73.2, '»tygge på en idé«. At gribe en bold bliver til at fange en mulighed — »gribe chancen«.'],
+                [73.2, 78.6, 'Ordbogsartikler er ikke tilfældige lister. De er levende, fysiske historier forankret i din egen krop.'],
+                [78.6, 88.0, 'Når du først mærker den fysiske kraft, hænger ordet fast. Dyk ned i Trin 3 og mærk det selv!']
             ];
             trin3VideoEl.ontimeupdate = () => {
                 const t = trin3VideoEl.currentTime;
@@ -2445,19 +2428,6 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
         wrap.querySelectorAll('[data-portal-sub]').forEach(btn => {
             btn.onclick = () => { portalSubTab = btn.getAttribute('data-portal-sub'); render(); };
         });
-        wrap.querySelectorAll('[data-proto-var]').forEach(btn => {
-            btn.onclick = () => { protoVariant = btn.getAttribute('data-proto-var'); render(); };
-        });
-        wrap.querySelectorAll('[data-proto-a-opt]').forEach(btn => {
-            btn.onclick = () => { if (protoAChoice === null) { protoAChoice = parseInt(btn.getAttribute('data-proto-a-opt'), 10); render(); } };
-        });
-        const protoAReset = wrap.querySelector('#os-proto-a-reset');
-        if (protoAReset) protoAReset.onclick = () => { protoAChoice = null; render(); };
-        wrap.querySelectorAll('[data-proto-b-opt]').forEach(btn => {
-            btn.onclick = () => { if (protoBChoice === null) { protoBChoice = btn.getAttribute('data-proto-b-opt'); render(); } };
-        });
-        const protoBReset = wrap.querySelector('#os-proto-b-reset');
-        if (protoBReset) protoBReset.onclick = () => { protoBChoice = null; render(); };
         wrap.querySelectorAll('[data-portal-branch]').forEach(btn => {
             btn.onclick = () => { portalActiveBranch = btn.getAttribute('data-portal-branch'); render(); };
         });
@@ -2480,22 +2450,41 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
             btn.onclick = () => speakSansningDanish(btn.getAttribute('data-portal-speak'));
         });
 
-        // Bane A wiring
+        // Bane A (Spor C: Mærk kraften i ordet) wiring
+        wrap.querySelectorAll('[data-ba-word]').forEach(btn => {
+            btn.onclick = () => {
+                const idx = parseInt(btn.getAttribute('data-ba-word'), 10);
+                if (!Number.isNaN(idx) && idx !== baWordIdx) {
+                    baWordIdx = idx;
+                    baIdx = 0; baChoice = null; baScore = 0; baDone = false;
+                    render();
+                }
+            };
+        });
         wrap.querySelectorAll('[data-ba-opt]').forEach(btn => {
             btn.onclick = () => {
                 if (baChoice !== null) return;
+                const curWord = ORD_ORDBOG_VAERKSTED.kraftOrd[baWordIdx] || ORD_ORDBOG_VAERKSTED.kraftOrd[0];
                 baChoice = btn.getAttribute('data-ba-opt');
-                if (baChoice === ORD_ORDBOG_VAERKSTED.baneA[baIdx].svar) baScore++;
+                if (baChoice === curWord.opgaver[baIdx].svar) baScore++;
                 render();
             };
         });
         const baNext = wrap.querySelector('#os-ba-next');
         if (baNext) baNext.onclick = () => {
-            if (baIdx < ORD_ORDBOG_VAERKSTED.baneA.length - 1) { baIdx++; baChoice = null; } else { baDone = true; }
+            const curWord = ORD_ORDBOG_VAERKSTED.kraftOrd[baWordIdx] || ORD_ORDBOG_VAERKSTED.kraftOrd[0];
+            if (baIdx < curWord.opgaver.length - 1) { baIdx++; baChoice = null; }
+            else { baDone = true; baCompletedWords.add(curWord.id); }
             render();
         };
         const baRetry = wrap.querySelector('#os-ba-retry');
         if (baRetry) baRetry.onclick = () => { baIdx = 0; baChoice = null; baScore = 0; baDone = false; render(); };
+        const baNextWord = wrap.querySelector('#os-ba-next-word');
+        if (baNextWord) baNextWord.onclick = () => {
+            baWordIdx = (baWordIdx + 1) % ORD_ORDBOG_VAERKSTED.kraftOrd.length;
+            baIdx = 0; baChoice = null; baScore = 0; baDone = false;
+            render();
+        };
 
         // Bane B wiring
         wrap.querySelectorAll('[data-bb-opt]').forEach(btn => {

@@ -64,7 +64,7 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
             font-family: 'Inter', system-ui, -apple-system, sans-serif;
             box-sizing: border-box;
             width: 100%;
-            overflow-x: hidden;
+            overflow-x: clip;
         }
         .sang-juletrae-view [dir="rtl"] {
             text-align: right;

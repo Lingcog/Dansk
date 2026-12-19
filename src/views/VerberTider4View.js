@@ -1,22 +1,19 @@
 import { getTranslation, getLang } from '../utils/i18n.js';
 import { renderDsIcon } from '../utils/designSystemIcons.js';
-import { getActiveVerbNuance, applyVerbNuance } from '../components/DesignSystemToggle.js';
 
 /**
- * VerberTider4View - Flade 1: De 4 Bøjningsformer (Nutid, Datid, Førnutid, Førdatid)
- * Bygget op som Adverbier-fladerne med:
- *  - Statisk 4-linjers master-diagram, hvor den valgte tids linje lyser op
- *  - Fane 1: Aha-værkstedet (Kameravinklen [Film vs. Polaroid & Høflighed], Sporhundene, De 4 Minimale Par)
- *  - Fane 2: Træningsbane 1 – Kameravinklen Først (Uden tidsord!)
- *  - Fane 3: Træningsbane 2 – Sporhunds-Detektiven (Tidsord som sporhunde)
- *  - Fane 4: Træningsbane 3 – Den Afslørende Kontrast (Minimale Par & Sætningsbygger)
+ * VerberTider4View - Del 1: De 4 tider (Nu · Før · Bro til nu · Før-før)
+ * Nordisk @sansning-design (skifer & petrol), skjult ? Hvorfor?-regel,
+ * 1-opgave-ad-gangen med nul svar-læk og error-mirroring i tidsdiagrammet.
  */
 export function renderVerberTider4View(container, navigateFn, extraData = {}) {
     container.innerHTML = '';
-    applyVerbNuance(getActiveVerbNuance());
+    if (document.body) document.body.removeAttribute('data-verb-nuance');
 
     const viewContainer = document.createElement('div');
     viewContainer.className = 'view-container verber-tider4-view';
+
+    const audioSvg = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>`;
 
     function speakDanish(text) {
         if (!('speechSynthesis' in window) || !text) return;
@@ -30,137 +27,187 @@ export function renderVerberTider4View(container, navigateFn, extraData = {}) {
     const style = document.createElement('style');
     style.textContent = `
         .verber-tider4-view {
-            max-width: 1120px;
+            max-width: 1020px;
             margin: 0 auto;
-            padding: 1rem 1.15rem 4.5rem;
-            color: #f8fafc;
-            font-family: var(--vp-font-family, 'Outfit', sans-serif);
+            padding: 1.25rem 1rem 4.5rem;
+            color: #e2e8f0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif;
+            -webkit-font-smoothing: antialiased;
         }
-        .vt4-top-bar {
+        .vt4-nav-card {
+            background: #151a21;
+            border: 1px solid rgba(203, 213, 225, 0.13);
+            border-radius: 14px;
+            padding: 0.6rem 0.85rem;
+            margin-bottom: 1rem;
             display: flex;
-            justify-content: space-between;
             align-items: center;
-            gap: 0.75rem;
+            justify-content: space-between;
             flex-wrap: wrap;
-            margin-bottom: 1.1rem;
+            gap: 0.5rem;
         }
-        .vt4-back-btn {
-            background: rgba(21, 6, 8, 0.88);
-            border: 1.5px solid #6B1F26;
-            color: #ffffff;
-            padding: 0.5rem 1rem;
-            border-radius: 10px;
+        .vt4-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: #1a212b;
+            border: 1px solid rgba(203, 213, 225, 0.16);
+            color: #cbd5e1;
+            border-radius: 999px;
+            padding: 0.4rem 0.88rem;
+            font-size: 0.82rem;
             font-weight: 700;
-            font-size: 0.88rem;
             cursor: pointer;
-            transition: all 0.18s ease;
+            transition: border-color 0.16s ease, background 0.16s ease, color 0.16s ease;
         }
-        .vt4-back-btn:hover {
-            border-color: #f87171;
-            background: rgba(56, 20, 25, 0.92);
+        .vt4-pill:hover { border-color: #4c9ba6; color: #f8fafc; }
+        .vt4-pill.active {
+            background: #f8fafc;
+            color: #0f172a;
+            border-color: #f8fafc;
         }
+        .vt4-pill.primary {
+            background: #2b6e78;
+            border-color: #4c9ba6;
+            color: #ffffff;
+        }
+        .vt4-pill.primary:hover { background: #35838f; }
         .vt4-hero {
-            text-align: center;
-            margin-bottom: 1.4rem;
+            background: #151a21;
+            border: 1px solid rgba(203, 213, 225, 0.13);
+            border-radius: 16px;
+            padding: 1.25rem 1.4rem;
+            margin-bottom: 1rem;
+        }
+        .vt4-hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.22rem 0.7rem;
+            border-radius: 999px;
+            background: rgba(43, 110, 120, 0.24);
+            border: 1px solid rgba(76, 155, 166, 0.45);
+            color: #7ec4ce;
+            font-size: 0.72rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            margin-bottom: 0.5rem;
         }
         .vt4-hero h1 {
-            font-size: 2.05rem;
-            font-weight: 900;
-            color: #ffffff !important;
-            margin: 0.3rem 0 0.45rem;
+            font-size: clamp(1.4rem, 2.6vw, 1.85rem);
+            font-weight: 800;
+            color: #f8fafc;
+            margin: 0 0 0.3rem;
+            letter-spacing: -0.02em;
         }
         .vt4-hero p {
-            color: #fecaca;
-            font-size: 0.98rem;
-            max-width: 760px;
-            margin: 0 auto;
+            color: #94a3b8;
+            font-size: 0.93rem;
+            max-width: 68ch;
+            margin: 0;
             line-height: 1.5;
         }
         .vt4-tabs-nav {
             display: flex;
-            gap: 0.55rem;
+            gap: 0.45rem;
             flex-wrap: wrap;
-            justify-content: center;
-            margin-bottom: 1.5rem;
-        }
-        .vt4-tab-btn {
-            background: rgba(24, 10, 13, 0.88);
-            border: 1.5px solid #6B1F26;
-            color: #fecaca;
-            padding: 0.65rem 1.15rem;
-            border-radius: 12px;
-            font-weight: 800;
-            font-size: 0.9rem;
-            cursor: pointer;
-            transition: all 0.2s ease;
-        }
-        .vt4-tab-btn:hover {
-            border-color: #f87171;
-            color: #ffffff;
-        }
-        .vt4-tab-btn.active {
-            background: linear-gradient(135deg, #ef4444, #b91c1c);
-            border-color: #fde68a;
-            color: #ffffff;
-            box-shadow: 0 6px 18px rgba(239, 68, 68, 0.35);
+            margin-bottom: 1rem;
         }
         .vt4-card {
-            background: rgba(15, 23, 42, 0.92);
-            border: 1.5px solid rgba(248, 113, 113, 0.3);
-            border-radius: 20px;
-            padding: 1.35rem;
-            margin-bottom: 1.35rem;
-            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+            background: #151a21;
+            border: 1px solid rgba(203, 213, 225, 0.14);
+            border-radius: 16px;
+            padding: 1.25rem 1.35rem;
+            margin-bottom: 1rem;
+        }
+        .vt4-diagram-wrap {
+            background: #0f141b;
+            border: 1px solid rgba(203, 213, 225, 0.12);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: border-color 0.22s ease, box-shadow 0.22s ease;
+        }
+        .vt4-diagram-wrap.vt4-flash {
+            border-color: #fbbf24;
+            box-shadow: 0 0 0 3px rgba(251, 191, 36, 0.22);
+        }
+        .vt4-q-box {
+            background: #0f141b;
+            border: 1px solid rgba(203, 213, 225, 0.14);
+            border-radius: 14px;
+            padding: 1.15rem 1.25rem;
+        }
+        .vt4-q-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            font-size: 0.76rem;
+            font-weight: 800;
+            color: #94a3b8;
+            margin-bottom: 0.55rem;
         }
         .vt4-opt-btn {
-            background: rgba(30, 41, 59, 0.85);
-            border: 1.5px solid rgba(148, 163, 184, 0.32);
+            background: #1a212b;
+            border: 1.5px solid rgba(203, 213, 225, 0.18);
             color: #f8fafc;
-            padding: 0.68rem 1rem;
+            padding: 0.78rem 1rem;
             border-radius: 11px;
-            font-weight: 800;
-            font-size: 0.9rem;
+            font-weight: 700;
+            font-size: 0.94rem;
             cursor: pointer;
-            transition: all 0.18s ease;
+            transition: border-color 0.16s ease, background 0.16s ease;
             text-align: left;
+            width: 100%;
         }
         .vt4-opt-btn:hover:not(:disabled) {
-            border-color: #fde68a;
-            transform: translateY(-1px);
+            border-color: #4c9ba6;
+            background: #1f2937;
         }
+        .vt4-opt-btn:disabled { cursor: default; }
         .vt4-opt-btn.correct {
-            background: rgba(22, 163, 74, 0.28);
+            background: rgba(22, 163, 74, 0.22);
             border-color: #4ade80;
             color: #ffffff;
         }
         .vt4-opt-btn.wrong {
-            background: rgba(220, 38, 38, 0.28);
+            background: rgba(220, 38, 38, 0.18);
             border-color: #f87171;
             color: #fecaca;
         }
     `;
     viewContainer.appendChild(style);
 
-    // Top Bar
+    // Top Bar + visuel sti
     const topBar = document.createElement('div');
-    topBar.className = 'vt4-top-bar';
-    const backBtn = document.createElement('button');
-    backBtn.className = 'vt4-back-btn';
-    backBtn.innerHTML = `← Tilbage til Verber-oversigten`;
-    backBtn.onclick = () => navigateFn('verber_grammatik');
-    topBar.appendChild(backBtn);
+    topBar.className = 'vt4-nav-card';
+    topBar.innerHTML = `
+        <div style="display:flex; gap:0.4rem; flex-wrap:wrap; align-items:center;">
+            <button type="button" class="vt4-pill" data-nav="verber_grammatik">← Oversigt</button>
+            <button type="button" class="vt4-pill active">1. De 4 tider</button>
+            <span style="color:#64748b; font-size:0.8rem;">→</span>
+            <button type="button" class="vt4-pill" data-nav="verber_har_er">2. Har eller er?</button>
+            <span style="color:#64748b; font-size:0.8rem;">→</span>
+            <button type="button" class="vt4-pill" data-nav="verber_kraft_hvile">3. Ro eller handling?</button>
+            <span style="color:#64748b; font-size:0.8rem;">→</span>
+            <button type="button" class="vt4-pill" data-nav="verber_ligger_og_laeser">4. I gang</button>
+        </div>
+    `;
+    topBar.querySelectorAll('[data-nav]').forEach(b => {
+        b.onclick = () => navigateFn(b.dataset.nav);
+    });
     viewContainer.appendChild(topBar);
 
     // Hero
     const hero = document.createElement('div');
     hero.className = 'vt4-hero';
     hero.innerHTML = `
-        <div style="display:inline-flex; align-items:center; gap:0.4rem; padding:0.28rem 0.85rem; border-radius:999px; background:rgba(251,191,36,0.16); border:1px solid rgba(251,191,36,0.45); color:#fde68a; font-size:0.76rem; font-weight:900; text-transform:uppercase;">
-            Del 1 • De 4 tider på dansk
-        </div>
-        <h1>Nutid • Datid • Førnutid • Førdatid</h1>
+        <span class="vt4-hero-badge">Del 1 · De 4 tider på dansk</span>
+        <h1>Nu · Før · Bro til nu · Før-før</h1>
         <p>
-            Lær hvornår du bruger de 4 tider, hvilke tidsord der hjælper dig, og hvad forskellen betyder.
+            Mærk forskellen på <strong>nutid</strong>, <strong>datid</strong>, <strong>førnutid</strong> og <strong>førdatid</strong> — gennem tidsdiagrammet, tidsord og korte hverdagssituationer.
         </p>
     `;
     viewContainer.appendChild(hero);
@@ -360,10 +407,10 @@ export function renderVerberTider4View(container, navigateFn, extraData = {}) {
 
     // Tabs
     const tabs = [
-        { id: 'aha', label: '1. Overblik & Eksempler' },
-        { id: 'kamera', label: '2. Øvelse 1: Vælg den rigtige tid' },
-        { id: 'sporhunde', label: '3. Øvelse 2: Find tidsordet' },
-        { id: 'duel', label: '4. Øvelse 3: Se forskellen' }
+        { id: 'aha', label: '1. Overblik & eksempler' },
+        { id: 'kamera', label: '2. Vælg den rigtige tid (6)' },
+        { id: 'sporhunde', label: '3. Find tidsordet (6)' },
+        { id: 'duel', label: '4. Se forskellen (4)' }
     ];
 
     let currentTab = (extraData && extraData.subPath && tabs.some(t => t.id === extraData.subPath))
@@ -386,7 +433,8 @@ export function renderVerberTider4View(container, navigateFn, extraData = {}) {
         nav.innerHTML = '';
         tabs.forEach(t => {
             const b = document.createElement('button');
-            b.className = `vt4-tab-btn ${currentTab === t.id ? 'active' : ''}`;
+            b.type = 'button';
+            b.className = `vt4-pill ${currentTab === t.id ? 'active' : ''}`;
             b.textContent = t.label;
             b.onclick = () => switchTab(t.id);
             nav.appendChild(b);
@@ -400,69 +448,70 @@ export function renderVerberTider4View(container, navigateFn, extraData = {}) {
     }
 
     // =========================================================================
-    // FANE 1: AHA-VÆRKSTEDET
+    // FANE 1: OVERBLIK & EKSEMPLER (med skjult ? Hvorfor? som default)
     // =========================================================================
     function renderTabAha(parent) {
         let selTense = 'foernutid';
+        let showWhy = false;
         let selPairIdx = 0;
 
         const TENSE_INFO = {
             nutid: {
-                badge: '1. NUTID • Sker lige nu (eller som vane)',
+                badge: '1. Nu (Nutid) · Sker lige nu eller som vane',
                 color: '#38bdf8',
                 metaphor: 'Tæt på her og nu',
-                rule: 'Brug nutid om det, der sker lige nu, eller noget du plejer at gøre. I en butik kan nutid ("Hvad vil du have?") dog lyde lidt hårdt.',
+                rule: 'Brug nutid om det, der sker lige nu, eller noget du plejer at gøre. I en butik kan nutid (»Hvad vil du have?«) dog lyde lidt hårdt.',
                 examples: ['Malerne maler huset lige nu.', 'Jeg bor i Danmark.', 'Hvad vil du have? (Meget direkte)']
             },
             datid: {
-                badge: '2. DATID • Fortid eller høflig afstand',
+                badge: '2. Før (Datid) · Fortid eller høflig afstand',
                 color: '#f87171',
                 metaphor: 'Fortids-film eller høflig form',
-                rule: 'Brug datid: 1) Når du fortæller om noget i fortiden ("i går"), 2) Når noget er slut ("boede i 10 år"), eller 3) Når du vil spørge høfligt ("Var der andet?").',
-                examples: ['Først gik han ind, og så så han et brev.', 'Helle boede i København i 10 år. (Nu bor hun et andet sted)', 'Var der andet? / Hvad ville du have? (Høfligt!)']
+                rule: 'Brug datid: 1) Når du fortæller om noget i fortiden (»i går«), 2) Når noget er slut (»boede i 10 år«), eller 3) Når du vil spørge høfligt (»Var der andet?«).',
+                examples: ['Først gik han ind, og så så han et brev.', 'Helle boede i København i 10 år.', 'Var der andet? / Hvad ville du have?']
             },
             foernutid: {
-                badge: '3. FØRNUTID (har / er) • Resultat lige nu',
+                badge: '3. Bro til nu (Førnutid · har / er)',
                 color: '#fbbf24',
                 metaphor: 'Vigtigt for situationen lige nu',
                 rule: 'Brug førnutid, når noget skete før, men resultatet gælder LIGE NU — eller når noget startede før og stadig fortsætter i dag.',
-                examples: ['Jeg har tabt mine nøgler! (= Jeg kan ikke låse op NU)', 'Bussen er kørt! / Nej tak, jeg har lige drukket kaffe.', 'Helle har boet i København i 10 år. (= Hun bor der stadig!)']
+                examples: ['Jeg har tabt mine nøgler!', 'Bussen er kørt!', 'Helle har boet i København i 10 år.']
             },
             foerdatid: {
-                badge: '4. FØRDATID (havde / var) • Sket før noget andet i fortiden',
+                badge: '4. Før-før (Førdatid · havde / var)',
                 color: '#c084fc',
                 metaphor: 'Før fortiden',
-                rule: 'Brug førdatid, når noget allerede var sket FØR et tidspunkt i fortiden ("Da jeg kom, var bussen kørt").',
+                rule: 'Brug førdatid, når noget allerede var sket FØR et tidspunkt i fortiden (»Da jeg kom, var bussen kørt«).',
                 examples: ['Da jeg nåede stoppestedet, var bussen kørt.', 'Han kunne ikke komme ind, for han havde tabt sine nøgler.']
             }
         };
 
         const PAIRS = [
             {
-                title: '1. Brillerne (Resultat nu vs. Fortid)',
+                title: '1. Brillerne',
                 a: 'Han har tabt sine briller.',
-                aTag: 'Førnutid (Resultat nu)',
-                aDesc: 'Han kan ikke se noget LIGE NU!',
+                aTag: 'Bro til nu (Førnutid)',
+                aDesc: 'Han mangler dem lige nu!',
                 b: 'Han tabte sine briller.',
-                bTag: 'Datid (Fortids-historie)',
+                bTag: 'Afsluttet før (Datid)',
                 bDesc: 'Det skete dengang — måske fandt han dem igen.'
             },
             {
-                title: '2. Bopæl i 10 år (Bor der stadig vs. Flyttet)',
+                title: '2. Bopæl i 10 år',
                 a: 'Helle har boet i København i 10 år.',
-                aTag: 'Førnutid (Stadig i dag)',
-                aDesc: 'Hun bor stadig i København i dag!',
+                aTag: 'Bro til nu (Førnutid)',
+                aDesc: 'Hun bor stadig i København i dag.',
                 b: 'Helle boede i København i 10 år.',
-                bTag: 'Datid (Slut)',
+                bTag: 'Afsluttet før (Datid)',
                 bDesc: 'Det er slut — nu bor hun i en anden by.'
             },
             {
-                title: '3. I butikken (Direkte vs. Høflig)',
-                a: 'Hvad vil du have? / Har du to minutter?',
-                aTag: 'Nutid (Meget direkte)',
+                title: '3. I butikken',
+                a: 'Hvad vil du have?',
+                aTag: 'Nu (Direkte)',
                 aDesc: 'Meget direkte — kan lyde lidt hårdt.',
                 b: 'Hvad ville du have? / Var der andet?',
-                bTag: 'Datid (Høflig form)',
+                bTag: 'Afstand (Høflig datid)',
                 bDesc: 'Venligt og høfligt over for kunden.'
             }
         ];
@@ -477,61 +526,74 @@ export function renderVerberTider4View(container, navigateFn, extraData = {}) {
             wrap.innerHTML = `
                 <!-- TRIN 1: DIAGRAM -->
                 <div class="vt4-card">
-                    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.6rem; margin-bottom:0.8rem;">
+                    <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:0.6rem; margin-bottom:0.8rem;">
                         <div>
-                            <span style="font-size:0.75rem; font-weight:900; color:#fde68a; text-transform:uppercase;">Trin 1 • Klik på de 4 tider herunder</span>
-                            <h2 style="margin:0.15rem 0 0; font-size:1.3rem; font-weight:900;">${info.badge}</h2>
+                            <span style="font-size:0.72rem; font-weight:800; color:${info.color}; text-transform:uppercase; letter-spacing:0.06em;">Trin 1 · Klik på de 4 tider</span>
+                            <h2 style="margin:0.15rem 0 0; font-size:1.22rem; font-weight:800; color:#f8fafc;">${info.badge}</h2>
                         </div>
-                        <div style="display:flex; gap:0.45rem; flex-wrap:wrap; align-items:center;">
-                            <button class="vt4-back-btn" id="vt4-toggle-vmode" style="border-color:#fde68a; color:#fde68a; background:rgba(30,41,59,0.95);">
-                                ${diagramVisualMode === 'scenes' ? '📐 Vis linjer' : '🎬 Vis animation'}
+                        <div style="display:flex; gap:0.4rem; flex-wrap:wrap; align-items:center;">
+                            <button type="button" class="vt4-pill" id="vt4-toggle-vmode" style="padding:0.32rem 0.72rem; font-size:0.76rem;">
+                                ${diagramVisualMode === 'scenes' ? 'Vis linjer' : 'Vis animation'}
                             </button>
-                            ${[
-                                { k: 'nutid', l: '1. Nutid', c: '#38bdf8' },
-                                { k: 'datid', l: '2. Datid', c: '#f87171' },
-                                { k: 'foernutid', l: '3. Førnutid (har/er)', c: '#fbbf24' },
-                                { k: 'foerdatid', l: '4. Førdatid (havde/var)', c: '#c084fc' }
-                            ].map(b => `
-                                <button class="vt4-back-btn" data-tense-click="${b.k}" style="border-color:${selTense === b.k ? b.c : '#475569'}; background:${selTense === b.k ? 'rgba(30,41,59,0.95)' : 'rgba(15,23,42,0.7)'}; color:${selTense === b.k ? b.c : '#cbd5e1'};">
-                                    ${b.l}
-                                </button>
-                            `).join('')}
+                            <button type="button" class="vt4-pill" id="vt4-aha-why" style="padding:0.32rem 0.72rem; font-size:0.76rem; border-color:rgba(251,191,36,0.4); color:#fde68a;">
+                                ${showWhy ? 'Skjul regel' : '? Hvorfor?'}
+                            </button>
                         </div>
                     </div>
 
-                    ${renderCurrent4LinesOrScene(selTense)}
+                    <div style="display:flex; gap:0.4rem; flex-wrap:wrap; margin-bottom:0.8rem;">
+                        ${[
+                            { k: 'nutid', l: '1. Nu (Nutid)', c: '#38bdf8' },
+                            { k: 'datid', l: '2. Før (Datid)', c: '#f87171' },
+                            { k: 'foernutid', l: '3. Bro til nu (har/er)', c: '#fbbf24' },
+                            { k: 'foerdatid', l: '4. Før-før (havde/var)', c: '#c084fc' }
+                        ].map(b => `
+                            <button type="button" class="vt4-pill ${selTense === b.k ? 'active' : ''}" data-tense-click="${b.k}">
+                                ${b.l}
+                            </button>
+                        `).join('')}
+                    </div>
 
-                    <div style="margin-top:0.9rem; background:rgba(30,41,59,0.85); border-left:4px solid ${info.color}; border-radius:12px; padding:0.9rem 1.1rem;">
-                        <div style="font-size:0.78rem; font-weight:900; color:${info.color}; text-transform:uppercase;">Kort huskeregel: ${info.metaphor}</div>
-                        <div style="font-size:0.95rem; color:#f8fafc; margin:0.25rem 0 0.6rem; line-height:1.45;">${info.rule}</div>
-                        <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+                    <div class="vt4-diagram-wrap">
+                        ${renderCurrent4LinesOrScene(selTense)}
+                    </div>
+
+                    <div style="margin-top:0.85rem; background:#0f141b; border:1px solid rgba(203,213,225,0.12); border-left:3px solid ${info.color}; border-radius:10px; padding:0.75rem 0.95rem;">
+                        <div style="display:flex; gap:0.45rem; flex-wrap:wrap; align-items:center;">
                             ${info.examples.map(ex => `
-                                <span style="background:rgba(15,23,42,0.9); border:1px solid ${info.color}; color:#ffffff; padding:0.35rem 0.7rem; border-radius:8px; font-size:0.85rem; font-weight:700;">"${ex}"</span>
+                                <button type="button" class="vt4-pill" data-speak-ex="${ex}" style="padding:0.32rem 0.72rem; font-size:0.84rem;">
+                                    ${audioSvg} <span>»${ex}«</span>
+                                </button>
                             `).join('')}
                         </div>
+                        ${showWhy ? `
+                            <div style="margin-top:0.7rem; padding-top:0.65rem; border-top:1px solid rgba(203,213,225,0.12); font-size:0.88rem; color:#cbd5e1; line-height:1.5;">
+                                <strong style="color:${info.color};">${info.metaphor}:</strong> ${info.rule}
+                            </div>
+                        ` : ''}
                     </div>
                 </div>
 
                 <!-- TRIN 2: TIDSORD SOM HJÆLPER -->
                 <div class="vt4-card">
-                    <span style="font-size:0.75rem; font-weight:900; color:#38bdf8; text-transform:uppercase;">Trin 2 • Kig efter tidsordene i sætningen</span>
-                    <h2 style="margin:0.2rem 0 0.85rem; font-size:1.3rem; font-weight:900;">Hvilke tidsord passer til Datid og Førnutid?</h2>
-                    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(310px, 1fr)); gap:1rem;">
-                        <div style="background:rgba(248,113,113,0.1); border:1.5px solid #f87171; border-radius:14px; padding:1rem;">
-                            <div style="font-size:0.78rem; font-weight:900; color:#f87171; text-transform:uppercase;">Fast tid i fortiden → Brug DATID</div>
-                            <p style="font-size:0.85rem; color:#cbd5e1; margin:0.3rem 0 0.65rem;">Tiden er helt forbi:</p>
-                            <div style="display:flex; gap:0.4rem; flex-wrap:wrap;">
+                    <span style="font-size:0.72rem; font-weight:800; color:#7ec4ce; text-transform:uppercase; letter-spacing:0.06em;">Trin 2 · Tidsordene i sætningen</span>
+                    <h2 style="margin:0.15rem 0 0.8rem; font-size:1.2rem; font-weight:800; color:#f8fafc;">Hvilke tidsord hører til Før (Datid) og Bro til nu (Førnutid)?</h2>
+                    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:0.85rem;">
+                        <div style="background:#0f141b; border:1px solid rgba(203,213,225,0.12); border-left:3px solid #f87171; border-radius:12px; padding:0.9rem 1rem;">
+                            <div style="font-size:0.76rem; font-weight:800; color:#fca5a5; text-transform:uppercase;">Fast tid i fortiden → Datid</div>
+                            <p style="font-size:0.83rem; color:#94a3b8; margin:0.25rem 0 0.6rem;">Tiden er helt afsluttet:</p>
+                            <div style="display:flex; gap:0.38rem; flex-wrap:wrap;">
                                 ${['i går', 'i morges', 'da jeg var barn', 'for tre dage siden', 'i 1998', 'kl. 14.00'].map(w => `
-                                    <span style="background:rgba(239,68,68,0.2); border:1px solid #f87171; color:#fecaca; padding:0.3rem 0.65rem; border-radius:7px; font-size:0.82rem; font-weight:800;">${w}</span>
+                                    <span style="background:#1a212b; border:1px solid rgba(248,113,113,0.3); color:#e2e8f0; padding:0.25rem 0.6rem; border-radius:8px; font-size:0.8rem; font-weight:700;">${w}</span>
                                 `).join('')}
                             </div>
                         </div>
-                        <div style="background:rgba(251,191,36,0.1); border:1.5px solid #fbbf24; border-radius:14px; padding:1rem;">
-                            <div style="font-size:0.78rem; font-weight:900; color:#fbbf24; text-transform:uppercase;">Tiden rækker op til nu → Brug FØRNUTID (har / er)</div>
-                            <p style="font-size:0.85rem; color:#cbd5e1; margin:0.3rem 0 0.65rem;">Det handler om i dag eller indtil nu:</p>
-                            <div style="display:flex; gap:0.4rem; flex-wrap:wrap;">
+                        <div style="background:#0f141b; border:1px solid rgba(203,213,225,0.12); border-left:3px solid #fbbf24; border-radius:12px; padding:0.9rem 1rem;">
+                            <div style="font-size:0.76rem; font-weight:800; color:#fde68a; text-transform:uppercase;">Rækker op til nu → Førnutid (har / er)</div>
+                            <p style="font-size:0.83rem; color:#94a3b8; margin:0.25rem 0 0.6rem;">Det handler om i dag eller indtil nu:</p>
+                            <div style="display:flex; gap:0.38rem; flex-wrap:wrap;">
                                 ${['i dag', 'i år', 'allerede', 'lige', 'i mange år (og stadig)', 'aldrig / nogensinde'].map(w => `
-                                    <span style="background:rgba(245,158,11,0.2); border:1px solid #fbbf24; color:#fde68a; padding:0.3rem 0.65rem; border-radius:7px; font-size:0.82rem; font-weight:800;">${w}</span>
+                                    <span style="background:#1a212b; border:1px solid rgba(251,191,36,0.3); color:#e2e8f0; padding:0.25rem 0.6rem; border-radius:8px; font-size:0.8rem; font-weight:700;">${w}</span>
                                 `).join('')}
                             </div>
                         </div>
@@ -540,52 +602,46 @@ export function renderVerberTider4View(container, navigateFn, extraData = {}) {
 
                 <!-- TRIN 3: SAMMENLIGN TO SÆTNINGER -->
                 <div class="vt4-card" style="margin-bottom:0;">
-                    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.6rem; margin-bottom:0.85rem;">
+                    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.6rem; margin-bottom:0.8rem;">
                         <div>
-                            <span style="font-size:0.75rem; font-weight:900; color:#4ade80; text-transform:uppercase;">Trin 3 • Se forskellen på betydningen</span>
-                            <h2 style="margin:0.15rem 0 0; font-size:1.3rem; font-weight:900;">To næsten ens sætninger — men forskellig betydning</h2>
+                            <span style="font-size:0.72rem; font-weight:800; color:#4ade80; text-transform:uppercase; letter-spacing:0.06em;">Trin 3 · Se forskellen på betydningen</span>
+                            <h2 style="margin:0.15rem 0 0; font-size:1.2rem; font-weight:800; color:#f8fafc;">To næsten ens sætninger — forskellig betydning</h2>
                         </div>
-                        <div style="display:flex; gap:0.45rem; flex-wrap:wrap;">
+                        <div style="display:flex; gap:0.4rem; flex-wrap:wrap;">
                             ${PAIRS.map((p, idx) => `
-                                <button class="vt4-back-btn" data-pair-idx="${idx}" style="border-color:${selPairIdx === idx ? '#fde68a' : '#475569'}; color:${selPairIdx === idx ? '#fde68a' : '#cbd5e1'};">
-                                    ${p.title.split('(')[0]}
+                                <button type="button" class="vt4-pill ${selPairIdx === idx ? 'active' : ''}" data-pair-idx="${idx}" style="padding:0.32rem 0.72rem; font-size:0.78rem;">
+                                    ${p.title}
                                 </button>
                             `).join('')}
                         </div>
                     </div>
-                    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(310px, 1fr)); gap:1rem;">
-                        <div style="background:rgba(251,191,36,0.1); border:1.5px solid #fbbf24; border-radius:14px; padding:1rem;">
-                            <div style="font-size:0.74rem; font-weight:900; color:#fbbf24; text-transform:uppercase;">${pair.aTag}</div>
-                            <div style="font-size:1.18rem; font-weight:900; color:#ffffff; margin:0.3rem 0;">"${pair.a}"</div>
-                            <div style="font-size:0.88rem; color:#fde68a;">➔ ${pair.aDesc}</div>
+                    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:0.85rem;">
+                        <div style="background:#0f141b; border:1px solid rgba(203,213,225,0.12); border-left:3px solid #fbbf24; border-radius:12px; padding:0.9rem 1rem;">
+                            <div style="font-size:0.72rem; font-weight:800; color:#fde68a; text-transform:uppercase;">${pair.aTag}</div>
+                            <div style="font-size:1.06rem; font-weight:800; color:#f8fafc; margin:0.28rem 0;">»${pair.a}«</div>
+                            <div style="font-size:0.85rem; color:#94a3b8;">→ ${pair.aDesc}</div>
                         </div>
-                        <div style="background:rgba(248,113,113,0.1); border:1.5px solid #f87171; border-radius:14px; padding:1rem;">
-                            <div style="font-size:0.74rem; font-weight:900; color:#f87171; text-transform:uppercase;">${pair.bTag}</div>
-                            <div style="font-size:1.18rem; font-weight:900; color:#ffffff; margin:0.3rem 0;">"${pair.b}"</div>
-                            <div style="font-size:0.88rem; color:#fecaca;">➔ ${pair.bDesc}</div>
+                        <div style="background:#0f141b; border:1px solid rgba(203,213,225,0.12); border-left:3px solid #f87171; border-radius:12px; padding:0.9rem 1rem;">
+                            <div style="font-size:0.72rem; font-weight:800; color:#fca5a5; text-transform:uppercase;">${pair.bTag}</div>
+                            <div style="font-size:1.06rem; font-weight:800; color:#f8fafc; margin:0.28rem 0;">»${pair.b}«</div>
+                            <div style="font-size:0.85rem; color:#94a3b8;">→ ${pair.bDesc}</div>
                         </div>
                     </div>
                 </div>
             `;
 
             const vToggle = wrap.querySelector('#vt4-toggle-vmode');
-            if (vToggle) {
-                vToggle.onclick = () => {
-                    diagramVisualMode = diagramVisualMode === 'lines' ? 'scenes' : 'lines';
-                    draw();
-                };
-            }
+            if (vToggle) vToggle.onclick = () => { diagramVisualMode = diagramVisualMode === 'lines' ? 'scenes' : 'lines'; draw(); };
+            const whyBtn = wrap.querySelector('#vt4-aha-why');
+            if (whyBtn) whyBtn.onclick = () => { showWhy = !showWhy; draw(); };
             wrap.querySelectorAll('[data-tense-click]').forEach(el => {
-                el.onclick = () => {
-                    selTense = el.dataset.tenseClick;
-                    draw();
-                };
+                el.onclick = () => { selTense = el.dataset.tenseClick; draw(); };
             });
             wrap.querySelectorAll('[data-pair-idx]').forEach(el => {
-                el.onclick = () => {
-                    selPairIdx = Number(el.dataset.pairIdx);
-                    draw();
-                };
+                el.onclick = () => { selPairIdx = Number(el.dataset.pairIdx); draw(); };
+            });
+            wrap.querySelectorAll('[data-speak-ex]').forEach(el => {
+                el.onclick = () => speakDanish(el.dataset.speakEx);
             });
         }
 
@@ -593,328 +649,486 @@ export function renderVerberTider4View(container, navigateFn, extraData = {}) {
     }
 
     // =========================================================================
-    // FANE 2: TRÆNINGSBANE 1 – KAMERAVINKLEN FØRST (UDEN TIDSORD!)
+    // FANE 2: VÆLG DEN RIGTIGE TID (1 opgave ad gangen · nul svar-læk · error-mirroring)
     // =========================================================================
     function renderTabKamera(parent) {
         const QUESTIONS = [
             {
-                situation: '1. Du står foran din låste dør og kan ikke finde dine nøgler. Hvad siger du?',
-                sentence: '"Jeg kan ikke komme ind, for jeg ___ mine nøgler!"',
+                situation: 'Du står foran din låste dør og kan ikke finde dine nøgler:',
+                sentence: 'Jeg kan ikke komme ind, for jeg ____ mine nøgler!',
+                speak: 'Jeg kan ikke komme ind, for jeg har tabt mine nøgler!',
                 options: [
-                    { text: 'har tabt (Førnutid – resultat nu)', tense: 'foernutid', correct: true },
-                    { text: 'tabte (Datid – fortid)', tense: 'datid', correct: false }
+                    { text: 'har tabt', tense: 'foernutid', correct: true },
+                    { text: 'tabte', tense: 'datid', correct: false }
                 ],
-                explain: 'Du står ved døren LIGE NU uden nøgler → Førnutid (har tabt).'
+                targetTense: 'foernutid',
+                explain: 'Du står ved døren LIGE NU uden nøgler — resultatet gælder nu → førnutid (har tabt).'
             },
             {
-                situation: '2. Du arbejder i et bageri og vil spørge kunden høfligt:',
-                sentence: '"Værsgo, her er rugbrødet. ___ der andet?"',
+                situation: 'Du arbejder i et bageri og vil spørge kunden høfligt:',
+                sentence: 'Værsgo, her er rugbrødet. ____ der andet?',
+                speak: 'Værsgo, her er rugbrødet. Var der andet?',
                 options: [
-                    { text: 'Er (Nutid – meget direkte)', tense: 'nutid', correct: false },
-                    { text: 'Var (Datid – høflig form)', tense: 'datid', correct: true }
+                    { text: 'Er', tense: 'nutid', correct: false },
+                    { text: 'Var', tense: 'datid', correct: true }
                 ],
-                explain: 'På dansk bruger vi datid ("Var der andet? / Hvad ville du have?") for at være høflige.'
+                targetTense: 'datid',
+                explain: 'På dansk bruger vi datid (»Var der andet? / Hvad ville du have?«) for at lyde venlige og høflige.'
             },
             {
-                situation: '3. Du fortæller om noget, der skete i går på gaden:',
-                sentence: '"Først åbnede han døren, så kiggede han ud, og pludselig ___ han en mand."',
+                situation: 'Du fortæller om noget, der skete i går på gaden:',
+                sentence: 'Først åbnede han døren, så kiggede han ud, og pludselig ____ han en mand.',
+                speak: 'Først åbnede han døren, så kiggede han ud, og pludselig så han en mand.',
                 options: [
-                    { text: 'har set (Førnutid)', tense: 'foernutid', correct: false },
-                    { text: 'så (Datid – historie i fortiden)', tense: 'datid', correct: true }
+                    { text: 'har set', tense: 'foernutid', correct: false },
+                    { text: 'så', tense: 'datid', correct: true }
                 ],
-                explain: 'Når du fortæller en historie i fortiden ("Først..., så..."), bruger du Datid (så).'
+                targetTense: 'datid',
+                explain: 'Når du fortæller en afsluttet historie i fortiden (»Først…, så…«), bruger du datid (så).'
             },
             {
-                situation: '4. En kollega spørger, om du vil have kaffe. Du er ikke tørstig og siger nej tak:',
-                sentence: '"Nej tak, jeg ___ kaffe!"',
+                situation: 'En kollega spørger, om du vil have kaffe. Du siger pænt nej tak:',
+                sentence: 'Nej tak, jeg ____ lige kaffe.',
+                speak: 'Nej tak, jeg har lige drukket kaffe.',
                 options: [
-                    { text: 'har drukket (Førnutid – resultat nu)', tense: 'foernutid', correct: true },
-                    { text: 'drak (Datid)', tense: 'datid', correct: false }
+                    { text: 'har drukket', tense: 'foernutid', correct: true },
+                    { text: 'drak', tense: 'datid', correct: false }
                 ],
-                explain: 'Det betyder: "Jeg behøver ikke kaffe lige nu" → Førnutid (har drukket).'
+                targetTense: 'foernutid',
+                explain: 'Det betyder: »Jeg behøver ikke kaffe lige nu« — bro til nutiden → førnutid (har drukket).'
             },
             {
-                situation: '5. Du kom for sent til toget i morges:',
-                sentence: '"Da jeg kom ned på perronen, ___ toget."',
+                situation: 'Du kom for sent til toget i morges:',
+                sentence: 'Da jeg kom ned på perronen, ____ toget allerede.',
+                speak: 'Da jeg kom ned på perronen, var toget allerede kørt.',
                 options: [
-                    { text: 'er kørt (Førnutid)', tense: 'foernutid', correct: false },
-                    { text: 'var kørt (Førdatid – sket før jeg kom)', tense: 'foerdatid', correct: true }
+                    { text: 'er kørt', tense: 'foernutid', correct: false },
+                    { text: 'var kørt', tense: 'foerdatid', correct: true }
                 ],
-                explain: 'Toget kørte FØR du kom derhen i morges → Førdatid (var kørt).'
+                targetTense: 'foerdatid',
+                explain: 'Toget kørte FØR du kom derhen i morges → før-før / førdatid (var kørt).'
             },
             {
-                situation: '6. Du kigger ud ad vinduet lige nu:',
-                sentence: '"Se! Naboen ___ sin nye bil ude på vejen."',
+                situation: 'Du kigger ud ad vinduet lige nu:',
+                sentence: 'Se! Naboen ____ sin nye bil ude på vejen.',
+                speak: 'Se! Naboen vasker sin nye bil ude på vejen.',
                 options: [
-                    { text: 'vasker (Nutid – sker lige nu)', tense: 'nutid', correct: true },
-                    { text: 'har vasket (Førnutid – færdig)', tense: 'foernutid', correct: false }
+                    { text: 'vasker', tense: 'nutid', correct: true },
+                    { text: 'har vasket', tense: 'foernutid', correct: false }
                 ],
-                explain: '"Se!" viser, at han er i gang lige nu → Nutid (vasker).'
+                targetTense: 'nutid',
+                explain: '»Se!« viser, at han er midt i det lige nu → nutid (vasker).'
             }
         ];
 
+        let qIdx = 0;
+        let choice = null;
+        let score = 0;
+        let done = false;
         let activeDiagramTense = 'foernutid';
-        const answers = {};
+        let shouldFlash = false;
 
         const wrap = document.createElement('div');
         parent.appendChild(wrap);
 
         function draw() {
+            if (done) {
+                wrap.innerHTML = `
+                    <div class="vt4-card" style="border-color:rgba(74,222,128,0.4);">
+                        <div class="vt4-q-meta">
+                            <span style="color:#86efac; text-transform:uppercase;">Øvelse gennemført</span>
+                            <span>${score} / ${QUESTIONS.length} rigtige</span>
+                        </div>
+                        <p style="margin:0 0 0.85rem; color:#e2e8f0; font-size:0.94rem;">Godt gået! Du kan nu mærke forskellen på de 4 tider ud fra selve situationen.</p>
+                        <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+                            <button type="button" class="vt4-pill" id="vt4-k-retry">Prøv igen ↻</button>
+                            <button type="button" class="vt4-pill primary" id="vt4-k-next-tab">Videre til: Find tidsordet →</button>
+                        </div>
+                    </div>
+                `;
+                wrap.querySelector('#vt4-k-retry').onclick = () => { qIdx = 0; choice = null; score = 0; done = false; draw(); };
+                wrap.querySelector('#vt4-k-next-tab').onclick = () => switchTab('sporhunde');
+                return;
+            }
+
+            const q = QUESTIONS[qIdx];
+            const isAnswered = choice !== null;
+            const isOk = isAnswered && q.options[choice].correct;
+            const correctOpt = q.options.find(o => o.correct);
+            const displaySent = isAnswered
+                ? q.sentence.replace('____', `<strong style="color:#4ade80; text-decoration:underline; text-underline-offset:3px;">${correctOpt.text}</strong>`)
+                : q.sentence.replace('____', `<span style="display:inline-block; min-width:4.5rem; border-bottom:2px solid #38bdf8; color:#7dd3fc; text-align:center;">____</span>`);
+
             wrap.innerHTML = `
                 <div class="vt4-card">
-                    <div style="font-size:0.76rem; font-weight:900; color:#fde68a; text-transform:uppercase; margin-bottom:0.4rem;">
-                        Live-Diagram • Når du svarer på en situation herunder, lyser den valgte tids linje op:
+                    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.55rem;">
+                        <span style="font-size:0.72rem; font-weight:800; color:#7ec4ce; text-transform:uppercase; letter-spacing:0.06em;">
+                            ${isAnswered ? (isOk ? 'Tidsdiagrammet bekræfter dit valg' : 'Se den rigtige tidslinje i diagrammet') : 'Tidsdiagram · Svar herunder for at se tidslinjen'}
+                        </span>
                     </div>
-                    ${renderStatic4LinesSvg(activeDiagramTense)}
+                    <div class="vt4-diagram-wrap ${shouldFlash ? 'vt4-flash' : ''}" id="vt4-k-diag">
+                        ${renderStatic4LinesSvg(activeDiagramTense)}
+                    </div>
                 </div>
 
-                <div style="display:flex; flex-direction:column; gap:1rem;">
-                    ${QUESTIONS.map((q, idx) => {
-                        const ans = answers[idx];
-                        return `
-                            <div class="vt4-card" style="margin-bottom:0;">
-                                <div style="font-size:0.82rem; font-weight:800; color:#fde68a; margin-bottom:0.25rem;">${q.situation}</div>
-                                <div style="font-size:1.18rem; font-weight:900; color:#ffffff; margin-bottom:0.85rem;">${q.sentence}</div>
-                                <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:0.65rem;">
-                                    ${q.options.map((opt, oIdx) => {
-                                        let cls = 'vt4-opt-btn';
-                                        if (ans !== undefined) {
-                                            if (opt.correct) cls += ' correct';
-                                            else if (ans === oIdx) cls += ' wrong';
-                                        }
-                                        return `<button class="${cls}" data-q="${idx}" data-o="${oIdx}" data-t="${opt.tense}">${opt.text}</button>`;
-                                    }).join('')}
+                <div class="vt4-card" style="margin-bottom:0;">
+                    <div class="vt4-q-box">
+                        <div class="vt4-q-meta">
+                            <span style="color:#fbbf24; text-transform:uppercase; letter-spacing:0.05em;">Vælg den rigtige tid</span>
+                            <span>${qIdx + 1} / ${QUESTIONS.length}</span>
+                        </div>
+                        <div style="font-size:0.88rem; color:#94a3b8; margin-bottom:0.4rem;">${q.situation}</div>
+                        <div style="font-size:1.12rem; font-weight:800; color:#f8fafc; margin-bottom:0.9rem; line-height:1.5;">»${displaySent}«</div>
+                        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:0.55rem;">
+                            ${q.options.map((opt, oIdx) => {
+                                let cls = 'vt4-opt-btn';
+                                if (isAnswered) {
+                                    if (opt.correct) cls += ' correct';
+                                    else if (choice === oIdx) cls += ' wrong';
+                                }
+                                return `<button type="button" class="${cls}" data-k-opt="${oIdx}" ${isAnswered ? 'disabled' : ''}>${opt.text}</button>`;
+                            }).join('')}
+                        </div>
+                        ${isAnswered ? `
+                            <div style="margin-top:0.85rem; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.55rem; font-size:0.88rem; color:${isOk ? '#86efac' : '#fde68a'};">
+                                <span>${isOk ? '✓ Præcis! ' : ''}${q.explain}</span>
+                                <div style="display:flex; gap:0.45rem; align-items:center;">
+                                    <button type="button" class="vt4-pill" id="vt4-k-speak">${audioSvg} <span>Lyt</span></button>
+                                    <button type="button" class="vt4-pill primary" id="vt4-k-next">${qIdx < QUESTIONS.length - 1 ? 'Næste →' : 'Se resultat →'}</button>
                                 </div>
-                                ${ans !== undefined ? `
-                                    <div style="margin-top:0.8rem; padding:0.75rem 1rem; border-radius:10px; background:rgba(15,23,42,0.85); border-left:4px solid ${q.options[ans].correct ? '#4ade80' : '#f87171'}; font-size:0.88rem; color:#e2e8f0;">
-                                        ${q.explain}
-                                    </div>
-                                ` : ''}
                             </div>
-                        `;
-                    }).join('')}
+                        ` : ''}
+                    </div>
                 </div>
             `;
 
-            wrap.querySelectorAll('[data-q]').forEach(btn => {
+            shouldFlash = false;
+
+            wrap.querySelectorAll('[data-k-opt]').forEach(btn => {
                 btn.onclick = () => {
-                    const qIdx = Number(btn.dataset.q);
-                    const oIdx = Number(btn.dataset.o);
-                    answers[qIdx] = oIdx;
-                    activeDiagramTense = btn.dataset.t;
+                    if (choice !== null) return;
+                    choice = Number(btn.dataset.kOpt);
+                    const pickedCorrect = q.options[choice].correct;
+                    if (pickedCorrect) score++;
+                    // Error-mirroring: vis altid den rigtige tidslinje, og flash blødt ved fejl
+                    activeDiagramTense = q.targetTense;
+                    shouldFlash = !pickedCorrect;
                     draw();
                 };
             });
-            const vToggle = wrap.querySelector('#vt4-toggle-vmode');
-            if (vToggle) {
-                vToggle.onclick = () => {
-                    diagramVisualMode = diagramVisualMode === 'lines' ? 'scenes' : 'lines';
+            const spkBtn = wrap.querySelector('#vt4-k-speak');
+            if (spkBtn) spkBtn.onclick = () => speakDanish(q.speak);
+            const nextBtn = wrap.querySelector('#vt4-k-next');
+            if (nextBtn) {
+                nextBtn.onclick = () => {
+                    if (qIdx < QUESTIONS.length - 1) { qIdx++; choice = null; }
+                    else { done = true; }
                     draw();
                 };
             }
-            wrap.querySelectorAll('[data-tense-click]').forEach(el => {
-                el.onclick = () => {
-                    activeDiagramTense = el.dataset.tenseClick;
-                    draw();
-                };
-            });
         }
 
         draw();
     }
 
     // =========================================================================
-    // FANE 3: TRÆNINGSBANE 2 – SPORHUNDS-DETEKTIVEN
+    // FANE 3: FIND TIDSORDET (1 opgave ad gangen · nul svar-læk · error-mirroring)
     // =========================================================================
     function renderTabSporhunde(parent) {
         const ITEMS = [
             {
-                sent: 'Jeg ___ en ny cykel i går.',
+                sent: 'Jeg ____ en ny cykel i går.',
+                speak: 'Jeg købte en ny cykel i går.',
                 clue: 'i går',
-                clueType: 'Fortid (afsluttet)',
-                opts: ['købte (Datid)', 'har købt (Førnutid)'],
+                opts: ['købte', 'har købt'],
                 correct: 0,
                 tense: 'datid',
-                note: '"I går" er helt forbi → Brug Datid (købte).'
+                note: '»I går« er helt afsluttet → brug datid (købte).'
             },
             {
-                sent: 'Jeg ___ allerede tre kopper kaffe i dag.',
-                clue: 'allerede ... i dag',
-                clueType: 'Op til nu (i dag er ikke slut)',
-                opts: ['drak (Datid)', 'har drukket (Førnutid)'],
+                sent: 'Jeg ____ allerede tre kopper kaffe i dag.',
+                speak: 'Jeg har allerede drukket tre kopper kaffe i dag.',
+                clue: 'allerede … i dag',
+                opts: ['drak', 'har drukket'],
                 correct: 1,
                 tense: 'foernutid',
-                note: '"Allerede" og "i dag" tæller op til lige nu → Brug Førnutid (har drukket).'
+                note: '»Allerede« og »i dag« tæller op til lige nu → brug førnutid (har drukket).'
             },
             {
-                sent: 'Familien ___ til Odense i 1998.',
+                sent: 'Familien ____ til Odense i 1998.',
+                speak: 'Familien flyttede til Odense i 1998.',
                 clue: 'i 1998',
-                clueType: 'Fast årstal i fortiden',
-                opts: ['flyttede (Datid)', 'er flyttet (Førnutid)'],
+                opts: ['flyttede', 'er flyttet'],
                 correct: 0,
                 tense: 'datid',
-                note: '"I 1998" er fortid → Brug Datid (flyttede).'
+                note: '»I 1998« er et fast årstal i fortiden → brug datid (flyttede).'
             },
             {
-                sent: 'Bussen ___ lige for et øjeblik siden.',
+                sent: 'Bussen ____ lige — vi nåede den ikke.',
+                speak: 'Bussen er lige kørt — vi nåede den ikke.',
                 clue: 'lige',
-                clueType: 'Sket lige nu',
-                opts: ['kørte (Datid)', 'er lige kørt (Førnutid)'],
+                opts: ['kørte', 'er kørt'],
                 correct: 1,
                 tense: 'foernutid',
-                note: '"Er lige kørt" viser resultatet her og nu (bussen er væk).'
+                note: '»Er lige kørt« viser resultatet her og nu (bussen er væk).'
             },
             {
-                sent: 'Da jeg var barn, ___ vi altid ved stranden.',
+                sent: 'Da jeg var barn, ____ vi altid ved stranden.',
+                speak: 'Da jeg var barn, badede vi altid ved stranden.',
                 clue: 'Da jeg var barn',
-                clueType: 'Afsluttet tid i fortiden',
-                opts: ['badede (Datid)', 'har badet (Førnutid)'],
+                opts: ['badede', 'har badet'],
                 correct: 0,
                 tense: 'datid',
-                note: '"Da jeg var barn" er slut (du er voksen nu) → Brug Datid (badede).'
+                note: '»Da jeg var barn« er afsluttet fortid → brug datid (badede).'
             },
             {
-                sent: 'Jeg ___ aldrig i Japan, men jeg vil gerne derhen.',
-                clue: 'aldrig (indtil nu)',
-                clueType: 'Hele livet indtil i dag',
-                opts: ['var (Datid)', 'har aldrig været (Førnutid)'],
+                sent: 'Jeg ____ aldrig i Japan, men jeg vil gerne derhen.',
+                speak: 'Jeg har aldrig været i Japan, men jeg vil gerne derhen.',
+                clue: 'aldrig',
+                opts: ['var', 'har været'],
                 correct: 1,
                 tense: 'foernutid',
-                note: '"Aldrig" handler om dit liv indtil i dag → Brug Førnutid (har været).'
+                note: '»Aldrig« handler om hele dit liv indtil i dag → brug førnutid (har været).'
             }
         ];
 
+        let sIdx = 0;
+        let picked = null;
+        let score = 0;
+        let done = false;
         let activeTense = 'datid';
-        const picked = {};
+        let shouldFlash = false;
 
         const wrap = document.createElement('div');
         parent.appendChild(wrap);
 
         function draw() {
+            if (done) {
+                wrap.innerHTML = `
+                    <div class="vt4-card" style="border-color:rgba(74,222,128,0.4);">
+                        <div class="vt4-q-meta">
+                            <span style="color:#86efac; text-transform:uppercase;">Tidsord-banen gennemført</span>
+                            <span>${score} / ${ITEMS.length} rigtige</span>
+                        </div>
+                        <p style="margin:0 0 0.85rem; color:#e2e8f0; font-size:0.94rem;">Du kan nu bruge tidsordene som sikker ledetråd mellem datid og førnutid.</p>
+                        <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+                            <button type="button" class="vt4-pill" id="vt4-s-retry">Prøv igen ↻</button>
+                            <button type="button" class="vt4-pill primary" id="vt4-s-next-tab">Videre til: Se forskellen →</button>
+                        </div>
+                    </div>
+                `;
+                wrap.querySelector('#vt4-s-retry').onclick = () => { sIdx = 0; picked = null; score = 0; done = false; draw(); };
+                wrap.querySelector('#vt4-s-next-tab').onclick = () => switchTab('duel');
+                return;
+            }
+
+            const it = ITEMS[sIdx];
+            const isAnswered = picked !== null;
+            const isOk = isAnswered && picked === it.correct;
+            const displaySent = isAnswered
+                ? it.sent.replace('____', `<strong style="color:#4ade80; text-decoration:underline; text-underline-offset:3px;">${it.opts[it.correct]}</strong>`)
+                : it.sent.replace('____', `<span style="display:inline-block; min-width:4.5rem; border-bottom:2px solid #38bdf8; color:#7dd3fc; text-align:center;">____</span>`);
+
             wrap.innerHTML = `
                 <div class="vt4-card">
-                    <div style="font-size:0.76rem; font-weight:900; color:#38bdf8; text-transform:uppercase; margin-bottom:0.4rem;">
-                        Sporhunds-Radar • Kig på sporhunden (det fremhævede tidsord) og vælg den rigtige tid:
+                    <div style="font-size:0.72rem; font-weight:800; color:#7ec4ce; text-transform:uppercase; letter-spacing:0.06em; margin-bottom:0.5rem;">
+                        ${isAnswered ? (isOk ? 'Tidsdiagrammet bekræfter dit valg' : 'Se den rigtige tidslinje i diagrammet') : 'Kig på tidsordet i sætningen'}
                     </div>
-                    ${renderStatic4LinesSvg(activeTense)}
+                    <div class="vt4-diagram-wrap ${shouldFlash ? 'vt4-flash' : ''}">
+                        ${renderStatic4LinesSvg(activeTense)}
+                    </div>
                 </div>
 
-                <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(460px, 1fr)); gap:1rem;">
-                    ${ITEMS.map((it, idx) => {
-                        const p = picked[idx];
-                        return `
-                            <div class="vt4-card" style="margin-bottom:0;">
-                                <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.45rem;">
-                                    <span style="background:rgba(251,191,36,0.18); border:1px solid #fbbf24; color:#fde68a; padding:0.2rem 0.6rem; border-radius:7px; font-size:0.76rem; font-weight:900;">
-                                        🔍 Tidsord: "${it.clue}"
-                                    </span>
-                                    <span style="font-size:0.75rem; color:#94a3b8; font-weight:700;">${it.clueType}</span>
+                <div class="vt4-card" style="margin-bottom:0;">
+                    <div class="vt4-q-box">
+                        <div class="vt4-q-meta">
+                            <span style="background:rgba(251,191,36,0.14); border:1px solid rgba(251,191,36,0.4); color:#fde68a; padding:0.18rem 0.6rem; border-radius:999px;">
+                                Tidsord: »${it.clue}«
+                            </span>
+                            <span>${sIdx + 1} / ${ITEMS.length}</span>
+                        </div>
+                        <div style="font-size:1.12rem; font-weight:800; color:#f8fafc; margin-bottom:0.9rem; line-height:1.5;">»${displaySent}«</div>
+                        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:0.55rem;">
+                            ${it.opts.map((o, oIdx) => {
+                                let cls = 'vt4-opt-btn';
+                                if (isAnswered) {
+                                    if (oIdx === it.correct) cls += ' correct';
+                                    else if (picked === oIdx) cls += ' wrong';
+                                }
+                                return `<button type="button" class="${cls}" data-so="${oIdx}" ${isAnswered ? 'disabled' : ''}>${o}</button>`;
+                            }).join('')}
+                        </div>
+                        ${isAnswered ? `
+                            <div style="margin-top:0.85rem; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.55rem; font-size:0.88rem; color:${isOk ? '#86efac' : '#fde68a'};">
+                                <span>${isOk ? '✓ Præcis! ' : ''}${it.note}</span>
+                                <div style="display:flex; gap:0.45rem; align-items:center;">
+                                    <button type="button" class="vt4-pill" id="vt4-s-speak">${audioSvg} <span>Lyt</span></button>
+                                    <button type="button" class="vt4-pill primary" id="vt4-s-next">${sIdx < ITEMS.length - 1 ? 'Næste →' : 'Se resultat →'}</button>
                                 </div>
-                                <div style="font-size:1.12rem; font-weight:900; color:#ffffff; margin-bottom:0.75rem;">"${it.sent}"</div>
-                                <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.55rem;">
-                                    ${it.opts.map((o, oIdx) => {
-                                        let cls = 'vt4-opt-btn';
-                                        if (p !== undefined) {
-                                            if (oIdx === it.correct) cls += ' correct';
-                                            else if (p === oIdx) cls += ' wrong';
-                                        }
-                                        return `<button class="${cls}" data-sp="${idx}" data-so="${oIdx}">${o}</button>`;
-                                    }).join('')}
-                                </div>
-                                ${p !== undefined ? `<div style="margin-top:0.65rem; font-size:0.84rem; color:#cbd5e1;">${it.note}</div>` : ''}
                             </div>
-                        `;
-                    }).join('')}
+                        ` : ''}
+                    </div>
                 </div>
             `;
 
-            wrap.querySelectorAll('[data-sp]').forEach(b => {
+            shouldFlash = false;
+
+            wrap.querySelectorAll('[data-so]').forEach(b => {
                 b.onclick = () => {
-                    const idx = Number(b.dataset.sp);
-                    picked[idx] = Number(b.dataset.so);
-                    activeTense = ITEMS[idx].tense;
+                    if (picked !== null) return;
+                    picked = Number(b.dataset.so);
+                    const ok = picked === it.correct;
+                    if (ok) score++;
+                    activeTense = it.tense;
+                    shouldFlash = !ok;
                     draw();
                 };
             });
+            const spkBtn = wrap.querySelector('#vt4-s-speak');
+            if (spkBtn) spkBtn.onclick = () => speakDanish(it.speak);
+            const nextBtn = wrap.querySelector('#vt4-s-next');
+            if (nextBtn) {
+                nextBtn.onclick = () => {
+                    if (sIdx < ITEMS.length - 1) { sIdx++; picked = null; }
+                    else { done = true; }
+                    draw();
+                };
+            }
         }
 
         draw();
     }
 
     // =========================================================================
-    // FANE 4: DEN AFSLØRENDE KONTRAST & SÆTNINGSBYGGER
+    // FANE 4: SE FORSKELLEN (4 minimale par · 1 ad gangen + overgangsbro til Del 2)
     // =========================================================================
     function renderTabDuel(parent) {
         const DUELS = [
             {
-                prompt: '1. Hvilken sætning betyder, at Helle STADIG bor i København i dag?',
+                prompt: 'Hvilken sætning betyder, at Helle STADIG bor i København i dag?',
+                targetTense: 'foernutid',
                 opts: [
-                    { text: '"Helle boede i København i 10 år."', ok: false, why: 'Datid = Det er slut (hun bor der ikke mere).' },
-                    { text: '"Helle har boet i København i 10 år."', ok: true, why: 'Rigtigt! Førnutid ("har boet") betyder, at hun stadig bor der i dag.' }
+                    { text: '»Helle boede i København i 10 år.«', ok: false, why: 'Datid = det er slut (hun bor der ikke længere).' },
+                    { text: '»Helle har boet i København i 10 år.«', ok: true, why: 'Førnutid (har boet) bygger bro til nu — hun bor der stadig.' }
                 ]
             },
             {
-                prompt: '2. Hvilken sætning betyder, at manden mangler sine briller LIGE NU?',
+                prompt: 'Hvilken sætning betyder, at manden mangler sine briller LIGE NU?',
+                targetTense: 'foernutid',
                 opts: [
-                    { text: '"Han har tabt sine briller."', ok: true, why: 'Rigtigt! Førnutid viser problemet lige nu.' },
-                    { text: '"Han tabte sine briller."', ok: false, why: 'Datid fortæller kun om dengang (måske fandt han dem igen).' }
+                    { text: '»Han har tabt sine briller.«', ok: true, why: 'Førnutid viser resultatet lige nu (han kan ikke se).' },
+                    { text: '»Han tabte sine briller.«', ok: false, why: 'Datid fortæller kun om dengang — måske fandt han dem igen.' }
                 ]
             },
             {
-                prompt: '3. Hvilken sætning lyder mest HØFLIG i en butik?',
+                prompt: 'Hvilken sætning lyder mest HØFLIG i en butik?',
+                targetTense: 'datid',
                 opts: [
-                    { text: '"Hvad vil du have?"', ok: false, why: 'Nutid lyder her meget direkte og lidt hårdt.' },
-                    { text: '"Hvad ville du have? / Var der andet?"', ok: true, why: 'Rigtigt! Datid bruges ofte til at spørge høfligt.' }
+                    { text: '»Hvad vil du have?«', ok: false, why: 'Nutid lyder her meget direkte og lidt hårdt.' },
+                    { text: '»Hvad ville du have? / Var der andet?«', ok: true, why: 'Datid skaber venlig, høflig afstand på dansk.' }
                 ]
             },
             {
-                prompt: '4. Hvilken sætning betyder, at han allerede var VÆK, da jeg kom?',
+                prompt: 'Hvilken sætning betyder, at han allerede var VÆK, da jeg kom?',
+                targetTense: 'foerdatid',
                 opts: [
-                    { text: '"Da jeg kom, gik han."', ok: false, why: 'Her gik han i samme øjeblik, som jeg kom.' },
-                    { text: '"Da jeg kom, var han gået."', ok: true, why: 'Rigtigt! Førdatid ("var gået") betyder, at han gik FØR jeg kom.' }
+                    { text: '»Da jeg kom, gik han.«', ok: false, why: 'Her gik han i samme øjeblik, som jeg kom.' },
+                    { text: '»Da jeg kom, var han gået.«', ok: true, why: 'Førdatid (var gået) betyder, at han gik FØR jeg kom.' }
                 ]
             }
         ];
 
-        const chosen = {};
+        let dIdx = 0;
+        let chosen = null;
+        let score = 0;
+        let done = false;
+        let activeTense = 'foernutid';
+        let shouldFlash = false;
+
         const wrap = document.createElement('div');
         parent.appendChild(wrap);
 
         function draw() {
+            if (done) {
+                wrap.innerHTML = `
+                    <div class="vt4-card" style="border-color:rgba(74,222,128,0.4);">
+                        <div class="vt4-q-meta">
+                            <span style="color:#86efac; text-transform:uppercase;">Del 1 gennemført · De 4 tider</span>
+                            <span>${score} / ${DUELS.length} rigtige</span>
+                        </div>
+                        <p style="margin:0 0 0.85rem; color:#e2e8f0; font-size:0.94rem;">
+                            Du kan nu se, hvordan tiden ændrer betydningen. Næste skridt er at mærke forskellen på <strong>har</strong> og <strong>er</strong> i førnutid.
+                        </p>
+                        <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+                            <button type="button" class="vt4-pill" id="vt4-d-retry">Prøv igen ↻</button>
+                            <button type="button" class="vt4-pill primary" id="vt4-d-next-part">Næste del: 2. Har eller er? →</button>
+                        </div>
+                    </div>
+                `;
+                wrap.querySelector('#vt4-d-retry').onclick = () => { dIdx = 0; chosen = null; score = 0; done = false; draw(); };
+                wrap.querySelector('#vt4-d-next-part').onclick = () => navigateFn('verber_har_er');
+                return;
+            }
+
+            const d = DUELS[dIdx];
+            const isAnswered = chosen !== null;
+            const isOk = isAnswered && d.opts[chosen].ok;
+
             wrap.innerHTML = `
                 <div class="vt4-card">
-                    <span style="font-size:0.76rem; font-weight:900; color:#4ade80; text-transform:uppercase;">Den Afslørende Kontrast • 4 Minimale Par-Dueller</span>
-                    <h2 style="margin:0.2rem 0 1rem; font-size:1.35rem; font-weight:900;">Vælg den sætning, der passer til virkeligheden</h2>
-                    <div style="display:flex; flex-direction:column; gap:0.9rem;">
-                        ${DUELS.map((d, i) => {
-                            const c = chosen[i];
-                            return `
-                                <div style="background:rgba(30,41,59,0.7); border:1px solid rgba(148,163,184,0.25); border-radius:14px; padding:1rem;">
-                                    <div style="font-weight:900; color:#fde68a; margin-bottom:0.65rem;">${d.prompt}</div>
-                                    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:0.6rem;">
-                                        ${d.opts.map((o, oIdx) => {
-                                            let cls = 'vt4-opt-btn';
-                                            if (c !== undefined) {
-                                                if (o.ok) cls += ' correct';
-                                                else if (c === oIdx) cls += ' wrong';
-                                            }
-                                            return `<button class="${cls}" data-di="${i}" data-do="${oIdx}">${o.text}</button>`;
-                                        }).join('')}
-                                    </div>
-                                    ${c !== undefined ? `<div style="margin-top:0.6rem; font-size:0.86rem; color:#e2e8f0;">${d.opts[c].why}</div>` : ''}
-                                </div>
-                            `;
-                        }).join('')}
+                    <div class="vt4-diagram-wrap ${shouldFlash ? 'vt4-flash' : ''}">
+                        ${renderStatic4LinesSvg(activeTense)}
+                    </div>
+                </div>
+
+                <div class="vt4-card" style="margin-bottom:0;">
+                    <div class="vt4-q-box">
+                        <div class="vt4-q-meta">
+                            <span style="color:#4ade80; text-transform:uppercase; letter-spacing:0.05em;">Se forskellen · Vælg sætningen der passer</span>
+                            <span>${dIdx + 1} / ${DUELS.length}</span>
+                        </div>
+                        <div style="font-size:1.06rem; font-weight:800; color:#f8fafc; margin-bottom:0.9rem;">${d.prompt}</div>
+                        <div style="display:flex; flex-direction:column; gap:0.55rem;">
+                            ${d.opts.map((o, oIdx) => {
+                                let cls = 'vt4-opt-btn';
+                                if (isAnswered) {
+                                    if (o.ok) cls += ' correct';
+                                    else if (chosen === oIdx) cls += ' wrong';
+                                }
+                                return `<button type="button" class="${cls}" data-do="${oIdx}" ${isAnswered ? 'disabled' : ''}>${o.text}</button>`;
+                            }).join('')}
+                        </div>
+                        ${isAnswered ? `
+                            <div style="margin-top:0.85rem; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.55rem; font-size:0.88rem; color:${isOk ? '#86efac' : '#fde68a'};">
+                                <span>${isOk ? '✓ Præcis! ' : ''}${d.opts[chosen].why}</span>
+                                <button type="button" class="vt4-pill primary" id="vt4-d-next">${dIdx < DUELS.length - 1 ? 'Næste →' : 'Se resultat →'}</button>
+                            </div>
+                        ` : ''}
                     </div>
                 </div>
             `;
 
-            wrap.querySelectorAll('[data-di]').forEach(b => {
+            shouldFlash = false;
+
+            wrap.querySelectorAll('[data-do]').forEach(b => {
                 b.onclick = () => {
-                    chosen[Number(b.dataset.di)] = Number(b.dataset.do);
+                    if (chosen !== null) return;
+                    chosen = Number(b.dataset.do);
+                    const ok = d.opts[chosen].ok;
+                    if (ok) score++;
+                    activeTense = d.targetTense;
+                    shouldFlash = !ok;
                     draw();
                 };
             });
+            const nextBtn = wrap.querySelector('#vt4-d-next');
+            if (nextBtn) {
+                nextBtn.onclick = () => {
+                    if (dIdx < DUELS.length - 1) { dIdx++; chosen = null; }
+                    else { done = true; }
+                    draw();
+                };
+            }
         }
 
         draw();

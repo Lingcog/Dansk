@@ -1,19 +1,19 @@
 import { getTranslation, getLang } from '../utils/i18n.js';
 import { renderDsIcon } from '../utils/designSystemIcons.js';
-import { getActiveVerbNuance, applyVerbNuance } from '../components/DesignSystemToggle.js';
 
 /**
- * VerberGrammatikHubView - Tilpasset DU1 modul 4 og DU2 modul 3-4:
- * Korte, mundrette knaptitler og letforståelige forklaringer uden tunge grammatiske fagord.
- * Indeholder 1-kliks skift mellem Statisk Linje-Diagram og Animerede SVG-Scener.
+ * VerberGrammatikHubView - Nordisk @sansning-design (skifer & petrol):
+ * Rolige 1px kort, skjult ? Hvorfor?-forklaring, visuel top-sti til de 4 dele,
+ * og diskret skift mellem Linje-diagram og Animerede scener.
  */
 export function renderVerberGrammatikHubView(container, navigateFn, extraData = {}) {
     container.innerHTML = '';
-
-    applyVerbNuance(getActiveVerbNuance());
+    if (document.body) document.body.removeAttribute('data-verb-nuance');
 
     const viewContainer = document.createElement('div');
     viewContainer.className = 'view-container verber-gram-hub';
+
+    const audioSvg = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>`;
 
     function speakDanish(text) {
         if (!('speechSynthesis' in window) || !text) return;
@@ -26,312 +26,227 @@ export function renderVerberGrammatikHubView(container, navigateFn, extraData = 
 
     const style = document.createElement('style');
     style.textContent = `
-        :root {
-            --verb-bg: #45050C;
-            --verb-bg-glow: #660914;
-            --verb-surface: #280D10;
-            --verb-surface-hover: #381419;
-            --verb-surface-input: #150608;
-            --verb-border: #6B1F26;
-            --verb-border-focus: #F87171;
-            --verb-primary: #EF4444;
-            --verb-primary-hover: #DC2626;
-            --verb-glow: rgba(239, 68, 68, 0.45);
-        }
-
-        body[data-verb-nuance] {
-            background-color: var(--verb-bg, #45050C) !important;
-            background-image: radial-gradient(circle at top right, var(--verb-bg-glow, #660914), var(--verb-bg, #45050C)) !important;
-        }
-
         .verber-gram-hub {
-            max-width: 1140px;
+            max-width: 1020px;
             margin: 0 auto;
-            padding: 1rem 1.15rem 4.5rem;
-            color: #f8fafc;
-            font-family: var(--vp-font-family, 'Outfit', sans-serif);
+            padding: 1.25rem 1rem 4.5rem;
+            color: #e2e8f0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif;
+            -webkit-font-smoothing: antialiased;
         }
-
-        .vg-top-bar {
+        .vg-nav-card {
+            background: #151a21;
+            border: 1px solid rgba(203, 213, 225, 0.13);
+            border-radius: 14px;
+            padding: 0.6rem 0.85rem;
+            margin-bottom: 1rem;
             display: flex;
-            justify-content: space-between;
             align-items: center;
-            gap: 0.75rem;
+            justify-content: space-between;
             flex-wrap: wrap;
-            margin-bottom: 1.1rem;
+            gap: 0.5rem;
         }
-
-        .vg-back-btn {
-            background: rgba(21, 6, 8, 0.85);
-            border: 1.5px solid var(--verb-border, #6B1F26);
-            color: #ffffff;
-            padding: 0.5rem 1rem;
-            border-radius: 10px;
-            font-weight: 700;
-            font-size: 0.88rem;
-            cursor: pointer;
-            transition: all 0.2s ease;
-        }
-        .vg-back-btn:hover {
-            border-color: #f87171;
-            background: rgba(56, 20, 25, 0.9);
-        }
-
-        .vg-hero {
-            text-align: center;
-            margin-bottom: 1.15rem;
-        }
-        .vg-hero-kicker {
+        .vg-pill {
             display: inline-flex;
             align-items: center;
-            gap: 0.45rem;
-            padding: 0.3rem 0.85rem;
+            gap: 0.4rem;
+            background: #1a212b;
+            border: 1px solid rgba(203, 213, 225, 0.16);
+            color: #cbd5e1;
             border-radius: 999px;
-            background: rgba(239, 68, 68, 0.18);
-            border: 1px solid rgba(248, 113, 113, 0.45);
-            color: #fecaca;
-            font-size: 0.78rem;
+            padding: 0.4rem 0.88rem;
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: border-color 0.16s ease, background 0.16s ease, color 0.16s ease;
+        }
+        .vg-pill:hover { border-color: #4c9ba6; color: #f8fafc; }
+        .vg-pill.active {
+            background: #f8fafc;
+            color: #0f172a;
+            border-color: #f8fafc;
+        }
+        .vg-pill.primary {
+            background: #2b6e78;
+            border-color: #4c9ba6;
+            color: #ffffff;
+        }
+        .vg-pill.primary:hover { background: #35838f; }
+        .vg-path-bar {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            margin-bottom: 1rem;
+        }
+        .vg-path-arrow { color: #64748b; font-size: 0.82rem; font-weight: 700; }
+        .vg-hero-card {
+            background: #151a21;
+            border: 1px solid rgba(203, 213, 225, 0.13);
+            border-radius: 16px;
+            padding: 1.35rem 1.45rem;
+            margin-bottom: 1rem;
+        }
+        .vg-hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.22rem 0.7rem;
+            border-radius: 999px;
+            background: rgba(43, 110, 120, 0.24);
+            border: 1px solid rgba(76, 155, 166, 0.45);
+            color: #7ec4ce;
+            font-size: 0.72rem;
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.06em;
-            margin-bottom: 0.5rem;
+            margin-bottom: 0.55rem;
         }
-        .vg-hero h1 {
-            font-size: 2.05rem;
-            font-weight: 900;
-            color: #ffffff !important;
-            background: none !important;
-            -webkit-text-fill-color: #ffffff !important;
+        .vg-hero-card h1 {
+            font-size: clamp(1.45rem, 2.8vw, 1.9rem);
+            font-weight: 800;
+            color: #f8fafc;
             margin: 0 0 0.35rem;
             letter-spacing: -0.02em;
         }
-        .vg-hero p {
-            color: #fecaca;
-            font-size: 0.96rem;
-            max-width: 720px;
-            margin: 0 auto;
-            line-height: 1.45;
+        .vg-hero-card p {
+            color: #94a3b8;
+            font-size: 0.94rem;
+            max-width: 68ch;
+            margin: 0;
+            line-height: 1.5;
         }
-
-        /* Undervisnings-omskifter */
-        .vg-mode-switcher-bar {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 0.65rem;
-            flex-wrap: wrap;
-            background: rgba(15, 23, 42, 0.92);
-            border: 1.5px solid rgba(251, 191, 36, 0.45);
-            border-radius: 16px;
-            padding: 0.6rem 0.9rem;
-            margin: 0 auto 1.3rem;
-            max-width: 720px;
-            box-shadow: 0 10px 28px rgba(0, 0, 0, 0.42);
-        }
-        .vg-mode-pill {
-            flex: 1;
-            min-width: 220px;
-            background: rgba(30, 41, 59, 0.75);
-            border: 1.5px solid rgba(148, 163, 184, 0.28);
-            border-radius: 12px;
-            padding: 0.55rem 0.9rem;
-            color: #cbd5e1;
-            font-weight: 800;
-            font-size: 0.86rem;
-            cursor: pointer;
-            transition: all 0.18s ease;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.45rem;
-        }
-        .vg-mode-pill:hover {
-            border-color: #fde68a;
-            color: #ffffff;
-        }
-        .vg-mode-pill.active {
-            background: linear-gradient(135deg, rgba(220, 38, 38, 0.42), rgba(153, 27, 27, 0.6));
-            border-color: #fde68a;
-            color: #ffffff;
-            box-shadow: 0 0 18px rgba(251, 191, 36, 0.3);
-        }
-
-        .vg-quick-toggle-btn {
-            background: rgba(30, 41, 59, 0.9);
-            border: 1.5px solid rgba(251, 191, 36, 0.55);
-            color: #fde68a;
-            padding: 0.4rem 0.75rem;
-            border-radius: 10px;
-            font-weight: 800;
-            font-size: 0.76rem;
-            cursor: pointer;
-            transition: all 0.18s ease;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.35rem;
-        }
-        .vg-quick-toggle-btn:hover {
-            background: rgba(51, 65, 85, 0.95);
-            border-color: #ffffff;
-            color: #ffffff;
-        }
-
         .vg-stage-card {
-            background: linear-gradient(180deg, rgba(15, 23, 42, 0.96), rgba(9, 14, 28, 0.98));
-            border: 2px solid var(--stage-accent, #38bdf8);
-            border-radius: 20px;
-            padding: 1.1rem 1.2rem;
-            box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5), 0 0 24px rgba(56, 189, 248, 0.15);
-            margin-bottom: 1.3rem;
-            transition: border-color 0.25s ease, box-shadow 0.25s ease;
+            background: #151a21;
+            border: 1px solid rgba(203, 213, 225, 0.14);
+            border-radius: 16px;
+            padding: 1.2rem 1.3rem;
+            margin-bottom: 1rem;
         }
         .vg-svg-viewport {
             width: 100%;
-            background: radial-gradient(circle at 50% 20%, rgba(30, 41, 59, 0.92), rgba(9, 13, 26, 0.99));
-            border: 1px solid rgba(148, 163, 184, 0.22);
-            border-radius: 14px;
+            background: #0f141b;
+            border: 1px solid rgba(203, 213, 225, 0.12);
+            border-radius: 12px;
             overflow: hidden;
-            margin-bottom: 0.8rem;
+            margin-bottom: 0.85rem;
         }
         .vg-svg-viewport svg {
             width: 100%;
             height: auto;
             display: block;
         }
-
         .vg-sent-btn {
-            background: rgba(30, 41, 59, 0.8);
-            border: 1.5px solid rgba(148, 163, 184, 0.28);
-            border-radius: 12px;
-            padding: 0.6rem 0.85rem;
-            color: #e2e8f0;
+            background: #1a212b;
+            border: 1px solid rgba(203, 213, 225, 0.14);
+            border-radius: 11px;
+            padding: 0.62rem 0.85rem;
+            color: #cbd5e1;
             text-align: left;
             cursor: pointer;
-            transition: all 0.18s ease;
+            transition: border-color 0.16s ease, background 0.16s ease;
             display: flex;
             flex-direction: column;
             gap: 0.15rem;
         }
         .vg-sent-btn:hover {
-            border-color: #f87171;
-            background: rgba(51, 65, 85, 0.85);
-            transform: translateY(-1px);
+            border-color: rgba(126, 196, 206, 0.45);
+            color: #f8fafc;
         }
         .vg-sent-btn.active {
-            background: rgba(15, 23, 42, 0.96);
-            border-color: var(--btn-color, #fde68a);
-            box-shadow: 0 0 16px var(--btn-glow, rgba(251, 191, 36, 0.3));
+            background: #0f141b;
+            border-color: var(--btn-color, #4c9ba6);
+            color: #f8fafc;
         }
-
-        .vg-matrix-compact {
+        .vg-tense-grid {
             display: grid;
-            grid-template-columns: 145px 1fr 1fr;
-            gap: 0.65rem;
-            align-items: stretch;
-        }
-        @media (max-width: 760px) {
-            .vg-matrix-compact {
-                grid-template-columns: 1fr;
-            }
-            .vg-matrix-corner {
-                display: none;
-            }
-        }
-        .vg-m-head {
-            background: rgba(15, 23, 42, 0.85);
-            border: 1px solid rgba(148, 163, 184, 0.28);
-            border-radius: 10px;
-            padding: 0.5rem 0.7rem;
-            text-align: center;
-            font-size: 0.76rem;
-            font-weight: 900;
-            letter-spacing: 0.04em;
+            grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
+            gap: 0.55rem;
         }
         .vg-m-cell {
-            background: rgba(30, 41, 59, 0.72);
-            border: 2px solid rgba(148, 163, 184, 0.25);
-            border-radius: 13px;
-            padding: 0.75rem 0.95rem;
+            background: #1a212b;
+            border: 1px solid rgba(203, 213, 225, 0.14);
+            border-left: 3px solid var(--cell-color, #4c9ba6);
+            border-radius: 11px;
+            padding: 0.72rem 0.85rem;
             cursor: pointer;
-            transition: all 0.18s ease;
+            transition: border-color 0.16s ease, background 0.16s ease;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
+            gap: 0.25rem;
         }
         .vg-m-cell:hover {
-            border-color: rgba(248, 113, 113, 0.65);
+            border-color: rgba(126, 196, 206, 0.45);
         }
         .vg-m-cell.active {
-            background: rgba(15, 23, 42, 0.96);
-            border-color: var(--cell-color, #fde68a);
-            box-shadow: 0 0 18px rgba(251, 191, 36, 0.28);
+            background: #0f141b;
+            border-color: var(--cell-color, #5eead4);
         }
-
-        .vg-track-btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.4rem;
-            padding: 0.5rem 0.9rem;
-            border-radius: 10px;
-            border: 1px solid rgba(248, 113, 113, 0.55);
-            background: linear-gradient(135deg, #ef4444, #b91c1c);
-            color: #ffffff;
-            font-weight: 800;
-            font-size: 0.82rem;
+        .vg-sub-btn {
+            background: #151a21;
+            border: 1px solid rgba(203, 213, 225, 0.18);
+            color: #cbd5e1;
+            padding: 0.24rem 0.55rem;
+            border-radius: 8px;
+            font-size: 0.73rem;
+            font-weight: 700;
             cursor: pointer;
-            transition: all 0.18s ease;
         }
-        .vg-track-btn:hover {
-            filter: brightness(1.1);
-            transform: translateY(-1px);
+        .vg-sub-btn.active {
+            border-color: #fbbf24;
+            color: #fde68a;
+            background: rgba(251, 191, 36, 0.1);
         }
     `;
     viewContainer.appendChild(style);
 
     // Top bar
     const topBar = document.createElement('div');
-    topBar.className = 'vg-top-bar';
-
-    const backBtn = document.createElement('button');
-    backBtn.className = 'vg-back-btn';
-    backBtn.innerHTML = `← Lær grammatik`;
-    backBtn.onclick = () => navigateFn('dagens_opgave');
-    topBar.appendChild(backBtn);
-
-    const rightLinks = document.createElement('div');
-    rightLinks.style.cssText = 'display:flex; gap:0.5rem; flex-wrap:wrap;';
-
-    const pobBtn = document.createElement('button');
-    pobBtn.className = 'vg-back-btn';
-    pobBtn.style.borderColor = 'rgba(251, 191, 36, 0.45)';
-    pobBtn.style.color = '#fde68a';
-    pobBtn.innerHTML = `Punktet & Broen ➔`;
-    pobBtn.onclick = () => navigateFn('punktet_og_broen', { from: 'verber_grammatik' });
-    rightLinks.appendChild(pobBtn);
-
-    const top100Btn = document.createElement('button');
-    top100Btn.className = 'vg-back-btn';
-    top100Btn.style.borderColor = 'rgba(248, 113, 113, 0.45)';
-    top100Btn.style.color = '#fca5a5';
-    top100Btn.innerHTML = `Top 100 Verber ➔`;
-    top100Btn.onclick = () => navigateFn('top100_verber');
-    rightLinks.appendChild(top100Btn);
-
-    topBar.appendChild(rightLinks);
+    topBar.className = 'vg-nav-card';
+    topBar.innerHTML = `
+        <div style="display:flex; gap:0.45rem; flex-wrap:wrap; align-items:center;">
+            <button type="button" class="vg-pill" id="vg-nav-back">← Dagens opgave</button>
+            <button type="button" class="vg-pill active">Verbernes tider</button>
+        </div>
+        <div style="display:flex; gap:0.45rem; flex-wrap:wrap;">
+            <button type="button" class="vg-pill" id="vg-nav-pob">Punktet &amp; Broen →</button>
+            <button type="button" class="vg-pill" id="vg-nav-top100">Top 100 Verber →</button>
+        </div>
+    `;
+    topBar.querySelector('#vg-nav-back').onclick = () => navigateFn('dagens_opgave');
+    topBar.querySelector('#vg-nav-pob').onclick = () => navigateFn('punktet_og_broen', { from: 'verber_grammatik' });
+    topBar.querySelector('#vg-nav-top100').onclick = () => navigateFn('top100_verber');
     viewContainer.appendChild(topBar);
 
     // Hero
     const hero = document.createElement('div');
-    hero.className = 'vg-hero';
+    hero.className = 'vg-hero-card';
     hero.innerHTML = `
-        <div class="vg-hero-kicker">${renderDsIcon('activity', '', { size: 15 })} Verber i hverdagen</div>
+        <span class="vg-hero-badge">${renderDsIcon('activity', '', { size: 14 })} Verber i hverdagen · 4 trin</span>
         <h1>Verbernes tider</h1>
         <p>
-            Lær på en interaktiv måde forskellen på for eksempel datid og nutid.
+            Mærk forskellen på <strong>nu</strong>, <strong>før</strong> og <strong>broen til nu</strong> — og se hvornår dansk bruger <em>har/er</em>, <em>ligger/lægger</em> og <em>ligger og læser</em>.
         </p>
     `;
     viewContainer.appendChild(hero);
+
+    // Visuel sti øverst
+    const pathBar = document.createElement('div');
+    pathBar.className = 'vg-path-bar';
+    pathBar.innerHTML = `
+        <button type="button" class="vg-pill primary" data-path-route="verber_tider_4">1. De 4 tider</button>
+        <span class="vg-path-arrow">→</span>
+        <button type="button" class="vg-pill" data-path-route="verber_har_er">2. Har eller er?</button>
+        <span class="vg-path-arrow">→</span>
+        <button type="button" class="vg-pill" data-path-route="verber_kraft_hvile">3. Ro eller handling?</button>
+        <span class="vg-path-arrow">→</span>
+        <button type="button" class="vg-pill" data-path-route="verber_ligger_og_laeser">4. I gang (ligger og …)</button>
+    `;
+    pathBar.querySelectorAll('[data-path-route]').forEach(btn => {
+        btn.onclick = () => navigateFn(btn.dataset.pathRoute);
+    });
+    viewContainer.appendChild(pathBar);
 
     const stage = document.createElement('div');
     viewContainer.appendChild(stage);
@@ -812,39 +727,40 @@ export function renderVerberGrammatikHubView(container, navigateFn, extraData = 
     // State
     let visualMode = 'lines'; // 'lines' | 'scenes'
     let activeTense = 'foernutid';
+    let showTenseWhy = false;
     let c2 = 0;
     let c3 = true;
     let c4 = true;
 
     const TENSE_DETAILS = {
         nutid: {
-            title: '1. NUTID • Sker lige nu (eller som vane)',
+            title: '1. Nu (Nutid) · Sker lige nu eller som vane',
             color: '#38bdf8',
-            ex: '"Malerne maler huset nu." / "Hvad vil du have?"',
-            desc: 'Vi er midt i situationen lige nu.'
+            ex: '»Malerne maler huset nu.« / »Hvad vil du have?«',
+            desc: 'Vi er midt i situationen lige nu — eller taler om en fast vane.'
         },
         datid: {
-            title: '2. DATID • Historie i fortiden (afsluttet)',
+            title: '2. Før (Datid) · Afsluttet i fortiden',
             color: '#f87171',
-            ex: '"Han tabte sine briller i går." / "Helle boede i Kbh i 10 år."',
-            desc: 'Tiden er forbi (f.eks. i går eller for 10 år siden).'
+            ex: '»Han tabte sine briller i går.« / »Helle boede i Kbh i 10 år.«',
+            desc: 'Tiden er helt forbi (f.eks. i går eller for 10 år siden).'
         },
         datid_hoeflig: {
-            title: '2. DATID • Høflig afstand lige nu',
+            title: '2. Høflig afstand (Datid) · Venlig spørgeform lige nu',
             color: '#f87171',
-            ex: '"Var der andet?" / "Hvad ville du have?"',
-            desc: 'På dansk bruger man ofte datid for at lyde mere høflig og venlig.'
+            ex: '»Var der andet?« / »Hvad ville du have?«',
+            desc: 'På dansk bruger man ofte datid for at skabe venlig, høflig afstand.'
         },
         foernutid: {
-            title: '3. FØRNUTID (har / er) • Resultat lige nu',
+            title: '3. Bro til nu (Førnutid · har / er)',
             color: '#fbbf24',
-            ex: '"Han har tabt sine briller!" / "Bussen er kørt!"',
-            desc: 'Det skete før, men det er vigtigt for situationen LIGE NU.'
+            ex: '»Han har tabt sine briller!« / »Bussen er kørt!«',
+            desc: 'Det skete før, men resultatet gælder LIGE NU.'
         },
         foerdatid: {
-            title: '4. FØRDATID (havde / var) • Sket før noget andet i fortiden',
+            title: '4. Før-før (Førdatid · havde / var)',
             color: '#c084fc',
-            ex: '"Da jeg kom til stoppestedet, var bussen kørt."',
+            ex: '»Da jeg kom til stoppestedet, var bussen kørt.«',
             desc: 'Bussen kørte, FØR jeg kom derhen i går.'
         }
     };
@@ -854,33 +770,24 @@ export function renderVerberGrammatikHubView(container, navigateFn, extraData = 
         const isScenes = visualMode === 'scenes';
 
         stage.innerHTML = `
-            <!-- TOP-OMSKIFTER UNDER UNDERVISNINGEN -->
-            <div class="vg-mode-switcher-bar">
-                <button class="vg-mode-pill ${!isScenes ? 'active' : ''}" data-set-vmode="lines">
-                    <span>📐</span>
-                    <span>Vis som Linje-Diagram</span>
-                </button>
-                <button class="vg-mode-pill ${isScenes ? 'active' : ''}" data-set-vmode="scenes">
-                    <span>🎬</span>
-                    <span>Vis som Animerede Billeder</span>
-                </button>
-            </div>
-
             <!-- DEL 1 (FULD BREDDE): DE 4 TIDER -->
-            <div class="vg-stage-card" style="--stage-accent:${curT.color};">
-                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.6rem; margin-bottom:0.75rem;">
+            <div class="vg-stage-card">
+                <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:0.6rem; margin-bottom:0.8rem;">
                     <div>
-                        <span style="font-size:0.74rem; font-weight:900; color:${curT.color}; text-transform:uppercase; letter-spacing:0.06em;">
-                            Del 1 • De 4 tider (Klik på en tid herunder)
+                        <span style="font-size:0.72rem; font-weight:800; color:${curT.color}; text-transform:uppercase; letter-spacing:0.06em;">
+                            Del 1 · De 4 tider (Klik på en tid herunder)
                         </span>
-                        <h2 style="margin:0.15rem 0 0; font-size:1.3rem; font-weight:900; color:#ffffff;">${curT.title}</h2>
+                        <h2 style="margin:0.15rem 0 0; font-size:1.22rem; font-weight:800; color:#f8fafc;">${curT.title}</h2>
                     </div>
-                    <div style="display:flex; gap:0.5rem; flex-wrap:wrap; align-items:center;">
-                        <button class="vg-quick-toggle-btn" data-toggle-vmode="1">
-                            ${isScenes ? '📐 Vis linjer' : '🎬 Vis animation'}
+                    <div style="display:flex; gap:0.45rem; flex-wrap:wrap; align-items:center;">
+                        <button type="button" class="vg-pill" data-toggle-vmode="1" style="padding:0.32rem 0.72rem; font-size:0.76rem;">
+                            ${isScenes ? 'Vis linjer' : 'Vis animation'}
                         </button>
-                        <button class="vg-track-btn" data-route="verber_tider_4">
-                            Åbn De 4 tider & Øvelser ➔
+                        <button type="button" class="vg-pill" id="vg-tense-why" style="padding:0.32rem 0.72rem; font-size:0.76rem; border-color:rgba(251,191,36,0.4); color:#fde68a;">
+                            ${showTenseWhy ? 'Skjul regel' : '? Hvorfor?'}
+                        </button>
+                        <button type="button" class="vg-pill primary" data-route="verber_tider_4">
+                            Åbn De 4 tider &amp; øvelser →
                         </button>
                     </div>
                 </div>
@@ -889,144 +796,125 @@ export function renderVerberGrammatikHubView(container, navigateFn, extraData = 
                     ${isScenes ? buildAnimatedCameraSvg(activeTense) : buildStaticFourLinesDiagram(activeTense)}
                 </div>
 
-                <div style="background:rgba(15,23,42,0.9); border-left:4px solid ${curT.color}; padding:0.6rem 0.95rem; border-radius:10px; margin-bottom:0.85rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
-                    <div>
-                        <div style="font-size:1.02rem; font-weight:900; color:#ffffff;">${curT.ex}</div>
-                        <div style="font-size:0.86rem; color:#cbd5e1; margin-top:0.12rem;">${curT.desc}</div>
-                    </div>
-                    <button class="vg-back-btn" id="vg-speak-tense" style="padding:0.35rem 0.75rem; font-size:0.78rem;">🔊 Lyt</button>
+                <div style="background:#0f141b; border:1px solid rgba(203,213,225,0.12); border-left:3px solid ${curT.color}; padding:0.7rem 0.95rem; border-radius:10px; margin-bottom:${showTenseWhy ? '0.6rem' : '0.85rem'}; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+                    <div style="font-size:0.98rem; font-weight:800; color:#f8fafc;">${curT.ex}</div>
+                    <button type="button" class="vg-pill" id="vg-speak-tense" style="padding:0.3rem 0.7rem; font-size:0.78rem;">${audioSvg} <span>Lyt</span></button>
                 </div>
 
-                <!-- 2x2 OVERSIGT MED LETFORSTÅELIGE ORD -->
-                <div class="vg-matrix-compact">
-                    <div class="vg-matrix-corner" style="font-size:0.74rem; color:#94a3b8; font-weight:800; display:flex; align-items:center; justify-content:center; text-align:center;">
-                        Vælg tid →
+                ${showTenseWhy ? `
+                    <div style="background:#0f141b; border-left:3px solid #fbbf24; border-radius:8px; padding:0.6rem 0.9rem; margin-bottom:0.85rem; font-size:0.86rem; color:#cbd5e1;">
+                        ${curT.desc}
                     </div>
-                    <div class="vg-m-head" style="color:#38bdf8;">TÆT PÅ (Her og nu)</div>
-                    <div class="vg-m-head" style="color:#f87171;">PÅ AFSTAND (Fortid eller høflighed)</div>
+                ` : ''}
 
-                    <div class="vg-m-head" style="color:#4ade80; display:flex; align-items:center; justify-content:center;">
-                        LIGE I SITUATIONEN
-                    </div>
+                <!-- 4 KORT MED HVERDAGS-KONTRASTER -->
+                <div class="vg-tense-grid">
                     <div class="vg-m-cell ${activeTense === 'nutid' ? 'active' : ''}" style="--cell-color:#38bdf8;" data-tense="nutid">
-                        <div style="font-weight:900; color:#38bdf8; font-size:0.95rem;">1. NUTID</div>
-                        <div style="font-size:0.83rem; color:#e2e8f0; margin-top:0.2rem;">Sker lige nu: <em>"Malerne maler huset"</em></div>
+                        <div style="font-weight:800; color:#7dd3fc; font-size:0.88rem;">1. Nu (Nutid)</div>
+                        <div style="font-size:0.8rem; color:#94a3b8;">Sker lige nu: <em>»Malerne maler huset«</em></div>
                     </div>
                     <div class="vg-m-cell ${activeTense === 'datid' || activeTense === 'datid_hoeflig' ? 'active' : ''}" style="--cell-color:#f87171;" data-tense="datid">
-                        <div style="font-weight:900; color:#f87171; font-size:0.95rem;">2. DATID</div>
-                        <div style="font-size:0.83rem; color:#e2e8f0; margin-top:0.2rem;">Fortid ELLER høflig form:</div>
-                        <div style="display:flex; gap:0.4rem; flex-wrap:wrap; margin-top:0.38rem;">
-                            <button class="vg-back-btn" data-tense="datid" style="padding:0.25rem 0.55rem; font-size:0.74rem; border-color:${activeTense === 'datid' ? '#fde68a' : '#6B1F26'};">🎬 "Han tabte brillerne"</button>
-                            <button class="vg-back-btn" data-tense="datid_hoeflig" style="padding:0.25rem 0.55rem; font-size:0.74rem; border-color:${activeTense === 'datid_hoeflig' ? '#fde68a' : '#6B1F26'};">🎩 "Var der andet?"</button>
+                        <div style="font-weight:800; color:#fca5a5; font-size:0.88rem;">2. Før (Datid)</div>
+                        <div style="display:flex; gap:0.35rem; flex-wrap:wrap; margin-top:0.2rem;">
+                            <button type="button" class="vg-sub-btn ${activeTense === 'datid' ? 'active' : ''}" data-tense="datid">Fortid</button>
+                            <button type="button" class="vg-sub-btn ${activeTense === 'datid_hoeflig' ? 'active' : ''}" data-tense="datid_hoeflig">Høflig form</button>
                         </div>
                     </div>
-
-                    <div class="vg-m-head" style="color:#fbbf24; display:flex; align-items:center; justify-content:center;">
-                        RESULTAT & STATUS
-                    </div>
                     <div class="vg-m-cell ${activeTense === 'foernutid' ? 'active' : ''}" style="--cell-color:#fbbf24;" data-tense="foernutid">
-                        <div style="font-weight:900; color:#fbbf24; font-size:0.95rem;">3. FØRNUTID (har / er)</div>
-                        <div style="font-size:0.83rem; color:#e2e8f0; margin-top:0.2rem;">Vigtigt lige nu: <em>"Han har tabt brillerne!" / "Bussen er kørt"</em></div>
+                        <div style="font-weight:800; color:#fde68a; font-size:0.88rem;">3. Bro til nu (har / er)</div>
+                        <div style="font-size:0.8rem; color:#94a3b8;">Resultat nu: <em>»Han har tabt brillerne«</em></div>
                     </div>
                     <div class="vg-m-cell ${activeTense === 'foerdatid' ? 'active' : ''}" style="--cell-color:#c084fc;" data-tense="foerdatid">
-                        <div style="font-weight:900; color:#c084fc; font-size:0.95rem;">4. FØRDATID (havde / var)</div>
-                        <div style="font-size:0.83rem; color:#e2e8f0; margin-top:0.2rem;">Sket før datid: <em>"Da jeg kom, var bussen kørt"</em></div>
+                        <div style="font-weight:800; color:#d8b4fe; font-size:0.88rem;">4. Før-før (havde / var)</div>
+                        <div style="font-size:0.8rem; color:#94a3b8;">Før datid: <em>»Da jeg kom, var bussen kørt«</em></div>
                     </div>
                 </div>
             </div>
 
             <!-- DE 3 ØVRIGE EMNER -->
-            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(340px, 1fr)); gap:1.15rem;">
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:1rem;">
                 <!-- DEL 2: HAR ELLER ER? -->
-                <div class="vg-stage-card" style="--stage-accent:#fbbf24; margin-bottom:0;">
-                    <div style="display:flex; justify-content:space-between; align-items:center; gap:0.4rem; flex-wrap:wrap; margin-bottom:0.55rem;">
-                        <strong style="color:#fde68a; font-size:0.95rem;">2. Har eller Er? (har malet / er malet)</strong>
+                <div class="vg-stage-card" style="margin-bottom:0;">
+                    <div style="display:flex; justify-content:space-between; align-items:center; gap:0.4rem; flex-wrap:wrap; margin-bottom:0.6rem;">
+                        <strong style="color:#f8fafc; font-size:0.95rem;">2. Har eller er?</strong>
                         <div style="display:flex; gap:0.35rem;">
-                            <button class="vg-quick-toggle-btn" data-toggle-vmode="1" style="padding:0.32rem 0.55rem; font-size:0.72rem;">
-                                ${isScenes ? '📐 Linjer' : '🎬 Billede'}
-                            </button>
-                            <button class="vg-track-btn" data-route="verber_har_er" style="padding:0.36rem 0.7rem; font-size:0.76rem;">Åbn øvelser ➔</button>
+                            <button type="button" class="vg-pill" data-toggle-vmode="1" style="padding:0.26rem 0.6rem; font-size:0.74rem;">${isScenes ? 'Linjer' : 'Animation'}</button>
+                            <button type="button" class="vg-pill primary" data-route="verber_har_er" style="padding:0.28rem 0.72rem; font-size:0.76rem;">Øvelser →</button>
                         </div>
                     </div>
                     <div class="vg-svg-viewport">${isScenes ? buildAnimatedHarErSvg(c2) : buildStaticHarErSvg(c2)}</div>
-                    <div style="display:flex; flex-direction:column; gap:0.45rem;">
-                        <button class="vg-sent-btn ${c2 === 0 ? 'active' : ''}" style="--btn-color:#38bdf8;" data-c2="0">
-                            <span style="font-size:0.68rem; color:#38bdf8; font-weight:900;">1. HAR = FOKUS PÅ AKTIVITETEN</span>
-                            <span style="font-size:0.85rem; font-weight:800;">"Malerne har malet huset" / "Jeg har kørt i 2 timer"</span>
+                    <div style="display:flex; flex-direction:column; gap:0.4rem;">
+                        <button type="button" class="vg-sent-btn ${c2 === 0 ? 'active' : ''}" style="--btn-color:#38bdf8;" data-c2="0">
+                            <span style="font-size:0.7rem; color:#7dd3fc; font-weight:800; text-transform:uppercase;">Har · Aktivitet</span>
+                            <span style="font-size:0.84rem; font-weight:700;">»Malerne har malet huset«</span>
                         </button>
-                        <button class="vg-sent-btn ${c2 === 1 ? 'active' : ''}" style="--btn-color:#fbbf24;" data-c2="1">
-                            <span style="font-size:0.68rem; color:#fbbf24; font-weight:900;">2. ER = NY TILSTAND ELLER NYT STED</span>
-                            <span style="font-size:0.85rem; font-weight:800;">"Huset er malet" / "Jeg er kørt hjem"</span>
+                        <button type="button" class="vg-sent-btn ${c2 === 1 ? 'active' : ''}" style="--btn-color:#fbbf24;" data-c2="1">
+                            <span style="font-size:0.7rem; color:#fde68a; font-weight:800; text-transform:uppercase;">Er · Skift / nyt sted</span>
+                            <span style="font-size:0.84rem; font-weight:700;">»Huset er malet« / »Jeg er kørt hjem«</span>
                         </button>
-                        <button class="vg-sent-btn ${c2 === 2 ? 'active' : ''}" style="--btn-color:#4ade80;" data-c2="2">
-                            <span style="font-size:0.68rem; color:#4ade80; font-weight:900;">3. BESKRIVENDE ORD FORAN TINGEN</span>
-                            <span style="font-size:0.85rem; font-weight:800;">"Et malet hus"</span>
+                        <button type="button" class="vg-sent-btn ${c2 === 2 ? 'active' : ''}" style="--btn-color:#4ade80;" data-c2="2">
+                            <span style="font-size:0.7rem; color:#86efac; font-weight:800; text-transform:uppercase;">Foran navneordet</span>
+                            <span style="font-size:0.84rem; font-weight:700;">»Et malet hus«</span>
                         </button>
                     </div>
                 </div>
 
                 <!-- DEL 3: LÆGGER/LIGGER, SÆTTER/SIDDER, STILLER/STÅR -->
-                <div class="vg-stage-card" style="--stage-accent:#f87171; margin-bottom:0;">
-                    <div style="display:flex; justify-content:space-between; align-items:center; gap:0.4rem; flex-wrap:wrap; margin-bottom:0.55rem;">
-                        <strong style="color:#fca5a5; font-size:0.95rem;">3. Lægger / ligger • Sætter / sidder • Stiller / står</strong>
+                <div class="vg-stage-card" style="margin-bottom:0;">
+                    <div style="display:flex; justify-content:space-between; align-items:center; gap:0.4rem; flex-wrap:wrap; margin-bottom:0.6rem;">
+                        <strong style="color:#f8fafc; font-size:0.95rem;">3. Ro eller handling?</strong>
                         <div style="display:flex; gap:0.35rem;">
-                            <button class="vg-quick-toggle-btn" data-toggle-vmode="1" style="padding:0.32rem 0.55rem; font-size:0.72rem;">
-                                ${isScenes ? '📐 Linjer' : '🎬 Billede'}
-                            </button>
-                            <button class="vg-track-btn" data-route="verber_kraft_hvile" style="padding:0.36rem 0.7rem; font-size:0.76rem;">Åbn øvelser ➔</button>
+                            <button type="button" class="vg-pill" data-toggle-vmode="1" style="padding:0.26rem 0.6rem; font-size:0.74rem;">${isScenes ? 'Linjer' : 'Animation'}</button>
+                            <button type="button" class="vg-pill primary" data-route="verber_kraft_hvile" style="padding:0.28rem 0.72rem; font-size:0.76rem;">Øvelser →</button>
                         </div>
                     </div>
                     <div class="vg-svg-viewport">${isScenes ? buildAnimatedForceSvg(c3) : buildStaticForceSvg(c3)}</div>
-                    <div style="display:flex; flex-direction:column; gap:0.45rem;">
-                        <button class="vg-sent-btn ${c3 ? 'active' : ''}" style="--btn-color:#f87171;" data-c3="1">
-                            <span style="font-size:0.68rem; color:#f87171; font-weight:900;">BEVÆGELSE (Man flytter en ting)</span>
-                            <span style="font-size:0.85rem; font-weight:800;">"Jeg lægger bogen / sætter koppen / væltede vasen"</span>
+                    <div style="display:flex; flex-direction:column; gap:0.4rem;">
+                        <button type="button" class="vg-sent-btn ${c3 ? 'active' : ''}" style="--btn-color:#f87171;" data-c3="1">
+                            <span style="font-size:0.7rem; color:#fca5a5; font-weight:800; text-transform:uppercase;">Handling · Du flytter en ting</span>
+                            <span style="font-size:0.84rem; font-weight:700;">»Jeg lægger bogen / sætter koppen«</span>
                         </button>
-                        <button class="vg-sent-btn ${!c3 ? 'active' : ''}" style="--btn-color:#38bdf8;" data-c3="0">
-                            <span style="font-size:0.68rem; color:#38bdf8; font-weight:900;">I RO (Tingen er på plads)</span>
-                            <span style="font-size:0.85rem; font-weight:800;">"Bogen ligger / koppen står / vasen væltede"</span>
+                        <button type="button" class="vg-sent-btn ${!c3 ? 'active' : ''}" style="--btn-color:#38bdf8;" data-c3="0">
+                            <span style="font-size:0.7rem; color:#7dd3fc; font-weight:800; text-transform:uppercase;">I ro · Tingen er på plads</span>
+                            <span style="font-size:0.84rem; font-weight:700;">»Bogen ligger / koppen står«</span>
                         </button>
                     </div>
                 </div>
 
                 <!-- DEL 4: JEG LIGGER OG LÆSER vs. JEG LÆSER EN BOG -->
-                <div class="vg-stage-card" style="--stage-accent:#4ade80; margin-bottom:0;">
-                    <div style="display:flex; justify-content:space-between; align-items:center; gap:0.4rem; flex-wrap:wrap; margin-bottom:0.55rem;">
-                        <strong style="color:#4ade80; font-size:0.95rem;">4. "Ligger og læser" vs. "Læser en bog"</strong>
+                <div class="vg-stage-card" style="margin-bottom:0;">
+                    <div style="display:flex; justify-content:space-between; align-items:center; gap:0.4rem; flex-wrap:wrap; margin-bottom:0.6rem;">
+                        <strong style="color:#f8fafc; font-size:0.95rem;">4. I gang (ligger og …)</strong>
                         <div style="display:flex; gap:0.35rem;">
-                            <button class="vg-quick-toggle-btn" data-toggle-vmode="1" style="padding:0.32rem 0.55rem; font-size:0.72rem;">
-                                ${isScenes ? '📐 Linjer' : '🎬 Billede'}
-                            </button>
-                            <button class="vg-track-btn" data-route="verber_ligger_og_laeser" style="padding:0.36rem 0.7rem; font-size:0.76rem;">Åbn øvelser ➔</button>
+                            <button type="button" class="vg-pill" data-toggle-vmode="1" style="padding:0.26rem 0.6rem; font-size:0.74rem;">${isScenes ? 'Linjer' : 'Animation'}</button>
+                            <button type="button" class="vg-pill primary" data-route="verber_ligger_og_laeser" style="padding:0.28rem 0.72rem; font-size:0.76rem;">Øvelser →</button>
                         </div>
                     </div>
                     <div class="vg-svg-viewport">${isScenes ? buildAnimatedAspectSvg(c4) : buildStaticAspectSvg(c4)}</div>
-                    <div style="display:flex; flex-direction:column; gap:0.45rem;">
-                        <button class="vg-sent-btn ${c4 ? 'active' : ''}" style="--btn-color:#4ade80;" data-c4="1">
-                            <span style="font-size:0.68rem; color:#4ade80; font-weight:900;">I GANG LIGE NU (Krop + handling)</span>
-                            <span style="font-size:0.85rem; font-weight:800;">"Jeg ligger og læser" (sidder og spiser / står og venter)</span>
+                    <div style="display:flex; flex-direction:column; gap:0.4rem;">
+                        <button type="button" class="vg-sent-btn ${c4 ? 'active' : ''}" style="--btn-color:#4ade80;" data-c4="1">
+                            <span style="font-size:0.7rem; color:#86efac; font-weight:800; text-transform:uppercase;">I gang lige nu · Krop + handling</span>
+                            <span style="font-size:0.84rem; font-weight:700;">»Jeg ligger og læser« / »sidder og spiser«</span>
                         </button>
-                        <button class="vg-sent-btn ${!c4 ? 'active' : ''}" style="--btn-color:#38bdf8;" data-c4="0">
-                            <span style="font-size:0.68rem; color:#38bdf8; font-weight:900;">KORT INFO / VANE</span>
-                            <span style="font-size:0.85rem; font-weight:800;">"Jeg læser en bog"</span>
+                        <button type="button" class="vg-sent-btn ${!c4 ? 'active' : ''}" style="--btn-color:#38bdf8;" data-c4="0">
+                            <span style="font-size:0.7rem; color:#7dd3fc; font-weight:800; text-transform:uppercase;">Kort info / vane</span>
+                            <span style="font-size:0.84rem; font-weight:700;">»Jeg læser en bog«</span>
                         </button>
                     </div>
                 </div>
             </div>
         `;
 
-        stage.querySelectorAll('[data-set-vmode]').forEach(btn => {
-            btn.onclick = () => {
-                visualMode = btn.dataset.setVmode;
-                renderHub();
-            };
-        });
         stage.querySelectorAll('[data-toggle-vmode]').forEach(btn => {
             btn.onclick = () => {
                 visualMode = visualMode === 'lines' ? 'scenes' : 'lines';
                 renderHub();
             };
         });
+        const whyBtn = stage.querySelector('#vg-tense-why');
+        if (whyBtn) {
+            whyBtn.onclick = () => { showTenseWhy = !showTenseWhy; renderHub(); };
+        }
 
         stage.querySelectorAll('[data-tense], [data-svg-tense]').forEach(el => {
             el.onclick = (e) => {
@@ -1036,7 +924,7 @@ export function renderVerberGrammatikHubView(container, navigateFn, extraData = 
             };
         });
         const spk = stage.querySelector('#vg-speak-tense');
-        if (spk) spk.onclick = () => speakDanish(curT.ex);
+        if (spk) spk.onclick = () => speakDanish(curT.ex.replace(/[»«]/g, ''));
 
         stage.querySelectorAll('[data-c2], [data-svg-harer]').forEach(el => {
             el.onclick = () => {

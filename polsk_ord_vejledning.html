@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brugervejledning - Ord og min sansning af verden - polsk</title>
+    <style>
+        :root {
+            --bg-canvas: #101419;
+            --bg-surface: #151a21;
+            --bg-elevated: #1a212b;
+            --border-subtle: rgba(203, 213, 225, 0.13);
+            --border-strong: rgba(203, 213, 225, 0.24);
+            --text-primary: #e2e8f0;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+            --accent: #2b6e78;
+            --accent-hover: #35838f;
+            --accent-border: #4c9ba6;
+            --accent-light: #7ec4ce;
+        }
+
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            margin: 0;
+            background: var(--bg-canvas);
+            color: var(--text-primary);
+            font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .guide-shell {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 2.5rem 1.5rem 5rem;
+        }
+
+        .guide-topbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            padding-bottom: 1.25rem;
+            margin-bottom: 2.25rem;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .guide-brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+            font-size: 0.82rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: var(--accent-light);
+        }
+
+        .guide-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+        }
+
+        .guide-nav a {
+            text-decoration: none;
+            color: var(--text-secondary);
+            background: var(--bg-elevated);
+            border: 1px solid var(--border-subtle);
+            border-radius: 999px;
+            padding: 0.32rem 0.78rem;
+            font-size: 0.8rem;
+            font-weight: 600;
+            transition: border-color 0.15s ease, color 0.15s ease;
+        }
+
+        .guide-nav a:hover {
+            border-color: var(--accent-border);
+            color: var(--text-primary);
+        }
+
+        .guide-nav a.is-primary {
+            background: var(--accent);
+            border-color: var(--accent-border);
+            color: #ffffff;
+        }
+
+        .guide-hero {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 16px;
+            padding: 2rem 2rem 1.85rem;
+            margin-bottom: 2.25rem;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--accent-light);
+            margin-bottom: 0.7rem;
+        }
+
+        h1 {
+            margin: 0 0 0.85rem;
+            font-size: clamp(1.65rem, 3.2vw, 2.25rem);
+            line-height: 1.2;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            color: #f8fafc;
+        }
+
+        .hero-lead {
+            margin: 0 0 1.25rem;
+            font-size: 1.03rem;
+            color: var(--text-primary);
+            max-width: 72ch;
+        }
+
+        .callout {
+            background: var(--bg-elevated);
+            border: 1px solid var(--border-subtle);
+            border-left: 3px solid var(--accent-border);
+            border-radius: 10px;
+            padding: 1.05rem 1.2rem;
+            font-size: 0.94rem;
+            color: var(--text-secondary);
+        }
+
+        .callout strong { color: var(--text-primary); }
+
+        section.guide-section { margin-bottom: 2.75rem; }
+
+        .section-head {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin-bottom: 1.15rem;
+            padding-bottom: 0.65rem;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        h2 {
+            margin: 0;
+            font-size: 1.32rem;
+            font-weight: 700;
+            color: #f8fafc;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+        }
+
+        .section-kicker {
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        p {
+            margin: 0 0 0.9rem;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        .principle-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 1.1rem;
+        }
+
+        .card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 14px;
+            padding: 1.2rem 1.3rem;
+        }
+
+        .card h3 {
+            margin: 0 0 0.45rem;
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: #f1f5f9;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .card p:last-child { margin-bottom: 0; }
+
+        .steps-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 1.35rem;
+        }
+
+        .step-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 16px;
+            padding: 1.45rem 1.55rem;
+        }
+
+        .step-header {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.95rem;
+            margin-bottom: 1rem;
+        }
+
+        .step-num {
+            flex-shrink: 0;
+            width: 34px;
+            height: 34px;
+            border-radius: 999px;
+            background: rgba(43, 110, 120, 0.22);
+            border: 1px solid var(--accent-border);
+            color: var(--accent-light);
+            font-weight: 800;
+            font-size: 0.92rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 0.1rem;
+        }
+
+        .step-title {
+            margin: 0 0 0.2rem;
+            font-size: 1.12rem;
+            font-weight: 700;
+            color: #f8fafc;
+        }
+
+        .step-split {
+            display: grid;
+            grid-template-columns: 0.95fr 1.15fr;
+            gap: 1.25rem;
+            align-items: start;
+        }
+
+        @media (max-width: 760px) {
+            .step-split { grid-template-columns: 1fr; }
+        }
+
+        .figure-frame {
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--border-strong);
+            background: var(--bg-canvas);
+        }
+
+        .figure-frame img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .figure-caption {
+            padding: 0.65rem 0.85rem;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            background: var(--bg-elevated);
+            border-top: 1px solid var(--border-subtle);
+        }
+
+        .bullet-list {
+            margin: 0.2rem 0 0;
+            padding-left: 1.15rem;
+            color: var(--text-secondary);
+            font-size: 0.93rem;
+        }
+
+        .bullet-list li { margin-bottom: 0.45rem; }
+        .bullet-list strong { color: var(--text-primary); }
+
+        .teacher-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 1rem;
+        }
+
+        .teacher-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 14px;
+            padding: 1.25rem 1.35rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.55rem;
+        }
+
+        .teacher-card-head {
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+            color: var(--accent-light);
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+        }
+
+        .teacher-card h3 {
+            margin: 0;
+            font-size: 1.02rem;
+            color: #f8fafc;
+        }
+
+        .teacher-card ul {
+            margin: 0.2rem 0 0;
+            padding-left: 1.1rem;
+            color: var(--text-secondary);
+            font-size: 0.89rem;
+        }
+
+        .teacher-card li { margin-bottom: 0.35rem; }
+
+        .ref-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            overflow: hidden;
+            font-size: 0.88rem;
+        }
+
+        .ref-table th,
+        .ref-table td {
+            padding: 0.75rem 0.95rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border-subtle);
+            vertical-align: top;
+        }
+
+        .ref-table th {
+            background: var(--bg-elevated);
+            color: var(--text-primary);
+            font-weight: 700;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .ref-table td { color: var(--text-secondary); }
+        .ref-table td strong { color: var(--text-primary); }
+        .ref-table tr:last-child td { border-bottom: none; }
+
+        .guide-footer {
+            margin-top: 3rem;
+            padding-top: 1.4rem;
+            border-top: 1px solid var(--border-subtle);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+            font-size: 0.82rem;
+            color: var(--text-muted);
+        }
+
+        .btn-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            text-decoration: none;
+            background: var(--accent);
+            border: 1px solid var(--accent-border);
+            color: #ffffff;
+            border-radius: 999px;
+            padding: 0.45rem 1rem;
+            font-size: 0.84rem;
+            font-weight: 600;
+        }
+
+        .btn-back:hover { background: var(--accent-hover); }
+
+        @media print {
+            body { background: #ffffff; color: #0f172a; }
+            .guide-nav, .btn-back { display: none; }
+            .guide-hero, .step-card, .card, .teacher-card, .ref-table, .figure-frame {
+                background: #ffffff;
+                border-color: #cbd5e1;
+                color: #0f172a;
+                break-inside: avoid;
+            }
+            p, .callout, .figure-caption, .teacher-card ul, .ref-table td, .bullet-list { color: #334155; }
+            h1, h2, h3, .step-title, .ref-table th { color: #0f172a; }
+        }
+    </style>
+</head>
+<body>
+    <div class="guide-shell">
+        <header class="guide-topbar">
+            <div class="guide-brand">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                </svg>
+                <span>Brugervejledning · Polske kerneverber</span>
+            </div>
+            <nav class="guide-nav" aria-label="Genveje">
+                <a href="#de-3-trin">3 trin</a>
+                <a href="#oversigt">Oversigt</a>
+                <a href="#anbefalet-brug">Anbefalet brug</a>
+                <a href="./#/da/polsk_ord_sansning" class="is-primary">Åbn polske ord →</a>
+            </nav>
+        </header>
+
+        <!-- HERO -->
+        <section class="guide-hero">
+            <div class="eyebrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M12 16v-4"></path>
+                    <path d="M12 8h.01"></path>
+                </svg>
+                <span>Brugervejledning · 12 sansefelter · 60 kerneverber · Præfikser · WSJP</span>
+            </div>
+            <h1>Brugervejledning til <em>Ord og min sansning af verden - polsk</em></h1>
+            <p class="hero-lead">
+                Fladen træner 60 centrale polske krops- og sanseverber i 3 sammenhængende trin: fra konkrete 5-zoners billedfelter til rumlige præfikser og ordbogsarbejde i den polske standardordbog (<em>WSJP</em>).
+            </p>
+            <div class="callout">
+                <strong>Grundprincippet:</strong> Ord læres ikke som løse gloselister, men i <strong>graderede skalaer</strong> (fx 5 måder at se på fra svagt glimt til intenst fokus), kombineret med <strong>aspekt-par</strong> (NDK / DK), <strong>rumlige præfikser</strong> og <strong>overført betydning</strong> (metafor, metonymi og meronymi).
+            </div>
+
+            <div class="principle-grid">
+                <div class="card">
+                    <h3>1. Trin 1 · 12 sansefelter</h3>
+                    <p>60 polske kerneverber fordelt på 12 felter. Hvert felt har et 5-zoners panorama, intensitetsskala, aspekt-par og 5 sporjagtsopgaver.</p>
+                </div>
+                <div class="card">
+                    <h3>2. Trin 2 · Præfiks-værksted</h3>
+                    <p>4 verberødder kombineret med 6 rumlige præfikser (24 kombinationer) med vektor-diagram og 10 kontekstopgaver.</p>
+                </div>
+                <div class="card">
+                    <h3>3. Trin 3 · Ordbogs-grenen</h3>
+                    <p>4 baner bygget op om <em>Wielki słownik języka polskiego</em> (WSJP): udforskning, billedlig kraft, brobygning og ordbogs-detektiv.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4 HOVEDPUNKTER MED SCREENSHOTS -->
+        <section class="guide-section" id="de-3-trin">
+            <div class="section-head">
+                <h2>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7ec4ce" stroke-width="2" aria-hidden="true"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                    Fladens 3 trin og 4 nøglefunktioner
+                </h2>
+                <span class="section-kicker">Skærmbilleder fra fladen</span>
+            </div>
+
+            <div class="steps-stack">
+                <!-- PUNKT 1 -->
+                <article class="step-card">
+                    <div class="step-header">
+                        <div class="step-num">1</div>
+                        <div>
+                            <h3 class="step-title">Hovedmenuen og de 12 sansefelter</h3>
+                        </div>
+                    </div>
+                    <div class="step-split">
+                        <div>
+                            <p>Øverst skifter man frit mellem <strong>Trin 1 · De 12 sansefelter (60 ord)</strong>, <strong>Trin 2 · Præfiks-værksted</strong> og <strong>Trin 3 · Ordbogs-grenen (WSJP)</strong>.</p>
+                            <ul class="bullet-list">
+                                <li>Hvert sansefelt samler <strong>5 nærtbeslægtede polske verber</strong> (fx <em>Synet</em>, <em>Hørelsen</em>, <em>Berøring &amp; greb</em>, <em>Bevægelse i rummet</em>, <em>Kraft &amp; håndtering</em>).</li>
+                                <li>Feltkortet viser de 5 verber og markerer feltet som gennemført, når sporjagten (5 opgaver) er løst.</li>
+                            </ul>
+                        </div>
+                        <div class="figure-frame">
+                            <img src="assets/polsk_ord_guide/oversigt_12_felter.png" alt="Oversigt over de 12 polske sansefelter og hovedmenuen med 3 trin" loading="lazy" />
+                            <div class="figure-caption">Hovedmenuen med de 3 trin og oversigten over de 12 sansefelter.</div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PUNKT 2 -->
+                <article class="step-card">
+                    <div class="step-header">
+                        <div class="step-num">2</div>
+                        <div>
+                            <h3 class="step-title">5-zoners panorama, gæt-på-billedet og sporjagt</h3>
+                        </div>
+                    </div>
+                    <div class="step-split">
+                        <div>
+                            <p>Inde i hvert af de 12 felter ligger et håndmalet 5-zoners panorama, hvor de 5 polske verber står ordnet fra svag/passiv til stærk/målrettet handling.</p>
+                            <ul class="bullet-list">
+                                <li><strong>Udforsk billedet:</strong> Klik på en zone (1-5) for at se aspekt-par (<em>NDK / DK</em>), eksempelsætning og konkret brug.</li>
+                                <li><strong>Gæt på billedet (Rullemenu):</strong> Skjuler ordene på billedet, så man selv placerer de 5 verber i de rigtige zoner.</li>
+                                <li><strong>Rent billede:</strong> Fjerner alle mærker til fri mundtlig genfortælling.</li>
+                                <li><strong>2. Sporjagt (5 opgaver):</strong> 5 situationer hvor man vælger det præcise verbum med fejl-spejling i diagrammet.</li>
+                            </ul>
+                        </div>
+                        <div class="figure-frame">
+                            <img src="assets/polsk_ord_guide/felt1_panorama.png" alt="Felt 1 Synet med 5-zoners akvarel-panorama fra dostrzegać til wpatrywać się" loading="lazy" />
+                            <div class="figure-caption">Felt 1 (Synet): 5-zoners panorama fra svagt glimt (dostrzegać) til fastlåst blik (wpatrywać się).</div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PUNKT 3 -->
+                <article class="step-card">
+                    <div class="step-header">
+                        <div class="step-num">3</div>
+                        <div>
+                            <h3 class="step-title">Trin 2 · Præfiks-værkstedet (rumlige vektorer)</h3>
+                        </div>
+                    </div>
+                    <div class="step-split">
+                        <div>
+                            <p>Hvor dansk ofte bruger en løs partikel efter verbet (<em>gå ind, gå ud, gå over</em>), bygger polsk retningen fast foran som et præfiks (<em>wejść, wyjść, przejść</em>).</p>
+                            <ul class="bullet-list">
+                                <li>Vælg en af de <strong>4 verberødder</strong> (<code>-jść</code>, <code>-jechać</code>, <code>-nieść</code>, <code>-pisać</code>) og kombinér med et af de <strong>6 rumlige præfikser</strong> (<code>w-/we-</code>, <code>wy-</code>, <code>przy-</code>, <code>od-/ode-</code>, <code>prze-</code>, <code>do-</code>).</li>
+                                <li>Vektor-diagrammet viser bevægelsen i rummet sammen med aspekt-parret (fx <em>wejść · ndk: wchodzić</em>) og en eksempelsætning.</li>
+                                <li>Nederst ligger <strong>Præfiks-test i kontekst (10 opgaver)</strong> med fejl-spejling i vektor-diagrammet.</li>
+                            </ul>
+                        </div>
+                        <div class="figure-frame">
+                            <img src="assets/polsk_ord_guide/trin2_praefiks.png" alt="Trin 2 Præfiks-værksted med 4 rødder, 6 præfikser og vektor-diagram for wejść" loading="lazy" />
+                            <div class="figure-caption">Trin 2: 4 × 6 præfiks-laboratorium med vektor-diagram og 10 kontekstopgaver.</div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PUNKT 4 -->
+                <article class="step-card">
+                    <div class="step-header">
+                        <div class="step-num">4</div>
+                        <div>
+                            <h3 class="step-title">Trin 3 · Ordbogs-grenen (WSJP)</h3>
+                        </div>
+                    </div>
+                    <div class="step-split">
+                        <div>
+                            <p>I Trin 3 arbejder man med, hvordan de 60 krops- og sanseverber vokser fra fysisk grundbetydning til overført sprog i den polske standardordbog <strong>Wielki słownik języka polskiego (WSJP)</strong>.</p>
+                            <ul class="bullet-list">
+                                <li><strong>1. Udforsk alle 60 ord:</strong> Filtrér på sansefelt, se grundbetydning, metafor, metonymi/meronymi og klik direkte ud til WSJP.</li>
+                                <li><strong>2. Mærk kraften i ordet (8 ord):</strong> Identificér hvilken fysisk kraft der bærer billedsproget.</li>
+                                <li><strong>3. Byg broen (8):</strong> Kobl konkret kropshandling sammen med det rigtige polske hverdagsudtryk.</li>
+                                <li><strong>4. Ordbogs-detektiv (5):</strong> 5 konkrete WSJP-opslag hvor man finder betydning og brug i ordbogen.</li>
+                            </ul>
+                        </div>
+                        <div class="figure-frame">
+                            <img src="assets/polsk_ord_guide/trin3_ordbog_wsjp.png" alt="Trin 3 Ordbogs-grenen med 4 baner og alle 60 polske kerneverber koblet til WSJP" loading="lazy" />
+                            <div class="figure-caption">Trin 3: Ordbogs-grenen med 4 træningsbaner og direkte opslag i WSJP.</div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- OVERSIGT -->
+        <section class="guide-section" id="oversigt">
+            <div class="section-head">
+                <h2>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7ec4ce" stroke-width="2" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+                    Oversigt over opbygningen
+                </h2>
+                <span class="section-kicker">Reference</span>
+            </div>
+
+            <table class="ref-table">
+                <thead>
+                    <tr>
+                        <th>Del</th>
+                        <th>Omfang</th>
+                        <th>Formål</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Trin 1 · De 12 sansefelter</strong></td>
+                        <td>12 felter · 60 verber · 60 sporjagtsopgaver</td>
+                        <td>Skelne mellem 5 nærtbeslægtede polske verber på intensitet, kropsstilling og aspekt-par.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Panorama-tilstande</strong></td>
+                        <td>Udforsk · Gæt (rullemenu) · Rent billede</td>
+                        <td>Skifte gradvist fra guidet opdagelse til aktiv genkaldelse uden tekststøtte.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Trin 2 · Præfiks-værksted</strong></td>
+                        <td>4 rødder × 6 præfikser (24) · 10 opgaver</td>
+                        <td>Forstå polske retningspræfikser (<em>w-, wy-, przy-, od-, prze-, do-</em>) som faste rumlige vektorer.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Trin 3 · Ordbogs-grenen (WSJP)</strong></td>
+                        <td>60 opslag · 8 + 8 + 5 opgaver</td>
+                        <td>Se forbindelsen mellem fysisk grundbetydning, metafor/metonymi og ægte ordbogsopslag i WSJP.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- ANBEFALET BRUG -->
+        <section class="guide-section" id="anbefalet-brug">
+            <div class="section-head">
+                <h2>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7ec4ce" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    Anbefalet brug
+                </h2>
+                <span class="section-kicker">Til selvstudium og undervisning</span>
+            </div>
+
+            <div class="teacher-grid">
+                <div class="teacher-card">
+                    <div class="teacher-card-head">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                        I hvert felt
+                    </div>
+                    <h3>Udforsk → Gæt → Sporjagt</h3>
+                    <ul>
+                        <li>Klik gennem alle 5 zoner i <strong>Udforsk billedet</strong> og læg mærke til forskellen i intensitet.</li>
+                        <li>Skift til <strong>Gæt på billedet</strong> for at teste hukommelsen, før du tager <strong>2. Sporjagt</strong>.</li>
+                    </ul>
+                </div>
+
+                <div class="teacher-card">
+                    <div class="teacher-card-head">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/></svg>
+                        Præfikser
+                    </div>
+                    <h3>Skift én rod ad gangen</h3>
+                    <ul>
+                        <li>Start med <code>-jść</code> (til fods) gennem alle 6 præfikser, så retningerne sidder fast.</li>
+                        <li>Skift derefter til <code>-pisać</code> (skrive) for at se, hvordan de samme 6 rumlige præfikser virker i overført betydning.</li>
+                    </ul>
+                </div>
+
+                <div class="teacher-card">
+                    <div class="teacher-card-head">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                        Ordbogs-grenen
+                    </div>
+                    <h3>Brug WSJP aktivt</h3>
+                    <ul>
+                        <li>Gå gennem banerne i rækkefølge: <strong>1. Udforsk</strong> → <strong>2. Mærk kraften</strong> → <strong>3. Byg broen</strong> → <strong>4. Ordbogs-detektiv</strong>.</li>
+                        <li>Klik på WSJP-linket for at vænne dig til at slå polske verber op direkte i standardordbogen.</li>
+                    </ul>
+                </div>
+
+                <div class="teacher-card">
+                    <div class="teacher-card-head">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                        Mundtlighed
+                    </div>
+                    <h3>Genfortæl med Rent billede</h3>
+                    <ul>
+                        <li>Slå <strong>Rent billede</strong> til efter et afsluttet felt og beskriv de 5 personer på polsk uden ledetråde.</li>
+                        <li>Slå eventuelt <strong>Tylko po polsku</strong> til øverst ved repetition.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <footer class="guide-footer">
+            <span>Ord og min sansning af verden - polsk · 12 sansefelter · Præfiks-værksted · WSJP</span>
+            <a class="btn-back" href="./#/da/polsk_ord_sansning">← Tilbage til polske ord</a>
+        </footer>
+    </div>
+</body>
+</html>

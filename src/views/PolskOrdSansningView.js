@@ -159,94 +159,107 @@ function findPrefixCombo(ws, rootId, prefixId) {
 /**
  * Interactive SVG Spectrum Diagram (viewBox="0 0 680 156", zero emojis, zero <marker> IDs).
  * Renders all 5 verbs along 1->5 intensity scale as clickable nodes with height bars matching
- * `kraft`, direction indicator (`ind`, `ud`, `neutral`), and lens indicator (`bred`, `smal`, `punkt`).
+/**
+ * Intuitive Danish-style 3-box force-dynamics diagrams (ported from OrdSansningView.js):
+ * 1. Retning & rum  2. Kraft-barometer (1-5)  3. Linse & perspektiv (inkl. lugt-ikoner i Felt 4)
  */
-function renderSpectrumSvg(verbs, selectedLemma, mirrorAmber, supportDa) {
-    const count = Math.max(verbs.length, 1);
-    const leftPad = 76;
-    const rightPad = 76;
-    const stepX = count > 1 ? (680 - leftPad - rightPad) / (count - 1) : 0;
-    const baseLineY = 114;
-
-    const nodesHtml = verbs.map((v, idx) => {
-        const cx = Math.round(leftPad + idx * stepX);
-        const isSel = v.lemma === selectedLemma;
-        const kraft = Math.max(1, Math.min(5, Number(v.kraft) || (idx + 1)));
-        const barH = 14 + kraft * 11; // 25 .. 69
-        const barTop = baseLineY - barH;
-        const barW = 46;
-
-        const accent = isSel ? (mirrorAmber ? '#fbbf24' : '#fbbf24') : '#475569';
-        const barFill = isSel
-            ? (mirrorAmber ? 'rgba(251, 191, 36, 0.32)' : 'rgba(43, 110, 120, 0.55)')
-            : '#1e2733';
-        const barStroke = isSel ? (mirrorAmber ? '#fbbf24' : '#7ec4ce') : '#334155';
-        const cardFill = isSel
-            ? (mirrorAmber ? 'rgba(251, 191, 36, 0.11)' : 'rgba(43, 110, 120, 0.16)')
-            : 'transparent';
-        const cardStroke = isSel ? (mirrorAmber ? '#fbbf24' : '#3d8b96') : 'transparent';
-
-        // Direction indicator above bar (using line + polygon, zero marker IDs)
-        const dirY = barTop - 16;
-        let dirSvg = '';
-        if (v.retning === 'ind') {
-            // Arrow pointing down/inward toward bar
-            dirSvg = `
-                <line x1="${cx}" y1="${dirY - 9}" x2="${cx}" y2="${dirY + 2}" stroke="${isSel ? '#fbbf24' : '#7ec4ce'}" stroke-width="2" stroke-linecap="round"/>
-                <polygon points="${cx - 4.5},${dirY + 1} ${cx + 4.5},${dirY + 1} ${cx},${dirY + 7}" fill="${isSel ? '#fbbf24' : '#7ec4ce'}"/>
-            `;
-        } else if (v.retning === 'ud') {
-            // Arrow pointing up/outward from bar
-            dirSvg = `
-                <line x1="${cx}" y1="${dirY + 6}" x2="${cx}" y2="${dirY - 5}" stroke="${isSel ? '#fbbf24' : '#7ec4ce'}" stroke-width="2" stroke-linecap="round"/>
-                <polygon points="${cx - 4.5},${dirY - 4} ${cx + 4.5},${dirY - 4} ${cx},${dirY - 10}" fill="${isSel ? '#fbbf24' : '#7ec4ce'}"/>
-            `;
-        } else {
-            // Neutral balanced dot
-            dirSvg = `
-                <circle cx="${cx}" cy="${dirY - 1}" r="4.5" fill="none" stroke="${isSel ? '#fbbf24' : '#94a3b8'}" stroke-width="1.8"/>
-                <circle cx="${cx}" cy="${dirY - 1}" r="1.8" fill="${isSel ? '#fbbf24' : '#94a3b8'}"/>
-            `;
-        }
-
-        // Lens indicator inside bar (near top of bar)
-        const lensY = barTop + 13;
-        const lensColor = isSel ? '#f8fafc' : '#94a3b8';
-        let lensSvg = '';
-        if (v.linse === 'bred') {
-            lensSvg = `<path d="M ${cx - 12} ${lensY + 3} Q ${cx} ${lensY - 6} ${cx + 12} ${lensY + 3}" fill="none" stroke="${lensColor}" stroke-width="1.8" stroke-linecap="round"/>`;
-        } else if (v.linse === 'smal') {
-            lensSvg = `<path d="M ${cx - 7} ${lensY - 3} L ${cx} ${lensY + 5} L ${cx + 7} ${lensY - 3}" fill="none" stroke="${lensColor}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>`;
-        } else {
-            lensSvg = `
-                <circle cx="${cx}" cy="${lensY}" r="4.2" fill="none" stroke="${lensColor}" stroke-width="1.5"/>
-                <circle cx="${cx}" cy="${lensY}" r="1.7" fill="${lensColor}"/>
-            `;
-        }
-
-        const labelText = escHtml(v.lemma);
-        const fontSize = v.lemma.length > 12 ? 11 : 12.5;
-
-        return `
-            <g class="pos-spec-node ${isSel ? 'is-selected' : ''}" data-lemma="${escHtml(v.lemma)}" role="button" tabindex="0" aria-label="${labelText}">
-                <rect x="${cx - 58}" y="6" width="116" height="144" rx="10" fill="${cardFill}" stroke="${cardStroke}" stroke-width="${isSel ? 1.6 : 1}"/>
-                ${dirSvg}
-                <rect x="${cx - barW / 2}" y="${barTop}" width="${barW}" height="${barH}" rx="6" fill="${barFill}" stroke="${barStroke}" stroke-width="${isSel ? 2 : 1.3}"/>
-                ${lensSvg}
-                <text x="${cx}" y="${baseLineY - 5}" text-anchor="middle" font-size="10" font-weight="700" fill="${isSel ? '#fbbf24' : '#64748b'}">${kraft}</text>
-                <text x="${cx}" y="133" text-anchor="middle" font-size="${fontSize}" font-weight="${isSel ? 800 : 600}" fill="${isSel ? '#fbbf24' : '#e2e8f0'}">${labelText}</text>
-                <text x="${cx}" y="146" text-anchor="middle" font-size="9.5" fill="${isSel ? '#cbd5e1' : '#64748b'}">${escHtml(supportDa ? (v.retning || '') : (v.retning === 'ind' ? 'do wewn.' : v.retning === 'ud' ? 'na zewn.' : 'środek'))}</text>
-            </g>
-        `;
-    }).join('');
-
+function renderDirectionSvg(retning, supportDa) {
+    const arrowMap = {
+        ind: `<line x1="18" y1="24" x2="62" y2="24" stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round"/><polyline points="54,17 63,24 54,31" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="78" cy="24" r="9" fill="rgba(56,189,248,0.18)" stroke="#38bdf8" stroke-width="2"/>`,
+        ud: `<circle cx="24" cy="24" r="9" fill="rgba(251,191,36,0.18)" stroke="#fbbf24" stroke-width="2"/><line x1="36" y1="24" x2="82" y2="24" stroke="#fbbf24" stroke-width="2.6" stroke-linecap="round"/><polyline points="74,17 83,24 74,31" fill="none" stroke="#fbbf24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`,
+        neutral: `<circle cx="52" cy="24" r="14" fill="rgba(94,234,212,0.12)" stroke="#5eead4" stroke-width="2" stroke-dasharray="4 3"/><circle cx="52" cy="24" r="4" fill="#5eead4"/>`,
+        ro: `<circle cx="52" cy="24" r="14" fill="rgba(94,234,212,0.12)" stroke="#5eead4" stroke-width="2" stroke-dasharray="4 3"/><circle cx="52" cy="24" r="4" fill="#5eead4"/>`,
+        frem: `<line x1="16" y1="24" x2="84" y2="24" stroke="#5eead4" stroke-width="2.6" stroke-linecap="round"/><polyline points="75,17 85,24 75,31" fill="none" stroke="#5eead4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`,
+        op: `<line x1="52" y1="40" x2="52" y2="10" stroke="#fbbf24" stroke-width="2.6" stroke-linecap="round"/><polyline points="44,18 52,9 60,18" fill="none" stroke="#fbbf24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`,
+        ned: `<line x1="52" y1="8" x2="52" y2="38" stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round"/><polyline points="44,30 52,39 60,30" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`,
+        vaek: `<circle cx="28" cy="24" r="8" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/><line x1="40" y1="24" x2="78" y2="14" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="4 3"/><polyline points="71,10 80,13 74,20" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>`
+    };
+    const labelMapDa = { ind: 'Ind mod dig', ud: 'Ud fra dig / kilden', neutral: 'Ro på stedet', ro: 'Ro på stedet', frem: 'Fremad i rummet', op: 'Opad', ned: 'Nedad', vaek: 'Slip / væk' };
+    const labelMapPl = { ind: 'Do wewnątrz (do ciebie)', ud: 'Na zewnątrz (od ciebie)', neutral: 'Spokój w miejscu', ro: 'Spokój w miejscu', frem: 'Naprzód', op: 'W górę', ned: 'W dół', vaek: 'Odejście / puszczenie' };
+    const key = arrowMap[retning] ? retning : 'neutral';
+    const lbl = supportDa ? (labelMapDa[key] || 'Ro på stedet') : (labelMapPl[key] || 'W miejscu');
     return `
-        <svg viewBox="0 0 680 156" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${supportDa ? 'Sanse-spektrum fra 1 til 5' : 'Spektrum zmysłów od 1 do 5'}">
-            <rect x="0" y="0" width="680" height="156" rx="10" fill="#101419"/>
-            <line x1="28" y1="${baseLineY}" x2="652" y2="${baseLineY}" stroke="rgba(203,213,225,0.22)" stroke-width="1.2"/>
-            <polygon points="648,${baseLineY - 3.5} 656,${baseLineY} 648,${baseLineY + 3.5}" fill="rgba(203,213,225,0.35)"/>
-            ${nodesHtml}
-        </svg>
+        <svg viewBox="0 0 104 48" width="104" height="48" style="display:block;" aria-hidden="true">${arrowMap[key]}</svg>
+        <div class="pos-meter-sub">${escHtml(lbl)}</div>
+    `;
+}
+
+function renderLensSvg(linse, lemma, supportDa) {
+    // Specialiserede lugt-diagrammer i Felt 4 (pachnieć, śmierdzieć, czuć, wyczuwać)
+    let effective = linse || 'bred';
+    const l = String(lemma || '').toLowerCase();
+    if (l === 'pachnieć') effective = 'behagelig_lugt';
+    else if (l === 'śmierdzieć') effective = 'ubehagelig_lugt';
+    else if (l === 'czuć') effective = 'neutral_lugt';
+    else if (l === 'wyczuwać') effective = 'svag_anelse';
+
+    const svgMap = {
+        bred: `<circle cx="18" cy="24" r="6" fill="#38bdf8"/><polygon points="26,24 90,6 90,42" fill="rgba(56,189,248,0.18)" stroke="#38bdf8" stroke-width="1.5"/>`,
+        smal: `<circle cx="18" cy="24" r="6" fill="#fbbf24"/><polygon points="26,24 90,15 90,33" fill="rgba(251,191,36,0.2)" stroke="#fbbf24" stroke-width="1.5"/>`,
+        punkt: `<circle cx="18" cy="24" r="6" fill="#fbbf24"/><line x1="26" y1="24" x2="82" y2="24" stroke="#fbbf24" stroke-width="2.2" stroke-dasharray="4 3"/><circle cx="86" cy="24" r="5" fill="#fbbf24"/>`,
+        lukket: `<rect x="26" y="10" width="52" height="28" rx="8" fill="rgba(148,163,184,0.14)" stroke="#94a3b8" stroke-width="2"/>`,
+        neutral_lugt: `<circle cx="18" cy="24" r="6.5" fill="rgba(148,163,184,0.22)" stroke="#94a3b8" stroke-width="2"/><line x1="30" y1="15" x2="68" y2="15" stroke="#94a3b8" stroke-width="2.1" stroke-linecap="round"/><line x1="30" y1="24" x2="72" y2="24" stroke="#cbd5e1" stroke-width="2.1" stroke-linecap="round"/><line x1="30" y1="33" x2="68" y2="33" stroke="#94a3b8" stroke-width="2.1" stroke-linecap="round"/><circle cx="86" cy="24" r="8" fill="rgba(148,163,184,0.14)" stroke="#94a3b8" stroke-width="1.8"/><line x1="82" y1="24" x2="90" y2="24" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round"/>`,
+        behagelig_lugt: `<circle cx="18" cy="24" r="6.5" fill="rgba(94,234,212,0.22)" stroke="#5eead4" stroke-width="2"/><path d="M30 16 Q42 10 52 16 T72 15" fill="none" stroke="#5eead4" stroke-width="2.1" stroke-linecap="round"/><path d="M30 25 Q42 19 52 25 T72 24" fill="none" stroke="#4ade80" stroke-width="2.2" stroke-linecap="round"/><path d="M30 34 Q42 28 52 34 T72 33" fill="none" stroke="#5eead4" stroke-width="2.1" stroke-linecap="round"/><circle cx="87" cy="24" r="9" fill="rgba(74,222,128,0.16)" stroke="#4ade80" stroke-width="1.8"/><line x1="87" y1="19" x2="87" y2="29" stroke="#4ade80" stroke-width="2" stroke-linecap="round"/><line x1="82" y1="24" x2="92" y2="24" stroke="#4ade80" stroke-width="2" stroke-linecap="round"/>`,
+        ubehagelig_lugt: `<circle cx="18" cy="24" r="6.5" fill="rgba(248,113,113,0.22)" stroke="#f87171" stroke-width="2"/><polyline points="30,15 39,10 47,18 56,10 65,18 72,13" fill="none" stroke="#f87171" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/><polyline points="30,24 39,19 47,27 56,19 65,27 72,22" fill="none" stroke="#f87171" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="30,33 39,28 47,36 56,28 65,36 72,31" fill="none" stroke="#fb923c" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="87" cy="24" r="9" fill="rgba(248,113,113,0.16)" stroke="#f87171" stroke-width="1.8"/><line x1="82" y1="24" x2="92" y2="24" stroke="#f87171" stroke-width="2.2" stroke-linecap="round"/>`,
+        svag_anelse: `<path d="M18 28 Q34 18 48 26 T76 22" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="3 4" stroke-linecap="round"/><circle cx="84" cy="22" r="5" fill="rgba(56,189,248,0.18)" stroke="#7dd3fc" stroke-width="1.6" stroke-dasharray="2 2"/>`
+    };
+    const labelMapDa = {
+        bred: 'Bredt overblik',
+        smal: 'Smal fokusstråle',
+        punkt: 'Skarpt punkt',
+        lukket: 'Afgrænset ramme',
+        neutral_lugt: 'Neutral karakter (mærker lugt)',
+        behagelig_lugt: 'Behagelig (+)',
+        ubehagelig_lugt: 'Ubehagelig (−)',
+        svag_anelse: 'Svag antydning'
+    };
+    const labelMapPl = {
+        bred: 'Szerokie pole',
+        smal: 'Wąskie skupienie',
+        punkt: 'Ostry punkt',
+        lukket: 'Zamknięta rama',
+        neutral_lugt: 'Neutralny zapach',
+        behagelig_lugt: 'Przyjemny (+)',
+        ubehagelig_lugt: 'Nieprzyjemny (−)',
+        svag_anelse: 'Słaby ślad'
+    };
+    const lbl = supportDa ? (labelMapDa[effective] || 'Bredt overblik') : (labelMapPl[effective] || 'Szerokie pole');
+    return `
+        <svg viewBox="0 0 104 48" width="104" height="48" style="display:block;" aria-hidden="true">${svgMap[effective] || svgMap.bred}</svg>
+        <div class="pos-meter-sub">${escHtml(lbl)}</div>
+    `;
+}
+
+function renderDanishMetersStage(activeVerb, felt, mirrorAmber, supportDa) {
+    if (!activeVerb) return '';
+    const kraft = Math.max(1, Math.min(5, Number(activeVerb.kraft) || 1));
+    const ikonLabel = supportDa
+        ? (activeVerb.ikonLabelDa || activeVerb.ikonLabelPl || '')
+        : (activeVerb.ikonLabelPl || activeVerb.ikonLabelDa || '');
+    const mirrorCls = mirrorAmber ? ' is-mirror-amber' : '';
+    return `
+        <div class="pos-meters-head">
+            <span class="pos-meters-verb">${escHtml(activeVerb.lemma)}</span>
+            ${activeVerb.aspektPar ? `<span class="pos-aspect-badge">${escHtml(activeVerb.aspektPar)}</span>` : ''}
+            ${supportDa && activeVerb.daGloss ? `<span class="pos-meters-gloss">${escHtml(activeVerb.daGloss)}</span>` : ''}
+        </div>
+        <div class="pos-meters-grid">
+            <div class="pos-meter-box${mirrorCls}">
+                <div class="pos-meter-label">${supportDa ? 'Retning &amp; rum' : 'Kierunek i przestrzeń'}</div>
+                ${renderDirectionSvg(activeVerb.retning, supportDa)}
+            </div>
+            <div class="pos-meter-box${mirrorCls}">
+                <div class="pos-meter-label">${supportDa ? `Kraft-barometer (${kraft} / 5)` : `Siła i intensywność (${kraft} / 5)`}</div>
+                <div class="pos-bar-row">
+                    ${[1, 2, 3, 4, 5].map(n => `<div class="pos-bar-seg ${n <= kraft ? 'lit' : ''}" style="height:${14 + n * 6}px;"></div>`).join('')}
+                </div>
+                <div class="pos-meter-sub">${escHtml(ikonLabel)}</div>
+            </div>
+            <div class="pos-meter-box${mirrorCls}">
+                <div class="pos-meter-label">${supportDa ? 'Linse &amp; perspektiv' : 'Soczewka i fokus'}</div>
+                ${renderLensSvg(activeVerb.linse, activeVerb.lemma, supportDa)}
+            </div>
+        </div>
     `;
 }
 
@@ -657,6 +670,73 @@ function injectStyles() {
         }
         .pos-btn-primary:hover {
             background: #35838f;
+        }
+
+        /* Danish-style 3-box force-dynamics meters */
+        .pos-meters-head {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 0.7rem;
+        }
+        .pos-meters-verb {
+            font-size: 1.08rem;
+            font-weight: 800;
+            color: #f8fafc;
+        }
+        .pos-meters-gloss {
+            font-size: 0.85rem;
+            color: #94a3b8;
+            font-weight: 600;
+        }
+        .pos-meters-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 0.7rem;
+        }
+        .pos-meter-box {
+            background: #151a21;
+            border: 1px solid rgba(203, 213, 225, 0.13);
+            border-radius: 12px;
+            padding: 0.78rem 0.9rem;
+            transition: border-color 0.2s ease, background 0.2s ease;
+        }
+        .pos-meter-box.is-mirror-amber {
+            border-color: #fbbf24;
+            background: rgba(251, 191, 36, 0.08);
+        }
+        .pos-meter-label {
+            font-size: 0.72rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #94a3b8;
+            margin-bottom: 0.45rem;
+        }
+        .pos-meter-sub {
+            font-size: 0.82rem;
+            color: #cbd5e1;
+            font-weight: 700;
+            margin-top: 0.25rem;
+        }
+        .pos-bar-row {
+            display: flex;
+            gap: 0.3rem;
+            align-items: flex-end;
+            height: 46px;
+            margin: 0.35rem 0;
+        }
+        .pos-bar-seg {
+            flex: 1;
+            border-radius: 5px;
+            background: #1a212b;
+            border: 1px solid rgba(203, 213, 225, 0.14);
+            transition: background 0.2s ease, border-color 0.2s ease;
+        }
+        .pos-bar-seg.lit {
+            background: rgba(251, 191, 36, 0.3);
+            border-color: #fbbf24;
         }
 
         /* Felt Workspace */
@@ -2165,31 +2245,7 @@ export function renderPolskOrdSansningView(container, navigateFn, extraData = {}
             card.appendChild(vrCard);
         }
 
-        // Interactive SVG Spectrum Diagram (visible on Udforsk & Sporjagt for live error-mirroring)
-        if (feltSubTab === 'udforsk' || feltSubTab === 'sporjagt') {
-            const svgStage = document.createElement('div');
-            svgStage.className = 'pos-svg-stage';
-            svgStage.id = 'pos-spectrum-stage';
-            svgStage.innerHTML = renderSpectrumSvg(ordered, selectedLemma, feltMirrorAmber, supportDa);
-
-            svgStage.querySelectorAll('.pos-spec-node').forEach(node => {
-                const selectHandler = () => {
-                    selectedLemma = node.getAttribute('data-lemma');
-                    feltMirrorAmber = false;
-                    render();
-                };
-                node.addEventListener('click', selectHandler);
-                node.addEventListener('keydown', (e) => {
-                    if (e.key === 'Enter' || e.key === ' ') {
-                        e.preventDefault();
-                        selectHandler();
-                    }
-                });
-            });
-            card.appendChild(svgStage);
-        }
-
-        // Synchronized 5-verb selector strip & Selected Verb Inspector Card (Udforsk tab)
+        // Synchronized 5-verb selector strip (right above the 3-box meters in Udforsk, matching OrdSansningView)
         if (feltSubTab === 'udforsk') {
             const verbStrip = document.createElement('div');
             verbStrip.className = 'pos-verb-strip';
@@ -2206,6 +2262,15 @@ export function renderPolskOrdSansningView(container, navigateFn, extraData = {}
                 verbStrip.appendChild(vb);
             });
             card.appendChild(verbStrip);
+        }
+
+        // Intuitive Danish-style 3-box Force-Dynamics Diagrams (visible on Udforsk & Sporjagt for live error-mirroring)
+        if (feltSubTab === 'udforsk' || feltSubTab === 'sporjagt') {
+            const svgStage = document.createElement('div');
+            svgStage.className = 'pos-svg-stage';
+            svgStage.id = 'pos-spectrum-stage';
+            svgStage.innerHTML = renderDanishMetersStage(activeVerb, felt, feltMirrorAmber, supportDa);
+            card.appendChild(svgStage);
         }
 
         // Selected Verb Inspector Card (Udforsk tab)

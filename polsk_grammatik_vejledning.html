@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brugervejledning - Grammatik og min sansning af verden - polsk</title>
+    <style>
+        :root {
+            --bg-canvas: #101419;
+            --bg-surface: #151a21;
+            --bg-elevated: #1a212b;
+            --border-subtle: rgba(203, 213, 225, 0.13);
+            --border-strong: rgba(203, 213, 225, 0.24);
+            --text-primary: #e2e8f0;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+            --accent: #2b6e78;
+            --accent-hover: #35838f;
+            --accent-border: #4c9ba6;
+            --accent-light: #7ec4ce;
+        }
+
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            margin: 0;
+            background: var(--bg-canvas);
+            color: var(--text-primary);
+            font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .guide-shell {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 2.5rem 1.5rem 5rem;
+        }
+
+        .guide-topbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            padding-bottom: 1.25rem;
+            margin-bottom: 2.25rem;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .guide-brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+            font-size: 0.82rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: var(--accent-light);
+        }
+
+        .guide-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+        }
+
+        .guide-nav a {
+            text-decoration: none;
+            color: var(--text-secondary);
+            background: var(--bg-elevated);
+            border: 1px solid var(--border-subtle);
+            border-radius: 999px;
+            padding: 0.32rem 0.78rem;
+            font-size: 0.8rem;
+            font-weight: 600;
+            transition: border-color 0.15s ease, color 0.15s ease;
+        }
+
+        .guide-nav a:hover {
+            border-color: var(--accent-border);
+            color: var(--text-primary);
+        }
+
+        .guide-nav a.is-primary {
+            background: var(--accent);
+            border-color: var(--accent-border);
+            color: #ffffff;
+        }
+
+        .guide-hero {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 16px;
+            padding: 2rem 2rem 1.85rem;
+            margin-bottom: 2.25rem;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--accent-light);
+            margin-bottom: 0.7rem;
+        }
+
+        h1 {
+            margin: 0 0 0.85rem;
+            font-size: clamp(1.65rem, 3.2vw, 2.25rem);
+            line-height: 1.2;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            color: #f8fafc;
+        }
+
+        .hero-lead {
+            margin: 0 0 1.25rem;
+            font-size: 1.03rem;
+            color: var(--text-primary);
+            max-width: 72ch;
+        }
+
+        .callout {
+            background: var(--bg-elevated);
+            border: 1px solid var(--border-subtle);
+            border-left: 3px solid var(--accent-border);
+            border-radius: 10px;
+            padding: 1.05rem 1.2rem;
+            font-size: 0.94rem;
+            color: var(--text-secondary);
+        }
+
+        .callout strong { color: var(--text-primary); }
+
+        section.guide-section { margin-bottom: 2.75rem; }
+
+        .section-head {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin-bottom: 1.15rem;
+            padding-bottom: 0.65rem;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        h2 {
+            margin: 0;
+            font-size: 1.32rem;
+            font-weight: 700;
+            color: #f8fafc;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+        }
+
+        .section-kicker {
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        p {
+            margin: 0 0 0.9rem;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        .principle-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1rem;
+            margin-top: 1.1rem;
+        }
+
+        .card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 14px;
+            padding: 1.25rem 1.35rem;
+        }
+
+        .card h3 {
+            margin: 0 0 0.45rem;
+            font-size: 1rem;
+            font-weight: 700;
+            color: #f1f5f9;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .card p:last-child { margin-bottom: 0; }
+
+        .steps-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 1.35rem;
+        }
+
+        .step-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 16px;
+            padding: 1.45rem 1.55rem;
+        }
+
+        .step-header {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.95rem;
+            margin-bottom: 1rem;
+        }
+
+        .step-num {
+            flex-shrink: 0;
+            width: 34px;
+            height: 34px;
+            border-radius: 999px;
+            background: rgba(43, 110, 120, 0.22);
+            border: 1px solid var(--accent-border);
+            color: var(--accent-light);
+            font-weight: 800;
+            font-size: 0.92rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 0.1rem;
+        }
+
+        .step-title {
+            margin: 0 0 0.2rem;
+            font-size: 1.12rem;
+            font-weight: 700;
+            color: #f8fafc;
+        }
+
+        .step-split {
+            display: grid;
+            grid-template-columns: 0.95fr 1.15fr;
+            gap: 1.25rem;
+            align-items: start;
+        }
+
+        @media (max-width: 760px) {
+            .step-split { grid-template-columns: 1fr; }
+        }
+
+        .figure-frame {
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--border-strong);
+            background: var(--bg-canvas);
+        }
+
+        .figure-frame img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .figure-caption {
+            padding: 0.65rem 0.85rem;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            background: var(--bg-elevated);
+            border-top: 1px solid var(--border-subtle);
+        }
+
+        .bullet-list {
+            margin: 0.2rem 0 0;
+            padding-left: 1.15rem;
+            color: var(--text-secondary);
+            font-size: 0.93rem;
+        }
+
+        .bullet-list li { margin-bottom: 0.45rem; }
+        .bullet-list strong { color: var(--text-primary); }
+
+        .teacher-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 1rem;
+        }
+
+        .teacher-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 14px;
+            padding: 1.25rem 1.35rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.55rem;
+        }
+
+        .teacher-card-head {
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+            color: var(--accent-light);
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+        }
+
+        .teacher-card h3 {
+            margin: 0;
+            font-size: 1.02rem;
+            color: #f8fafc;
+        }
+
+        .teacher-card ul {
+            margin: 0.2rem 0 0;
+            padding-left: 1.1rem;
+            color: var(--text-secondary);
+            font-size: 0.89rem;
+        }
+
+        .teacher-card li { margin-bottom: 0.35rem; }
+
+        .ref-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            overflow: hidden;
+            font-size: 0.88rem;
+        }
+
+        .ref-table th,
+        .ref-table td {
+            padding: 0.78rem 1rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border-subtle);
+            vertical-align: top;
+        }
+
+        .ref-table th {
+            background: var(--bg-elevated);
+            color: var(--text-primary);
+            font-weight: 700;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .ref-table td { color: var(--text-secondary); }
+        .ref-table td strong { color: var(--text-primary); }
+        .ref-table tr:last-child td { border-bottom: none; }
+
+        .guide-footer {
+            margin-top: 3rem;
+            padding-top: 1.4rem;
+            border-top: 1px solid var(--border-subtle);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+            font-size: 0.82rem;
+            color: var(--text-muted);
+        }
+
+        .btn-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            text-decoration: none;
+            background: var(--accent);
+            border: 1px solid var(--accent-border);
+            color: #ffffff;
+            border-radius: 999px;
+            padding: 0.45rem 1rem;
+            font-size: 0.84rem;
+            font-weight: 600;
+        }
+
+        .btn-back:hover { background: var(--accent-hover); }
+
+        @media print {
+            body { background: #ffffff; color: #0f172a; }
+            .guide-nav, .btn-back { display: none; }
+            .guide-hero, .step-card, .card, .teacher-card, .ref-table, .figure-frame {
+                background: #ffffff;
+                border-color: #cbd5e1;
+                color: #0f172a;
+                break-inside: avoid;
+            }
+            p, .callout, .figure-caption, .teacher-card ul, .ref-table td, .bullet-list { color: #334155; }
+            h1, h2, h3, .step-title, .ref-table th { color: #0f172a; }
+        }
+    </style>
+</head>
+<body>
+    <div class="guide-shell">
+        <header class="guide-topbar">
+            <div class="guide-brand">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                </svg>
+                <span>Brugervejledning · Polsk grammatik</span>
+            </div>
+            <nav class="guide-nav" aria-label="Genveje">
+                <a href="#saadan-virker-det">4 hovedpunkter</a>
+                <a href="#de-6-flader">De 6 hovedflader</a>
+                <a href="#anbefalet-brug">Anbefalet brug</a>
+                <a href="./#/da/polsk_grammatik_sansning" class="is-primary">Åbn polsk grammatik →</a>
+            </nav>
+        </header>
+
+        <!-- HERO -->
+        <section class="guide-hero">
+            <div class="eyebrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M12 16v-4"></path>
+                    <path d="M12 8h.01"></path>
+                </svg>
+                <span>Brugervejledning · 6 hovedflader · 32 stationer</span>
+            </div>
+            <h1>Brugervejledning til <em>Grammatik og min sansning af verden - polsk</em></h1>
+            <p class="hero-lead">
+                Fladen træner polsk grammatik gennem konkrete kontraster i rum, bevægelse og roller i stedet for bøjningsskemaer. Hver station samler et interaktivt diagram, én eksempelsætning, en skjult regelskuffe og 5 korte øvelser.
+            </p>
+            <div class="callout">
+                <strong>Grundprincippet:</strong> I stedet for at lære kasus- og aspekttabeller udenad ser man den fysiske forskel direkte i figuren - fx en hånd der griber en død ting vs. et levende væsen (akkusativ), en åben filmstrimmel vs. et afsluttet foto (aspekt), eller en prik i ro indeni et rum vs. en pil mod en grænse (lokativ).
+            </div>
+
+            <div class="principle-grid">
+                <div class="card">
+                    <h3>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7ec4ce" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/></svg>
+                        1. Kontrast før teori
+                    </h3>
+                    <p>Hver station har 2-3 knapper over diagrammet. Når man klikker på dem, ændrer både figuren og den polske sætning sig samtidigt, så man ser årsag og virkning med det samme.</p>
+                </div>
+                <div class="card">
+                    <h3>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7ec4ce" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                        2. Fejl-spejling i diagrammet
+                    </h3>
+                    <p>Svarer man forkert i en øvelse, skifter diagrammet over på den valgte form. Man ser direkte i figuren, hvorfor sætningen ikke passer til situationen, og kan prøve igen.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4 HOVEDPUNKTER MED SCREENSHOTS -->
+        <section class="guide-section" id="saadan-virker-det">
+            <div class="section-head">
+                <h2>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7ec4ce" stroke-width="2" aria-hidden="true"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                    Sådan er fladen bygget op (4 hovedpunkter)
+                </h2>
+                <span class="section-kicker">Skærmbilleder fra fladen</span>
+            </div>
+
+            <div class="steps-stack">
+                <!-- PUNKT 1 -->
+                <article class="step-card">
+                    <div class="step-header">
+                        <div class="step-num">1</div>
+                        <div>
+                            <h3 class="step-title">Oversigten: 6 hovedflader og kobling til de 3 polske eventyr</h3>
+                        </div>
+                    </div>
+                    <div class="step-split">
+                        <div>
+                            <p>Startskærmen samler hele den polske grammatik i <strong>6 hovedflader</strong> med i alt <strong>32 stationer</strong>. Hvert kort viser progressionen (fx <code>0 / 5</code>) og alle stationerne som små mærker.</p>
+                            <ul class="bullet-list">
+                                <li><strong>Åbn bane →</strong> går direkte ind i fladens første station.</li>
+                                <li><strong>Eventyr-genvej</strong> nederst til venstre på hvert kort (fx <em>Smok Wawelski · Del 1</em> eller <em>Bazyliszek · Del 1</em>) åbner det eventyr, hvor netop disse mønstre optræder i sammenhæng.</li>
+                                <li><strong>Dansk støtte: til / Tylko po polsku</strong> øverst til højre styrer, om forklaringer og opgavetitel vises på dansk eller kun på polsk.</li>
+                            </ul>
+                        </div>
+                        <div class="figure-frame">
+                            <img src="assets/polsk_grammatik_guide/oversigt_6_flader.png" alt="Oversigt over de 6 hovedflader i Grammatik og min sansning af verden - polsk" loading="lazy" />
+                            <div class="figure-caption">Oversigten med de 6 hovedflader, stationstæller og genveje til de polske eventyr.</div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PUNKT 2 -->
+                <article class="step-card">
+                    <div class="step-header">
+                        <div class="step-num">2</div>
+                        <div>
+                            <h3 class="step-title">Kasus som roller og greb (Flade 2)</h3>
+                        </div>
+                    </div>
+                    <div class="step-split">
+                        <div>
+                            <p>I Flade 2 (<em>Roller, greb &amp; mangel</em>) trænes akkusativ, genitiv ved nægtelse/mangel, dativ og instrumental som konkrete relationer.</p>
+                            <ul class="bullet-list">
+                                <li>Skift mellem knapperne <strong>Død ting (uændret)</strong>, <strong>Levende hankøn (-a)</strong> og <strong>Hunkøn (-ę)</strong> for at se, hvordan pilen fra handlingen (<em>widzę</em>) rammer de tre typer substantiver forskelligt.</li>
+                                <li>Sætningslinjen under diagrammet fremhæver endelsen direkte i kontekst (<em>Z okna widzę stary zamek</em>).</li>
+                            </ul>
+                        </div>
+                        <div class="figure-frame">
+                            <img src="assets/polsk_grammatik_guide/flade2_kasus.png" alt="Station 2.1 Direkte greb med interaktivt akkusativ-diagram" loading="lazy" />
+                            <div class="figure-caption">Station 2.1: Interaktivt akkusativ-diagram, hvor knapperne skifter mellem død ting, levende hankøn og hunkøn.</div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PUNKT 3 -->
+                <article class="step-card">
+                    <div class="step-header">
+                        <div class="step-num">3</div>
+                        <div>
+                            <h3 class="step-title">Aspekt som film vs. foto og 5 øvelser pr. station (Flade 3)</h3>
+                        </div>
+                    </div>
+                    <div class="step-split">
+                        <div>
+                            <p>I Flade 3 (<em>Proces, resultat &amp; bevægelse</em>) gøres polsk aspekt synligt som forskellen mellem en <strong>åben filmstrimmel (NDK)</strong> og et <strong>færdigt foto (DK)</strong>.</p>
+                            <ul class="bullet-list">
+                                <li>Under diagrammet ligger <strong>PRØV SELV (1/5 - 5/5)</strong> med en kort situation på dansk og én polsk sætning med hul.</li>
+                                <li>Ved fejl aktiveres <strong>fejl-spejling</strong>: diagrammet skifter over på den valgte form, så man ser forskellen før næste forsøg.</li>
+                                <li>Når alle 5 opgaver er løst, markeres stationen som gennemført, og en 2-linjers overgangsbro fører videre til næste station.</li>
+                            </ul>
+                        </div>
+                        <div class="figure-frame">
+                            <img src="assets/polsk_grammatik_guide/flade3_aspekt.png" alt="Station 3.1 Datid: løbende film eller færdigt foto med filmstrimmel-diagram og Prøv selv-øvelse" loading="lazy" />
+                            <div class="figure-caption">Station 3.1: Filmstrimmel-diagram for imperfektiv (NDK) med skjult »Hvorfor?«-knap og 5 opgaver nederst.</div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PUNKT 4 -->
+                <article class="step-card">
+                    <div class="step-header">
+                        <div class="step-num">4</div>
+                        <div>
+                            <h3 class="step-title">Rum, retning &amp; skjult regelskuffe (Flade 4)</h3>
+                        </div>
+                    </div>
+                    <div class="step-split">
+                        <div>
+                            <p>I Flade 4 (<em>Rum, retning &amp; perspektiv</em>) vises forskellen mellem stilstand indeni et rum (lokativ: <em>w biurze, na północy</em>) og bevægelse mod et mål (<em>do biura, na północ</em>).</p>
+                            <ul class="bullet-list">
+                                <li>Knappen <strong>? Hvorfor?</strong> til højre for eksempelsætningen er <strong>lukket som standard</strong>. Åbn den kun, hvis du ønsker en kort tommelfingerregel i tekst.</li>
+                                <li>Øverst i kortet kan man altid hoppe direkte mellem stationerne på stien (<code>4.1 → 4.2 → ... → 4.6</code>) eller skifte til en af de andre 5 flader.</li>
+                            </ul>
+                        </div>
+                        <div class="figure-frame">
+                            <img src="assets/polsk_grammatik_guide/flade4_lokativ.png" alt="Station 4.1 I ro (lokativ) eller bevægelse med rum-diagram" loading="lazy" />
+                            <div class="figure-caption">Station 4.1: Rum-diagram for lokativ (prikken hviler indeni rummet uden at krydse grænsen).</div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- OVERSIGT OVER DE 6 HOVEDFLADER -->
+        <section class="guide-section" id="de-6-flader">
+            <div class="section-head">
+                <h2>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7ec4ce" stroke-width="2" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+                    Oversigt over de 6 hovedflader (32 stationer)
+                </h2>
+                <span class="section-kicker">Reference</span>
+            </div>
+
+            <table class="ref-table">
+                <thead>
+                    <tr>
+                        <th>Hovedflade</th>
+                        <th>Stationer</th>
+                        <th>Kernekontraster</th>
+                        <th>Tilknyttet eventyr</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Flade 1 · Ting, køn &amp; liv</strong></td>
+                        <td>5 (1.1-1.5)</td>
+                        <td>Han-/hun-/intetkøn, kongruens (magnet-pakken), menneske-flertal, adjektivets plads, tælling (1 · 2-4 · 5+).</td>
+                        <td>Smok Wawelski · Del 1</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Flade 2 · Roller, greb &amp; mangel (kasus)</strong></td>
+                        <td>4 (2.1-2.4)</td>
+                        <td>Akkusativ (ting/dyr/hunkøn), genitiv ved nej og mangel, dativ (modtager), instrumental (redskab &amp; rolle).</td>
+                        <td>Bazyliszek · Del 1</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Flade 3 · Proces, resultat &amp; bevægelse (aspekt)</strong></td>
+                        <td>7 (3.1-3.7)</td>
+                        <td>Datid film vs. foto, baggrund + indbrud, fremtid, bevægelse i 2 spor, skjult subjekt, 3x <em>się</em>, passiv.</td>
+                        <td>Smok Wawelski · Del 2</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Flade 4 · Rum, retning &amp; perspektiv</strong></td>
+                        <td>6 (4.1-4.6)</td>
+                        <td>Lokativ vs. bevægelse, steds-par, <em>swój</em> vs. <em>jego/jej</em>, <em>sam</em>, <em>ten</em> vs. <em>tamten</em>, <em>Ty</em> vs. <em>Pan/Pani</em>.</td>
+                        <td>Bazyliszek · Del 2</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Flade 5 · Ønske, grænse &amp; nuance</strong></td>
+                        <td>5 (5.1-5.5)</td>
+                        <td><em>jeśli</em> vs. <em>gdyby (-by)</em>, <em>bardzo</em> vs. <em>zbyt</em>, <em>już / jeszcze / dopiero</em>, fokus-partikler, modalverber.</td>
+                        <td>Lech, Czech i Rus · Del 1</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Flade 6 · Tankens vej &amp; logik</strong></td>
+                        <td>5 (6.1-6.5)</td>
+                        <td>Informations-flow uden V2, <em>skoro</em> vs. <em>ponieważ</em>, <em>ale</em> vs. <em>chociaż</em>, <em>zanim / dopóki</em>, dobbelt nægtelse &amp; <em>który</em>.</td>
+                        <td>Lech, Czech i Rus · Del 2</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- ANBEFALET BRUG -->
+        <section class="guide-section" id="anbefalet-brug">
+            <div class="section-head">
+                <h2>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7ec4ce" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    Anbefalet brug
+                </h2>
+                <span class="section-kicker">Til selvstudium og undervisning</span>
+            </div>
+
+            <div class="teacher-grid">
+                <div class="teacher-card">
+                    <div class="teacher-card-head">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        Korte pas
+                    </div>
+                    <h3>1-2 stationer ad gangen</h3>
+                    <ul>
+                        <li>Hver station tager ca. 3-5 minutter (diagram + 5 opgaver).</li>
+                        <li>Det giver bedre fastholdelse at tage 1-2 stationer dagligt end en hel flade i ét stræk.</li>
+                    </ul>
+                </div>
+
+                <div class="teacher-card">
+                    <div class="teacher-card-head">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+                        Før opgaverne
+                    </div>
+                    <h3>Klik på alle knapperne først</h3>
+                    <ul>
+                        <li>Skift frem og tilbage mellem diagrammets knapper 2-3 gange og læg mærke til den farvede endelse i sætningen.</li>
+                        <li>Vent med at åbne <strong>? Hvorfor?</strong> til efter du selv har gættet forskellen.</li>
+                    </ul>
+                </div>
+
+                <div class="teacher-card">
+                    <div class="teacher-card-head">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/></svg>
+                        Niveau
+                    </div>
+                    <h3>Brug støtteknappen aktivt</h3>
+                    <ul>
+                        <li>Behold <strong>Dansk støtte: til</strong> første gang du gennemgår en flade.</li>
+                        <li>Skift til <strong>Tylko po polsku</strong> ved repetition, så hele laboratoriet kører på polsk.</li>
+                    </ul>
+                </div>
+
+                <div class="teacher-card">
+                    <div class="teacher-card-head">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                        Samspil
+                    </div>
+                    <h3>Kombinér med eventyrene</h3>
+                    <ul>
+                        <li>Brug eventyr-genvejen på hvert fladekort for at se de samme bøjninger i en rigtig fortælling.</li>
+                        <li>Kom tilbage til en konkret station, når du støder på et mønster i teksten, du vil træne isoleret.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <footer class="guide-footer">
+            <span>Grammatik og min sansning af verden - polsk · 6 hovedflader · 32 stationer</span>
+            <a class="btn-back" href="./#/da/polsk_grammatik_sansning">← Tilbage til polsk grammatik</a>
+        </footer>
+    </div>
+</body>
+</html>

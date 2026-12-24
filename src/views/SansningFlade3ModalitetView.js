@@ -899,8 +899,8 @@ export function renderSansningFlade3ModalitetView(container, navigateFn, extraDa
     }
 
     renderShowcaseStage();
-    // Vrimlebillede-showcase fjernet — taktile diagrammer er i hovedrollen
+    // Vrimlebillede-showcase fjernet - taktile diagrammer er i hovedrollen
 
-    // Oversigtskortene er fjernet — det interaktive kort øverst har allerede alle stationer + link til dybdetræning.
+    // Oversigtskortene er fjernet - det interaktive kort øverst har allerede alle stationer + link til dybdetræning.
     container.appendChild(viewContainer);
 }

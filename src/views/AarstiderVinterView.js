@@ -1244,7 +1244,7 @@ export function renderAarstiderVinterView(container, navigateFn, extraData = {})
                         sortedMap[chosen].push(activeSortIdx);
                         sortMsg = `✓ ${avT('fb_sort_ok', lang)} (${activeWord.word})`;
                     } else {
-                        sortMsg = `${avT('fb_sort_err', lang)} — ${avT(`w${activeWord.num}_def`, lang)}`;
+                        sortMsg = `${avT('fb_sort_err', lang)} - ${avT(`w${activeWord.num}_def`, lang)}`;
                     }
                     renderSorting();
                 };
@@ -1340,7 +1340,7 @@ export function renderAarstiderVinterView(container, navigateFn, extraData = {})
                     btn.style.background = '#ef4444';
                     btn.textContent = '✕';
                     fbEl.innerHTML = `
-                        <div class="vinter-msg err"${rtlAttr}><strong>${w.word}</strong> (${avT(`w${w.num}_def`, lang)}) — ${avT('det_wrong', lang)}</div>
+                        <div class="vinter-msg err"${rtlAttr}><strong>${w.word}</strong> (${avT(`w${w.num}_def`, lang)}) - ${avT('det_wrong', lang)}</div>
                     `;
                 }
             };

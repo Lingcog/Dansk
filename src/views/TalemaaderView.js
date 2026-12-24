@@ -574,7 +574,7 @@ export function renderTalemaaderView(container, navigateFn, extraData = {}) {
   // --- SUBVIEW 0: OVERVIEW ---
   function renderOverview(parent) {
     const title = document.createElement('h1');
-    title.textContent = getTranslation('talemaader_title') || 'Talemåder & Mønstre';
+    title.textContent = getTranslation('talemaader_title') || 'Talemåder & mønstre';
     parent.appendChild(title);
 
     const subtitle = document.createElement('p');

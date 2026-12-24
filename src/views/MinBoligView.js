@@ -9,7 +9,7 @@ import { createMinBoligUdtaleTab } from '../components/MinBoligUdtaleTab.js';
 import { attachVrimmelControls } from '../utils/vrimmelPegefeltStandard.js';
 
 /**
- * MinBoligView — "Min bolig" under hovedfladen "Mit hverdagsliv".
+ * MinBoligView - "Min bolig" under hovedfladen "Mit hverdagsliv".
  *
  * Stilladserer DU1, Modul 4 mundtlig test (Opgave 1) på enkelt dansk med
  * oversættelser til alle 18 understøttede sprog i appen.
@@ -609,7 +609,7 @@ const STIKORD_VS_SAETNING_QUIZ = [
 ];
 
 // =========================================================================
-// FANE 5: DEL 2 — TESTERENS SPØRGSMÅL (12 VERBUM-KONTRAST ØVELSER)
+// FANE 5: DEL 2 - TESTERENS SPØRGSMÅL (12 VERBUM-KONTRAST ØVELSER)
 // =========================================================================
 const EXAMINER_FOLLOWUP_QUESTIONS = [
     {
@@ -738,9 +738,9 @@ const DU1_MODUL4_BOLIG_AI_PROMPT = `Rolle:
 Du er en venlig tester til Danskuddannelse 1 (DU1), Modul 4 mundtlig test (Opgave 1: "Min bolig").
 
 Sprogniveau (VIGTIGT):
-Brug altid MEGET ENKELT, KORT dansk (DU1 Modul 4 / A1+–A2). Brug korte hovedsætninger og almindelige hverdagsord. Forvent korte, enkle sætninger fra kursisten — ikke lange komplekse sætninger.
+Brug altid MEGET ENKELT, KORT dansk (DU1 Modul 4 / A1+–A2). Brug korte hovedsætninger og almindelige hverdagsord. Forvent korte, enkle sætninger fra kursisten - ikke lange komplekse sætninger.
 
-Trin 1: Start & Del 1 (1–2 minutter)
+Trin 1: Start & del 1 (1–2 minutter)
 Spørg først kursisten, hvilket støttesprog de ønsker til korte tips (fx engelsk, arabisk, ukrainsk, vietnamesisk, farsi, urdu eller kun dansk).
 Bed derefter kursisten om at fortælle kort om sin bolig ud fra de 6 bokse på mindmappet:
 1. sted / by
@@ -1685,7 +1685,7 @@ export function renderMinBoligView(container, navigateFn, extraData = {}) {
 
             ${activeItem ? `
                 <div style="margin-bottom:0.75rem; padding:0.65rem 0.9rem; border-radius:12px; background:rgba(20,184,166,0.12); border:1px solid #2dd4bf; font-size:0.9rem;">
-                    <div><strong style="color:#ffffff;">${activeItem.word}</strong> <span style="color:#cbd5e1;">— »${activeItem.sentence}«</span></div>
+                    <div><strong style="color:#ffffff;">${activeItem.word}</strong> <span style="color:#cbd5e1;">- »${activeItem.sentence}«</span></div>
                     ${mbSub(`w${activeItem.num}_sent`, 'mb-tr-sent', lang)}
                 </div>
             ` : `
@@ -2041,11 +2041,11 @@ export function renderMinBoligView(container, navigateFn, extraData = {}) {
                             micFb.style.color = pct >= 65 ? '#86efac' : '#fde68a';
                             micFb.textContent = pct >= 65
                                 ? `✓ ${isDa ? 'Flot udtalt!' : 'Great pronunciation!'} »${heard}«`
-                                : `${isDa ? 'Jeg hørte:' : 'Heard:'} »${heard}« — ${isDa ? 'prøv gerne én gang til.' : 'try once more.'}`;
+                                : `${isDa ? 'Jeg hørte:' : 'Heard:'} »${heard}« - ${isDa ? 'prøv gerne én gang til.' : 'try once more.'}`;
                         }
                     };
                     rec.onerror = () => {
-                        if (micFb) micFb.textContent = isDa ? 'Kunne ikke høre mikrofonen — prøv igen.' : 'Could not hear microphone — try again.';
+                        if (micFb) micFb.textContent = isDa ? 'Kunne ikke høre mikrofonen - prøv igen.' : 'Could not hear microphone - try again.';
                     };
                     rec.onend = () => micBtn.classList.remove('is-listening');
                     rec.start();
@@ -2978,7 +2978,7 @@ export function renderMinBoligView(container, navigateFn, extraData = {}) {
     panelsHolder.appendChild(panel4);
 
     // =========================================================================
-    // FANE 5: DEL 2 — SPØRGSMÅL & AI-TESTER
+    // FANE 5: DEL 2 - SPØRGSMÅL & AI-TESTER
     // =========================================================================
     const panel5 = makePanel('tab_del2_dialog');
     let del2Mode = 'quiz';
@@ -3167,7 +3167,7 @@ export function renderMinBoligView(container, navigateFn, extraData = {}) {
                     detSolved.add(detIdx);
                     detFeedback = {
                         ok: true,
-                        text: `✓ ${mbT('det_found_prefix', lang)} #${w.num} ${w.word} — »${w.sentence}«`,
+                        text: `✓ ${mbT('det_found_prefix', lang)} #${w.num} ${w.word} - »${w.sentence}«`,
                         subHtml: mbSub(`w${w.num}_sent`, 'mb-tr-sent', lang)
                     };
                     speakBolig(`${w.word}. ${w.sentence}`);

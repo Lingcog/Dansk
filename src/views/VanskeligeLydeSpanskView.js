@@ -234,12 +234,12 @@ export function renderVanskeligeLydeSpanskView(container, navigateFn, extraData 
             id: 'bloedt_d',
             badge: 'Foco 1',
             titleDa: '1. Blødt d – "Ånde på brillerne"',
-            titleEs: '1. La «d» suave danesa — «Echar vaho a las gafas»',
+            titleEs: '1. La «d» suave danesa - «Echar vaho a las gafas»',
             descDa: 'Spansk kender et blødt [ð] mellem vokaler ("cada, nada"), men det sidder på bagsiden af fortænderne. Dansk blødt d (brød, mad, gade) har tungespidsen helt fladt bag undertænderne som en blød udånding uden tandkontakt.',
             descEs: 'En español conocemos una «d» suave entre vocales (como en <em>cada, nada</em>), pero ahí la lengua toca suavemente los dientes superiores. En la <strong>«d» suave danesa</strong> (<em>mad, brød, gade</em>), la punta de la lengua descansa completamente relajada <strong>detrás de los dientes de abajo</strong> mientras expulsas aire tibio, ¡como al echar vaho para limpiar unas gafas!',
             optA: { label: '🇩🇰 d suave (brød, mad)', ex: 'brød, mad, sød, gade', words: ['brød', 'mad', 'sød', 'gade'] },
             optB: { label: '🇪🇸 Trampa: «d» firme o «t»', ex: 'dag (d firme solo al principio)', words: ['dag', 'dør', 'dansk'] },
-            trickEs: '<strong>Regla de oro:</strong> Al comienzo de palabra (<em><strong>d</strong>ag, <strong>d</strong>ansk</em>), la «d» es firme. Pero en medio o al final (<em>ma<strong>d</strong>, brø<strong>d</strong>, sø<strong>d</strong></em>), baja la lengua detrás de los dientes inferiores y deja salir vaho tibio — ¡nunca la muerdas ni la conviertas en «t»!',
+            trickEs: '<strong>Regla de oro:</strong> Al comienzo de palabra (<em><strong>d</strong>ag, <strong>d</strong>ansk</em>), la «d» es firme. Pero en medio o al final (<em>ma<strong>d</strong>, brø<strong>d</strong>, sø<strong>d</strong></em>), baja la lengua detrás de los dientes inferiores y deja salir vaho tibio - ¡nunca la muerdas ni la conviertas en «t»!',
             diagTitleA: 'd suave (mad, brød): lengua baja y relajada, aire tibio sin bloqueo',
             diagTitleB: 'Trampa: la lengua sube y toca los dientes superiores [d/t]!',
             diagSvg: (isTargetA) => isTargetA ? `
@@ -274,13 +274,13 @@ export function renderVanskeligeLydeSpanskView(container, navigateFn, extraData 
             badge: 'Foco 2',
             titleDa: '2. P / T / K med pust ("Papirtesten") vs. B / D / G',
             titleEs: '2. Soplo fuerte en P / T / K («Prueba del papel») vs. B / D / G',
-            descDa: 'Spansk P, T, K ("pelo, todo, casa") har nul pust — derfor lyder de for danske ører præcis som B, D, G! Dansk B, D, G er helt ustemte i forlyd; det eneste, der adskiller P/T/K fra B/D/G, er et kraftigt pust af luft.',
+            descDa: 'Spansk P, T, K ("pelo, todo, casa") har nul pust - derfor lyder de for danske ører præcis som B, D, G! Dansk B, D, G er helt ustemte i forlyd; det eneste, der adskiller P/T/K fra B/D/G, er et kraftigt pust af luft.',
             descEs: 'En español, <strong>P, T, K</strong> salen sin casi aire (<em>pelo, todo, casa</em>). En danés, ¡<strong>B, D, G</strong> al inicio NO vibran en la garganta! La única diferencia que separa P/T/K de B/D/G es un <strong>soplo fuerte de aire</strong>. Si dices <em>pære, tale, kaffe</em> con P/T/K suaves españolas, ¡un danés escuchará <em>bære, dale, gaffe</em>!',
             optA: { label: '💨 Con soplo fuerte: P, T, K', ex: 'pære, pande, tale, kaffe', words: ['pære', 'pande', 'tale', 'kaffe'] },
             optB: { label: '🤫 Sin soplo: B, D, G', ex: 'bære, bande, dale, gade', words: ['bære', 'bande', 'dale', 'gade'] },
             trickEs: '<strong>La prueba del papel:</strong> Sostén una hoja de papel a 3 cm de tu boca. Al decir <em><strong>p</strong>ære, <strong>t</strong>ale, <strong>k</strong>old</em>, el golpe de aire debe mover el papel! Con <em><strong>b</strong>ære, <strong>d</strong>ale, <strong>g</strong>ade</em>, el papel queda totalmente quieto.',
             diagTitleA: 'P, T, K iniciales: ¡ráfaga fuerte de aire que empuja el papel!',
-            diagTitleB: 'B, D, G iniciales: tranquilos y sin soplo — el papel ni se mueve',
+            diagTitleB: 'B, D, G iniciales: tranquilos y sin soplo - el papel ni se mueve',
             diagSvg: (isTargetA) => isTargetA ? `
                 <svg viewBox="0 0 240 155" width="100%" height="155">
                     <circle cx="80" cy="82" r="22" fill="none" stroke="#475569" stroke-width="3"/>
@@ -294,7 +294,7 @@ export function renderVanskeligeLydeSpanskView(container, navigateFn, extraData 
                     <circle cx="80" cy="82" r="22" fill="none" stroke="#475569" stroke-width="3"/>
                     <ellipse cx="56" cy="84" rx="7" ry="5" fill="#38bdf8"/>
                     <line x1="16" y1="45" x2="16" y2="120" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
-                    <text x="155" y="75" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="bold">Sin soplo — papel inmóvil</text>
+                    <text x="155" y="75" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="bold">Sin soplo - papel inmóvil</text>
                     <text x="155" y="95" text-anchor="middle" fill="#cbd5e1" font-size="11">bære • dale • gade</text>
                 </svg>`,
             minimalPairs: [
@@ -314,7 +314,7 @@ export function renderVanskeligeLydeSpanskView(container, navigateFn, extraData 
             titleDa: '3. Kyssemund Y & Ø + aktivt dansk H (aldrig stumt)',
             titleEs: '3. Vocales con besito (Y / Ø) y la «H» danesa con aire (¡no muda!)',
             descDa: 'Spansk har kun 5 rene vokaler (a, e, i, o, u) og mangler runde fortungevokaler (Y, Ø). Desuden er spansk H altid stumt ("hola, hoy"), mens dansk H (hej, hus) skal pustes tydeligt (men blødt, aldrig som spansk "j"!).',
-            descEs: 'Dos secretos que cambian tu acento al instante:<br>1) <strong>Vocales redondeadas Y &amp; Ø:</strong> El español solo tiene 5 vocales (<em>a, e, i, o, u</em>). Para hacer <strong>y</strong> (<em>lys</em>) o <strong>ø</strong> (<em>brød</em>), pon la lengua en posición de «i» o «e», ¡pero forma un <strong>besito firme</strong> con los labios! Si relajas los labios, <em>lys</em> (luz) suena como el nombre femenino <em>Lis</em>.<br>2) <strong>La «H» danesa siempre suena (<em>hej, hus, have</em>):</strong> En español la «h» es muda (<em>hola, hoy</em>). En danés debes soltar aire suave al inicio (como una «j» muy suavecita sin raspar la garganta) — ¡salvo antes de v/j (<em>hvad, hjerte</em>)!',
+            descEs: 'Dos secretos que cambian tu acento al instante:<br>1) <strong>Vocales redondeadas Y &amp; Ø:</strong> El español solo tiene 5 vocales (<em>a, e, i, o, u</em>). Para hacer <strong>y</strong> (<em>lys</em>) o <strong>ø</strong> (<em>brød</em>), pon la lengua en posición de «i» o «e», ¡pero forma un <strong>besito firme</strong> con los labios! Si relajas los labios, <em>lys</em> (luz) suena como el nombre femenino <em>Lis</em>.<br>2) <strong>La «H» danesa siempre suena (<em>hej, hus, have</em>):</strong> En español la «h» es muda (<em>hola, hoy</em>). En danés debes soltar aire suave al inicio (como una «j» muy suavecita sin raspar la garganta) - ¡salvo antes de v/j (<em>hvad, hjerte</em>)!',
             optA: { label: '💋 Besito Y/Ø & H con aire', ex: 'lys, brød, hej, hus', words: ['lys', 'ny', 'brød', 'hej', 'hus'] },
             optB: { label: '😊 Planas I/E & hv- mudo', ex: 'lis, bred, hvad, hvor', words: ['lis', 'ni', 'bred', 'hvad', 'hvor'] },
             trickEs: '<strong>Truco en 2 pasos:</strong> Di una «iiii...» larga y, sin mover la lengua, cierra los labios en forma de beso ➔ ¡sale la <strong>Y</strong> danesa! Haz lo mismo empezando por «eeee...» ➔ ¡sale la <strong>Ø</strong>! Y en <em>hej</em> / <em>hus</em>, nunca dejes muda la H.',
@@ -354,7 +354,7 @@ export function renderVanskeligeLydeSpanskView(container, navigateFn, extraData 
             optB: { label: '🌊 R final derretida & B labial', ex: 'mor, spiser, bil, bog', words: ['mor', 'spiser', 'bil', 'bog'] },
             trickEs: '<strong>Truco inmediato:</strong> Al decir <em><strong>v</strong>i, <strong>v</strong>in, <strong>v</strong>arm</em>, apoya los dientes de arriba sobre el labio inferior (como una F con voz). Y en <em>mo<strong>r</strong>, spise<strong>r</strong></em>, ¡no pronuncies ninguna R española vibrante al final!',
             diagTitleA: 'R inicial: atrás en la garganta (y V con dientes sobre el labio inferior)',
-            diagTitleB: 'R final (mor, spiser): no vibra — termina suavemente en vocal abierta',
+            diagTitleB: 'R final (mor, spiser): no vibra - termina suavemente en vocal abierta',
             diagSvg: (isTargetA) => isTargetA ? `
                 <svg viewBox="0 0 240 155" width="100%" height="155">
                     <path d="M 45 28 Q 95 16 145 28 Q 180 48 185 120" fill="none" stroke="#475569" stroke-width="3"/>
@@ -489,7 +489,7 @@ export function renderVanskeligeLydeSpanskView(container, navigateFn, extraData 
         hero.innerHTML = `
             <div class="vles-hero-kicker">${isDa ? '🇪🇸 Entrenamiento especial de pronunciación danesa para hispanohablantes • Nivel 2 (Trin 2)' : '🇪🇸 Entrenamiento especial de pronunciación danesa para hispanohablantes • Nivel 2'}</div>
             <h1>${modData.titleEs}</h1>
-            <p>${isDa ? `${modData.titleDa} — ` : ''}Posición de boca y lengua, contraste auditivo y práctica con micrófono</p>
+            <p>${isDa ? `${modData.titleDa} - ` : ''}Posición de boca y lengua, contraste auditivo y práctica con micrófono</p>
         `;
         viewContainer.appendChild(hero);
 

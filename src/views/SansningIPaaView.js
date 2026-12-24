@@ -141,7 +141,7 @@ export function renderSansningIPaaView(container, navigateFn, extraData = {}) {
             prompt: 'Vi serverer varm tomatsuppe ... en dyb skål.',
             options: ['i', 'på'],
             correct: 'i',
-            expl: 'En dyb skål omslutter suppen med sine høje sider — derfor bruges "i skålen".'
+            expl: 'En dyb skål omslutter suppen med sine høje sider - derfor bruges "i skålen".'
         },
         {
             prompt: 'Alle mine vinterhandsker ligger samlet nede ... tasken.',
@@ -601,7 +601,7 @@ export function renderSansningIPaaView(container, navigateFn, extraData = {}) {
             margin: 0 auto;
         }
         .ss-quiz-next-btn:hover { background: #35838f; }
-        /* Bygninger & Institutioner panel */
+        /* Bygninger & institutioner panel */
         .ss-bld-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
@@ -719,7 +719,7 @@ export function renderSansningIPaaView(container, navigateFn, extraData = {}) {
     backBtn.className = 'ss-back-btn';
     backBtn.textContent = extraData.from === 'overview'
         ? '← Tilbage til sansningsoversigten'
-        : '← Tilbage til 3. Rum, Tid & Relationer';
+        : '← Tilbage til 3. Rum, Tid & relationer';
     backBtn.onclick = () => navigateFn(extraData.from === 'overview' ? 'grammatik_sansning' : 'sansning_flade3');
     topBar.appendChild(backBtn);
 
@@ -1051,9 +1051,9 @@ export function renderSansningIPaaView(container, navigateFn, extraData = {}) {
             tabLabel: '1. Hjemmets rum',
             title: 'Hjemmets rum: Opholdsrum (i) vs. funktionsrum (på)',
             why: 'I en almindelig lejlighed bruger dansk <strong>i</strong> om de store fælles- og opholdsrum (<em>i stuen, i køkkenet, i entreen, i kælderen</em>), men <strong>på</strong> om funktionsrum, enkelte værelser, altan og etager (<em>på badeværelset, på toilettet, på værelset, på kontoret, på loftet, på altanen, på 2. sal</em>).',
-            iLabel: 'I — Fællesrum & opholdsrum',
+            iLabel: 'I - Fællesrum & opholdsrum',
             iChips: ['i stuen', 'i køkkenet', 'i entreen', 'i kælderen'],
-            paaLabel: 'PÅ — Funktionsrum, værelser & etager',
+            paaLabel: 'PÅ - Funktionsrum, værelser & etager',
             paaChips: ['på badeværelset', 'på toilettet', 'på værelset', 'på kontoret', 'på loftet', 'på altanen', 'på 2. sal'],
             svg: `
                 <svg viewBox="0 0 460 140" width="100%" style="max-width:520px; display:block; margin:0 auto;">
@@ -1083,8 +1083,8 @@ export function renderSansningIPaaView(container, navigateFn, extraData = {}) {
                 </svg>
             `,
             tasks: [
-                { prompt: 'Mads børster tænder ___ badeværelset.', options: ['i', 'på'], correct: 1, ok: 'Rigtigt — badeværelse og toilet er funktionsrum → »på badeværelset«.', no: 'Badeværelset er et funktionsrum i boligen → brug »på«.' },
-                { prompt: 'Vi spiser aftensmad ___ køkkenet.', options: ['i', 'på'], correct: 0, ok: 'Rigtigt — køkkenet og stuen er fælles opholdsrum → »i køkkenet«.', no: 'Køkkenet er et fælles opholdsrum → brug »i«.' }
+                { prompt: 'Mads børster tænder ___ badeværelset.', options: ['i', 'på'], correct: 1, ok: 'Rigtigt - badeværelse og toilet er funktionsrum → »på badeværelset«.', no: 'Badeværelset er et funktionsrum i boligen → brug »på«.' },
+                { prompt: 'Vi spiser aftensmad ___ køkkenet.', options: ['i', 'på'], correct: 0, ok: 'Rigtigt - køkkenet og stuen er fælles opholdsrum → »i køkkenet«.', no: 'Køkkenet er et fælles opholdsrum → brug »i«.' }
             ]
         },
         {
@@ -1092,9 +1092,9 @@ export function renderSansningIPaaView(container, navigateFn, extraData = {}) {
             tabLabel: '2. Arbejdspladser',
             title: 'Arbejdspladser: Organisation (i) vs. arbejdssted & funktion (på)',
             why: 'Når du peger på <strong>organisationen</strong> som helhed, bruger dansk <strong>i</strong> (<em>i et firma, i en virksomhed, i en afdeling</em>). Når du peger på selve <strong>arbejdsstedet eller funktionen</strong>, bruges <strong>på</strong> (<em>på arbejde, på kontoret, på fabrikken, på værkstedet, på lageret</em>).',
-            iLabel: 'I — Selve organisationen',
+            iLabel: 'I - Selve organisationen',
             iChips: ['i et firma', 'i en virksomhed', 'i en afdeling'],
-            paaLabel: 'PÅ — Arbejdssted & funktion',
+            paaLabel: 'PÅ - Arbejdssted & funktion',
             paaChips: ['på arbejde', 'på kontoret', 'på fabrikken', 'på værkstedet', 'på lageret'],
             svg: `
                 <svg viewBox="0 0 460 140" width="100%" style="max-width:520px; display:block; margin:0 auto;">
@@ -1115,8 +1115,8 @@ export function renderSansningIPaaView(container, navigateFn, extraData = {}) {
                 </svg>
             `,
             tasks: [
-                { prompt: 'Jeg tager bussen ___ arbejde hver morgen.', options: ['i', 'på'], correct: 1, ok: 'Rigtigt — »på arbejde« er fast hverdagsudtryk for arbejdssted og funktion.', no: 'Arbejdssted og funktion tager »på«: »på arbejde«.' },
-                { prompt: 'Hun arbejder ___ en stor virksomhed i Aarhus.', options: ['i', 'på'], correct: 0, ok: 'Rigtigt — når du nævner selve organisationen (et firma, en virksomhed), bruges »i«.', no: 'Selve organisationen (firma, virksomhed, afdeling) tager »i«.' }
+                { prompt: 'Jeg tager bussen ___ arbejde hver morgen.', options: ['i', 'på'], correct: 1, ok: 'Rigtigt - »på arbejde« er fast hverdagsudtryk for arbejdssted og funktion.', no: 'Arbejdssted og funktion tager »på«: »på arbejde«.' },
+                { prompt: 'Hun arbejder ___ en stor virksomhed i Aarhus.', options: ['i', 'på'], correct: 0, ok: 'Rigtigt - når du nævner selve organisationen (et firma, en virksomhed), bruges »i«.', no: 'Selve organisationen (firma, virksomhed, afdeling) tager »i«.' }
             ]
         },
         {
@@ -1124,9 +1124,9 @@ export function renderSansningIPaaView(container, navigateFn, extraData = {}) {
             tabLabel: '3. By & verden',
             title: 'By & verden: Lande/byer/ø-lande (i) vs. gader/bydele/øer (på)',
             why: '<strong>Lande, byer og store ø-lande</strong> tager <strong>i</strong> (<em>i Danmark, i København, i Jylland, i England, i Japan, i Australien</em>). <strong>Gader, veje, pladser, brokvarterer og mindre øer</strong> tager <strong>på</strong> (<em>på Strøget, på Rådhuspladsen, på Vesterbro, på Frederiksberg, på Fyn, på Sjælland, på Bornholm, på Amager</em>).',
-            iLabel: 'I — Lande, byer & store ø-lande',
+            iLabel: 'I - Lande, byer & store ø-lande',
             iChips: ['i Danmark', 'i København', 'i Aarhus', 'i Jylland', 'i England', 'i Japan', 'i Australien'],
-            paaLabel: 'PÅ — Gader, pladser, brokvarterer & øer',
+            paaLabel: 'PÅ - Gader, pladser, brokvarterer & øer',
             paaChips: ['på Strøget', 'på Nørrebrogade', 'på Rådhuspladsen', 'på Vesterbro', 'på Frederiksberg', 'på Fyn', 'på Sjælland', 'på Bornholm', 'på Amager'],
             svg: `
                 <svg viewBox="0 0 460 140" width="100%" style="max-width:520px; display:block; margin:0 auto;">
@@ -1145,8 +1145,8 @@ export function renderSansningIPaaView(container, navigateFn, extraData = {}) {
                 </svg>
             `,
             tasks: [
-                { prompt: 'Min ven bor ___ Vesterbro, tæt på hovedbanegården.', options: ['i', 'på'], correct: 1, ok: 'Rigtigt — brokvarterer og Frederiksberg tager »på« (på Vesterbro).', no: 'Gader, pladser og brokvarterer tager »på« → »på Vesterbro«.' },
-                { prompt: 'De har boet tre år ___ Japan.', options: ['i', 'på'], correct: 0, ok: 'Rigtigt — store øer, der opfattes som hele lande (England, Japan, Australien), tager »i«.', no: 'Store ø-lande som Japan, England og Australien tager »i«.' }
+                { prompt: 'Min ven bor ___ Vesterbro, tæt på hovedbanegården.', options: ['i', 'på'], correct: 1, ok: 'Rigtigt - brokvarterer og Frederiksberg tager »på« (på Vesterbro).', no: 'Gader, pladser og brokvarterer tager »på« → »på Vesterbro«.' },
+                { prompt: 'De har boet tre år ___ Japan.', options: ['i', 'på'], correct: 0, ok: 'Rigtigt - store øer, der opfattes som hele lande (England, Japan, Australien), tager »i«.', no: 'Store ø-lande som Japan, England og Australien tager »i«.' }
             ]
         },
         {
@@ -1154,9 +1154,9 @@ export function renderSansningIPaaView(container, navigateFn, extraData = {}) {
             tabLabel: '4. Transportmidler',
             title: 'Transportmidler: Lukket kabine (i) vs. oven på / åbent dæk (på)',
             why: 'Her passer grundmetaforen næsten 100 %: Sidder du inde i en <strong>lukket kabine</strong>, bruger dansk <strong>i</strong> (<em>i bilen, i bussen, i toget, i flyet</em>). Sidder du <strong>oven på</strong> eller går rundt på et <strong>åbent dæk</strong>, bruges <strong>på</strong> (<em>på cyklen, på motorcyklen, på skibet, på færgen</em>).',
-            iLabel: 'I — Lukket kabine',
+            iLabel: 'I - Lukket kabine',
             iChips: ['i bilen', 'i bussen', 'i toget', 'i flyet'],
-            paaLabel: 'PÅ — Oven på / åbent dæk',
+            paaLabel: 'PÅ - Oven på / åbent dæk',
             paaChips: ['på cyklen', 'på motorcyklen', 'på skibet', 'på færgen'],
             svg: `
                 <svg viewBox="0 0 460 140" width="100%" style="max-width:520px; display:block; margin:0 auto;">
@@ -1177,8 +1177,8 @@ export function renderSansningIPaaView(container, navigateFn, extraData = {}) {
                 </svg>
             `,
             tasks: [
-                { prompt: 'Vi drak kaffe oppe ___ færgen mod Bornholm.', options: ['i', 'på'], correct: 1, ok: 'Rigtigt — skibe og færger opleves som et dæk → »på færgen«.', no: 'Færgen og skibet tager »på« (åbent dæk).' },
-                { prompt: 'Han glemte sin taske ___ toget.', options: ['i', 'på'], correct: 0, ok: 'Rigtigt — toget er en lukket kabine → »i toget«.', no: 'Toget, bussen, bilen og flyet er lukkede kabiner → »i«.' }
+                { prompt: 'Vi drak kaffe oppe ___ færgen mod Bornholm.', options: ['i', 'på'], correct: 1, ok: 'Rigtigt - skibe og færger opleves som et dæk → »på færgen«.', no: 'Færgen og skibet tager »på« (åbent dæk).' },
+                { prompt: 'Han glemte sin taske ___ toget.', options: ['i', 'på'], correct: 0, ok: 'Rigtigt - toget er en lukket kabine → »i toget«.', no: 'Toget, bussen, bilen og flyet er lukkede kabiner → »i«.' }
             ]
         }
     ];
@@ -1299,10 +1299,10 @@ export function renderSansningIPaaView(container, navigateFn, extraData = {}) {
             tabLabel: '1. Uddannelse',
             title: 'Uddannelse: Daglig ramme (i) vs. konkret institution (på)',
             why: 'Når du taler om barnets faste, generelle hverdagsramme uden et bestemt navn, bruger dansk <strong>i</strong> (<em>i vuggestue, i børnehave, i skole</em>). Så snart du peger på en <strong>navngiven adresse</strong> eller et <strong>videregående trin</strong>, skifter fokus til institutionen på samfundets kort med <strong>på</strong> (<em>på Vesterbroskole, på efterskole, på gymnasiet, på universitetet</em>).',
-            iLabel: 'I — Den generelle hverdagsramme',
+            iLabel: 'I - Den generelle hverdagsramme',
             iNote: 'Du befinder dig inde i barnets faste daglige ramme uden at pege på et bestemt navn.',
             iChips: ['i vuggestue', 'i børnehave', 'i skole'],
-            paaLabel: 'PÅ — Konkret navn eller højere trin',
+            paaLabel: 'PÅ - Konkret navn eller højere trin',
             paaNote: 'Så snart du peger på en navngiven adresse eller et videregående trin, skifter fokus til institutionen.',
             paaChips: ['på Vesterbroskole', 'på efterskole', 'på gymnasiet', 'på universitetet'],
             svg: `
@@ -1322,8 +1322,8 @@ export function renderSansningIPaaView(container, navigateFn, extraData = {}) {
                 </svg>
             `,
             tasks: [
-                { prompt: 'Min søn begynder ___ skole til august.', options: ['i', 'på'], correct: 0, ok: 'Rigtigt — den generelle hverdagsramme uden navn bruger »i skole«.', no: 'Uden et konkret skolenavn bruges den generelle ramme: »i skole«.' },
-                { prompt: 'Min storesøster går ___ Vesterbroskole.', options: ['i', 'på'], correct: 1, ok: 'Rigtigt — en konkret navngiven skole tager »på«.', no: 'Når skolens navn nævnes, skifter dansk til »på«.' }
+                { prompt: 'Min søn begynder ___ skole til august.', options: ['i', 'på'], correct: 0, ok: 'Rigtigt - den generelle hverdagsramme uden navn bruger »i skole«.', no: 'Uden et konkret skolenavn bruges den generelle ramme: »i skole«.' },
+                { prompt: 'Min storesøster går ___ Vesterbroskole.', options: ['i', 'på'], correct: 1, ok: 'Rigtigt - en konkret navngiven skole tager »på«.', no: 'Når skolens navn nævnes, skifter dansk til »på«.' }
             ]
         },
         {
@@ -1331,10 +1331,10 @@ export function renderSansningIPaaView(container, navigateFn, extraData = {}) {
             tabLabel: '2. Arbejde',
             title: 'Arbejde: Organisation (i) vs. arbejdsfunktion (på)',
             why: 'Når du er en del af <strong>selve organisationen</strong> og fællesskabet indefra, bruges <strong>i</strong> (<em>i et firma, i en virksomhed, i en afdeling</em>). Når fokus ligger på <strong>arbejdsstedet og din funktion</strong>, bruges <strong>på</strong> (<em>på arbejde, på kontoret, på fabrikken, på værkstedet, på lageret</em>).',
-            iLabel: 'I — Selve organisationen',
+            iLabel: 'I - Selve organisationen',
             iNote: 'Du er en del af fællesskabet og rammen indefra.',
             iChips: ['i et firma', 'i en virksomhed', 'i en afdeling'],
-            paaLabel: 'PÅ — Arbejdssted & funktion',
+            paaLabel: 'PÅ - Arbejdssted & funktion',
             paaNote: 'Fokus ligger på selve stedet, hvor du udfører din opgave.',
             paaChips: ['på arbejde', 'på kontoret', 'på fabrikken', 'på værkstedet', 'på lageret'],
             svg: `
@@ -1356,19 +1356,19 @@ export function renderSansningIPaaView(container, navigateFn, extraData = {}) {
                 </svg>
             `,
             tasks: [
-                { prompt: 'Han arbejder ___ lageret hver eftermiddag.', options: ['i', 'på'], correct: 1, ok: 'Rigtigt — lageret, værkstedet og kontoret er arbejdssteder → »på lageret«.', no: 'Arbejdssted og funktion bruger »på« → »på lageret«.' },
-                { prompt: 'Hun er ansat ___ en ny afdeling.', options: ['i', 'på'], correct: 0, ok: 'Rigtigt — en afdeling, et firma og en virksomhed er organisationsrammer → »i«.', no: 'Selve organisationen (firma, virksomhed, afdeling) bruger »i«.' }
+                { prompt: 'Han arbejder ___ lageret hver eftermiddag.', options: ['i', 'på'], correct: 1, ok: 'Rigtigt - lageret, værkstedet og kontoret er arbejdssteder → »på lageret«.', no: 'Arbejdssted og funktion bruger »på« → »på lageret«.' },
+                { prompt: 'Hun er ansat ___ en ny afdeling.', options: ['i', 'på'], correct: 0, ok: 'Rigtigt - en afdeling, et firma og en virksomhed er organisationsrammer → »i«.', no: 'Selve organisationen (firma, virksomhed, afdeling) bruger »i«.' }
             ]
         },
         {
             id: 'byens_bygninger',
             tabLabel: '3. Byens bygninger',
             title: 'Byens bygninger: Oplevelsesrum (i) vs. offentlig service (på)',
-            why: 'Indkøbs- og oplevelsesrum har vægge, hylder, vand eller mørke, der omslutter dig — derfor bruges <strong>i</strong> (<em>i supermarkedet, i Netto, i bageriet, i tøjbutikken, i biografen, i teatret, i svømmehallen, i fitnesscenteret</em>). Når du opsøger en <strong>offentlig institution eller samfundsydelse</strong>, bruges <strong>på</strong> (<em>på biblioteket, på hospitalet, på rådhuset, på politistationen, på apoteket, på posthuset</em>).',
-            iLabel: 'I — Indkøbs- & oplevelsesrum',
+            why: 'Indkøbs- og oplevelsesrum har vægge, hylder, vand eller mørke, der omslutter dig - derfor bruges <strong>i</strong> (<em>i supermarkedet, i Netto, i bageriet, i tøjbutikken, i biografen, i teatret, i svømmehallen, i fitnesscenteret</em>). Når du opsøger en <strong>offentlig institution eller samfundsydelse</strong>, bruges <strong>på</strong> (<em>på biblioteket, på hospitalet, på rådhuset, på politistationen, på apoteket, på posthuset</em>).',
+            iLabel: 'I - Indkøbs- & oplevelsesrum',
             iNote: 'Rum med vægge, hylder, vand eller mørke, der omslutter dig.',
             iChips: ['i supermarkedet', 'i Netto', 'i bageriet', 'i tøjbutikken', 'i biografen', 'i teatret', 'i svømmehallen', 'i fitnesscenteret'],
-            paaLabel: 'PÅ — Offentlige institutioner & service',
+            paaLabel: 'PÅ - Offentlige institutioner & service',
             paaNote: 'Du opsøger en bestemt samfundsfunktion eller ydelse.',
             paaChips: ['på biblioteket', 'på hospitalet', 'på rådhuset', 'på politistationen', 'på apoteket', 'på posthuset'],
             svg: `
@@ -1390,19 +1390,19 @@ export function renderSansningIPaaView(container, navigateFn, extraData = {}) {
                 </svg>
             `,
             tasks: [
-                { prompt: 'Jeg skal hente medicin ___ apoteket.', options: ['i', 'på'], correct: 1, ok: 'Rigtigt — apoteket, biblioteket og hospitalet er offentlig service → »på apoteket«.', no: 'Offentlige institutioner og service bruger »på« → »på apoteket«.' },
-                { prompt: 'Vi skal ___ svømmehallen i eftermiddag.', options: ['i', 'på'], correct: 0, ok: 'Rigtigt — svømmehallen, biografen og supermarkedet er omsluttende rum → »i svømmehallen«.', no: 'Indkøbs- og oplevelsesrum (svømmehal, biograf, Netto) bruger »i«.' }
+                { prompt: 'Jeg skal hente medicin ___ apoteket.', options: ['i', 'på'], correct: 1, ok: 'Rigtigt - apoteket, biblioteket og hospitalet er offentlig service → »på apoteket«.', no: 'Offentlige institutioner og service bruger »på« → »på apoteket«.' },
+                { prompt: 'Vi skal ___ svømmehallen i eftermiddag.', options: ['i', 'på'], correct: 0, ok: 'Rigtigt - svømmehallen, biografen og supermarkedet er omsluttende rum → »i svømmehallen«.', no: 'Indkøbs- og oplevelsesrum (svømmehal, biograf, Netto) bruger »i«.' }
             ]
         },
         {
             id: 'mad_ophold',
             tabLabel: '4. Mad & ophold',
             title: 'Mad og ophold: Dit eget rum (i) vs. serveringsfladen (på)',
-            why: 'Hjemme sidder du i <strong>dit eget lukkede rum</strong> omkring dig (<em>i køkkenet, i stuen</em>). Når du tager ud til et <strong>spisested eller hotel</strong>, opsøger du en ydelse og sidder ved et dækket bord — en serveringsflade — derfor bruges <strong>på</strong> (<em>på restaurant, på café, på pizzeria, på kro, på bodega, på McDonald\'s, på hotel</em>).',
-            iLabel: 'I — Hjemmets opholdsrum',
+            why: 'Hjemme sidder du i <strong>dit eget lukkede rum</strong> omkring dig (<em>i køkkenet, i stuen</em>). Når du tager ud til et <strong>spisested eller hotel</strong>, opsøger du en ydelse og sidder ved et dækket bord - en serveringsflade - derfor bruges <strong>på</strong> (<em>på restaurant, på café, på pizzeria, på kro, på bodega, på McDonald\'s, på hotel</em>).',
+            iLabel: 'I - Hjemmets opholdsrum',
             iNote: 'Dit eget lukkede rum omkring dig.',
             iChips: ['i køkkenet', 'i stuen'],
-            paaLabel: 'PÅ — Spisesteder & hoteller',
+            paaLabel: 'PÅ - Spisesteder & hoteller',
             paaNote: 'Du tager ud til en ydelse og sidder ved et dækket bord – en serveringsflade.',
             paaChips: ['på restaurant', 'på café', 'på pizzeria', 'på kro', 'på bodega', "på McDonald's", 'på hotel'],
             svg: `
@@ -1425,8 +1425,8 @@ export function renderSansningIPaaView(container, navigateFn, extraData = {}) {
                 </svg>
             `,
             tasks: [
-                { prompt: 'Skal vi mødes ___ en café i centrum?', options: ['i', 'på'], correct: 1, ok: 'Rigtigt — alle spisesteder og caféer bruger »på« (serveringsflade).', no: 'Spisesteder, caféer og hoteller bruger altid »på«.' },
-                { prompt: 'I aften spiser vi hjemme ___ stuen.', options: ['i', 'på'], correct: 0, ok: 'Rigtigt — hjemmets opholdsrum (stuen, køkkenet) bruger »i«.', no: 'Dit eget opholdsrum hjemme (stuen, køkkenet) bruger »i«.' }
+                { prompt: 'Skal vi mødes ___ en café i centrum?', options: ['i', 'på'], correct: 1, ok: 'Rigtigt - alle spisesteder og caféer bruger »på« (serveringsflade).', no: 'Spisesteder, caféer og hoteller bruger altid »på«.' },
+                { prompt: 'I aften spiser vi hjemme ___ stuen.', options: ['i', 'på'], correct: 0, ok: 'Rigtigt - hjemmets opholdsrum (stuen, køkkenet) bruger »i«.', no: 'Dit eget opholdsrum hjemme (stuen, køkkenet) bruger »i«.' }
             ]
         }
     ];

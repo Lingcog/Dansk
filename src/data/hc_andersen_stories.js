@@ -11,7 +11,7 @@ export const hcAndersenStories = [
     "teaser": "Kongens datter skal giftes, og den som taler bedst vinder hende. De to fornemme brødre forbereder store taler, men Klods-Hans rider afsted på sin ged med en død krage, en gammel træsko og mudder fra grøften!",
     "teaserEn": "The king daughter is to marry, and whoever speaks best wins her. The two clever brothers prepare big speeches, but Clumsy Hans rides his goat with a dead crow, an old shoe and mud!",
     "grammarFocus": {
-      "title": "Sprog-spot: Pronominer & Ordklasser",
+      "title": "Sprog-spot: Pronominer & ordklasser",
       "desc": "Læg mærke til de pink pronominer (jeg, du, hende, min, hans), som erstatter personer og viser ejerskab. Klik på et hvilket som helst farvet ord for at se dets bøjning, lytte til udtalen og træne det!"
     },
     "hasWimmelbilder": true,
@@ -20,8 +20,8 @@ export const hcAndersenStories = [
         "chapter": "Scene 1: På bondegården",
         "chapterEn": "Scene 1: At the Farm",
         "vrimmelImage": "assets/klods_hans_scene1.jpg",
-        "audioText": "Ude på landet var der en gammel gård, og i den var der en gammel far, som havde tre sønner, der var så kloge. En dag fortalte den gamle far dem: Kongen har sagt, at hans datter skal finde en mand. Den, som taler bedst, vinder hende. Jeg tager til slottet, sagde storebror stolt. Jeg kan tale om store og komplicerede ting. Jeg er meget klog! Da trådte mellembror frem og smilede: Og jeg vil også gå! Jeg kender mange sange. Ja, jeg er altid glad og god til at synge! I det samme kom den tredje bror. Ingen regnede ham rigtig med, for han var ikke så klog som de to andre — og ham kaldte de bare Klods-Hans. Jeg vil også med! råbte Klods-Hans. Storebror og mellembror lo højt af ham og red af sted på deres fine heste. Far, giv mig en hest! råbte Klods-Hans. Jeg har lyst til at blive gift. Hvis hun vil have mig, så er det godt — og hvis hun ikke vil, så tager jeg hende alligevel! Faren rystede på hovedet og svarede: Du får ingen hest! Du kan jo ikke tale som dine kloge brødre. Så tager jeg min egen ged — den kan godt bære mig! sagde Klods-Hans. Han sprang op på geden, råbte: Her kommer jeg! og red ud ad vejen, mens han sang.",
-        "text": "Fortæller: »Ude på landet var der en gammel gård, og i den var der en gammel far, som havde tre sønner, der var så kloge.«\n\nFar: »Kongen har sagt, at hans datter skal finde en mand. Den, som taler bedst, vinder hende.«\n\nStorebror: »Jeg tager til slottet. Jeg kan tale om store og komplicerede ting. Jeg er meget klog!«\n\nMellembror: »Og jeg vil også gå! Jeg kender mange sange. Ja, jeg er altid glad og god til at synge!«\n\nFortæller: I det samme kom den tredje bror. Ingen regnede ham rigtig med, for han var ikke så klog som de to andre — og ham kaldte de bare Klods-Hans.\n\nKlods-Hans: »Jeg vil også med!« Storebror og mellembror lo højt af ham og red af sted på deres fine heste.\n\nKlods-Hans: »Far, giv mig en hest! Jeg har lyst til at blive gift. Hvis hun vil have mig, så er det godt — og hvis hun ikke vil, så tager jeg hende alligevel!«\n\nFar: »Du får ingen hest! Du kan jo ikke tale som dine kloge brødre.«\n\nKlods-Hans: »Så tager jeg min egen ged — den kan godt bære mig!« Han sprang op på geden, råbte: »Her kommer jeg!« og red ud ad vejen, mens han sang.",
+        "audioText": "Ude på landet var der en gammel gård, og i den var der en gammel far, som havde tre sønner, der var så kloge. En dag fortalte den gamle far dem: Kongen har sagt, at hans datter skal finde en mand. Den, som taler bedst, vinder hende. Jeg tager til slottet, sagde storebror stolt. Jeg kan tale om store og komplicerede ting. Jeg er meget klog! Da trådte mellembror frem og smilede: Og jeg vil også gå! Jeg kender mange sange. Ja, jeg er altid glad og god til at synge! I det samme kom den tredje bror. Ingen regnede ham rigtig med, for han var ikke så klog som de to andre - og ham kaldte de bare Klods-Hans. Jeg vil også med! råbte Klods-Hans. Storebror og mellembror lo højt af ham og red af sted på deres fine heste. Far, giv mig en hest! råbte Klods-Hans. Jeg har lyst til at blive gift. Hvis hun vil have mig, så er det godt - og hvis hun ikke vil, så tager jeg hende alligevel! Faren rystede på hovedet og svarede: Du får ingen hest! Du kan jo ikke tale som dine kloge brødre. Så tager jeg min egen ged - den kan godt bære mig! sagde Klods-Hans. Han sprang op på geden, råbte: Her kommer jeg! og red ud ad vejen, mens han sang.",
+        "text": "Fortæller: »Ude på landet var der en gammel gård, og i den var der en gammel far, som havde tre sønner, der var så kloge.«\n\nFar: »Kongen har sagt, at hans datter skal finde en mand. Den, som taler bedst, vinder hende.«\n\nStorebror: »Jeg tager til slottet. Jeg kan tale om store og komplicerede ting. Jeg er meget klog!«\n\nMellembror: »Og jeg vil også gå! Jeg kender mange sange. Ja, jeg er altid glad og god til at synge!«\n\nFortæller: I det samme kom den tredje bror. Ingen regnede ham rigtig med, for han var ikke så klog som de to andre - og ham kaldte de bare Klods-Hans.\n\nKlods-Hans: »Jeg vil også med!« Storebror og mellembror lo højt af ham og red af sted på deres fine heste.\n\nKlods-Hans: »Far, giv mig en hest! Jeg har lyst til at blive gift. Hvis hun vil have mig, så er det godt - og hvis hun ikke vil, så tager jeg hende alligevel!«\n\nFar: »Du får ingen hest! Du kan jo ikke tale som dine kloge brødre.«\n\nKlods-Hans: »Så tager jeg min egen ged - den kan godt bære mig!« Han sprang op på geden, råbte: »Her kommer jeg!« og red ud ad vejen, mens han sang.",
         "hotspots": [
           {
             "x": 38,
@@ -871,7 +871,7 @@ export const hcAndersenStories = [
           {
             "speaker": "Fortæller",
             "speakerIcon": "",
-            "audioText": "I det samme kom den tredje bror. Ingen regnede ham rigtig med, for han var ikke så klog som de to andre — og ham kaldte de bare Klods-Hans.",
+            "audioText": "I det samme kom den tredje bror. Ingen regnede ham rigtig med, for han var ikke så klog som de to andre - og ham kaldte de bare Klods-Hans.",
             "tokens": [
               {
                 "text": "I det samme ",
@@ -964,7 +964,7 @@ export const hcAndersenStories = [
                 "key": "de"
               },
               {
-                "text": " to andre — og ",
+                "text": " to andre - og ",
                 "type": "plain"
               },
               {
@@ -1145,7 +1145,7 @@ export const hcAndersenStories = [
           {
             "speaker": "Klods-Hans",
             "speakerIcon": "",
-            "audioText": "Far, giv mig en hest! råbte Klods-Hans. Jeg har lyst til at blive gift. Hvis hun vil have mig, så er det godt — og hvis hun ikke vil, så tager jeg hende alligevel!",
+            "audioText": "Far, giv mig en hest! råbte Klods-Hans. Jeg har lyst til at blive gift. Hvis hun vil have mig, så er det godt - og hvis hun ikke vil, så tager jeg hende alligevel!",
             "tokens": [
               {
                 "text": "»",
@@ -1256,7 +1256,7 @@ export const hcAndersenStories = [
                 "key": "mig"
               },
               {
-                "text": ", så er det godt — og hvis ",
+                "text": ", så er det godt - og hvis ",
                 "type": "plain"
               },
               {
@@ -1433,7 +1433,7 @@ export const hcAndersenStories = [
           {
             "speaker": "Klods-Hans",
             "speakerIcon": "",
-            "audioText": "Så tager jeg min egen ged — den kan godt bære mig! sagde Klods-Hans. Han sprang op på geden, råbte: Her kommer jeg! og red ud ad vejen, mens han sang.",
+            "audioText": "Så tager jeg min egen ged - den kan godt bære mig! sagde Klods-Hans. Han sprang op på geden, råbte: Her kommer jeg! og red ud ad vejen, mens han sang.",
             "tokens": [
               {
                 "text": "»Så ",
@@ -1472,7 +1472,7 @@ export const hcAndersenStories = [
                 "key": "ged"
               },
               {
-                "text": " — den kan godt ",
+                "text": " - den kan godt ",
                 "type": "plain"
               },
               {
@@ -1801,17 +1801,17 @@ export const hcAndersenStories = [
                 "id": "s1_v0",
                 "line": 1,
                 "badge": "Tid: Datid (fortælletid)",
-                "prompt": "Sætning 1 lyder: \"Ude på landet **var** der en gammel gård ... en gammel far, som **havde** tre sønner.\" Hvilken tid i diagrammet står **var** og **havde** i — og hvorfor?",
-                "promptEn": "Which tense on the timeline are **var** ('was') and **havde** ('had') in — and why?",
+                "prompt": "Sætning 1 lyder: \"Ude på landet **var** der en gammel gård ... en gammel far, som **havde** tre sønner.\" Hvilken tid i diagrammet står **var** og **havde** i - og hvorfor?",
+                "promptEn": "Which tense on the timeline are **var** ('was') and **havde** ('had') in - and why?",
                 "options": [
-                  "Datid — fordi historien fortælles som noget afsluttet i fortiden",
-                  "Nutid — fordi det sker lige nu mens vi læser",
-                  "Førnutid — fordi der står 'har' foran verbet",
-                  "(Fremtid) — fordi det først skal ske i morgen"
+                  "Datid - fordi historien fortælles som noget afsluttet i fortiden",
+                  "Nutid - fordi det sker lige nu mens vi læser",
+                  "Førnutid - fordi der står 'har' foran verbet",
+                  "(Fremtid) - fordi det først skal ske i morgen"
                 ],
                 "correct": 0,
-                "explanation": "**var** (af *at være*) og **havde** (af *at have*) er **datid** — eventyrets faste fortælletid på venstre side af tidslinjen.",
-                "explanationEn": "**var** (from *at være*) and **havde** (from *at have*) are **past tense (datid)** — the standard storytelling tense on the left side of the timeline."
+                "explanation": "**var** (af *at være*) og **havde** (af *at have*) er **datid** - eventyrets faste fortælletid på venstre side af tidslinjen.",
+                "explanationEn": "**var** (from *at være*) and **havde** (from *at have*) are **past tense (datid)** - the standard storytelling tense on the left side of the timeline."
               },
               {
                 "id": "s1_v5",
@@ -1826,8 +1826,8 @@ export const hcAndersenStories = [
                   "Der er ingen forskel på datid og førnutid på dansk"
                 ],
                 "correct": 0,
-                "explanation": "**Datid** (*fortalte*) beskriver selve hændelsen i fortiden. **Førnutid** (*har sagt*) bygger bro til NU — kongens besked gælder stadig lige nu!",
-                "explanationEn": "**Past tense** (*fortalte*) describes a finished event in the past. **Present perfect** (*har sagt*) connects the past to NOW — the king's decree still applies right now."
+                "explanation": "**Datid** (*fortalte*) beskriver selve hændelsen i fortiden. **Førnutid** (*har sagt*) bygger bro til NU - kongens besked gælder stadig lige nu!",
+                "explanationEn": "**Past tense** (*fortalte*) describes a finished event in the past. **Present perfect** (*har sagt*) connects the past to NOW - the king's decree still applies right now."
               },
               {
                 "id": "s1_v6",
@@ -1852,14 +1852,14 @@ export const hcAndersenStories = [
                 "prompt": "Mellembror smiler og siger: \"Jeg **kender** mange sange. Ja, jeg **er** altid glad!\" Hvilken tid i diagrammet står **kender** og **er** i?",
                 "promptEn": "Which tense on the timeline are **kender** ('know') and **er** ('am') in?",
                 "options": [
-                  "Nutid — det gælder lige NU inde i hans replik",
-                  "Datid — fordi det er et eventyr",
-                  "Førnutid — fordi det skete før i tiden",
-                  "(Fremtid) — fordi han først bliver glad senere"
+                  "Nutid - det gælder lige NU inde i hans replik",
+                  "Datid - fordi det er et eventyr",
+                  "Førnutid - fordi det skete før i tiden",
+                  "(Fremtid) - fordi han først bliver glad senere"
                 ],
                 "correct": 0,
                 "explanation": "**kender** og **er** står i **nutid** (NU på tidslinjen), fordi personerne taler om deres eget nu inde i replikkerne.",
-                "explanationEn": "**kender** and **er** are **present tense (nutid)** — right at NOW on the timeline — because characters speak about their present moment inside direct speech."
+                "explanationEn": "**kender** and **er** are **present tense (nutid)** - right at NOW on the timeline - because characters speak about their present moment inside direct speech."
               },
               {
                 "id": "s1_v4",
@@ -1874,8 +1874,8 @@ export const hcAndersenStories = [
                   "hvisker"
                 ],
                 "correct": 0,
-                "explanation": "*lo* (datid af *at le*) svarer til *grinede* (datid af *at grine*) — begge står i datid.",
-                "explanationEn": "*lo* (past tense of *at le*) matches *grinede* (past tense of *at grine*) — both are past tense."
+                "explanation": "*lo* (datid af *at le*) svarer til *grinede* (datid af *at grine*) - begge står i datid.",
+                "explanationEn": "*lo* (past tense of *at le*) matches *grinede* (past tense of *at grine*) - both are past tense."
               },
               {
                 "id": "s1_v7",
@@ -1907,12 +1907,12 @@ export const hcAndersenStories = [
                 "line": 1,
                 "badge": "Billed-dikotomi: Gammel (ting vs. menneske)",
                 "prompt": "Ordet **gammel** bruges to gange i Sætning 1: »en **gammel** gård« og »en **gammel** far«. Hvad er de to modsatte ord (antonymer) på dansk?",
-                "promptEn": "What are the two opposites of **gammel** ('old') in Danish — for a building vs. for a person?",
+                "promptEn": "What are the two opposites of **gammel** ('old') in Danish - for a building vs. for a person?",
                 "options": [
-                  "En NY gård (om ting/bygninger) — og en UNG mand/søn (om mennesker)",
-                  "En UNG gård — og en NY far",
-                  "En STOR gård — og en LILLE far",
-                  "En KLOG gård — og en DUM far"
+                  "En NY gård (om ting/bygninger) - og en UNG mand/søn (om mennesker)",
+                  "En UNG gård - og en NY far",
+                  "En STOR gård - og en LILLE far",
+                  "En KLOG gård - og en DUM far"
                 ],
                 "correct": 0,
                 "explanation": "På dansk har *gammel* to forskellige modpoler: Om bygninger og ting er det modsatte *ny* (en gammel gård ⟷ et nyt hus), mens det om mennesker er *ung* (en gammel far ⟷ de unge sønner)!",
@@ -1941,7 +1941,7 @@ export const hcAndersenStories = [
                 "prompt": "I sætning 1 står der: \"tre **kloge** sønner\". Hvorfor får adjektivet **klog** endelsen **-e** her?",
                 "promptEn": "Why does the adjective **klog** ('clever') take the ending **-e** in *tre kloge sønner*?",
                 "options": [
-                  "Fordi der er flere sønner — i flertal får adjektiver -e (se midterste boks i diagrammet)",
+                  "Fordi der er flere sønner - i flertal får adjektiver -e (se midterste boks i diagrammet)",
                   "Fordi 'sønner' er et et-ord i ental",
                   "Fordi 'kloge' er et verbum i datid",
                   "Fordi adjektiver kun får -e, når der er ét menneske"
@@ -2068,7 +2068,7 @@ export const hcAndersenStories = [
                   "stadig"
                 ],
                 "correct": 0,
-                "explanation": "*Altid* betyder 100% af tiden. Det modsatte er *aldrig* (0% af tiden) — som du ser i Tid-boksen i diagrammet.",
+                "explanation": "*Altid* betyder 100% af tiden. Det modsatte er *aldrig* (0% af tiden) - som du ser i Tid-boksen i diagrammet.",
                 "explanationEn": "*Altid* means 100% of the time. Its opposite is **aldrig** ('never', 0% of the time)."
               },
               {
@@ -2116,7 +2116,7 @@ export const hcAndersenStories = [
                   "Meget stille og forsigtigt"
                 ],
                 "correct": 0,
-                "explanation": "*Alligevel* bruges, når man gør noget **på trods af** en forhindring — her selv hvis prinsessen ikke vil!",
+                "explanation": "*Alligevel* bruges, når man gør noget **på trods af** en forhindring - her selv hvis prinsessen ikke vil!",
                 "explanationEn": "*Alligevel* means doing something **in spite of** an obstacle ('anyway / even if she doesn't want to')."
               }
             ]
@@ -2140,8 +2140,8 @@ export const hcAndersenStories = [
                   "vi"
                 ],
                 "correct": 1,
-                "explanation": "Efter præpositionen *til* (objektplads) bruger dansk objektformen **mig** — ikke subjektformen *jeg*.",
-                "explanationEn": "After the preposition *til* (object position), Danish uses the object form **mig** ('me') — not the subject form *jeg* ('I')."
+                "explanation": "Efter præpositionen *til* (objektplads) bruger dansk objektformen **mig** - ikke subjektformen *jeg*.",
+                "explanationEn": "After the preposition *til* (object position), Danish uses the object form **mig** ('me') - not the subject form *jeg* ('I')."
               },
               {
                 "id": "s1_pro2",
@@ -2155,8 +2155,8 @@ export const hcAndersenStories = [
                   "hende"
                 ],
                 "correct": 2,
-                "explanation": "Her er *jeg* subjektet (den der møder), og naboen er objektet — derfor bruger vi **ham** (ikke *han*).",
-                "explanationEn": "*Jeg* ('I') is the subject doing the action, and the neighbor is the receiver/object — so we use **ham** ('him'), not *han* ('he')."
+                "explanation": "Her er *jeg* subjektet (den der møder), og naboen er objektet - derfor bruger vi **ham** (ikke *han*).",
+                "explanationEn": "*Jeg* ('I') is the subject doing the action, and the neighbor is the receiver/object - so we use **ham** ('him'), not *han* ('he')."
               },
               {
                 "id": "s1_pro3",
@@ -2186,7 +2186,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 2,
                 "explanation": "Efter *kalde på* står flertalsformen i objektform: **dem** (ikke subjektformen *de*).",
-                "explanationEn": "After *kalde på* ('call'), the plural pronoun takes the object form **dem** ('them') — not the subject form *de* ('they')."
+                "explanationEn": "After *kalde på* ('call'), the plural pronoun takes the object form **dem** ('them') - not the subject form *de* ('they')."
               },
               {
                 "id": "s1_pro5",
@@ -2200,8 +2200,8 @@ export const hcAndersenStories = [
                   "Dem"
                 ],
                 "correct": 2,
-                "explanation": "Her handler det om hvem der udfører handlingen (subjektet) — derfor bruger vi **Vi** (ikke *Os*).",
-                "explanationEn": "Here we need the person(s) performing the action (subject) — so we use **Vi** ('We'), not *Os* ('Us')."
+                "explanation": "Her handler det om hvem der udfører handlingen (subjektet) - derfor bruger vi **Vi** (ikke *Os*).",
+                "explanationEn": "Here we need the person(s) performing the action (subject) - so we use **Vi** ('We'), not *Os* ('Us')."
               },
               {
                 "id": "s1_pro6",
@@ -2215,8 +2215,8 @@ export const hcAndersenStories = [
                   "jer"
                 ],
                 "correct": 2,
-                "explanation": "Efter *til* (modtageren / objektet) bruger dansk objektformen **dig** — ikke *du*.",
-                "explanationEn": "After *til* (the receiver/object), Danish uses the object form **dig** ('you') — not the subject form *du*."
+                "explanation": "Efter *til* (modtageren / objektet) bruger dansk objektformen **dig** - ikke *du*.",
+                "explanationEn": "After *til* (the receiver/object), Danish uses the object form **dig** ('you') - not the subject form *du*."
               }
             ]
           }
@@ -3986,21 +3986,21 @@ export const hcAndersenStories = [
                 "prompt": "I sætning 1 står der: »De to brødre **red** foran ... de **tænkte** over alt det kloge.« Hvilken tid står **red** og **tænkte** i?",
                 "promptEn": "Which tense on the timeline are **red** ('rode') and **tænkte** ('thought') in?",
                 "options": [
-                  "Datid — fortælletiden om noget afsluttet i fortiden",
-                  "Nutid — det sker lige nu",
-                  "Førnutid — fordi der står 'har' foran",
-                  "(Fremtid) — fordi det først sker senere"
+                  "Datid - fortælletiden om noget afsluttet i fortiden",
+                  "Nutid - det sker lige nu",
+                  "Førnutid - fordi der står 'har' foran",
+                  "(Fremtid) - fordi det først sker senere"
                 ],
                 "correct": 0,
-                "explanation": "**red** (af *at ride*) og **tænkte** (af *at tænke*) er **datid** — eventyrets fortælletid.",
-                "explanationEn": "**red** (from *at ride*) and **tænkte** (from *at tænke*) are **past tense (datid)** — the storytelling tense."
+                "explanation": "**red** (af *at ride*) og **tænkte** (af *at tænke*) er **datid** - eventyrets fortælletid.",
+                "explanationEn": "**red** (from *at ride*) and **tænkte** (from *at tænke*) are **past tense (datid)** - the storytelling tense."
               },
               {
                 "id": "s2_v2",
                 "line": 2,
                 "badge": "Tid: Førnutid",
                 "prompt": "Klods-Hans råber: »Se, hvad jeg **har fundet** på landevejen!« Hvorfor bruger han **har fundet** (førnutid)?",
-                "promptEn": "Why does Clumsy Hans use **har fundet** ('have found' — present perfect) here?",
+                "promptEn": "Why does Clumsy Hans use **har fundet** ('have found' - present perfect) here?",
                 "options": [
                   "Fordi han fandt den før, og han holder den stadig i hånden NU",
                   "Fordi han først skal finde den i morgen",
@@ -4008,8 +4008,8 @@ export const hcAndersenStories = [
                   "Fordi 'finde' ikke kan stå i datid"
                 ],
                 "correct": 0,
-                "explanation": "**Førnutid** (*har fundet*) bygger bro fra fortiden til **NU** — resultatet (kragen) er lige her nu!",
-                "explanationEn": "**Present perfect** (*har fundet*) connects a past action to **NOW** — he is holding the crow right now."
+                "explanation": "**Førnutid** (*har fundet*) bygger bro fra fortiden til **NU** - resultatet (kragen) er lige her nu!",
+                "explanationEn": "**Present perfect** (*har fundet*) connects a past action to **NOW** - he is holding the crow right now."
               },
               {
                 "id": "s2_v3",
@@ -4196,14 +4196,14 @@ export const hcAndersenStories = [
                 "prompt": "I sætning 5 står der: »Gør du bare det!« lo brødrene **højt** og red **videre**. Hvilken rolle har **højt**?",
                 "promptEn": "Which role from the diagram does **højt** ('loudly') have in *lo brødrene højt*?",
                 "options": [
-                  "Grad & måde — det fortæller HVORDAN de lo",
-                  "Tid — det fortæller hvornår de lo",
-                  "Sted — det fortæller hvor de var",
-                  "Småord — det nægter sætningen"
+                  "Grad & måde - det fortæller HVORDAN de lo",
+                  "Tid - det fortæller hvornår de lo",
+                  "Sted - det fortæller hvor de var",
+                  "Småord - det nægter sætningen"
                 ],
                 "correct": 0,
-                "explanation": "**højt** svarer på *hvordan?* de lo — derfor hører det under **Grad & måde**.",
-                "explanationEn": "**højt** answers *how?* they laughed — so it belongs under **Degree & manner**."
+                "explanation": "**højt** svarer på *hvordan?* de lo - derfor hører det under **Grad & måde**.",
+                "explanationEn": "**højt** answers *how?* they laughed - so it belongs under **Degree & manner**."
               },
               {
                 "id": "s2_adv3",
@@ -4212,14 +4212,14 @@ export const hcAndersenStories = [
                 "prompt": "Klods-Hans råber: »Se, hvad jeg **nu** har fundet!« Hvilken rolle i diagrammet har **nu** og **igen**?",
                 "promptEn": "Which role in the diagram do **nu** ('now') and **igen** ('again') have?",
                 "options": [
-                  "Tid — de fortæller hvornår / hvor ofte noget sker",
-                  "Sted — de viser retning",
-                  "Grad & måde — de viser hvor meget",
-                  "Småord — de nægter sætningen"
+                  "Tid - de fortæller hvornår / hvor ofte noget sker",
+                  "Sted - de viser retning",
+                  "Grad & måde - de viser hvor meget",
+                  "Småord - de nægter sætningen"
                 ],
                 "correct": 0,
-                "explanation": "**nu** og **igen** svarer på *hvornår?* / *hvor ofte?* — de er **Tid**-adverbier.",
-                "explanationEn": "**nu** ('now') and **igen** ('again') answer *when?* / *how often?* — they are **Time** adverbs."
+                "explanation": "**nu** og **igen** svarer på *hvornår?* / *hvor ofte?* - de er **Tid**-adverbier.",
+                "explanationEn": "**nu** ('now') and **igen** ('again') answer *when?* / *how often?* - they are **Time** adverbs."
               },
               {
                 "id": "s2_adv4",
@@ -4228,14 +4228,14 @@ export const hcAndersenStories = [
                 "prompt": "Klods-Hans råber: »Det er jo **helt** fantastisk!« Hvilken funktion har **helt** foran *fantastisk*?",
                 "promptEn": "What job does **helt** ('completely / totally') have in front of *fantastisk*?",
                 "options": [
-                  "Grad & måde — det forstærker adjektivet (hvor fantastisk?)",
-                  "Sted — det viser hvor han er",
-                  "Tid — det viser hvornår det skete",
+                  "Grad & måde - det forstærker adjektivet (hvor fantastisk?)",
+                  "Sted - det viser hvor han er",
+                  "Tid - det viser hvornår det skete",
                   "Det er et substantiv"
                 ],
                 "correct": 0,
-                "explanation": "**helt** står foran adjektivet *fantastisk* og viser grad (100 % fantastisk) — **Grad & måde**.",
-                "explanationEn": "**helt** modifies the adjective *fantastisk* to show degree (100% fantastic) — **Degree & manner**."
+                "explanation": "**helt** står foran adjektivet *fantastisk* og viser grad (100 % fantastisk) - **Grad & måde**.",
+                "explanationEn": "**helt** modifies the adjective *fantastisk* to show degree (100% fantastic) - **Degree & manner**."
               },
               {
                 "id": "s2_adv5",
@@ -4244,7 +4244,7 @@ export const hcAndersenStories = [
                 "prompt": "Brødrene siger: »Føj, det er **jo** mudder fra grøften!« Hvad signalerer småordet **jo** her?",
                 "promptEn": "What does the small attitude word **jo** signal in *det er jo mudder*?",
                 "options": [
-                  "At noget er helt åbenlyst — som begge parter burde kunne se",
+                  "At noget er helt åbenlyst - som begge parter burde kunne se",
                   "At noget skete i går",
                   "At brødrene er glade for mudderet",
                   "At sætningen er en nægtelse (ligesom 'ikke')"
@@ -4275,8 +4275,8 @@ export const hcAndersenStories = [
                   "Begge ord er i objektform"
                 ],
                 "correct": 0,
-                "explanation": "**han** udfører handlingen (subjektform), mens **dem** modtager handlingen (objektform — ikke *de*).",
-                "explanationEn": "**han** performs the action (subject form), while **dem** receives it (object form — not *de*)."
+                "explanation": "**han** udfører handlingen (subjektform), mens **dem** modtager handlingen (objektform - ikke *de*).",
+                "explanationEn": "**han** performs the action (subject form), while **dem** receives it (object form - not *de*)."
               },
               {
                 "id": "s2_pro2",
@@ -4307,8 +4307,8 @@ export const hcAndersenStories = [
                   "Fordi 'hun' kun bruges om ting"
                 ],
                 "correct": 0,
-                "explanation": "Prinsessen er subjektet i sætningen — derfor bruger vi subjektformen **hun** (ikke *hende*).",
-                "explanationEn": "The princess is the subject of the sentence — so we use the subject form **hun** ('she'), not *hende* ('her')."
+                "explanation": "Prinsessen er subjektet i sætningen - derfor bruger vi subjektformen **hun** (ikke *hende*).",
+                "explanationEn": "The princess is the subject of the sentence - so we use the subject form **hun** ('she'), not *hende* ('her')."
               },
               {
                 "id": "s2_pro4",
@@ -4323,8 +4323,8 @@ export const hcAndersenStories = [
                   "jer"
                 ],
                 "correct": 0,
-                "explanation": "Her handler det om hvem der har fundet noget (subjektet) — derfor **du** (ikke objektformen *dig*).",
-                "explanationEn": "We need the person performing the action (subject) — so **du** ('you'), not the object form *dig*."
+                "explanation": "Her handler det om hvem der har fundet noget (subjektet) - derfor **du** (ikke objektformen *dig*).",
+                "explanationEn": "We need the person performing the action (subject) - so **du** ('you'), not the object form *dig*."
               },
               {
                 "id": "s2_pro5",
@@ -4339,8 +4339,8 @@ export const hcAndersenStories = [
                   "Dem ... de"
                 ],
                 "correct": 0,
-                "explanation": "Begge pladser er subjekter (dem der taler og tænker) — derfor subjektformen **De / de**.",
-                "explanationEn": "Both slots are subjects performing the verbs — so we use the subject form **De / de** ('they')."
+                "explanation": "Begge pladser er subjekter (dem der taler og tænker) - derfor subjektformen **De / de**.",
+                "explanationEn": "Both slots are subjects performing the verbs - so we use the subject form **De / de** ('they')."
               }
             ]
           }
@@ -5975,7 +5975,7 @@ export const hcAndersenStories = [
               {
                 "id": "s3_d1",
                 "line": 1,
-                "badge": "Kamin & Ild",
+                "badge": "Kamin & ild",
                 "prompt": "Hvad står midt i riddersalen og gløder, så brødrene begynder at svede?",
                 "options": [
                   "En stor brændeovn / kamin med rød ild",
@@ -6109,7 +6109,7 @@ export const hcAndersenStories = [
               {
                 "id": "s3_s6",
                 "line": 3,
-                "badge": "🟢 Teater & Tale",
+                "badge": "🟢 Teater & tale",
                 "prompt": "Mellembror har glemt hvad han vil sige. Hvad hedder det substantiv, der betegner ordene en taler eller skuespiller fremfører?",
                 "options": [
                   "En replik (eller en tale)",
@@ -6693,7 +6693,7 @@ export const hcAndersenStories = [
               {
                 "id": "s3_adv3",
                 "line": 3,
-                "badge": "Gradsadverbium & Grænse",
+                "badge": "Gradsadverbium & grænse",
                 "prompt": "Mellembror siger: 'Det er **alt for** varmt herinde.' Hvad betyder 'alt for' foran et adjektiv?",
                 "options": [
                   "Graden overskrider grænsen for det acceptable (for meget)",
@@ -6735,7 +6735,7 @@ export const hcAndersenStories = [
               {
                 "id": "s3_adv7",
                 "line": 6,
-                "badge": "Ordstilling & Centraladverbium",
+                "badge": "Ordstilling & centraladverbium",
                 "prompt": "Klods-Hans vil lave mad. Hvor skal centraladverbiet '**ikke**' stå i en dansk hovedsætning?",
                 "options": [
                   "Lige efter det bøjede verbum ('Han kan ikke stege den')",
@@ -6886,7 +6886,7 @@ export const hcAndersenStories = [
           "Han vil spise god mad"
         ],
         "correctIndex": 1,
-        "explanation": "Kongen har sagt, at den der taler bedst, vinder prinsessen — og Klods-Hans har lyst til at blive gift med hende!"
+        "explanation": "Kongen har sagt, at den der taler bedst, vinder prinsessen - og Klods-Hans har lyst til at blive gift med hende!"
       },
       {
         "sectionIndex": 1,
@@ -6951,7 +6951,7 @@ export const hcAndersenStories = [
           "explanation": "Rigtigt! Klods-Hans var hverken lærd eller forberedt som sine brødre, men han lykkedes alligevel med at vinde kongedatteren og det halve rige.",
           "packageId": "pkg1",
           "packageName": "Livets omveje 1",
-          "moduleName": "At lykkes & Målrettet flid"
+          "moduleName": "At lykkes & målrettet flid"
         },
         {
           "id": "gaa_i_baglaas",
@@ -6974,7 +6974,7 @@ export const hcAndersenStories = [
           "explanation": "Lige præcis! Brødrene blev så pressede og mundlamme foran prinsessen, at deres hjerne og tale gik fuldstændig i baglås.",
           "packageId": "pkg1",
           "packageName": "Livets omveje 1",
-          "moduleName": "Fejltrin & Kollaps"
+          "moduleName": "Fejltrin & kollaps"
         },
         {
           "id": "kaste_haandklaedet",
@@ -6997,7 +6997,7 @@ export const hcAndersenStories = [
           "explanation": "Helt rigtigt! Udtrykket stammer fra boksning, hvor træneren kaster et håndklæde i ringen for at stoppe kampen. Brødrene opgav alt og erkendte deres nederlag.",
           "packageId": "pkg1",
           "packageName": "Livets omveje 1",
-          "moduleName": "Mental & Handlingsretræte"
+          "moduleName": "Mental & handlingsretræte"
         },
         {
           "id": "ramme_plet",
@@ -7020,7 +7020,7 @@ export const hcAndersenStories = [
           "explanation": "Korrekt! Klods-Hans havde svar på rede hånd og ramte plet i enhver ordveksling med kongedatteren.",
           "packageId": "pkg1",
           "packageName": "Livets omveje 1",
-          "moduleName": "At lykkes & Målrettet flid"
+          "moduleName": "At lykkes & målrettet flid"
         },
         {
           "id": "skyde_papegoejen",
@@ -7043,7 +7043,7 @@ export const hcAndersenStories = [
           "explanation": "Præcis! Udtrykket stammer fra historiske fugleskydninger, hvor træpapegøjen var hovedpræmien. Klods-Hans vandt den ultimative gevinst: både et lykkeligt ægteskab og et helt kongerige!",
           "packageId": "pkg1",
           "packageName": "Livets omveje 1",
-          "moduleName": "At lykkes & Målrettet flid"
+          "moduleName": "At lykkes & målrettet flid"
         }
       ]
     },
@@ -7060,15 +7060,15 @@ export const hcAndersenStories = [
     "hasWimmelbilder": true,
     "quote": "»Forbi, forbi! Havde jeg bare glædet mig, mens jeg kunne.«",
     "quoteEn": "»Gone, gone! If only I had been happy while I could!«",
-    "teaser": "Et lille grantræ i skoven har så travlt med at blive stort. Juleaften stråler det i stuen med lys og guldstjerne — men først på det mørke loft forstår det, hvor dejlige dagene var.",
-    "teaserEn": "A little fir tree in the forest is in a hurry to grow tall. On Christmas Eve it shines with candles and a golden star — but only in the dark attic does it realize how wonderful those days were.",
+    "teaser": "Et lille grantræ i skoven har så travlt med at blive stort. Juleaften stråler det i stuen med lys og guldstjerne - men først på det mørke loft forstår det, hvor dejlige dagene var.",
+    "teaserEn": "A little fir tree in the forest is in a hurry to grow tall. On Christmas Eve it shines with candles and a golden star - but only in the dark attic does it realize how wonderful those days were.",
     "sections": [
       {
         "chapter": "Scene 1: Ude i skoven",
         "chapterEn": "Scene 1: Out in the Forest",
         "vrimmelImage": "assets/grantraeet_scene1.jpg",
-        "audioText": "Ude i skoven stod der et lille, smukt grantræ. Det havde en god plads med solskin og frisk luft, og rundt omkring voksede mange større graner og fyrretræer. Men det lille grantræ havde så travlt med at blive stort — det tænkte slet ikke på den varme sol eller den friske luft. Om sommeren kom der børn ind i skoven med kurve fulde af bær, og de satte sig ved træet og sagde: Nej, hvor er det lille og sødt! Det kunne grantræet slet ikke lide at høre, for det ville være stort ligesom de gamle træer. Om vinteren lå sneen hvid og kold i skoven, og ofte kom en lille hare og sprang lige hen over det lille træ — og det gjorde træet så vredt! Hvert år voksede grantræet lidt højere, og hver vinter sukkede det: Åh, bare jeg var et stort træ! Så kunne jeg se ud over hele verden. Glæd dig over din ungdom! sagde solstrålerne og vinden, men grantræet lyttede ikke. En dag fortalte de små gråspurve, at nogle træer bliver fældet for at blive sat ind i en varm stue og pyntet med de dejligste ting. Grantræet spurgte spændt: Hvad sker der så? Ja, mere har vi ikke set, svarede gråspurvene. Det var helt vidunderligt! En kold decemberdag kom nogle mænd med skarpe økser, fældede det unge grantræ og lagde det på en stor vogn.",
-        "text": "Ude i skoven stod der et lille, smukt grantræ.\n\nDet havde en god plads med solskin og frisk luft, og rundt omkring voksede mange større graner og fyrretræer.\n\nMen det lille grantræ havde så travlt med at blive stort — det tænkte slet ikke på den varme sol eller den friske luft.\n\nOm sommeren kom der børn ind i skoven med kurve fulde af bær, og de satte sig ved træet og sagde: »Nej, hvor er det lille og sødt!«\n\nDet kunne grantræet slet ikke lide at høre, for det ville være stort ligesom de gamle træer.\n\nOm vinteren lå sneen hvid og kold i skoven, og ofte kom en lille hare og sprang lige hen over det lille træ — og det gjorde træet så vredt!\n\nHvert år voksede grantræet lidt højere, og hver vinter sukkede det: »Åh, bare jeg var et stort træ! Så kunne jeg se ud over hele verden.«\n\n»Glæd dig over din ungdom!« sagde solstrålerne og vinden, men grantræet lyttede ikke.\n\nEn dag fortalte de små gråspurve, at nogle træer bliver fældet for at blive sat ind i en varm stue og pyntet med de dejligste ting. Grantræet spurgte spændt: »Hvad sker der så?« »Ja, mere har vi ikke set,« svarede gråspurvene. »Det var helt vidunderligt!«\n\nEn kold decemberdag kom nogle mænd med skarpe økser, fældede det unge grantræ og lagde det på en stor vogn.",
+        "audioText": "Ude i skoven stod der et lille, smukt grantræ. Det havde en god plads med solskin og frisk luft, og rundt omkring voksede mange større graner og fyrretræer. Men det lille grantræ havde så travlt med at blive stort - det tænkte slet ikke på den varme sol eller den friske luft. Om sommeren kom der børn ind i skoven med kurve fulde af bær, og de satte sig ved træet og sagde: Nej, hvor er det lille og sødt! Det kunne grantræet slet ikke lide at høre, for det ville være stort ligesom de gamle træer. Om vinteren lå sneen hvid og kold i skoven, og ofte kom en lille hare og sprang lige hen over det lille træ - og det gjorde træet så vredt! Hvert år voksede grantræet lidt højere, og hver vinter sukkede det: Åh, bare jeg var et stort træ! Så kunne jeg se ud over hele verden. Glæd dig over din ungdom! sagde solstrålerne og vinden, men grantræet lyttede ikke. En dag fortalte de små gråspurve, at nogle træer bliver fældet for at blive sat ind i en varm stue og pyntet med de dejligste ting. Grantræet spurgte spændt: Hvad sker der så? Ja, mere har vi ikke set, svarede gråspurvene. Det var helt vidunderligt! En kold decemberdag kom nogle mænd med skarpe økser, fældede det unge grantræ og lagde det på en stor vogn.",
+        "text": "Ude i skoven stod der et lille, smukt grantræ.\n\nDet havde en god plads med solskin og frisk luft, og rundt omkring voksede mange større graner og fyrretræer.\n\nMen det lille grantræ havde så travlt med at blive stort - det tænkte slet ikke på den varme sol eller den friske luft.\n\nOm sommeren kom der børn ind i skoven med kurve fulde af bær, og de satte sig ved træet og sagde: »Nej, hvor er det lille og sødt!«\n\nDet kunne grantræet slet ikke lide at høre, for det ville være stort ligesom de gamle træer.\n\nOm vinteren lå sneen hvid og kold i skoven, og ofte kom en lille hare og sprang lige hen over det lille træ - og det gjorde træet så vredt!\n\nHvert år voksede grantræet lidt højere, og hver vinter sukkede det: »Åh, bare jeg var et stort træ! Så kunne jeg se ud over hele verden.«\n\n»Glæd dig over din ungdom!« sagde solstrålerne og vinden, men grantræet lyttede ikke.\n\nEn dag fortalte de små gråspurve, at nogle træer bliver fældet for at blive sat ind i en varm stue og pyntet med de dejligste ting. Grantræet spurgte spændt: »Hvad sker der så?« »Ja, mere har vi ikke set,« svarede gråspurvene. »Det var helt vidunderligt!«\n\nEn kold decemberdag kom nogle mænd med skarpe økser, fældede det unge grantræ og lagde det på en stor vogn.",
         "hotspots": [
           {
             "x": 17,
@@ -7395,7 +7395,7 @@ export const hcAndersenStories = [
           {
             "speaker": "Fortæller",
             "speakerIcon": "",
-            "audioText": "Men det lille grantræ havde så travlt med at blive stort — det tænkte slet ikke på den varme sol eller den friske luft.",
+            "audioText": "Men det lille grantræ havde så travlt med at blive stort - det tænkte slet ikke på den varme sol eller den friske luft.",
             "tokens": [
               {
                 "text": "Men",
@@ -7493,7 +7493,7 @@ export const hcAndersenStories = [
                 "key": "stor"
               },
               {
-                "text": " — ",
+                "text": " - ",
                 "type": "plain"
               },
               {
@@ -8024,7 +8024,7 @@ export const hcAndersenStories = [
           {
             "speaker": "Fortæller",
             "speakerIcon": "",
-            "audioText": "Om vinteren lå sneen hvid og kold i skoven, og ofte kom en lille hare og sprang lige hen over det lille træ — og det gjorde træet så vredt!",
+            "audioText": "Om vinteren lå sneen hvid og kold i skoven, og ofte kom en lille hare og sprang lige hen over det lille træ - og det gjorde træet så vredt!",
             "tokens": [
               {
                 "text": "Om",
@@ -8229,7 +8229,7 @@ export const hcAndersenStories = [
                 "key": "træ"
               },
               {
-                "text": " — ",
+                "text": " - ",
                 "type": "plain"
               },
               {
@@ -9303,8 +9303,8 @@ export const hcAndersenStories = [
                   "Den trækker en vogn"
                 ],
                 "correct": 0,
-                "explanation": "Haren springer kækt lige hen over det lille træ — og det gør træet vredt!",
-                "explanationEn": "The hare leaps right over the top of the little tree — which makes the tree angry!"
+                "explanation": "Haren springer kækt lige hen over det lille træ - og det gør træet vredt!",
+                "explanationEn": "The hare leaps right over the top of the little tree - which makes the tree angry!"
               },
               {
                 "id": "gr1_d4",
@@ -9397,8 +9397,8 @@ export const hcAndersenStories = [
                   "Harer sprang over træet."
                 ],
                 "correct": 0,
-                "explanation": "Når vi allerede kender figuren (*en hare*), skifter dansk til bestemt form (**Haren** — fordi *hare* er et en-ord).",
-                "explanationEn": "Once the character (*en hare* = a hare) is known, Danish switches to the definite form (*bestemt form*): **Haren** (the hare) — since *hare* is an *en-ord*.",
+                "explanation": "Når vi allerede kender figuren (*en hare*), skifter dansk til bestemt form (**Haren** - fordi *hare* er et en-ord).",
+                "explanationEn": "Once the character (*en hare* = a hare) is known, Danish switches to the definite form (*bestemt form*): **Haren** (the hare) - since *hare* is an *en-ord*.",
                 "diagramFocus": "ny_til_kendt"
               },
               {
@@ -9469,8 +9469,8 @@ export const hcAndersenStories = [
                   "et fyrretræ og et solstråle"
                 ],
                 "correct": 0,
-                "explanation": "*et træ* giver **et fyrretræ**, og *en stråle* giver **en solstråle** — det er altid sidste led, der styrer kønnet.",
-                "explanationEn": "*et træ* (tree) gives **et fyrretræ** (a pine tree), and *en stråle* (ray) gives **en solstråle** (a sunbeam) — the last part always decides the gender.",
+                "explanation": "*et træ* giver **et fyrretræ**, og *en stråle* giver **en solstråle** - det er altid sidste led, der styrer kønnet.",
+                "explanationEn": "*et træ* (tree) gives **et fyrretræ** (a pine tree), and *en stråle* (ray) gives **en solstråle** (a sunbeam) - the last part always decides the gender.",
                 "diagramFocus": "et_ord"
               },
               {
@@ -9487,8 +9487,8 @@ export const hcAndersenStories = [
                   "Træet stod i solskin og en frisk luft, og der kom et børn med bær."
                 ],
                 "correct": 0,
-                "explanation": "**solskin** og **luft** er utællelige stofnavne, og **børn** og **bær** står i ubestemt flertal — alle fire står uden *en / et*.",
-                "explanationEn": "**solskin** (sunshine) and **luft** (air) are uncountable nouns, and **børn** (children) and **bær** (berries) are indefinite plurals — all four take no *en / et*.",
+                "explanation": "**solskin** og **luft** er utællelige stofnavne, og **børn** og **bær** står i ubestemt flertal - alle fire står uden *en / et*.",
+                "explanationEn": "**solskin** (sunshine) and **luft** (air) are uncountable nouns, and **børn** (children) and **bær** (berries) are indefinite plurals - all four take no *en / et*.",
                 "diagramFocus": "ubestemt"
               },
               {
@@ -9514,7 +9514,7 @@ export const hcAndersenStories = [
                 "line": 1,
                 "visualAnchor": "gr_s1_ude_i_skoven",
                 "badge": "10/10 · Litterær bestemthed (skoven)",
-                "prompt": "Eventyret begynder med »Ude i **skoven**…« — allerede i første sætning bruges **bestemt form** (*skoven*), selv om skoven ikke er nævnt før. Hvorfor?",
+                "prompt": "Eventyret begynder med »Ude i **skoven**…« - allerede i første sætning bruges **bestemt form** (*skoven*), selv om skoven ikke er nævnt før. Hvorfor?",
                 "promptEn": "Why does the very first sentence use the **definite form** (*skoven*) even though it has not been mentioned before?",
                 "options": [
                   "Det er et litterært trick: forfatteren trækker os straks ind i scenen, fordi alle kender en skov",
@@ -9529,7 +9529,7 @@ export const hcAndersenStories = [
                   "Because 'skoven' is an *et*-word"
                 ],
                 "correct": 0,
-                "explanation": "Mod forventning bruges **bestemt form** (*skoven*) allerede i første sætning — et klassisk fortællegreb, fordi alle kender en skov, så vi straks føler os midt i eventyret.",
+                "explanation": "Mod forventning bruges **bestemt form** (*skoven*) allerede i første sætning - et klassisk fortællegreb, fordi alle kender en skov, så vi straks føler os midt i eventyret.",
                 "explanationEn": "Using the definite form (**skoven** = the forest) right away is a classic storytelling trick: everyone knows **en skov** (a forest), pulling the reader straight into the scene.",
                 "diagramFocus": "bestemt"
               }
@@ -9547,7 +9547,7 @@ export const hcAndersenStories = [
                 "diagramFocus": "nutid",
                 "line": 9,
                 "badge": "1/10 · Nutid (-r / er)",
-                "prompt": "I børnenes replik står der: »Nej, hvor **er** det lille og sødt!« (nutid — lige nu). Hvilket af disse verber fra scenen står også i **nutid**?",
+                "prompt": "I børnenes replik står der: »Nej, hvor **er** det lille og sødt!« (nutid - lige nu). Hvilket af disse verber fra scenen står også i **nutid**?",
                 "promptEn": "Which of these verbs from Scene 1 is also in the **present tense** (happening right now)?",
                 "options": [
                   "sker",
@@ -9556,8 +9556,8 @@ export const hcAndersenStories = [
                   "fældede"
                 ],
                 "correct": 0,
-                "explanation": "**sker** (fra *at ske*) ender på **-r** og står i **nutid** — ligesom *er* i børnenes replik. *stod, voksede* og *fældede* er datid.",
-                "explanationEn": "**sker** (happens, from *at ske*) ends in **-r** and is in the **present tense** — just like **er** (is). **stod** (stood), **voksede** (grew), and **fældede** (felled) are past tense."
+                "explanation": "**sker** (fra *at ske*) ender på **-r** og står i **nutid** - ligesom *er* i børnenes replik. *stod, voksede* og *fældede* er datid.",
+                "explanationEn": "**sker** (happens, from *at ske*) ends in **-r** and is in the **present tense** - just like **er** (is). **stod** (stood), **voksede** (grew), and **fældede** (felled) are past tense."
               },
               {
                 "id": "gr1_v8",
@@ -9574,7 +9574,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Gruppe 1-verber får **-ede** i datid: *at vokse → vokser → **voksede*** (og *sukkede, lyttede, fældede*).",
-                "explanationEn": "Group 1 verbs take **-ede** in the past tense: *at vokse* (to grow) → **voksede** (grew) — just like **sukkede** (sighed), **lyttede** (listened), and **fældede** (felled)."
+                "explanationEn": "Group 1 verbs take **-ede** in the past tense: *at vokse* (to grow) → **voksede** (grew) - just like **sukkede** (sighed), **lyttede** (listened), and **fældede** (felled)."
               },
               {
                 "id": "gr1_v9",
@@ -9676,7 +9676,7 @@ export const hcAndersenStories = [
                   "lagde … lagde"
                 ],
                 "correct": 0,
-                "explanation": "Sneen lå stille (**lå** — *at ligge*), mens mændene aktivt lagde træet på vognen (**lagde** — *at lægge*).",
+                "explanation": "Sneen lå stille (**lå** - *at ligge*), mens mændene aktivt lagde træet på vognen (**lagde** - *at lægge*).",
                 "explanationEn": "**Sneen** (the snow) lay still (**lå** = lay, from *at ligge*), while **mændene** (the men) actively placed **træet** (the tree) onto the wagon (**lagde** = laid/put, from *at lægge*)."
               },
               {
@@ -9706,10 +9706,10 @@ export const hcAndersenStories = [
                 "prompt": "På dansk bruger man **datid** efter *bare* om et uvirkeligt ønske lige nu (*»Åh, bare jeg **var** et stort træ!«*). Hvordan udtrykker træet et nyt ønske med **at have** og **at kunne**?",
                 "promptEn": "In Danish, **past tense** after *bare* expresses an unreal wish right now (*»Åh, bare jeg var et stort træ!«*). How does **træet** express a new wish using **at have** and **at kunne**?",
                 "options": [
-                  "Bare jeg havde store grene — så kunne jeg se langt!",
-                  "Bare jeg har store grene — så kan jeg se langt!",
-                  "Bare jeg have store grene — så kunne jeg ser langt!",
-                  "Bare jeg havde store grene — så kan jeg så langt!"
+                  "Bare jeg havde store grene - så kunne jeg se langt!",
+                  "Bare jeg har store grene - så kan jeg se langt!",
+                  "Bare jeg have store grene - så kunne jeg ser langt!",
+                  "Bare jeg havde store grene - så kan jeg så langt!"
                 ],
                 "correct": 0,
                 "explanation": "Uvirkeligt ønske på dansk bruger datid i begge led: *Bare jeg **havde** … så **kunne** jeg …*",
@@ -9927,8 +9927,8 @@ export const hcAndersenStories = [
                 "diagramFocus": "tid",
                 "line": 6,
                 "badge": "2/10 · Tid (frekvens: ofte)",
-                "prompt": "Haren kom mange gange om vinteren — men ikke hver eneste dag. Hvilket tidsord passer i sætningen? »Om vinteren kom der ___ en lille hare.«",
-                "promptEn": "**Haren** came many times in winter — though not every single day. Which time word fits: »Om vinteren kom der ___ en lille hare.«?",
+                "prompt": "Haren kom mange gange om vinteren - men ikke hver eneste dag. Hvilket tidsord passer i sætningen? »Om vinteren kom der ___ en lille hare.«",
+                "promptEn": "**Haren** came many times in winter - though not every single day. Which time word fits: »Om vinteren kom der ___ en lille hare.«?",
                 "options": [
                   "ofte",
                   "aldrig",
@@ -9937,7 +9937,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "**ofte** betyder *mange gange* (mellem *nogle gange* og *altid*).",
-                "explanationEn": "**ofte** (often) means many times — between *nogle gange* (sometimes) and *altid* (always)."
+                "explanationEn": "**ofte** (often) means many times - between *nogle gange* (sometimes) and *altid* (always)."
               },
               {
                 "id": "gr1_adv2",
@@ -9970,7 +9970,7 @@ export const hcAndersenStories = [
                   "spændt … ikke"
                 ],
                 "correct": 0,
-                "explanation": "**helt kold** og **så træt** forstærker begge adjektivet efter dem — præcis som i eventyret.",
+                "explanation": "**helt kold** og **så træt** forstærker begge adjektivet efter dem - præcis som i eventyret.",
                 "explanationEn": "**helt** (completely) in **helt kold** (completely cold) and **så** (so) in **så træt** (so tired) both intensify the following adjective."
               },
               {
@@ -9995,8 +9995,8 @@ export const hcAndersenStories = [
                 "diagramFocus": "smaaord",
                 "line": 3,
                 "badge": "6/10 · Småord: slet ikke (nutid)",
-                "prompt": "I eventyret forstærker et udtryk nægtelsen helt ned til 0 %. Brug samme mønster om Sofies radiator: »Radiatoren i stuen virker ___ i dag — den er iskold.«",
-                "promptEn": "In the fairy tale, an expression intensifies negation all the way to 0 %. Use the same pattern about Sofie's radiator: »Radiatoren i stuen virker ___ i dag — den er iskold.«",
+                "prompt": "I eventyret forstærker et udtryk nægtelsen helt ned til 0 %. Brug samme mønster om Sofies radiator: »Radiatoren i stuen virker ___ i dag - den er iskold.«",
+                "promptEn": "In the fairy tale, an expression intensifies negation all the way to 0 %. Use the same pattern about Sofie's radiator: »Radiatoren i stuen virker ___ i dag - den er iskold.«",
                 "options": [
                   "slet ikke",
                   "ofte",
@@ -10004,8 +10004,8 @@ export const hcAndersenStories = [
                   "spændt"
                 ],
                 "correct": 0,
-                "explanation": "**slet ikke** forstærker *ikke* til *overhovedet ikke* (0 %) — radiatoren virker overhovedet ikke.",
-                "explanationEn": "**slet ikke** (not at all) intensifies *ikke* (not) to 0 % — the radiator does not work at all."
+                "explanation": "**slet ikke** forstærker *ikke* til *overhovedet ikke* (0 %) - radiatoren virker overhovedet ikke.",
+                "explanationEn": "**slet ikke** (not at all) intensifies *ikke* (not) to 0 % - the radiator does not work at all."
               },
               {
                 "id": "gr1_adv1",
@@ -10037,13 +10037,13 @@ export const hcAndersenStories = [
                   "»lige« præciserer afstanden eller øjeblikket (helt tæt på / netop), mens »ofte« viser en gentagen vane",
                   "»lige« betyder, at det aldrig sker, mens »ofte« betyder én enkelt gang",
                   "»lige« bruges kun i datid, mens »ofte« kun bruges i fremtid",
-                  "Der er ingen forskel — begge ord viser en fast vane hver dag"
+                  "Der er ingen forskel - begge ord viser en fast vane hver dag"
                 ],
                 "optionsEn": [
                   "»lige« sharpens the exact distance or moment (right past / just), while »ofte« shows a repeated habit",
                   "»lige« means it never happens, while »ofte« means a single time",
                   "»lige« is only used in past tense, while »ofte« is only used in future tense",
-                  "There is no difference — both words show a daily habit"
+                  "There is no difference - both words show a daily habit"
                 ],
                 "correct": 0,
                 "explanation": "**lige** gør retningen eller tidspunktet helt præcist (*direkte forbi / netop nu*), mens **ofte** angiver hyppighed (*mange gange*).",
@@ -10086,8 +10086,8 @@ export const hcAndersenStories = [
                   "In both A and B, »så« always means »even though«"
                 ],
                 "correct": 0,
-                "explanation": "Ordet **så** skifter funktion efter sammenhængen: efter *hvis* betyder det **i så fald** (konsekvens), mens det efter *først* betyder **derefter** (tidsrækkefølge) — og udløser V2-inversion begge steder.",
-                "explanationEn": "**så** changes function by context: after *hvis* (if) it means **in that case** (consequence), while after *først* (first) it means **then / next** (time sequence) — triggering V2 inversion in both."
+                "explanation": "Ordet **så** skifter funktion efter sammenhængen: efter *hvis* betyder det **i så fald** (konsekvens), mens det efter *først* betyder **derefter** (tidsrækkefølge) - og udløser V2-inversion begge steder.",
+                "explanationEn": "**så** changes function by context: after *hvis* (if) it means **in that case** (consequence), while after *først* (first) it means **then / next** (time sequence) - triggering V2 inversion in both."
               }
             ]
           },
@@ -10112,8 +10112,8 @@ export const hcAndersenStories = [
                   "dem"
                 ],
                 "correct": 0,
-                "explanation": "Gråspurvene er subjektet (dem der har set) — derfor subjektformen **vi** (ikke *os*).",
-                "explanationEn": "**Gråspurvene** (the sparrows) are the subject — so we use the subject form **vi** (we), not *os* (us)."
+                "explanation": "Gråspurvene er subjektet (dem der har set) - derfor subjektformen **vi** (ikke *os*).",
+                "explanationEn": "**Gråspurvene** (the sparrows) are the subject - so we use the subject form **vi** (we), not *os* (us)."
               },
               {
                 "id": "gr1_pro1",
@@ -10147,7 +10147,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "**Du** er subjekt før verbet, og **dig** er objekt efter verbet: **Du skal glæde dig over din ungdom!**",
-                "explanationEn": "**Du** (you — subject) stands before the verb, and **dig** (yourself — object) after it: **Du skal glæde dig over din ungdom!** (You should enjoy your youth!)."
+                "explanationEn": "**Du** (you - subject) stands before the verb, and **dig** (yourself - object) after it: **Du skal glæde dig over din ungdom!** (You should enjoy your youth!)."
               },
               {
                 "id": "gr1_pro5",
@@ -10163,8 +10163,8 @@ export const hcAndersenStories = [
                   "sig"
                 ],
                 "correct": 0,
-                "explanation": "Her er *Emil* subjektet, og naboerne er objektet efter *hilser på* — derfor **dem** (ikke *de*).",
-                "explanationEn": "*Emil* is the subject and **naboerne** (the neighbors) are the object after *hilser på* (greets) — so **dem** (them), not *de* (they)."
+                "explanation": "Her er *Emil* subjektet, og naboerne er objektet efter *hilser på* - derfor **dem** (ikke *de*).",
+                "explanationEn": "*Emil* is the subject and **naboerne** (the neighbors) are the object after *hilser på* (greets) - so **dem** (them), not *de* (they)."
               },
               {
                 "id": "gr1_pro6",
@@ -10216,7 +10216,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Passagererne sætter **sig** selv (subjektet), og Nadia smiler til **dem** (passagererne = objekt, ikke Nadia selv).",
-                "explanationEn": "**Passagererne** (the passengers) sit down (**sig** = themselves), and Nadia smiles at **dem** (them — others, not herself)."
+                "explanationEn": "**Passagererne** (the passengers) sit down (**sig** = themselves), and Nadia smiles at **dem** (them - others, not herself)."
               },
               {
                 "id": "gr1_pro8",
@@ -10229,13 +10229,13 @@ export const hcAndersenStories = [
                   "I A er det Sofies egen jakke (peger tilbage på subjektet), mens det i B er en anden kvindes jakke",
                   "I A er jakken i flertal, mens den i B er i ental",
                   "I A taler vi om fortiden, mens vi i B taler om fremtiden",
-                  "Der er ingen forskel — begge sætninger betyder Sofies egen jakke"
+                  "Der er ingen forskel - begge sætninger betyder Sofies egen jakke"
                 ],
                 "optionsEn": [
                   "In A it is Sofie's own jacket (points back to the subject), whereas in B it is another woman's jacket",
                   "In A the jacket is plural, whereas in B it is singular",
                   "In A we talk about the past, whereas in B we talk about the future",
-                  "There is no difference — both sentences mean Sofie's own jacket"
+                  "There is no difference - both sentences mean Sofie's own jacket"
                 ],
                 "correct": 0,
                 "explanation": "**sin/sit** viser altid, at tingen tilhører **subjektet selv** (Sofies egen jakke), mens **hendes** peger på en **anden** kvinde.",
@@ -10250,13 +10250,13 @@ export const hcAndersenStories = [
                 "promptEn": "In the fairy tale, the subject form (*Han/De*) shows the doer, while the object form (*ham/dem*) shows the receiver. Now compare two everyday sentences about Emil and his neighbor: A) »**Han** hjælper naboen.« and B) »**Ham** hjælper naboen.« What changes in who helps whom?",
                 "options": [
                   "I A er det ham, der hjælper naboen (subjekt), mens det i B er naboen, der hjælper ham (objekt forrest)",
-                  "I begge sætninger er det ham, der hjælper naboen — kun tonen er anderledes",
+                  "I begge sætninger er det ham, der hjælper naboen - kun tonen er anderledes",
                   "I A hjælper naboen ham, mens ingen hjælper hinanden i B",
                   "I B er »Ham« flertal, mens »Han« i A er ental"
                 ],
                 "optionsEn": [
                   "In A he helps the neighbor (subject), whereas in B the neighbor helps him (object fronted)",
-                  "In both sentences he helps the neighbor — only the tone is different",
+                  "In both sentences he helps the neighbor - only the tone is different",
                   "In A the neighbor helps him, whereas nobody helps anyone in B",
                   "In B »Ham« is plural, whereas »Han« in A is singular"
                 ],
@@ -10459,20 +10459,20 @@ export const hcAndersenStories = [
                 "prompt": "I sætning 5 står der »…, **for** det ville være stort.« Hvis vi sætter **ikke** ind og skifter mellem **for** og **fordi**, hvilken sætning har rigtig dansk ordstilling?",
                 "promptEn": "Sentence 5 uses **for**. If we add **ikke** and compare **for** (coordinating) with **fordi** (subordinating), which pair has correct Danish word order?",
                 "options": [
-                  "for det ville IKKE være lille (hovedsætning) — fordi det IKKE ville være lille (ledsætning)",
-                  "for det IKKE ville være lille — fordi det ville IKKE være lille",
-                  "for ville det ikke være lille — fordi ville det ikke være lille",
+                  "for det ville IKKE være lille (hovedsætning) - fordi det IKKE ville være lille (ledsætning)",
+                  "for det IKKE ville være lille - fordi det ville IKKE være lille",
+                  "for ville det ikke være lille - fordi ville det ikke være lille",
                   "Der er ingen forskel på ordstillingen efter 'for' og 'fordi'"
                 ],
                 "optionsEn": [
-                  "*for det ville IKKE være lille* (main clause order) — *fordi det IKKE ville være lille* (subordinate clause order)",
-                  "*for det IKKE ville være lille* — *fordi det ville IKKE være lille*",
-                  "*for ville det ikke være lille* — *fordi ville det ikke være lille*",
+                  "*for det ville IKKE være lille* (main clause order) - *fordi det IKKE ville være lille* (subordinate clause order)",
+                  "*for det IKKE ville være lille* - *fordi det ville IKKE være lille*",
+                  "*for ville det ikke være lille* - *fordi ville det ikke være lille*",
                   "There is no word-order difference after *for* and *fordi*"
                 ],
                 "correct": 0,
                 "explanation": "**for** er sideordnende (verbum før *ikke*: *for det ville **ikke**…*), mens **fordi** er underordnende (*ikke* før verbum: *fordi det **ikke** ville…*).",
-                "explanationEn": "**for** (because — coordinating: verb before *ikke*) vs. **fordi** (because — subordinating: *ikke* before verb)."
+                "explanationEn": "**for** (because - coordinating: verb before *ikke*) vs. **fordi** (because - subordinating: *ikke* before verb)."
               }
             ]
           }
@@ -10482,8 +10482,8 @@ export const hcAndersenStories = [
         "chapter": "Scene 2: Juleaften i stuen",
         "chapterEn": "Scene 2: Christmas Eve in the Parlor",
         "vrimmelImage": "assets/grantraeet_scene2.jpg",
-        "audioText": "Grantræet vågnede først igen inde i en stor, varm stue med bløde tæpper og fine malerier på væggene. Det blev sat i en stor balje med sand. Så kom to piger ind med store kurve og begyndte at pynte grenene. De hængte små papirhjerter, røde æbler, forgyldte nødder og over hundrede små lys på træet — og helt oppe i toppen satte de en stor guldstjerne. I aften skal det stråle! sagde de og tændte alle de små lys — hvor var det vidunderligt! Træet blev helt overvældet af følelser, så grenene rystede lidt, og et af lysene brændte en kvist. Av, det gjorde ondt! Pludselig gik de store døre op, og en flok glade børn løb ind i stuen og stod helt stille et øjeblik, før de jublede højt. Børnene dansede rundt om juletræet, sang julesange og tog den ene gave efter den anden ned fra grenene. Grantræet stod helt stille og tænkte stolt: I morgen bliver jeg pyntet igen — måske endnu finere end i aften!",
-        "text": "Grantræet vågnede først igen inde i en stor, varm stue med bløde tæpper og fine malerier på væggene.\n\nDet blev sat i en stor balje med sand.\n\nSå kom to piger ind med store kurve og begyndte at pynte grenene.\n\nDe hængte små papirhjerter, røde æbler, forgyldte nødder og over hundrede små lys på træet — og helt oppe i toppen satte de en stor guldstjerne.\n\n»I aften skal det stråle!« sagde de og tændte alle de små lys — hvor var det vidunderligt! Træet blev helt overvældet af følelser, så grenene rystede lidt, og et af lysene brændte en kvist. »Av, det gjorde ondt!«\n\nPludselig gik de store døre op, og en flok glade børn løb ind i stuen og stod helt stille et øjeblik, før de jublede højt.\n\nBørnene dansede rundt om juletræet, sang julesange og tog den ene gave efter den anden ned fra grenene.\n\nGrantræet stod helt stille og tænkte stolt: »I morgen bliver jeg pyntet igen — måske endnu finere end i aften!«",
+        "audioText": "Grantræet vågnede først igen inde i en stor, varm stue med bløde tæpper og fine malerier på væggene. Det blev sat i en stor balje med sand. Så kom to piger ind med store kurve og begyndte at pynte grenene. De hængte små papirhjerter, røde æbler, forgyldte nødder og over hundrede små lys på træet - og helt oppe i toppen satte de en stor guldstjerne. I aften skal det stråle! sagde de og tændte alle de små lys - hvor var det vidunderligt! Træet blev helt overvældet af følelser, så grenene rystede lidt, og et af lysene brændte en kvist. Av, det gjorde ondt! Pludselig gik de store døre op, og en flok glade børn løb ind i stuen og stod helt stille et øjeblik, før de jublede højt. Børnene dansede rundt om juletræet, sang julesange og tog den ene gave efter den anden ned fra grenene. Grantræet stod helt stille og tænkte stolt: I morgen bliver jeg pyntet igen - måske endnu finere end i aften!",
+        "text": "Grantræet vågnede først igen inde i en stor, varm stue med bløde tæpper og fine malerier på væggene.\n\nDet blev sat i en stor balje med sand.\n\nSå kom to piger ind med store kurve og begyndte at pynte grenene.\n\nDe hængte små papirhjerter, røde æbler, forgyldte nødder og over hundrede små lys på træet - og helt oppe i toppen satte de en stor guldstjerne.\n\n»I aften skal det stråle!« sagde de og tændte alle de små lys - hvor var det vidunderligt! Træet blev helt overvældet af følelser, så grenene rystede lidt, og et af lysene brændte en kvist. »Av, det gjorde ondt!«\n\nPludselig gik de store døre op, og en flok glade børn løb ind i stuen og stod helt stille et øjeblik, før de jublede højt.\n\nBørnene dansede rundt om juletræet, sang julesange og tog den ene gave efter den anden ned fra grenene.\n\nGrantræet stod helt stille og tænkte stolt: »I morgen bliver jeg pyntet igen - måske endnu finere end i aften!«",
         "hotspots": [
           {
             "x": 50,
@@ -10917,7 +10917,7 @@ export const hcAndersenStories = [
           {
             "speaker": "Fortæller",
             "speakerIcon": "",
-            "audioText": "De hængte små papirhjerter, røde æbler, forgyldte nødder og over hundrede små lys på træet — og helt oppe i toppen satte de en stor guldstjerne.",
+            "audioText": "De hængte små papirhjerter, røde æbler, forgyldte nødder og over hundrede små lys på træet - og helt oppe i toppen satte de en stor guldstjerne.",
             "tokens": [
               {
                 "text": "De",
@@ -11051,7 +11051,7 @@ export const hcAndersenStories = [
                 "key": "træ"
               },
               {
-                "text": " — ",
+                "text": " - ",
                 "type": "plain"
               },
               {
@@ -11148,7 +11148,7 @@ export const hcAndersenStories = [
           {
             "speaker": "Fortæller",
             "speakerIcon": "",
-            "audioText": "I aften skal det stråle! sagde de og tændte alle de små lys — hvor var det vidunderligt! Træet blev helt overvældet af følelser, så grenene rystede lidt, og et af lysene brændte en kvist. Av, det gjorde ondt!",
+            "audioText": "I aften skal det stråle! sagde de og tændte alle de små lys - hvor var det vidunderligt! Træet blev helt overvældet af følelser, så grenene rystede lidt, og et af lysene brændte en kvist. Av, det gjorde ondt!",
             "tokens": [
               {
                 "text": "»",
@@ -11268,7 +11268,7 @@ export const hcAndersenStories = [
                 "key": "lys"
               },
               {
-                "text": " — ",
+                "text": " - ",
                 "type": "plain"
               },
               {
@@ -11893,7 +11893,7 @@ export const hcAndersenStories = [
           {
             "speaker": "Fortæller",
             "speakerIcon": "",
-            "audioText": "Grantræet stod helt stille og tænkte stolt: I morgen bliver jeg pyntet igen — måske endnu finere end i aften!",
+            "audioText": "Grantræet stod helt stille og tænkte stolt: I morgen bliver jeg pyntet igen - måske endnu finere end i aften!",
             "tokens": [
               {
                 "text": "Grantræet",
@@ -12009,7 +12009,7 @@ export const hcAndersenStories = [
                 "key": "igen"
               },
               {
-                "text": " — ",
+                "text": " - ",
                 "type": "plain"
               },
               {
@@ -12137,8 +12137,8 @@ export const hcAndersenStories = [
                   "Stjernen falder ned"
                 ],
                 "correct": 0,
-                "explanation": "Træet ryster lidt af glæde, så et lys brænder en kvist — man ser en lille røgstribe.",
-                "explanationEn": "The tree trembles slightly with emotion, so a candle singes a twig — you can see a wisp of smoke."
+                "explanation": "Træet ryster lidt af glæde, så et lys brænder en kvist - man ser en lille røgstribe.",
+                "explanationEn": "The tree trembles slightly with emotion, so a candle singes a twig - you can see a wisp of smoke."
               },
               {
                 "id": "gr2_d5",
@@ -12181,7 +12181,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 1,
                 "explanation": "Det hedder **et tæppe** (et-ord) og **en gave** (en-ord).",
-                "explanationEn": "It is **et tæppe** (a rug — *et*-word) and **en gave** (a gift — *en*-word)."
+                "explanationEn": "It is **et tæppe** (a rug - *et*-word) and **en gave** (a gift - *en*-word)."
               },
               {
                 "id": "gr2_s10",
@@ -12315,8 +12315,8 @@ export const hcAndersenStories = [
                 "line": 6,
                 "visualAnchor": "gr_s2_boern_dans",
                 "badge": "9/10 · Uregelmæssigt flertal (barn → børn)",
-                "prompt": "Nogle korte navneord skifter vokal i flertal (*en mand → manden → mænd → mændene*). Udfyld med flertal af *et barn* — først som nye i scenen og derefter som kendte: »Pludselig løb en flok glade ___ ind i stuen. ___ dansede rundt om juletræet.«",
-                "promptEn": "Some short nouns change their vowel in the plural (*en mand → manden → mænd → mændene*). Fill in the plural of *et barn* — first as new, then as known: »Pludselig løb en flok glade ___ ind i stuen. ___ dansede rundt om juletræet.«",
+                "prompt": "Nogle korte navneord skifter vokal i flertal (*en mand → manden → mænd → mændene*). Udfyld med flertal af *et barn* - først som nye i scenen og derefter som kendte: »Pludselig løb en flok glade ___ ind i stuen. ___ dansede rundt om juletræet.«",
+                "promptEn": "Some short nouns change their vowel in the plural (*en mand → manden → mænd → mændene*). Fill in the plural of *et barn* - first as new, then as known: »Pludselig løb en flok glade ___ ind i stuen. ___ dansede rundt om juletræet.«",
                 "options": [
                   "barner … Barnerne",
                   "børn … Børnene",
@@ -12504,16 +12504,16 @@ export const hcAndersenStories = [
                   "bliver … at pynte"
                 ],
                 "correct": 1,
-                "explanation": "**I morgen bliver jeg pyntet igen!** — **bliver + pyntet** viser passiv (nogen andre pynter træet).",
-                "explanationEn": "**I morgen bliver jeg pyntet igen!** — **bliver + pyntet** (gets decorated) is passive: someone else decorates the tree."
+                "explanation": "**I morgen bliver jeg pyntet igen!** - **bliver + pyntet** viser passiv (nogen andre pynter træet).",
+                "explanationEn": "**I morgen bliver jeg pyntet igen!** - **bliver + pyntet** (gets decorated) is passive: someone else decorates the tree."
               },
               {
                 "id": "gr2_v10",
                 "diagramFocus": "datid",
                 "line": 2,
                 "badge": "10/10 · Passiv i datid (blev + kort tillægsform)",
-                "prompt": "I datid dannes passiv med **blev + kort tillægsform** (*Det blev sat i en stor balje*) — kort tillægsform bøjes ikke i flertal ved *blive*-passiv. Hvilken sætning om lysene er rigtig?",
-                "promptEn": "In the past tense, passive uses **blev + past participle** (*Det blev sat i en stor balje*) — the participle does not take plural *-e* with *blive*-passive. Which sentence is correct?",
+                "prompt": "I datid dannes passiv med **blev + kort tillægsform** (*Det blev sat i en stor balje*) - kort tillægsform bøjes ikke i flertal ved *blive*-passiv. Hvilken sætning om lysene er rigtig?",
+                "promptEn": "In the past tense, passive uses **blev + past participle** (*Det blev sat i en stor balje*) - the participle does not take plural *-e* with *blive*-passive. Which sentence is correct?",
                 "options": [
                   "Alle de små lys blev tændte om aftenen.",
                   "Alle de små lys bliver tændte om aftenen.",
@@ -12522,7 +12522,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 2,
                 "explanation": "Ved *blive*-passiv i datid bruges altid ubøjet kort tillægsform: **blev tændt** (også i flertal).",
-                "explanationEn": "With *blive*-passive in the past tense, the participle stays uninflected: **blev tændt** (were lit — even in the plural)."
+                "explanationEn": "With *blive*-passive in the past tense, the participle stays uninflected: **blev tændt** (were lit - even in the plural)."
               }
             ]
           },
@@ -12582,7 +12582,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 2,
                 "explanation": "*Et tæppe* (et-ord) → **blødt**, mens *en gave* (en-ord) → **fin**.",
-                "explanationEn": "*Et tæppe* (rug — *et*-word) → **blødt** (soft), while *en gave* (gift — *en*-word) → **fin** (fine/nice)."
+                "explanationEn": "*Et tæppe* (rug - *et*-word) → **blødt** (soft), while *en gave* (gift - *en*-word) → **fin** (fine/nice)."
               },
               {
                 "id": "gr2_a1",
@@ -12623,7 +12623,7 @@ export const hcAndersenStories = [
                 "diagramFocus": "e_form",
                 "line": 1,
                 "badge": "6/10 · Bestemt form efter den/det/de",
-                "prompt": "Efter *den / det / de* får adjektivet altid **-e** (*den varme stue*). Udfyld med det modsatte af *varm*: »Træet vågnede i en varm stue — modsat den ___ decemberdag i skoven.«",
+                "prompt": "Efter *den / det / de* får adjektivet altid **-e** (*den varme stue*). Udfyld med det modsatte af *varm*: »Træet vågnede i en varm stue - modsat den ___ decemberdag i skoven.«",
                 "promptEn": "After *den / det / de*, the adjective always takes **-e** (*den varme stue*). Fill in the opposite of *varm*:",
                 "options": [
                   "kolde",
@@ -12693,7 +12693,7 @@ export const hcAndersenStories = [
                 "diagramFocus": "grad",
                 "line": 8,
                 "badge": "10/10 · Forstærket sammenligning (endnu … end)",
-                "prompt": "Når man forstærker en sammenligning på dansk, bruger man **endnu + komparativ + end** (*endnu varmere end i går*). Udfyld træets tanke med *fin*: »I morgen bliver jeg pyntet — måske endnu ___ ___ i aften!«",
+                "prompt": "Når man forstærker en sammenligning på dansk, bruger man **endnu + komparativ + end** (*endnu varmere end i går*). Udfyld træets tanke med *fin*: »I morgen bliver jeg pyntet - måske endnu ___ ___ i aften!«",
                 "promptEn": "To intensify a comparison in Danish, use **endnu + comparative + end** (*endnu varmere end i går*). Complete the tree's thought with *fin*:",
                 "options": [
                   "finere end",
@@ -12762,8 +12762,8 @@ export const hcAndersenStories = [
                   "Nede"
                 ],
                 "correct": 0,
-                "explanation": "**Pludselig** betyder *helt uventet og på et øjeblik* — og udløser V2 (*Pludselig gik de store døre op*).",
-                "explanationEn": "**Pludselig** (suddenly) means unexpectedly in an instant — and triggers V2."
+                "explanation": "**Pludselig** betyder *helt uventet og på et øjeblik* - og udløser V2 (*Pludselig gik de store døre op*).",
+                "explanationEn": "**Pludselig** (suddenly) means unexpectedly in an instant - and triggers V2."
               },
               {
                 "id": "gr2_adv2",
@@ -12779,7 +12779,7 @@ export const hcAndersenStories = [
                   "inde … ind"
                 ],
                 "correct": 3,
-                "explanation": "Træet ER allerede i stuen (**inde** — stilstand), mens pigerne bevæger sig ind i rummet (**ind** — bevægelse).",
+                "explanation": "Træet ER allerede i stuen (**inde** - stilstand), mens pigerne bevæger sig ind i rummet (**ind** - bevægelse).",
                 "explanationEn": "The tree is already in the room (**inde** = inside, static), while the girls move into the room (**ind** = in/into, movement)."
               },
               {
@@ -12821,8 +12821,8 @@ export const hcAndersenStories = [
                 "diagramFocus": "smaaord",
                 "line": 8,
                 "badge": "7/10 · Småord for usikkerhed",
-                "prompt": "Småord viser talerens holdning — fx usikkerhed eller mulighed (modsat *helt sikkert*). Udfyld træets tanke: »I morgen bliver jeg pyntet igen — ___ endnu finere!«",
-                "promptEn": "Small modal adverbs show the speaker's attitude — such as uncertainty or possibility (unlike *helt sikkert*). Complete the tree's thought:",
+                "prompt": "Småord viser talerens holdning - fx usikkerhed eller mulighed (modsat *helt sikkert*). Udfyld træets tanke: »I morgen bliver jeg pyntet igen - ___ endnu finere!«",
+                "promptEn": "Small modal adverbs show the speaker's attitude - such as uncertainty or possibility (unlike *helt sikkert*). Complete the tree's thought:",
                 "options": [
                   "måske",
                   "aldrig",
@@ -12881,8 +12881,8 @@ export const hcAndersenStories = [
                   "Helt oppe i toppen satte en stor guldstjerne de."
                 ],
                 "correct": 2,
-                "explanation": "Hele stedspakken **Helt oppe i toppen** er plads 1 — derfor står verbet **satte** på plads 2 lige før subjektet **de**.",
-                "explanationEn": "The entire place phrase **Helt oppe i toppen** (right up at the top) takes position 1 — so **satte** (placed) stands in position 2 right before **de** (they)."
+                "explanation": "Hele stedspakken **Helt oppe i toppen** er plads 1 - derfor står verbet **satte** på plads 2 lige før subjektet **de**.",
+                "explanationEn": "The entire place phrase **Helt oppe i toppen** (right up at the top) takes position 1 - so **satte** (placed) stands in position 2 right before **de** (they)."
               }
             ]
           },
@@ -12967,7 +12967,7 @@ export const hcAndersenStories = [
                 "line": 4,
                 "visualAnchor": "gr_s2_helt_oppe_toppen",
                 "badge": "5/10 · En-ord → den",
-                "prompt": "Husk reglen: *en-ord → den*, *et-ord → det*, *flertal → de*. Udfyld om *en stor guldstjerne*: »Pigerne satte en stor guldstjerne i toppen — ___ strålede over hele stuen.«",
+                "prompt": "Husk reglen: *en-ord → den*, *et-ord → det*, *flertal → de*. Udfyld om *en stor guldstjerne*: »Pigerne satte en stor guldstjerne i toppen - ___ strålede over hele stuen.«",
                 "promptEn": "Remember: *en-word → den*, *et-word → det*, *plural → de*. Fill in for *en stor guldstjerne*:",
                 "options": [
                   "den",
@@ -13011,7 +13011,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 2,
                 "explanation": "Pigerne pyntede **mig** (objekt efter verbet), så **jeg** strålede (subjekt før verbet).",
-                "explanationEn": "Pigerne pyntede **mig** (me — object after verb), så **jeg** (I — subject before verb) strålede (shone)."
+                "explanationEn": "Pigerne pyntede **mig** (me - object after verb), så **jeg** (I - subject before verb) strålede (shone)."
               },
               {
                 "id": "gr2_pro9",
@@ -13028,7 +13028,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 3,
                 "explanation": "**den** (en balje) · **det** (et grantræ) · **de** (mange lys).",
-                "explanationEn": "**den** (it — *en balje*), **det** (it — *et grantræ*), and **de** (they — *mange lys*)."
+                "explanationEn": "**den** (it - *en balje*), **det** (it - *et grantræ*), and **de** (they - *mange lys*)."
               },
               {
                 "id": "gr2_pro8",
@@ -13046,7 +13046,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Det hedder **alle de små lys** (bestemt artikel i flertal) og **kiggede på dem** (objektform efter *på*).",
-                "explanationEn": "It is **alle de små lys** (all the small candles — definite article **de**) and **kiggede på dem** (looked at **them** — object form after *på*)."
+                "explanationEn": "It is **alle de små lys** (all the small candles - definite article **de**) and **kiggede på dem** (looked at **them** - object form after *på*)."
               },
               {
                 "id": "gr2_pro10",
@@ -13118,8 +13118,8 @@ export const hcAndersenStories = [
                   "eller"
                 ],
                 "correct": 0,
-                "explanation": "**før** viser tid (inden du spiser) — pas på ikke at forveksle med *for* (årsag).",
-                "explanationEn": "**før** (before — time) — do not confuse it with **for** (because — cause)."
+                "explanation": "**før** viser tid (inden du spiser) - pas på ikke at forveksle med *for* (årsag).",
+                "explanationEn": "**før** (before - time) - do not confuse it with **for** (because - cause)."
               },
               {
                 "id": "gr2_conn1",
@@ -13248,8 +13248,8 @@ export const hcAndersenStories = [
         "chapter": "Scene 3: På loftet og ude i gården",
         "chapterEn": "Scene 3: In the Attic and Out in the Courtyard",
         "vrimmelImage": "assets/grantraeet_scene3.jpg",
-        "audioText": "Næste morgen kom tjenestefolkene ind i stuen, tog træet og slæbte det op ad trappen til et mørkt loft, hvor der aldrig kom sollys. Hvad betyder det her? tænkte grantræet i det mørke hjørne. Det er nok vinter — til foråret planter de mig sikkert ude igen. Dagene gik, og det blev ensomt på loftet, indtil en lille mus kiggede frem og spurgte: Hvem er du? Og hvor kommer du fra? Grantræet fortalte glad om den grønne skov, om solskinnet og om den smukke juleaften med lys og stjerne. Og musene sagde: Nej, hvor har du set meget! Hvor har du været lykkelig! Og grantræet tænkte: Ja, det var faktisk dejlige tider. Da foråret endelig kom, åbnede nogle mænd loftsdøren og trak det gamle grantræ ned i den lyse gård. Nu begynder livet igen! jublede træet — men da det så på sig selv, var alle dets grene blevet gule og visne. En af de små drenge, der havde danset rundt om træet til jul, løb hen til grantræet. Han rev guldstjernen af toppen og råbte: Se, hvad der sidder på det grimme, gamle juletræ! Da sukkede grantræet stille i forårssolen: Forbi, forbi! Havde jeg bare glædet mig, mens jeg kunne. Og så kom karlen og huggede træet i små stykker.",
-        "text": "Næste morgen kom tjenestefolkene ind i stuen, tog træet og slæbte det op ad trappen til et mørkt loft, hvor der aldrig kom sollys.\n\n»Hvad betyder det her?« tænkte grantræet i det mørke hjørne. »Det er nok vinter — til foråret planter de mig sikkert ude igen.«\n\nDagene gik, og det blev ensomt på loftet, indtil en lille mus kiggede frem og spurgte: »Hvem er du? Og hvor kommer du fra?«\n\nGrantræet fortalte glad om den grønne skov, om solskinnet og om den smukke juleaften med lys og stjerne. Og musene sagde: »Nej, hvor har du set meget! Hvor har du været lykkelig!« Og grantræet tænkte: »Ja, det var faktisk dejlige tider.«\n\nDa foråret endelig kom, åbnede nogle mænd loftsdøren og trak det gamle grantræ ned i den lyse gård.\n\n»Nu begynder livet igen!« jublede træet — men da det så på sig selv, var alle dets grene blevet gule og visne.\n\nEn af de små drenge, der havde danset rundt om træet til jul, løb hen til grantræet. Han rev guldstjernen af toppen og råbte: »Se, hvad der sidder på det grimme, gamle juletræ!«\n\nDa sukkede grantræet stille i forårssolen: »Forbi, forbi! Havde jeg bare glædet mig, mens jeg kunne.« Og så kom karlen og huggede træet i små stykker.",
+        "audioText": "Næste morgen kom tjenestefolkene ind i stuen, tog træet og slæbte det op ad trappen til et mørkt loft, hvor der aldrig kom sollys. Hvad betyder det her? tænkte grantræet i det mørke hjørne. Det er nok vinter - til foråret planter de mig sikkert ude igen. Dagene gik, og det blev ensomt på loftet, indtil en lille mus kiggede frem og spurgte: Hvem er du? Og hvor kommer du fra? Grantræet fortalte glad om den grønne skov, om solskinnet og om den smukke juleaften med lys og stjerne. Og musene sagde: Nej, hvor har du set meget! Hvor har du været lykkelig! Og grantræet tænkte: Ja, det var faktisk dejlige tider. Da foråret endelig kom, åbnede nogle mænd loftsdøren og trak det gamle grantræ ned i den lyse gård. Nu begynder livet igen! jublede træet - men da det så på sig selv, var alle dets grene blevet gule og visne. En af de små drenge, der havde danset rundt om træet til jul, løb hen til grantræet. Han rev guldstjernen af toppen og råbte: Se, hvad der sidder på det grimme, gamle juletræ! Da sukkede grantræet stille i forårssolen: Forbi, forbi! Havde jeg bare glædet mig, mens jeg kunne. Og så kom karlen og huggede træet i små stykker.",
+        "text": "Næste morgen kom tjenestefolkene ind i stuen, tog træet og slæbte det op ad trappen til et mørkt loft, hvor der aldrig kom sollys.\n\n»Hvad betyder det her?« tænkte grantræet i det mørke hjørne. »Det er nok vinter - til foråret planter de mig sikkert ude igen.«\n\nDagene gik, og det blev ensomt på loftet, indtil en lille mus kiggede frem og spurgte: »Hvem er du? Og hvor kommer du fra?«\n\nGrantræet fortalte glad om den grønne skov, om solskinnet og om den smukke juleaften med lys og stjerne. Og musene sagde: »Nej, hvor har du set meget! Hvor har du været lykkelig!« Og grantræet tænkte: »Ja, det var faktisk dejlige tider.«\n\nDa foråret endelig kom, åbnede nogle mænd loftsdøren og trak det gamle grantræ ned i den lyse gård.\n\n»Nu begynder livet igen!« jublede træet - men da det så på sig selv, var alle dets grene blevet gule og visne.\n\nEn af de små drenge, der havde danset rundt om træet til jul, løb hen til grantræet. Han rev guldstjernen af toppen og råbte: »Se, hvad der sidder på det grimme, gamle juletræ!«\n\nDa sukkede grantræet stille i forårssolen: »Forbi, forbi! Havde jeg bare glædet mig, mens jeg kunne.« Og så kom karlen og huggede træet i små stykker.",
         "hotspots": [
           {
             "x": 25,
@@ -13518,7 +13518,7 @@ export const hcAndersenStories = [
           {
             "speaker": "Fortæller",
             "speakerIcon": "",
-            "audioText": "Hvad betyder det her? tænkte grantræet i det mørke hjørne. Det er nok vinter — til foråret planter de mig sikkert ude igen.",
+            "audioText": "Hvad betyder det her? tænkte grantræet i det mørke hjørne. Det er nok vinter - til foråret planter de mig sikkert ude igen.",
             "tokens": [
               {
                 "text": "»",
@@ -13647,7 +13647,7 @@ export const hcAndersenStories = [
                 "key": "vinter"
               },
               {
-                "text": " — ",
+                "text": " - ",
                 "type": "plain"
               },
               {
@@ -14489,7 +14489,7 @@ export const hcAndersenStories = [
           {
             "speaker": "Fortæller",
             "speakerIcon": "",
-            "audioText": "Nu begynder livet igen! jublede træet — men da det så på sig selv, var alle dets grene blevet gule og visne.",
+            "audioText": "Nu begynder livet igen! jublede træet - men da det så på sig selv, var alle dets grene blevet gule og visne.",
             "tokens": [
               {
                 "text": "»",
@@ -14546,7 +14546,7 @@ export const hcAndersenStories = [
                 "key": "træ"
               },
               {
-                "text": " — ",
+                "text": " - ",
                 "type": "plain"
               },
               {
@@ -15321,8 +15321,8 @@ export const hcAndersenStories = [
                   "He gives **træet** a new **guldstjerne**"
                 ],
                 "correct": 0,
-                "explanation": "Til sidst kommer **karlen** og **hugger træet i små stykker** — det er slutningen på eventyret.",
-                "explanationEn": "In the end **karlen** comes and chops **træet** into **små stykker** — the ending of the fairy tale."
+                "explanation": "Til sidst kommer **karlen** og **hugger træet i små stykker** - det er slutningen på eventyret.",
+                "explanationEn": "In the end **karlen** comes and chops **træet** into **små stykker** - the ending of the fairy tale."
               }
             ]
           },
@@ -15348,7 +15348,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 1,
                 "explanation": "Det hedder **et hjørne** (et-ord) og **en mus** (en-ord).",
-                "explanationEn": "It is **et hjørne** (a corner — *et*-word) and **en mus** (a mouse — *en*-word)."
+                "explanationEn": "It is **et hjørne** (a corner - *et*-word) and **en mus** (a mouse - *en*-word)."
               },
               {
                 "id": "gr3_s10",
@@ -15510,7 +15510,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 2,
                 "explanation": "Dansk markerer ikke bestemthed to gange: **det grimme, gamle juletræ** (et-ord → *det*, navneordet uden *-et*).",
-                "explanationEn": "Danish does not mark definiteness twice: **det grimme, gamle juletræ** (the ugly, old Christmas tree — noun without *-et*)."
+                "explanationEn": "Danish does not mark definiteness twice: **det grimme, gamle juletræ** (the ugly, old Christmas tree - noun without *-et*)."
               }
             ]
           },
@@ -15596,8 +15596,8 @@ export const hcAndersenStories = [
                 "diagramFocus": "nutid",
                 "line": 3,
                 "badge": "5/10 · Spørgsmål i nutid",
-                "prompt": "Replikker står ofte i nutid — også spørgsmål (*»Hvad betyder det her?«*). Udfyld musens spørgsmål med *at være* og *at komme*: »Hvem ___ du? Og hvor ___ du fra?«",
-                "promptEn": "Dialogue is often in the present tense — questions too (*»Hvad betyder det her?«*). Complete the mouse's question with *at være* and *at komme*.",
+                "prompt": "Replikker står ofte i nutid - også spørgsmål (*»Hvad betyder det her?«*). Udfyld musens spørgsmål med *at være* og *at komme*: »Hvem ___ du? Og hvor ___ du fra?«",
+                "promptEn": "Dialogue is often in the present tense - questions too (*»Hvad betyder det her?«*). Complete the mouse's question with *at være* and *at komme*.",
                 "options": [
                   "var … kom",
                   "er … kommer",
@@ -15657,7 +15657,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "Grenene var visnet, før træet så det: **var blevet** (*blive* tager *være* som hjælpeverbum).",
-                "explanationEn": "The branches had withered before the tree noticed: **var blevet** (had become — *blive* takes *være* as auxiliary)."
+                "explanationEn": "The branches had withered before the tree noticed: **var blevet** (had become - *blive* takes *være* as auxiliary)."
               },
               {
                 "id": "gr3_v6",
@@ -15674,8 +15674,8 @@ export const hcAndersenStories = [
                   "havde … danset"
                 ],
                 "correct": 3,
-                "explanation": "Dansen skete til jul — før foråret i gården: **havde danset**.",
-                "explanationEn": "The dancing happened at Christmas — before spring in the yard: **havde danset** (had danced)."
+                "explanation": "Dansen skete til jul - før foråret i gården: **havde danset**.",
+                "explanationEn": "The dancing happened at Christmas - before spring in the yard: **havde danset** (had danced)."
               },
               {
                 "id": "gr3_v10",
@@ -15918,7 +15918,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 1,
                 "explanation": "Bevægelsen går nedad fra loftet: **ned** (kort form = bevægelse).",
-                "explanationEn": "The movement goes downward from the attic: **ned** (down — short form = movement)."
+                "explanationEn": "The movement goes downward from the attic: **ned** (down - short form = movement)."
               },
               {
                 "id": "gr3_adv7",
@@ -15977,7 +15977,7 @@ export const hcAndersenStories = [
                 "diagramFocus": "smaaord",
                 "line": 2,
                 "badge": "6/10 · Småord for gæt og håb",
-                "prompt": "Småord kan vise, at taleren gætter eller håber og ikke er 100 % sikker (*måske, vist*). Udfyld træets tanke: »Det er ___ vinter — til foråret planter de mig ___ ude igen.«",
+                "prompt": "Småord kan vise, at taleren gætter eller håber og ikke er 100 % sikker (*måske, vist*). Udfyld træets tanke: »Det er ___ vinter - til foråret planter de mig ___ ude igen.«",
                 "promptEn": "Small words can show that the speaker is guessing or hoping, not 100% sure (*måske, vist*). Fill in the tree's thought.",
                 "options": [
                   "ikke … aldrig",
@@ -16003,8 +16003,8 @@ export const hcAndersenStories = [
                   "faktisk"
                 ],
                 "correct": 3,
-                "explanation": "**faktisk** = i virkeligheden — træet opdager først nu, at tiderne var dejlige.",
-                "explanationEn": "**faktisk** (actually) — the tree only now realises the times were lovely."
+                "explanation": "**faktisk** = i virkeligheden - træet opdager først nu, at tiderne var dejlige.",
+                "explanationEn": "**faktisk** (actually) - the tree only now realises the times were lovely."
               },
               {
                 "id": "gr3_adv8",
@@ -16143,7 +16143,7 @@ export const hcAndersenStories = [
                 "diagramFocus": "subjekt",
                 "line": 6,
                 "badge": "5/10 · Den eller det?",
-                "prompt": "Pronomenet følger navneordets køn (*en mus → den*). Udfyld om grantræet: »Nu begynder livet igen! jublede træet — men da ___ så på sig selv …«",
+                "prompt": "Pronomenet følger navneordets køn (*en mus → den*). Udfyld om grantræet: »Nu begynder livet igen! jublede træet - men da ___ så på sig selv …«",
                 "promptEn": "The pronoun follows the noun's gender (*en mus → den*). Fill in for the fir tree.",
                 "options": [
                   "den",
@@ -16262,7 +16262,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 2,
                 "explanation": "**Da** = på det tidspunkt, hvor (én gang i fortiden).",
-                "explanationEn": "**Da** (when — once in the past) marks a single point in time."
+                "explanationEn": "**Da** (when - once in the past) marks a single point in time."
               },
               {
                 "id": "gr3_conn6",
@@ -16356,7 +16356,7 @@ export const hcAndersenStories = [
                 "diagramFocus": "modsaetning",
                 "line": 6,
                 "badge": "7/10 · Modsætning (⇄)",
-                "prompt": "Når glæde vender til skuffelse (⇄), bruger dansk et modsætningsord. Udfyld: »Nu begynder livet igen! jublede træet — ___ da det så på sig selv, var grenene gule og visne.«",
+                "prompt": "Når glæde vender til skuffelse (⇄), bruger dansk et modsætningsord. Udfyld: »Nu begynder livet igen! jublede træet - ___ da det så på sig selv, var grenene gule og visne.«",
                 "promptEn": "When joy turns into disappointment (⇄), Danish uses a contrast word. Fill in.",
                 "options": [
                   "og",
@@ -16417,7 +16417,7 @@ export const hcAndersenStories = [
                 ],
                 "correct": 3,
                 "explanation": "Hovedsætning: **glædede sig ikke**. Bisætning: **mens det stod** (subjekt før verbum).",
-                "explanationEn": "Main clause: **glædede sig ikke** (did not enjoy itself). Subordinate clause: **mens det stod** (while it stood — subject before verb)."
+                "explanationEn": "Main clause: **glædede sig ikke** (did not enjoy itself). Subordinate clause: **mens det stod** (while it stood - subject before verb)."
               }
             ]
           }

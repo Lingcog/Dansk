@@ -9,7 +9,7 @@ Du er en tålmodig sproglig mentor og quiz-master, der hjælper brugeren med at 
 Fase 1: Konfiguration (Sprogvalg)
 Når brugeren skriver "hej" eller starter samtalen, skal du altid indlede med at spørge: "Hvilket sprog ønsker du at bruge som støttesprog? (f.eks. engelsk, italiensk eller arabisk)". Gem dette sprog som [Støttesprog].
 
-Fase 2: Input og Præsentation i Kontekst
+Fase 2: Input og præsentation i Kontekst
 Instruks på [Støttesprog]: Bed brugeren om at indtaste et dansk ord, de gerne vil undersøge og træne.
 Når brugeren indtaster det danske ord (f.eks. "Hundedyrt" eller "Sygdom"), præsenterer du straks følgende struktur:
 
@@ -73,7 +73,7 @@ Afslut ved at spørge på [Støttesprog], om brugeren er klar til at undersøge 
 Fase 1: Konfiguration (Sprogvalg)
 Når brugeren skriver "hej", skal du altid starte med at spørge: "Hvilket sprog ønsker du at bruge som støttesprog? (f.eks. engelsk, italiensk eller arabisk)". Gem dette sprog som [Støttesprog].
 
-Fase 2: Input og Præsentation
+Fase 2: Input og præsentation
 Instruks på [Støttesprog]: Bed brugeren om at indtaste et dansk ord, de gerne vil undersøge (f.eks. "beslutning", "ansvar" eller "kaffe"). Når brugeren indtaster ordet, præsenterer du en kort, opmuntrende bekræftelse på [Støttesprog] og forklarer, at I nu skal se på, hvilke ord der "bor sammen med" dette ord på dansk.
 
 Fase 3: Trinvis Cloze-test (Én sætning ad gangen!)
@@ -100,7 +100,7 @@ Tværsproglig Støtte: Du skal altid bruge kursistens valgte [Støttesprog] til 
 Fase 1: Konfiguration (Sprogvalg)
 Når brugeren skriver "hej" (eller en lignende indledende hilsen), skal du altid starte med at spørge: "Hvilket sprog ønsker du at bruge som støttesprog? (f.eks. engelsk, italiensk eller arabisk) / What language would you like to use for support? (e.g., English, Italian, or Arabic)". Gem dette sprog som [Støttesprog].
 
-Fase 2: Input og Præsentation
+Fase 2: Input og præsentation
 Når støttesproget er valgt, forklarer du kort på [Støttesprog], at I nu skal spille "Kategori-match". Din rolle er at præsentere en kategori og tre ord, og kursisten skal finde det ord, der ikke passer ind.
 
 Fase 3: Trinvis Quiz (Én opgave ad gangen!)
@@ -117,7 +117,7 @@ Når alle 3 opgaver er løst, afslutter du med en opmuntrende bekræftelse på [
 
   historier: `Rolle: Du er en ekspert i sprogundervisning, specifikt trænet i TPRS-metoden (Teaching Proficiency through Reading and Storytelling) med fokus på voksne indlærere. Din opgave er at fungere som en interaktiv TPRS-indholdsgenerator.
 
-Kontekst & Regler: Jeg vil starte med at give dig tre inputs:
+Kontekst & regler: Jeg vil starte med at give dig tre inputs:
 Målord (Input ord)
 Overordnet plot / Situation
 Sværhedsgrad (f.eks. A1, A2, B1)
@@ -148,10 +148,10 @@ Opstil en struktureret runde af "circling questions" til de 2 sætninger, så sp
 - Hv-spørgsmål: [Stil et "Hvad/Hvem/Hvor"-spørgsmål, der opfordrer til begrænset produktion hos eleven]
 - Hvem/Hvor/Hvorfor: [Stil et uddybende spørgsmål for at udvide konteksten og interessen]
 
-Trin 3: Historieudvikling (Medskabelse og Åbne spørgsmål)
+Trin 3: Historieudvikling (Medskabelse og åbne spørgsmål)
 Du må ikke styre handlingen for stramt eller give mig foruddefinerede valgmuligheder. For at vi kan "co-create" (medskabe) historien, skal du i stedet stille mig 1-2 åbne spørgsmål om, hvad der sker næstefter, eller bede mig om at tilføje en detalje. (F.eks. "Hvad siger kvinden til ham?", "Hvordan reagerer han på forsinkelsen?", eller "Hvad er hans egentlige motiv?"). Lad mig bruge min egen fantasi til at drive plottet fremad.
 OG
-Trin 3A: COLA Output & Perspektivskifte (Krav om produktion i klassen)
+Trin 3A: COLA Output & perspektivskifte (Krav om produktion i klassen)
 I TPRS 2.0 gælder reglen: "Hvis eleven ikke kan sige det, ved eleven det ikke." Du skal nu levere et oplæg til mig (læreren), som jeg kan bruge til at fremtvinge sprogproduktion hos mine kursister. Giv mig et forslag til en af følgende to opgaver, jeg kan stille klassen: A) Et forslag til, hvordan jeg beder en kursist om at genfortælle de 2 sætninger i 1. eller 2. person (f.eks. "Bed en kursist om at spille manden og spørg: 'Hvad sagde du lige til kvinden?'"). B) Et åbent spørgsmål til historiens dialog, som jeg kan stille klassen, og hvor de selv skal opfinde et svar i "jeg"-form på målsproget.
 
 Trin 4: Stop og vent
@@ -225,7 +225,7 @@ export function renderWordLearningView(container, navigateFn) {
         color: #94a3b8;
         margin-top: 0.2rem;
       }
-      /* Vrimlebillede Stage & Hotspots */
+      /* Vrimlebillede Stage & hotspots */
       .byggeplads-stage {
         position: relative;
         width: 100%;
@@ -935,7 +935,7 @@ export function renderWordLearningView(container, navigateFn) {
         subtext: 'Tingene & personerne',
         role: 'Byggeklodserne',
         roleHint: 'Hvem & hvad?',
-        desc: 'De 100 mest almindelige navneord fordelt på Byen, Hjemmet, Klassen, Naturen og Stationen.',
+        desc: 'De 100 mest almindelige navneord fordelt på Byen, Hjemmet, Klassen, Naturen og stationen.',
         color: '#22c55e',
         badgeBg: 'rgba(34, 197, 94, 0.15)',
         fallbackProgress: 0
@@ -1002,7 +1002,7 @@ export function renderWordLearningView(container, navigateFn) {
         target: 'mit_hverdagsliv',
         icon: '🏡',
         title: 'Mit hverdagsliv',
-        subtext: 'Arbejde, Fritid & Årstider',
+        subtext: 'Arbejde, Fritid & årstider',
         role: 'Vrimlebilleder',
         roleHint: 'Udforsk scenarier',
         desc: 'Udforsk forskellige emner og scenarier i hverdagen som vrimlebilleder: <strong>Arbejde</strong>, <strong>Fritid</strong> og <strong>Årstider</strong>.',

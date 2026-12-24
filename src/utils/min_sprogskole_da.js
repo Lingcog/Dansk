@@ -1,5 +1,5 @@
 export const MIN_SPROGSKOLE_DA = {
-    page_badge: 'Mit hverdagsliv · Mindmap & Mundtlig prøve',
+    page_badge: 'Mit hverdagsliv · Mindmap & mundtlig prøve',
     page_title: 'Min sprogskole',
     page_subtitle: 'Lær 20 centrale ord om sprogskolen, træn præpositioner og sætningsbygning, skriv din egen tekst, lav dit mindmap med stikord og øv mundtlig udtale til prøven.',
     back_to_hub: 'Tilbage til Mit hverdagsliv',
@@ -47,7 +47,7 @@ export const MIN_SPROGSKOLE_DA = {
     f1_sort_done: 'Alle 20 ord er sorteret i mindmappet!',
     f1_sort_restart: 'Sortér igen',
     f1_sort_right: 'Rigtigt!',
-    f1_sort_wrong: 'Ikke helt — prøv en anden boks.',
+    f1_sort_wrong: 'Ikke helt - prøv en anden boks.',
 
     // 20 målord (meaning + sentence)
     w_sprogskole_m: 'En skole hvor voksne lærer dansk.',
@@ -87,7 +87,7 @@ export const MIN_SPROGSKOLE_DA = {
     w_pause_m: 'En kort fri-tid mellem lektionerne.',
     w_pause_s: 'Vi har femten minutters pause midt på formiddagen.',
 
-    w_cykel_m: 'Tohjulet transportmiddel — meget brugt i Danmark.',
+    w_cykel_m: 'Tohjulet transportmiddel - meget brugt i Danmark.',
     w_cykel_s: 'Jeg kører på cykel til sprogskolen.',
     w_bus_m: 'Offentlig transport som stopper tæt på skolen.',
     w_bus_s: 'Om vinteren tager jeg med bus til skolen.',
@@ -116,7 +116,7 @@ export const MIN_SPROGSKOLE_DA = {
     f3_next: 'Næste →',
     f3_restart: 'Prøv igen',
     f3_right: 'Rigtigt!',
-    f3_wrong: 'Prøv igen — se forklaringen:',
+    f3_wrong: 'Prøv igen - se forklaringen:',
 
     // Fane 4: Byg sætninger
     f4_title: 'Byg sætninger om din sprogskole',
@@ -145,7 +145,7 @@ export const MIN_SPROGSKOLE_DA = {
 
     // Fane 6: Mindmap (Del 1)
     f6_title: 'Dit mindmap til mundtlig prøve (Del 1)',
-    f6_sub: 'Klik på nøgleord i dine egne sætninger fra Fane 5 for at lave korte stikord — og øv dig i at tale frit uden at læse op.',
+    f6_sub: 'Klik på nøgleord i dine egne sætninger fra Fane 5 for at lave korte stikord - og øv dig i at tale frit uden at læse op.',
     f6_btn_suggest: 'Foreslå stikord fra min tekst',
     f6_btn_exam_hide: 'Prøve-tilstand: Skjul sætninger',
     f6_btn_exam_show: 'Vis mine sætninger igen',
@@ -153,7 +153,7 @@ export const MIN_SPROGSKOLE_DA = {
     f6_no_text: 'Du har ikke skrevet sætninger til denne boks endnu (gå til Fane 5, eller skriv stikord direkte her).',
     f6_stikord_ph: 'Skriv korte stikord (fx Odense · centrum · lyst)...',
     f6_quiz_title: 'Prøve-regel: Stikord vs. hel sætning',
-    f6_quiz_sub: 'Til den mundtlige prøve må du have stikord på dit mindmap — ikke hele sætninger. Hvad er et godt stikord?',
+    f6_quiz_sub: 'Til den mundtlige prøve må du have stikord på dit mindmap - ikke hele sætninger. Hvad er et godt stikord?',
 
     // Fane 7: Træn udtale
     f7_title: 'Træn udtale af dine egne sætninger',
@@ -165,7 +165,7 @@ export const MIN_SPROGSKOLE_DA = {
     f7_rec_btn: 'Tal nu',
     f7_stop_btn: 'Stop',
     f7_retry_btn: 'Prøv igen',
-    f7_empty: 'Ingen sætninger endnu — tryk "Hent sætninger fra Fane 5" eller brug standard-sætningerne herunder.',
+    f7_empty: 'Ingen sætninger endnu - tryk "Hent sætninger fra Fane 5" eller brug standard-sætningerne herunder.',
     f7_load_models: 'Indlæs 6 model-sætninger',
 
     // Fane 8: Spørgsmål (Del 2)

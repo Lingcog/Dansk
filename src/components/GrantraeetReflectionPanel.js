@@ -3,7 +3,7 @@
  * Afslutningsflade i 3. del af Grantræet: "Spørgsmål du kan tænke over".
  * 4 refleksionsspørgsmål forankret i træets handlinger og tanker, stilladseret
  * med 4 farvekodede brik-bokse + tomme skrivefelter (egne linjer) + støttesprog
- * i mindre skrift under den danske tekst — uden oplæsning.
+ * i mindre skrift under den danske tekst - uden oplæsning.
  */
 
 import { getLang } from '../utils/i18n.js';
@@ -14,8 +14,8 @@ const REFLECTION_QUESTIONS = [
         num: 1,
         theme: 'Ambition vs. nærvær · Del 1',
         themeEn: 'Ambition vs. presence · Part 1',
-        q: 'Grantræet tænker ikke på solen og luften, fordi det hele tiden vil være større og videre. Kender du det selv — eller er det faktisk også godt at ville noget mere?',
-        qEn: 'The tree ignores **solen** and **luften** because it always wants more. Do you recognize this yourself — or is it actually good to want something more?',
+        q: 'Grantræet tænker ikke på solen og luften, fordi det hele tiden vil være større og videre. Kender du det selv - eller er det faktisk også godt at ville noget mere?',
+        qEn: 'The tree ignores **solen** and **luften** because it always wants more. Do you recognize this yourself - or is it actually good to want something more?',
         slots: [
             {
                 label: '1 · Din vinkel',
@@ -58,7 +58,7 @@ const REFLECTION_QUESTIONS = [
                 labelEn: 'Closing thought',
                 color: '4',
                 chips: [
-                    { da: '— især når man har travlt.', en: '— especially when you are busy.' },
+                    { da: '- især når man har travlt.', en: '- especially when you are busy.' },
                     { da: 'selvom det er lettere sagt end gjort.', en: 'even though it is easier said than done.' },
                     { da: 'i et samfund hvor man altid skal videre.', en: 'in a society where you always have to move on.' },
                     { da: 'og det kan være svært at stoppe op.', en: 'and it can be hard to pause.' },
@@ -72,8 +72,8 @@ const REFLECTION_QUESTIONS = [
         num: 2,
         theme: 'Pynt, status & andres blik · Del 2 → 3',
         themeEn: 'Status & how others see us · Part 2 → 3',
-        q: 'Juleaften beundrer alle træet med lys og guldstjerne — men om foråret kalder den samme dreng det »det grimme, gamle juletræ«. Hvor meget lader vi andre bestemme, hvad vi er værd?',
-        qEn: 'On Christmas Eve everyone admires **træet** — yet in spring the same boy calls it »det grimme, gamle juletræ«. How much do we let others decide what we are worth?',
+        q: 'Juleaften beundrer alle træet med lys og guldstjerne - men om foråret kalder den samme dreng det »det grimme, gamle juletræ«. Hvor meget lader vi andre bestemme, hvad vi er værd?',
+        qEn: 'On Christmas Eve everyone admires **træet** - yet in spring the same boy calls it »det grimme, gamle juletræ«. How much do we let others decide what we are worth?',
         slots: [
             {
                 label: '1 · Din vinkel',
@@ -188,8 +188,8 @@ const REFLECTION_QUESTIONS = [
         num: 4,
         theme: 'Ingen lykkelig slutning · Del 3',
         themeEn: 'No happy ending · Part 3',
-        q: 'Til sidst hugger karlen træet i små stykker, og træet sukker: »Forbi, forbi!« Hvorfor lader H.C. Andersen eventyret ende så hårdt — virker det bedre end en lykkelig slutning?',
-        qEn: 'In the end **karlen** chops **træet** into pieces, and it sighs: »Forbi, forbi!« Why does H.C. Andersen end the story so harshly — does it work better than a happy ending?',
+        q: 'Til sidst hugger karlen træet i små stykker, og træet sukker: »Forbi, forbi!« Hvorfor lader H.C. Andersen eventyret ende så hårdt - virker det bedre end en lykkelig slutning?',
+        qEn: 'In the end **karlen** chops **træet** into pieces, and it sighs: »Forbi, forbi!« Why does H.C. Andersen end the story so harshly - does it work better than a happy ending?',
         slots: [
             {
                 label: '1 · Din holdning',
@@ -671,7 +671,7 @@ export function renderGrantraeetReflectionPanel(container, { isEn = false } = {}
             <div class="hc-refl-header">
                 <div>
                     <h3 class="hc-refl-title">Spørgsmål du kan tænke over</h3>
-                    <p class="hc-refl-sub">Brug træets handlinger og tanker som afsæt for dine egne refleksioner. Klik på brikkerne i de 4 bokse — eller skriv dit eget svar på linjerne nedenfor.</p>
+                    <p class="hc-refl-sub">Brug træets handlinger og tanker som afsæt for dine egne refleksioner. Klik på brikkerne i de 4 bokse - eller skriv dit eget svar på linjerne nedenfor.</p>
                     <div class="hc-refl-support" dir="${grUi.dir}">
                         <span class="hc-support-lang-tag">${grUi.tag}</span>
                         <span>${grUi.reflIntro}</span>
@@ -733,7 +733,7 @@ export function renderGrantraeetReflectionPanel(container, { isEn = false } = {}
                 <div class="hc-refl-write-box">
                     <div class="hc-refl-write-head">
                         <div>
-                            <div class="hc-refl-write-label">Dine egne linjer — skriv dit svar her:</div>
+                            <div class="hc-refl-write-label">Dine egne linjer - skriv dit svar her:</div>
                             <div class="hc-refl-support" dir="${grUi.dir}" style="margin-top: 0.18rem;">
                                 <span class="hc-support-lang-tag">${grUi.tag}</span>
                                 <span>${grUi.reflWritePrompt}</span>

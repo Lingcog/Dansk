@@ -3142,7 +3142,7 @@ export const talemaaderTranslations = {
     "At få sine kræfter og sit helbred langsomt tilbage efter at have været syg.": "Коли ти повільно повертаєш свої сили та здоров'я після хвороби.",
     "At bruge medicin til at blive rask hurtigt, så man ikke misser arbejdet.": "Коли ти використовуєш ліки, щоб швидко одужати і не пропустити роботу.",
     "At bryde sammen af stress, fordi man har prøvet at klare alt for meget.": "Коли ти ламаєшся від стресу, бо намагався впоратися з надто багатьма речами.",
-    "At have en fast rutine med at spise meget sundt og træne hver dag.": "Коли ти маєш чітку рутину — дуже корисно харчуватися та тренуватися щодня.",
+    "At have en fast rutine med at spise meget sundt og træne hver dag.": "Коли ти маєш чітку рутину - дуже корисно харчуватися та тренуватися щодня.",
     "At blive fuldstændig rask og klar igen efter at have ligget syg i sengen.": "Коли ти стаєш повністю здоровим і знову готовим до справ після того, як пролежав хворий у ліжку.",
     "At rejse sig alt for hurtigt op, så man føler sig en smule svimmel.": "Коли ти встаєш занадто швидко і відчуваєш легке запаморочення.",
     "At mærke de allerførste tegn på, at en forkølelse er ved at ramme én.": "Коли ти відчуваєш найперші ознаки того, що починаєш застуджуватися.",

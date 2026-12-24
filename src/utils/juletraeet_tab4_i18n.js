@@ -9,7 +9,7 @@ export const juletraeetTab4I18n = {
         introTitle: 'Byg en sætning ved at svare på 4 spørgsmål',
         introDesc: 'Klik på den brik, der svarer på det oplyste spørgsmål. Samme 4 farver som i Fane 5, så du er klar til selv at svare.',
         pickBelow: 'Vælg brik nedenfor...',
-        tryAgainPrefix: 'Prøv igen — hvilken brik svarer på:',
+        tryAgainPrefix: 'Prøv igen - hvilken brik svarer på:',
         bridgeText: 'Klar til selv at svare med de samme 4 farvede bokse?',
         bridgeBtn: 'Gå til Fane 5: Samtale →',
         contexts: [
@@ -38,7 +38,7 @@ export const juletraeetTab4I18n = {
         introTitle: 'Build a sentence by answering 4 questions',
         introDesc: 'Click the piece that answers the highlighted question. Same 4 colors as Tab 5, so you are ready to answer on your own.',
         pickBelow: 'Choose a piece below...',
-        tryAgainPrefix: 'Try again — which piece answers:',
+        tryAgainPrefix: 'Try again - which piece answers:',
         bridgeText: 'Ready to build your own answers with the same 4 colored boxes?',
         bridgeBtn: 'Go to Tab 5: Conversation →',
         contexts: [
@@ -67,7 +67,7 @@ export const juletraeetTab4I18n = {
         introTitle: 'Baue einen Satz, indem du 4 Fragen beantwortest',
         introDesc: 'Klicke auf den Baustein, der die markierte Frage beantwortet. Dieselben 4 Farben wie in Tab 5.',
         pickBelow: 'Baustein unten wählen...',
-        tryAgainPrefix: 'Versuch es noch einmal — welcher Baustein antwortet auf:',
+        tryAgainPrefix: 'Versuch es noch einmal - welcher Baustein antwortet auf:',
         bridgeText: 'Bereit, mit denselben 4 farbigen Feldern selbst zu antworten?',
         bridgeBtn: 'Zu Tab 5: Gespräch →',
         contexts: [
@@ -96,7 +96,7 @@ export const juletraeetTab4I18n = {
         introTitle: 'Construye una frase respondiendo 4 preguntas',
         introDesc: 'Haz clic en la pieza que responde a la pregunta resaltada. Los mismos 4 colores que en la Pestaña 5.',
         pickBelow: 'Elige una pieza abajo...',
-        tryAgainPrefix: 'Inténtalo de nuevo — ¿qué pieza responde a:',
+        tryAgainPrefix: 'Inténtalo de nuevo - ¿qué pieza responde a:',
         bridgeText: '¿Listo para responder tú mismo con las mismas 4 cajas de colores?',
         bridgeBtn: 'Ir a Pestaña 5: Conversación →',
         contexts: [
@@ -125,7 +125,7 @@ export const juletraeetTab4I18n = {
         introTitle: 'Construa uma frase respondendo a 4 perguntas',
         introDesc: 'Clique na peça que responde à pergunta destacada. As mesmas 4 cores do Separador 5.',
         pickBelow: 'Escolha uma peça abaixo...',
-        tryAgainPrefix: 'Tente novamente — qual peça responde a:',
+        tryAgainPrefix: 'Tente novamente - qual peça responde a:',
         bridgeText: 'Pronto para construir as suas respostas com as mesmas 4 caixas coloridas?',
         bridgeBtn: 'Ir para o Separador 5: Conversa →',
         contexts: [
@@ -152,9 +152,9 @@ export const juletraeetTab4I18n = {
     },
     tr: {
         introTitle: '4 soruyu yanıtlayarak cümle kur',
-        introDesc: 'Vurgulanan soruyu yanıtlayan parçaya tıkla. 5. Sekme ile aynı 4 renk — kendi cevaplarına hazırlan.',
+        introDesc: 'Vurgulanan soruyu yanıtlayan parçaya tıkla. 5. Sekme ile aynı 4 renk - kendi cevaplarına hazırlan.',
         pickBelow: 'Aşağıdan parça seç...',
-        tryAgainPrefix: 'Tekrar dene — hangi parça şu soruyu yanıtlar:',
+        tryAgainPrefix: 'Tekrar dene - hangi parça şu soruyu yanıtlar:',
         bridgeText: 'Aynı 4 renkli kutuyla kendi cevaplarını kurmaya hazır mısın?',
         bridgeBtn: '5. Sekmeye git: Konuşma →',
         contexts: [
@@ -183,7 +183,7 @@ export const juletraeetTab4I18n = {
         introTitle: 'كوّن جملة بالإجابة عن 4 أسئلة',
         introDesc: 'انقر على القطعة التي تجيب عن السؤال المميّز. نفس الألوان الأربعة في التبويب 5 لتكون جاهزاً للإجابة بنفسك.',
         pickBelow: 'اختر قطعة من الأسفل...',
-        tryAgainPrefix: 'حاول مرة أخرى — أي قطعة تجيب عن:',
+        tryAgainPrefix: 'حاول مرة أخرى - أي قطعة تجيب عن:',
         bridgeText: 'هل أنت مستعد لبناء إجاباتك بنفس المربعات الأربعة الملونة؟',
         bridgeBtn: 'انتقل إلى التبويب 5: المحادثة ←',
         contexts: [
@@ -212,7 +212,7 @@ export const juletraeetTab4I18n = {
         introTitle: 'با پاسخ به ۴ پرسش یک جمله بسازید',
         introDesc: 'روی تکه‌ای کلیک کنید که به پرسش روشن‌شده پاسخ می‌دهد. همان ۴ رنگ تب ۵ تا برای پاسخ‌گویی آماده شوید.',
         pickBelow: 'تکه‌ای از پایین انتخاب کنید...',
-        tryAgainPrefix: 'دوباره تلاش کنید — کدام تکه پاسخ می‌دهد به:',
+        tryAgainPrefix: 'دوباره تلاش کنید - کدام تکه پاسخ می‌دهد به:',
         bridgeText: 'آماده‌اید با همان ۴ کادر رنگی پاسخ‌های خود را بسازید؟',
         bridgeBtn: 'رفتن به تب ۵: گفتگو ←',
         contexts: [
@@ -241,7 +241,7 @@ export const juletraeetTab4I18n = {
         introTitle: 'بە وەڵامدانەوەی ٤ پرسیار ڕستەیەک دروست بکە',
         introDesc: 'کلیک لەسەر ئەو پارچەیە بکە کە وەڵامی پرسیارە دیاریکراوەکە دەداتەوە. هەمان ٤ ڕەنگی تابی ٥.',
         pickBelow: 'پارچەیەک لە خوارەوە هەڵبژێرە...',
-        tryAgainPrefix: 'دووبارە هەوڵبدەرەوە — کام پارچە وەڵامی ئەمە دەداتەوە:',
+        tryAgainPrefix: 'دووبارە هەوڵبدەرەوە - کام پارچە وەڵامی ئەمە دەداتەوە:',
         bridgeText: 'ئامادەیت بە هەمان ٤ چوارگۆشەی ڕەنگاوڕەنگ وەڵامەکانت دروست بکەیت؟',
         bridgeBtn: 'بڕۆ بۆ تابی ٥: گفتوگۆ ←',
         contexts: [
@@ -270,7 +270,7 @@ export const juletraeetTab4I18n = {
         introTitle: '4 سوالوں کے جواب دے کر جملہ بنائیں',
         introDesc: 'اس ٹکڑے پر کلک کریں جو نمایاں سوال کا جواب دیتا ہے۔ ٹیب 5 والے ہی 4 رنگ تاکہ آپ خود جواب دینے کے لیے تیار ہوں۔',
         pickBelow: 'نیچے سے ٹکڑا منتخب کریں...',
-        tryAgainPrefix: 'دوبارہ کوشش کریں — کون سا ٹکڑا جواب دیتا ہے:',
+        tryAgainPrefix: 'دوبارہ کوشش کریں - کون سا ٹکڑا جواب دیتا ہے:',
         bridgeText: 'کیا آپ انہی 4 رنگین خانوں سے اپنے جوابات بنانے کے لیے تیار ہیں؟',
         bridgeBtn: 'ٹیب 5 پر جائیں: گفتگو ←',
         contexts: [
@@ -299,7 +299,7 @@ export const juletraeetTab4I18n = {
         introTitle: 'د ۴ پوښتنو په ځوابولو سره جمله جوړه کړئ',
         introDesc: 'په هغه ټوټه کلیک وکړئ چې د روښانه شوې پوښتنې ځواب ورکوي. د ۵ ټب هماغه ۴ رنګونه.',
         pickBelow: 'له لاندې څخه ټوټه وټاکئ...',
-        tryAgainPrefix: 'بیا هڅه وکړئ — کومه ټوټه ځواب ورکوي:',
+        tryAgainPrefix: 'بیا هڅه وکړئ - کومه ټوټه ځواب ورکوي:',
         bridgeText: 'ایا چمتو یاست چې په هماغو ۴ رنګه بکسونو خپل ځوابونه جوړ کړئ؟',
         bridgeBtn: '۵ ټب ته لاړ شئ: خبرې اترې ←',
         contexts: [
@@ -328,7 +328,7 @@ export const juletraeetTab4I18n = {
         introTitle: 'Построй предложение, отвечая на 4 вопроса',
         introDesc: 'Нажми на блок, который отвечает на выделенный вопрос. Те же 4 цвета, что и во вкладке 5.',
         pickBelow: 'Выбери блок ниже...',
-        tryAgainPrefix: 'Попробуй ещё раз — какой блок отвечает на вопрос:',
+        tryAgainPrefix: 'Попробуй ещё раз - какой блок отвечает на вопрос:',
         bridgeText: 'Готов сам составлять ответы с теми же 4 цветными блоками?',
         bridgeBtn: 'Перейти ко вкладке 5: Разговор →',
         contexts: [
@@ -357,7 +357,7 @@ export const juletraeetTab4I18n = {
         introTitle: 'Побудуй речення, відповідаючи на 4 запитання',
         introDesc: 'Натисни на блок, який відповідає на підсвічене запитання. Ті самі 4 кольори, що й у вкладці 5.',
         pickBelow: 'Обери блок нижче...',
-        tryAgainPrefix: 'Спробуй ще раз — який блок відповідає на:',
+        tryAgainPrefix: 'Спробуй ще раз - який блок відповідає на:',
         bridgeText: 'Готовий самостійно будувати відповіді з тими самими 4 кольоровими блоками?',
         bridgeBtn: 'Перейти до вкладки 5: Розмова →',
         contexts: [
@@ -386,7 +386,7 @@ export const juletraeetTab4I18n = {
         introTitle: '通过回答 4 个问题来造句',
         introDesc: '点击能回答高亮问题的丹麦语词块。与第 5 标签页使用相同的 4 种颜色，帮助你轻松自己造句回答。',
         pickBelow: '请点击下方词块...',
-        tryAgainPrefix: '再试一次 — 哪个词块回答了：',
+        tryAgainPrefix: '再试一次 - 哪个词块回答了：',
         bridgeText: '准备好用相同的 4 个彩色方框自己组织回答了吗？',
         bridgeBtn: '前往第 5 标签页：对话 →',
         contexts: [
@@ -415,7 +415,7 @@ export const juletraeetTab4I18n = {
         introTitle: 'Xây dựng câu bằng cách trả lời 4 câu hỏi',
         introDesc: 'Nhấn vào mảnh ghép trả lời cho câu hỏi đang nổi bật. Cùng 4 màu như Tab 5 để bạn sẵn sàng tự trả lời.',
         pickBelow: 'Chọn mảnh ghép bên dưới...',
-        tryAgainPrefix: 'Thử lại — mảnh ghép nào trả lời cho:',
+        tryAgainPrefix: 'Thử lại - mảnh ghép nào trả lời cho:',
         bridgeText: 'Sẵn sàng tự xây dựng câu trả lời với cùng 4 ô màu này chưa?',
         bridgeBtn: 'Đến Tab 5: Hội thoại →',
         contexts: [
@@ -444,7 +444,7 @@ export const juletraeetTab4I18n = {
         introTitle: 'Ndërto një fjali duke u përgjigjur 4 pyetjeve',
         introDesc: 'Kliko pjesën që i përgjigjet pyetjes së theksuar. Të njëjtat 4 ngjyra si në Skedën 5.',
         pickBelow: 'Zgjidh një pjesë më poshtë...',
-        tryAgainPrefix: 'Provo përsëri — cila pjesë i përgjigjet:',
+        tryAgainPrefix: 'Provo përsëri - cila pjesë i përgjigjet:',
         bridgeText: 'Gati të ndërtosh përgjigjet e tua me të njëjtat 4 kuti me ngjyra?',
         bridgeBtn: 'Shko te Skeda 5: Bisedë →',
         contexts: [
@@ -473,7 +473,7 @@ export const juletraeetTab4I18n = {
         introTitle: 'สร้างประโยคด้วยการตอบคำถาม 4 ข้อ',
         introDesc: 'คลิกชิ้นส่วนที่ตอบคำถามที่ไฮไลต์อยู่ ใช้ 4 สีเดียวกับแท็บ 5 เพื่อให้พร้อมตอบด้วยตัวเอง',
         pickBelow: 'เลือกชิ้นส่วนด้านล่าง...',
-        tryAgainPrefix: 'ลองอีกครั้ง — ชิ้นส่วนไหนตอบคำถาม:',
+        tryAgainPrefix: 'ลองอีกครั้ง - ชิ้นส่วนไหนตอบคำถาม:',
         bridgeText: 'พร้อมสร้างคำตอบของคุณเองด้วยกล่องสีทั้ง 4 แล้วหรือยัง?',
         bridgeBtn: 'ไปที่แท็บ 5: บทสนทนา →',
         contexts: [
@@ -500,9 +500,9 @@ export const juletraeetTab4I18n = {
     },
     ne: {
         introTitle: '४ प्रश्नको उत्तर दिएर वाक्य बनाउनुहोस्',
-        introDesc: 'हाइलाइट गरिएको प्रश्नको उत्तर मिल्ने टुक्रामा क्लिक गर्नुहोस्। ट्याब ५ जस्तै ४ रङ — आफैं उत्तर दिन तयार हुनुहोस्।',
+        introDesc: 'हाइलाइट गरिएको प्रश्नको उत्तर मिल्ने टुक्रामा क्लिक गर्नुहोस्। ट्याब ५ जस्तै ४ रङ - आफैं उत्तर दिन तयार हुनुहोस्।',
         pickBelow: 'तलबाट टुक्रा छान्नुहोस्...',
-        tryAgainPrefix: 'फेरि प्रयास गर्नुहोस् — कुन टुक्राले उत्तर दिन्छ:',
+        tryAgainPrefix: 'फेरि प्रयास गर्नुहोस् - कुन टुक्राले उत्तर दिन्छ:',
         bridgeText: 'त्यही ४ रङ्गीन बाकस प्रयोग गरेर आफ्नै उत्तर बनाउन तयार हुनुहुन्छ?',
         bridgeBtn: 'ट्याब ५ मा जानुहोस्: संवाद →',
         contexts: [

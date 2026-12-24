@@ -7,22 +7,22 @@ export const grantraeetEn = {
     "tasksSubtitle": "Practice words and sentence parts from this scene:",
     "inTextAbove": "In text above:",
     "reflTitle": "Questions to think about",
-    "reflIntro": "Use the tree’s actions and thoughts to reflect on your own way of living. Click the pieces in the 4 boxes — or write your own answer on the lines below.",
-    "reflWritePrompt": "Your own lines — write your personal answer in Danish here (saved automatically).",
+    "reflIntro": "Use the tree’s actions and thoughts to reflect on your own way of living. Click the pieces in the 4 boxes - or write your own answer on the lines below.",
+    "reflWritePrompt": "Your own lines - write your personal answer in Danish here (saved automatically).",
     "reflDrawerLabel": "Questions to think about · 4 reflections"
   },
   "diagrams": {
-    "d0": "Finished in the past — the main storytelling tense (var, havde, fortalte, sagde, red).",
+    "d0": "Finished in the past - the main storytelling tense (var, havde, fortalte, sagde, red).",
     "d1": "Happened before, still relevant NOW (har sagt).",
-    "d2": "Happening right now — used in direct speech (tager, taler, vinder, er, får).",
-    "d3": "Plan or intention ahead — Danish uses \"skal\" or \"vil\" (skal finde, vil).",
-    "d4": "Used when something is NEW in the story or one of many — the article stands IN FRONT (en gård, en hest, en ged, et slot).",
-    "d5": "Used when we KNOW the thing/person — the article moves to the END of the word (gården, geden, slottet, Kongen, Faren, vejen).",
-    "d6": "The DOER of the action — usually stands before or right next to the verb (Jeg taler, Han red, Hun vil, Du får, De lo).",
-    "d7": "The RECEIVER of the action — stands after the verb or a preposition (giv mig, lo af ham, vinder hende, fortalte dem).",
+    "d2": "Happening right now - used in direct speech (tager, taler, vinder, er, får).",
+    "d3": "Plan or intention ahead - Danish uses \"skal\" or \"vil\" (skal finde, vil).",
+    "d4": "Used when something is NEW in the story or one of many - the article stands IN FRONT (en gård, en hest, en ged, et slot).",
+    "d5": "Used when we KNOW the thing/person - the article moves to the END of the word (gården, geden, slottet, Kongen, Faren, vejen).",
+    "d6": "The DOER of the action - usually stands before or right next to the verb (Jeg taler, Han red, Hun vil, Du får, De lo).",
+    "d7": "The RECEIVER of the action - stands after the verb or a preposition (giv mig, lo af ham, vinder hende, fortalte dem).",
     "d8": "Describes 1 person or thing in indefinite singular (en gammel gård, jeg er klog, altid glad, god).",
     "d9": "Adjectives add -e in plural (tre kloge sønner, store ting, fine heste) or definite form (den gamle far).",
-    "d10": "Compares degree: 1st step (god), 2nd step (bedre), highest step (bedst — \"Den, som taler bedst\").",
+    "d10": "Compares degree: 1st step (god), 2nd step (bedre), highest step (bedst - \"Den, som taler bedst\").",
     "d11": "Answers WHERE or WHERE TO (Ude på landet, der, trådte frem, red af sted).",
     "d12": "Answers WHEN or HOW OFTEN (Da trådte mellembror frem, altid glad).",
     "d13": "Answers HOW MUCH or HOW (så kloge, meget klog, sagde stolt, lo højt).",
@@ -63,7 +63,7 @@ export const grantraeetEn = {
     },
     "gr1_d3": {
       "p": "What is the little brown hare doing in the snow?",
-      "e": "The hare leaps right over the top of the little tree — which makes the tree angry!"
+      "e": "The hare leaps right over the top of the little tree - which makes the tree angry!"
     },
     "gr1_d4": {
       "p": "Who sits on the branch telling about decorated parlors?",
@@ -74,7 +74,7 @@ export const grantraeetEn = {
       "e": "On a cold December day, the men fell the young fir tree and load it onto the wagon."
     },
     "gr1_s1": {
-      "p": "The fairy tale opens with »Ude i **skoven**…« — the very first sentence already uses the **definite form** (*bestemt form*: *skoven*), even though the forest has not been mentioned before. Why?",
+      "p": "The fairy tale opens with »Ude i **skoven**…« - the very first sentence already uses the **definite form** (*bestemt form*: *skoven*), even though the forest has not been mentioned before. Why?",
       "o": [
         "It is a literary trick: the author pulls us straight into the scene because everyone knows **en skov**",
         "Because the word must always be in the definite form in Danish",
@@ -86,7 +86,7 @@ export const grantraeetEn = {
     "gr1_s2": {
       "p": "Why does the author switch to the **indefinite form** (*et lille, smukt grantræ*) right after *Ude i skoven*?",
       "o": [
-        "Because **grantræet** is NEW to the reader — we meet it for the very first time",
+        "Because **grantræet** is NEW to the reader - we meet it for the very first time",
         "Because we already know **grantræet** well",
         "Because there are several **grantræer** standing together",
         "Because 'grantræ' cannot be in the definite form"
@@ -95,7 +95,7 @@ export const grantraeetEn = {
     },
     "gr1_s3": {
       "p": "The first time we meet a new character, Danish uses the **indefinite form** (*ubestemt form*: *en lille hare*). In the next sentence we know the character and switch to the **definite form** (*bestemt form*). Which follow-up sentence is correct?",
-      "e": "Once the character (*en hare* = a hare) is known, Danish switches to the definite form (*bestemt form*): **Haren** (the hare) — since *hare* is an *en-ord*."
+      "e": "Once the character (*en hare* = a hare) is known, Danish switches to the definite form (*bestemt form*): **Haren** (the hare) - since *hare* is an *en-ord*."
     },
     "gr1_s4": {
       "p": "Why is *sneen* in the **definite form** while *en lille hare* is in the **indefinite form** in sentence 6?",
@@ -180,16 +180,16 @@ export const grantraeetEn = {
       "e": "**hen over** (across / right over) shows movement across the top from one side to the other."
     },
     "gr1_adv3": {
-      "p": "**Haren** came many times in winter — though not every single day. Which time word fits: »Om vinteren kom der ___ en lille hare.«?",
-      "e": "**ofte** (often) means many times — between *nogle gange* (sometimes) and *altid* (always)."
+      "p": "**Haren** came many times in winter - though not every single day. Which time word fits: »Om vinteren kom der ___ en lille hare.«?",
+      "e": "**ofte** (often) means many times - between *nogle gange* (sometimes) and *altid* (always)."
     },
     "gr1_adv4": {
       "p": "In the fairy tale, **helt** and **så** intensify an adjective (*helt vidunderligt*, *så vredt*). Use the pattern in Sofie's everyday life: »Stuen er ___ kold i morges, og Sofie er ___ træt af radiatoren.«",
       "e": "**helt** (completely) in **helt kold** (completely cold) and **så** (so) in **så træt** (so tired) both intensify the following adjective."
     },
     "gr1_adv5": {
-      "p": "In the fairy tale, an expression intensifies negation all the way to 0 %. Use the same pattern about Sofie's radiator: »Radiatoren i stuen virker ___ i dag — den er iskold.«",
-      "e": "**slet ikke** (not at all) intensifies *ikke* (not) to 0 % — the radiator does not work at all."
+      "p": "In the fairy tale, an expression intensifies negation all the way to 0 %. Use the same pattern about Sofie's radiator: »Radiatoren i stuen virker ___ i dag - den er iskold.«",
+      "e": "**slet ikke** (not at all) intensifies *ikke* (not) to 0 % - the radiator does not work at all."
     },
     "gr1_adv6": {
       "p": "In the fairy tale, a manner adverb describes *how* the tree asked. Which word describes how Nadia reacts while waiting for news about a new job? »Nadia åbner mailen ___ og læser svaret.«",
@@ -201,19 +201,19 @@ export const grantraeetEn = {
     },
     "gr1_pro2": {
       "p": "In the fairy tale, **sig** refers back to the subject itself (*børnene satte sig*), while **dem** refers to others. Apply the pattern to Nadia and the passengers: »Passagererne sætter ___ i bussen, og Nadia smiler til ___.«",
-      "e": "**Passagererne** (the passengers) sit down (**sig** = themselves), and Nadia smiles at **dem** (them — others, not herself)."
+      "e": "**Passagererne** (the passengers) sit down (**sig** = themselves), and Nadia smiles at **dem** (them - others, not herself)."
     },
     "gr1_pro3": {
       "p": "Before the verb Danish uses the subject form (*du*), and after the verb the object form (*dig*). Fill in: »___ skal glæde ___ over din ungdom!«",
-      "e": "**Du** (you — subject) stands before the verb, and **dig** (yourself — object) after it: **Du skal glæde dig over din ungdom!** (You should enjoy your youth!)."
+      "e": "**Du** (you - subject) stands before the verb, and **dig** (yourself - object) after it: **Du skal glæde dig over din ungdom!** (You should enjoy your youth!)."
     },
     "gr1_pro4": {
       "p": "Choose the right pronoun for the blank:",
-      "e": "**Gråspurvene** (the sparrows) are the subject — so we use the subject form **vi** (we), not *os* (us)."
+      "e": "**Gråspurvene** (the sparrows) are the subject - so we use the subject form **vi** (we), not *os* (us)."
     },
     "gr1_pro5": {
       "p": "In the fairy tale, the subject *de* changes to object **dem** after a verb (*børnene → hørte dem*). Use the pattern in Emil's everyday life: »Naboerne taler sammen ude i opgangen, og Emil hilser på ___.«",
-      "e": "*Emil* is the subject and **naboerne** (the neighbors) are the object after *hilser på* (greets) — so **dem** (them), not *de* (they)."
+      "e": "*Emil* is the subject and **naboerne** (the neighbors) are the object after *hilser på* (greets) - so **dem** (them), not *de* (they)."
     },
     "gr1_pro6": {
       "p": "In the fairy tale we see both subject form (*vi, du*) and object form (*dig*). Use the pattern in an everyday park situation: »Min kollega mødte ___ i parken i går, og ___ drak en kop kaffe sammen.«",
@@ -257,7 +257,7 @@ export const grantraeetEn = {
     },
     "gr2_d4": {
       "p": "What happens on one of the lower left branches of the tree?",
-      "e": "The tree trembles slightly with emotion, so a candle singes a twig — you can see a wisp of smoke."
+      "e": "The tree trembles slightly with emotion, so a candle singes a twig - you can see a wisp of smoke."
     },
     "gr2_d5": {
       "p": "What do the children do when the tall double doors open?",
@@ -276,7 +276,7 @@ export const grantraeetEn = {
       "e": "The tree has one known top (**toppen** = the top), while the gold star is new (**en stor guldstjerne** = a big gold star)."
     },
     "gr2_s4": {
-      "p": "Some short nouns change their vowel in the plural (*en mand → manden → mænd → mændene*). Fill in the plural of *et barn* — first as new, then as known: »Pludselig løb en flok glade ___ ind i stuen. ___ dansede rundt om juletræet.«",
+      "p": "Some short nouns change their vowel in the plural (*en mand → manden → mænd → mændene*). Fill in the plural of *et barn* - first as new, then as known: »Pludselig løb en flok glade ___ ind i stuen. ___ dansede rundt om juletræet.«",
       "e": "First mention is indefinite (**en flok glade børn** = a group of happy children); next sentence refers back to them (**Børnene** = the children)."
     },
     "gr2_s5": {
@@ -317,7 +317,7 @@ export const grantraeetEn = {
     },
     "gr2_v6": {
       "p": "When focusing on what others do *to* the subject, Danish uses **bliver + past participle** (*Træet bliver fældet*). Complete the tree's thought about tomorrow (*at pynte*):",
-      "e": "**I morgen bliver jeg pyntet igen!** — **bliver + pyntet** (gets decorated) is passive: someone else decorates the tree."
+      "e": "**I morgen bliver jeg pyntet igen!** - **bliver + pyntet** (gets decorated) is passive: someone else decorates the tree."
     },
     "gr2_a1": {
       "p": "In the **plural**, Danish adjectives add **-e** (*en stor kurv → store kurve*). Put *blød, fin*, and *rød* in the plural:",
@@ -361,10 +361,10 @@ export const grantraeetEn = {
     },
     "gr2_adv5": {
       "p": "When something happens unexpectedly in an instant, Danish puts a time adverb first. Which word fits sentence 6?",
-      "e": "**Pludselig** (suddenly) means unexpectedly in an instant — and triggers V2."
+      "e": "**Pludselig** (suddenly) means unexpectedly in an instant - and triggers V2."
     },
     "gr2_adv6": {
-      "p": "Small modal adverbs show the speaker's attitude — such as uncertainty or possibility (unlike *helt sikkert*). Complete the tree's thought:",
+      "p": "Small modal adverbs show the speaker's attitude - such as uncertainty or possibility (unlike *helt sikkert*). Complete the tree's thought:",
       "e": "**måske** (maybe / perhaps) expresses hope and uncertainty."
     },
     "gr2_pro1": {
@@ -389,7 +389,7 @@ export const grantraeetEn = {
     },
     "gr2_pro6": {
       "p": "Switch roles across two clauses: object form (*ham*) after the verb, and subject form (*han*) before the next verb. Fill in from the tree's own point of view:",
-      "e": "Pigerne pyntede **mig** (me — object after verb), så **jeg** (I — subject before verb) strålede (shone)."
+      "e": "Pigerne pyntede **mig** (me - object after verb), så **jeg** (I - subject before verb) strålede (shone)."
     },
     "gr2_pro7": {
       "p": "Remember: *en-word → den*, *et-word → det*, *plural → de*. Fill in for *en stor guldstjerne*:",
@@ -397,11 +397,11 @@ export const grantraeetEn = {
     },
     "gr2_pro8": {
       "p": "Before a plural adjective, Danish uses the definite article (*alle de røde æbler*), while after a preposition it uses the object form (*lyttede til os*). Which sentence is completely correct?",
-      "e": "It is **alle de små lys** (all the small candles — definite article **de**) and **kiggede på dem** (looked at **them** — object form after *på*)."
+      "e": "It is **alle de små lys** (all the small candles - definite article **de**) and **kiggede på dem** (looked at **them** - object form after *på*)."
     },
     "gr2_pro9": {
       "p": "Demonstrative pronouns follow gender and number: *en-word → den*, *et-word → det*, *plural → de*. Pick the row for *en stor balje · et lille grantræ · mange små lys*:",
-      "e": "**den** (it — *en balje*), **det** (it — *et grantræ*), and **de** (they — *mange lys*)."
+      "e": "**den** (it - *en balje*), **det** (it - *et grantræ*), and **de** (they - *mange lys*)."
     },
     "gr2_conn1": {
       "p": "In the story, one small word introduces the next event and triggers inversion. Complete from sentence 3:",
@@ -421,7 +421,7 @@ export const grantraeetEn = {
     },
     "gr2_conn5": {
       "p": "Which time word shows that the first action happens *before* the next? »Vask dine hænder, ___ du spiser.«",
-      "e": "**før** (before — time) — do not confuse it with **for** (because — cause)."
+      "e": "**før** (before - time) - do not confuse it with **for** (because - cause)."
     },
     "gr2_conn6": {
       "p": "When adding two things together (A + B), use an addition connector. Fill in:",
@@ -469,7 +469,7 @@ export const grantraeetEn = {
     },
     "gr3_s8": {
       "p": "With an adjective in front, Danish uses **den/det/de + adjective in -e + noun without ending** (*den lyse gård*). Which line is correct?",
-      "e": "Danish does not mark definiteness twice: **det grimme, gamle juletræ** (the ugly, old Christmas tree — noun without *-et*)."
+      "e": "Danish does not mark definiteness twice: **det grimme, gamle juletræ** (the ugly, old Christmas tree - noun without *-et*)."
     },
     "gr3_v1": {
       "p": "Looking back on a life up to NOW, Danish uses **har + past participle** (*Du har oplevet meget!*). Complete the mice's line with *at se* and *at være*.",
@@ -513,7 +513,7 @@ export const grantraeetEn = {
     },
     "gr3_conn4": {
       "p": "A point in time in the past is introduced with a time word at the start. Fill in.",
-      "e": "**Da** (when — once in the past) marks a single point in time."
+      "e": "**Da** (when - once in the past) marks a single point in time."
     },
     "gr3_conn5": {
       "p": "When two things happen at the same time, a simultaneity word is used. Fill in.",
@@ -529,7 +529,7 @@ export const grantraeetEn = {
     },
     "gr3_d5": {
       "p": "What does **karlen** finally do with **det gamle grantræ** in sentence 8?",
-      "e": "In the end **karlen** comes and chops **træet** into **små stykker** — the ending of the fairy tale.",
+      "e": "In the end **karlen** comes and chops **træet** into **små stykker** - the ending of the fairy tale.",
       "o": [
         "He chops **træet** into small pieces",
         "He plants **træet** in **haven**",
@@ -542,16 +542,16 @@ export const grantraeetEn = {
       "e": "*At komme* (to come) → **kom** (came) and *at tage* (to take) → **tog** (took) are irregular in the past tense."
     },
     "gr3_v4": {
-      "p": "Dialogue is often in the present tense — questions too (*»Hvad betyder det her?«*). Complete the mouse's question with *at være* and *at komme*.",
+      "p": "Dialogue is often in the present tense - questions too (*»Hvad betyder det her?«*). Complete the mouse's question with *at være* and *at komme*.",
       "e": "The mouse asks about NOW: **er** (are, *at være*) and **kommer** (come, *at komme*). In questions, the verb comes before the subject."
     },
     "gr3_v5": {
       "p": "When something had happened BEFORE a point in the past, Danish uses **havde/var + past participle** (past perfect). The verb *at blive* uses *var*. Fill in the two blanks.",
-      "e": "The branches had withered before the tree noticed: **var blevet** (had become — *blive* takes *være* as auxiliary)."
+      "e": "The branches had withered before the tree noticed: **var blevet** (had become - *blive* takes *være* as auxiliary)."
     },
     "gr3_v6": {
       "p": "The past perfect with **havde + past participle** shows that something happened even earlier (*De havde pyntet træet før juleaften*). Complete with *at danse*.",
-      "e": "The dancing happened at Christmas — before spring in the yard: **havde danset** (had danced)."
+      "e": "The dancing happened at Christmas - before spring in the yard: **havde danset** (had danced)."
     },
     "gr3_a3": {
       "p": "With indefinite **et-words**, the adjective adds **-t** (*et stort træ, et grønt blad*). Fill in with *mørk* and *kold*.",
@@ -575,7 +575,7 @@ export const grantraeetEn = {
     },
     "gr3_adv3": {
       "p": "Direction adverbs show movement (*ind ⟷ ud, frem ⟷ tilbage*). In sentence 1 they dragged the tree up to the attic. Complete sentence 5.",
-      "e": "The movement goes downward from the attic: **ned** (down — short form = movement)."
+      "e": "The movement goes downward from the attic: **ned** (down - short form = movement)."
     },
     "gr3_adv4": {
       "p": "Small words can show that the speaker is guessing or hoping, not 100% sure (*måske, vist*). Fill in the tree's thought.",
@@ -583,7 +583,7 @@ export const grantraeetEn = {
     },
     "gr3_adv5": {
       "p": "Some small words show that you suddenly realise something is true (*Det var jo sjovt*). Fill in.",
-      "e": "**faktisk** (actually) — the tree only now realises the times were lovely."
+      "e": "**faktisk** (actually) - the tree only now realises the times were lovely."
     },
     "gr3_adv6": {
       "p": "Manner adverbs tell *how* something happens (*jublede glad, råbte højt*). Which word means *without sound*?",
@@ -611,11 +611,11 @@ export const grantraeetEn = {
     },
     "gr1_s10": {
       "p": "In Danish compound nouns (*sammensatte ord*), the **last part** (*sidste led*) decides the gender (*et træ → et grantræ*, *en dag → en decemberdag*). Which articles (*kendeord*) do **fyrretræ** and **solstråle** take?",
-      "e": "*et træ* (tree) gives **et fyrretræ** (a pine tree), and *en stråle* (ray) gives **en solstråle** (a sunbeam) — the last part always decides the gender."
+      "e": "*et træ* (tree) gives **et fyrretræ** (a pine tree), and *en stråle* (ray) gives **en solstråle** (a sunbeam) - the last part always decides the gender."
     },
     "gr1_s11": {
       "p": "Danish uses no indefinite article (*en / et*) before uncountable nouns (*utællelige ord*: *sne, vand*) and indefinite plurals (*ubestemt flertal*: *træer, fugle*). Which sentence about the scene is correct?",
-      "e": "**solskin** (sunshine) and **luft** (air) are uncountable nouns, and **børn** (children) and **bær** (berries) are indefinite plurals — all four take no *en / et*."
+      "e": "**solskin** (sunshine) and **luft** (air) are uncountable nouns, and **børn** (children) and **bær** (berries) are indefinite plurals - all four take no *en / et*."
     },
     "gr1_s12": {
       "p": "When a definite noun (*bestemt navneord*) gets an adjective in front, definiteness moves to *den / det / de* and the noun drops its ending (*grantræet → det lille grantræ*). How do you put **mørk** before *skoven* and **gammel** before *træerne*?",
@@ -623,11 +623,11 @@ export const grantraeetEn = {
     },
     "gr1_v7": {
       "p": "Which of these verbs from Scene 1 is in the **present tense** (happening right now)?",
-      "e": "**sker** (happens, from *at ske*) ends in **-r** and is in the **present tense** — just like **er** (is). **stod** (stood), **voksede** (grew), and **fældede** (felled) are past tense."
+      "e": "**sker** (happens, from *at ske*) ends in **-r** and is in the **present tense** - just like **er** (is). **stod** (stood), **voksede** (grew), and **fældede** (felled) are past tense."
     },
     "gr1_v8": {
       "p": "What is the regular past tense of *at vokse*?",
-      "e": "Group 1 verbs take **-ede** in the past tense: *at vokse* (to grow) → **voksede** (grew) — just like **sukkede** (sighed), **lyttede** (listened), and **fældede** (felled)."
+      "e": "Group 1 verbs take **-ede** in the past tense: *at vokse* (to grow) → **voksede** (grew) - just like **sukkede** (sighed), **lyttede** (listened), and **fældede** (felled)."
     },
     "gr1_v9": {
       "p": "In sentence 5: »Det kunne grantræet slet ikke lide…« Danish always uses the infinitive without *at* after a modal verb (*kan/kunne, vil/ville, skal/skulle*). How should the first sentence be in the **present tense**?",
@@ -664,7 +664,7 @@ export const grantraeetEn = {
         "»lige« sharpens the exact distance or moment (right past / just), while »ofte« shows a repeated habit",
         "»lige« means it never happens, while »ofte« means a single time",
         "»lige« is only used in past tense, while »ofte« is only used in future tense",
-        "There is no difference — both words show a daily habit"
+        "There is no difference - both words show a daily habit"
       ]
     },
     "gr1_adv9": {
@@ -673,7 +673,7 @@ export const grantraeetEn = {
     },
     "gr1_adv10": {
       "p": "In the fairy tale, the tree uses **Så** as the consequence of a wish (*»Åh, bare jeg var et stort træ! Så kunne jeg se…«*). Now compare two everyday sentences: A) »Hvis bussen kommer nu, **så** når Nadia toget.« and B) »Først drikker Sofie kaffe. **Så** ringer hun til viceværten.« What is the function of *så* in A compared to B?",
-      "e": "**så** changes function by context: after *hvis* (if) it means **in that case** (consequence), while after *først* (first) it means **then / next** (time sequence) — triggering V2 inversion in both.",
+      "e": "**så** changes function by context: after *hvis* (if) it means **in that case** (consequence), while after *først* (first) it means **then / next** (time sequence) - triggering V2 inversion in both.",
       "o": [
         "In A, »så« marks a consequence of the condition (= in that case), while in B »så« marks the next step in time (= then / next)",
         "In A, »så« marks a contrast like »men«, while in B »så« marks a reason like »fordi«",
@@ -692,7 +692,7 @@ export const grantraeetEn = {
         "In A it is Sofie's own jacket (points back to the subject), whereas in B it is another woman's jacket",
         "In A the jacket is plural, whereas in B it is singular",
         "In A we talk about the past, whereas in B we talk about the future",
-        "There is no difference — both sentences mean Sofie's own jacket"
+        "There is no difference - both sentences mean Sofie's own jacket"
       ]
     },
     "gr1_pro9": {
@@ -700,7 +700,7 @@ export const grantraeetEn = {
       "e": "Even when fronted at the start of the sentence, the form reveals the role: **Han** (he) = subject (doer), **Ham** (him) = object (receiver).",
       "o": [
         "In A he helps the neighbor (subject), whereas in B the neighbor helps him (object fronted)",
-        "In both sentences he helps the neighbor — only the tone is different",
+        "In both sentences he helps the neighbor - only the tone is different",
         "In A the neighbor helps him, whereas nobody helps anyone in B",
         "In B »Ham« is plural, whereas »Han« in A is singular"
       ]
@@ -729,17 +729,17 @@ export const grantraeetEn = {
     },
     "gr1_conn10": {
       "p": "Sentence 5 uses **for**. If we add **ikke** and compare **for** (coordinating) with **fordi** (subordinating), which pair has correct Danish word order?",
-      "e": "**for** (because — coordinating: verb before *ikke*) vs. **fordi** (because — subordinating: *ikke* before verb).",
+      "e": "**for** (because - coordinating: verb before *ikke*) vs. **fordi** (because - subordinating: *ikke* before verb).",
       "o": [
-        "*for det ville IKKE være lille* (main clause order) — *fordi det IKKE ville være lille* (subordinate clause order)",
-        "*for det IKKE ville være lille* — *fordi det ville IKKE være lille*",
-        "*for ville det ikke være lille* — *fordi ville det ikke være lille*",
+        "*for det ville IKKE være lille* (main clause order) - *fordi det IKKE ville være lille* (subordinate clause order)",
+        "*for det IKKE ville være lille* - *fordi det ville IKKE være lille*",
+        "*for ville det ikke være lille* - *fordi ville det ikke være lille*",
         "There is no word-order difference after *for* and *fordi*"
       ]
     },
     "gr2_s9": {
       "p": "In Danish, singular indefinite uses **en** or **et** (*en stue, en balje, et grantræ*). Which articles fit *___ tæppe* and *___ gave*?",
-      "e": "It is **et tæppe** (a rug — *et*-word) and **en gave** (a gift — *en*-word)."
+      "e": "It is **et tæppe** (a rug - *et*-word) and **en gave** (a gift - *en*-word)."
     },
     "gr2_s10": {
       "p": "In the definite singular, the article moves to the end (*en stue → **stuen**, et grantræ → **grantræet***). What is the definite form of *en balje* and *et æble*?",
@@ -758,8 +758,8 @@ export const grantraeetEn = {
       "e": "The present perfect of *at sætte* (to place) and *at tænde* (to light) is **har sat** (have placed) and **(har) tændt** (have lit)."
     },
     "gr2_v10": {
-      "p": "In the past tense, passive uses **blev + past participle** (*Det blev sat i en stor balje*) — the participle does not take plural *-e* with *blive*-passive. Which sentence is correct?",
-      "e": "With *blive*-passive in the past tense, the participle stays uninflected: **blev tændt** (were lit — even in the plural)."
+      "p": "In the past tense, passive uses **blev + past participle** (*Det blev sat i en stor balje*) - the participle does not take plural *-e* with *blive*-passive. Which sentence is correct?",
+      "e": "With *blive*-passive in the past tense, the participle stays uninflected: **blev tændt** (were lit - even in the plural)."
     },
     "gr2_a7": {
       "p": "With indefinite **en-words**, the adjective stays in the base form (*en stor balje, en varm stue*). Fill in:",
@@ -767,7 +767,7 @@ export const grantraeetEn = {
     },
     "gr2_a8": {
       "p": "With indefinite **et-words**, the adjective adds **-t** (*et stort træ, et rødt æble*), while **en-words** take no ending. Fill in with *blød* and *fin*:",
-      "e": "*Et tæppe* (rug — *et*-word) → **blødt** (soft), while *en gave* (gift — *en*-word) → **fin** (fine/nice)."
+      "e": "*Et tæppe* (rug - *et*-word) → **blødt** (soft), while *en gave* (gift - *en*-word) → **fin** (fine/nice)."
     },
     "gr2_a9": {
       "p": "Even **after the verb** (*være / blive*), adjectives agree in gender and number: *et*-words take **-t** (*»Hvor var det vidunderligt!«*) and plural takes **-e**. Fill in with *smuk* and *glad*:",
@@ -791,7 +791,7 @@ export const grantraeetEn = {
     },
     "gr2_adv10": {
       "p": "A degree adverb can intensify a place phrase at the front (*Helt nede på gulvet stod baljen*), placing the verb in **position 2** (inversion). Which sentence is correct?",
-      "e": "The entire place phrase **Helt oppe i toppen** (right up at the top) takes position 1 — so **satte** (placed) stands in position 2 right before **de** (they)."
+      "e": "The entire place phrase **Helt oppe i toppen** (right up at the top) takes position 1 - so **satte** (placed) stands in position 2 right before **de** (they)."
     },
     "gr2_pro10": {
       "p": "In sentence 7, for *en gave* (*en*-word), it says »**den ene** gave efter **den anden**«. How does the same expression work for *et lys* (*et*-word)?",
@@ -815,7 +815,7 @@ export const grantraeetEn = {
     },
     "gr3_s9": {
       "p": "Indefinite singular uses **en** or **et** (*en trappe, et loft*). Which articles fit *___ hjørne* and *___ mus*?",
-      "e": "It is **et hjørne** (a corner — *et*-word) and **en mus** (a mouse — *en*-word)."
+      "e": "It is **et hjørne** (a corner - *et*-word) and **en mus** (a mouse - *en*-word)."
     },
     "gr3_s10": {
       "p": "In the definite singular, the article moves to the end (*en trappe → trappen, et loft → loftet*). What is the definite form of *en gård* and *et hjørne*?",
@@ -899,12 +899,12 @@ export const grantraeetEn = {
     },
     "gr3_conn9": {
       "p": "In the main clause, *ikke* comes after the verb and a short pronoun (*Han vaskede sig ikke*); in a *mens* clause the subject comes before the verb (*mens han spiste*). Which sentence is correct?",
-      "e": "Main clause: **glædede sig ikke** (did not enjoy itself). Subordinate clause: **mens det stod** (while it stood — subject before verb)."
+      "e": "Main clause: **glædede sig ikke** (did not enjoy itself). Subordinate clause: **mens det stod** (while it stood - subject before verb)."
     }
   },
   "reflection": {
     "q1": {
-      "q": "The tree ignores **solen** and **luften** because it always wants more. Do you recognize this yourself — or is it actually good to want something more?",
+      "q": "The tree ignores **solen** and **luften** because it always wants more. Do you recognize this yourself - or is it actually good to want something more?",
       "labels": [
         "Your angle",
         "What happens",
@@ -934,7 +934,7 @@ export const grantraeetEn = {
           "and you rarely become completely satisfied"
         ],
         [
-          "— especially when you are busy.",
+          "- especially when you are busy.",
           "even though it is easier said than done.",
           "in a society where you always have to move on.",
           "and it can be hard to pause.",
@@ -943,7 +943,7 @@ export const grantraeetEn = {
       ]
     },
     "q2": {
-      "q": "On Christmas Eve everyone admires **træet** — yet in spring the same boy calls it »det grimme, gamle juletræ«. How much do we let others decide what we are worth?",
+      "q": "On Christmas Eve everyone admires **træet** - yet in spring the same boy calls it »det grimme, gamle juletræ«. How much do we let others decide what we are worth?",
       "labels": [
         "Your angle",
         "What happens",
@@ -1021,7 +1021,7 @@ export const grantraeetEn = {
       ]
     },
     "q4": {
-      "q": "In the end **karlen** chops **træet** into pieces, and it sighs: »Forbi, forbi!« Why does H.C. Andersen end the story so harshly — does it work better than a happy ending?",
+      "q": "In the end **karlen** chops **træet** into pieces, and it sighs: »Forbi, forbi!« Why does H.C. Andersen end the story so harshly - does it work better than a happy ending?",
       "labels": [
         "Your view",
         "Reason",

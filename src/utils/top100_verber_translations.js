@@ -458,10 +458,10 @@ export const verberTranslations = {
     "verber_sb_tab_free": "✍️ Исследуйте и стройте сами",
     "verber_sb_tab_challenge": "🧩 Задание и головоломка",
     "verber_sb_free_instruction": "Нажимайте на плашки, чтобы составить естественное датское предложение:",
-    "verber_sb_legend_subjekt": "1. Кто (Подлежащее — зелёный)",
-    "verber_sb_legend_verbum": "2. Действие (Глагол — красный)",
-    "verber_sb_legend_objekt": "3. Какой предмет (Дополнение — зелёный)",
-    "verber_sb_legend_sted": "4. Где (Место — синий)",
+    "verber_sb_legend_subjekt": "1. Кто (Подлежащее - зелёный)",
+    "verber_sb_legend_verbum": "2. Действие (Глагол - красный)",
+    "verber_sb_legend_objekt": "3. Какой предмет (Дополнение - зелёный)",
+    "verber_sb_legend_sted": "4. Где (Место - синий)",
     "verber_sb_cat_subjekt": "1. Кто",
     "verber_sb_cat_verbum": "2. Действие",
     "verber_sb_cat_objekt": "3. Какой предмет",
@@ -482,7 +482,7 @@ export const verberTranslations = {
     "verber_sb_reset": "Сбросить плашки 🔄",
     "verber_tid_title": "Настоящее или прошедшее время?",
     "verber_tid_desc": "Выберите правильную форму глагола, соответствующую маркеру времени в предложении:",
-    "verber_tid_marker_hint": "Посмотрите на маркер времени \"{marker}\" — он указывает на настоящее или на прошлое?"
+    "verber_tid_marker_hint": "Посмотрите на маркер времени \"{marker}\" - он указывает на настоящее или на прошлое?"
   },
   "uk": {
     "verber_tab_1": "1. Сюжетна картина",
@@ -538,10 +538,10 @@ export const verberTranslations = {
     "verber_sb_tab_free": "✍️ Досліджуйте та будуйте самі",
     "verber_sb_tab_challenge": "🧩 Завдання та пазл",
     "verber_sb_free_instruction": "Натискайте на картки, щоб побудувати природне данське речення:",
-    "verber_sb_legend_subjekt": "1. Хто (Підмет — зелений)",
-    "verber_sb_legend_verbum": "2. Дія (Дієслово — червоний)",
-    "verber_sb_legend_objekt": "3. Який предмет (Додаток — зелений)",
-    "verber_sb_legend_sted": "4. Де (Місце — синій)",
+    "verber_sb_legend_subjekt": "1. Хто (Підмет - зелений)",
+    "verber_sb_legend_verbum": "2. Дія (Дієслово - червоний)",
+    "verber_sb_legend_objekt": "3. Який предмет (Додаток - зелений)",
+    "verber_sb_legend_sted": "4. Де (Місце - синій)",
     "verber_sb_cat_subjekt": "1. Хто",
     "verber_sb_cat_verbum": "2. Дія",
     "verber_sb_cat_objekt": "3. Який предмет",
@@ -562,7 +562,7 @@ export const verberTranslations = {
     "verber_sb_reset": "Скинути картки 🔄",
     "verber_tid_title": "Теперішній чи минулий час?",
     "verber_tid_desc": "Оберіть правильну форму дієслова, що відповідає вираженню часу в реченні:",
-    "verber_tid_marker_hint": "Подивіться на маркер часу \"{marker}\" — він вказує на теперішнє чи минуле?"
+    "verber_tid_marker_hint": "Подивіться на маркер часу \"{marker}\" - він вказує на теперішнє чи минуле?"
   },
   "pt": {
     "verber_tab_1": "1. Ilustração do cenário",
@@ -642,7 +642,7 @@ export const verberTranslations = {
     "verber_sb_reset": "Redefinir blocos 🔄",
     "verber_tid_title": "Presente ou passado?",
     "verber_tid_desc": "Escolha a forma correta do verbo que corresponde à expressão de tempo na frase:",
-    "verber_tid_marker_hint": "Observe o marcador de tempo \"{marker}\" — ele aponta para o presente ou para o passado?"
+    "verber_tid_marker_hint": "Observe o marcador de tempo \"{marker}\" - ele aponta para o presente ou para o passado?"
   },
   "fa": {
     "verber_tab_1": "۱. تصویر صحنه",
@@ -962,7 +962,7 @@ export const verberTranslations = {
     "verber_sb_reset": "重置词块 🔄",
     "verber_tid_title": "现在时还是过去时？",
     "verber_tid_desc": "选择与句中时间表达相匹配的正确动词形式：",
-    "verber_tid_marker_hint": "观察时间标记“{marker}”——它是指现在还是过去？"
+    "verber_tid_marker_hint": "观察时间标记“{marker}” - 它是指现在还是过去？"
   },
   "vi": {
     "verber_tab_1": "1. Tranh minh họa bối cảnh",

@@ -326,7 +326,7 @@ export function renderVerberLiggerLaeserView(container, navigateFn, extraData = 
     // =========================================================================
     function renderTabZoom(parent) {
         const ITEMS = [
-            { sent: '1. Schh! Vær stille — babyen ___ inde i soveværelset lige nu.', opts: ['ligger og sover (I gang lige nu)', 'sover 10 timer (Generel info)'], correct: 0, live: true, why: '"Schh ... lige nu" handler om det, babyen er i gang med i sengen lige nu → ligger og sover.' },
+            { sent: '1. Schh! Vær stille - babyen ___ inde i soveværelset lige nu.', opts: ['ligger og sover (I gang lige nu)', 'sover 10 timer (Generel info)'], correct: 0, live: true, why: '"Schh ... lige nu" handler om det, babyen er i gang med i sengen lige nu → ligger og sover.' },
             { sent: '2. Hvor meget sover en voksen normalt? En voksen ___ omkring 7–8 timer om natten.', opts: ['ligger og sover', 'sover (Generel info / vane)'], correct: 1, live: false, why: 'Her taler vi om en generel vane, ikke en situation lige nu → sover.' },
             { sent: '3. Kan jeg ringe tilbage om 10 minutter? Vi ___ aftensmad ved bordet lige nu.', opts: ['sidder og spiser (I gang lige nu)', 'spiser aftensmad kl. 18 (Vane)'], correct: 0, live: true, why: 'Vi er midt i maden ved bordet lige nu → sidder og spiser.' },
             { sent: '4. Hvilken bog læser du i denne måned? Jeg ___ en spændende krimi.', opts: ['ligger og læser', 'læser (Kort info)'], correct: 1, live: false, why: 'Når du bare giver kort info om, hvilken bog du læser i denne måned → Jeg læser en krimi.' }

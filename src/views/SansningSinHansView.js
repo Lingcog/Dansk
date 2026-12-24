@@ -146,7 +146,7 @@ export function renderSansningSinHansView(container, navigateFn, extraData = {})
             prompt: 'Maria og Sofie glæder sig til ferien. De pakker ... kufferter.',
             options: ['sine', 'deres'],
             correct: 'deres',
-            expl: 'Når subjektet er i flertal ("De", to personer), bruges altid "deres" — aldrig "sin/sit/sine".'
+            expl: 'Når subjektet er i flertal ("De", to personer), bruges altid "deres" - aldrig "sin/sit/sine".'
         },
         {
             prompt: 'Klara elsker at fotografere naturen. Hun tager altid ... kamera med i skoven.',

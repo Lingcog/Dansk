@@ -66,7 +66,7 @@ export function renderBestemthedView(container, navigateFn, extraData = {}) {
 
     const tab1Btn = document.createElement('button');
     tab1Btn.className = 'bestemthed-tab-btn active';
-    tab1Btn.innerHTML = `<strong>1. del: Reglen & Modellen</strong> <span>Fra ukendt til kendt</span> ${bhTransBlock('bh_tab1_sub')}`;
+    tab1Btn.innerHTML = `<strong>1. del: Reglen & modellen</strong> <span>Fra ukendt til kendt</span> ${bhTransBlock('bh_tab1_sub')}`;
 
     const tab2Btn = document.createElement('button');
     tab2Btn.className = 'bestemthed-tab-btn';
@@ -74,7 +74,7 @@ export function renderBestemthedView(container, navigateFn, extraData = {}) {
 
     const tab3Btn = document.createElement('button');
     tab3Btn.className = 'bestemthed-tab-btn';
-    tab3Btn.innerHTML = `<strong>3. del: Prøv selv</strong> <span>Bygger & Puslespil</span> ${bhTransBlock('bh_tab3_sub')}`;
+    tab3Btn.innerHTML = `<strong>3. del: Prøv selv</strong> <span>Bygger & puslespil</span> ${bhTransBlock('bh_tab3_sub')}`;
 
     tabsContainer.appendChild(tab1Btn);
     tabsContainer.appendChild(tab2Btn);
@@ -640,7 +640,7 @@ export function renderBestemthedView(container, navigateFn, extraData = {}) {
         const tryHeader = document.createElement('div');
         tryHeader.className = 'bestemthed-hero-card';
         tryHeader.innerHTML = `
-            <h2>Prøv selv: Sætningsbygger & Puslespil</h2>
+            <h2>Prøv selv: Sætningsbygger & puslespil</h2>
             <p class="hero-desc">
                 Skab dine egne sætningspar eller saml puslespilsbrikker i den rigtige rækkefølge.
                 ${bhTransBlock('bh_p3_hero_desc')}

@@ -87,7 +87,7 @@ export function renderPronomenView(container, navigateFn, extraData) {
         <div class="card-icon">
             <span class="card-icon-svg" aria-hidden="true">${dsSvgIcons.tag(22)}</span>
         </div>
-        <div class="card-title">En kat / katten? (Artikler & Bestemthed)${bhTransBlock('artikler_menu_title')}</div>
+        <div class="card-title">En kat / katten? (Artikler & bestemthed)${bhTransBlock('artikler_menu_title')}</div>
     `;
     bestemthedCard.onclick = () => navigateFn('pronomen', { subPath: 'artikler_menu' });
 
@@ -145,7 +145,7 @@ export function renderPronomenView(container, navigateFn, extraData) {
         if (category === 'pronomen') {
             title.textContent = 'Han / ham / hans (Pronominer)';
         } else if (category === 'artikler_menu') {
-            title.innerHTML = `En kat / katten? (Artikler & Bestemthed)${bhTransBlock('artikler_menu_title')}`;
+            title.innerHTML = `En kat / katten? (Artikler & bestemthed)${bhTransBlock('artikler_menu_title')}`;
         } else if (category === 'adverbier_menu') {
             title.textContent = getTranslation('advChoiceTitle');
         }

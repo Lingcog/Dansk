@@ -120,12 +120,12 @@ export function renderLavSporgsmalView(container, navigateFn) {
             statusBadge.style.background = 'rgba(76, 175, 80, 0.18)';
             statusBadge.style.border = '1px solid rgba(76, 175, 80, 0.45)';
             statusBadge.style.color = '#a5d6a7';
-            statusBadge.textContent = `🔓 ${t('sporgsmal_story_unlocked', 'Låst op! (3/3 baner med 100%) — Klik for at starte →')}`;
+            statusBadge.textContent = `🔓 ${t('sporgsmal_story_unlocked', 'Låst op! (3/3 baner med 100%) - Klik for at starte →')}`;
         } else {
             statusBadge.style.background = 'rgba(255, 152, 0, 0.15)';
             statusBadge.style.border = '1px solid rgba(255, 152, 0, 0.4)';
             statusBadge.style.color = '#ffcc80';
-            statusBadge.textContent = `🔒 ${t('sporgsmal_story_locked', 'Låst ({count}/3 baner med 100% i Målrettet træning) — Klik for at træne først →').replace('{count}', masteredCount)}`;
+            statusBadge.textContent = `🔒 ${t('sporgsmal_story_locked', 'Låst ({count}/3 baner med 100% i Målrettet træning) - Klik for at træne først →').replace('{count}', masteredCount)}`;
         }
 
         card.appendChild(cardTitle);

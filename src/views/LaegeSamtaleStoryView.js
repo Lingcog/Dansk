@@ -59,7 +59,7 @@ export function renderLaegeSamtaleStoryView(container, navigateFn) {
     subTitle.style.margin = '0 auto';
     subTitle.style.maxWidth = '700px';
     subTitle.textContent = isEn
-        ? 'Series: Illness & Job (Part 1 of 4) • Build lines in the word puzzle and talk with the doctor about symptoms'
+        ? 'Series: Illness & job (Part 1 of 4) • Build lines in the word puzzle and talk with the doctor about symptoms'
         : 'Serie: Sygdom & job (Del 1 af 4) • Byg sætningerne i ordpuslespillet og tal med lægen om symptomer';
     headerDiv.appendChild(subTitle);
 
@@ -306,7 +306,7 @@ export function renderLaegeSamtaleStoryView(container, navigateFn) {
 
         const p = document.createElement('p');
         p.textContent = isEn
-            ? 'Series: Illness & Job (Part 1 of 4) • Build your lines in the word puzzle and complete a realistic phone conversation with the doctor.'
+            ? 'Series: Illness & job (Part 1 of 4) • Build your lines in the word puzzle and complete a realistic phone conversation with the doctor.'
             : 'Serie: Sygdom & job (Del 1 af 4) • Byg dine replikker i ordpuslespillet og gennemfør en realistisk telefonsamtale med lægen.';
         p.style.marginBottom = '1.8rem';
         p.style.color = 'var(--text-muted)';

@@ -20,7 +20,7 @@ const MODAL_HOTSPOTS = [
         y: 56,
         badge: 'Indre drivkraft • Egen lyst & vilje',
         word: 'vil',
-        title: 'Vil — drivkraften kommer indefra',
+        title: 'Vil - drivkraften kommer indefra',
         sentence: 'Hun vil så gerne have den varme kanelsnegl i vinduet.',
         translation: {
             en: 'wants to (inner desire / intention)',
@@ -29,8 +29,8 @@ const MODAL_HOTSPOTS = [
             ar: 'يريد (رغبة وإرادة داخلية)'
         },
         innerDesc: 'Kraften starter inde i kroppen som lyst, drøm eller fast beslutning. Ingen udefra tvinger hende.',
-        outerDesc: 'Engelsk-fælde: Dansk "vil" er IKKE fremtid ("will")! På dansk betyder "Jeg vil købe en bil", at jeg har lyst eller vilje — ren fremtid udtrykkes med "skal" eller nutid.',
-        aha: 'Husk altid infinitiv UDEN "at" efter alle modalverber: "Hun vil spise kagen" — aldrig *"Hun vil at spise".'
+        outerDesc: 'Engelsk-fælde: Dansk "vil" er IKKE fremtid ("will")! På dansk betyder "Jeg vil købe en bil", at jeg har lyst eller vilje - ren fremtid udtrykkes med "skal" eller nutid.',
+        aha: 'Husk altid infinitiv UDEN "at" efter alle modalverber: "Hun vil spise kagen" - aldrig *"Hun vil at spise".'
     },
     {
         id: 'vil_gynger',
@@ -39,7 +39,7 @@ const MODAL_HOTSPOTS = [
         y: 45,
         badge: 'Indre drivkraft • Frit valg',
         word: 'vil (frit valg)',
-        title: 'Vil — når man vælger af egen drift',
+        title: 'Vil - når man vælger af egen drift',
         sentence: 'Børnene vil hellere gynge højt end at gå hjem endnu.',
         translation: {
             en: 'want to / prefer to',
@@ -48,7 +48,7 @@ const MODAL_HOTSPOTS = [
             ar: 'يريدون / يفضلون'
         },
         innerDesc: 'Den indre vilje styrer retningen. Man kan skrue på følelsen: "vil gerne" (høflig lyst), "vil hellere" (foretrækker), "vil ikke" (nægter).',
-        outerDesc: 'Når nogen siger "Jeg vil ikke!", sætter de hælene i jorden — modsat "Jeg må ikke" (en anden forbyder mig det).',
+        outerDesc: 'Når nogen siger "Jeg vil ikke!", sætter de hælene i jorden - modsat "Jeg må ikke" (en anden forbyder mig det).',
         aha: 'Forskellen på "vil ikke" (jeg nægter selv) og "må ikke" (forbud udefra) er afgørende i dansk hverdagssprog!'
     },
     {
@@ -58,7 +58,7 @@ const MODAL_HOTSPOTS = [
         y: 62,
         badge: 'Indre kraft • Muskulær evne',
         word: 'kan',
-        title: 'Kan — musklerne og styrken rækker',
+        title: 'Kan - musklerne og styrken rækker',
         sentence: 'Han kan løfte hele æblekassen uden besvær.',
         translation: {
             en: 'can / is physically able to',
@@ -77,7 +77,7 @@ const MODAL_HOTSPOTS = [
         y: 44,
         badge: 'Indre kraft • Tillært færdighed',
         word: 'kan (færdighed)',
-        title: 'Kan — når hjernen og kroppen har lært kunsten',
+        title: 'Kan - når hjernen og kroppen har lært kunsten',
         sentence: 'Hun kan cykle op ad den stejle bakke uden at stå af.',
         translation: {
             en: 'knows how to / can',
@@ -86,7 +86,7 @@ const MODAL_HOTSPOTS = [
             ar: 'يُجيد / يعرف كيف'
         },
         innerDesc: 'Ud over muskelkraft bruges "kan" om alt, du har øvet dig i: "kan dansk", "kan svømme", "kan spille guitar".',
-        outerDesc: 'Her behøver man ikke ordet "hvordan" bagefter — man siger bare "Jeg kan svømme", ikke *"Jeg kan hvordan man svømmer".',
+        outerDesc: 'Her behøver man ikke ordet "hvordan" bagefter - man siger bare "Jeg kan svømme", ikke *"Jeg kan hvordan man svømmer".',
         aha: 'Ved sprog behøver man heller ikke "tale": "Jeg kan godt lidt dansk" er helt naturligt hverdagssprog.'
     },
     {
@@ -96,7 +96,7 @@ const MODAL_HOTSPOTS = [
         y: 55,
         badge: 'Ydre pres • Uundgåeligt tryk',
         word: 'skal',
-        title: 'Skal — vinden og pligten skubber bagfra',
+        title: 'Skal - vinden og pligten skubber bagfra',
         sentence: 'Han skal nå morgentoget, selv om stormen raser.',
         translation: {
             en: 'must / has to / is going to',
@@ -115,7 +115,7 @@ const MODAL_HOTSPOTS = [
         y: 18,
         badge: 'Ydre pres • Tid og aftale',
         word: 'skal (aftale)',
-        title: 'Skal — når kalenderen og uret bestemmer',
+        title: 'Skal - når kalenderen og uret bestemmer',
         sentence: 'Uret slår otte; mødet skal starte præcis nu.',
         translation: {
             en: 'is scheduled to / must',
@@ -125,7 +125,7 @@ const MODAL_HOTSPOTS = [
         },
         innerDesc: 'Uret venter ikke. Tidspunkter, kontrakter og sociale regler lægger et usynligt pres på skuldrene.',
         outerDesc: 'Vigtig nægtelse: "Du skal ikke betale" eller "Du behøver ikke betale" = intet pres (du har frihed), IKKE forbud!' ,
-        aha: 'Kæmpe DU2-fælde: Forbud hedder "må ikke" — IKKE "skal ikke"! "You must not smoke" = "Du må ikke ryge" (aldrig *"skal ikke").'
+        aha: 'Kæmpe DU2-fælde: Forbud hedder "må ikke" - IKKE "skal ikke"! "You must not smoke" = "Du må ikke ryge" (aldrig *"skal ikke").'
     },
     {
         id: 'maa_laage',
@@ -134,7 +134,7 @@ const MODAL_HOTSPOTS = [
         y: 52,
         badge: 'Portvogter • Åben dør (tilladelse)',
         word: 'må gerne',
-        title: 'Må gerne — portvogteren åbner lågen for dig',
+        title: 'Må gerne - portvogteren åbner lågen for dig',
         sentence: 'Portvogteren smiler: "Ja, du må gerne gå ind i haven."',
         translation: {
             en: 'may / is allowed to',
@@ -142,7 +142,7 @@ const MODAL_HOTSPOTS = [
             es: 'puede / tiene permiso para',
             ar: 'يُسمح له (باب مفتوح)'
         },
-        innerDesc: 'En regel, læge, forælder eller vagt holder nøglen til døren — og giver dig grønt lys.',
+        innerDesc: 'En regel, læge, forælder eller vagt holder nøglen til døren - og giver dig grønt lys.',
         outerDesc: 'Når du lægger "gerne" eller "godt" til ("Du må gerne låne min cykel"), lyder tilladelsen varm og gæstfri.',
         aha: 'Brug "Må jeg...?" når du vil have en åben dør på arbejde eller hos venner: "Må jeg åbne vinduet lidt?"'
     },
@@ -153,7 +153,7 @@ const MODAL_HOTSPOTS = [
         y: 56,
         badge: 'Portvogter • Låst bom (forbud)',
         word: 'må ikke',
-        title: 'Må ikke — bommen går ned foran dig',
+        title: 'Må ikke - bommen går ned foran dig',
         sentence: 'Vagten ryster på hovedet: "Nej, her må I ikke køre ind."',
         translation: {
             en: 'must not / is forbidden to',
@@ -180,7 +180,7 @@ const FORCE_MODELS = [
         presentEx: 'Jeg skal aflevere rapporten inden klokken fire.',
         pastEx: 'Jeg skulle lige høre, om I stadig har ledige pladser?',
         pastNote: 'Brug "skulle" høfligt ved telefonopkald eller i receptioner: "Jeg skulle hilse fra..." eller "Skulle det være en kop kaffe?"',
-        extraTip: 'Intet pres (modsat forbud): "Du behøver ikke møde op" — pas på ikke at sige "må ikke", hvis du mener valgfrit!'
+        extraTip: 'Intet pres (modsat forbud): "Du behøver ikke møde op" - pas på ikke at sige "må ikke", hvis du mener valgfrit!'
     },
     {
         id: 'vil',
@@ -222,7 +222,7 @@ const FORCE_MODELS = [
         presentEx: 'Jeg kan bære begge poser op til tredje sal.',
         pastEx: 'Kunne du eventuelt hjælpe mig med at flytte bordet?',
         pastNote: 'Datid "kunne" er danskernes absolutte favorit til høflige spørgsmål: "Kunne jeg få regningen?"',
-        extraTip: 'Husk altid infinitiv UDEN "at": "Kan du hjælpe mig?" — aldrig *"Kan du at hjælpe mig?"'
+        extraTip: 'Husk altid infinitiv UDEN "at": "Kan du hjælpe mig?" - aldrig *"Kan du at hjælpe mig?"'
     }
 ];
 
@@ -241,7 +241,7 @@ const QUIZ_QUESTIONS = [
         sentenceSuffix: 'vaske op i hånden!',
         options: ['behøver ikke', 'må ikke', 'kan ikke', 'vil ikke'],
         correct: 'behøver ikke',
-        explanation: 'Når der ikke er noget pres eller tvang (du har frit valg), bruger vi "behøver ikke" — aldrig "må ikke" (som ville betyde forbud).'
+        explanation: 'Når der ikke er noget pres eller tvang (du har frit valg), bruger vi "behøver ikke" - aldrig "må ikke" (som ville betyde forbud).'
     },
     {
         prompt: 'Du sidder i et mødelokale og fryser en lille smule. Du spørger kollegaerne høfligt om tilladelse.',
@@ -257,7 +257,7 @@ const QUIZ_QUESTIONS = [
         sentenceSuffix: 'desværre ikke løfte den alene.',
         options: ['kan', 'må', 'vil', 'skal'],
         correct: 'kan',
-        explanation: '"Kan" handler om fysisk styrke, færdighed eller reel mulighed — her mangler styrken til at løfte kassen.'
+        explanation: '"Kan" handler om fysisk styrke, færdighed eller reel mulighed - her mangler styrken til at løfte kassen.'
     },
     {
         prompt: 'Din chef har givet dig en stram deadline i dag, så presset kommer udefra.',
@@ -585,7 +585,7 @@ export function renderSansningModalverberView(container, navigateFn, extraData =
                     <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.75rem;margin-bottom:1.1rem;">
                         <div>
                             <h2 style="margin:0 0 0.25rem;font-size:1.4rem;font-weight:900;">Kraftfelt-simulatoren</h2>
-                            <p style="margin:0;color:#FBD5D9;font-size:0.93rem;">Vælg en kraft for at se retningen — og slå høflig datid til for at mærke, hvordan tonen bliver blødere.</p>
+                            <p style="margin:0;color:#FBD5D9;font-size:0.93rem;">Vælg en kraft for at se retningen - og slå høflig datid til for at mærke, hvordan tonen bliver blødere.</p>
                         </div>
                         <button type="button" class="tense-toggle ${politePastMode ? 'active' : ''}" id="btn-toggle-tense">
                             ${politePastMode ? 'Form: Datid / høflighed (skulle, ville, måtte, kunne)' : 'Form: Nutid / direkte kraft (skal, vil, må, kan)'}
@@ -628,7 +628,7 @@ export function renderSansningModalverberView(container, navigateFn, extraData =
                         </div>
                         <div class="forbud-box" style="border-color:rgba(56,189,248,0.4);">
                             <strong style="color:#BAE6FD;">🕊️ Frit valg / ingen tvang: behøver ikke (skal ikke)</strong><br/>
-                            Vinden lægger sig: <em>"Du behøver ikke betale nu — du kan vente til i morgen."</em><br/>
+                            Vinden lægger sig: <em>"Du behøver ikke betale nu - du kan vente til i morgen."</em><br/>
                             (Engelsk: don't have to / don't need to)
                         </div>
                     </div>
@@ -696,7 +696,7 @@ export function renderSansningModalverberView(container, navigateFn, extraData =
 
             <div class="ss-hero">
                 <h1>Modalverbernes pres</h1>
-                <p>Mærk forskellen på ydre pres (<em>skal</em>), indre lyst (<em>vil</em>), åben dør eller forbud (<em>må / må ikke</em>) og muskulær evne (<em>kan</em>) — altid efterfulgt af infinitiv uden <em>at</em>.</p>
+                <p>Mærk forskellen på ydre pres (<em>skal</em>), indre lyst (<em>vil</em>), åben dør eller forbud (<em>må / må ikke</em>) og muskulær evne (<em>kan</em>) - altid efterfulgt af infinitiv uden <em>at</em>.</p>
             </div>
 
             <div class="ss-tabs-nav">

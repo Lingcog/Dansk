@@ -16,7 +16,7 @@ export const packagesData = {
     desc: 'Gå på opdagelse i talemåder og lær om at lykkes, trække sig, fejle og starte forfra.',
     modules: {
       mod1: {
-        id: 'mod1', title: 'At lykkes & Målrettet flid', desc: 'Blind høne, skyde papegøjen, ramme plet og at kaste frugt af sig.', image: 'succes_flid.png', overemne: 'At lykkes',
+        id: 'mod1', title: 'At lykkes & målrettet flid', desc: 'Blind høne, skyde papegøjen, ramme plet og at kaste frugt af sig.', image: 'succes_flid.png', overemne: 'At lykkes',
         items: [
           { 
             id: '1', 
@@ -76,7 +76,7 @@ export const packagesData = {
         ]
       },
       mod2: {
-        id: 'mod2', title: 'Mental & Handlingsretræte', desc: 'At stikke piben ind, trække i land, slå bak og kaste håndklædet i ringen.', image: 'retraete.png', overemne: 'Retræte',
+        id: 'mod2', title: 'Mental & handlingsretræte', desc: 'At stikke piben ind, trække i land, slå bak og kaste håndklædet i ringen.', image: 'retraete.png', overemne: 'Retræte',
         items: [
           { 
             id: '1', 
@@ -136,7 +136,7 @@ export const packagesData = {
         ]
       },
       mod3: {
-        id: 'mod3', title: 'Fejltrin & Kollaps', desc: 'At træde i spinaten, gå i baglås, stå med håret i postkassen og gå ned med flaget.', image: 'fejltrin_kollaps.png', overemne: 'Fejltrin & Kollaps',
+        id: 'mod3', title: 'Fejltrin & kollaps', desc: 'At træde i spinaten, gå i baglås, stå med håret i postkassen og gå ned med flaget.', image: 'fejltrin_kollaps.png', overemne: 'Fejltrin & kollaps',
         items: [
           { 
             id: '1', 
@@ -281,7 +281,7 @@ export const packagesData = {
         }
       ],
       expectedOveremne: 'Erfaringens Kredsløb',
-      overemneOptions: ['Erfaringens Kredsløb', 'Lykke & Succes', 'Fejl & Genstart', 'Dansk Grammatik']
+      overemneOptions: ['Erfaringens Kredsløb', 'Lykke & succes', 'Fejl & genstart', 'Dansk Grammatik']
     },
     arcadeGames: [
       { title: 'Spil 1: Par tegninger', desc: 'Kan du matche de fine illustrationer med de rigtige danske talemåder? Sæt din viden på prøve!', icon: '🧩', url: 'https://arcade.padlet.com/game/6wK7zL1NpJ?link_shared=1' },
@@ -294,7 +294,7 @@ export const packagesData = {
     desc: 'Udforsk talemåder om sundhed, sygdom, kollaps og restitution.',
     modules: {
       mod1: {
-        id: 'mod1', title: 'Forebyggelse & Sundhed', desc: 'At holde lægen fra døren, frisk som en fisk, strut af sundhed osv.', image: 'pkg2_mod3.png', overemne: 'Man gør gode ting for at holde sig sund og stærk, så man har en masse energi i hverdagen og ikke bliver syg.',
+        id: 'mod1', title: 'Forebyggelse & sundhed', desc: 'At holde lægen fra døren, frisk som en fisk, strut af sundhed osv.', image: 'pkg2_mod3.png', overemne: 'Man gør gode ting for at holde sig sund og stærk, så man har en masse energi i hverdagen og ikke bliver syg.',
         items: [
           { id: '1', name: 'Gode, sunde vaner i hverdagen beskytter dig generelt mod at blive syg.', coords: { left: 10, top: 47, width: 35, height: 8 }, options: ['Gode, sunde vaner i hverdagen beskytter dig generelt mod at blive syg.', 'At bruge naturens egen medicin, når man har brug for at kurere små skavanker.', 'At have let ved at blive rask igen, hvis man først er blevet ramt af en virus.', 'At spise en meget varieret kost for at opbygge store og stærke muskler.'] },
           { id: '2', name: 'At have en utrolig stærk krop og næsten aldrig være syg.', coords: { left: 10, top: 80, width: 35, height: 8 }, options: ['At have en utrolig stærk krop og næsten aldrig være syg.', 'At have rigtig god kondition, fordi man dyrker meget hård motion.', 'At have et positivt sind, som gør det nemt at forblive glad i modgang.', 'At have spist en meget sund og nærende morgenmad, der giver energi.'] },
@@ -304,7 +304,7 @@ export const packagesData = {
         ]
       },
       mod2: {
-        id: 'mod2', title: 'Begyndende svækkelse & Inkubation', desc: 'At ligne en hængt kat, at have bly i benene osv.', image: 'pkg2_mod1.png', overemne: 'Man mærker de allerførste tegn på, at man er træt, og man føler sig ikke helt frisk og rask længere.',
+        id: 'mod2', title: 'Begyndende svækkelse & inkubation', desc: 'At ligne en hængt kat, at have bly i benene osv.', image: 'pkg2_mod1.png', overemne: 'Man mærker de allerførste tegn på, at man er træt, og man føler sig ikke helt frisk og rask længere.',
         items: [
           { id: '1', name: 'At føle sig meget svag og træt i kroppen uden helt at vide hvorfor.', coords: { left: 5, top: 37, width: 40, height: 8 }, options: ['At føle sig meget svag og træt i kroppen uden helt at vide hvorfor.', 'At have voldsomme smerter i benene efter at have stået op hele dagen.', 'At være utrolig tung i hovedet, fordi man har sovet for meget i weekenden.', 'At bryde fuldstændig sammen og slet ikke kunne rejse sig fra sengen.'] },
           { id: '2', name: 'At være meget uoplagt, mangle energi og se lidt trist ud.', coords: { left: 5, top: 64, width: 40, height: 8 }, options: ['At være meget uoplagt, mangle energi og se lidt trist ud.', 'At have en slem forkølelse, der gør det svært at trække vejret normalt.', 'At være så totalt udmattet, at man pludselig besvimer midt på gaden.', 'At have overvundet en svær tid og nu endelig kunne puste lidt ud.'] },
@@ -314,7 +314,7 @@ export const packagesData = {
         ]
       },
       mod3: {
-        id: 'mod3', title: 'Gradvis svækkelse & Det akutte kollaps', desc: 'At være mat i sokkerne, at gå helt ned med flaget osv.', image: 'pkg2_mod2.png', overemne: 'Man mister alle sine kræfter, og til sidst kan man slet ikke mere, så kroppen tvinger én til at stoppe helt.',
+        id: 'mod3', title: 'Gradvis svækkelse & det akutte kollaps', desc: 'At være mat i sokkerne, at gå helt ned med flaget osv.', image: 'pkg2_mod2.png', overemne: 'Man mister alle sine kræfter, og til sidst kan man slet ikke mere, så kroppen tvinger én til at stoppe helt.',
         items: [
           { id: '1', name: 'At føle sig meget svag og træt i kroppen uden helt at vide hvorfor.', coords: { left: 1, top: 38, width: 40, height: 8 }, options: ['At føle sig meget svag og træt i kroppen uden helt at vide hvorfor.', 'At have voldsomme smerter i benene efter at have stået op hele dagen.', 'At være utrolig tung i hovedet, fordi man har sovet for meget i weekenden.', 'At bryde fuldstændig sammen og slet ikke kunne rejse sig fra sengen.'] },
           { id: '2', name: 'At være meget uoplagt, mangle energi og se lidt trist ud.', coords: { left: 30, top: 62, width: 40, height: 8 }, options: ['At være meget uoplagt, mangle energi og se lidt trist ud.', 'At have en slem forkølelse, der gør det svært at trække vejret normalt.', 'At være så totalt udmattet, at man pludselig besvimer midt på gaden.', 'At have overvundet en svær tid og nu endelig kunne puste lidt ud.'] },
@@ -324,7 +324,7 @@ export const packagesData = {
         ]
       },
       mod4: {
-        id: 'mod4', title: 'Mental restitution & Fysisk genrejsning', desc: 'At puste ud, at komme til hægterne igen osv.', image: 'pkg2_mod4.png', overemne: 'Man får det langsomt bedre efter en svær tid, og man samler ny energi, så man er klar til at starte forfra.',
+        id: 'mod4', title: 'Mental restitution & fysisk genrejsning', desc: 'At puste ud, at komme til hægterne igen osv.', image: 'pkg2_mod4.png', overemne: 'Man får det langsomt bedre efter en svær tid, og man samler ny energi, så man er klar til at starte forfra.',
         items: [
           { id: '1', name: 'At slappe helt af i kroppen og lade op efter en hård eller krævende situation.', coords: { left: 9, top: 47, width: 35, height: 8 }, options: ['At slappe helt af i kroppen og lade op efter en hård eller krævende situation.', 'At have svært ved at få luft efter at have løbet alt for hurtigt.', 'At være nødt til at sove hele dagen, fordi man er blevet alvorligt syg.', 'At ignorere sin træthed og fortsætte med at arbejde endnu hårdere.'] },
           { id: '2', name: 'At få sine kræfter og sit helbred langsomt tilbage efter at have været syg.', coords: { left: 9, top: 78, width: 35, height: 8 }, options: ['At få sine kræfter og sit helbred langsomt tilbage efter at have været syg.', 'At bruge medicin til at blive rask hurtigt, så man ikke misser arbejdet.', 'At bryde sammen af stress, fordi man har prøvet at klare alt for meget.', 'At have en fast rutine med at spise meget sundt og træne hver dag.'] },

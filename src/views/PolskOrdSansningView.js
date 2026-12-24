@@ -862,7 +862,7 @@ function injectStyles() {
             margin: 0;
         }
 
-        /* Sub-tabs (used in Trin 1 felt workspace & Trin 3 Ordbogs-grenen) */
+        /* Sub-tabs (used in Trin 1 felt workspace & trin 3 Ordbogs-grenen) */
         .pos-tabs {
             display: flex;
             flex-wrap: wrap;

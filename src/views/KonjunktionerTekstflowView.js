@@ -1533,7 +1533,7 @@ export function renderKonjunktionerTekstflowView(container, navigateFn, extraDat
                     text: "Emne: Svar på din e-mail – om at spare penge",
                     category: "indledning",
                     color: "#38bdf8",
-                    catName: "Hilsen & Indledning",
+                    catName: "Hilsen & indledning",
                     preview: "Emne: Svar på din e-mail – om at spare penge",
                     connector: "Emne",
                     roleDesc: "Præsenterer e-mailens emne direkte."
@@ -1543,7 +1543,7 @@ export function renderKonjunktionerTekstflowView(container, navigateFn, extraDat
                     text: "Hej Carl. Tak for din e-mail! Det var virkelig hyggeligt at høre fra dig igen.",
                     category: "indledning",
                     color: "#38bdf8",
-                    catName: "Hilsen & Indledning",
+                    catName: "Hilsen & indledning",
                     preview: "Hej Carl. Tak for din e-mail!...",
                     connector: "Hilsen",
                     roleDesc: "Skaber venlig kontakt til modtageren."
@@ -1553,7 +1553,7 @@ export function renderKonjunktionerTekstflowView(container, navigateFn, extraDat
                     text: "Du spørger, hvordan jeg lever billigt i hverdagen.",
                     category: "indledning",
                     color: "#38bdf8",
-                    catName: "Hilsen & Indledning",
+                    catName: "Hilsen & indledning",
                     preview: "Du spørger, hvordan jeg lever billigt...",
                     connector: "Refererende indledning",
                     roleDesc: "Refererer til spørgsmålet og slår emnet fast."
@@ -1613,17 +1613,17 @@ export function renderKonjunktionerTekstflowView(container, navigateFn, extraDat
                     text: "Hvad med dig? Har du nogle gode sparetip? Mange hilsner Jens",
                     category: "afslutning",
                     color: "#a855f7",
-                    catName: "Afslutning & Modspørgsmål",
+                    catName: "Afslutning & modspørgsmål",
                     preview: "Hvad med dig? Har du nogle gode sparetip?...",
-                    connector: "Modspørgsmål & Hilsen",
+                    connector: "Modspørgsmål & hilsen",
                     roleDesc: "Sender bolden tilbage til modtageren og runder af."
                 }
             ],
             categories: [
-                { id: 'indledning', label: 'Blå: Hilsen & Indledning', color: '#38bdf8', desc: 'Skaber kontakt og præsenterer emnet', strips: [1, 2, 3] },
+                { id: 'indledning', label: 'Blå: Hilsen & indledning', color: '#38bdf8', desc: 'Skaber kontakt og præsenterer emnet', strips: [1, 2, 3] },
                 { id: 'handlinger', label: 'Grøn: Svar på "HVORDAN"', color: '#22c55e', desc: 'Praktiske handlinger (discount, madspild)', strips: [4, 5] },
                 { id: 'argumenter', label: 'Orange: Svar på "HVORFOR"', color: '#f97316', desc: 'Argumenter og begrundelser (frihed, tid)', strips: [6, 7, 8] },
-                { id: 'afslutning', label: 'Lilla: Afslutning & Modspørgsmål', color: '#a855f7', desc: 'Sender bolden tilbage og runder af', strips: [9] }
+                { id: 'afslutning', label: 'Lilla: Afslutning & modspørgsmål', color: '#a855f7', desc: 'Sender bolden tilbage og runder af', strips: [9] }
             ]
         },
         {
@@ -1636,9 +1636,9 @@ export function renderKonjunktionerTekstflowView(container, navigateFn, extraDat
                     text: "Hej Emma. Tak for din e-mail. Det var dejligt at høre fra dig!",
                     category: "indledning",
                     color: "#38bdf8",
-                    catName: "Hilsen & Indledning",
+                    catName: "Hilsen & indledning",
                     preview: "Hej Emma. Tak for din e-mail...",
-                    connector: "Hilsen & Tak",
+                    connector: "Hilsen & tak",
                     roleDesc: "Skaber venlig kontakt til modtageren."
                 },
                 {
@@ -1646,7 +1646,7 @@ export function renderKonjunktionerTekstflowView(container, navigateFn, extraDat
                     text: "Du spørger om mit nye arbejde. Jeg er startet som medhjælper i en børnehave. Børnene er søde, og arbejdet er godt.",
                     category: "indledning",
                     color: "#38bdf8",
-                    catName: "Hilsen & Indledning",
+                    catName: "Hilsen & indledning",
                     preview: "Du spørger om mit nye arbejde...",
                     connector: "Refererende indledning",
                     roleDesc: "Refererer til spørgsmålet og introducerer det nye job."
@@ -1676,7 +1676,7 @@ export function renderKonjunktionerTekstflowView(container, navigateFn, extraDat
                     text: "Du spørger også, hvorfor arbejdet somme tider er hårdt og stressende. Det er mest, fordi der ofte er meget larm i børnehaven.",
                     category: "argumenter",
                     color: "#f97316",
-                    catName: "Svar på \"HVORFOR\" (Udfordringer & Begrundelser)",
+                    catName: "Svar på \"HVORFOR\" (Udfordringer & begrundelser)",
                     preview: "Du spørger også, hvorfor arbejdet...",
                     connector: "Du spørger også ... fordi",
                     roleDesc: "Skifter til udfordringer og angiver den første årsag (larm)."
@@ -1686,7 +1686,7 @@ export function renderKonjunktionerTekstflowView(container, navigateFn, extraDat
                     text: "Når mange børn græder på samme tid, kan det være svært at være helt rolig.",
                     category: "argumenter",
                     color: "#f97316",
-                    catName: "Svar på \"HVORFOR\" (Udfordringer & Begrundelser)",
+                    catName: "Svar på \"HVORFOR\" (Udfordringer & begrundelser)",
                     preview: "Når mange børn græder på samme tid...",
                     connector: "Når ... (inversion: kan det)",
                     roleDesc: "Uddyber årsagen med betingelse (når) og inversion."
@@ -1696,7 +1696,7 @@ export function renderKonjunktionerTekstflowView(container, navigateFn, extraDat
                     text: "Desuden mener jeg, at vi ikke altid har nok voksne på arbejdet, når en kollega er syg. Så skal vi arbejde meget hurtigt.",
                     category: "argumenter",
                     color: "#f97316",
-                    catName: "Svar på \"HVORFOR\" (Udfordringer & Begrundelser)",
+                    catName: "Svar på \"HVORFOR\" (Udfordringer & begrundelser)",
                     preview: "Desuden mener jeg, at vi ikke...",
                     connector: "Desuden ... at ... Så",
                     roleDesc: "Tilføjer nyt argument med holdning (at) og konsekvens (Så)."
@@ -1706,7 +1706,7 @@ export function renderKonjunktionerTekstflowView(container, navigateFn, extraDat
                     text: "Alligevel er jeg glad for at arbejde der, fordi det er et godt job.",
                     category: "argumenter",
                     color: "#f97316",
-                    catName: "Svar på \"HVORFOR\" (Udfordringer & Begrundelser)",
+                    catName: "Svar på \"HVORFOR\" (Udfordringer & begrundelser)",
                     preview: "Alligevel er jeg glad for at arbejde der...",
                     connector: "Alligevel ... fordi",
                     roleDesc: "Gennembrud: Trods udfordringerne opretholdes glæden."
@@ -1716,17 +1716,17 @@ export function renderKonjunktionerTekstflowView(container, navigateFn, extraDat
                     text: "Hvordan går det med dig? Lad os snart drikke en kop kaffe sammen! De bedste hilsner",
                     category: "afslutning",
                     color: "#a855f7",
-                    catName: "Afslutning & Modspørgsmål",
+                    catName: "Afslutning & modspørgsmål",
                     preview: "Hvordan går det med dig? Lad os snart...",
-                    connector: "Modspørgsmål & Afsked",
+                    connector: "Modspørgsmål & afsked",
                     roleDesc: "Sender bolden tilbage til modtageren og runder e-mailen af."
                 }
             ],
             categories: [
-                { id: 'indledning', label: 'Blå: Hilsen & Indledning', color: '#38bdf8', desc: 'Skaber kontakt og præsenterer emnet', strips: [1, 2] },
+                { id: 'indledning', label: 'Blå: Hilsen & indledning', color: '#38bdf8', desc: 'Skaber kontakt og præsenterer emnet', strips: [1, 2] },
                 { id: 'handlinger', label: 'Grøn: Svar på "HVORDAN"', color: '#22c55e', desc: 'Det positive ved jobbet: lege, lære navne', strips: [3, 4] },
                 { id: 'argumenter', label: 'Orange: Svar på "HVORFOR"', color: '#f97316', desc: 'Udfordringer & begrundelser: larm, sygdom, alligevel glad', strips: [5, 6, 7, 8] },
-                { id: 'afslutning', label: 'Lilla: Afslutning & Modspørgsmål', color: '#a855f7', desc: 'Sender bolden tilbage: kaffe og hilsen', strips: [9] }
+                { id: 'afslutning', label: 'Lilla: Afslutning & modspørgsmål', color: '#a855f7', desc: 'Sender bolden tilbage: kaffe og hilsen', strips: [9] }
             ]
         }
     ];

@@ -1002,7 +1002,7 @@ export function renderKonjunktionerAtView(container, navigateFn, extraData = {})
             color: white;
         }
 
-        /* Detektiven & Quizzer */
+        /* Detektiven & quizzer */
         .detektiv-container {
             background: #1e293b;
             border-radius: 20px;
@@ -1664,7 +1664,7 @@ export function renderKonjunktionerAtView(container, navigateFn, extraData = {})
         subtabs.className = 'vaerksted-subtabs';
 
         const subList = [
-            { id: 'kognitiv_ramme', label: '1. Den Kognitive Nøgle: Tankeboblen & Billedrammen ("Jeg tror, at...")' },
+            { id: 'kognitiv_ramme', label: '1. Den Kognitive Nøgle: Tankeboblen & billedrammen ("Jeg tror, at...")' },
             { id: 'konj_vs_inf', label: '2. Samme Person (Infinitiv-at) vs. Ny Person (Ledsætnings-at)' },
             { id: 'modal_faelde', label: '3. Modalverbum-Fælden: Hvornår er "at" FORBUDT?' },
             { id: 'fem_overblik', label: '4. De 5 "AT"-Konstruktioner på ét ark' }
@@ -2151,7 +2151,7 @@ export function renderKonjunktionerAtView(container, navigateFn, extraData = {})
             }
         },
         {
-            tag: 'Gåde 9 • Grad & Konsekvens ("så ... at")',
+            tag: 'Gåde 9 • Grad & konsekvens ("så ... at")',
             prompt: 'Kaffen er meget varm, og konsekvensen er, at hun må vente lidt:',
             quote: '"Kaffen er ______ varm, at jeg ikke kan drikke den endnu."',
             options: ['så', 'for', 'meget'],

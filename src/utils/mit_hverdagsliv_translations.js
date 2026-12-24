@@ -2,7 +2,7 @@ export const mitHverdagslivTranslations = {
   da: {
     mit_hverdagsliv_title: "Mit hverdagsliv",
     mit_hverdagsliv_desc: "Udforsk forskellige emner og scenarier fra hverdagslivet gennem interaktive vrimlebilleder.",
-    mit_hverdagsliv_badge: "🏡 Vrimlebilleder & Scenarier",
+    mit_hverdagsliv_badge: "🏡 Vrimlebilleder & scenarier",
     mit_hverdagsliv_arbejde_title: "Arbejde",
     mit_hverdagsliv_arbejde_desc: "Træn dansk på arbejdspladsen (de første 3 måneder): Vælg mellem 🔧 På bilværkstedet og 👩‍🍳 Som køkkenassistent i storkøkken og kantine.",
     mit_hverdagsliv_arbejde_btn: "Vælg arbejdsplads (2 scenarier) ➔",
@@ -284,7 +284,7 @@ export const mitHverdagslivTranslations = {
     mit_hverdagsliv_fritid_btn: "打开业余休闲 ➔",
     mit_hverdagsliv_fritid_badge: "⚽ 场景 2",
     mit_hverdagsliv_aarstider_title: "四季与节令",
-    mit_hverdagsliv_aarstider_desc: "探索春夏秋冬四季——天气、自然景观以及一年四季丰富多彩的日常生活活动。",
+    mit_hverdagsliv_aarstider_desc: "探索春夏秋冬四季 - 天气、自然景观以及一年四季丰富多彩的日常生活活动。",
     mit_hverdagsliv_aarstider_btn: "打开四季 ➔",
     mit_hverdagsliv_aarstider_badge: "🍂 场景 3"
   }

@@ -521,25 +521,25 @@ export function renderVerberHarErView(container, navigateFn, extraData = {}) {
     function renderTabStadier(parent) {
         const CHAINS = [
             {
-                theme: '1. Malerne & Huset',
+                theme: '1. Malerne & huset',
                 s0: 'Malerne har malet huset.',
                 s1: 'Huset er malet.',
                 s2: 'Et malet hus (Det malede hus).'
             },
             {
-                theme: '2. Bageren & Brødet',
+                theme: '2. Bageren & brødet',
                 s0: 'Bageren har bagt brødet.',
                 s1: 'Brødet er bagt.',
                 s2: 'Et nybagt brød (Det nybagte brød).'
             },
             {
-                theme: '3. Viceværten & Døren',
+                theme: '3. Viceværten & døren',
                 s0: 'Viceværten har låst døren.',
                 s1: 'Døren er låst.',
                 s2: 'En låst dør (Den låste dør).'
             },
             {
-                theme: '4. Mekanikeren & Bilen',
+                theme: '4. Mekanikeren & bilen',
                 s0: 'Mekanikeren har repareret bilen.',
                 s1: 'Bilen er repareret.',
                 s2: 'En repareret bil (Den reparerede bil).'

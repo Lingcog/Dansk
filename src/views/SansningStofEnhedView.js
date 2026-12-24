@@ -136,7 +136,7 @@ export function renderSansningStofEnhedView(container, navigateFn, extraData = {
     topBar.className = 'ss-top-bar';
     const backBtn = document.createElement('button');
     backBtn.className = 'ss-back-btn';
-    backBtn.innerHTML = `← Tilbage til Hovedflade 1 (Substans & Bestemthed)`;
+    backBtn.innerHTML = `← Tilbage til Hovedflade 1 (Substans & bestemthed)`;
     backBtn.onclick = () => navigateFn('sansning_flade1');
     topBar.appendChild(backBtn);
 
@@ -153,8 +153,8 @@ export function renderSansningStofEnhedView(container, navigateFn, extraData = {
         <h1>Stof vs. individ – (træ vs. et træ • fisk vs. en fisk)</h1>
         <p>
             Mange danske substantiver kan skifte kognitiv linse: Zoomer vi helt tæt på <strong>materialet eller maden på tallerkenen</strong>
-            (<em>træ, glas, fisk, kylling, øl, chokolade</em> — uden artikel og med <strong>meget / alt</strong>), eller træder vi et skridt tilbage og ser
-            <strong>det hele, afgrænsede individ eller beholderen</strong> (<em>et træ, et glas, en fisk, en kylling, en øl</em> — med <strong>en/et, mange / alle</strong>)?
+            (<em>træ, glas, fisk, kylling, øl, chokolade</em> - uden artikel og med <strong>meget / alt</strong>), eller træder vi et skridt tilbage og ser
+            <strong>det hele, afgrænsede individ eller beholderen</strong> (<em>et træ, et glas, en fisk, en kylling, en øl</em> - med <strong>en/et, mange / alle</strong>)?
         </p>
     `;
     viewContainer.appendChild(hero);
@@ -172,7 +172,7 @@ export function renderSansningStofEnhedView(container, navigateFn, extraData = {
             word: 'TRÆ',
             stofTitle: '🔵 Stof-linsen: træ (materiale)',
             stofSent: 'Spisebordet er lavet af massivt træ.',
-            stofNote: 'Her ser vi kun fibrene og materialet — ingen stamme eller krone.',
+            stofNote: 'Her ser vi kun fibrene og materialet - ingen stamme eller krone.',
             individTitle: '🟠 Individ-linsen: et træ / træer',
             individSent: 'Ude i haven står der et gammelt træ.',
             individNote: 'Her træder vi tilbage og ser hele det levende træ med rod og krone.'
@@ -281,7 +281,7 @@ export function renderSansningStofEnhedView(container, navigateFn, extraData = {
                     </p>
                     <div class="ss-grid-2">
                         <div class="ss-pair-card" style="border-color:#38bdf8;">
-                            <div style="font-size:0.82rem; font-weight:900; color:#7dd3fc; text-transform:uppercase;">🔵 Utællelig Substans (Vægt & Volumen)</div>
+                            <div style="font-size:0.82rem; font-weight:900; color:#7dd3fc; text-transform:uppercase;">🔵 Utællelig Substans (Vægt & volumen)</div>
                             <h3 style="margin:0.35rem 0; color:#ffffff;">MEGET • LIDT • AL (n-ord) / ALT (t-ord)</h3>
                             <ul style="color:#FFC9CD; font-size:0.9rem; line-height:1.65; padding-left:1.1rem;">
                                 <li><strong>Meget</strong> kaffe, <strong>meget</strong> vand, <strong>meget</strong> tid, <strong>meget</strong> trafik</li>

@@ -20,7 +20,7 @@ const FREMDRIFT_HOTSPOTS = [
         y: 48,
         badge: 'Fremad • Jævn sideordning',
         word: 'og (grøn bølge)',
-        title: 'Og — grønt lys og jævn fremadskriden',
+        title: 'Og - grønt lys og jævn fremadskriden',
         sentence: 'Lyset var grønt på boulevarden, og cyklisterne trillede roligt videre.',
         translation: {
             en: 'and (smooth forward addition)',
@@ -39,7 +39,7 @@ const FREMDRIFT_HOTSPOTS = [
         y: 67,
         badge: 'Fremad • Vandring i natur',
         word: 'og (vandresti)',
-        title: 'Og — skridt for skridt ad samme sti',
+        title: 'Og - skridt for skridt ad samme sti',
         sentence: 'Solen skinnede langs bækken, og vi gik en lang tur i skoven.',
         translation: {
             en: 'and (side by side along the trail)',
@@ -58,7 +58,7 @@ const FREMDRIFT_HOTSPOTS = [
         y: 55,
         badge: 'Trykbølge fremad • Årsag → følge',
         word: 'derfor',
-        title: 'Derfor — trykbølgen der skubber næste handling frem',
+        title: 'Derfor - trykbølgen der skubber næste handling frem',
         sentence: 'Bybussen punkterede på broen. Derfor kom Jonas ti minutter for sent.',
         translation: {
             en: 'therefore / that is why (pushes into result + V2)',
@@ -77,7 +77,7 @@ const FREMDRIFT_HOTSPOTS = [
         y: 71,
         badge: 'Fremad • Blød konsekvens',
         word: 'så',
-        title: 'Så — let skridt ind i resultatet (uden inversion)',
+        title: 'Så - let skridt ind i resultatet (uden inversion)',
         sentence: 'Trafikken holdt stille ved overgangen, så hun gik rask over vejen.',
         translation: {
             en: 'so (result without inversion)',
@@ -85,7 +85,7 @@ const FREMDRIFT_HOTSPOTS = [
             es: 'así que / entonces',
             ar: 'لذا / فـ (نتيجة طبيعية بدون قلب)'
         },
-        mechDesc: 'Ligesom "derfor" peger "så" frem mod følgen — men med meget blødere hverdagsflow.',
+        mechDesc: 'Ligesom "derfor" peger "så" frem mod følgen - men med meget blødere hverdagsflow.',
         contrastDesc: 'Kæmpe forskel på "så" og "derfor": Efter bindeordet "så" står subjektet FØRST ("... så hun gik"), aldrig omvendt!',
         aha: 'Sammenlign: "Bussen punkterede, SÅ jeg gik." (ingen inversion) vs. "Bussen punkterede. DERFOR gik jeg." (inversion!).'
     },
@@ -96,7 +96,7 @@ const FREMDRIFT_HOTSPOTS = [
         y: 19,
         badge: 'Bakspejlet • Årsag (ledsætning)',
         word: 'fordi (bakspejlet)',
-        title: 'Fordi — kig i bakspejlet efter hvorfor',
+        title: 'Fordi - kig i bakspejlet efter hvorfor',
         sentence: 'Bilisten kigger i bakspejlet, fordi han vil forstå køen bag sig.',
         translation: {
             en: 'because (looking back at the cause)',
@@ -115,7 +115,7 @@ const FREMDRIFT_HOTSPOTS = [
         y: 56,
         badge: 'Bakspejlet • Trafik-årsag',
         word: 'fordi (punkteret dæk)',
-        title: 'Fordi — forklaringen bag forsinkelsen',
+        title: 'Fordi - forklaringen bag forsinkelsen',
         sentence: 'Vi måtte gå resten af ruten, fordi linje 42 punkterede ved kantstenen.',
         translation: {
             en: 'because (subordinate clause cause)',
@@ -125,7 +125,7 @@ const FREMDRIFT_HOTSPOTS = [
         },
         mechDesc: 'Vi starter med resultatet (vi måtte gå) og peger bagefter tilbage på årsagen bag os.',
         contrastDesc: '"Fordi" kan også starte hele sætningen, hvis du spænder bakspejlet forrest: "Fordi bussen punkterede, måtte vi gå."',
-        aha: 'Start-regel: Når du sætter "Fordi..." forrest, bliver hele fordi-sætningen til Plads 1 — og så kommer hovedsætningens verbum lige efter kommaet!'
+        aha: 'Start-regel: Når du sætter "Fordi..." forrest, bliver hele fordi-sætningen til Plads 1 - og så kommer hovedsætningens verbum lige efter kommaet!'
     },
     {
         id: 'for_sti',
@@ -134,7 +134,7 @@ const FREMDRIFT_HOTSPOTS = [
         y: 75,
         badge: 'Bakspejlet • Hverdagstale (helsætning)',
         word: 'for (mudret sti)',
-        title: 'For — let forklaring bagefter i tale',
+        title: 'For - let forklaring bagefter i tale',
         sentence: 'Vandreren tog gummistøvler på, for stien i skoven var helt mudret.',
         translation: {
             en: 'for / because (coordinating explanation)',
@@ -144,7 +144,7 @@ const FREMDRIFT_HOTSPOTS = [
         },
         mechDesc: 'Også et blik bagud, men "for" forbinder to ligeværdige helsætninger i stedet for en ledsætning.',
         contrastDesc: 'To forskelle fra "fordi": 1) "For" kan ALDRIG stå først i en sætning. 2) "Ikke" bliver stående EFTER verbet ("for han så ikke pytterne").',
-        aha: 'Prøv spørgsmålstesten: Svarer du på "Hvorfor?" — sig altid "Fordi...", aldrig *"For..."!'
+        aha: 'Prøv spørgsmålstesten: Svarer du på "Hvorfor?" - sig altid "Fordi...", aldrig *"For..."!'
     },
     {
         id: 'for_baenk',
@@ -153,7 +153,7 @@ const FREMDRIFT_HOTSPOTS = [
         y: 58,
         badge: 'Bakspejlet • Pause efter årsag',
         word: 'fordi / for',
-        title: 'Fordi vs. for — mærk forskellen på farten',
+        title: 'Fordi vs. for - mærk forskellen på farten',
         sentence: 'Han hviler benene på bænken, for han har gået langt, fordi bussen ikke kørte.',
         translation: {
             en: 'for (main clause) vs. because (subordinate clause)',
@@ -298,7 +298,7 @@ const HINGE_MODES = [
                 ? 'Hun behøvede ikke sætte foden på jorden, for trafikken bremsede ikke cyklisterne.'
                 : 'Hun cyklede let hele vejen til havnen, for alle lyskryds viste grønt i træk.';
         },
-        explain: 'Samme betydning som »fordi«, men »for« kan ikke stå først — og »ikke« bliver EFTER verbet (bussen kørte ikke).'
+        explain: 'Samme betydning som »fordi«, men »for« kan ikke stå først - og »ikke« bliver EFTER verbet (bussen kørte ikke).'
     }
 ];
 
@@ -325,7 +325,7 @@ const QUIZ_QUESTIONS = [
         sentenceSuffix: 'stien gennem skoven var helt våd!',
         options: ['Fordi', 'For', 'Derfor', 'Så'],
         correct: 'Fordi',
-        explanation: 'Man svarer altid på »Hvorfor?« med »Fordi …« — aldrig med »For …«.'
+        explanation: 'Man svarer altid på »Hvorfor?« med »Fordi …« - aldrig med »For …«.'
     },
     {
         prompt: 'Grunden står først, og subjektet »hun« står før verbet. Hvilken fortsættelse passer?',
@@ -385,7 +385,7 @@ const QUIZ_QUESTIONS = [
             'fordi Maya løb'
         ],
         correct: 'løb Maya',
-        explanation: 'Hele »Fordi toget var forsinket« er plads 1 — derfor står verbet (løb) på plads 2 lige efter kommaet.'
+        explanation: 'Hele »Fordi toget var forsinket« er plads 1 - derfor står verbet (løb) på plads 2 lige efter kommaet.'
     },
     {
         prompt: 'Hvilket par viser rigtig brug af både »derfor« og »fordi«?',
@@ -671,7 +671,7 @@ export function renderSansningFremdriftView(container, navigateFn, extraData = {
                 <div class="flow-lab-card">
                     <h2 style="margin:0 0 0.35rem; font-size:1.3rem; font-weight:800;">Prøv sætningen med og uden »ikke«</h2>
                     <p style="margin:0 0 1rem; color:#FBD5D9; font-size:0.9rem;">
-                        Vælg situation og bindeord — og slå <strong>»ikke«</strong> til for at se, hvor »ikke« står.
+                        Vælg situation og bindeord - og slå <strong>»ikke«</strong> til for at se, hvor »ikke« står.
                     </p>
 
                     <div class="flow-chip-row">

@@ -626,7 +626,7 @@ export const juletraeetSamtaleG1 = {
                 ]
             },
             {
-                q: 'Qual enfeite ou detalhe da árvore de Natal você mais gosta — e por quê?',
+                q: 'Qual enfeite ou detalhe da árvore de Natal você mais gosta - e por quê?',
                 labels: ['Sua escolha', 'Enfeite / Detalhe', 'Por quê?', 'Fecho'],
                 chips: [
                     [
@@ -881,7 +881,7 @@ export const juletraeetSamtaleG1 = {
                 ]
             },
             {
-                q: 'Noel ağacındaki hangi süsü veya detayı en çok seviyorsun — ve neden?',
+                q: 'Noel ağacındaki hangi süsü veya detayı en çok seviyorsun - ve neden?',
                 labels: ['Senin seçimin', 'Süs / Detay', 'Neden?', 'Kapanış'],
                 chips: [
                     [

@@ -125,7 +125,7 @@ export function renderAdverbBridgeView(container, navigateFn, extraData = {}) {
             id: 'gerne',
             word: 'gerne',
             category: 'central',
-            categoryTitle: 'Centraladverbium (Holdning & Lyst)',
+            categoryTitle: 'Centraladverbium (Holdning & lyst)',
             tag: 'Central (vilje)',
             dsIcon: 'thought',
             color: '#fb7185',

@@ -207,7 +207,7 @@ export function renderVerberTider4View(container, navigateFn, extraData = {}) {
         <span class="vt4-hero-badge">Del 1 · De 4 tider på dansk</span>
         <h1>Nu · Før · Bro til nu · Før-før</h1>
         <p>
-            Mærk forskellen på <strong>nutid</strong>, <strong>datid</strong>, <strong>førnutid</strong> og <strong>førdatid</strong> — gennem tidsdiagrammet, tidsord og korte hverdagssituationer.
+            Mærk forskellen på <strong>nutid</strong>, <strong>datid</strong>, <strong>førnutid</strong> og <strong>førdatid</strong> - gennem tidsdiagrammet, tidsord og korte hverdagssituationer.
         </p>
     `;
     viewContainer.appendChild(hero);
@@ -474,7 +474,7 @@ export function renderVerberTider4View(container, navigateFn, extraData = {}) {
                 badge: '3. Bro til nu (Førnutid · har / er)',
                 color: '#fbbf24',
                 metaphor: 'Vigtigt for situationen lige nu',
-                rule: 'Brug førnutid, når noget skete før, men resultatet gælder LIGE NU — eller når noget startede før og stadig fortsætter i dag.',
+                rule: 'Brug førnutid, når noget skete før, men resultatet gælder LIGE NU - eller når noget startede før og stadig fortsætter i dag.',
                 examples: ['Jeg har tabt mine nøgler!', 'Bussen er kørt!', 'Helle har boet i København i 10 år.']
             },
             foerdatid: {
@@ -494,7 +494,7 @@ export function renderVerberTider4View(container, navigateFn, extraData = {}) {
                 aDesc: 'Han mangler dem lige nu!',
                 b: 'Han tabte sine briller.',
                 bTag: 'Afsluttet før (Datid)',
-                bDesc: 'Det skete dengang — måske fandt han dem igen.'
+                bDesc: 'Det skete dengang - måske fandt han dem igen.'
             },
             {
                 title: '2. Bopæl i 10 år',
@@ -503,13 +503,13 @@ export function renderVerberTider4View(container, navigateFn, extraData = {}) {
                 aDesc: 'Hun bor stadig i København i dag.',
                 b: 'Helle boede i København i 10 år.',
                 bTag: 'Afsluttet før (Datid)',
-                bDesc: 'Det er slut — nu bor hun i en anden by.'
+                bDesc: 'Det er slut - nu bor hun i en anden by.'
             },
             {
                 title: '3. I butikken',
                 a: 'Hvad vil du have?',
                 aTag: 'Nu (Direkte)',
-                aDesc: 'Meget direkte — kan lyde lidt hårdt.',
+                aDesc: 'Meget direkte - kan lyde lidt hårdt.',
                 b: 'Hvad ville du have? / Var der andet?',
                 bTag: 'Afstand (Høflig datid)',
                 bDesc: 'Venligt og høfligt over for kunden.'
@@ -605,7 +605,7 @@ export function renderVerberTider4View(container, navigateFn, extraData = {}) {
                     <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.6rem; margin-bottom:0.8rem;">
                         <div>
                             <span style="font-size:0.72rem; font-weight:800; color:#4ade80; text-transform:uppercase; letter-spacing:0.06em;">Trin 3 · Se forskellen på betydningen</span>
-                            <h2 style="margin:0.15rem 0 0; font-size:1.2rem; font-weight:800; color:#f8fafc;">To næsten ens sætninger — forskellig betydning</h2>
+                            <h2 style="margin:0.15rem 0 0; font-size:1.2rem; font-weight:800; color:#f8fafc;">To næsten ens sætninger - forskellig betydning</h2>
                         </div>
                         <div style="display:flex; gap:0.4rem; flex-wrap:wrap;">
                             ${PAIRS.map((p, idx) => `
@@ -662,7 +662,7 @@ export function renderVerberTider4View(container, navigateFn, extraData = {}) {
                     { text: 'tabte', tense: 'datid', correct: false }
                 ],
                 targetTense: 'foernutid',
-                explain: 'Du står ved døren LIGE NU uden nøgler — resultatet gælder nu → førnutid (har tabt).'
+                explain: 'Du står ved døren LIGE NU uden nøgler - resultatet gælder nu → førnutid (har tabt).'
             },
             {
                 situation: 'Du arbejder i et bageri og vil spørge kunden høfligt:',
@@ -695,7 +695,7 @@ export function renderVerberTider4View(container, navigateFn, extraData = {}) {
                     { text: 'drak', tense: 'datid', correct: false }
                 ],
                 targetTense: 'foernutid',
-                explain: 'Det betyder: »Jeg behøver ikke kaffe lige nu« — bro til nutiden → førnutid (har drukket).'
+                explain: 'Det betyder: »Jeg behøver ikke kaffe lige nu« - bro til nutiden → førnutid (har drukket).'
             },
             {
                 situation: 'Du kom for sent til toget i morges:',
@@ -864,8 +864,8 @@ export function renderVerberTider4View(container, navigateFn, extraData = {}) {
                 note: '»I 1998« er et fast årstal i fortiden → brug datid (flyttede).'
             },
             {
-                sent: 'Bussen ____ lige — vi nåede den ikke.',
-                speak: 'Bussen er lige kørt — vi nåede den ikke.',
+                sent: 'Bussen ____ lige - vi nåede den ikke.',
+                speak: 'Bussen er lige kørt - vi nåede den ikke.',
                 clue: 'lige',
                 opts: ['kørte', 'er kørt'],
                 correct: 1,
@@ -1009,7 +1009,7 @@ export function renderVerberTider4View(container, navigateFn, extraData = {}) {
                 targetTense: 'foernutid',
                 opts: [
                     { text: '»Helle boede i København i 10 år.«', ok: false, why: 'Datid = det er slut (hun bor der ikke længere).' },
-                    { text: '»Helle har boet i København i 10 år.«', ok: true, why: 'Førnutid (har boet) bygger bro til nu — hun bor der stadig.' }
+                    { text: '»Helle har boet i København i 10 år.«', ok: true, why: 'Førnutid (har boet) bygger bro til nu - hun bor der stadig.' }
                 ]
             },
             {
@@ -1017,7 +1017,7 @@ export function renderVerberTider4View(container, navigateFn, extraData = {}) {
                 targetTense: 'foernutid',
                 opts: [
                     { text: '»Han har tabt sine briller.«', ok: true, why: 'Førnutid viser resultatet lige nu (han kan ikke se).' },
-                    { text: '»Han tabte sine briller.«', ok: false, why: 'Datid fortæller kun om dengang — måske fandt han dem igen.' }
+                    { text: '»Han tabte sine briller.«', ok: false, why: 'Datid fortæller kun om dengang - måske fandt han dem igen.' }
                 ]
             },
             {

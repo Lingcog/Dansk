@@ -20,7 +20,7 @@ const MODSTAND_HOTSPOTS = [
         y: 65,
         badge: 'Muren • Ledsætning (trods hindring)',
         word: 'selvom (vejspærring)',
-        title: 'Selvom — muren der burde stoppe handlingen',
+        title: 'Selvom - muren der burde stoppe handlingen',
         sentence: 'Selvom vejen var spærret af bomme, fandt vandrerne en vej over marken.',
         translation: {
             en: 'even though / although (obstacle ahead)',
@@ -28,7 +28,7 @@ const MODSTAND_HOTSPOTS = [
             es: 'aunque',
             ar: 'بالرغم من (حاجز يحاول إيقاف الحركة)'
         },
-        forceDesc: 'En stor forhindring står lige i vejen og burde få os til at vende om — men handlingen sker trods alt.',
+        forceDesc: 'En stor forhindring står lige i vejen og burde få os til at vende om - men handlingen sker trods alt.',
         syntaxDesc: 'Inde i selvom-sætningen (ledsætning) står "ikke" FØR verbet: "Selvom han ikke havde kort...". Efter kommaet kommer hovedsætningens VERBUM først!',
         aha: 'Guldregel: "Selvom det regner [Plads 1], går [Plads 2] vi [Plads 3] en tur."'
     },
@@ -39,7 +39,7 @@ const MODSTAND_HOTSPOTS = [
         y: 48,
         badge: 'Muren • Naturmodstand',
         word: 'selvom (stenmur & vind)',
-        title: 'Selvom — når vinden bøjer træerne',
+        title: 'Selvom - når vinden bøjer træerne',
         sentence: 'Selvom vinden rusker i birketræerne, fortsætter turen langs stenmuren.',
         translation: {
             en: 'although the wind shakes the trees',
@@ -58,7 +58,7 @@ const MODSTAND_HOTSPOTS = [
         y: 19,
         badge: 'Muren • Ikke-reglen',
         word: 'selvom det øsregner',
-        title: 'Selvom + ikke — ledsætnings-test i regnvejret',
+        title: 'Selvom + ikke - ledsætnings-test i regnvejret',
         sentence: 'Vi tog afsted i morges, selvom regnen ikke holdt op.',
         translation: {
             en: 'even though the rain did not stop',
@@ -67,8 +67,8 @@ const MODSTAND_HOTSPOTS = [
             ar: 'رغم أن المطر لم يتوقف'
         },
         forceDesc: 'Den tunge regnsky trækker nedad, men kan ikke standse beslutningen.',
-        syntaxDesc: 'Tjek "ikke"-pladsen: "... selvom regnen [subjekt] ikke [centraladverbium] holdt [verbum] op" — ikke før verbet!',
-        aha: 'Pas på engelsk/dansk blanding: brug ALDRIG *"selvom af" eller *"selvom at" i almindeligt standardsprog — bare "selvom"!'
+        syntaxDesc: 'Tjek "ikke"-pladsen: "... selvom regnen [subjekt] ikke [centraladverbium] holdt [verbum] op" - ikke før verbet!',
+        aha: 'Pas på engelsk/dansk blanding: brug ALDRIG *"selvom af" eller *"selvom at" i almindeligt standardsprog - bare "selvom"!'
     },
     {
         id: 'alligevel_vandrer',
@@ -77,7 +77,7 @@ const MODSTAND_HOTSPOTS = [
         y: 55,
         badge: 'Gennembrud • Bryder gennem muren',
         word: 'alligevel (gennem regnen)',
-        title: 'Alligevel — kraften der bryder igennem muren',
+        title: 'Alligevel - kraften der bryder igennem muren',
         sentence: 'Regnen øsede ned over byen; hun gik alligevel hele turen gennem porten.',
         translation: {
             en: 'anyway / nevertheless (breaks right through)',
@@ -86,7 +86,7 @@ const MODSTAND_HOTSPOTS = [
             ar: 'مع ذلك (يكسر الحاجز ويمضي قدمًا)'
         },
         forceDesc: 'Hvor "selvom" beskriver selve muren, er "alligevel" den stærke kraft eller vilje, der braser lige igennem og gennemfører handlingen!',
-        syntaxDesc: 'Du kan parre "selvom" + "alligevel": "Selvom det regner, går vi ALLIGEVEL en tur!" — så har du både muren og gennembruddet.',
+        syntaxDesc: 'Du kan parre "selvom" + "alligevel": "Selvom det regner, går vi ALLIGEVEL en tur!" - så har du både muren og gennembruddet.',
         aha: 'Ordstilling: "Alligevel" i midten står efter det første verbum ("hun gik alligevel"). Står "Alligevel" først, udløser det V2-inversion: "Alligevel gik hun..."'
     },
     {
@@ -96,7 +96,7 @@ const MODSTAND_HOTSPOTS = [
         y: 57,
         badge: 'Gennembrud • Bytrafik i regn',
         word: 'alligevel (på cykel)',
-        title: 'Alligevel — cyklen ruller videre trods vejret',
+        title: 'Alligevel - cyklen ruller videre trods vejret',
         sentence: 'Gaden stod fuld af vandpytter. Alligevel cyklede han glad videre.',
         translation: {
             en: 'still / nevertheless he cycled on',
@@ -115,7 +115,7 @@ const MODSTAND_HOTSPOTS = [
         y: 56,
         badge: 'Det skarpe knæk • Kontrast',
         word: 'men (skarpt sving)',
-        title: 'Men — det skarpe knæk i vejbanen',
+        title: 'Men - det skarpe knæk i vejbanen',
         sentence: 'Gaden så mørk og våd ud, men rundt om hjørnet ventede der lys.',
         translation: {
             en: 'but (sharp turn in contrast)',
@@ -125,7 +125,7 @@ const MODSTAND_HOTSPOTS = [
         },
         forceDesc: 'Hvor "selvom/alligevel" brager igennem én modstand, drejer "men" bare retningen skarpt til siden: plus → minus eller minus → plus.',
         syntaxDesc: '"Men" står på Plads 0 mellem to helsætninger og udløser IKKE inversion: "... men de fandt en varm café."',
-        aha: 'En klassisk fejl er at skrive *"Men i dag regner det" vs *"Men regner det" — husk: "men" ændrer ikke ordstillingen!'
+        aha: 'En klassisk fejl er at skrive *"Men i dag regner det" vs *"Men regner det" - husk: "men" ændrer ikke ordstillingen!'
     },
     {
         id: 'men_cafe',
@@ -134,7 +134,7 @@ const MODSTAND_HOTSPOTS = [
         y: 42,
         badge: 'Kontrast • Varm belønning',
         word: 'men (hyggelig café)',
-        title: 'Men — skift fra kold modstand til varmt ly',
+        title: 'Men - skift fra kold modstand til varmt ly',
         sentence: 'Vi blev drivvåde på cykelturen, men vi fandt hurtigt en varm café.',
         translation: {
             en: 'but we quickly found a warm café',
@@ -142,7 +142,7 @@ const MODSTAND_HOTSPOTS = [
             es: 'pero encontramos un café cálido',
             ar: 'لكننا وجدنا مقهى دافئًا'
         },
-        forceDesc: 'Kontrasten vender stemningen 90 grader rundt om hjørnet — fra ubehag til lettelse.',
+        forceDesc: 'Kontrasten vender stemningen 90 grader rundt om hjørnet - fra ubehag til lettelse.',
         syntaxDesc: 'Du kan også kombinere "ikke bare..., men også...": "Det blæste ikke bare, men det haglede også!"',
         aha: 'Hold styr på trioen: "Selvom" (bygger muren) → "Alligevel" (bryder igennem) → "Men" (drejer skarpt om hjørnet).'
     }
@@ -268,7 +268,7 @@ const QUIZ_QUESTIONS = [
             'så de ikke'
         ],
         correct: 'men de',
-        explanation: 'Læg mærke til fortsættelsen: "... kom de" eller vent — hov! Efter "men de" hedder det "... men de kom", mens i denne gap står "kom de"! Hov: se nøje på sætningen! "... fuld af modvind, _____ kom de helt op": her står VERBET først ("kom de"), så det må være "alligevel" efter punktum eller nej, det hedder "... fuld af modvind. Alligevel kom de" eller "... men alligevel kom de"!'
+        explanation: 'Læg mærke til fortsættelsen: "... kom de" eller vent - hov! Efter "men de" hedder det "... men de kom", mens i denne gap står "kom de"! Hov: se nøje på sætningen! "... fuld af modvind, _____ kom de helt op": her står VERBET først ("kom de"), så det må være "alligevel" efter punktum eller nej, det hedder "... fuld af modvind. Alligevel kom de" eller "... men alligevel kom de"!'
     },
     {
         prompt: 'Hvilken dansk sætning er grammatisk KORREKT efter "men"?',

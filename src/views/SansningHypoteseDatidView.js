@@ -19,7 +19,7 @@ export function renderSansningHypoteseDatidView(container, navigateFn) {
             leftSent: 'Hvis jeg <span class="ss-box-verb-highlight">har</span> tid i morgen, <span class="ss-box-verb-highlight">kommer</span> jeg forbi.',
             rightSent: 'Hvis jeg <span class="ss-box-verb-highlight">havde</span> tid, <span class="ss-box-verb-highlight">ville</span> jeg rejse jorden rundt.',
             leftExp: 'Nutidsformen <strong>har</strong> viser, at situationen ligger tæt på virkeligheden: det er realistisk og kan sagtens ske i morgen.',
-            rightExp: 'Datidsformen <strong>havde</strong> (+ <strong>ville</strong>) handler ikke om i går — den skaber <strong>afstand til virkeligheden</strong>, fordi du netop ikke har tiden lige nu.',
+            rightExp: 'Datidsformen <strong>havde</strong> (+ <strong>ville</strong>) handler ikke om i går - den skaber <strong>afstand til virkeligheden</strong>, fordi du netop ikke har tiden lige nu.',
             aha: 'På dansk bruger vi <strong>datid</strong> som en mental afstandsmåler: jo længere væk fra virkeligheden noget er (usikkert eller ønsket), desto længere bagud i tid flytter vi verbet.',
             langs: {
                 en: 'If I have time, I will come vs. If I had time, I would travel',
@@ -37,7 +37,7 @@ export function renderSansningHypoteseDatidView(container, navigateFn) {
             rightLabel: 'Langt fra virkeligheden (datid)',
             leftSent: 'Jeg <span class="ss-box-verb-highlight">vil</span> gerne have en ny cykel til sommer.',
             rightSent: 'Bare jeg <span class="ss-box-verb-highlight">var</span> rig, og jeg <span class="ss-box-verb-highlight">kunne</span> flyve!',
-            leftExp: 'Med <strong>vil</strong> står ønsket med begge ben på jorden — det er en konkret plan, som du kan gøre til virkelighed.',
+            leftExp: 'Med <strong>vil</strong> står ønsket med begge ben på jorden - det er en konkret plan, som du kan gøre til virkelighed.',
             rightExp: 'Med <strong>var</strong> og <strong>kunne</strong> træder vi ud i fantasiens rum. Datiden signalerer med det samme: <em>”Sådan er virkeligheden ikke lige nu.”</em>',
             aha: 'Ord som <strong>Bare ...</strong>, <strong>Gid ...</strong> og <strong>Jeg ville ønske, at ...</strong> udløser næsten altid datid på dansk, fordi ønsket mangler hold i virkeligheden.',
             langs: {
@@ -56,7 +56,7 @@ export function renderSansningHypoteseDatidView(container, navigateFn) {
             rightLabel: 'Forestilling (datid)',
             leftSent: 'Hvis det <span class="ss-box-verb-highlight">regner</span> i eftermiddag, <span class="ss-box-verb-highlight">bliver</span> vi inde.',
             rightSent: 'Tænk, hvis vi <span class="ss-box-verb-highlight">boede</span> lige ved havet og <span class="ss-box-verb-highlight">vågnede</span> til bølgerne!',
-            leftExp: 'Regn i eftermiddag er en konkret, mulig virkelighed — derfor holder vi os i nutid (<strong>regner / bliver</strong>).',
+            leftExp: 'Regn i eftermiddag er en konkret, mulig virkelighed - derfor holder vi os i nutid (<strong>regner / bliver</strong>).',
             rightExp: '<strong>Tænk, hvis ...</strong> åbner en forestillet verden. Datiden <strong>boede / vågnede</strong> markerer tydeligt, at vi drømmer os væk fra virkeligheden.',
             aha: 'Når du skifter fra <strong>bor</strong> til <strong>boede</strong> efter <em>hvis</em>, flytter du sætningen fra virkelighedens faste grund ud i et forestillet rum.',
             langs: {
@@ -75,7 +75,7 @@ export function renderSansningHypoteseDatidView(container, navigateFn) {
             rightLabel: 'Dobbelt afstand / for sent (førdatid)',
             leftSent: 'Hvis jeg <span class="ss-box-verb-highlight">læser</span> i aften, <span class="ss-box-verb-highlight">består</span> jeg prøven.',
             rightSent: 'Hvis jeg <span class="ss-box-verb-highlight">havde læst</span> mere, <span class="ss-box-verb-highlight">ville</span> jeg have bestået.',
-            leftExp: 'Prøven er ikke slut endnu — virkeligheden er åben, og du kan stadig påvirke den i nutid.',
+            leftExp: 'Prøven er ikke slut endnu - virkeligheden er åben, og du kan stadig påvirke den i nutid.',
             rightExp: 'Her er der <strong>dobbelt afstand</strong>: både tidsligt (prøven er forbi) og virkelighedsmæssigt (du læste ikke nok). Derfor bruger dansk førdatid (<strong>havde læst</strong>).',
             aha: 'Nutid = muligt nu · Datid = forestilling/ønske nu · <strong>Førdatid</strong> = umulig forestilling om noget, der allerede er forbi.',
             langs: {
@@ -95,7 +95,7 @@ export function renderSansningHypoteseDatidView(container, navigateFn) {
             leftSent: 'Han taler højt, fordi han <span class="ss-box-verb-highlight">kender</span> svaret.',
             rightSent: 'Han taler, som om han <span class="ss-box-verb-highlight">ejede</span> hele verden.',
             leftExp: 'Efter <strong>fordi</strong> beskriver nutiden en faktisk grund i virkeligheden.',
-            rightExp: 'Efter <strong>som om</strong> viser datiden <strong>ejede</strong>, at taleren ikke tror på det — det er kun en forestilling eller et billede, ikke virkelighed.',
+            rightExp: 'Efter <strong>som om</strong> viser datiden <strong>ejede</strong>, at taleren ikke tror på det - det er kun en forestilling eller et billede, ikke virkelighed.',
             aha: 'Efter <strong>som om</strong> er datid dit tydeligste signal om skepsis eller forestilling: <em>”Det ser sådan ud, men det passer ikke i virkeligheden.”</em>',
             langs: {
                 en: 'Because he knows the answer vs. As if he owned the whole world',
@@ -113,7 +113,7 @@ export function renderSansningHypoteseDatidView(container, navigateFn) {
             sent: 'Jeg bor i en lille lejlighed.',
             meter: 15,
             isClose: true,
-            expl: '<strong>0 % afstand (nutid):</strong> Vi står midt i virkeligheden. Intet er usikkert — det er et faktum her og nu.'
+            expl: '<strong>0 % afstand (nutid):</strong> Vi står midt i virkeligheden. Intet er usikkert - det er et faktum her og nu.'
         },
         {
             id: 'trin2',
@@ -129,7 +129,7 @@ export function renderSansningHypoteseDatidView(container, navigateFn) {
             sent: 'Hvis jeg vandt i lotto, købte jeg et hus ved havet.',
             meter: 75,
             isClose: false,
-            expl: '<strong>Stor afstand til virkeligheden (datid):</strong> Sætningen handler om nutid/fremtid, ikke fortid — men datidsformerne <em>vandt</em> og <em>købte</em> (eller <em>ville købe</em>) markerer, at det er usikkert og kun en drøm.'
+            expl: '<strong>Stor afstand til virkeligheden (datid):</strong> Sætningen handler om nutid/fremtid, ikke fortid - men datidsformerne <em>vandt</em> og <em>købte</em> (eller <em>ville købe</em>) markerer, at det er usikkert og kun en drøm.'
         },
         {
             id: 'trin4',
@@ -145,7 +145,7 @@ export function renderSansningHypoteseDatidView(container, navigateFn) {
         {
             verb: 'Hvis jeg var dig ...',
             phrase: 'Hvis jeg var dig, ville jeg tage jobbet.',
-            note: 'Du er naturligvis ikke den anden person — derfor bruges datid "var" som ren forestilling ved råd.'
+            note: 'Du er naturligvis ikke den anden person - derfor bruges datid "var" som ren forestilling ved råd.'
         },
         {
             verb: 'Bare + datid',
@@ -165,12 +165,12 @@ export function renderSansningHypoteseDatidView(container, navigateFn) {
         {
             verb: 'Det ville være dejligt, hvis + datid',
             phrase: 'Det ville være dejligt, hvis solen skinnede i morgen.',
-            note: 'Blød, usikker forhåbning — man tør ikke love det i virkeligheden.'
+            note: 'Blød, usikker forhåbning - man tør ikke love det i virkeligheden.'
         },
         {
             verb: 'Som om + datid',
             phrase: 'Hun smilte, som om intet var sket.',
-            note: 'Viser at det kun ser sådan ud på overfladen — i virkeligheden er der sket noget.'
+            note: 'Viser at det kun ser sådan ud på overfladen - i virkeligheden er der sket noget.'
         }
     ];
 
@@ -254,7 +254,7 @@ export function renderSansningHypoteseDatidView(container, navigateFn) {
                 'Solen skinner sikkert i går.'
             ],
             correct: 'Det ville være dejligt, hvis solen skinnede i morgen.',
-            expl: 'Datidsformerne "ville" og "skinnede" markerer en blød, usikker forhåbning om fremtiden — ikke fortid.'
+            expl: 'Datidsformerne "ville" og "skinnede" markerer en blød, usikker forhåbning om fremtiden - ikke fortid.'
         },
         {
             prompt: 'I kom for sent til toget, og det er allerede kørt. Hvilken sætning udtrykker dobbelt afstand (både forbi i tid og skete ikke)?',
@@ -737,7 +737,7 @@ export function renderSansningHypoteseDatidView(container, navigateFn) {
                     </div>
                     <div class="ss-ladder-detail">${activeStep.expl}</div>
                     <div class="ss-insp-aha" style="margin-top: 1rem; margin-bottom: 0;">
-                        <strong>Hovedregel:</strong> Datid betyder ikke kun <em>fortid</em> — datid betyder <strong>afstand</strong>. I Station 3.5 er det afstand i <em>tid</em>, i Station 3.6 er det afstand i <em>høflighed</em>, og her i Station 3.7 er det afstand til <em>virkeligheden</em>.
+                        <strong>Hovedregel:</strong> Datid betyder ikke kun <em>fortid</em> - datid betyder <strong>afstand</strong>. I Station 3.5 er det afstand i <em>tid</em>, i Station 3.6 er det afstand i <em>høflighed</em>, og her i Station 3.7 er det afstand til <em>virkeligheden</em>.
                     </div>
                 </div>
 

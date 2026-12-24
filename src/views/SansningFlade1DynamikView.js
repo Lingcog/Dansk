@@ -710,7 +710,7 @@ export function renderSansningFlade1DynamikView(container, navigateFn, extraData
     compass.innerHTML = `
         <div class="gs-realm-card tilstand">
             <div class="gs-realm-head">
-                <span class="gs-realm-badge">🔵 Det blå rige • Tilstand & Hvile</span>
+                <span class="gs-realm-badge">🔵 Det blå rige • Tilstand & hvile</span>
             </div>
             <h2 class="gs-realm-title">Væren, hvile, ro i rummet (-e), proces & dvælen</h2>
             <p class="gs-realm-desc">
@@ -742,7 +742,7 @@ export function renderSansningFlade1DynamikView(container, navigateFn, extraData
 
         <div class="gs-realm-card forvandling">
             <div class="gs-realm-head">
-                <span class="gs-realm-badge">🟠 Det gyldne rige • Bevægelse & Forandring</span>
+                <span class="gs-realm-badge">🟠 Det gyldne rige • Bevægelse & forandring</span>
             </div>
             <h2 class="gs-realm-title">Tilblivelse, kraft, tærskelskift, grænse & fart</h2>
             <p class="gs-realm-desc">
@@ -864,7 +864,7 @@ export function renderSansningFlade1DynamikView(container, navigateFn, extraData
             tilstandSent: 'Kaffen er kold.',
             forvandlingLabel: 'Tilblivelse (Bliver)',
             forvandlingSent: 'Kaffen bliver kold.',
-            vrimmel: 'Havnebyen & Hverdagsstuen',
+            vrimmel: 'Havnebyen & hverdagsstuen',
             leftImg: 'assets/sansning_vaere_venstre.jpg',
             rightImg: 'assets/sansning_blive_hoejre.jpg',
             leftCaption: 'Kaffen er kold • Havnebyen hviler i ro',
@@ -930,7 +930,7 @@ export function renderSansningFlade1DynamikView(container, navigateFn, extraData
             num: '2.5',
             tag: 'Retnings-magneten',
             title: 'Partikelverber & tryk (lukke ’op · skrue ’ned · stå ’af)',
-            sub: 'Når retningsord smelter sammen med et verbum, skaber de en ny handling — og partiklen overtager trykket.',
+            sub: 'Når retningsord smelter sammen med et verbum, skaber de en ny handling - og partiklen overtager trykket.',
             accent: '#fbbf24',
             tilstandLabel: 'Verbum alene',
             tilstandSent: "Han 'lukker døren.",
@@ -1004,7 +1004,7 @@ export function renderSansningFlade1DynamikView(container, navigateFn, extraData
             </div>
 
             <div class="gs-showcase-stage">
-                <!-- Venstre side: Væren & Stilstand -->
+                <!-- Venstre side: Væren & stilstand -->
                 <div class="gs-showcase-pane left">
                     <div class="gs-showcase-pane-head">
                         <span>Væren og stilstand (tilstand)</span>
@@ -1018,7 +1018,7 @@ export function renderSansningFlade1DynamikView(container, navigateFn, extraData
                     </div>
                 </div>
 
-                <!-- Højre side: Tilblivelse & Forvandling -->
+                <!-- Højre side: Tilblivelse & forvandling -->
                 <div class="gs-showcase-pane right">
                     <div class="gs-showcase-pane-head">
                         <span>Tilblivelse og forvandling (kraft)</span>
@@ -1065,9 +1065,9 @@ export function renderSansningFlade1DynamikView(container, navigateFn, extraData
     }
 
     renderShowcaseStage();
-    // Vrimlebillede-showcase fjernet — taktile diagrammer er i hovedrollen
+    // Vrimlebillede-showcase fjernet - taktile diagrammer er i hovedrollen
 
     // 7. Sektions-overskrift for stationerne
-    // Oversigtskortene er fjernet — det interaktive kort øverst har allerede alle stationer + link til dybdetræning.
+    // Oversigtskortene er fjernet - det interaktive kort øverst har allerede alle stationer + link til dybdetræning.
     container.appendChild(viewContainer);
 }

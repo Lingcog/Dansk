@@ -234,7 +234,7 @@ export function renderVanskeligeLydePortugisiskView(container, navigateFn, extra
             id: 'bloedt_d',
             badge: 'Foco 1',
             titleDa: '1. Blødt d – "Ånde på brillerne"',
-            titlePt: '1. O «d» suave dinamarquês — «Baforar nos óculos»',
+            titlePt: '1. O «d» suave dinamarquês - «Baforar nos óculos»',
             descDa: 'Portugisisk har hårdt dental-d (eller brasiliansk [dʒ] før i), men mangler dansk blødt d (brød, mad, gade). Læg tungespidsen fladt bag undertænderne og lad varm luft strømme blødt ud uden kontakt opad.',
             descPt: 'Em português, o «d» é sempre uma batida firme da língua (ou um som de «dj» no Brasil antes de «i», como em <em>dia</em>). Mas o <strong>d suave dinamarquês</strong> (<em>mad, brød, gade</em>) nunca toca o céu da boca! Deixe a ponta da língua relaxada e plana atrás dos dentes de baixo e solte um sopro morno de ar, exatamente como quando você bafora nos óculos para limpá-los!',
             optA: { label: '🇩🇰 d suave (brød, mad)', ex: 'brød, mad, gade', words: ['brød', 'mad', 'sød', 'gade'] },
@@ -266,7 +266,7 @@ export function renderVanskeligeLydePortugisiskView(container, navigateFn, extra
             ],
             speechExercises: [
                 { text: 'Jeg spiser godt brød og sød mad.', targetWords: ['godt', 'brød', 'sød', 'mad'], hintDa: 'Hold tungen fladt bag undertænderne ved brød, sød, mad.', hintPt: 'Mantenha a língua baixa atrás dos dentes inferiores em brød, sød e mad.' },
-                { text: 'Gaden er bred og flad.', targetWords: ['gaden', 'bred', 'flad'], hintDa: 'Ånd blødt ud i "gaden", "bred", "flad".', hintPt: 'Bafore suavemente o d em gaden, bred e flad — sem bater a língua no céu da boca.' }
+                { text: 'Gaden er bred og flad.', targetWords: ['gaden', 'bred', 'flad'], hintDa: 'Ånd blødt ud i "gaden", "bred", "flad".', hintPt: 'Bafore suavemente o d em gaden, bred e flad - sem bater a língua no céu da boca.' }
             ]
         },
         {
@@ -274,13 +274,13 @@ export function renderVanskeligeLydePortugisiskView(container, navigateFn, extra
             badge: 'Foco 2',
             titleDa: '2. P / T / K med pust ("Papirtesten") vs. B / D / G',
             titlePt: '2. Explosão de ar em P / T / K («Teste do Papel») vs. B / D / G',
-            descDa: 'Portugisisk P, T og K (pão, tudo, café) er helt upustede — derfor hører danskere dem som B, D og G! Derudover må T ikke blive til [tʃ] før i (som brasiliansk "tia"). Brug tydeligt pust foran pære, tale, kaffe.',
-            descPt: 'Em português, <strong>P, T, K</strong> saem quase sem sopro de ar (<em>pão, tudo, café</em>). Já no dinamarquês, <strong>B, D, G</strong> no início da palavra NÃO vibram na garganta — a única diferença para P, T, K é o <strong>sopro forte de ar</strong>! Se você falar <em>pære, tale, kaffe</em> sem soltar ar, os dinamarqueses ouvem <em>bære, dale, gaffe</em>! (E atenção no Brasil: «ti» dinamarquês como <em>tid, til</em> nunca vira «tchi»!)',
+            descDa: 'Portugisisk P, T og K (pão, tudo, café) er helt upustede - derfor hører danskere dem som B, D og G! Derudover må T ikke blive til [tʃ] før i (som brasiliansk "tia"). Brug tydeligt pust foran pære, tale, kaffe.',
+            descPt: 'Em português, <strong>P, T, K</strong> saem quase sem sopro de ar (<em>pão, tudo, café</em>). Já no dinamarquês, <strong>B, D, G</strong> no início da palavra NÃO vibram na garganta - a única diferença para P, T, K é o <strong>sopro forte de ar</strong>! Se você falar <em>pære, tale, kaffe</em> sem soltar ar, os dinamarqueses ouvem <em>bære, dale, gaffe</em>! (E atenção no Brasil: «ti» dinamarquês como <em>tid, til</em> nunca vira «tchi»!)',
             optA: { label: '💨 Sopro forte: P, T, K', ex: 'pære, pande, tale, kaffe', words: ['pære', 'pande', 'tale', 'kaffe'] },
             optB: { label: '🤫 Sem sopro: B, D, G', ex: 'bære, bande, dale, gade', words: ['bære', 'bande', 'dale', 'gade'] },
             trickPt: '<strong>Teste do papel:</strong> Segure uma folha de papel a 3 cm da boca. Ao dizer <em><strong>p</strong>ære, <strong>t</strong>ale, <strong>k</strong>old</em>, o jato de ar deve balançar o papel! Ao dizer <em><strong>b</strong>ære, <strong>d</strong>ale, <strong>g</strong>ade</em>, o papel fica parado.',
             diagTitleA: 'P, T, K no início: explosão forte de ar faz o papel balançar!',
-            diagTitleB: 'B, D, G: calmos e sem sopro — o papel fica imóvel',
+            diagTitleB: 'B, D, G: calmos e sem sopro - o papel fica imóvel',
             diagSvg: (isTargetA) => isTargetA ? `
                 <svg viewBox="0 0 240 155" width="100%" height="155">
                     <circle cx="80" cy="82" r="22" fill="none" stroke="#475569" stroke-width="3"/>
@@ -294,7 +294,7 @@ export function renderVanskeligeLydePortugisiskView(container, navigateFn, extra
                     <circle cx="80" cy="82" r="22" fill="none" stroke="#475569" stroke-width="3"/>
                     <ellipse cx="56" cy="84" rx="7" ry="5" fill="#38bdf8"/>
                     <line x1="16" y1="45" x2="16" y2="120" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
-                    <text x="155" y="75" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="bold">Sem sopro — papel imóvel</text>
+                    <text x="155" y="75" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="bold">Sem sopro - papel imóvel</text>
                     <text x="155" y="95" text-anchor="middle" fill="#cbd5e1" font-size="11">bære • dale • gade</text>
                 </svg>`,
             minimalPairs: [
@@ -313,13 +313,13 @@ export function renderVanskeligeLydePortugisiskView(container, navigateFn, extra
             badge: 'Foco 3',
             titleDa: '3. Dansk svælg-R (ikke [h] eller tap) & rent dansk H (aldrig stumt)',
             titlePt: '3. O «R» fundo da garganta (não [h]) e o «H» pronunciado (não mudo!)',
-            descDa: 'I brasiliansk portugisisk lyder for-R/RR ofte som blødt [h] ("rato" ≈ "hato"), mens portugisisk H altid er stumt ("hora", "hoje"). På dansk er det omvendt: H i hej/hus skal pustes tydeligt, mens R i rød/ris laves dybt i svælget (som en krage) — og slut-r i mor/spiser smelter væk!',
+            descDa: 'I brasiliansk portugisisk lyder for-R/RR ofte som blødt [h] ("rato" ≈ "hato"), mens portugisisk H altid er stumt ("hora", "hoje"). På dansk er det omvendt: H i hej/hus skal pustes tydeligt, mens R i rød/ris laves dybt i svælget (som en krage) - og slut-r i mor/spiser smelter væk!',
             descPt: 'Atenção redobrada para evitar confusão entre R e H!<br>1) <strong>R dinamarquês inicial (<em>rød, ris</em>):</strong> No Brasil, o «r» inicial (como <em>rato</em>) muitas vezes soa suave como um [h]. Em dinamarquês NÃO é [h], nem o «r» vibrante de <em>caro</em>: é uma fricção bem no fundo da garganta (como um gargarejo suave). Já no final (<em>mor, spiser</em>), ele desaparece em uma vogal aberta!<br>2) <strong>H dinamarquês (<em>hej, hus, have</em>):</strong> Em português o H é sempre mudo (<em>hoje, hora</em>). Em dinamarquês, o H no início deve ser soprado claramente (exceto antes de v/j: <em>hvad, hjerte</em>)!',
             optA: { label: '🦅 R na garganta (rød, ris) & H soprado (hej)', ex: 'rød, ris, hej, hus', words: ['rød', 'ris', 'hej', 'hus'] },
             optB: { label: '🌊 R final derretido (mor, spiser) & hv- mudo', ex: 'mor, spiser, hvad, hvor', words: ['mor', 'bror', 'spiser', 'hvad'] },
             trickPt: '<strong>Dica prática:</strong> Em <em>hej</em> e <em>hus</em>, sopre o ar como no início do «r» de <em>rato</em> brasileiro! Mas em <em>rød</em> e <em>ris</em>, vá mais fundo na garganta (atrás da úvula). E nunca ponha som de R no fim de <em>spise<strong>r</strong></em> ou <em>mo<strong>r</strong></em>!',
             diagTitleA: 'R inicial: lá atrás na garganta (a ponta da língua fica parada embaixo)',
-            diagTitleB: 'R final (mor, spiser): não vira [h] nem [ɾ] — termina em vogal aberta',
+            diagTitleB: 'R final (mor, spiser): não vira [h] nem [ɾ] - termina em vogal aberta',
             diagSvg: (isTargetA) => isTargetA ? `
                 <svg viewBox="0 0 240 155" width="100%" height="155">
                     <path d="M 45 28 Q 95 16 145 28 Q 180 48 185 120" fill="none" stroke="#475569" stroke-width="3"/>
@@ -337,7 +337,7 @@ export function renderVanskeligeLydePortugisiskView(container, navigateFn, extra
             minimalPairs: [
                 { a: 'rød', b: 'hød', meanA: 'vermelho (R fundo na garganta)', meanB: 'com H soprado leve', ctxA: 'Jeg køber en rød cykel.', ctxB: 'R vibra na garganta; H é só ar puro.' },
                 { a: 'ris', b: 'is', meanA: 'arroz (R da garganta)', meanB: 'gelo / sorvete', ctxA: 'Vi spiser ris til aftensmad.', ctxB: 'Der er glat is på vejen.' },
-                { a: 'hus', b: 'us', meanA: 'casa (H soprado — não é mudo!)', meanB: 'sem o H inicial', ctxA: 'Vi bor i et stort hus.', ctxB: 'Em dinamarquês, o H de hus sempre tem som.' }
+                { a: 'hus', b: 'us', meanA: 'casa (H soprado - não é mudo!)', meanB: 'sem o H inicial', ctxA: 'Vi bor i et stort hus.', ctxB: 'Em dinamarquês, o H de hus sempre tem som.' }
             ],
             speechExercises: [
                 { text: 'Hej mor, vi spiser rød frugt og ris i vores hus.', targetWords: ['hej', 'mor', 'spiser', 'rød', 'ris', 'hus'], hintDa: 'Tydeligt pust på H i hej/hus, svælg-r i rød/ris, og blødt slut-r i mor/spiser.', hintPt: 'Sopre o H de hej/hus, faça R na garganta em rød/ris, e suavize o fim de mor/spiser.' }
@@ -384,10 +384,10 @@ export function renderVanskeligeLydePortugisiskView(container, navigateFn, extra
             titleDa: '5. Klynger (sk-, sp-) uden "es-" & rent slut-L / -S',
             titlePt: '5. Sem «es-» antes de sk-/sp-/st- + L e S limpos no final',
             descDa: 'Portugisisk sætter automatisk "e-" eller "i-" foran s + konsonant (skole → "eskole", spiser → "espiser"). Desuden bliver slut-L i brasiliansk portugisisk til [u/w] ("sol" → "sou"), og slut-S i europæisk portugisisk til "sh" ("lys" → "lysh")!',
-            descPt: 'Três armadilhas clássicas de quem fala português:<br>1) <strong>Sem «e-» no começo (<em>skole, spiser, stor</em>):</strong> Em português não existem palavras começando por <em>sk-, sp-, st-</em> (dizemos <em>escola, esporte</em>). Nunca diga *<em>eskole</em> nem *<em>espiser</em> — comece direto com o som da cobra <strong>sss-kole</strong>!<br>2) <strong>L no final (<em>kold, sol, sal</em>):</strong> No Brasil, o L final vira «u» (<em>Brasil → Brasiu</em>). Em dinamarquês, toque a ponta da língua atrás dos dentes de cima para o L existir!<br>3) <strong>S no final (<em>lys, spiser</em>):</strong> Em Portugal, o S final vira «sh» (<em>dois → doish</em>). Em dinamarquês, é sempre um «s» fino e limpo!',
+            descPt: 'Três armadilhas clássicas de quem fala português:<br>1) <strong>Sem «e-» no começo (<em>skole, spiser, stor</em>):</strong> Em português não existem palavras começando por <em>sk-, sp-, st-</em> (dizemos <em>escola, esporte</em>). Nunca diga *<em>eskole</em> nem *<em>espiser</em> - comece direto com o som da cobra <strong>sss-kole</strong>!<br>2) <strong>L no final (<em>kold, sol, sal</em>):</strong> No Brasil, o L final vira «u» (<em>Brasil → Brasiu</em>). Em dinamarquês, toque a ponta da língua atrás dos dentes de cima para o L existir!<br>3) <strong>S no final (<em>lys, spiser</em>):</strong> Em Portugal, o S final vira «sh» (<em>dois → doish</em>). Em dinamarquês, é sempre um «s» fino e limpo!',
             optA: { label: '🐍 Direto sss- + L/S limpos', ex: 'skole, spiser, kold, lys', words: ['skole', 'spiser', 'kold', 'lys'] },
             optB: { label: '🚫 Armadilha: "es-" / slut-[w] / slut-[ʃ]', ex: 'stor, stol, sol, hus', words: ['stor', 'stol', 'sol', 'hus'] },
-            trickPt: '<strong>Treino em 3 segundos:</strong> Antes de dizer <em><strong>s</strong>kole</em>, segure o «sssss» por 2 segundos e emende direto no «kole» (<em>ssss-kole</em> — zero «e» na frente!). Em <em>ko<strong>ld</strong> / so<strong>l</strong></em>, leve a língua ao céu da boca para não virar «kou / sou»!',
+            trickPt: '<strong>Treino em 3 segundos:</strong> Antes de dizer <em><strong>s</strong>kole</em>, segure o «sssss» por 2 segundos e emende direto no «kole» (<em>ssss-kole</em> - zero «e» na frente!). Em <em>ko<strong>ld</strong> / so<strong>l</strong></em>, leve a língua ao céu da boca para não virar «kou / sou»!',
             diagTitleA: 'sk-, sp- direto no S + ponta da língua tocando o céu da boca no L final',
             diagTitleB: 'Armadilha: inserir "e-" na frente (*eskole) ou virar o L em "u" (*sou)',
             diagSvg: (isTargetA) => isTargetA ? `
@@ -489,7 +489,7 @@ export function renderVanskeligeLydePortugisiskView(container, navigateFn, extra
         hero.innerHTML = `
             <div class="vlpt-hero-kicker">${isDa ? '🇵🇹 Treino especial de pronúncia dinamarquesa para falantes de português • Nível 2 (Trin 2)' : '🇵🇹 Treino especial de pronúncia dinamarquesa para falantes de português • Nível 2'}</div>
             <h1>${modData.titlePt}</h1>
-            <p>${isDa ? `${modData.titleDa} — ` : ''}Posição da boca e da língua, contraste auditivo e treino de fala no microfone</p>
+            <p>${isDa ? `${modData.titleDa} - ` : ''}Posição da boca e da língua, contraste auditivo e treino de fala no microfone</p>
         `;
         viewContainer.appendChild(hero);
 

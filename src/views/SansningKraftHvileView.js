@@ -809,14 +809,14 @@ export function renderSansningKraftHvileView(container, navigateFn, extraData = 
             <div class="contrast-split-stage" id="split-stage">
                 <!-- VENSTRE HALVDEL: KROPPENS KRAFT (LÆGGE, SÆTTE, STILLE) -->
                 <div class="stage-half left-half">
-                    <div class="stage-half-header warm">Venstre: Kroppens kraft — hånden flytter tingen</div>
+                    <div class="stage-half-header warm">Venstre: Kroppens kraft - hånden flytter tingen</div>
                     <img src="assets/sansning_kraft_hvile_venstre.jpg" alt="Kroppens kraft - Lægger, sætter, stiller" class="stage-half-img" />
                     <div id="left-hotspots-container"></div>
                 </div>
 
                 <!-- HØJRE HALVDEL: TINGENS HVILE (LIGGE, SIDDE, STÅ) -->
                 <div class="stage-half right-half">
-                    <div class="stage-half-header cool">Højre: Tingens hvile — tingen hviler i ro</div>
+                    <div class="stage-half-header cool">Højre: Tingens hvile - tingen hviler i ro</div>
                     <img src="assets/sansning_kraft_hvile_hoejre.jpg" alt="Tingens hvile - Ligger, sidder, står" class="stage-half-img" />
                     <div id="right-hotspots-container"></div>
                 </div>

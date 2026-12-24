@@ -2,7 +2,7 @@
  * GrantraeetVisualLab.js
  *
  * Visuelle forklaringskort (eventyr-billeder + ordløse SVG-diagrammer) til alle 3 dele af
- * H.C. Andersens "Grantræet" — 100 % billed-/diagram-dækning, nul ordopslag.
+ * H.C. Andersens "Grantræet" - 100 % billed-/diagram-dækning, nul ordopslag.
  */
 
 const ICON_TREE = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 5 11 9 11 4 18 20 18 15 11 19 11 12 2"/><line x1="12" y1="18" x2="12" y2="22"/></svg>`;
@@ -878,7 +878,7 @@ export const GRANTRAEET_VISUAL_NODES = [
         icon: ICON_SPEECH,
         chipLabel: 'stille',
         matchTokens: ['stille'],
-        leftTitle: 'Helt stille — ingen lyd',
+        leftTitle: 'Helt stille - ingen lyd',
         leftDiagramType: 'gr_stille_lyd_ring',
         vrimmelSpot: { x: 78, y: 68, radius: 13, label: 'Helt stille (lyd)' }
     },

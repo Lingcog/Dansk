@@ -416,7 +416,7 @@ export function renderSangEnebaerbuskView(container, navigateFn, extraData = {})
         }
 
         /* ----------------------------------------------------
-           TAB 2: 🎶 Syng med & Rytme (Tekst & Trykfordeling)
+           TAB 2: 🎶 Syng med & rytme (Tekst & trykfordeling)
            ---------------------------------------------------- */
         .song-lyrics-container {
             max-width: 900px;
@@ -645,7 +645,7 @@ export function renderSangEnebaerbuskView(container, navigateFn, extraData = {})
         .lq-opt-btn.wrong { background: rgba(239, 68, 68, 0.25) !important; border-color: #ef4444 !important; color: #f87171 !important; }
 
         /* ----------------------------------------------------
-           TAB 3: 🕵️ Ord-detektiv (Billedjagt på vrimlebilledet & Gåder)
+           TAB 3: 🕵️ Ord-detektiv (Billedjagt på vrimlebilledet & gåder)
            ---------------------------------------------------- */
         .det-submode-nav {
             display: flex;
@@ -909,7 +909,7 @@ export function renderSangEnebaerbuskView(container, navigateFn, extraData = {})
         .detective-next-btn:hover { background: #fbbf24; transform: scale(1.03); }
 
         /* ----------------------------------------------------
-           TAB 4: 🧱 Sætningsbygger & Pusleopgave (Ugens gøremål)
+           TAB 4: 🧱 Sætningsbygger & pusleopgave (Ugens gøremål)
            ---------------------------------------------------- */
         .builder-card {
             max-width: 920px;
@@ -1302,7 +1302,7 @@ export function renderSangEnebaerbuskView(container, navigateFn, extraData = {})
         .word-color-objekt { color: #38bdf8; }
 
         /* ----------------------------------------------------
-           TAB 5: ⏳ Dengang og nu (Værdighed & Parringsøvelser)
+           TAB 5: ⏳ Dengang og nu (Værdighed & parringsøvelser)
            ---------------------------------------------------- */
         .history-card {
             max-width: 900px;
@@ -2149,7 +2149,7 @@ export function renderSangEnebaerbuskView(container, navigateFn, extraData = {})
     const hero = document.createElement('div');
     hero.className = 'hero-song-header';
     hero.innerHTML = `
-        <div class="hero-song-badge">${t('sange_hero_badge', 'Danske sange & Hverdagsliv (DU1, modul 4)').replace(/^🎵\s*/, '')}</div>
+        <div class="hero-song-badge">${t('sange_hero_badge', 'Danske sange & hverdagsliv (DU1, modul 4)').replace(/^🎵\s*/, '')}</div>
         <h1>${t('sange_hero_title', 'Så går vi rundt om en enebærbusk')}</h1>
         <p>${t('sange_hero_desc', 'Dansk sang om husarbejde på ugens dage.')}</p>
     `;
@@ -2170,10 +2170,10 @@ export function renderSangEnebaerbuskView(container, navigateFn, extraData = {})
 
     const tabsData = [
         { id: 'tab_vrimmel', icon: monoSvgs.image, label: t('sange_tab_vrimmel', '1. Vrimlebillede') },
-        { id: 'tab_sang', icon: monoSvgs.music, label: t('sange_tab_sang', '2. Syng med & Rytme') },
+        { id: 'tab_sang', icon: monoSvgs.music, label: t('sange_tab_sang', '2. Syng med & rytme') },
         { id: 'tab_detektiv', icon: monoSvgs.search, label: t('sange_tab_detektiv', isEn ? '3. Word Detective (Find Objects)' : '3. Ord-detektiv (Billedjagt)') },
-        { id: 'tab_saetning', icon: monoSvgs.puzzle, label: t('sange_tab_saetning', '4. Sætningsbygger & Puslespil') },
-        { id: 'tab_udvikling', icon: monoSvgs.home, label: t('sange_tab_udvikling', '5. Ugens husarbejde & Parring') },
+        { id: 'tab_saetning', icon: monoSvgs.puzzle, label: t('sange_tab_saetning', '4. Sætningsbygger & puslespil') },
+        { id: 'tab_udvikling', icon: monoSvgs.home, label: t('sange_tab_udvikling', '5. Ugens husarbejde & parring') },
         { id: 'tab_andet_husarbejde', icon: monoSvgs.chores, label: t('sange_tab_andet_husarbejde', '6. Andet husarbejde') }
     ];
 
@@ -4449,7 +4449,7 @@ export function renderSangEnebaerbuskView(container, navigateFn, extraData = {})
             num: 16,
             id: 'toerre_bord_af',
             room: 'spisestue_entre',
-            roomLabel: 'Spisestue & Entré',
+            roomLabel: 'Spisestue & entré',
             handling: 'at tørre bordet af',
             forms: 'tørrer af · tørrede af · har tørret af',
             redskaber: 'en klud, et spisebord',
@@ -4461,7 +4461,7 @@ export function renderSangEnebaerbuskView(container, navigateFn, extraData = {})
             num: 17,
             id: 'daekke_bord',
             room: 'spisestue_entre',
-            roomLabel: 'Spisestue & Entré',
+            roomLabel: 'Spisestue & entré',
             handling: 'at dække bord',
             forms: 'dækker · dækkede · har dækket',
             redskaber: 'tallerkener, glas, bestik',
@@ -4473,7 +4473,7 @@ export function renderSangEnebaerbuskView(container, navigateFn, extraData = {})
             num: 18,
             id: 'fodre_dyr',
             room: 'spisestue_entre',
-            roomLabel: 'Spisestue & Entré',
+            roomLabel: 'Spisestue & entré',
             handling: 'at fodre hunden og katten',
             forms: 'fodrer · fodrede · har fodret',
             redskaber: 'en madskål, dyremad',
@@ -4485,7 +4485,7 @@ export function renderSangEnebaerbuskView(container, navigateFn, extraData = {})
             num: 19,
             id: 'feje_gulv',
             room: 'spisestue_entre',
-            roomLabel: 'Spisestue & Entré',
+            roomLabel: 'Spisestue & entré',
             handling: 'at feje gulvet',
             forms: 'fejer · fejede · har fejet',
             redskaber: 'en kost, en fejebakke',
@@ -4497,7 +4497,7 @@ export function renderSangEnebaerbuskView(container, navigateFn, extraData = {})
             num: 20,
             id: 'baere_skrald_ud',
             room: 'spisestue_entre',
-            roomLabel: 'Spisestue & Entré',
+            roomLabel: 'Spisestue & entré',
             handling: 'at sortere affald og bære skrald ud',
             forms: 'bærer ud · bar ud · har båret ud',
             redskaber: 'en skraldepose, affaldsspande',
@@ -4560,7 +4560,7 @@ export function renderSangEnebaerbuskView(container, navigateFn, extraData = {})
         <button class="vrimmel-filter-btn" data-room="badevaerelse">${t('ah_room_badevaerelse', 'Badeværelse (2)')}</button>
         <button class="vrimmel-filter-btn" data-room="stue">${t('ah_room_stue', 'Stue (4)')}</button>
         <button class="vrimmel-filter-btn" data-room="koekken">${t('ah_room_koekken', 'Køkken (5)')}</button>
-        <button class="vrimmel-filter-btn" data-room="spisestue_entre">${t('ah_room_spisestue_entre', 'Spisestue & Entré (5)')}</button>
+        <button class="vrimmel-filter-btn" data-room="spisestue_entre">${t('ah_room_spisestue_entre', 'Spisestue & entré (5)')}</button>
     `;
     ahControlBar.appendChild(ahFilterGroup);
 

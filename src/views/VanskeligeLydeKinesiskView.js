@@ -1374,7 +1374,7 @@ export function renderVanskeligeLydeKinesiskView(container, navigateFn, extraDat
                     svg: generateFrontalMirrorSvg(target),
                     notes: isL
                         ? '<strong>照镜子观察两侧嘴角：</strong><br>舌尖顶在中间上门牙后方，但<strong>舌头两侧完全放松下垂</strong>。脸颊两侧留出两条宽敞的通道，气流从左右嘴角自由吹出。即使捏住鼻子，L 音也 100% 保持不变！'
-                        : '<strong>N 音正面镜子视角：</strong><br>舌头贴满整个上牙弓前部，口腔被严密密封——嘴角一丝气流也漏不出来。所有气流都被压入鼻腔。如果捏住鼻子，声音会瞬间卡住中断！'
+                        : '<strong>N 音正面镜子视角：</strong><br>舌头贴满整个上牙弓前部，口腔被严密密封 - 嘴角一丝气流也漏不出来。所有气流都被压入鼻腔。如果捏住鼻子，声音会瞬间卡住中断！'
                 };
             },
             pinchCardHtml: `
@@ -1514,13 +1514,13 @@ export function renderVanskeligeLydeKinesiskView(container, navigateFn, extraDat
             ],
             speechExercises: [
                 { text: 'Mads spiser varm mad', targetSound: 'ð', type: 'alliteration', targetWords: ['mads', 'spiser', 'mad'], hintDa: 'Lad tungespidsen hvile fladt mod bagsiden af undertænderne – rør aldrig ganen i "Mads" og "mad"!', hintZh: '“Mads” 和 “mad”：舌尖牢牢压在下齿背，不可上翘碰上牙！' },
-                { text: 'Gitte går på gaden', targetSound: 'ð', type: 'alliteration', targetWords: ['gitte', 'går', 'gaden'], hintDa: 'Gaden — en blød, glidende lyd midt i ordet, uden at tungen støder mod overmunden.', hintZh: '“gaden” 词中的软 d：平滑过渡，切勿发出硬磕牙的撞击声。' },
-                { text: 'Vi bager hvidt brød', targetSound: 'ð', type: 'alliteration', targetWords: ['bager', 'hvidt', 'brød'], hintDa: 'Hvidt og brød — hold tungen nede i bunden af munden, så du ikke kommer til at sige "brøl"!', hintZh: '“hvidt” 和 “brød”：两处软 d，绝不能读成 “brøl” 边音！' },
-                { text: 'En rød båd sejler', targetSound: 'ð', type: 'alliteration', targetWords: ['rød', 'båd', 'sejler'], hintDa: 'Rød og båd — lad luften glide blidt ud, mens tungen hviler bag undertænderne.', hintZh: '“rød” 和 “båd”：轻柔送气，下齿背固舌。' },
-                { text: 'Mads vil gerne bade', targetSound: 'ð', type: 'alliteration', targetWords: ['mads', 'gerne', 'bade'], hintDa: 'Mads og bade — slap af i tungen bag undertænderne.', hintZh: '“bade”：双唇微开，舌头贴于下齿背。' },
+                { text: 'Gitte går på gaden', targetSound: 'ð', type: 'alliteration', targetWords: ['gitte', 'går', 'gaden'], hintDa: 'Gaden - en blød, glidende lyd midt i ordet, uden at tungen støder mod overmunden.', hintZh: '“gaden” 词中的软 d：平滑过渡，切勿发出硬磕牙的撞击声。' },
+                { text: 'Vi bager hvidt brød', targetSound: 'ð', type: 'alliteration', targetWords: ['bager', 'hvidt', 'brød'], hintDa: 'Hvidt og brød - hold tungen nede i bunden af munden, så du ikke kommer til at sige "brøl"!', hintZh: '“hvidt” 和 “brød”：两处软 d，绝不能读成 “brøl” 边音！' },
+                { text: 'En rød båd sejler', targetSound: 'ð', type: 'alliteration', targetWords: ['rød', 'båd', 'sejler'], hintDa: 'Rød og båd - lad luften glide blidt ud, mens tungen hviler bag undertænderne.', hintZh: '“rød” 和 “båd”：轻柔送气，下齿背固舌。' },
+                { text: 'Mads vil gerne bade', targetSound: 'ð', type: 'alliteration', targetWords: ['mads', 'gerne', 'bade'], hintDa: 'Mads og bade - slap af i tungen bag undertænderne.', hintZh: '“bade”：双唇微开，舌头贴于下齿背。' },
                 { text: 'Sid ned og hvil dig', targetSound: 'contrast', type: 'contrast', targetWords: ['sid', 'hvil'], hintDa: 'Skift op og ned: I "sid" skal tungen hvile bag undertænderne; i "hvil" skal tungen op bag overmunden!', hintZh: '上下换位：“sid” 软 d（舌头向下）切换到 “hvil” 边音 L（舌尖向上）！' },
-                { text: 'Hunden bider i maden', targetSound: 'ð', type: 'alliteration', targetWords: ['hunden', 'bider', 'maden'], hintDa: 'Bider og maden — to bløde glidelyde i træk med tungen fladt i bunden.', hintZh: '“bider” 与 “maden”：连贯的两个软 d 发音。' },
-                { text: 'Maler maden rød og hvid', targetSound: 'contrast', type: 'contrast', targetWords: ['maler', 'maden', 'rød', 'hvid'], hintDa: 'Maler maden rød og hvid — pas på! I "maler" skal tungen op bag overmunden, men i "maden rød og hvid" skal tungen straks ned og hvile bag undertænderne!', hintZh: '终极挑战：Maler（舌头向上 L）紧接3个软 d 单词（maden rød hvid，舌尖贴紧下齿背）！' }
+                { text: 'Hunden bider i maden', targetSound: 'ð', type: 'alliteration', targetWords: ['hunden', 'bider', 'maden'], hintDa: 'Bider og maden - to bløde glidelyde i træk med tungen fladt i bunden.', hintZh: '“bider” 与 “maden”：连贯的两个软 d 发音。' },
+                { text: 'Maler maden rød og hvid', targetSound: 'contrast', type: 'contrast', targetWords: ['maler', 'maden', 'rød', 'hvid'], hintDa: 'Maler maden rød og hvid - pas på! I "maler" skal tungen op bag overmunden, men i "maden rød og hvid" skal tungen straks ned og hvile bag undertænderne!', hintZh: '终极挑战：Maler（舌头向上 L）紧接3个软 d 单词（maden rød hvid，舌尖贴紧下齿背）！' }
             ]
         },
 
@@ -1541,7 +1541,7 @@ export function renderVanskeligeLydeKinesiskView(container, navigateFn, extraDat
                     tagStyle: isDanishR ? 'background:rgba(250,204,21,0.2); color:#facc15;' : 'background:rgba(239,68,68,0.2); color:#f87171;',
                     svg: generateSagittalDanskRSvg(target),
                     notes: isDanishR
-                        ? '<strong>就在喉咙最深处——像乌鸦叫 “kraa” 一样！</strong><br>声音在喉咙最深处发出，就像乌鸦沙哑地叫 <em>“kraa... kraa...”</em>，或者像干漱口时的轻柔摩擦声。<strong>舌尖完全平放、像在嘴底睡觉一样</strong>——不要触碰任何地方！'
+                        ? '<strong>就在喉咙最深处 - 像乌鸦叫 “kraa” 一样！</strong><br>声音在喉咙最深处发出，就像乌鸦沙哑地叫 <em>“kraa... kraa...”</em>，或者像干漱口时的轻柔摩擦声。<strong>舌尖完全平放、像在嘴底睡觉一样</strong> - 不要触碰任何地方！'
                         : '<strong>切忌把舌尖向上卷起：</strong><br>在汉语普通话（如 <em>rén</em> 人、<em>rì</em> 日）中，舌尖会向上卷向硬腭。但在丹麦语中，舌头必须完全放平！一旦卷舌，真正的深喉 r 音就会消失。'
                 };
             },
@@ -1563,7 +1563,7 @@ export function renderVanskeligeLydeKinesiskView(container, navigateFn, extraDat
                     <span>实用自检绝招：乌鸦叫与干漱口测试法（一秒找到喉咙发音点）</span>
                 </div>
                 <div class="vlk-pinch-body">
-                    发力点就在喉咙最深处——像乌鸦叫 “kraa-kraa”，或者像干漱口一样轻柔振动！
+                    发力点就在喉咙最深处 - 像乌鸦叫 “kraa-kraa”，或者像干漱口一样轻柔振动！
                 </div>
                 <div class="vlk-pinch-grid">
                     <div class="vlk-pinch-item">
@@ -1602,11 +1602,11 @@ export function renderVanskeligeLydeKinesiskView(container, navigateFn, extraDat
             ],
             speechExercises: [
                 { text: 'Rikke rider på hesten', targetSound: 'ʁ', type: 'alliteration', targetWords: ['rikke', 'rider', 'hesten'], hintDa: 'Helt nede bagerst i halsen – som når en krage skriger kraa! Lad tungespidsen sove fladt nede i munden i "Rikke rider på hesten".', hintZh: '像乌鸦叫声一样在喉咙深处发音：Rikke rider，舌尖完全放平。' },
-                { text: 'Rene roser i regnen', targetSound: 'ʁ', type: 'alliteration', targetWords: ['rene', 'roser', 'regnen'], hintDa: '3 × r dybt i halsen: Rene, roser, regnen — ingen opad-krøllet tunge som i kinesisk "rén"!', hintZh: '连续三个深喉 r 音（Rene - roser - regnen）：舌尖平放放松，深喉送气。' },
+                { text: 'Rene roser i regnen', targetSound: 'ʁ', type: 'alliteration', targetWords: ['rene', 'roser', 'regnen'], hintDa: '3 × r dybt i halsen: Rene, roser, regnen - ingen opad-krøllet tunge som i kinesisk "rén"!', hintZh: '连续三个深喉 r 音（Rene - roser - regnen）：舌尖平放放松，深喉送气。' },
                 { text: 'Rune ringer til Rita', targetSound: 'ʁ', type: 'alliteration', targetWords: ['rune', 'ringer', 'rita'], hintDa: 'Tre r-lyde i træk dybt i halsen: Rune ringer til Rita.', hintZh: '深喉乌鸦发音挑战（Rune - ringer - Rita）。' },
                 { text: 'Lasse og Rikke løber', targetSound: 'contrast', type: 'contrast', targetWords: ['lasse', 'rikke', 'løber'], hintDa: 'Skift fra forsiden til halsen: "Lasse" laves foran bag fortænderne, mens "Rikke" laves dybt i halsen som kragen!', hintZh: '前后换位：Lasse（门牙后 L）➔ Rikke（深喉 r）➔ løber（门牙后 L）！' },
-                { text: 'Røde ræve i skoven', targetSound: 'ʁ', type: 'alliteration', targetWords: ['røde', 'ræve', 'skoven'], hintDa: 'Røde ræve — mærk den hæse kragelyd dybt i halsen ved begge ord.', hintZh: 'Røde ræve：喉咙深处微弱摩擦，舌头平放。' },
-                { text: 'Rene river græsset', targetSound: 'ʁ', type: 'alliteration', targetWords: ['rene', 'river', 'græsset'], hintDa: 'Rene river græsset — lad halsen lave arbejdet, mens tungen hviler fladt.', hintZh: 'Rene river：深喉自然发力，切勿卷舌。' },
+                { text: 'Røde ræve i skoven', targetSound: 'ʁ', type: 'alliteration', targetWords: ['røde', 'ræve', 'skoven'], hintDa: 'Røde ræve - mærk den hæse kragelyd dybt i halsen ved begge ord.', hintZh: 'Røde ræve：喉咙深处微弱摩擦，舌头平放。' },
+                { text: 'Rene river græsset', targetSound: 'ʁ', type: 'alliteration', targetWords: ['rene', 'river', 'græsset'], hintDa: 'Rene river græsset - lad halsen lave arbejdet, mens tungen hviler fladt.', hintZh: 'Rene river：深喉自然发力，切勿卷舌。' },
                 { text: 'Rasmus vil gerne rive', targetSound: 'contrast', type: 'contrast', targetWords: ['rasmus', 'rive'], hintDa: 'Skift hurtigt: Kragelyd dybt i halsen i "rive", men tungen op bag overmunden i "live"!', hintZh: '深喉与前门牙对比练习。' },
                 { text: 'Ride en tur på hesten', targetSound: 'contrast', type: 'contrast', targetWords: ['ride'], hintDa: 'Skift hurtigt: Kragelyd dybt i halsen i "ride", men tungen op bag overmunden i "lide"!', hintZh: '深喉 r 与前门牙 l 辨析。' }
             ]
@@ -1693,10 +1693,10 @@ export function renderVanskeligeLydeKinesiskView(container, navigateFn, extraDat
                 { text: 'Husk en fast aftale', targetSound: 'cluster', type: 'cluster', targetWords: ['husk', 'fast', 'aftale'], hintDa: 'Flere hårde lyde i træk til sidst (-sk og -st), som skal lukkes brat, som at smække en dør: Husk en fast aftale!', hintZh: 'husk (-sk) 与 fast (-st)：手掌阻风，瞬间断音。' },
                 { text: 'Frisk frugt til frokost', targetSound: 'cluster', type: 'cluster', targetWords: ['frisk', 'frugt', 'frokost'], hintDa: 'Tre ord i træk med skarp afslutning: Frisk - frugt - frokost! Smæk døren i ved hvert ord.', hintZh: '三词连环词尾挑战（frisk - frugt - frokost）！' },
                 { text: 'Kold vind og lyst vejr', targetSound: 'contrast', type: 'contrast', targetWords: ['kold', 'lyst'], hintDa: 'Kontrast: "Kold" slutter blødt med tungen i siderne; "lyst" lukkes brat med tænderne som en smækket dør!', hintZh: '单辅音 kold 与复合收音 lyst 切换对比。' },
-                { text: 'Katten sidder helt fast', targetSound: 'cluster', type: 'cluster', targetWords: ['helt', 'fast'], hintDa: 'Helt og fast — luk lyden brat og kontant ved begge ord!', hintZh: '“helt” (-lt) 与 “fast” (-st)：干脆利落收声。' },
-                { text: 'Kom lidt salt på ægget', targetSound: 'cluster', type: 'cluster', targetWords: ['salt', 'ægget'], hintDa: 'Kom lidt salt på ægget — "salt" lukkes brat med tungen mod fortænderne.', hintZh: '“salt”：在门牙后形成短暂停顿切断。' },
-                { text: 'En rigtig god fest i aften', targetSound: 'cluster', type: 'cluster', targetWords: ['rigtig', 'fest', 'aften'], hintDa: 'Fest i aften — smæk døren i ved "-st" i fest.', hintZh: '“fest”：牙关紧闭，气流骤停。' },
-                { text: 'Læs en kort tekst højt', targetSound: 'cluster', type: 'cluster', targetWords: ['kort', 'tekst', 'højt'], hintDa: 'Kort tekst højt — to hårde afslutninger i træk (-rt og -kst): stands luften med det samme!', hintZh: '高难度复合词尾：“kort” (-rt) 与 “tekst” (-kst)！' }
+                { text: 'Katten sidder helt fast', targetSound: 'cluster', type: 'cluster', targetWords: ['helt', 'fast'], hintDa: 'Helt og fast - luk lyden brat og kontant ved begge ord!', hintZh: '“helt” (-lt) 与 “fast” (-st)：干脆利落收声。' },
+                { text: 'Kom lidt salt på ægget', targetSound: 'cluster', type: 'cluster', targetWords: ['salt', 'ægget'], hintDa: 'Kom lidt salt på ægget - "salt" lukkes brat med tungen mod fortænderne.', hintZh: '“salt”：在门牙后形成短暂停顿切断。' },
+                { text: 'En rigtig god fest i aften', targetSound: 'cluster', type: 'cluster', targetWords: ['rigtig', 'fest', 'aften'], hintDa: 'Fest i aften - smæk døren i ved "-st" i fest.', hintZh: '“fest”：牙关紧闭，气流骤停。' },
+                { text: 'Læs en kort tekst højt', targetSound: 'cluster', type: 'cluster', targetWords: ['kort', 'tekst', 'højt'], hintDa: 'Kort tekst højt - to hårde afslutninger i træk (-rt og -kst): stands luften med det samme!', hintZh: '高难度复合词尾：“kort” (-rt) 与 “tekst” (-kst)！' }
             ]
         },
 
@@ -1724,7 +1724,7 @@ export function renderVanskeligeLydeKinesiskView(container, navigateFn, extraDat
             diagCard2: (target) => {
                 const isSilentD = target === 'silent_d';
                 return {
-                    title: isSilentD ? '视角 2：对比——眼睛看到的 vs. 嘴巴读出来的' : '视角 2：kage（g 融化成柔和元音）',
+                    title: isSilentD ? '视角 2：对比 - 眼睛看到的 vs. 嘴巴读出来的' : '视角 2：kage（g 融化成柔和元音）',
                     tag: isSilentD ? '拼写：mand ➔ 实际发音：[mænˀ]' : '绝无硬“哥”音 • 滑读作 [kæːɪ]',
                     tagStyle: 'background:rgba(168,85,247,0.2); color:#c084fc;',
                     svg: generateVisualSilentTextSvg(target),
@@ -1770,23 +1770,23 @@ export function renderVanskeligeLydeKinesiskView(container, navigateFn, extraDat
                 </div>
             `,
             minimalPairs: [
-                { l: 'mand', n: 'mande', contextL: 'En flink mand', contextN: 'Mande sig op', meanL_zh: '男人（mand [mænˀ] — d 不发音）', meanN_zh: '鼓起勇气（mande sig op）' },
-                { l: 'vand', n: 'vane', contextL: 'Drik koldt vand', contextN: 'En god vane', meanL_zh: '水（vand [vænˀ] — d 不发音）', meanN_zh: '习惯（vane）' },
-                { l: 'land', n: 'lån', contextL: 'Danmark er et dejligt land', contextN: 'Optage et lån', meanL_zh: '国家/陆地（land [lænˀ] — d 不发音）', meanN_zh: '贷款（lån）' },
-                { l: 'kage', n: 'kat', contextL: 'Spise en sød kage', contextN: 'En lille kat', meanL_zh: '蛋糕（kage [kæːɪ] — g 融化成元音）', meanN_zh: '猫（kat [kæd]）' },
-                { l: 'hvad', n: 'fad', contextL: 'Hvad siger du?', contextN: 'Et stort fad mad', meanL_zh: '什么（hvad [væð] — h 不发音）', meanN_zh: '大盘子（fad [fæð]）' },
-                { l: 'hjem', n: 'gem', contextL: 'Gå hjem nu', contextN: 'Gem dine penge', meanL_zh: '家/回家（hjem [jɛm] — h 不发音）', meanN_zh: '藏起来（gem [gɛm]）' },
-                { l: 'godt', n: 'god', contextL: 'Det smager rigtig godt', contextN: 'En god ven', meanL_zh: '好（godt [gʌd] — d 不发音，仅读 t）', meanN_zh: '好的（god [goːð] — 软 d）' },
-                { l: 'finde', n: 'fiske', contextL: 'Vi vil finde vejen', contextN: 'Fiske i søen', meanL_zh: '寻找/找到（finde [fenə] — d 不发音）', meanN_zh: '钓鱼（fiske）' }
+                { l: 'mand', n: 'mande', contextL: 'En flink mand', contextN: 'Mande sig op', meanL_zh: '男人（mand [mænˀ] - d 不发音）', meanN_zh: '鼓起勇气（mande sig op）' },
+                { l: 'vand', n: 'vane', contextL: 'Drik koldt vand', contextN: 'En god vane', meanL_zh: '水（vand [vænˀ] - d 不发音）', meanN_zh: '习惯（vane）' },
+                { l: 'land', n: 'lån', contextL: 'Danmark er et dejligt land', contextN: 'Optage et lån', meanL_zh: '国家/陆地（land [lænˀ] - d 不发音）', meanN_zh: '贷款（lån）' },
+                { l: 'kage', n: 'kat', contextL: 'Spise en sød kage', contextN: 'En lille kat', meanL_zh: '蛋糕（kage [kæːɪ] - g 融化成元音）', meanN_zh: '猫（kat [kæd]）' },
+                { l: 'hvad', n: 'fad', contextL: 'Hvad siger du?', contextN: 'Et stort fad mad', meanL_zh: '什么（hvad [væð] - h 不发音）', meanN_zh: '大盘子（fad [fæð]）' },
+                { l: 'hjem', n: 'gem', contextL: 'Gå hjem nu', contextN: 'Gem dine penge', meanL_zh: '家/回家（hjem [jɛm] - h 不发音）', meanN_zh: '藏起来（gem [gɛm]）' },
+                { l: 'godt', n: 'god', contextL: 'Det smager rigtig godt', contextN: 'En god ven', meanL_zh: '好（godt [gʌd] - d 不发音，仅读 t）', meanN_zh: '好的（god [goːð] - 软 d）' },
+                { l: 'finde', n: 'fiske', contextL: 'Vi vil finde vejen', contextN: 'Fiske i søen', meanL_zh: '寻找/找到（finde [fenə] - d 不发音）', meanN_zh: '钓鱼（fiske）' }
             ],
             speechExercises: [
                 { text: 'Manden spiser en kage', targetSound: 'silent', type: 'silent', targetWords: ['manden', 'kage'], hintDa: 'Stumt d i "manden" (sig "mannen") og intet hårdt g i "kage" (sig "kæ-ie")!', hintZh: 'manden 里的 d 完全不发音（读 mannen）；kage 里的 g 融化成元音（绝无硬 g）！' },
                 { text: 'Hvad hedder du egentlig', targetSound: 'silent', type: 'silent', targetWords: ['hvad', 'egentlig'], hintDa: 'Hvad: h er helt stumt, start direkte på v! Egentlig: g er stumt.', hintZh: '“hvad” 的 h 彻底隐形，直接读 vad！“egentlig” 的 g 也是不发音的！' },
                 { text: 'Et koldt glas vand', targetSound: 'silent', type: 'silent', targetWords: ['koldt', 'vand'], hintDa: 'Vand: d er helt stumt! Sig "van". I "koldt" smækker du døren på t.', hintZh: '“vand” 里的 d 是哑巴，只念 van！千万别念成 van-de！' },
-                { text: 'Hvor er dit hjem', targetSound: 'silent', type: 'silent', targetWords: ['hvor', 'hjem'], hintDa: 'Hvor og hjem — begge ord starter med stumt h: sig "vor" og "jem"!', hintZh: '“hvor” 和 “hjem” 的首字母 h 都是不发音的：直接读 vor 和 jem！' },
+                { text: 'Hvor er dit hjem', targetSound: 'silent', type: 'silent', targetWords: ['hvor', 'hjem'], hintDa: 'Hvor og hjem - begge ord starter med stumt h: sig "vor" og "jem"!', hintZh: '“hvor” 和 “hjem” 的首字母 h 都是不发音的：直接读 vor 和 jem！' },
                 { text: 'Det smager rigtig godt', targetSound: 'silent', type: 'silent', targetWords: ['smager', 'godt'], hintDa: 'Smager: g er blødt og glider. Godt: d er stumt, afsluttes rent på t!', hintZh: '“smager” 的 g 变成滑音；“godt” 里的 d 完全不发音，只发 t 的顿音！' },
-                { text: 'Vi skal finde en god plads', targetSound: 'silent', type: 'silent', targetWords: ['finde', 'plads'], hintDa: 'Finde (sig "finne" — d er stumt!) og plads (d er stumt!).', hintZh: '“finde” 读作 finne（d 隐形）；“plads” 的 d 也是不发音的！' },
-                { text: 'Børnene leger i haven', targetSound: 'silent', type: 'silent', targetWords: ['leger', 'haven'], hintDa: 'Leger og haven — intet hårdt g i "leger" (sig "le-er") og v er blødt.', hintZh: '“leger” 里的 g 消失融化（读 le-er），绝不是“le-ge”！' },
+                { text: 'Vi skal finde en god plads', targetSound: 'silent', type: 'silent', targetWords: ['finde', 'plads'], hintDa: 'Finde (sig "finne" - d er stumt!) og plads (d er stumt!).', hintZh: '“finde” 读作 finne（d 隐形）；“plads” 的 d 也是不发音的！' },
+                { text: 'Børnene leger i haven', targetSound: 'silent', type: 'silent', targetWords: ['leger', 'haven'], hintDa: 'Leger og haven - intet hårdt g i "leger" (sig "le-er") og v er blødt.', hintZh: '“leger” 里的 g 消失融化（读 le-er），绝不是“le-ge”！' },
                 { text: 'Manden tager bussen hjem', targetSound: 'silent', type: 'silent', targetWords: ['manden', 'tager', 'hjem'], hintDa: 'Tre stumme lyde: "manden" (uden d), "tager" (uden g, sig "ta-er"), "hjem" (uden h)!', hintZh: '连环不发音挑战：manden（无 d）+ tager（无 g）+ hjem（无 h）！' }
             ]
         }
@@ -2297,7 +2297,7 @@ export function renderVanskeligeLydeKinesiskView(container, navigateFn, extraDat
                     <path d="M 190 240 Q 215 220 240 200 L 235 225 Q 210 245 190 240 Z" fill="#38bdf8" opacity="0.85"/>
                     <text x="285" y="165" fill="#38bdf8" font-size="11.5" font-weight="bold" text-anchor="middle">直接从 V 开始读 ➔</text>
                     <text x="285" y="183" fill="#cbd5e1" font-size="10" text-anchor="middle">完全没有 h 气音</text>
-                    <text x="180" y="250" fill="#38bdf8" font-size="11.5" font-weight="bold" text-anchor="middle">"hvad" 读作 [væð] ——彻底忽略 h！</text>
+                    <text x="180" y="250" fill="#38bdf8" font-size="11.5" font-weight="bold" text-anchor="middle">"hvad" 读作 [væð] - 彻底忽略 h！</text>
                 `}
 
                 <rect x="15" y="15" width="142" height="24" rx="6" fill="#1e293b" stroke="#c084fc" stroke-width="1.5"/>
@@ -2359,7 +2359,7 @@ export function renderVanskeligeLydeKinesiskView(container, navigateFn, extraDat
                     <rect x="75" y="180" width="210" height="45" rx="10" fill="rgba(34,197,94,0.15)" stroke="#4ade80" stroke-width="2"/>
                     <text x="180" y="210" fill="#4ade80" font-size="22" font-weight="900" text-anchor="middle">[ k æ ː ɪ ]</text>
 
-                    <text x="180" y="255" fill="#cbd5e1" font-size="11" text-anchor="middle">✅ g 融化成柔和元音——绝不要发出喉咙里的硬“哥 (ge)”！</text>
+                    <text x="180" y="255" fill="#cbd5e1" font-size="11" text-anchor="middle">✅ g 融化成柔和元音 - 绝不要发出喉咙里的硬“哥 (ge)”！</text>
                 `}
 
                 <rect x="15" y="15" width="142" height="24" rx="6" fill="#1e293b" stroke="#c084fc" stroke-width="1.5"/>
@@ -2460,7 +2460,7 @@ export function renderVanskeligeLydeKinesiskView(container, navigateFn, extraDat
             <div class="vlk-tabs-nav">
                 <button type="button" class="vlk-tab-btn ${activeTab === 'principles' ? 'active' : ''}" id="tab-btn-principles">
                     <span>👄</span>
-                    <span>${isDa ? '1. 口型与发音要诀 Mundstilling & Princip' : '1. 口型与发音要诀'}</span>
+                    <span>${isDa ? '1. 口型与发音要诀 Mundstilling & princip' : '1. 口型与发音要诀'}</span>
                 </button>
                 <button type="button" class="vlk-tab-btn ${activeTab === 'pairs' ? 'active' : ''}" id="tab-btn-pairs">
                     <span>🎧</span>

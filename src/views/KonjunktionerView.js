@@ -167,7 +167,7 @@ export function renderKonjunktionerView(container, navigateFn, extraData = {}) {
             x: 84,
             y: 20,
             meaning: 'Valg / alternativ (A eller B)',
-            sceneDesc: 'Baristaen i "Kaffe & Hygge" holder en kaffekop i den ene hånd og en tekande i den anden.',
+            sceneDesc: 'Baristaen i "Kaffe & hygge" holder en kaffekop i den ene hånd og en tekande i den anden.',
             sentence: 'Vil du have kaffe, eller foretrækker du te?',
             contextSentence: 'Vil du gerne have en friskbrygget kop kaffe, eller vil du hellere drikke grøn te?',
             ruleHint: 'Giver et valg mellem to muligheder. Binder ord eller helsætninger sammen uden at ændre ordstillingen.',
@@ -335,7 +335,7 @@ export function renderKonjunktionerView(container, navigateFn, extraData = {}) {
             id: 'naar',
             word: 'når',
             category: 'ledsaetning_tid',
-            clauseType: 'Ledsætningskonjunktion (Tid: Nutid, Fremtid & Vane)',
+            clauseType: 'Ledsætningskonjunktion (Tid: Nutid, Fremtid & vane)',
             x: 63,
             y: 38,
             meaning: 'Hver gang (vane) ELLER i fremtiden ("when")',
@@ -1165,7 +1165,7 @@ export function renderKonjunktionerView(container, navigateFn, extraData = {}) {
             color: white;
         }
 
-        /* Detektiven & Quizzer */
+        /* Detektiven & quizzer */
         .detektiv-container {
             background: var(--konj-surface);
             border-radius: 20px;
@@ -3029,7 +3029,7 @@ export function renderKonjunktionerView(container, navigateFn, extraData = {}) {
                 <div class="special-rule-card" style="border-color:#10b981;">
                     <div class="special-rule-header">
                         <span class="special-rule-word" style="color:#34d399;">når</span>
-                        <span class="special-rule-role" style="background:rgba(168,185,129,0.2); color:#a7f3d0;">Fremtid & Hver gang</span>
+                        <span class="special-rule-role" style="background:rgba(168,185,129,0.2); color:#a7f3d0;">Fremtid & hver gang</span>
                     </div>
                     <div class="special-rule-desc">
                         Bruges om 1) <strong>Fremtid</strong> og 2) <strong>Gentagelse/vane</strong> ("hver gang" – både i nutid og fortid!).
@@ -3300,7 +3300,7 @@ export function renderKonjunktionerView(container, navigateFn, extraData = {}) {
                 <div class="special-rule-card" style="border-color:#22c55e;">
                     <div class="special-rule-header">
                         <span class="special-rule-word" style="color:#4ade80;">at</span>
-                        <span class="special-rule-role" style="background:rgba(34,197,94,0.2); color:#86efac;">Fakta & Udsagn</span>
+                        <span class="special-rule-role" style="background:rgba(34,197,94,0.2); color:#86efac;">Fakta & udsagn</span>
                     </div>
                     <div class="special-rule-desc">
                         Bruges når noget præsenteres som viden, udsagn eller mening (<em>sige, vide, tro, se at...</em>).
@@ -3489,13 +3489,13 @@ export function renderKonjunktionerView(container, navigateFn, extraData = {}) {
             <div class="special-intro-badge" style="background: var(--konj-surface-input); border: 1.5px solid var(--konj-border); color: var(--konj-text-muted); padding: 0.35rem 0.9rem; border-radius: 9999px; display: inline-block; font-weight: 800; font-size: 0.8rem; margin-bottom: 0.8rem;">
                 KULMINATIONEN: FRA ISOLEREDE REGLER TIL TEKSTENS TRAFIK & FLYDENDE TEKSTFLOW
             </div>
-            <h2 class="special-intro-title">Konjunktioner i Sammenhængende Tekst & Tekstens Trafik</h2>
+            <h2 class="special-intro-title">Konjunktioner i Sammenhængende Tekst & tekstens Trafik</h2>
             <p class="special-intro-desc">
                 Konjunktioner er sprogets færdselsregler! I virkelighedens hverdagsdansk bruger vi bindeord til at skabe årsagskæder, kontraster og tidsforløb i hele historier.
             </p>
             <div style="margin-top: 1.2rem; text-align: center;">
                 <button type="button" id="btn-open-traffic-flade" class="action-btn-primary" style="background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%); padding: 0.85rem 1.8rem; font-size: 1rem; border-radius: 12px; cursor: pointer;">
-                    Åbn den fulde særskilte flade: Tekstens Trafik (6 Øvelsesbaner & Vrimlebillede)
+                    Åbn den fulde særskilte flade: Tekstens Trafik (6 Øvelsesbaner & vrimlebillede)
                 </button>
             </div>
         `;

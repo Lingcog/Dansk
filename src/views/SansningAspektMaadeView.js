@@ -816,14 +816,14 @@ export function renderSansningAspektMaadeView(container, navigateFn, extraData =
             <div class="contrast-split-stage" id="split-stage">
                 <!-- VENSTRE HALVDEL: DVÆLEN & STILSTAND -->
                 <div class="stage-half left-half">
-                    <div class="stage-half-header cool">Venstre: Dvælen — uafgrænset ro over tid</div>
+                    <div class="stage-half-header cool">Venstre: Dvælen - uafgrænset ro over tid</div>
                     <img src="assets/sansning_aspekt_venstre.jpg" alt="Rolig dvælen i stuen" class="stage-half-img" />
                     <div id="left-hotspots-container"></div>
                 </div>
 
                 <!-- HØJRE HALVDEL: RETNINGSSKIFT & FART -->
                 <div class="stage-half right-half">
-                    <div class="stage-half-header warm">Højre: Retningsskift — fart og ny impuls</div>
+                    <div class="stage-half-header warm">Højre: Retningsskift - fart og ny impuls</div>
                     <img src="assets/sansning_aspekt_hoejre.jpg" alt="Retningsskift og fart" class="stage-half-img" />
                     <div id="right-hotspots-container"></div>
                 </div>

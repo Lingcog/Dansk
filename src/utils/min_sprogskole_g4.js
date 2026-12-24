@@ -48,7 +48,7 @@ export const MIN_SPROGSKOLE_G4 = {
         f1_sort_done: '全部 20 个单词已归类到思维导图中！',
         f1_sort_restart: '重新分类',
         f1_sort_right: '正确！',
-        f1_sort_wrong: '不太对——请试试另一个方框。',
+        f1_sort_wrong: '不太对 - 请试试另一个方框。',
 
         // 20 målord (meaning + sentence)
         w_sprogskole_m: '供成年人学习丹麦语的学校。',
@@ -88,7 +88,7 @@ export const MIN_SPROGSKOLE_G4 = {
         w_pause_m: '两节课之间短暂的休息时间。',
         w_pause_s: '我们在上午中间有十五分钟的休息时间。',
 
-        w_cykel_m: '两个轮子的交通工具——在丹麦非常常见。',
+        w_cykel_m: '两个轮子的交通工具 - 在丹麦非常常见。',
         w_cykel_s: '我骑自行车去语言学校。',
         w_bus_m: '停靠在学校附近的公共交通工具。',
         w_bus_s: '冬天我坐公交车去学校。',
@@ -117,7 +117,7 @@ export const MIN_SPROGSKOLE_G4 = {
         f3_next: '下一题 →',
         f3_restart: '再试一次',
         f3_right: '正确！',
-        f3_wrong: '再试一次——请看解析：',
+        f3_wrong: '再试一次 - 请看解析：',
 
         // Fane 4: Byg sætninger
         f4_title: '造句：介绍你的语言学校',
@@ -146,7 +146,7 @@ export const MIN_SPROGSKOLE_G4 = {
 
         // Fane 6: Mindmap (Del 1)
         f6_title: '你的口语考试思维导图（第一部分）',
-        f6_sub: '点击第 5 项中你自己写的句子里的重点词，生成简短关键词——练习不照稿念，自由讲述。',
+        f6_sub: '点击第 5 项中你自己写的句子里的重点词，生成简短关键词 - 练习不照稿念，自由讲述。',
         f6_btn_suggest: '从我的短文中推荐关键词',
         f6_btn_exam_hide: '考试模式：隐藏完整句子',
         f6_btn_exam_show: '重新显示我的句子',
@@ -154,7 +154,7 @@ export const MIN_SPROGSKOLE_G4 = {
         f6_no_text: '你还没有为这个方框写句子（请前往第 5 项，或直接在这里输入关键词）。',
         f6_stikord_ph: '输入简短关键词（例如 欧登塞 · 市中心 · 明亮）...',
         f6_quiz_title: '考试规则：关键词 vs. 完整句子',
-        f6_quiz_sub: '在口语考试中，你的思维导图上只能写关键词——不能写完整的句子。什么是好的关键词？',
+        f6_quiz_sub: '在口语考试中，你的思维导图上只能写关键词 - 不能写完整的句子。什么是好的关键词？',
 
         // Fane 7: Træn udtale
         f7_title: '练习你自己句子的发音',
@@ -166,7 +166,7 @@ export const MIN_SPROGSKOLE_G4 = {
         f7_rec_btn: '现在开始说',
         f7_stop_btn: '停止',
         f7_retry_btn: '再试一次',
-        f7_empty: '还没有句子——请点击“从第 5 项导入句子”或使用下方的示范句子。',
+        f7_empty: '还没有句子 - 请点击“从第 5 项导入句子”或使用下方的示范句子。',
         f7_load_models: '加载 6 个示范句子',
 
         // Fane 8: Spørgsmål (Del 2)
@@ -238,7 +238,7 @@ export const MIN_SPROGSKOLE_G4 = {
         f1_sort_done: 'Tất cả 20 từ đã được phân loại vào sơ đồ tư duy!',
         f1_sort_restart: 'Phân loại lại',
         f1_sort_right: 'Chính xác!',
-        f1_sort_wrong: 'Chưa đúng lắm — hãy thử ô khác.',
+        f1_sort_wrong: 'Chưa đúng lắm - hãy thử ô khác.',
 
         // 20 målord (meaning + sentence)
         w_sprogskole_m: 'Ngôi trường nơi người lớn học tiếng Đan Mạch.',
@@ -278,7 +278,7 @@ export const MIN_SPROGSKOLE_G4 = {
         w_pause_m: 'Khoảng thời gian nghỉ ngắn giữa các tiết học.',
         w_pause_s: 'Chúng tôi có mười lăm phút giải lao vào giữa buổi sáng.',
 
-        w_cykel_m: 'Phương tiện hai bánh — rất phổ biến ở Đan Mạch.',
+        w_cykel_m: 'Phương tiện hai bánh - rất phổ biến ở Đan Mạch.',
         w_cykel_s: 'Tôi đi xe đạp đến trường dạy tiếng.',
         w_bus_m: 'Phương tiện giao thông công cộng dừng gần trường.',
         w_bus_s: 'Vào mùa đông tôi đi xe buýt đến trường.',
@@ -307,7 +307,7 @@ export const MIN_SPROGSKOLE_G4 = {
         f3_next: 'Tiếp theo →',
         f3_restart: 'Thử lại',
         f3_right: 'Chính xác!',
-        f3_wrong: 'Hãy thử lại — xem giải thích:',
+        f3_wrong: 'Hãy thử lại - xem giải thích:',
 
         // Fane 4: Byg sætninger
         f4_title: 'Ghép câu về trường dạy tiếng của bạn',
@@ -336,7 +336,7 @@ export const MIN_SPROGSKOLE_G4 = {
 
         // Fane 6: Mindmap (Del 1)
         f6_title: 'Sơ đồ tư duy của bạn cho kỳ thi nói (Phần 1)',
-        f6_sub: 'Nhấn vào các từ khóa trong câu của bạn từ Tab 5 để tạo từ khóa ngắn — và tập nói tự do mà không đọc theo văn bản.',
+        f6_sub: 'Nhấn vào các từ khóa trong câu của bạn từ Tab 5 để tạo từ khóa ngắn - và tập nói tự do mà không đọc theo văn bản.',
         f6_btn_suggest: 'Gợi ý từ khóa từ bài của tôi',
         f6_btn_exam_hide: 'Chế độ thi: Ẩn câu đầy đủ',
         f6_btn_exam_show: 'Hiện lại các câu của tôi',
@@ -344,7 +344,7 @@ export const MIN_SPROGSKOLE_G4 = {
         f6_no_text: 'Bạn chưa viết câu nào cho ô này (hãy sang Tab 5 hoặc gõ trực tiếp từ khóa tại đây).',
         f6_stikord_ph: 'Nhập từ khóa ngắn (vd. Odense · trung tâm · sáng sủa)...',
         f6_quiz_title: 'Quy tắc thi: Từ khóa hay cả câu',
-        f6_quiz_sub: 'Trong kỳ thi nói, bạn được ghi từ khóa trên sơ đồ tư duy — không được ghi cả câu. Thế nào là một từ khóa tốt?',
+        f6_quiz_sub: 'Trong kỳ thi nói, bạn được ghi từ khóa trên sơ đồ tư duy - không được ghi cả câu. Thế nào là một từ khóa tốt?',
 
         // Fane 7: Træn udtale
         f7_title: 'Luyện phát âm các câu của chính bạn',
@@ -356,7 +356,7 @@ export const MIN_SPROGSKOLE_G4 = {
         f7_rec_btn: 'Nói ngay',
         f7_stop_btn: 'Dừng',
         f7_retry_btn: 'Thử lại',
-        f7_empty: 'Chưa có câu nào — nhấn "Lấy câu từ Tab 5" hoặc dùng các câu mẫu bên dưới.',
+        f7_empty: 'Chưa có câu nào - nhấn "Lấy câu từ Tab 5" hoặc dùng các câu mẫu bên dưới.',
         f7_load_models: 'Tải 6 câu mẫu',
 
         // Fane 8: Spørgsmål (Del 2)
@@ -428,7 +428,7 @@ export const MIN_SPROGSKOLE_G4 = {
         f1_sort_done: 'Të gjitha 20 fjalët u renditën në hartën mendore!',
         f1_sort_restart: 'Rendit përsëri',
         f1_sort_right: 'Saktë!',
-        f1_sort_wrong: 'Jo krejtësisht — provo një kuti tjetër.',
+        f1_sort_wrong: 'Jo krejtësisht - provo një kuti tjetër.',
 
         // 20 målord (meaning + sentence)
         w_sprogskole_m: 'Një shkollë ku të rriturit mësojnë danisht.',
@@ -468,7 +468,7 @@ export const MIN_SPROGSKOLE_G4 = {
         w_pause_m: 'Një kohë e shkurtër e lirë midis orëve të mësimit.',
         w_pause_s: 'Ne kemi pesëmbëdhjetë minuta pushim në mes të paradites.',
 
-        w_cykel_m: 'Mjet transporti me dy rrota — shumë i përdorur në Danimarkë.',
+        w_cykel_m: 'Mjet transporti me dy rrota - shumë i përdorur në Danimarkë.',
         w_cykel_s: 'Unë shkoj me biçikletë në shkollën e gjuhës.',
         w_bus_m: 'Transport publik që ndalon afër shkollës.',
         w_bus_s: 'Në dimër marr autobusin për në shkollë.',
@@ -497,7 +497,7 @@ export const MIN_SPROGSKOLE_G4 = {
         f3_next: 'Tjetra →',
         f3_restart: 'Provo përsëri',
         f3_right: 'Saktë!',
-        f3_wrong: 'Provo përsëri — shiko shpjegimin:',
+        f3_wrong: 'Provo përsëri - shiko shpjegimin:',
 
         // Fane 4: Byg sætninger
         f4_title: 'Ndërto fjali për shkollën tënde të gjuhës',
@@ -526,7 +526,7 @@ export const MIN_SPROGSKOLE_G4 = {
 
         // Fane 6: Mindmap (Del 1)
         f6_title: 'Harta jote mendore për provimin me gojë (Pjesa 1)',
-        f6_sub: 'Kliko mbi fjalët kyçe në fjalitë e tua nga Skeda 5 për të krijuar shënime të shkurtra — dhe ushtrohu të flasësh lirshëm pa lexuar.',
+        f6_sub: 'Kliko mbi fjalët kyçe në fjalitë e tua nga Skeda 5 për të krijuar shënime të shkurtra - dhe ushtrohu të flasësh lirshëm pa lexuar.',
         f6_btn_suggest: 'Sugjero fjalë kyçe nga teksti im',
         f6_btn_exam_hide: 'Modaliteti i provimit: Fshih fjalitë',
         f6_btn_exam_show: 'Shfaq përsëri fjalitë e mia',
@@ -534,7 +534,7 @@ export const MIN_SPROGSKOLE_G4 = {
         f6_no_text: 'Ende nuk ke shkruar fjali për këtë kuti (shko te Skeda 5 ose shkruaj fjalë kyçe direkt këtu).',
         f6_stikord_ph: 'Shkruaj fjalë kyçe të shkurtra (p.sh. Odense · qendra · e ndritshme)...',
         f6_quiz_title: 'Rregulli i provimit: Fjalë kyçe kundrejt fjalisë së plotë',
-        f6_quiz_sub: 'Në provimin me gojë lejohet të kesh fjalë kyçe në hartën mendore — jo fjali të plota. Çfarë është një fjalë kyçe e mirë?',
+        f6_quiz_sub: 'Në provimin me gojë lejohet të kesh fjalë kyçe në hartën mendore - jo fjali të plota. Çfarë është një fjalë kyçe e mirë?',
 
         // Fane 7: Træn udtale
         f7_title: 'Ushtro shqiptimin e fjalive të tua',
@@ -546,7 +546,7 @@ export const MIN_SPROGSKOLE_G4 = {
         f7_rec_btn: 'Fol tani',
         f7_stop_btn: 'Ndalo',
         f7_retry_btn: 'Provo përsëri',
-        f7_empty: 'Ende nuk ka fjali — shtyp "Merr fjalitë nga Skeda 5" ose përdor fjalitë model më poshtë.',
+        f7_empty: 'Ende nuk ka fjali - shtyp "Merr fjalitë nga Skeda 5" ose përdor fjalitë model më poshtë.',
         f7_load_models: 'Ngarko 6 fjali model',
 
         // Fane 8: Spørgsmål (Del 2)
@@ -618,7 +618,7 @@ export const MIN_SPROGSKOLE_G4 = {
         f1_sort_done: 'จัดหมวดหมู่ครบทั้ง 20 คำลงในมายด์แมปแล้ว!',
         f1_sort_restart: 'จัดหมวดหมู่ใหม่',
         f1_sort_right: 'ถูกต้อง!',
-        f1_sort_wrong: 'ยังไม่ถูก — ลองเลือกกล่องอื่นดูนะ',
+        f1_sort_wrong: 'ยังไม่ถูก - ลองเลือกกล่องอื่นดูนะ',
 
         // 20 målord (meaning + sentence)
         w_sprogskole_m: 'โรงเรียนที่ผู้ใหญ่มาเรียนภาษาเดนมาร์ก',
@@ -658,7 +658,7 @@ export const MIN_SPROGSKOLE_G4 = {
         w_pause_m: 'ช่วงเวลาพักสั้น ๆ ระหว่างคาบเรียน',
         w_pause_s: 'พวกเรามีเวลาพักสิบห้านาทีในช่วงสาย',
 
-        w_cykel_m: 'พาหนะสองล้อ — นิยมใช้มากในเดนมาร์ก',
+        w_cykel_m: 'พาหนะสองล้อ - นิยมใช้มากในเดนมาร์ก',
         w_cykel_s: 'ฉันปั่นจักรยานไปโรงเรียนสอนภาษา',
         w_bus_m: 'ระบบขนส่งสาธารณะที่จอดใกล้โรงเรียน',
         w_bus_s: 'ในฤดูหนาว ฉันนั่งรถบัสไปโรงเรียน',
@@ -687,7 +687,7 @@ export const MIN_SPROGSKOLE_G4 = {
         f3_next: 'ถัดไป →',
         f3_restart: 'ลองอีกครั้ง',
         f3_right: 'ถูกต้อง!',
-        f3_wrong: 'ลองอีกครั้ง — ดูคำอธิบาย:',
+        f3_wrong: 'ลองอีกครั้ง - ดูคำอธิบาย:',
 
         // Fane 4: Byg sætninger
         f4_title: 'สร้างประโยคเกี่ยวกับโรงเรียนสอนภาษาของคุณ',
@@ -716,7 +716,7 @@ export const MIN_SPROGSKOLE_G4 = {
 
         // Fane 6: Mindmap (Del 1)
         f6_title: 'มายด์แมปของคุณสำหรับการสอบพูด (ส่วนที่ 1)',
-        f6_sub: 'คลิกที่คำสำคัญในประโยคของคุณจากแท็บ 5 เพื่อสร้างคำสำคัญสั้น ๆ — และฝึกพูดอย่างอิสระโดยไม่อ่านตามบท',
+        f6_sub: 'คลิกที่คำสำคัญในประโยคของคุณจากแท็บ 5 เพื่อสร้างคำสำคัญสั้น ๆ - และฝึกพูดอย่างอิสระโดยไม่อ่านตามบท',
         f6_btn_suggest: 'แนะนำคำสำคัญจากข้อความของฉัน',
         f6_btn_exam_hide: 'โหมดสอบ: ซ่อนประโยค',
         f6_btn_exam_show: 'แสดงประโยคของฉันอีกครั้ง',
@@ -724,7 +724,7 @@ export const MIN_SPROGSKOLE_G4 = {
         f6_no_text: 'คุณยังไม่ได้เขียนประโยคสำหรับกล่องนี้ (ไปที่แท็บ 5 หรือพิมพ์คำสำคัญที่นี่โดยตรง)',
         f6_stikord_ph: 'เขียนคำสำคัญสั้น ๆ (เช่น โอเดนเซ · ใจกลางเมือง · สว่าง)...',
         f6_quiz_title: 'กติกาการสอบ: คำสำคัญ vs. ประโยคเต็ม',
-        f6_quiz_sub: 'ในการสอบพูด คุณมีคำสำคัญในมายด์แมปได้ — แต่ห้ามเขียนทั้งประโยค คำสำคัญที่ดีเป็นอย่างไร?',
+        f6_quiz_sub: 'ในการสอบพูด คุณมีคำสำคัญในมายด์แมปได้ - แต่ห้ามเขียนทั้งประโยค คำสำคัญที่ดีเป็นอย่างไร?',
 
         // Fane 7: Træn udtale
         f7_title: 'ฝึกออกเสียงประโยคของคุณเอง',
@@ -736,7 +736,7 @@ export const MIN_SPROGSKOLE_G4 = {
         f7_rec_btn: 'พูดเลย',
         f7_stop_btn: 'หยุด',
         f7_retry_btn: 'ลองอีกครั้ง',
-        f7_empty: 'ยังไม่มีประโยค — กด "ดึงประโยคจากแท็บ 5" หรือใช้ประโยคตัวอย่างด้านล่าง',
+        f7_empty: 'ยังไม่มีประโยค - กด "ดึงประโยคจากแท็บ 5" หรือใช้ประโยคตัวอย่างด้านล่าง',
         f7_load_models: 'โหลดประโยคตัวอย่าง 6 ประโยค',
 
         // Fane 8: Spørgsmål (Del 2)
@@ -808,7 +808,7 @@ export const MIN_SPROGSKOLE_G4 = {
         f1_sort_done: 'सबै २० शब्दहरू माइन्डम्यापमा वर्गीकरण गरिए!',
         f1_sort_restart: 'फेरि वर्गीकरण गर्नुहोस्',
         f1_sort_right: 'सही!',
-        f1_sort_wrong: 'ठिक भएन — अर्को बाकस प्रयास गर्नुहोस्।',
+        f1_sort_wrong: 'ठिक भएन - अर्को बाकस प्रयास गर्नुहोस्।',
 
         // 20 målord (meaning + sentence)
         w_sprogskole_m: 'वयस्कहरूले डेनिस भाषा सिक्ने विद्यालय।',
@@ -848,7 +848,7 @@ export const MIN_SPROGSKOLE_G4 = {
         w_pause_m: 'कक्षाहरू बीचको छोटो खाली समय।',
         w_pause_s: 'बिहानको मध्यतिर हामीसँग पन्ध्र मिनेटको विश्राम समय हुन्छ।',
 
-        w_cykel_m: 'दुई पाङ्ग्रे यातायातको साधन — डेनमार्कमा धेरै प्रयोग गरिन्छ।',
+        w_cykel_m: 'दुई पाङ्ग्रे यातायातको साधन - डेनमार्कमा धेरै प्रयोग गरिन्छ।',
         w_cykel_s: 'म साइकलमा भाषा विद्यालय जान्छु।',
         w_bus_m: 'विद्यालय नजिकै रोकिने सार्वजनिक यातायात।',
         w_bus_s: 'जाडोमा म बस चढेर विद्यालय जान्छु।',
@@ -877,7 +877,7 @@ export const MIN_SPROGSKOLE_G4 = {
         f3_next: 'अर्को →',
         f3_restart: 'फेरि प्रयास गर्नुहोस्',
         f3_right: 'सही!',
-        f3_wrong: 'फेरि प्रयास गर्नुहोस् — व्याख्या हेर्नुहोस्:',
+        f3_wrong: 'फेरि प्रयास गर्नुहोस् - व्याख्या हेर्नुहोस्:',
 
         // Fane 4: Byg sætninger
         f4_title: 'तपाईंको भाषा विद्यालयबारे वाक्य बनाउनुहोस्',
@@ -906,7 +906,7 @@ export const MIN_SPROGSKOLE_G4 = {
 
         // Fane 6: Mindmap (Del 1)
         f6_title: 'मौखिक परीक्षाको लागि तपाईंको माइन्डम्याप (भाग १)',
-        f6_sub: 'छोटा मुख्य शब्दहरू बनाउन ट्याब ५ बाट तपाईंका आफ्नै वाक्यहरूमा मुख्य शब्दहरूमा क्लिक गर्नुहोस् — र नपढीकन स्वतन्त्र रूपमा बोल्ने अभ्यास गर्नुहोस्।',
+        f6_sub: 'छोटा मुख्य शब्दहरू बनाउन ट्याब ५ बाट तपाईंका आफ्नै वाक्यहरूमा मुख्य शब्दहरूमा क्लिक गर्नुहोस् - र नपढीकन स्वतन्त्र रूपमा बोल्ने अभ्यास गर्नुहोस्।',
         f6_btn_suggest: 'मेरो पाठबाट मुख्य शब्द सुझाव दिनुहोस्',
         f6_btn_exam_hide: 'परीक्षा मोड: वाक्यहरू लुकाउनुहोस्',
         f6_btn_exam_show: 'मेरा वाक्यहरू फेरि देखाउनुहोस्',
@@ -914,7 +914,7 @@ export const MIN_SPROGSKOLE_G4 = {
         f6_no_text: 'तपाईंले यो बाकसको लागि अझै वाक्य लेख्नुभएको छैन (ट्याब ५ मा जानुहोस्, वा सिधै यहाँ मुख्य शब्द लेख्नुहोस्)।',
         f6_stikord_ph: 'छोटा मुख्य शब्दहरू लेख्नुहोस् (जस्तै ओडेन्से · केन्द्र · उज्यालो)...',
         f6_quiz_title: 'परीक्षा नियम: मुख्य शब्द बनाम पूरा वाक्य',
-        f6_quiz_sub: 'मौखिक परीक्षामा तपाईंको माइन्डम्यापमा मुख्य शब्दहरू मात्र हुन पाउँछन् — पूरा वाक्य होइन। राम्रो मुख्य शब्द के हो?',
+        f6_quiz_sub: 'मौखिक परीक्षामा तपाईंको माइन्डम्यापमा मुख्य शब्दहरू मात्र हुन पाउँछन् - पूरा वाक्य होइन। राम्रो मुख्य शब्द के हो?',
 
         // Fane 7: Træn udtale
         f7_title: 'तपाईंका आफ्नै वाक्यहरूको उच्चारण अभ्यास गर्नुहोस्',
@@ -926,7 +926,7 @@ export const MIN_SPROGSKOLE_G4 = {
         f7_rec_btn: 'अहिले बोल्नुहोस्',
         f7_stop_btn: 'रोक्नुहोस्',
         f7_retry_btn: 'फेरि प्रयास गर्नुहोस्',
-        f7_empty: 'अहिलेसम्म कुनै वाक्य छैन — "ट्याब ५ बाट वाक्य ल्याउनुहोस्" थिच्नुहोस् वा तलका नमुना वाक्यहरू प्रयोग गर्नुहोस्।',
+        f7_empty: 'अहिलेसम्म कुनै वाक्य छैन - "ट्याब ५ बाट वाक्य ल्याउनुहोस्" थिच्नुहोस् वा तलका नमुना वाक्यहरू प्रयोग गर्नुहोस्।',
         f7_load_models: '६ नमुना वाक्यहरू लोड गर्नुहोस्',
 
         // Fane 8: Spørgsmål (Del 2)

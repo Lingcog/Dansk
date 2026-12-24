@@ -914,7 +914,7 @@ export function renderVanskeligeLydeArabiskView(container, navigateFn, extraData
             bilingualGuideHtml: `
                 <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.65rem;">
                     <strong style="color:#fde68a; font-size:0.95rem;">💡 دليل المعلم والتدريب النطقي (Guide):</strong>
-                    <span style="font-size:0.75rem; color:#94a3b8;">Dansk & Arabisk</span>
+                    <span style="font-size:0.75rem; color:#94a3b8;">Dansk & arabisk</span>
                 </div>
                 <div style="font-size:0.88rem; color:#cbd5e1; line-height:1.55;">
                     <strong>Dansk:</strong> P på dansk er en kraftigt aspireret klusil (med et hørbart luftstød [pʰ]), mens B er uaspireret og ustemt [b̥]. På arabisk findes kun /b/, så kursister udtaler ofte P som B.<br>
@@ -1046,7 +1046,7 @@ export function renderVanskeligeLydeArabiskView(container, navigateFn, extraData
             bilingualGuideHtml: `
                 <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.65rem;">
                     <strong style="color:#fde68a; font-size:0.95rem;">💡 دليل المعلم والتدريب النطقي (Guide):</strong>
-                    <span style="font-size:0.75rem; color:#94a3b8;">Dansk & Arabisk</span>
+                    <span style="font-size:0.75rem; color:#94a3b8;">Dansk & arabisk</span>
                 </div>
                 <div style="font-size:0.88rem; color:#cbd5e1; line-height:1.55;">
                     <strong>Dansk:</strong> Dansk blødt d er en velariseret laminal approksimant [ð̠˕]. Den må aldrig forveksles med arabisk interdentalt ذ ([ð]). Tungen skal forblive flad nede bag undertænderne.<br>
@@ -1160,14 +1160,14 @@ export function renderVanskeligeLydeArabiskView(container, navigateFn, extraData
                     كيف تضبط مخرج حرف r الدنماركي؟
                 </div>
                 <div style="font-size:0.88rem; color:#e2e8f0; line-height:1.55;" dir="rtl">
-                    ١) <strong>في البداية:</strong> تظاهر بأنك تغرغر بقليل من الماء، أو قلد صوت غراب ينادي "كراا.. كراا" — ستشعر بالاحتكاك في قاع حلقك بالضبط، وهذا هو r الدنماركي الصحيح (*rød*، *rejse*).<br>
+                    ١) <strong>في البداية:</strong> تظاهر بأنك تغرغر بقليل من الماء، أو قلد صوت غراب ينادي "كراا.. كراا" - ستشعر بالاحتكاك في قاع حلقك بالضبط، وهذا هو r الدنماركي الصحيح (*rød*، *rejse*).<br>
                     ٢) <strong>في النهاية:</strong> قل *lærer* دون أن يتحرك طرف لسانك إطلاقاً؛ دعه ينتهي بنَفَس دافئ مفتوح كأنك تقول [lɛː-ɐ].
                 </div>
             `,
             bilingualGuideHtml: `
                 <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.65rem;">
                     <strong style="color:#fde68a; font-size:0.95rem;">💡 دليل المعلم والتدريب النطقي (Guide):</strong>
-                    <span style="font-size:0.75rem; color:#94a3b8;">Dansk & Arabisk</span>
+                    <span style="font-size:0.75rem; color:#94a3b8;">Dansk & arabisk</span>
                 </div>
                 <div style="font-size:0.88rem; color:#cbd5e1; line-height:1.55;">
                     <strong>Dansk:</strong> Dansk r er en uvulær approksimant [ʁ] foran en vokal, og en vokaliseret vokal [ɐ] efter en vokal. Arabisk r er en alveolær trill [r]. Rulning med tungespidsen skal aflæres helt.<br>
@@ -1291,7 +1291,7 @@ export function renderVanskeligeLydeArabiskView(container, navigateFn, extraData
             bilingualGuideHtml: `
                 <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.65rem;">
                     <strong style="color:#fde68a; font-size:0.95rem;">💡 دليل المعلم والتدريب النطقي (Guide):</strong>
-                    <span style="font-size:0.75rem; color:#94a3b8;">Dansk & Arabisk</span>
+                    <span style="font-size:0.75rem; color:#94a3b8;">Dansk & arabisk</span>
                 </div>
                 <div style="font-size:0.88rem; color:#cbd5e1; line-height:1.55;">
                     <strong>Dansk:</strong> Dansk tillader komplekse konsonantklynger i både anlyd (sp-, sk-, st-) og udlyd (-ldt, -kst). Arabisk fonotaks forbyder dette, hvilket skaber epentese (støttevokal: *kold-te*).<br>
@@ -1405,14 +1405,14 @@ export function renderVanskeligeLydeArabiskView(container, navigateFn, extraData
                 <div style="font-size:0.88rem; color:#e2e8f0; line-height:1.55;" dir="rtl">
                     ١) ضع طرف إصبعك برفق أمام شفتيك.<br>
                     ٢) انطق حرف "إي" (i) بابتسامة عريضة.<br>
-                    ٣) والآن، ادفع شفتيك بقوة للأمام لتلمس إصبعك في شكل دائرة ضيقة، <strong>دون أن تحرك لسانك إطلاقاً</strong> — ستجد نفسك تنطق حرف **Y** الدنماركي النقي (*lys*, *by*)!<br>
+                    ٣) والآن، ادفع شفتيك بقوة للأمام لتلمس إصبعك في شكل دائرة ضيقة، <strong>دون أن تحرك لسانك إطلاقاً</strong> - ستجد نفسك تنطق حرف **Y** الدنماركي النقي (*lys*, *by*)!<br>
                     ٤) كرر نفس الحركة انطلاقاً من "إيه" (e) وادفع شفتيك للأمام، لتحصل على حرف **Ø** الدنماركي (*brød*, *dør*).
                 </div>
             `,
             bilingualGuideHtml: `
                 <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.65rem;">
                     <strong style="color:#fde68a; font-size:0.95rem;">💡 دليل المعلم والتدريب النطقي (Guide):</strong>
-                    <span style="font-size:0.75rem; color:#94a3b8;">Dansk & Arabisk</span>
+                    <span style="font-size:0.75rem; color:#94a3b8;">Dansk & arabisk</span>
                 </div>
                 <div style="font-size:0.88rem; color:#cbd5e1; line-height:1.55;">
                     <strong>Dansk:</strong> Y og Ø er rundede fortungevokaler ([y] og [ø]). På arabisk findes kun urundede forvokaler (i, e) og rundede bagtungevokaler (u, o). Læberundingen er afgørende for at undgå pinlige misforståelser (*høre* vs. *hore*).<br>
@@ -1549,7 +1549,7 @@ export function renderVanskeligeLydeArabiskView(container, navigateFn, extraData
         tabBar.className = 'vla-tab-bar';
 
         const tabs = [
-            { id: 'principles', label: isDa ? '1. Mundstilling & Princip (حركة الفم والخدعة)' : '١. حركة الفم والخدعة العملية' },
+            { id: 'principles', label: isDa ? '1. Mundstilling & princip (حركة الفم والخدعة)' : '١. حركة الفم والخدعة العملية' },
             { id: 'pairs', label: isDa ? '2. Minimale Par (اختبار الاستماع)' : '٢. الأزواج المتقاربة (اختبار الاستماع)' },
             { id: 'speech', label: isDa ? '3. Mikrofontræning (تحدي النطق بالمايك)' : '٣. تحدي النطق بالمايكروفون' }
         ];
@@ -1673,7 +1673,7 @@ export function renderVanskeligeLydeArabiskView(container, navigateFn, extraData
             ? modData.bilingualGuideHtml
             : modData.bilingualGuideHtml
                 .replace(/\s*\(Guide\)/g, '')
-                .replace(/Dansk & Arabisk/g, 'العربية')
+                .replace(/Dansk & arabisk/g, 'العربية')
                 .replace(/<strong>Dansk:<\/strong>[\s\S]*?<br>\s*/g, '');
         wrap.appendChild(guideCard);
     }

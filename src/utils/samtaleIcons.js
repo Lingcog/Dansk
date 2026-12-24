@@ -33,7 +33,7 @@ export const samtaleIcons = {
         '<polygon points="6 4 20 12 6 20 6 4"/>',
         size
     ),
-    // Høflighed — 4 sociale funktioner (monokrome SVG'er)
+    // Høflighed - 4 sociale funktioner (monokrome SVG'er)
     kontakt: (size = 14) => wrapSvg(
         '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>',
         size

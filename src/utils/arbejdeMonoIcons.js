@@ -122,7 +122,7 @@ function sanitizeNodeTree(rootEl) {
 
 /**
  * Holder en Arbejde-flade 100 % fri for farvede emojis og erstatter centrale
- * funktions-emojis med monokrome SVG-ikoner — også efter dynamiske re-renders.
+ * funktions-emojis med monokrome SVG-ikoner - også efter dynamiske re-renders.
  */
 export function attachArbejdeEmojiCleaner(viewContainer) {
     if (!viewContainer) return;

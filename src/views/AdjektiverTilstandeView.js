@@ -1067,7 +1067,7 @@ export function renderAdjektiverTilstandeView(container, navigateFn, extraData =
                 itemLabel: 'Meget kaffe i kanden',
                 faelles: 'meget kaffe (utællelig)',
                 intet: 'meget vand (utællelig)',
-                flertal: '— (bruges kun utælleligt)',
+                flertal: '- (bruges kun utælleligt)',
                 context: 'Der er meget kaffe tilbage i kanden.'
             },
             wordB: {
@@ -1077,7 +1077,7 @@ export function renderAdjektiverTilstandeView(container, navigateFn, extraData =
                 itemLabel: 'Lidt vand i glasset',
                 faelles: 'lidt kaffe (utællelig)',
                 intet: 'lidt vand (utællelig)',
-                flertal: '— (bruges kun utælleligt)',
+                flertal: '- (bruges kun utælleligt)',
                 context: 'Der er kun lidt mælk tilbage i kartonen.'
             }
         }
@@ -1183,7 +1183,7 @@ export function renderAdjektiverTilstandeView(container, navigateFn, extraData =
                     <span class="adj-main-word">${item.me.word}</span>
                     ${transMeaning ? `<span class="adj-trans-meaning" style="font-size: 1.15rem; color: #fed7aa; font-weight: 600; margin-left: 0.6rem;">(${transMeaning})</span>` : ''}
                     <button class="adj-tts-btn" id="card-tts-btn">${renderDsIcon('volume', '', { size: 16 })} ${getTranslation('adj_listen_pronunciation')}</button>
-                    <span style="color: #fed7aa; font-size: 0.95rem; margin-left: 0.5rem;">(${item.me.itemLabel}${lang !== 'da' && labelTrans ? ` — <em>${labelTrans}</em>` : ''})</span>
+                    <span style="color: #fed7aa; font-size: 0.95rem; margin-left: 0.5rem;">(${item.me.itemLabel}${lang !== 'da' && labelTrans ? ` - <em>${labelTrans}</em>` : ''})</span>
                 </div>
                 <div class="adj-modpol-pill" id="card-swap-btn" title="Klik for at se modpolen">
                     <span>${getTranslation('adj_modpol_label')}</span>

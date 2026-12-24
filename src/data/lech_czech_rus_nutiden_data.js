@@ -2,7 +2,7 @@
  * lech_czech_rus_nutiden_data.js
  *
  * Polsk B2->C1-målsprog + dansk støtte (DA) til "Fra eventyr til nutiden"
- * i det polske sagn "Lech, Czech i Rus" — 9 hverdagspersoner (3 fra Del 1, 3 fra Del 2, 3 fra Del 3),
+ * i det polske sagn "Lech, Czech i Rus" - 9 hverdagspersoner (3 fra Del 1, 3 fra Del 2, 3 fra Del 3),
  * hver med 4 stilladserede trin og én sammenhængende 5-replikkers hverdagssamtale (45 replikker i alt).
  */
 
@@ -220,7 +220,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
         },
         "dialogs": [
             {
-                "contextDa": "Afskedssamtale med en kollega (1/5) — om selve afrejsedagen:",
+                "contextDa": "Afskedssamtale med en kollega (1/5) - om selve afrejsedagen:",
                 "questionDa": "Er det virkelig i næste uge, du tager af sted mod kysten?",
                 "keyHintDa": "Adam taler om sin nært forestående afrejse → vælg udsagnsordet for at tage af sted i nutid.",
                 "lines": [
@@ -245,7 +245,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **wyruszam** (jeg tager af sted) bruges om planlagt afrejse i nutid, modsat datidsformen **wyruszyłem** (jeg tog af sted)."
             },
             {
-                "contextDa": "Afskedssamtale med en kollega (2/5) — om tøven før beslutningen:",
+                "contextDa": "Afskedssamtale med en kollega (2/5) - om tøven før beslutningen:",
                 "questionDa": "Var det ikke svært at forlade et trygt kontor og kendte venner?",
                 "keyHintDa": "Adam indrømmer en vanskelighed, men fastholder beslutningen → vælg det indrømmende bindeord.",
                 "lines": [
@@ -270,7 +270,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **mimo że** (selvom) binder modsætningen mellem, at det var svært, og at han kendte behovet for en ny udfordring."
             },
             {
-                "contextDa": "Afskedssamtale med en kollega (3/5) — om at pakke og afslutte opgaver:",
+                "contextDa": "Afskedssamtale med en kollega (3/5) - om at pakke og afslutte opgaver:",
                 "questionDa": "Har du allerede fået styr på hele flytningen?",
                 "keyHintDa": "Adam beskriver en rolig fremgang skridt for skridt → vælg biordet for gradvis udvikling.",
                 "lines": [
@@ -280,7 +280,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Adam",
-                        "text": "»Prawie — ___ pakuję rzeczy i zamykam ostatnie formalności.«"
+                        "text": "»Prawie - ___ pakuję rzeczy i zamykam ostatnie formalności.«"
                     }
                 ],
                 "promptDa": "Vælg det rigtige adverbium:",
@@ -291,11 +291,11 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                     "wspólnie"
                 ],
                 "correct": 0,
-                "feedbackPl": "Tak! »Prawie — **stopniowo** pakuję rzeczy i zamykam ostatnie formalności.«",
+                "feedbackPl": "Tak! »Prawie - **stopniowo** pakuję rzeczy i zamykam ostatnie formalności.«",
                 "feedbackDa": "Rigtigt! **stopniowo** (gradvist) viser, at pakningen sker i roligt tempo uden stress."
             },
             {
-                "contextDa": "Afskedssamtale med en kollega (4/5) — om et alternativt jobtilbud:",
+                "contextDa": "Afskedssamtale med en kollega (4/5) - om et alternativt jobtilbud:",
                 "questionDa": "Havde du ikke også et tilbud fra et firma i Kraków?",
                 "keyHintDa": "Adam taler om at veje en mulighed i datid → vælg udsagnsordet for at overveje.",
                 "lines": [
@@ -320,7 +320,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **rozważałem** (jeg overvejede) bruges med akkusativ (*ją* = den, dvs. *propozycję*)."
             },
             {
-                "contextDa": "Afskedssamtale med en kollega (5/5) — om at holde kontakten:",
+                "contextDa": "Afskedssamtale med en kollega (5/5) - om at holde kontakten:",
                 "questionDa": "Glemmer du os ikke, når du først er faldet til deroppe?",
                 "keyHintDa": "Adam forsikrer, at afstanden ikke ændrer noget → vælg udtrykket for 'uanset hvad'.",
                 "lines": [
@@ -330,7 +330,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Adam",
-                        "text": "»Na pewno nie — ___ od odległości będę wpadał do was przy każdej wizycie.«"
+                        "text": "»Na pewno nie - ___ od odległości będę wpadał do was przy każdej wizycie.«"
                     }
                 ],
                 "promptDa": "Vælg det rigtige sammenhængsord:",
@@ -341,7 +341,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                     "wobec tego"
                 ],
                 "correct": 0,
-                "feedbackPl": "Brawo! »Na pewno nie — **niezależnie** od odległości będę wpadał do was przy każdej wizycie.«",
+                "feedbackPl": "Brawo! »Na pewno nie - **niezależnie** od odległości będę wpadał do was przy każdej wizycie.«",
                 "feedbackDa": "Rigtigt! **niezależnie od** (uafhængigt af / uanset) styrer genitiv (*odległości* = afstanden)."
             }
         ],
@@ -441,7 +441,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
         },
         "dialogs": [
             {
-                "contextDa": "Samtale med en mentor (1/5) — om planerne for det kommende år:",
+                "contextDa": "Samtale med en mentor (1/5) - om planerne for det kommende år:",
                 "questionDa": "Hvad er det vigtigste skridt, du tænker på lige nu?",
                 "keyHintDa": "Karolina nævner noget, hun nøje overvejer → vælg udsagnsordet for at overveje.",
                 "lines": [
@@ -466,7 +466,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **rozważam** (jeg overvejer) passer perfekt til langsigtede karrierevalg."
             },
             {
-                "contextDa": "Samtale med en mentor (2/5) — om rækkefølgen i forberedelserne:",
+                "contextDa": "Samtale med en mentor (2/5) - om rækkefølgen i forberedelserne:",
                 "questionDa": "Vil du sige op allerede i denne måned?",
                 "keyHintDa": "Karolina sætter en tidsgrænse for, hvad der skal ske først → vælg tidsbindeordet.",
                 "lines": [
@@ -491,7 +491,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **zanim** (inden / før) kræver normalt perfektivt verbum i fremtid (*odejdę* = jeg forlader)."
             },
             {
-                "contextDa": "Samtale med en mentor (3/5) — om hvordan hun planlægger økonomien:",
+                "contextDa": "Samtale med en mentor (3/5) - om hvordan hun planlægger økonomien:",
                 "questionDa": "Er du ikke bange for en mere uforudsigelig indkomst i starten?",
                 "keyHintDa": "Karolina forklarer, at hun handler velovervejet og målrettet → vælg biordet for bevidst handling.",
                 "lines": [
@@ -516,7 +516,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **świadomie** (bevidst) viser, at hun styrer risikoen med fuldt overblik."
             },
             {
-                "contextDa": "Samtale med en mentor (4/5) — om motivationen bag skiftet:",
+                "contextDa": "Samtale med en mentor (4/5) - om motivationen bag skiftet:",
                 "questionDa": "Hvad tiltaler dig egentlig mest ved at have dit eget firma?",
                 "keyHintDa": "Karolina fremhæver frihed til selv at træffe valg → vælg tillægsordet for uafhængig.",
                 "lines": [
@@ -541,7 +541,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **niezależna** (uafhængig / selvstændig, hunkøn) stemmer overens med Karolina."
             },
             {
-                "contextDa": "Samtale med en mentor (5/5) — om næste konkrete skridt:",
+                "contextDa": "Samtale med en mentor (5/5) - om næste konkrete skridt:",
                 "questionDa": "Du har både opsparing og de første kunder klar. Hvad er så konklusionen?",
                 "keyHintDa": "Karolina drager en logisk følge af situationen → vælg det konkluderende sammenhængsord.",
                 "lines": [
@@ -611,7 +611,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
             "rodzinny"
         ],
         "storyIntroPl": "Michał i jego dwaj bracia wychowali się w tym samym rodzinnym domu, ale po studiach wybrali zupełnie inne kierunki. Najstarszy wyjechał do Pragi, średni przeniósł się na wschód kraju, natomiast Michał został blisko rodziców. Choć po każdym święcie rozstają się z lekkim żalem, wszyscy cenią sobie niezależny styl życia.",
-        "storyIntroDa": "Michał og hans to brødre voksede op sammen, men valgte vidt forskellige byer og livsbaner — præcis som de tre brødre i sagnet. Læg mærke til ordene fra Del 1: **rodzinnym** (hjemlig / familie-), **natomiast** (derimod), **rozstają się** (skilles), **niezależny** (uafhængig).",
+        "storyIntroDa": "Michał og hans to brødre voksede op sammen, men valgte vidt forskellige byer og livsbaner - præcis som de tre brødre i sagnet. Læg mærke til ordene fra Del 1: **rodzinnym** (hjemlig / familie-), **natomiast** (derimod), **rozstają się** (skilles), **niezależny** (uafhængig).",
         "mirror": {
             "fairyQuote": "Czech skierował się na południe, Rus ruszył na wschód, **natomiast** Lech podążył na północ.",
             "everydayTemplate": "Jeden brat wyjechał na południe Europy, drugi pracuje zdalnie z zagranicy, natomiast Michał wybrał życie blisko ___.",
@@ -662,7 +662,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
         },
         "dialogs": [
             {
-                "contextDa": "Samtale med en veninde på en café (1/5) — om forskellen mellem brødrene:",
+                "contextDa": "Samtale med en veninde på en café (1/5) - om forskellen mellem brødrene:",
                 "questionDa": "Har du og dine brødre lignende planer for de kommende år?",
                 "keyHintDa": "Michał fremhæver forskellen mellem brødrenes valg og sit eget → vælg kontrastbindeordet.",
                 "lines": [
@@ -687,7 +687,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **natomiast** (derimod / hvorimod) markerer en skarp, neutral kontrast mellem to personer."
             },
             {
-                "contextDa": "Samtale med en veninde på en café (2/5) — om at sige farvel efter højtiderne:",
+                "contextDa": "Samtale med en veninde på en café (2/5) - om at sige farvel efter højtiderne:",
                 "questionDa": "Hvordan plejer jeres familiefester at slutte, når alle skal rejse hjem?",
                 "keyHintDa": "Michał beskriver selve afskeden på banegården → vælg det refleksive udsagnsord for at skilles.",
                 "lines": [
@@ -712,7 +712,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **rozstajemy się** (vi skilles / tager afsked) er 1. person flertal nutid af *rozstawać się*."
             },
             {
-                "contextDa": "Samtale med en veninde på en café (3/5) — om selvstændighed i familien:",
+                "contextDa": "Samtale med en veninde på en café (3/5) - om selvstændighed i familien:",
                 "questionDa": "Blander jeres forældre sig ikke i, hvor I bor?",
                 "keyHintDa": "Michał beskriver, at alle tre søskende selv styrer deres liv → vælg tillægsordet for uafhængig.",
                 "lines": [
@@ -737,7 +737,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **niezależny** (uafhængig / selvstændig) beskriver retten til at vælge sin egen vej."
             },
             {
-                "contextDa": "Samtale med en veninde på en café (4/5) — om hjemmet fra barndommen:",
+                "contextDa": "Samtale med en veninde på en café (4/5) - om hjemmet fra barndommen:",
                 "questionDa": "Hvor mødes I oftest, når hele familien samles?",
                 "keyHintDa": "Michał henviser til forældrenes hus → vælg tillægsordet for familie- / hjemlig.",
                 "lines": [
@@ -762,7 +762,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **rodzinnym** (familie- / barndoms-, lokativ hankøn efter *w*) danner det faste udtryk *dom rodzinny*."
             },
             {
-                "contextDa": "Samtale med en veninde på en café (5/5) — om at holde traditionen i live:",
+                "contextDa": "Samtale med en veninde på en café (5/5) - om at holde traditionen i live:",
                 "questionDa": "Er det svært at bevare et tæt forhold på trods af afstanden?",
                 "keyHintDa": "Michał siger, at de aktivt passer på relationen → vælg udsagnsordet for at pleje / værne om.",
                 "lines": [
@@ -883,7 +883,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
         },
         "dialogs": [
             {
-                "contextDa": "Samtale med en ejendomsmægler (1/5) — om hvad hun leder efter:",
+                "contextDa": "Samtale med en ejendomsmægler (1/5) - om hvad hun leder efter:",
                 "questionDa": "Søger du en lejlighed til et par år, eller noget mere permanent?",
                 "keyHintDa": "Natalia vil slå sig ned et fast sted → vælg det refleksive udsagnsord i infinitiv.",
                 "lines": [
@@ -908,7 +908,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **osiedlić się** (slå sig ned) udtrykker ønsket om en varig base."
             },
             {
-                "contextDa": "Samtale med en ejendomsmægler (2/5) — om udsigten fra altanen:",
+                "contextDa": "Samtale med en ejendomsmægler (2/5) - om udsigten fra altanen:",
                 "questionDa": "Hvad tænker du om selve beliggenheden og udsigten fra fjerde sal?",
                 "keyHintDa": "Natalia beskriver et stort, åbent udsyn over grønne arealer → vælg tillægsordet for vidstrakt.",
                 "lines": [
@@ -933,7 +933,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **rozległy** (vidstrakt / udstrakt) passer både til landskaber, parker og grønne områder."
             },
             {
-                "contextDa": "Samtale med en ejendomsmægler (3/5) — om lejlighedens stand:",
+                "contextDa": "Samtale med en ejendomsmægler (3/5) - om lejlighedens stand:",
                 "questionDa": "Skræmmer de gamle gulve og den lille renovering dig ikke?",
                 "keyHintDa": "Natalia peger på, at hun ser muligheder trods fejlene → vælg udsagnsordet for at få øje på / bemærke.",
                 "lines": [
@@ -943,7 +943,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Natalia",
-                        "text": "»Wręcz przeciwnie — od razu ___ tutaj świetny układ pomieszczeń.«"
+                        "text": "»Wręcz przeciwnie - od razu ___ tutaj świetny układ pomieszczeń.«"
                     }
                 ],
                 "promptDa": "Vælg det rigtige verbum:",
@@ -954,11 +954,11 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                     "rozstaję się"
                 ],
                 "correct": 0,
-                "feedbackPl": "Świetnie! »Wręcz przeciwnie — od razu **dostrzegam** tutaj świetny układ pomieszczeń.«",
+                "feedbackPl": "Świetnie! »Wręcz przeciwnie - od razu **dostrzegam** tutaj świetny układ pomieszczeń.«",
                 "feedbackDa": "Rigtigt! **dostrzegam** (jeg bemærker / ser tydeligt) fremhæver et skarpt blik for detaljer."
             },
             {
-                "contextDa": "Samtale med en ejendomsmægler (4/5) — om hvornår hun blev overbevist:",
+                "contextDa": "Samtale med en ejendomsmægler (4/5) - om hvornår hun blev overbevist:",
                 "questionDa": "Var du sikker på kvarteret allerede inden fremvisningen?",
                 "keyHintDa": "Natalia forklarer, at overbevisningen først kom på et bestemt tidspunkt → vælg tidsudtrykket.",
                 "lines": [
@@ -983,7 +983,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **dopiero gdy** (først da) markerer præcis det vendepunkt, hvor tvivlen forsvandt."
             },
             {
-                "contextDa": "Samtale med en ejendomsmægler (5/5) — om at komme tilbage med en arkitekt:",
+                "contextDa": "Samtale med en ejendomsmægler (5/5) - om at komme tilbage med en arkitekt:",
                 "questionDa": "Vil du gerne se lejligheden én gang til, før du afgiver et bud?",
                 "keyHintDa": "Natalia vil gentage besøget i næste uge → vælg biordet for 'på ny / igen'.",
                 "lines": [
@@ -1053,7 +1053,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
             "rozległy"
         ],
         "storyIntroPl": "Łukasz spędza weekend nad malowniczym jeziorem na Pojezierzu Wielkopolskim, z dala od miejskiego zgiełku. O zachodzie słońca dostrzega nad starymi dębami bielika krążącego na tle czerwonego nieba. W tej ciszy wyraźnie czuje, jak odzyskuje spokój i dystans do codziennego pośpiechu.",
-        "storyIntroDa": "Łukasz holder weekend ved en malerisk sø og får ved solnedgang øje på en havørn over gamle egetræer — et direkte ekko af Lechs syn. Læg mærke til ordene fra Del 2: **malowniczym** (malerisk), **dostrzega** (får øje på), **wyraźnie** (tydeligt).",
+        "storyIntroDa": "Łukasz holder weekend ved en malerisk sø og får ved solnedgang øje på en havørn over gamle egetræer - et direkte ekko af Lechs syn. Læg mærke til ordene fra Del 2: **malowniczym** (malerisk), **dostrzega** (får øje på), **wyraźnie** (tydeligt).",
         "mirror": {
             "fairyQuote": "Na tle czerwonego nieba Lech **dostrzegł** białego orła siedzącego na szczycie starego dębu.",
             "everydayTemplate": "O zachodzie słońca Łukasz dostrzegł nad jeziorem dzikiego ptaka i zrobił mu wyjątkowe ___.",
@@ -1104,7 +1104,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
         },
         "dialogs": [
             {
-                "contextDa": "Samtale ved bådebroen med kæresten (1/5) — om stedet:",
+                "contextDa": "Samtale ved bådebroen med kæresten (1/5) - om stedet:",
                 "questionDa": "Var det turen værd at køre så langt uden for byen?",
                 "keyHintDa": "Łukasz beskriver landskabets skønhed som på et maleri → vælg tillægsordet for malerisk.",
                 "lines": [
@@ -1114,7 +1114,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Łukasz",
-                        "text": "»Zdecydowanie — dawno nie widziałem tak ___ krajobrazu.«"
+                        "text": "»Zdecydowanie - dawno nie widziałem tak ___ krajobrazu.«"
                     }
                 ],
                 "promptDa": "Vælg det rigtige adjektiv:",
@@ -1125,11 +1125,11 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                     "wspólnego"
                 ],
                 "correct": 0,
-                "feedbackPl": "Dobrze! »Zdecydowanie — dawno nie widziałem tak **malowniczego** krajobrazu.«",
+                "feedbackPl": "Dobrze! »Zdecydowanie - dawno nie widziałem tak **malowniczego** krajobrazu.«",
                 "feedbackDa": "Rigtigt! **malowniczego** (malerisk, genitiv hankøn efter nægtelsen *nie widziałem*)."
             },
             {
-                "contextDa": "Samtale ved bådebroen med kæresten (2/5) — om fuglen over trætoppene:",
+                "contextDa": "Samtale ved bådebroen med kæresten (2/5) - om fuglen over trætoppene:",
                 "questionDa": "Hvad peger du på over egetræerne på den anden bred?",
                 "keyHintDa": "Łukasz peger på noget, han lige har fået øje på → vælg udsagnsordet for at bemærke / se.",
                 "lines": [
@@ -1139,7 +1139,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Łukasz",
-                        "text": "»Spójrz w górę — czy ___ tego wielkiego ptaka na tle chmur?«"
+                        "text": "»Spójrz w górę - czy ___ tego wielkiego ptaka na tle chmur?«"
                     }
                 ],
                 "promptDa": "Vælg det rigtige verbum:",
@@ -1150,11 +1150,11 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                     "wyruszasz"
                 ],
                 "correct": 0,
-                "feedbackPl": "Świetnie! »Spójrz w górę — czy **dostrzegasz** tego wielkiego ptaka na tle chmur?«",
+                "feedbackPl": "Świetnie! »Spójrz w górę - czy **dostrzegasz** tego wielkiego ptaka na tle chmur?«",
                 "feedbackDa": "Rigtigt! **dostrzegasz** (ser du / får du øje på) er 2. person ental nutid af *dostrzegać*."
             },
             {
-                "contextDa": "Samtale ved bådebroen med kæresten (3/5) — om sigtbarheden i aftenlyset:",
+                "contextDa": "Samtale ved bådebroen med kæresten (3/5) - om sigtbarheden i aftenlyset:",
                 "questionDa": "Kan man virkelig se den så skarpt uden kikkert?",
                 "keyHintDa": "Łukasz bekræfter, at konturerne står skarpt mod himlen → vælg biordet for tydeligt.",
                 "lines": [
@@ -1179,7 +1179,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **wyraźnie** (tydeligt) beskriver skarpheden i synsindtrykket (*rozpiętość skrzydeł* = vingefang)."
             },
             {
-                "contextDa": "Samtale ved bådebroen med kæresten (4/5) — om vandreturen næste morgen:",
+                "contextDa": "Samtale ved bådebroen med kæresten (4/5) - om vandreturen næste morgen:",
                 "questionDa": "Hvor lang er den sti, der går rundt om reservatet?",
                 "keyHintDa": "Łukasz beskriver et stort, udstrakt naturområde → vælg tillægsordet for vidstrakt.",
                 "lines": [
@@ -1204,7 +1204,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **rozległy** (vidstrakt / stort i udstrækning) beskriver naturreservatets areal."
             },
             {
-                "contextDa": "Samtale ved bådebroen med kæresten (5/5) — om at koble helt af:",
+                "contextDa": "Samtale ved bådebroen med kæresten (5/5) - om at koble helt af:",
                 "questionDa": "Føler du endelig, at du har sluppet ugens arbejde?",
                 "keyHintDa": "Łukasz forklarer, at roen først indfandt sig, da de kom væk fra byen → vælg tidsudtrykket for vendepunktet.",
                 "lines": [
@@ -1214,7 +1214,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Łukasz",
-                        "text": "»Tak — ___ wyłączyliśmy telefony, naprawdę poczułem spokój.«"
+                        "text": "»Tak - ___ wyłączyliśmy telefony, naprawdę poczułem spokój.«"
                     }
                 ],
                 "promptDa": "Vælg det rigtige sammenhængsord:",
@@ -1225,7 +1225,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                     "zanim"
                 ],
                 "correct": 0,
-                "feedbackPl": "Brawo! »Tak — **dopiero gdy** wyłączyliśmy telefony, naprawdę poczułem spokój.«",
+                "feedbackPl": "Brawo! »Tak - **dopiero gdy** wyłączyliśmy telefony, naprawdę poczułem spokój.«",
                 "feedbackDa": "Rigtigt! **dopiero gdy** (først da) fremhæver, at roen først kom efter, at telefonerne blev slukket."
             }
         ],
@@ -1325,7 +1325,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
         },
         "dialogs": [
             {
-                "contextDa": "Frokostsamtale med en ny kollega (1/5) — om det første indtryk:",
+                "contextDa": "Frokostsamtale med en ny kollega (1/5) - om det første indtryk:",
                 "questionDa": "Hvordan var dine første timer her på kontoret?",
                 "keyHintDa": "Magda beskriver stemningen og kollegernes varme modtagelse → vælg tillægsordet for venlig / imødekommende.",
                 "lines": [
@@ -1335,7 +1335,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Magda",
-                        "text": "»Bardzo dobrze — wszyscy są tu naprawdę ___ i chętnie pomagają.«"
+                        "text": "»Bardzo dobrze - wszyscy są tu naprawdę ___ i chętnie pomagają.«"
                     }
                 ],
                 "promptDa": "Vælg det rigtige adjektiv:",
@@ -1346,11 +1346,11 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                     "rodzinni"
                 ],
                 "correct": 0,
-                "feedbackPl": "Dobrze! »Bardzo dobrze — wszyscy są tu naprawdę **życzliwi** i chętnie pomagają.«",
+                "feedbackPl": "Dobrze! »Bardzo dobrze - wszyscy są tu naprawdę **życzliwi** i chętnie pomagają.«",
                 "feedbackDa": "Rigtigt! **życzliwi** (venlige / imødekommende) er den maskulin-personlige flertalsform til *wszyscy*."
             },
             {
-                "contextDa": "Frokostsamtale med en ny kollega (2/5) — om hvornår nervøsiteten slap:",
+                "contextDa": "Frokostsamtale med en ny kollega (2/5) - om hvornår nervøsiteten slap:",
                 "questionDa": "Var du spændt inden morgendagens introduktionsmøde?",
                 "keyHintDa": "Magda angiver det præcise øjeblik, hvor hun faldt til ro → vælg tidsudtrykket for 'først da'.",
                 "lines": [
@@ -1375,7 +1375,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **dopiero gdy** (først da) fremhæver, at kaffepausen med kollegerne gjorde hele forskellen."
             },
             {
-                "contextDa": "Frokostsamtale med en ny kollega (3/5) — om at stille spørgsmål på møder:",
+                "contextDa": "Frokostsamtale med en ny kollega (3/5) - om at stille spørgsmål på møder:",
                 "questionDa": "Du skal endelig bare spørge, hvis noget i systemet virker uklart.",
                 "keyHintDa": "Magda fortæller, at hun allerede føler sig tryg nok til at tale åbent → vælg biordet for frit / ubesværet.",
                 "lines": [
@@ -1385,7 +1385,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Magda",
-                        "text": "»Dzięki — dzięki takiej atmosferze czuję się tu na tyle ___, że nie boję się pytać.«"
+                        "text": "»Dzięki - dzięki takiej atmosferze czuję się tu na tyle ___, że nie boję się pytać.«"
                     }
                 ],
                 "promptDa": "Vælg det rigtige adverbium:",
@@ -1396,11 +1396,11 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                     "wspólnie"
                 ],
                 "correct": 0,
-                "feedbackPl": "Tak! »Dzięki — dzięki takiej atmosferze czuję się tu na tyle **swobodnie**, że nie boję się pytać.«",
+                "feedbackPl": "Tak! »Dzięki - dzięki takiej atmosferze czuję się tu na tyle **swobodnie**, że nie boję się pytać.«",
                 "feedbackDa": "Rigtigt! **swobodnie** (frit / afslappet / ubesværet) beskriver tryghed i dialogen på arbejdspladsen."
             },
             {
-                "contextDa": "Frokostsamtale med en ny kollega (4/5) — om oplæringsplanen:",
+                "contextDa": "Frokostsamtale med en ny kollega (4/5) - om oplæringsplanen:",
                 "questionDa": "Skal du overtage alle rapporter allerede i denne uge?",
                 "keyHintDa": "Magda forklarer, at ansvaret øges trin for trin → vælg biordet for gradvist.",
                 "lines": [
@@ -1425,7 +1425,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **stopniowo** (gradvist) viser en struktureret onboarding (*wdrożenie*)."
             },
             {
-                "contextDa": "Frokostsamtale med en ny kollega (5/5) — om at samarbejde om et første projekt:",
+                "contextDa": "Frokostsamtale med en ny kollega (5/5) - om at samarbejde om et første projekt:",
                 "questionDa": "Har du lyst til, at vi kigger på den nye kundecase i eftermiddag?",
                 "keyHintDa": "Magda glæder sig til at løse opgaven sammen → vælg biordet for 'i fællesskab'.",
                 "lines": [
@@ -1435,7 +1435,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Magda",
-                        "text": "»Chętnie — dobrze będzie przeanalizować pierwsze dane ___.«"
+                        "text": "»Chętnie - dobrze będzie przeanalizować pierwsze dane ___.«"
                     }
                 ],
                 "promptDa": "Vælg det rigtige adverbium:",
@@ -1446,7 +1446,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                     "stopniowo"
                 ],
                 "correct": 0,
-                "feedbackPl": "Brawo! »Chętnie — dobrze będzie przeanalizować pierwsze dane **wspólnie**.«",
+                "feedbackPl": "Brawo! »Chętnie - dobrze będzie przeanalizować pierwsze dane **wspólnie**.«",
                 "feedbackDa": "Rigtigt! **wspólnie** (i fællesskab) understreger samarbejdet i det nye team."
             }
         ],
@@ -1546,7 +1546,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
         },
         "dialogs": [
             {
-                "contextDa": "Beboermøde i gården (1/5) — om formålet med initiativet:",
+                "contextDa": "Beboermøde i gården (1/5) - om formålet med initiativet:",
                 "questionDa": "Hvad er egentlig hovedtanken bag dit forslag til gården?",
                 "keyHintDa": "Jakub understreger, at pladsen skal tilhøre og gavne alle → vælg tillægsordet for fælles.",
                 "lines": [
@@ -1571,7 +1571,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **wspólną** (fælles, akkusativ hunkøn) passer til *przestrzeń* (rum / plads)."
             },
             {
-                "contextDa": "Beboermøde i gården (2/5) — om hvordan arbejdet skal organiseres:",
+                "contextDa": "Beboermøde i gården (2/5) - om hvordan arbejdet skal organiseres:",
                 "questionDa": "Skal vi hyre et dyrt firma til at ordne det hele, eller gør vi det selv?",
                 "keyHintDa": "Jakub foreslår, at beboerne løfter opgaven sammen → vælg biordet for 'i fællesskab'.",
                 "lines": [
@@ -1596,7 +1596,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **wspólnie** (i fællesskab) beskriver den kollektive indsats."
             },
             {
-                "contextDa": "Beboermøde i gården (3/5) — om den logiske konsekvens af budgettet:",
+                "contextDa": "Beboermøde i gården (3/5) - om den logiske konsekvens af budgettet:",
                 "questionDa": "Kommunen har netop bevilget os et tilskud til planter og bænke.",
                 "keyHintDa": "Jakub drager den direkte konklusion af tilskuddet → vælg det konkluderende sammenhængsord.",
                 "lines": [
@@ -1621,7 +1621,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **wobec tego** (derfor / følgelig) kobler årsag og næste skridt på et klart B2–C1-niveau."
             },
             {
-                "contextDa": "Beboermøde i gården (4/5) — om stemningen blandt beboerne:",
+                "contextDa": "Beboermøde i gården (4/5) - om stemningen blandt beboerne:",
                 "questionDa": "Er du overrasket over, hvor mange der meldte sig til arbejdsdagen?",
                 "keyHintDa": "Jakub roser naboernes åbne og venlige reaktion → vælg tillægsordet for imødekommende.",
                 "lines": [
@@ -1631,7 +1631,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Jakub",
-                        "text": "»Przyjemnie — nie spodziewałem się aż tak ___ odzewu ze strony całego bloku.«"
+                        "text": "»Przyjemnie - nie spodziewałem się aż tak ___ odzewu ze strony całego bloku.«"
                     }
                 ],
                 "promptDa": "Vælg det rigtige adjektiv:",
@@ -1642,11 +1642,11 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                     "niezależnego"
                 ],
                 "correct": 0,
-                "feedbackPl": "Dobrze! »Przyjemnie — nie spodziewałem się aż tak **życzliwego** odzewu ze strony całego bloku.«",
+                "feedbackPl": "Dobrze! »Przyjemnie - nie spodziewałem się aż tak **życzliwego** odzewu ze strony całego bloku.«",
                 "feedbackDa": "Rigtigt! **życzliwego odzewu** (imødekommende respons, genitiv efter nægtelsen *nie spodziewałem się*)."
             },
             {
-                "contextDa": "Beboermøde i gården (5/5) — om vedligeholdelse fremover:",
+                "contextDa": "Beboermøde i gården (5/5) - om vedligeholdelse fremover:",
                 "questionDa": "Hvem skal passe planterne, når sommeren kommer?",
                 "keyHintDa": "Jakub siger, at beboerne løbende passer haven sammen → vælg udsagnsordet for at pleje / passe på.",
                 "lines": [
@@ -1767,7 +1767,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
         },
         "dialogs": [
             {
-                "contextDa": "Diskussion efter en museumsworkshop (1/5) — om hvorfor myter stadig betyder noget:",
+                "contextDa": "Diskussion efter en museumsworkshop (1/5) - om hvorfor myter stadig betyder noget:",
                 "questionDa": "Har gamle legender overhovedet en plads i en digital tidsalder?",
                 "keyHintDa": "Weronika siger, at mennesker aktivt passer på og viderefører kulturarv → vælg udsagnsordet for at værne om.",
                 "lines": [
@@ -1777,7 +1777,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Weronika",
-                        "text": "»Oczywiście — w ten sposób społeczeństwo ___ swoją pamięć i tożsamość.«"
+                        "text": "»Oczywiście - w ten sposób społeczeństwo ___ swoją pamięć i tożsamość.«"
                     }
                 ],
                 "promptDa": "Vælg det rigtige verbum:",
@@ -1788,11 +1788,11 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                     "osiedla się"
                 ],
                 "correct": 0,
-                "feedbackPl": "Dobrze! »Oczywiście — w ten sposób społeczeństwo **pielęgnuje** swoją pamięć i tożsamość.«",
+                "feedbackPl": "Dobrze! »Oczywiście - w ten sposób społeczeństwo **pielęgnuje** swoją pamięć i tożsamość.«",
                 "feedbackDa": "Rigtigt! **pielęgnuje** (værner om / plejer) er et centralt C1-verbum i kultursamtaler."
             },
             {
-                "contextDa": "Diskussion efter en museumsworkshop (2/5) — om yngre og ældre generationer:",
+                "contextDa": "Diskussion efter en museumsworkshop (2/5) - om yngre og ældre generationer:",
                 "questionDa": "Interesserer unge sig overhovedet for lokalhistorie i dag?",
                 "keyHintDa": "Weronika viser, at interessen ikke afhænger af alder → vælg udtrykket for 'uanset'.",
                 "lines": [
@@ -1817,7 +1817,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **niezależnie od tego, ile...** (uanset hvor mange...) styrer en hel ledsætning."
             },
             {
-                "contextDa": "Diskussion efter en museumsworkshop (3/5) — om at vælge, hvad man fører videre:",
+                "contextDa": "Diskussion efter en museumsworkshop (3/5) - om at vælge, hvad man fører videre:",
                 "questionDa": "Skal man bevare enhver gammel skik uden at stille spørgsmål?",
                 "keyHintDa": "Weronika mener, at man bør vælge med omtanke og refleksion → vælg biordet for bevidst.",
                 "lines": [
@@ -1827,7 +1827,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Weronika",
-                        "text": "»Nie — warto ___ wybierać to, co nadal wnosi wartość w nasze życie.«"
+                        "text": "»Nie - warto ___ wybierać to, co nadal wnosi wartość w nasze życie.«"
                     }
                 ],
                 "promptDa": "Vælg det rigtige adverbium:",
@@ -1838,11 +1838,11 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                     "stopniowo"
                 ],
                 "correct": 0,
-                "feedbackPl": "Tak! »Nie — warto **świadomie** wybierać to, co nadal wnosi wartość w nasze życie.«",
+                "feedbackPl": "Tak! »Nie - warto **świadomie** wybierać to, co nadal wnosi wartość w nasze życie.«",
                 "feedbackDa": "Rigtigt! **świadomie** (bevidst) udtrykker et reflekteret forhold til tradition."
             },
             {
-                "contextDa": "Diskussion efter en museumsworkshop (4/5) — om hvad der binder naboer og lande sammen:",
+                "contextDa": "Diskussion efter en museumsworkshop (4/5) - om hvad der binder naboer og lande sammen:",
                 "questionDa": "Hvad er det vigtigste, deltagerne tager med fra samtalen om de tre brødre?",
                 "keyHintDa": "Weronika peger på delte rødder på tværs af forskelle → vælg tillægsordet for fælles.",
                 "lines": [
@@ -1867,13 +1867,13 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **wspólne korzenie** (fælles rødder) samler sagnets pointe i moderne sprogbrug."
             },
             {
-                "contextDa": "Diskussion efter en museumsworkshop (5/5) — om at koble historie og nutid:",
-                "questionDa": "Forskellen mellem fortid og nutid virker nogle gange enorm — hvordan bygger du bro?",
+                "contextDa": "Diskussion efter en museumsworkshop (5/5) - om at koble historie og nutid:",
+                "questionDa": "Forskellen mellem fortid og nutid virker nogle gange enorm - hvordan bygger du bro?",
                 "keyHintDa": "Weronika peger på en kontrast mellem ydre rammer og menneskers følelser → vælg kontrastbindeordet.",
                 "lines": [
                     {
                         "speaker": "Uczestnik",
-                        "text": "»Różnica między przeszłością a teraźniejszością wydaje się ogromna — jak budujesz pomost?«"
+                        "text": "»Różnica między przeszłością a teraźniejszością wydaje się ogromna - jak budujesz pomost?«"
                     },
                     {
                         "speaker": "Weronika",
@@ -1988,7 +1988,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
         },
         "dialogs": [
             {
-                "contextDa": "Aftentur med faren i hjembyen (1/5) — om gensynet efter fem år:",
+                "contextDa": "Aftentur med faren i hjembyen (1/5) - om gensynet efter fem år:",
                 "questionDa": "Hvordan føles det at gå en tur på torvet efter så lang tid?",
                 "keyHintDa": "Filip beskriver sin hjemby med et tillægsord om tilhørsforhold → vælg tillægsordet for hjemlig / familie-.",
                 "lines": [
@@ -1998,7 +1998,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Filip",
-                        "text": "»Niesamowicie — dopiero z dystansu doceniam urok naszego ___ miasta.«"
+                        "text": "»Niesamowicie - dopiero z dystansu doceniam urok naszego ___ miasta.«"
                     }
                 ],
                 "promptDa": "Vælg det rigtige adjektiv:",
@@ -2009,11 +2009,11 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                     "rozległego"
                 ],
                 "correct": 0,
-                "feedbackPl": "Dobrze! »Niesamowicie — dopiero z dystansu doceniam urok naszego **rodzinnego** miasta.«",
+                "feedbackPl": "Dobrze! »Niesamowicie - dopiero z dystansu doceniam urok naszego **rodzinnego** miasta.«",
                 "feedbackDa": "Rigtigt! **rodzinnego** (hjembyens, genitiv intetkøn) passer til *miasta*."
             },
             {
-                "contextDa": "Aftentur med faren i hjembyen (2/5) — om at komme oftere på besøg:",
+                "contextDa": "Aftentur med faren i hjembyen (2/5) - om at komme oftere på besøg:",
                 "questionDa": "Hvornår regner du med at kigge forbi næste gang?",
                 "keyHintDa": "Filip lover at komme tilbage igen til sommer → vælg biordet for 'på ny / igen'.",
                 "lines": [
@@ -2038,7 +2038,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **ponownie** (på ny / igen) understreger et planlagt gensyn."
             },
             {
-                "contextDa": "Aftentur med faren i hjembyen (3/5) — om hvordan byen har udviklet sig:",
+                "contextDa": "Aftentur med faren i hjembyen (3/5) - om hvordan byen har udviklet sig:",
                 "questionDa": "Kan du se en forskel på byen i forhold til for fem år siden?",
                 "keyHintDa": "Filip bekræfter, at forandringen er let at få øje på → vælg biordet for tydeligt.",
                 "lines": [
@@ -2063,7 +2063,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **wyraźnie widać** (det ses tydeligt) er en fast og meget brugbar B2–C1-kollokation."
             },
             {
-                "contextDa": "Aftentur med faren i hjembyen (4/5) — om muligheden for en dag at flytte hjem:",
+                "contextDa": "Aftentur med faren i hjembyen (4/5) - om muligheden for en dag at flytte hjem:",
                 "questionDa": "Kunne du overhovedet forestille dig at vende hjem en dag?",
                 "keyHintDa": "Filip indrømmer, at han trives i udlandet, men udelukker ikke en tilbagevenden → vælg det indrømmende bindeord.",
                 "lines": [
@@ -2088,7 +2088,7 @@ export const LECH_CZECH_RUS_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **mimo że** (selvom) indleder en indrømmende bisætning før hovedsætningen."
             },
             {
-                "contextDa": "Aftentur med faren i hjembyen (5/5) — om at skabe sig en fast base:",
+                "contextDa": "Aftentur med faren i hjembyen (5/5) - om at skabe sig en fast base:",
                 "questionDa": "Hvor ser du dig selv om ti år?",
                 "keyHintDa": "Filip taler om engang at finde et blivende sted at bo → vælg det refleksive udsagnsord for at slå sig ned.",
                 "lines": [

@@ -468,7 +468,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
             box-shadow: 0 6px 16px rgba(245, 158, 11, 0.4);
         }
 
-        /* TAB 2: Sangens Nøgleudtryk, Udtalerytme & Udsnitskuffe */
+        /* TAB 2: Sangens Nøgleudtryk, Udtalerytme & udsnitskuffe */
         .song-sequence-flow {
             display: flex;
             flex-direction: column;
@@ -1027,7 +1027,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
         .word-color-subjekt { color: #60a5fa; }
         .word-color-objekt { color: #34d399; }
 
-        /* Tab 5: Geography Matching & Landsdele */
+        /* Tab 5: Geography Matching & landsdele */
         .matching-game-section {
             background: rgba(15, 23, 42, 0.7);
             border: 1px solid rgba(59, 130, 246, 0.3);
@@ -1081,7 +1081,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
             padding: 1.15rem;
         }
 
-        /* Tab 6: Samtale & Puslesætninger (Byg dit eget svar) */
+        /* Tab 6: Samtale & puslesætninger (Byg dit eget svar) */
         .samtale-puzzle-list {
             display: flex;
             flex-direction: column;
@@ -1435,12 +1435,12 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
     tabsMenu.className = 'song-tabs-nav';
 
     const tabsData = [
-        { id: 'tab_vrimmel', icon: monoSvgs.map, label: t('gm_tab_vrimmel', '1. Vrimlebillede & Geografi (17 pegefelter)') },
-        { id: 'tab_sang', icon: monoSvgs.music, label: t('gm_tab_sang', '2. Nøgleudtryk & Udtalerytme (Geografi i sangen)') },
+        { id: 'tab_vrimmel', icon: monoSvgs.map, label: t('gm_tab_vrimmel', '1. Vrimlebillede & geografi (17 pegefelter)') },
+        { id: 'tab_sang', icon: monoSvgs.music, label: t('gm_tab_sang', '2. Nøgleudtryk & udtalerytme (Geografi i sangen)') },
         { id: 'tab_detektiv', icon: monoSvgs.search, label: t('gm_tab_detektiv', '3. Ord-detektiv (Geografi-jagt på kortet)') },
-        { id: 'tab_saetning', icon: monoSvgs.puzzle, label: t('gm_tab_saetning', '4. Sætningsbygger & Puslespil (Geografi)') },
-        { id: 'tab_udvikling', icon: monoSvgs.compass, label: t('gm_tab_udvikling', '5. Danmarks landsdele & Parring') },
-        { id: 'tab_samtale', icon: monoSvgs.chat, label: t('gm_tab_samtale', '6. Samtale & Puslesætninger: Dit Danmark (Byg svar)') }
+        { id: 'tab_saetning', icon: monoSvgs.puzzle, label: t('gm_tab_saetning', '4. Sætningsbygger & puslespil (Geografi)') },
+        { id: 'tab_udvikling', icon: monoSvgs.compass, label: t('gm_tab_udvikling', '5. Danmarks landsdele & parring') },
+        { id: 'tab_samtale', icon: monoSvgs.chat, label: t('gm_tab_samtale', '6. Samtale & puslesætninger: Dit Danmark (Byg svar)') }
     ];
 
     let currentTab = extraData.activeTab || extraData.subPath || 'tab_vrimmel';
@@ -1484,7 +1484,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
             num: 1,
             id: 'dis',
             cat: 'natur_vejr',
-            catLabel: 'Natur & Kyst (1. vers)',
+            catLabel: 'Natur & kyst (1. vers)',
             vers: '1. vers',
             quote: '"et land med dis"',
             title: 'Dis (Morgendis over landet)',
@@ -1499,7 +1499,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
             num: 2,
             id: 'kyst',
             cat: 'natur_vejr',
-            catLabel: 'Natur & Kyst (1. vers)',
+            catLabel: 'Natur & kyst (1. vers)',
             vers: '1. vers',
             quote: '"med kyst"',
             title: 'Kyst i forstørrelsesglasset (Jyllands vestkyst)',
@@ -1514,7 +1514,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
             num: 3,
             id: 'sten_og_sand',
             cat: 'natur_vejr',
-            catLabel: 'Natur & Kyst (1. vers)',
+            catLabel: 'Natur & kyst (1. vers)',
             vers: '1. vers',
             quote: '"af sten og sand"',
             title: 'Sten og sand (Strandens underlag i forstørrelsesglasset)',
@@ -1529,7 +1529,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
             num: 4,
             id: 'havets_boelger',
             cat: 'natur_vejr',
-            catLabel: 'Natur & Kyst (1. vers)',
+            catLabel: 'Natur & kyst (1. vers)',
             vers: '1. vers',
             quote: '"som havets bølger slikker"',
             title: 'Havets bølger (Vesterhavet ruller ind fra venstre)',
@@ -1544,7 +1544,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
             num: 5,
             id: 'bakker',
             cat: 'natur_vejr',
-            catLabel: 'Natur & Kyst (1. vers)',
+            catLabel: 'Natur & kyst (1. vers)',
             vers: '1. vers',
             quote: '"med bakker"',
             title: 'Bakker (De bløde, grønne bakker i Midtjylland)',
@@ -1559,7 +1559,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
             num: 6,
             id: 'is',
             cat: 'natur_vejr',
-            catLabel: 'Natur & Kyst (1. vers)',
+            catLabel: 'Natur & kyst (1. vers)',
             vers: '1. vers',
             quote: '"skabt af is"',
             title: 'Is (Gletsjervæggen fra istiden)',
@@ -1574,7 +1574,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
             num: 7,
             id: 'sol',
             cat: 'natur_vejr',
-            catLabel: 'Natur & Kyst (1. vers)',
+            catLabel: 'Natur & kyst (1. vers)',
             vers: '1. vers',
             quote: '"et land med sol"',
             title: 'Sol (Morgensolen står op)',
@@ -1589,7 +1589,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
             num: 8,
             id: 'blaest_og_regn',
             cat: 'natur_vejr',
-            catLabel: 'Natur & Kyst (1. vers)',
+            catLabel: 'Natur & kyst (1. vers)',
             vers: '2. vers',
             quote: '"I sol, i blæst, i regn"',
             title: 'Blæst og regn (Det omskiftelige vejr)',
@@ -1604,7 +1604,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
             num: 9,
             id: 'skagens_gren',
             cat: 'nord_syd',
-            catLabel: 'Nord til Syd & Mennesker',
+            catLabel: 'Nord til Syd & mennesker',
             vers: '3. vers',
             quote: '"fra Skagens hvide gren"',
             title: 'Skagens Gren (Danmarks nordligste punkt)',
@@ -1619,7 +1619,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
             num: 10,
             id: 'blink_hav_og_soe',
             cat: 'oeer_broer',
-            catLabel: 'Øer & Broer (2. vers)',
+            catLabel: 'Øer & broer (2. vers)',
             vers: '2. vers',
             quote: '"med blink af hav og sø"',
             title: 'Blink af hav og sø (Klitsø og hav i forstørrelsesglasset)',
@@ -1634,7 +1634,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
             num: 11,
             id: 'lillebaelt',
             cat: 'oeer_broer',
-            catLabel: 'Øer & Broer (2. vers)',
+            catLabel: 'Øer & broer (2. vers)',
             vers: '2. vers',
             quote: '"bærer de os fra egn til egn"',
             title: 'Lillebæltsbroen (Jylland – Fyn)',
@@ -1649,7 +1649,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
             num: 12,
             id: 'oe_ved_oe',
             cat: 'oeer_broer',
-            catLabel: 'Øer & Broer (2. vers)',
+            catLabel: 'Øer & broer (2. vers)',
             vers: '2. vers',
             quote: '"Godmorgen, ø ved ø!"',
             title: 'Ø ved ø (Fyn og det danske ø-rige)',
@@ -1664,7 +1664,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
             num: 13,
             id: 'slanke_lyse_broer',
             cat: 'oeer_broer',
-            catLabel: 'Øer & Broer (2. vers)',
+            catLabel: 'Øer & broer (2. vers)',
             vers: '2. vers',
             quote: '"de slanke, lyse broer"',
             title: 'Storebæltsbroen i forstørrelsesglasset (Fyn – Sjælland)',
@@ -1679,10 +1679,10 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
             num: 14,
             id: 'prik_mod_nord',
             cat: 'oeer_broer',
-            catLabel: 'Øer & Broer (2. vers)',
+            catLabel: 'Øer & broer (2. vers)',
             vers: '3. vers',
             quote: '"på vores prik mod nord her på den kuglerunde jord"',
-            title: 'Sjælland & Hovedstaden København',
+            title: 'Sjælland & hovedstaden København',
             vocab: 'Sjælland · hovedstaden København · en prik mod nord · tårne og byliv',
             forklaring: 'Sjælland er Danmarks største ø. På verdenskortet ligner det lille Danmark blot en lille prik mod nord på den runde jord.',
             saetning: 'København ligger på Sjælland ved Øresund.',
@@ -1694,7 +1694,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
             num: 15,
             id: 'gletsjer_og_bison',
             cat: 'natur_vejr',
-            catLabel: 'Istiden & Geografi (Historiske rødder)',
+            catLabel: 'Istiden & geografi (Historiske rødder)',
             vers: '1. vers',
             quote: '"med bakker skabt af is"',
             title: 'Gletsjervæg & bisonjagt (Istiden der skabte Danmark)',
@@ -1709,7 +1709,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
             num: 16,
             id: 'gedsers_odde',
             cat: 'nord_syd',
-            catLabel: 'Nord til Syd & Mennesker',
+            catLabel: 'Nord til Syd & mennesker',
             vers: '3. vers',
             quote: '"til Gedsers lange odde"',
             title: 'Gedser Odde (Danmarks sydligste punkt)',
@@ -1724,10 +1724,10 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
             num: 17,
             id: 'bro_fra_sind_til_sind',
             cat: 'nord_syd',
-            catLabel: 'Nord til Syd & Mennesker',
+            catLabel: 'Nord til Syd & mennesker',
             vers: '4. vers',
             quote: '"bygger vi bro fra sind til sind"',
-            title: 'Bornholm & Bro fra sind til sind',
+            title: 'Bornholm & bro fra sind til sind',
             vocab: 'at bygge bro · fra sind til sind · forståelse · fællesskab · Bornholm',
             forklaring: 'Sangen minder os om, at de vigtigste broer er dem, vi bygger mellem hinanden gennem samtale og forståelse.',
             saetning: 'Når vi taler sammen, bygger vi bro fra menneske til menneske.',
@@ -1753,9 +1753,9 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
     filterGroup.className = 'vrimmel-filter-group';
     filterGroup.innerHTML = `
         <button class="vrimmel-filter-btn active" data-cat="all">${t('gm_filter_all', 'Alle (17)')}</button>
-        <button class="vrimmel-filter-btn" data-cat="natur_vejr">${t('gm_filter_natur_vejr', 'Natur & Kyst (1. vers) (8)')}</button>
-        <button class="vrimmel-filter-btn" data-cat="oeer_broer">${t('gm_filter_oeer_broer', 'Øer & Broer (2. vers) (4)')}</button>
-        <button class="vrimmel-filter-btn" data-cat="nord_syd">${t('gm_filter_nord_syd', 'Nord til Syd & Mennesker (5)')}</button>
+        <button class="vrimmel-filter-btn" data-cat="natur_vejr">${t('gm_filter_natur_vejr', 'Natur & kyst (1. vers) (8)')}</button>
+        <button class="vrimmel-filter-btn" data-cat="oeer_broer">${t('gm_filter_oeer_broer', 'Øer & broer (2. vers) (4)')}</button>
+        <button class="vrimmel-filter-btn" data-cat="nord_syd">${t('gm_filter_nord_syd', 'Nord til Syd & mennesker (5)')}</button>
     `;
     controlBar.appendChild(filterGroup);
 
@@ -1903,7 +1903,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
         {
             themeNum: '1. del af sangen',
             title: 'Landskab, kyst og spor fra istiden',
-            themeTag: 'Natur & Landskab',
+            themeTag: 'Natur & landskab',
             explanation: 'Sangen indledes med en hyldest til det danske naturlandskab og vejr: morgendis (den lette tåge over markerne), de tusindvis af kilometer kyst med sand og sten, bølgernes skvulpen og de bløde bakker, som isen formede under den seneste istid.',
             spokenKeywords: 'Kyst af sten og sand. Havets bølger. Bakker skabt af is. Land med dis. Land med sol.',
             terms: [
@@ -1952,7 +1952,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
         {
             themeNum: '2. del af sangen',
             title: 'Ø-riget og de slanke broer',
-            themeTag: 'Øer & Broer',
+            themeTag: 'Øer & broer',
             explanation: 'Danmark består af over 400 øer (heraf ca. 70 beboede). Sangen hylder de slanke, lyse broer – som Storebæltsbroen og Lillebæltsbroen – der i sol, blæst og regn bærer folk fra egn til egn over hav og sø.',
             spokenKeywords: 'Ø ved ø. De slanke lyse broer. Blink af hav og sø. Bærer os fra egn til egn.',
             terms: [
@@ -1993,7 +1993,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
         {
             themeNum: '3. del af sangen',
             title: 'Danmarks akse: Fra Skagen til Gedser Odde',
-            themeTag: 'Nord & Syd',
+            themeTag: 'Nord & syd',
             explanation: 'Sangen tegner en geografilinje tværs over kongeriget: Fra Skagens hvide gren i nord til Gedser Odde på Falster i syd. En strækning på ca. 360 km i fugleflugtslinje på vores lille prik mod nord på den runde jord.',
             spokenKeywords: 'Skagens hvide gren. Gedsers lange odde. Vores prik mod nord. Fra nord til syd.',
             terms: [
@@ -2112,7 +2112,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
         const tagTrans = t(`gm_theme_${themeIdx + 1}_tag`, t(`gm_t2_v${themeIdx + 1}_tag`, themeItem.themeTag));
         const expTrans = t(`gm_theme_${themeIdx + 1}_expl`, t(`gm_t2_v${themeIdx + 1}_forklaring`, themeItem.explanation));
         const partTrans = t(`gm_t2_part_${themeIdx + 1}`, themeItem.themeNum);
-        const meaningLabelTrans = t('gm_meaning_label', t('gm_t2_meaning_label', 'Betydning & Geografi'));
+        const meaningLabelTrans = t('gm_meaning_label', t('gm_t2_meaning_label', 'Betydning & geografi'));
 
         const termKeys = gmTermVisualKeys[themeIdx] || [];
         // Chips HTML
@@ -2145,7 +2145,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
                 </div>
             </div>
             <div style="font-size: 0.94rem; color: #cbd5e1; line-height: 1.55; background: rgba(15, 23, 42, 0.55); padding: 0.85rem 1.1rem; border-radius: 10px;">
-                <strong style="color: #38bdf8;">${t('gm_meaning_label', 'Betydning & Geografi')}:</strong> ${interactiveExpl}
+                <strong style="color: #38bdf8;">${t('gm_meaning_label', 'Betydning & geografi')}:</strong> ${interactiveExpl}
                 ${!isDa && expTrans !== themeItem.explanation ? `
                     <div style="color: #94a3b8; font-size: 0.88rem; margin-top: 0.35rem; line-height: 1.45; border-top: 1px solid rgba(255, 255, 255, 0.08); padding-top: 0.35rem;">
                         <strong style="color: #7dd3fc;">${meaningLabelTrans}:</strong> ${expTrans}
@@ -2914,7 +2914,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
     const samtaleIntro = document.createElement('div');
     samtaleIntro.className = 'saetning-intro-banner';
     samtaleIntro.innerHTML = `
-        <span class="saetning-intro-badge">${t('gm_samtale_intro_badge', 'Mundtlig samtale & Puslesætninger')}</span>
+        <span class="saetning-intro-badge">${t('gm_samtale_intro_badge', 'Mundtlig samtale & puslesætninger')}</span>
         <h2 class="saetning-intro-title">${t('gm_samtale_intro_title', 'Byg dine egne svar: Fortæl om dit Danmark')}</h2>
         <p class="saetning-intro-desc">
             ${t('gm_samtale_intro_desc', 'Hvert spørgsmål er en puslesætning i stedet for en færdig skabelon. Vælg de brikker og ord i boksene, som passer bedst til dit liv og dine egne oplevelser i Danmark. Klik på brikkerne for at sammensætte dit svar, og lyt til sætningen for at øve udtalen!')}
@@ -2987,7 +2987,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
                     chips: ['Jeg bor i', 'Lige nu bor jeg i', 'Min familie og jeg bor i', 'Jeg har boet to år i']
                 },
                 {
-                    label: 'By & Landsdel',
+                    label: 'By & landsdel',
                     color: '2',
                     chips: ['en by i Jylland', 'en by på Sjælland', 'Odense på Fyn', 'København i hovedstaden', 'en by tæt på vandet', 'en hyggelig landsby']
                 },
@@ -2997,7 +2997,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
                     chips: ['tæt på kysten og stranden', 'tæt på togstationen og skolen', 'midt i byens centrum', 'i et roligt og grønt kvarter']
                 },
                 {
-                    label: 'Trivsel & Naboer',
+                    label: 'Trivsel & naboer',
                     color: '4',
                     chips: ['og jeg er rigtig glad for at bo her.', 'hvor der er rart og trygt.', 'og jeg kender mine naboer godt.', '(ingen ekstra)']
                 }
@@ -3014,12 +3014,12 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
                     chips: ['Ja, jeg har kørt over Storebæltsbroen', 'Ja, jeg har sejlet med en færge', 'Ja, jeg har prøvet både bro og færge', 'Nej, jeg har ikke prøvet det endnu']
                 },
                 {
-                    label: 'Transport & Rute',
+                    label: 'Transport & rute',
                     color: '2',
                     chips: ['i bil med familien', 'med tog over vandet', 'til en lille dansk ø', 'mellem Fyn og Sjælland', 'men jeg vil gerne prøve det']
                 },
                 {
-                    label: 'Oplevelse & Udsigt',
+                    label: 'Oplevelse & udsigt',
                     color: '3',
                     chips: ['og udsigten over vandet var fantastisk', 'og turen gik overraskende hurtigt', 'i flot solskin og frisk blæst', 'en dag i fremtiden']
                 },
@@ -3051,7 +3051,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
                     chips: ['hvor jeg kan gå lange ture', 'hvor jeg kan mærke den friske luft', 'hvor jeg kan drikke kaffe med venner', 'hvor børnene kan lege og bade']
                 },
                 {
-                    label: 'Følelse & Selskab',
+                    label: 'Følelse & selskab',
                     color: '4',
                     chips: ['for at slappe helt af.', 'i al slags vejr.', 'sammen med min familie.', '(ingen ekstra)']
                 }
@@ -3100,7 +3100,7 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
                     chips: ['Grenen ved Skagen mod nord', 'klippeøen Bornholm mod øst', 'Gedser Odde på Falster mod syd', 'Vesterhavet og de store klitter i vest', 'flere af de små danske øer']
                 },
                 {
-                    label: 'Formål & Oplevelse',
+                    label: 'Formål & oplevelse',
                     color: '3',
                     chips: ['for at se, hvor havene mødes', 'for at bade og gå ture på stranden', 'for at opleve den vilde natur', 'sammen med dem, jeg holder af']
                 },
@@ -3122,12 +3122,12 @@ export function renderSangGodmorgenLilleLandView(container, navigateFn, extraDat
                     chips: ['I mit hjemland er der', 'Sammenlignet med mit hjemland har Danmark', 'I Danmark er der', 'Både i Danmark og i mit hjemland er der']
                 },
                 {
-                    label: 'Landskab & Klima',
+                    label: 'Landskab & klima',
                     color: '2',
                     chips: ['høje bjerge, men i Danmark er der bløde bakker', 'et varmere klima, men her er luften ren og frisk', 'altid kort afstand til kysten og havet', 'mange grønne marker og skove']
                 },
                 {
-                    label: 'Følelse & Betydning',
+                    label: 'Følelse & betydning',
                     color: '3',
                     chips: ['og jeg holder meget af begge steder', 'selvom jeg nogle gange savner solen', 'hvilket gør landskabet her helt unikt', 'hvor man kan finde ro i hverdagen']
                 },

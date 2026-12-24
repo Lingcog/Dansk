@@ -538,7 +538,7 @@ export function renderSansningPraefikserView(container, navigateFn, extraData = 
             afstand: {
                 sentenceHtml: `Han røvede <span class="spfx-hl-cool">pengene</span> <span class="spfx-hl-cool">fra</span> ham.`,
                 speak: 'Han røvede pengene fra ham.',
-                note: 'Uden præfiks rammer handlingen pengene først — og småordet "fra" skaber afstand til personen.'
+                note: 'Uden præfiks rammer handlingen pengene først - og småordet "fra" skaber afstand til personen.'
             },
             direkte: {
                 sentenceHtml: `Han <span class="spfx-hl-warm">be</span>røvede <span class="spfx-hl-warm">ham</span> pengene.`,
@@ -643,7 +643,7 @@ export function renderSansningPraefikserView(container, navigateFn, extraData = 
                 <rect x="322" y="42" width="112" height="48" rx="12" fill="rgba(43,110,120,0.38)" stroke="#fbbf24" stroke-width="2.2"/>
                 <text x="378" y="61" text-anchor="middle" fill="#fde68a" font-size="10" font-weight="800">DIREKTE TRÆFFER</text>
                 <text x="378" y="78" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="900">${pair.directTarget}</text>
-                <text x="378" y="126" text-anchor="middle" fill="#99f6e4" font-size="10.5" font-weight="800">Ingen buffer — fuldt lys</text>
+                <text x="378" y="126" text-anchor="middle" fill="#99f6e4" font-size="10.5" font-weight="800">Ingen buffer - fuldt lys</text>
             </svg>
         `;
     }
@@ -719,7 +719,7 @@ export function renderSansningPraefikserView(container, navigateFn, extraData = 
             short: 'Kun en del berøres',
             sentenceHtml: `De spiste <span class="spfx-hl-cool">af</span> bøffen &nbsp;·&nbsp; Hun læste <span class="spfx-hl-cool">i</span> bogen.`,
             speak: 'De spiste af bøffen. Hun læste i bogen.',
-            explain: 'Småordet (af / i) holder en lille afstand. Handlingen rører kun ved en del af tingen — resten er stadig tilbage.'
+            explain: 'Småordet (af / i) holder en lille afstand. Handlingen rører kun ved en del af tingen - resten er stadig tilbage.'
         },
         {
             num: 'Trin 2',
@@ -879,7 +879,7 @@ export function renderSansningPraefikserView(container, navigateFn, extraData = 
         {
             type: 'situation',
             kicker: 'Situation 2 · Hvem rammes direkte?',
-            prompt: 'Du vil sætte hele projektøren på personen, der mistede sine penge — ikke kun på selve pengene. Hvad vælger du?',
+            prompt: 'Du vil sætte hele projektøren på personen, der mistede sine penge - ikke kun på selve pengene. Hvad vælger du?',
             options: [
                 'De berøvede ham pengene.',
                 'De røvede pengene fra ham.'
@@ -945,13 +945,13 @@ export function renderSansningPraefikserView(container, navigateFn, extraData = 
             options: ['af- (aftalte)', 'over- (overtalte)', 'gen- (gentalte)'],
             correct: 1,
             speak: 'Han overtalte hende til at prøve den nye cykelrute.',
-            feedback: 'Over- viser bevægelsen op og hen over en grænse — fra tøven til handling.'
+            feedback: 'Over- viser bevægelsen op og hen over en grænse - fra tøven til handling.'
         },
         {
             type: 'visual',
             kicker: 'Billed-opgave 8 · Hvilket præfiks passer til billedet?',
             visualKey: 'af',
-            visualCaption: 'Løsrivelse — væk fra hånden',
+            visualCaption: 'Løsrivelse - væk fra hånden',
             prompt: 'Hun ___ pakken i receptionen før frokost.',
             options: ['gen- (genleverede)', 'mis- (misleverede)', 'af- (afleverede)'],
             correct: 2,
@@ -962,7 +962,7 @@ export function renderSansningPraefikserView(container, navigateFn, extraData = 
             type: 'visual',
             kicker: 'Billed-opgave 9 · Hvilket præfiks passer til billedet?',
             visualKey: 'mis',
-            visualCaption: 'Skævt greb — ved siden af målet',
+            visualCaption: 'Skævt greb - ved siden af målet',
             prompt: 'Jeg ___ din besked og mødte op en time for tidligt.',
             options: ['mis- (misforstod)', 'sam- (samforstod)', 'på- (påforstod)'],
             correct: 0,
@@ -973,7 +973,7 @@ export function renderSansningPraefikserView(container, navigateFn, extraData = 
             type: 'visual',
             kicker: 'Billed-opgave 10 · Hvilket præfiks passer til billedet?',
             visualKey: 'gen',
-            visualCaption: 'Gentagelse — én runde mere',
+            visualCaption: 'Gentagelse - én runde mere',
             prompt: 'Vi ___ glassene i stedet for at smide dem ud.',
             options: ['u- (uanvender)', 'af- (afanvender)', 'gen- (genanvender)'],
             correct: 2,
@@ -1011,7 +1011,7 @@ export function renderSansningPraefikserView(container, navigateFn, extraData = 
     const backBtn = document.createElement('button');
     backBtn.type = 'button';
     backBtn.className = 'spfx-back-btn';
-    backBtn.innerHTML = `${backArrowSvg} <span>Tilbage til 2. Tilstand &amp; Bevægelse</span>`;
+    backBtn.innerHTML = `${backArrowSvg} <span>Tilbage til 2. Tilstand &amp; bevægelse</span>`;
     backBtn.onclick = () => navigateFn(extraData.from === 'overview' ? 'grammatik_sansning' : 'sansning_flade2');
 
     const topBadge = document.createElement('span');
@@ -1037,8 +1037,8 @@ export function renderSansningPraefikserView(container, navigateFn, extraData = 
             <div class="spfx-card">
                 <div class="spfx-hero-head">
                     <div>
-                        <span class="spfx-badge">Station 2.7 · Præfikser &amp; Projektøren</span>
-                        <h1 class="spfx-title">Præfikser &amp; Projektøren (Hvem rammes direkte?)</h1>
+                        <span class="spfx-badge">Station 2.7 · Præfikser &amp; projektøren</span>
+                        <h1 class="spfx-title">Præfikser &amp; projektøren (Hvem rammes direkte?)</h1>
                     </div>
                     <button type="button" class="spfx-btn amber" id="spfx-why-toggle">
                         ${showWhy ? 'Skjul forklaring' : '? Hvorfor?'}
@@ -1046,14 +1046,14 @@ export function renderSansningPraefikserView(container, navigateFn, extraData = 
                 </div>
                 <p class="spfx-sub">
                     I station 2.5 så du partikelverber med en <strong>løs hale bagefter</strong> (<em>lukke 'op · stå 'af</em>).
-                    Nu sætter vi en <strong>fast snude foran</strong> på verbet — en projektør og retningsknap, der fjerner afstanden og rammer målet direkte.
+                    Nu sætter vi en <strong>fast snude foran</strong> på verbet - en projektør og retningsknap, der fjerner afstanden og rammer målet direkte.
                 </p>
                 ${showWhy ? `
                     <div class="spfx-why-box">
                         <strong>Løs hale bagefter vs. fast snude foran:</strong>
                         Når et småord står frit efter verbet (<em>arbejde <u>på</u> teksten · røve pengene <u>fra</u> ham</em>), fungerer det som en lille buffer eller afstand.
                         Når du klikker et præfiks fast foran verbet (<em><strong>be</strong>arbejde teksten · <strong>be</strong>røve ham pengene · <strong>på</strong>minde · <strong>over</strong>tale</em>),
-                        forsvinder bufferen — og projektøren svinger direkte hen på den person eller helhed, der rammes.
+                        forsvinder bufferen - og projektøren svinger direkte hen på den person eller helhed, der rammes.
                     </div>
                 ` : ''}
             </div>
@@ -1163,7 +1163,7 @@ export function renderSansningPraefikserView(container, navigateFn, extraData = 
             <div class="spfx-card">
                 <div style="margin-bottom:0.85rem;">
                     <div class="spfx-kicker-label">Projektøren på scenen · 4 trin fra afstand til hovedrolle</div>
-                    <p class="spfx-sub" style="margin-top:0.2rem;">Følg hvordan lyset bevæger sig tættere og tættere på målet — fra en delvis berøring helt frem til hovedrollen på plads 1.</p>
+                    <p class="spfx-sub" style="margin-top:0.2rem;">Følg hvordan lyset bevæger sig tættere og tættere på målet - fra en delvis berøring helt frem til hovedrollen på plads 1.</p>
                 </div>
 
                 <div class="spfx-steps-grid">
@@ -1211,7 +1211,7 @@ export function renderSansningPraefikserView(container, navigateFn, extraData = 
                     </p>
                     <div style="display:flex; gap:0.55rem; flex-wrap:wrap;">
                         <button type="button" class="spfx-btn" id="spfx-q-retry">Prøv igen</button>
-                        <button type="button" class="spfx-btn primary" id="spfx-q-to-flade3">Videre til 3. Rum, Tid &amp; Relationer →</button>
+                        <button type="button" class="spfx-btn primary" id="spfx-q-to-flade3">Videre til 3. Rum, Tid &amp; relationer →</button>
                     </div>
                 </div>
             `;

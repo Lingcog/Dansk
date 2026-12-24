@@ -300,7 +300,7 @@ export function renderIdiomHjerterumHusrum(container, navigateFn) {
                 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
                     <div style="background: white; padding: 30px 20px; border-radius: 16px; box-shadow: 0 8px 20px rgba(0,0,0,0.08);">
                         <img src="${baseUrl}images/hjerterum_husrum/house_heart.png" style="width: 150px; height: 150px; object-fit: contain; margin-bottom: 20px;" />
-                        <h3 style="color: #b91c1c; margin-bottom: 10px;">Hjerte & Hus</h3>
+                        <h3 style="color: #b91c1c; margin-bottom: 10px;">Hjerte & hus</h3>
                         <p style="color: #451a03; font-size: 1rem; margin-bottom: 15px;">Et lille, hyggeligt hus. Indeni er der et meget stort, varmt og rødt hjerte.</p>
                         <p style="color: #9ca3af; font-size: 0.85rem; font-style: italic;">(Brugt i bl.a. Kina, Rumænien, Urdu)</p>
                     </div>

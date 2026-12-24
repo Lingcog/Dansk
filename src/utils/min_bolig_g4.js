@@ -1,5 +1,5 @@
 /**
- * Oversættelser til "Min bolig" (DU1, Modul 4) — Sproggruppe 4: Thai (th), Nepali (ne).
+ * Oversættelser til "Min bolig" (DU1, Modul 4) - Sproggruppe 4: Thai (th), Nepali (ne).
  * Indeholder præcis de samme nøgler som MIN_BOLIG_DA.
  */
 export const MIN_BOLIG_G4 = {
@@ -50,7 +50,7 @@ export const MIN_BOLIG_G4 = {
         sort_click_place: 'คลิกเพื่อวาง',
         sort_done: 'ยอดเยี่ยม! จัดวางคำศัพท์ที่อยู่อาศัยครบทั้ง 24 คำแล้ว',
         sort_ok: 'ถูกต้อง! คำนี้อยู่ในกล่อง:',
-        sort_err: 'ยังไม่ถูก — คำนี้อยู่ในกล่อง:',
+        sort_err: 'ยังไม่ถูก - คำนี้อยู่ในกล่อง:',
 
         // De 6 mindmap-bokse
         box_sted_by: '1. สถานที่ / เมือง',
@@ -134,7 +134,7 @@ export const MIN_BOLIG_G4 = {
         w24_mean: 'จุดที่รถเมล์จอด สะดวกสำหรับไปทำงานและโรงเรียนสอนภาษา',
         w24_sent: 'มีป้ายรถเมล์อยู่ใกล้ ๆ',
 
-        // Fane 2: Byg sætninger (Puslespil & Byg selv — hjælpespørgsmål!)
+        // Fane 2: Byg sætninger (Puslespil & Byg selv - hjælpespørgsmål!)
         pusle_tab_puzzle: 'เกมต่อประโยค (12)',
         pusle_tab_builder: 'สร้างประโยคเอง',
         slot_1: '1. ใคร / อะไร?',
@@ -359,7 +359,7 @@ export const MIN_BOLIG_G4 = {
         sort_click_place: 'राख्न क्लिक गर्नुहोस्',
         sort_done: 'स्याबास! सबै 24 आवास शब्दहरू राखिसक्नुभयो।',
         sort_ok: 'सही छ! यो शब्द यसमा पर्छ:',
-        sort_err: 'ठ्याक्कै मिलेन — यो शब्द यसमा पर्छ:',
+        sort_err: 'ठ्याक्कै मिलेन - यो शब्द यसमा पर्छ:',
 
         // De 6 mindmap-bokse
         box_sted_by: '1. ठाउँ / सहर',
@@ -443,7 +443,7 @@ export const MIN_BOLIG_G4 = {
         w24_mean: 'बस रोकिने ठाउँ। काम र भाषा विद्यालय जान सजिलो हुन्छ।',
         w24_sent: 'नजिकै एउटा बस स्टप छ।',
 
-        // Fane 2: Byg sætninger (Puslespil & Byg selv — hjælpespørgsmål!)
+        // Fane 2: Byg sætninger (Puslespil & Byg selv - hjælpespørgsmål!)
         pusle_tab_puzzle: 'वाक्य पजल (12)',
         pusle_tab_builder: 'आफ्नै वाक्य बनाउनुहोस्',
         slot_1: '1. को / के?',
@@ -516,7 +516,7 @@ export const MIN_BOLIG_G4 = {
         pt1_q: 'कुन वाक्य सही छ?',
         pt1_e: 'min/mit/mine पछि कहिल्यै -en वा -et प्रयोग हुँदैन: min lejlighed।',
         pt2_q: '"vores" भएको कुन वाक्य सही छ?',
-        pt2_e: '"Vores" सबै en-शब्द, et-शब्द र बहुवचनसँग मिल्छ — तर -en/-et बिना।',
+        pt2_e: '"Vores" सबै en-शब्द, et-शब्द र बहुवचनसँग मिल्छ - तर -en/-et बिना।',
         pt3_q: 'Et værelse (एकवचन) → flere værelser (बहुवचन):',
         pt3_e: 'बहुवचनमा हामी सधैं "mine" प्रयोग गर्छौं: mine værelser।',
         pt4_q: 'køkken (et), stue (en) र område (et) का लागि सही छान्नुहोस्:',
@@ -586,7 +586,7 @@ export const MIN_BOLIG_G4 = {
         d2_5_tip: '"men" (तर) प्रयोग गर्नुहोस्: "म मेरो आवासप्रति खुसी छु, तर मेरो भान्साकोठा सानो छ / मसँग बार्दली छैन।"',
         d2_6_q: 'परीक्षक: "के तपाईं यहीं बसिरहन चाहनुहुन्छ?"',
         d2_6_a: 'हो, अहिले म मेरो अपार्टमेन्टप्रति खुसी छु। पछि चाहिँ म एउटा घर लिन चाहन्छु।',
-        d2_6_tip: 'अहिलेको बारेमा छोटकरीमा भन्नुहोस् — र पछि के चाहनुहुन्छ त्यो पनि भन्न सक्नुहुन्छ।',
+        d2_6_tip: 'अहिलेको बारेमा छोटकरीमा भन्नुहोस् - र पछि के चाहनुहुन्छ त्यो पनि भन्न सक्नुहुन्छ।',
         ai_title: 'AI-परीक्षकसँग पूरा परीक्षा अभ्यास गर्नुहोस्',
         ai_desc: 'सरल डेनिस भाषामा भाग 1 र भाग 2 अभ्यास गर्न यो पाठ ChatGPT, Claude वा Gemini मा कपी गर्नुहोस्।',
 

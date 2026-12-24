@@ -18,13 +18,13 @@ export const juletraeetBase = {
         heroBadge: 'Dansk julesang & naturmagi',
         heroDesc: 'Lær ordene og stemningen fra en af Danmarks mest elskede julesange gennem et interaktivt vrimlebillede, udtalerytme, billedjagt, sætningsbygger og samtale.',
         creditTitle: 'Tekst: Mogens Lorentzen (1939) · Melodi: Egil Harder (1940)',
-        creditSub: 'En af Danmarks mest sungne julesange, som familier synger, mens de danser hånd i hånd om juletræet juleaften den 24. december — hvor skoven udenfor og magien indenfor mødes.',
+        creditSub: 'En af Danmarks mest sungne julesange, som familier synger, mens de danser hånd i hånd om juletræet juleaften den 24. december - hvor skoven udenfor og magien indenfor mødes.',
         tabs: {
             tab_vrimmel: '1. Vrimlebillede & Julepynt (12 pegefelter)',
             tab_sang: '2. Sangens 5 vers',
             tab_detektiv: '3. Ord-detektiv (Billedjagt)',
-            tab_saetning: '4. Sætningsbygger & Puslespil (V2)',
-            tab_samtale: '5. Samtale & Puslesætninger: Din december'
+            tab_saetning: '4. Sætningsbygger & puslespil (V2)',
+            tab_samtale: '5. Samtale & puslesætninger: Din december'
         },
         filters: {
             alle: 'Alle (12)',
@@ -36,7 +36,7 @@ export const juletraeetBase = {
             pynt: 'Pynt & Håndværk',
             magi: 'Skovens magi indenfor',
             natur: 'Naturen udenfor & Lyset',
-            forventning: 'Forventning & Natur'
+            forventning: 'Forventning & natur'
         },
         ui: {
             hidePins: 'Skjul pegefelter',
@@ -53,10 +53,10 @@ export const juletraeetBase = {
             huntRestart: 'Prøv billedjagten igen',
             tip: 'Tip',
             correct: 'Rigtigt!',
-            tryAgainPin: 'Ikke helt — prøv et andet pegefelt på billedet!',
+            tryAgainPin: 'Ikke helt - prøv et andet pegefelt på billedet!',
             puzzlePlaceholder: 'Klik på brikkerne nedenfor for at bygge sætningen...',
             reset: 'Nulstil',
-            puzzleWrong: 'Ikke helt — tjek om verbet står på plads 2!',
+            puzzleWrong: 'Ikke helt - tjek om verbet står på plads 2!',
             matchPrompt: 'Par udtrykket fra sangen til venstre med forklaringen til højre',
             matchAllFound: 'Alle 6 par fundet!',
             chatPlaceholder: 'Klik på en dansk sætning ovenfor for at samle dit svar...',
@@ -67,11 +67,11 @@ export const juletraeetBase = {
         items: {
             stjerne: {
                 title: 'Den store stjerne fra himlen',
-                desc: 'Stjernen i toppen virker levende — som om den selv gled ned fra vinterhimlen gennem vinduet.'
+                desc: 'Stjernen i toppen virker levende - som om den selv gled ned fra vinterhimlen gennem vinduet.'
             },
             lys: {
                 title: 'Tændte lys & duften af sommerdag',
-                desc: 'Varme stearinlys og sveden gran giver duft af harpiks — som en varm sommerdag i skoven.'
+                desc: 'Varme stearinlys og sveden gran giver duft af harpiks - som en varm sommerdag i skoven.'
             },
             hjerter: {
                 title: 'Flettede julehjerter',
@@ -111,7 +111,7 @@ export const juletraeetBase = {
             },
             solen: {
                 title: 'Solen fra sit skjul',
-                desc: 'Efter vintersolhverv (21. dec.) har mørket vendt — dagene bliver langsomt lysere igen.'
+                desc: 'Efter vintersolhverv (21. dec.) har mørket vendt - dagene bliver langsomt lysere igen.'
             }
         },
         verseNums: ['1. vers', '2. vers', '3. vers', '4. vers', '5. vers'],
@@ -120,7 +120,7 @@ export const juletraeetBase = {
             'fingernem = dygtig med fingrene · hank = håndtag · skavank = lille skade/bule.',
             'Duften af varm gran og lys (»brunt og brændt«) vækker mindet om en sommerdag i skoven.',
             'Ordspil: sølvtråde → edderkoppespind · kurv → fuglerede · grangiv’lig kogleri = gran + kogler + trylleri.',
-            'Vintersolhverv (21. dec.) er lige passeret — derfor »lysner det dag for dag«.'
+            'Vintersolhverv (21. dec.) er lige passeret - derfor »lysner det dag for dag«.'
         ],
         hunt: [
             { q: 'Find den store stjerne, som »gled ned fra selve himlen« (1. vers)!', hint: 'Kig helt oppe i toppen af træet.' },
@@ -128,13 +128,13 @@ export const juletraeetBase = {
             { q: 'Find de tændte lys, hvor »her lugter brunt og brændt« (3. vers)!', hint: 'Kig på de øverste grene med levende stearinlys.' },
             { q: 'Find det glimrende »edderkoppespind« mellem grenene (4. vers)!', hint: 'Kig på de fine sølvtråde til højre på træet.' },
             { q: 'Find den lille »spurv«, der måske bor i en lille kurv (4. vers)!', hint: 'Kig i en lille flettet kurv på træets højre side.' },
-            { q: 'Find kræmmerhuset med krøllet hank og nødder — »grangiv’lig kogleri« (2. & 4. vers)!', hint: 'Kig midt på træet ved nødder og kogler.' },
+            { q: 'Find kræmmerhuset med krøllet hank og nødder - »grangiv’lig kogleri« (2. & 4. vers)!', hint: 'Kig midt på træet ved nødder og kogler.' },
             { q: 'Find skoven med »eg og bøg«, som juletræet hilser fra (5. vers)!', hint: 'Kig ud gennem det store vindue til højre.' },
             { q: 'Find »solen fra sit skjul«, som minder os om, at det lysner dag for dag (5. vers)!', hint: 'Kig ved horisonten uden for vinduet.' }
         ],
         puzzles: [
-            { title: '1. Vers 1 · V2-ordstilling (Sted forrest)', hint: 'Start med »Fra himlen« — husk at verbet »gled« står på plads 2!' },
-            { title: '2. Vers 3 · Ledsætning forrest (V2 i hovedsætningen)', hint: 'Start med »Når alle lys er tændt,« — så kommer verbet »er« først!' },
+            { title: '1. Vers 1 · V2-ordstilling (Sted forrest)', hint: 'Start med »Fra himlen« - husk at verbet »gled« står på plads 2!' },
+            { title: '2. Vers 3 · Ledsætning forrest (V2 i hovedsætningen)', hint: 'Start med »Når alle lys er tændt,« - så kommer verbet »er« først!' },
             { title: '3. Vers 4 · Sted forrest (skovens magi indenfor)', hint: 'Start med »I den lille kurv« (V2):' },
             { title: '4. Vers 5 · Naturens besked udefra', hint: 'Byg sætningen om juletræets hilsen fra skoven:' }
         ],
@@ -158,7 +158,7 @@ export const juletraeetBase = {
         heroBadge: 'Danish Christmas Song & Nature Magic',
         heroDesc: 'Learn the words and poetry of one of Denmark’s most beloved Christmas songs through an interactive Wimmelbuch scene, pronunciation rhythm, word hunting, sentence building, and conversation.',
         creditTitle: 'Lyrics: Mogens Lorentzen (1939) · Melody: Egil Harder (1940)',
-        creditSub: 'One of Denmark’s most sung Christmas songs, performed while holding hands and dancing around the tree on Christmas Eve (24 December) — where the winter forest outside meets the magic inside.',
+        creditSub: 'One of Denmark’s most sung Christmas songs, performed while holding hands and dancing around the tree on Christmas Eve (24 December) - where the winter forest outside meets the magic inside.',
         tabs: {
             tab_vrimmel: '1. Wimmelbuch & Ornaments (12 spots)',
             tab_sang: '2. The 5 Verses',
@@ -193,10 +193,10 @@ export const juletraeetBase = {
             huntRestart: 'Play picture hunt again',
             tip: 'Hint',
             correct: 'Correct!',
-            tryAgainPin: 'Not quite — try another hotspot in the picture!',
+            tryAgainPin: 'Not quite - try another hotspot in the picture!',
             puzzlePlaceholder: 'Click the pieces below to build the Danish sentence...',
             reset: 'Reset',
-            puzzleWrong: 'Not quite — check if the verb is in position 2 (V2)!',
+            puzzleWrong: 'Not quite - check if the verb is in position 2 (V2)!',
             matchPrompt: 'Match the Danish song phrase on the left with its explanation on the right',
             matchAllFound: 'All 6 pairs matched!',
             chatPlaceholder: 'Click a Danish sentence above to build your spoken answer...',
@@ -207,11 +207,11 @@ export const juletraeetBase = {
         items: {
             stjerne: {
                 title: 'The Great Star from the Sky',
-                desc: 'The top star feels alive — as if it glided straight down from the winter sky through the window.'
+                desc: 'The top star feels alive - as if it glided straight down from the winter sky through the window.'
             },
             lys: {
                 title: 'Lit Candles & Summer Scent',
-                desc: 'Warm candles and singed spruce bring the scent of resin — like a warm summer day in the forest.'
+                desc: 'Warm candles and singed spruce bring the scent of resin - like a warm summer day in the forest.'
             },
             hjerter: {
                 title: 'Woven Paper Hearts',
@@ -251,7 +251,7 @@ export const juletraeetBase = {
             },
             solen: {
                 title: 'The Sun from Its Hiding Place',
-                desc: 'After the winter solstice (21 Dec), darkness has turned — the days grow brighter day by day.'
+                desc: 'After the winter solstice (21 Dec), darkness has turned - the days grow brighter day by day.'
             }
         },
         verseNums: ['Verse 1', 'Verse 2', 'Verse 3', 'Verse 4', 'Verse 5'],
@@ -260,7 +260,7 @@ export const juletraeetBase = {
             'fingernem = nimble-fingered · hank = handle · skavank = small dent/flaw.',
             'The scent of warm spruce and candles (“brunt og brændt”) recalls a summer day in the woods.',
             'Wordplay: tinsel → spiderwebs · basket → sparrow nest · grangiv’lig kogleri = spruce + cones + magic.',
-            'Winter solstice (21 Dec) has just passed — so “it grows brighter day by day”.'
+            'Winter solstice (21 Dec) has just passed - so “it grows brighter day by day”.'
         ],
         hunt: [
             { q: 'Find the great star that “glided down from the sky itself” (Verse 1)!', hint: 'Look at the very top of the tree.' },
@@ -268,13 +268,13 @@ export const juletraeetBase = {
             { q: 'Find the lit candles where “it smells brown and slightly singed” (Verse 3)!', hint: 'Look at the upper branches with real candles.' },
             { q: 'Find the glimmering “spiderwebs” between the branches (Verse 4)!', hint: 'Look at the fine silver threads on the right side of the tree.' },
             { q: 'Find the little “sparrow” that might live in a small basket (Verse 4)!', hint: 'Look inside a small woven basket on the right side of the tree.' },
-            { q: 'Find the paper cone with a curly handle and nuts — “grangiv’lig kogleri” (Verses 2 & 4)!', hint: 'Look in the middle of the tree near the nuts and pine cones.' },
+            { q: 'Find the paper cone with a curly handle and nuts - “grangiv’lig kogleri” (Verses 2 & 4)!', hint: 'Look in the middle of the tree near the nuts and pine cones.' },
             { q: 'Find the forest with “oak and beech” sending greetings (Verse 5)!', hint: 'Look out through the large window on the right.' },
             { q: 'Find “the sun from its hiding place” reminding us it grows brighter day by day (Verse 5)!', hint: 'Look at the horizon outside the window.' }
         ],
         puzzles: [
-            { title: '1. Verse 1 · V2 Word Order (Place first)', hint: 'Start with “Fra himlen” — remember the verb “gled” must be in position 2!' },
-            { title: '2. Verse 3 · Subordinate clause first (V2 in main clause)', hint: 'Start with “Når alle lys er tændt,” — then the verb “er” comes right after!' },
+            { title: '1. Verse 1 · V2 Word Order (Place first)', hint: 'Start with “Fra himlen” - remember the verb “gled” must be in position 2!' },
+            { title: '2. Verse 3 · Subordinate clause first (V2 in main clause)', hint: 'Start with “Når alle lys er tændt,” - then the verb “er” comes right after!' },
             { title: '3. Verse 4 · Place first (Forest magic indoors)', hint: 'Start with “I den lille kurv” (V2):' },
             { title: '4. Verse 5 · Nature’s message from outside', hint: 'Build the sentence about the Christmas tree’s greeting from the forest:' }
         ],

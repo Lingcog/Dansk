@@ -248,7 +248,7 @@ export function renderVerberByrumView(container, navigateFn, extraData = {}) {
             to { opacity: 1; transform: translateY(0); }
         }
 
-        /* Vrimmel Card & Hotspots */
+        /* Vrimmel Card & hotspots */
         .vrimmel-card {
             background: var(--verb-surface, #24070B);
             border-radius: 20px;

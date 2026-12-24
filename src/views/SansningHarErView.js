@@ -7,8 +7,8 @@ import { renderVerberHarErView } from './VerberHarErView.js';
  * SansningHarErView - Station 3: Aktivitet vs. Tilstandsskift (Har vs. Er i førnutid)
  * Diktomisk Split-Stage Vrimlebillede (som i adjektiver_kvalitet/tab_kontrast):
  * 
- *  🟠 VENSTRE SIDE: MOTOREN (Har) — Aktiviteten i gang (Forvandling / Arbejde)
- *  🔵 HØJRE SIDE: DØREN / SKIFTET (Er) — Ny tilstand og flyttet grænse (Stilstand / Resultat)
+ *  🟠 VENSTRE SIDE: MOTOREN (Har) - Aktiviteten i gang (Forvandling / Arbejde)
+ *  🔵 HØJRE SIDE: DØREN / SKIFTET (Er) - Ny tilstand og flyttet grænse (Stilstand / Resultat)
  * 
  * Bevarer 100% af det oprindelige VerberHarErView i Fane 3.
  */
@@ -130,7 +130,7 @@ export function renderSansningHarErView(container, navigateFn, extraData = {}) {
             prompt: 'Mads er ikke på kontoret længere. Han ... gået hjem.',
             options: ['har', 'er'],
             correct: 'er',
-            expl: 'Han har flyttet sig fra kontoret til hjemmet — et stedskift.'
+            expl: 'Han har flyttet sig fra kontoret til hjemmet - et stedskift.'
         },
         {
             prompt: 'Vi trænede i fitness i dag. Vi ... svømmet 1000 meter.',
@@ -148,7 +148,7 @@ export function renderSansningHarErView(container, navigateFn, extraData = {}) {
             prompt: 'Vinteren er slut, og sneen på plænen ... smeltet.',
             options: ['har', 'er'],
             correct: 'er',
-            expl: 'Sneen gennemgik en forvandling fra fast form til vand — tilstandsændring!'
+            expl: 'Sneen gennemgik en forvandling fra fast form til vand - tilstandsændring!'
         }
     ];
 
@@ -804,14 +804,14 @@ export function renderSansningHarErView(container, navigateFn, extraData = {}) {
             <div class="contrast-split-stage" id="split-stage">
                 <!-- VENSTRE HALVDEL: HAR (MOTOREN / AKTIVITET) -->
                 <div class="stage-half left-half">
-                    <div class="stage-half-header warm">Venstre: Motoren (har) — aktiviteten i arbejde</div>
+                    <div class="stage-half-header warm">Venstre: Motoren (har) - aktiviteten i arbejde</div>
                     <img src="assets/sansning_har_er_venstre.jpg" alt="Har - Motoren og aktiviteten i gang" class="stage-half-img" />
                     <div id="left-hotspots-container"></div>
                 </div>
 
                 <!-- HØJRE HALVDEL: ER (DØREN / RESULTATET) -->
                 <div class="stage-half right-half">
-                    <div class="stage-half-header cool">Højre: Døren og skiftet (er) — ny tilstand og sted</div>
+                    <div class="stage-half-header cool">Højre: Døren og skiftet (er) - ny tilstand og sted</div>
                     <img src="assets/sansning_har_er_hoejre.jpg" alt="Er - Resultatet og det nye sted" class="stage-half-img" />
                     <div id="right-hotspots-container"></div>
                 </div>

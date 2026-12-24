@@ -1055,7 +1055,7 @@ export function renderAdverbierTidView(container, navigateFn, extraData = {}) {
             transform: translateY(-2px);
         }
 
-        /* Tab 3: Frekvens-Barometret & Tidslinjen (Interaktive øvelser) */
+        /* Tab 3: Frekvens-Barometret & tidslinjen (Interaktive øvelser) */
         .barometer-container {
             background: #1e293b;
             border-radius: 20px;

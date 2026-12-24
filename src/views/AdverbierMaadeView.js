@@ -756,7 +756,7 @@ export function renderAdverbierMaadeView(container, navigateFn, extraData = {}) 
             border-color: var(--adv-primary, #3B82F6);
         }
 
-        /* Tab 2: Aha-værkstedet (-t Transformeren & Parringer) */
+        /* Tab 2: Aha-værkstedet (-t Transformeren & parringer) */
         .vaerksted-container {
             background: var(--adv-surface, #0A192F);
             border-radius: 20px;
@@ -1294,7 +1294,7 @@ export function renderAdverbierMaadeView(container, navigateFn, extraData = {}) 
             transform: scale(1.05);
         }
 
-        /* Sektion 2 Challenge & Puslespil */
+        /* Sektion 2 Challenge & puslespil */
         .sb-task-header {
             display: flex;
             justify-content: space-between;

@@ -34,7 +34,7 @@ export const SAMTALEHJAELP_G3 = {
         rev_q3_title: '3. باریک بینی اور تفصیلات',
         rev_q3_text: 'کیا آپ نے کم از کم ایک اضافی تفصیل کے ساتھ بات کی وضاحت کی ہے (مثلاً "som/der"، "samtidig" یا "på den ene side / på den anden side")؟',
         rev_q4_title: '4. زمانہ (حال بمقابلہ ماضی)',
-        rev_q4_text: 'کیا آپ تصویر کی وضاحت اور آراء کے لیے فعلِ حال استعمال کرتے ہیں — اور اگر اپنے بچپن کے بارے میں بتا رہے ہیں تو فعلِ ماضی؟',
+        rev_q4_text: 'کیا آپ تصویر کی وضاحت اور آراء کے لیے فعلِ حال استعمال کرتے ہیں - اور اگر اپنے بچپن کے بارے میں بتا رہے ہیں تو فعلِ ماضی؟',
         rev_q5_title: '5. جواب بلند آواز سے بولیں',
         rev_q5_text: '"پورا جواب سنیں" پر دبائیں، اور پھر اسکرین دیکھے بغیر پورا جواب بلند آواز سے بولنے کی کوشش کریں۔',
 
@@ -55,10 +55,10 @@ export const SAMTALEHJAELP_G3 = {
         hint_erfaring_1_text: 'اگر آپ آج اپنے بچوں کے بارے میں بتا رہے ہیں تو فعلِ حال استعمال کریں ("spiller", "går til")۔ اگر اپنے بچپن کے بارے میں بتا رہے ہیں تو فعلِ ماضی استعمال کریں ("spillede", "lavede")۔',
         hint_erfaring_1_link: 'ماضی بمقابلہ حال کی مشق کریں ←',
         hint_erfaring_2_title: 'وقت کے اظہار سے شروع کریں',
-        hint_erfaring_2_text: '"Da jeg var barn spillede jeg ..." آزمائیں — اس طرح آپ ماضی اور درست V2 لفظی ترتیب دونوں دکھاتے ہیں۔',
+        hint_erfaring_2_text: '"Da jeg var barn spillede jeg ..." آزمائیں - اس طرح آپ ماضی اور درست V2 لفظی ترتیب دونوں دکھاتے ہیں۔',
 
         hint_dyn_reason_title: 'وجہ شامل کریں',
-        hint_dyn_reason_text: 'مرحلہ 4 میں اپنا اگلا جملہ ", fordi ..." یا ", men ..." سے بڑھانے کی کوشش کریں — اس سے PD2 میں آپ کا جواب بہتر ہوتا ہے۔',
+        hint_dyn_reason_text: 'مرحلہ 4 میں اپنا اگلا جملہ ", fordi ..." یا ", men ..." سے بڑھانے کی کوشش کریں - اس سے PD2 میں آپ کا جواب بہتر ہوتا ہے۔',
         hint_dyn_reason_link: 'حروفِ عطف کی مشق کریں ←',
         hint_dyn_jeg_title: 'اپنے جملوں کی شروعات میں تنوع لائیں',
         hint_dyn_jeg_text: 'آپ کے آخری دو جملے "Jeg" سے شروع ہوتے ہیں۔ V2 شروعات آزمائیں جیسے "Derfor ..." ، "På den anden side ..." یا "I fritiden ..."۔',
@@ -72,11 +72,11 @@ export const SAMTALEHJAELP_G3 = {
         flow_title: 'اپنا جملہ بنائیں (کلامی فعل)',
         genre_label: 'صنف منتخب کریں (PD2):',
         genre_beskriv_label: '1. تصویر بیان کریں',
-        genre_beskriv_tip: 'PD2 حصہ 2 · ممتحن پوچھتا ہے: "Vil du godt beskrive situationen på billedet?" — مجموعی منظر سے شروع کریں، بتائیں کہ تصویر میں کون ہے، وہ کیا کر رہے ہیں، اور ماحول کیسا ہے۔',
+        genre_beskriv_tip: 'PD2 حصہ 2 · ممتحن پوچھتا ہے: "Vil du godt beskrive situationen på billedet?" - مجموعی منظر سے شروع کریں، بتائیں کہ تصویر میں کون ہے، وہ کیا کر رہے ہیں، اور ماحول کیسا ہے۔',
         genre_mening_label: '2. صورتحال پر اپنی رائے بیان کریں (عمومی سوال)',
-        genre_mening_tip: 'PD2 حصہ 2 · ممتحن پوچھتا ہے: "Synes du, det er en god idé, at ...? Hvorfor / hvorfor ikke?" — اپنی رائے واضح طور پر بیان کریں، "fordi" سے وجہ بتائیں اور چاہیں تو "på den ene side / på den anden side" سے دونوں پہلو دکھائیں۔',
+        genre_mening_tip: 'PD2 حصہ 2 · ممتحن پوچھتا ہے: "Synes du, det er en god idé, at ...? Hvorfor / hvorfor ikke?" - اپنی رائے واضح طور پر بیان کریں، "fordi" سے وجہ بتائیں اور چاہیں تو "på den ene side / på den anden side" سے دونوں پہلو دکھائیں۔',
         genre_erfaring_label: '3. اپنے ذاتی تجربات کے بارے میں تھوڑا بتائیں',
-        genre_erfaring_tip: 'PD2 حصہ 2 · ممتحن پوچھتا ہے: "Har du selv børn? Hvad laver de i fritiden?" یا "Hvad lavede du selv i fritiden, da du var barn?" — آج کے لیے فعلِ حال یا اپنے بچپن کے لیے فعلِ ماضی استعمال کریں۔',
+        genre_erfaring_tip: 'PD2 حصہ 2 · ممتحن پوچھتا ہے: "Har du selv børn? Hvad laver de i fritiden?" یا "Hvad lavede du selv i fritiden, da du var barn?" - آج کے لیے فعلِ حال یا اپنے بچپن کے لیے فعلِ ماضی استعمال کریں۔',
 
         // Speech-act category labels
         cat_overblik: 'مجموعی منظر / جگہ (V2)',
@@ -161,7 +161,7 @@ export const SAMTALEHJAELP_G3 = {
         rev_q3_title: '3. تفصیل او باریکۍ',
         rev_q3_text: 'ایا تاسو خپله خبره لږ تر لږه له یو اضافي تفصیل سره روښانه کړې ده (لکه "som/der"، "samtidig" یا "på den ene side / på den anden side")؟',
         rev_q4_title: '4. زمانه (حال د ماضي پر وړاندې)',
-        rev_q4_text: 'ایا تاسو د انځور د تشریح او نظرونو لپاره حال زمانه کاروئ — او که د خپل ماشومتوب په اړه خبرې کوئ، نو ماضي زمانه کاروئ؟',
+        rev_q4_text: 'ایا تاسو د انځور د تشریح او نظرونو لپاره حال زمانه کاروئ - او که د خپل ماشومتوب په اړه خبرې کوئ، نو ماضي زمانه کاروئ؟',
         rev_q5_title: '5. ځواب په لوړ غږ ووایاست',
         rev_q5_text: 'پر "ټول ځواب واورئ" کلیک وکړئ، او بیا هڅه وکړئ چې سکرین ته له کتلو پرته ټول ځواب په لوړ غږ ووایاست.',
 
@@ -182,10 +182,10 @@ export const SAMTALEHJAELP_G3 = {
         hint_erfaring_1_text: 'که تاسو نن د خپلو ماشومانو په اړه خبرې کوئ، نو حال زمانه وکاروئ ("spiller", "går til"). که د خپل ماشومتوب په اړه خبرې کوئ، نو ماضي زمانه وکاروئ ("spillede", "lavede").',
         hint_erfaring_1_link: 'ماضي د حال پر وړاندې تمرین کړئ ←',
         hint_erfaring_2_title: 'د وخت له عبارت څخه پیل وکړئ',
-        hint_erfaring_2_text: '"Da jeg var barn spillede jeg ..." وازمایئ — په دې توګه تاسو هم ماضي زمانه او هم سم V2 د کلمو ترتیب ښکاره کوئ.',
+        hint_erfaring_2_text: '"Da jeg var barn spillede jeg ..." وازمایئ - په دې توګه تاسو هم ماضي زمانه او هم سم V2 د کلمو ترتیب ښکاره کوئ.',
 
         hint_dyn_reason_title: 'یو دلیل ورزیات کړئ',
-        hint_dyn_reason_text: 'هڅه وکړئ په 4 ګام کې خپله راتلونکې جمله په ", fordi ..." یا ", men ..." سره وغځوئ — دا ستاسو ځواب په PD2 کې لا پیاوړی کوي.',
+        hint_dyn_reason_text: 'هڅه وکړئ په 4 ګام کې خپله راتلونکې جمله په ", fordi ..." یا ", men ..." سره وغځوئ - دا ستاسو ځواب په PD2 کې لا پیاوړی کوي.',
         hint_dyn_reason_link: 'تړونکې کلمې تمرین کړئ ←',
         hint_dyn_jeg_title: 'د خپلو جملو پیل بدل کړئ',
         hint_dyn_jeg_text: 'ستاسو وروستۍ دوه جملې په "Jeg" پیل شوې دي. د V2 پیل وازمایئ لکه "Derfor ..." ، "På den anden side ..." یا "I fritiden ..." .',
@@ -199,11 +199,11 @@ export const SAMTALEHJAELP_G3 = {
         flow_title: 'خپله جمله جوړه کړئ (د خبرو عمل)',
         genre_label: 'ډول وټاکئ (PD2):',
         genre_beskriv_label: '1. انځور تشریح کړئ',
-        genre_beskriv_tip: 'PD2 دویمه برخه · ازموینه اخیستونکی پوښتي: "Vil du godt beskrive situationen på billedet?" — له عمومي لید څخه پیل وکړئ، ووایاست چې په انځور کې څوک دي، څه کوي، او فضا څنګه ده.',
+        genre_beskriv_tip: 'PD2 دویمه برخه · ازموینه اخیستونکی پوښتي: "Vil du godt beskrive situationen på billedet?" - له عمومي لید څخه پیل وکړئ، ووایاست چې په انځور کې څوک دي، څه کوي، او فضا څنګه ده.',
         genre_mening_label: '2. د وضعیت په اړه خپل نظر بیان کړئ (عمومي پوښتنه)',
-        genre_mening_tip: 'PD2 دویمه برخه · ازموینه اخیستونکی پوښتي: "Synes du, det er en god idé, at ...? Hvorfor / hvorfor ikke?" — خپل نظر روښانه بیان کړئ، په "fordi" سره دلیل ورکړئ او که اړتیا وي په "på den ene side / på den anden side" سره دواړه اړخونه وښایاست.',
+        genre_mening_tip: 'PD2 دویمه برخه · ازموینه اخیستونکی پوښتي: "Synes du, det er en god idé, at ...? Hvorfor / hvorfor ikke?" - خپل نظر روښانه بیان کړئ، په "fordi" سره دلیل ورکړئ او که اړتیا وي په "på den ene side / på den anden side" سره دواړه اړخونه وښایاست.',
         genre_erfaring_label: '3. د خپلو تجربو په اړه لږ څه ووایاست',
-        genre_erfaring_tip: 'PD2 دویمه برخه · ازموینه اخیستونکی پوښتي: "Har du selv børn? Hvad laver de i fritiden?" یا "Hvad lavede du selv i fritiden, da du var barn?" — د نن لپاره حال زمانه یا د خپل ماشومتوب لپاره ماضي زمانه وکاروئ.',
+        genre_erfaring_tip: 'PD2 دویمه برخه · ازموینه اخیستونکی پوښتي: "Har du selv børn? Hvad laver de i fritiden?" یا "Hvad lavede du selv i fritiden, da du var barn?" - د نن لپاره حال زمانه یا د خپل ماشومتوب لپاره ماضي زمانه وکاروئ.',
 
         // Speech-act category labels
         cat_overblik: 'عمومي لید / ځای (V2)',
@@ -256,7 +256,7 @@ export const SAMTALEHJAELP_G3 = {
     ru: {
         card_title: 'Помощник для устной речи',
         page_title: 'Помощник для устной речи',
-        page_subtitle: 'Составляйте устные фразы и речевые акты шаг за шагом в правильном порядке слов — для описания картинки, аргументированных мнений и личного опыта.',
+        page_subtitle: 'Составляйте устные фразы и речевые акты шаг за шагом в правильном порядке слов - для описания картинки, аргументированных мнений и личного опыта.',
 
         // Top document card
         doc_title: 'Ваш устный ответ',
@@ -288,7 +288,7 @@ export const SAMTALEHJAELP_G3 = {
         rev_q3_title: '3. Оттенки смысла и детали',
         rev_q3_text: 'Дополнили ли вы ответ хотя бы одной уточняющей деталью (напр., "som/der", "samtidig" или "på den ene side / på den anden side")?',
         rev_q4_title: '4. Время (настоящее и прошедшее)',
-        rev_q4_text: 'Используете ли вы настоящее время для описания картинки и мнений — и прошедшее, если рассказываете о своём детстве?',
+        rev_q4_text: 'Используете ли вы настоящее время для описания картинки и мнений - и прошедшее, если рассказываете о своём детстве?',
         rev_q5_title: '5. Произнесите ответ вслух',
         rev_q5_text: 'Нажмите «Прослушать весь ответ», а затем попробуйте произнести весь ответ вслух, не глядя на экран.',
 
@@ -306,13 +306,13 @@ export const SAMTALEHJAELP_G3 = {
         hint_mening_2_link: 'Смотреть связки и союзы →',
 
         hint_erfaring_1_title: 'Настоящее или прошедшее время?',
-        hint_erfaring_1_text: 'Если вы рассказываете о своих детях сегодня, используйте настоящее время ("spiller", "går til"). Если о своём детстве — прошедшее ("spillede", "lavede").',
+        hint_erfaring_1_text: 'Если вы рассказываете о своих детях сегодня, используйте настоящее время ("spiller", "går til"). Если о своём детстве - прошедшее ("spillede", "lavede").',
         hint_erfaring_1_link: 'Тренировать прошедшее и настоящее время →',
         hint_erfaring_2_title: 'Начните с выражения времени',
-        hint_erfaring_2_text: 'Попробуйте "Da jeg var barn spillede jeg ..." — так вы покажете и прошедшее время, и уверенный порядок слов V2.',
+        hint_erfaring_2_text: 'Попробуйте "Da jeg var barn spillede jeg ..." - так вы покажете и прошедшее время, и уверенный порядок слов V2.',
 
         hint_dyn_reason_title: 'Добавьте обоснование',
-        hint_dyn_reason_text: 'Попробуйте расширить следующее предложение на шаге 4 с помощью ", fordi ..." или ", men ..." — это повысит уровень вашего ответа на PD2.',
+        hint_dyn_reason_text: 'Попробуйте расширить следующее предложение на шаге 4 с помощью ", fordi ..." или ", men ..." - это повысит уровень вашего ответа на PD2.',
         hint_dyn_reason_link: 'Тренировать союзы →',
         hint_dyn_jeg_title: 'Разнообразьте начало предложений',
         hint_dyn_jeg_text: 'Ваши последние два предложения начинаются с "Jeg". Попробуйте начало по правилу V2, например "Derfor ...", "På den anden side ..." или "I fritiden ...".',
@@ -326,11 +326,11 @@ export const SAMTALEHJAELP_G3 = {
         flow_title: 'Составьте предложение (речевой акт)',
         genre_label: 'Выберите жанр (PD2):',
         genre_beskriv_label: '1. Опишите картинку',
-        genre_beskriv_tip: 'PD2, часть 2 · Экзаменатор спрашивает: "Vil du godt beskrive situationen på billedet?" — Начните с общего обзора, расскажите, кто изображён, что они делают и какая атмосфера.',
+        genre_beskriv_tip: 'PD2, часть 2 · Экзаменатор спрашивает: "Vil du godt beskrive situationen på billedet?" - Начните с общего обзора, расскажите, кто изображён, что они делают и какая атмосфера.',
         genre_mening_label: '2. Выразите своё мнение о ситуации (общий вопрос)',
-        genre_mening_tip: 'PD2, часть 2 · Экзаменатор спрашивает: "Synes du, det er en god idé, at ...? Hvorfor / hvorfor ikke?" — Чётко выскажите своё мнение, обоснуйте с помощью "fordi" и при желании добавьте оттенки через "på den ene side / på den anden side".',
+        genre_mening_tip: 'PD2, часть 2 · Экзаменатор спрашивает: "Synes du, det er en god idé, at ...? Hvorfor / hvorfor ikke?" - Чётко выскажите своё мнение, обоснуйте с помощью "fordi" и при желании добавьте оттенки через "på den ene side / på den anden side".',
         genre_erfaring_label: '3. Расскажите немного о своём опыте',
-        genre_erfaring_tip: 'PD2, часть 2 · Экзаменатор спрашивает: "Har du selv børn? Hvad laver de i fritiden?" или "Hvad lavede du selv i fritiden, da du var barn?" — Используйте настоящее время для настоящего или прошедшее для детства.',
+        genre_erfaring_tip: 'PD2, часть 2 · Экзаменатор спрашивает: "Har du selv børn? Hvad laver de i fritiden?" или "Hvad lavede du selv i fritiden, da du var barn?" - Используйте настоящее время для настоящего или прошедшее для детства.',
 
         // Speech-act category labels
         cat_overblik: 'Общий обзор / Место (V2)',
@@ -383,7 +383,7 @@ export const SAMTALEHJAELP_G3 = {
     uk: {
         card_title: 'Помічник для мовлення',
         page_title: 'Помічник для мовлення',
-        page_subtitle: 'Будуйте усні речення та мовленнєві дії крок за кроком у правильному порядку слів — для опису зображення, аргументованих думок і власного досвіду.',
+        page_subtitle: 'Будуйте усні речення та мовленнєві дії крок за кроком у правильному порядку слів - для опису зображення, аргументованих думок і власного досвіду.',
 
         // Top document card
         doc_title: 'Ваша усна відповідь',
@@ -415,7 +415,7 @@ export const SAMTALEHJAELP_G3 = {
         rev_q3_title: '3. Нюанси та деталі',
         rev_q3_text: 'Чи доповнили ви думку принаймні однією додатковою деталлю (напр., "som/der", "samtidig" або "på den ene side / på den anden side")?',
         rev_q4_title: '4. Час (теперішній і минулий)',
-        rev_q4_text: 'Чи використовуєте ви теперішній час для опису зображення та думок — і минулий, якщо розповідаєте про власне дитинство?',
+        rev_q4_text: 'Чи використовуєте ви теперішній час для опису зображення та думок - і минулий, якщо розповідаєте про власне дитинство?',
         rev_q5_title: '5. Промовте відповідь уголос',
         rev_q5_text: 'Натисніть «Прослухати всю відповідь», а потім спробуйте промовити всю відповідь уголос, не дивлячись на екран.',
 
@@ -433,13 +433,13 @@ export const SAMTALEHJAELP_G3 = {
         hint_mening_2_link: 'Переглянути слова-зв’язки та сполучники →',
 
         hint_erfaring_1_title: 'Теперішній чи минулий час?',
-        hint_erfaring_1_text: 'Якщо ви розповідаєте про своїх дітей сьогодні, використовуйте теперішній час ("spiller", "går til"). Якщо про своє дитинство — минулий ("spillede", "lavede").',
+        hint_erfaring_1_text: 'Якщо ви розповідаєте про своїх дітей сьогодні, використовуйте теперішній час ("spiller", "går til"). Якщо про своє дитинство - минулий ("spillede", "lavede").',
         hint_erfaring_1_link: 'Тренувати минулий і теперішній час →',
         hint_erfaring_2_title: 'Почніть із виразу часу',
-        hint_erfaring_2_text: 'Спробуйте "Da jeg var barn spillede jeg ..." — так ви покажете і минулий час, і впевнений порядок слів V2.',
+        hint_erfaring_2_text: 'Спробуйте "Da jeg var barn spillede jeg ..." - так ви покажете і минулий час, і впевнений порядок слів V2.',
 
         hint_dyn_reason_title: 'Додайте обґрунтування',
-        hint_dyn_reason_text: 'Спробуйте розширити наступне речення на кроці 4 за допомогою ", fordi ..." або ", men ..." — це підсилить вашу відповідь на PD2.',
+        hint_dyn_reason_text: 'Спробуйте розширити наступне речення на кроці 4 за допомогою ", fordi ..." або ", men ..." - це підсилить вашу відповідь на PD2.',
         hint_dyn_reason_link: 'Тренувати сполучники →',
         hint_dyn_jeg_title: 'Урізноманітнюйте початок речень',
         hint_dyn_jeg_text: 'Ваші останні два речення починаються з "Jeg". Спробуйте початок за правилом V2, наприклад "Derfor ...", "På den anden side ..." або "I fritiden ...".',
@@ -453,11 +453,11 @@ export const SAMTALEHJAELP_G3 = {
         flow_title: 'Складіть речення (мовленнєва дія)',
         genre_label: 'Оберіть жанр (PD2):',
         genre_beskriv_label: '1. Опишіть зображення',
-        genre_beskriv_tip: 'PD2, частина 2 · Екзаменатор запитує: "Vil du godt beskrive situationen på billedet?" — Почніть із загального огляду, розкажіть, хто на зображенні, що вони роблять і яка атмосфера.',
+        genre_beskriv_tip: 'PD2, частина 2 · Екзаменатор запитує: "Vil du godt beskrive situationen på billedet?" - Почніть із загального огляду, розкажіть, хто на зображенні, що вони роблять і яка атмосфера.',
         genre_mening_label: '2. Висловіть свою думку про ситуацію (загальне запитання)',
-        genre_mening_tip: 'PD2, частина 2 · Екзаменатор запитує: "Synes du, det er en god idé, at ...? Hvorfor / hvorfor ikke?" — Чітко висловіть свою позицію, обґрунтуйте за допомогою "fordi" і за потреби додайте різні боки через "på den ene side / på den anden side".',
+        genre_mening_tip: 'PD2, частина 2 · Екзаменатор запитує: "Synes du, det er en god idé, at ...? Hvorfor / hvorfor ikke?" - Чітко висловіть свою позицію, обґрунтуйте за допомогою "fordi" і за потреби додайте різні боки через "på den ene side / på den anden side".',
         genre_erfaring_label: '3. Розкажіть трохи про власний досвід',
-        genre_erfaring_tip: 'PD2, частина 2 · Екзаменатор запитує: "Har du selv børn? Hvad laver de i fritiden?" або "Hvad lavede du selv i fritiden, da du var barn?" — Використовуйте теперішній час про сьогодення або минулий про своє дитинство.',
+        genre_erfaring_tip: 'PD2, частина 2 · Екзаменатор запитує: "Har du selv børn? Hvad laver de i fritiden?" або "Hvad lavede du selv i fritiden, da du var barn?" - Використовуйте теперішній час про сьогодення або минулий про своє дитинство.',
 
         // Speech-act category labels
         cat_overblik: 'Загальний огляд / Місце (V2)',

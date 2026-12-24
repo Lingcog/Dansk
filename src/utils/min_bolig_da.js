@@ -133,7 +133,7 @@ export const MIN_BOLIG_DA = {
     w24_mean: 'Stedet hvor bussen stopper. Nemt til arbejde og sprogskole.',
     w24_sent: 'Der er et busstoppested tæt på.',
 
-    // Fane 2: Byg sætninger (Puslespil & Byg selv — hjælpespørgsmål!)
+    // Fane 2: Byg sætninger (Puslespil & Byg selv - hjælpespørgsmål!)
     pusle_tab_puzzle: 'Puslespil (12)',
     pusle_tab_builder: 'Byg egen sætning',
     slot_1: '1. Hvem / hvad?',
@@ -206,7 +206,7 @@ export const MIN_BOLIG_DA = {
     pt1_q: 'Hvilken sætning er rigtig?',
     pt1_e: 'Efter min/mit/mine bruger vi aldrig -en eller -et: min lejlighed.',
     pt2_q: 'Hvilken sætning med "vores" er rigtig?',
-    pt2_e: '"Vores" passer til både en-ord, et-ord og flertal — uden -en/-et.',
+    pt2_e: '"Vores" passer til både en-ord, et-ord og flertal - uden -en/-et.',
     pt3_q: 'Et værelse (ental) → flere værelser (flertal):',
     pt3_e: 'I flertal bruger vi altid "mine": mine værelser.',
     pt4_q: 'Vælg rigtigt til køkken (et), stue (en) og område (et):',
@@ -254,7 +254,7 @@ export const MIN_BOLIG_DA = {
     st6_q: 'Hvad må du skrive i boksen "område"?',
     st6_exp: 'Du siger til testeren: »Mit område er grønt og roligt. Jeg bor tæt på indkøb og bus.«',
 
-    // Fane 5: Spørgsmål (Del 2 — 12 verbum-kontrast øvelser uden oversættelseshjælp)
+    // Fane 5: Spørgsmål (Del 2 - 12 verbum-kontrast øvelser uden oversættelseshjælp)
     d2_tab_quiz: 'Øv spørgsmål (12)',
     d2_tab_ai: 'Øv med AI-tester',
     d2_ok: 'Godt svar!',
@@ -276,7 +276,7 @@ export const MIN_BOLIG_DA = {
     d2_5_tip: 'Brug "men": »Jeg er glad for min bolig, men mit køkken er lille / jeg har ingen altan.«',
     d2_6_q: 'Tester: »Vil du blive boende her?«',
     d2_6_a: 'Ja, nu er jeg glad for min lejlighed. Senere vil jeg gerne have et hus.',
-    d2_6_tip: 'Fortæl kort om nu — og evt. hvad du ønsker senere.',
+    d2_6_tip: 'Fortæl kort om nu - og evt. hvad du ønsker senere.',
     ai_title: 'Øv hele prøven med AI-tester',
     ai_desc: 'Kopiér teksten til ChatGPT, Claude eller Gemini for at øve Del 1 og Del 2 på enkelt dansk.',
 

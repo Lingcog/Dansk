@@ -17,7 +17,7 @@ import { BAZYLISZEK_VISUAL_NODES } from './BazyliszekVisualLab.js';
 import { LECH_CZECH_RUS_VISUAL_NODES } from './LechCzechRusVisualLab.js';
 
 // ============================================================================
-// MONOKROME SVG-IKONER (Stram, redaktionel stil — nul emojis)
+// MONOKROME SVG-IKONER (Stram, redaktionel stil - nul emojis)
 // ============================================================================
 const ICON_EYE = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>`;
 const ICON_CLOSE = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>`;
@@ -38,7 +38,7 @@ const ICON_SEARCH = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none"
 const ICON_TROPHY = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v6a5 5 0 0 1-10 0V4Z"/></svg>`;
 
 // ============================================================================
-// VISUELLE KORT FOR DEL 1 (A1 & A2) — @andersen 6 principper
+// VISUELLE KORT FOR DEL 1 (A1 & A2) - @andersen 6 principper
 // 1-spalte, ingen vs.-kort, ingen parenteser, korte danske mærkater direkte på billede/diagram,
 // ingen bevægelsespile ved sted/ro, rødt kryds (✕) ved negation.
 // ============================================================================
@@ -670,7 +670,7 @@ export function findDel1VisualNodeByToken(lineIndex, token, level = 'a2') {
     const rawText = (token.text || '').toLowerCase().trim();
     const rawKey = (token.key || '').toLowerCase().trim();
 
-    // A1 Del 1 (9 prosa-linjer: 0..8) — 100 % synk med den faktiske A1-tekst, ingen støj-enkeltord
+    // A1 Del 1 (9 prosa-linjer: 0..8) - 100 % synk med den faktiske A1-tekst, ingen støj-enkeltord
     if (level === 'a1') {
         const a1LineMap = {
             0: ['gammel_gaard', 'ude_paa_landet', 'kh_a1_her_bor', 'far_havde_soenner'],
@@ -769,7 +769,7 @@ export function findVisualNodeForBrotherToken(token) {
 }
 
 // ============================================================================
-// VISUELLE KORT FOR SCENE 2 (På landevejen til slottet — 100 % visuel/diagram-dækning, nul ordopslag)
+// VISUELLE KORT FOR SCENE 2 (På landevejen til slottet - 100 % visuel/diagram-dækning, nul ordopslag)
 // ============================================================================
 export const SCENE_2_VISUAL_NODES = [
     {
@@ -1163,7 +1163,7 @@ export function findDel2VisualNodeByToken(token) {
 }
 
 // ============================================================================
-// VISUELLE KORT FOR SCENE 3 (I riddersalen ved slottet — Integreret 1:1-grafik)
+// VISUELLE KORT FOR SCENE 3 (I riddersalen ved slottet - Integreret 1:1-grafik)
 // ============================================================================
 export const SCENE_3_VISUAL_NODES = [
     {
@@ -3103,7 +3103,7 @@ function renderHybridOverlaySvg(nodeId, side) {
                     <!-- Hus/ramme (inde) til venstre med mærkat -->
                     <rect x="14" y="107" width="56" height="32" rx="5" fill="rgba(148,163,184,0.16)" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 3"/>
                     <text x="42" y="127" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">inde</text>
-                    <!-- Træer + mærkat (ude i skoven) til højre — ingen bevægelsespil -->
+                    <!-- Træer + mærkat (ude i skoven) til højre - ingen bevægelsespil -->
                     <polygon points="104,104 94,134 114,134" fill="#4ade80"/>
                     <polygon points="124,101 112,134 136,134" fill="#22c55e" stroke="#fde047" stroke-width="1.4"/>
                     <rect x="142" y="111" width="88" height="24" rx="6" fill="rgba(34, 197, 94, 0.22)" stroke="#4ade80" stroke-width="1.3"/>

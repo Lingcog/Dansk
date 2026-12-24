@@ -20,7 +20,7 @@ const EVIDENS_HOTSPOTS = [
         y: 53,
         badge: 'Indre mave • Beroligende tillid',
         word: 'nok',
-        title: 'Nok — min egen mave siger, det skal gå',
+        title: 'Nok - min egen mave siger, det skal gå',
         sentence: 'Bare rolig, det klarer han nok!',
         translation: {
             en: 'I expect / don’t worry, it’ll work out (subjective reassurance)',
@@ -39,7 +39,7 @@ const EVIDENS_HOTSPOTS = [
         y: 82,
         badge: 'Indre mave • Rå overbevisning (uformelt)',
         word: 'sgu',
-        title: 'Sgu — rå kraft fra maven',
+        title: 'Sgu - rå kraft fra maven',
         sentence: 'Det var sgu koldt udenfor, men det gik da fint!',
         translation: {
             en: 'honestly / really / bloody (emphatic, informal)',
@@ -48,7 +48,7 @@ const EVIDENS_HOTSPOTS = [
             ar: 'بصراحة تامة / حقًا (تعبير عامي قوي)'
         },
         sourceDesc: 'Du slår næsten hånden i bordet med ærlig, umiddelbar følelse. Kommer direkte fra maven uden filter.',
-        contrastDesc: 'Bruges mellem venner, kolleger og i hverdagstale — aldrig i officielle ansøgninger, eksamensstile eller formelle mails.',
+        contrastDesc: 'Bruges mellem venner, kolleger og i hverdagstale - aldrig i officielle ansøgninger, eksamensstile eller formelle mails.',
         aha: 'Tone-advarsel (DU2/DU3): "Sgu" er et mildt, hverdagsagtigt kraftudtryk, som danskere ofte bruger varmt eller selvironisk, fx "Det smager sgu godt!" eller "Jeg har sgu glemt mine nøgler!"'
     },
     {
@@ -58,7 +58,7 @@ const EVIDENS_HOTSPOTS = [
         y: 41,
         badge: 'Fælles grund • Delt viden',
         word: 'jo',
-        title: 'Jo — vi ved det begge to allerede!',
+        title: 'Jo - vi ved det begge to allerede!',
         sentence: 'Kom med på café, det er jo fredag!',
         translation: {
             en: 'as we both know / after all (shared knowledge)',
@@ -77,7 +77,7 @@ const EVIDENS_HOTSPOTS = [
         y: 55,
         badge: 'Fælles grund • Forsigtig appel',
         word: 'vel',
-        title: 'Vel — vi er vel enige, ikke?',
+        title: 'Vel - vi er vel enige, ikke?',
         sentence: 'Du kommer vel også til festen i aften?',
         translation: {
             en: 'I suppose / you are coming, aren’t you?',
@@ -96,7 +96,7 @@ const EVIDENS_HOTSPOTS = [
         y: 56,
         badge: 'Ydre kilde • Uvis rygte/hukommelse',
         word: 'vist',
-        title: 'Vist — jeg mener at have hørt det, men er ikke sikker',
+        title: 'Vist - jeg mener at have hørt det, men er ikke sikker',
         sentence: 'Bageren lukker vist tidligt i dag, sagde min nabo.',
         translation: {
             en: 'apparently / I think so (hearsay / fuzzy memory)',
@@ -104,7 +104,7 @@ const EVIDENS_HOTSPOTS = [
             es: 'por lo visto / creo que',
             ar: 'على ما يبدو / سمعت أن (غير متأكد)'
         },
-        sourceDesc: 'Informationen kommer udefra — fra et rygte, en halvglemt besked eller et løst indtryk. Du garanterer ikke selv.',
+        sourceDesc: 'Informationen kommer udefra - fra et rygte, en halvglemt besked eller et løst indtryk. Du garanterer ikke selv.',
         contrastDesc: 'Hvis det var din indre mavefornemmelse af fremtiden, brugte du "nok". Hvis det var noget I begge vidste, brugte du "jo".',
         aha: 'DU2/DU3-guld: Utrykstærkt "vist" = "jeg tror / har hørt" ("Han er vist syg"). Stærkt tryk på "VIST" betyder noget helt andet: "Jo VIST kan vi det!" (= selvfølgelig!).'
     },
@@ -115,7 +115,7 @@ const EVIDENS_HOTSPOTS = [
         y: 63,
         badge: 'Ydre rygte • Fra mund til mund',
         word: 'efter sigende',
-        title: 'Efter sigende — folk siger det i gaden',
+        title: 'Efter sigende - folk siger det i gaden',
         sentence: 'Efter sigende åbner der en ny boghandel på hjørnet til maj.',
         translation: {
             en: 'reportedly / rumor has it',
@@ -134,7 +134,7 @@ const EVIDENS_HOTSPOTS = [
         y: 64,
         badge: 'Ydre kilde • Observation udefra',
         word: 'vist (et tegn udefra)',
-        title: 'Vist — når nogen har sagt eller antydet noget',
+        title: 'Vist - når nogen har sagt eller antydet noget',
         sentence: 'Kontoret er tomt, så Maja er vist gået hjem for i dag.',
         translation: {
             en: 'seems to have / I gather',
@@ -144,7 +144,7 @@ const EVIDENS_HOTSPOTS = [
         },
         sourceDesc: 'Du står udenfor og gætter ud fra et løst ydre indtryk uden at have talt direkte med hende.',
         contrastDesc: 'Sammenlign med "tydeligvis" (station 4.3): ved "vist" er du meget mere usikker og trækker let på skuldrene.',
-        aha: 'Brug "vist" i daglig tale, når du vil undgå at lyde påståelig — det beskytter dig mod at love for meget!'
+        aha: 'Brug "vist" i daglig tale, når du vil undgå at lyde påståelig - det beskytter dig mod at love for meget!'
     }
 ];
 
@@ -170,7 +170,7 @@ const SOURCE_ZONES = [
         label: '3. Ydre rygte & kilde',
         particles: ['vist', 'efter sigende'],
         color: '#fb923c',
-        tagline: 'Viden kommer udefra — jeg står ikke selv inde for den.',
+        tagline: 'Viden kommer udefra - jeg står ikke selv inde for den.',
         desc: 'Med "vist" refererer du løst til noget, du har hørt eller husker svagt. Med "efter sigende" peger du direkte på, at "folk siger det".'
     }
 ];
@@ -198,7 +198,7 @@ const LAB_SCENARIOS = [
             vel: {
                 sentence: 'Jonas er vel hjemme nu?',
                 zone: 'faelles',
-                meaning: 'Forsigtig søgen efter fælles svar: "Jeg regner med, at han er hjemme — er du ikke enig?"'
+                meaning: 'Forsigtig søgen efter fælles svar: "Jeg regner med, at han er hjemme - er du ikke enig?"'
             },
             vist: {
                 sentence: 'Jonas er vist hjemme, sagde hans bror.',
@@ -208,7 +208,7 @@ const LAB_SCENARIOS = [
             efter_sigende: {
                 sentence: 'Efter sigende er Jonas hjemme fra ferien nu.',
                 zone: 'ydre',
-                meaning: 'Ydre rygte: "Folk fortæller, at han er kommet hjem — jeg har det kun på anden hånd."'
+                meaning: 'Ydre rygte: "Folk fortæller, at han er kommet hjem - jeg har det kun på anden hånd."'
             }
         }
     },
@@ -229,12 +229,12 @@ const LAB_SCENARIOS = [
             jo: {
                 sentence: 'Du har jo øvet dig hele vinteren.',
                 zone: 'faelles',
-                meaning: 'Fælles kendsgerning: "Det ved du og jeg begge to — derfor har du et godt fundament."'
+                meaning: 'Fælles kendsgerning: "Det ved du og jeg begge to - derfor har du et godt fundament."'
             },
             vel: {
                 sentence: 'Du har vel læst op på modalverberne?',
                 zone: 'faelles',
-                meaning: 'Spørgende appel: "Jeg håber og forventer et ja — har du ikke gjort det?"'
+                meaning: 'Spørgende appel: "Jeg håber og forventer et ja - har du ikke gjort det?"'
             },
             vist: {
                 sentence: 'Den nye prøve varer vist to timer.',
@@ -253,7 +253,7 @@ const LAB_SCENARIOS = [
 const QUIZ_QUESTIONS = [
     {
         prompt: 'Din ven glemte nøglen og går lidt i panik. Du vil berolige ham ud fra din egen tillid.',
-        sentencePrefix: 'Slap helt af — din kone kommer',
+        sentencePrefix: 'Slap helt af - din kone kommer',
         sentenceSuffix: 'hjem lige om lidt!',
         options: ['nok', 'vist', 'jo', 'efter sigende'],
         correct: 'nok',
@@ -265,7 +265,7 @@ const QUIZ_QUESTIONS = [
         sentenceSuffix: 'minus fem grader i dag!',
         options: ['jo', 'nok', 'vist', 'efter sigende'],
         correct: 'jo',
-        explanation: '"Jo" peger på fælles grund — noget både du og hun allerede ved eller kan se lige nu.'
+        explanation: '"Jo" peger på fælles grund - noget både du og hun allerede ved eller kan se lige nu.'
     },
     {
         prompt: 'Du møder en kollega på gangen og vil lige bekræfte en aftale, du regner med står fast.',

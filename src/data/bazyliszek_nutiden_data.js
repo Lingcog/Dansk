@@ -2,7 +2,7 @@
  * bazyliszek_nutiden_data.js
  *
  * Polsk B1-målsprog + dansk støtte (DA) til "Fra eventyr til nutiden"
- * i det polske eventyr "Bazyliszek" — 9 hverdagspersoner (3 fra Del 1, 3 fra Del 2, 3 fra Del 3),
+ * i det polske eventyr "Bazyliszek" - 9 hverdagspersoner (3 fra Del 1, 3 fra Del 2, 3 fra Del 3),
  * hver med 4 stilladserede trin og én sammenhængende 5-replikkers hverdagssamtale (45 replikker i alt).
  */
 
@@ -220,7 +220,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
         },
         "dialogs": [
             {
-                "contextDa": "Samtale med viceværten (1/5) — Kasia ringer om lyset i kælderen:",
+                "contextDa": "Samtale med viceværten (1/5) - Kasia ringer om lyset i kælderen:",
                 "questionDa": "Goddag, det er viceværten. Hvordan kan jeg hjælpe?",
                 "keyHintDa": "Kasia taler om, hvor hun bor *nu* → vælg udsagnsordet for at bo i nutid.",
                 "lines": [
@@ -242,10 +242,10 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 ],
                 "correct": 0,
                 "feedbackPl": "Dobrze! »Dzień dobry, **mieszkam** pod czwórką. W naszej piwnicy nie ma światła.«",
-                "feedbackDa": "Rigtigt! **mieszkam** (jeg bor) er nutid af *mieszkać* — i eventyret brugte teksten datid **mieszkał** (boede)."
+                "feedbackDa": "Rigtigt! **mieszkam** (jeg bor) er nutid af *mieszkać* - i eventyret brugte teksten datid **mieszkał** (boede)."
             },
             {
-                "contextDa": "Samtale med viceværten (2/5) — om sigtbarheden i kælderen:",
+                "contextDa": "Samtale med viceværten (2/5) - om sigtbarheden i kælderen:",
                 "questionDa": "Er det kun ved din boks, eller i hele kælderen?",
                 "keyHintDa": "Kasia beskriver manglen på lys → vælg tillægsordet for mørk.",
                 "lines": [
@@ -270,7 +270,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **ciemny** (mørk) beskriver *korytarz* (gangen) uden lys."
             },
             {
-                "contextDa": "Samtale med viceværten (3/5) — om årsagen til at hun ikke kunne tage cyklen:",
+                "contextDa": "Samtale med viceværten (3/5) - om årsagen til at hun ikke kunne tage cyklen:",
                 "questionDa": "Hvorfor tog du ikke cyklen ud i morges?",
                 "keyHintDa": "Kasia giver en forklaring på problemet → vælg bindeordet for årsag.",
                 "lines": [
@@ -295,7 +295,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **ponieważ** (fordi) indleder årsagen: **zamek się zaciął** (låsen satte sig fast)."
             },
             {
-                "contextDa": "Samtale med viceværten (4/5) — om hvor hurtigt han kan komme:",
+                "contextDa": "Samtale med viceværten (4/5) - om hvor hurtigt han kan komme:",
                 "questionDa": "Jeg har en ny pære og værktøj. Skal jeg kigge på det senere?",
                 "keyHintDa": "Kasia ønsker hjælp uden forsinkelse → vælg biordet for hurtig handling.",
                 "lines": [
@@ -320,7 +320,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **od razu** (med det samme) udtrykker, at reparationen haster."
             },
             {
-                "contextDa": "Samtale med viceværten (5/5) — aftale om nøglen:",
+                "contextDa": "Samtale med viceværten (5/5) - aftale om nøglen:",
                 "questionDa": "Jeg går ned om ti minutter. Har du nøglen til hoveddøren?",
                 "keyHintDa": "Kasia lover at blive i opgangen, indtil han dukker op → vælg det tidsmæssige bindeord.",
                 "lines": [
@@ -441,7 +441,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
         },
         "dialogs": [
             {
-                "contextDa": "Samtale med kollegaen (1/5) — om fejlen i projektet:",
+                "contextDa": "Samtale med kollegaen (1/5) - om fejlen i projektet:",
                 "questionDa": "Hvad gør vi med denne fejl i rapporten? Kunden venter på svar.",
                 "keyHintDa": "Tomek foreslår omtanke frem for panik → vælg bindeordet for et alternativ.",
                 "lines": [
@@ -466,7 +466,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **Zamiast** (i stedet for) følges af navnemåde (*wysyłać*) ligesom i eventyret (*zamiast szukać broni*)."
             },
             {
-                "contextDa": "Samtale med kollegaen (2/5) — om tidsforbruget:",
+                "contextDa": "Samtale med kollegaen (2/5) - om tidsforbruget:",
                 "questionDa": "Skal vi sidde med denne tabel helt til i aften?",
                 "keyHintDa": "Tomek fortæller, at en grundig gennemgang tager tid → vælg biordet for varighed.",
                 "lines": [
@@ -491,7 +491,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **dłużej** (længere) er komparativ af **długo** (længe)."
             },
             {
-                "contextDa": "Samtale med kollegaen (3/5) — om at finde en løsning:",
+                "contextDa": "Samtale med kollegaen (3/5) - om at finde en løsning:",
                 "questionDa": "Har du allerede en idé til, hvordan vi retter formlen?",
                 "keyHintDa": "Tomek siger, at han stadig overvejer → vælg verbet for at tænke i nutid.",
                 "lines": [
@@ -516,7 +516,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **myślę** (jeg tænker) er 1. person nutid af *myśleć* (datid: **myślał**)."
             },
             {
-                "contextDa": "Samtale med kollegaen (4/5) — om stemningen på kontoret:",
+                "contextDa": "Samtale med kollegaen (4/5) - om stemningen på kontoret:",
                 "questionDa": "Hvordan kan du være så fattet før mødet med chefen?",
                 "keyHintDa": "Tomek beskriver sin indre ro → vælg tillægsordet for rolig.",
                 "lines": [
@@ -541,7 +541,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **spokojny** (rolig) passer til en person, der bevarer overblikket."
             },
             {
-                "contextDa": "Samtale med kollegaen (5/5) — om næste skridt:",
+                "contextDa": "Samtale med kollegaen (5/5) - om næste skridt:",
                 "questionDa": "Skal vi skrive til kunden nu, eller først efter tjekket?",
                 "keyHintDa": "Tomek forklarer betingelsen: først når alt er tjekket → vælg bindeordet for en tidsgrænse.",
                 "lines": [
@@ -662,7 +662,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
         },
         "dialogs": [
             {
-                "contextDa": "Samtale med naboen (1/5) — om den smalle gade om morgenen:",
+                "contextDa": "Samtale med naboen (1/5) - om den smalle gade om morgenen:",
                 "questionDa": "Går du virkelig gennem denne gade med din søn hver morgen?",
                 "keyHintDa": "Zosia beskriver gaden og fortovet → vælg tillægsordet for smal.",
                 "lines": [
@@ -687,7 +687,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **wąski** (smal) passer til *chodnik* (fortov)."
             },
             {
-                "contextDa": "Samtale med naboen (2/5) — om trafikken på trods af kort afstand:",
+                "contextDa": "Samtale med naboen (2/5) - om trafikken på trods af kort afstand:",
                 "questionDa": "Er der ikke for mange biler ved skolen klokken otte?",
                 "keyHintDa": "Zosia sammenligner tæt trafik med, at det er hurtigt → vælg bindeordet for indrømmelse.",
                 "lines": [
@@ -712,7 +712,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **Chociaż** (selvom) skaber kontrasten mellem meget trafik og den korte gåtur."
             },
             {
-                "contextDa": "Samtale med naboen (3/5) — om sikkerhed ved fodgængerfeltet:",
+                "contextDa": "Samtale med naboen (3/5) - om sikkerhed ved fodgængerfeltet:",
                 "questionDa": "Løber din søn ikke i forvejen på vejen?",
                 "keyHintDa": "Zosia beskriver, hvordan de krydser vejen → vælg biordet for forsigtighed.",
                 "lines": [
@@ -737,7 +737,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **ostrożnie** (forsigtigt) beskriver måden, de går over fodgængerfeltet på."
             },
             {
-                "contextDa": "Samtale med naboen (4/5) — om hvornår hun giver slip på hånden:",
+                "contextDa": "Samtale med naboen (4/5) - om hvornår hun giver slip på hånden:",
                 "questionDa": "Holder du ham i hånden hele vejen ind til porten?",
                 "keyHintDa": "Zosia sætter en klar grænse i tid/sted → vælg bindeordet for indtil.",
                 "lines": [
@@ -762,7 +762,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **dopóki ... nie** (indtil) markerer, hvornår hun først slipper hans hånd."
             },
             {
-                "contextDa": "Samtale med naboen (5/5) — om at bo tæt på skolen:",
+                "contextDa": "Samtale med naboen (5/5) - om at bo tæt på skolen:",
                 "questionDa": "Det er godt, at I bor så tæt på skolen.",
                 "keyHintDa": "Zosia er glad for beliggenheden → vælg verbet for at bo i nutid.",
                 "lines": [
@@ -784,7 +784,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 ],
                 "correct": 0,
                 "feedbackPl": "Brawo! »To prawda, **mieszkam** tu od pięciu lat i bardzo lubię tę okolicę.«",
-                "feedbackDa": "Rigtigt! **mieszkam tu od pięciu lat** (jeg har boet her i fem år — på polsk bruges nutid med *od*)."
+                "feedbackDa": "Rigtigt! **mieszkam tu od pięciu lat** (jeg har boet her i fem år - på polsk bruges nutid med *od*)."
             }
         ],
         "personal": {
@@ -883,7 +883,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
         },
         "dialogs": [
             {
-                "contextDa": "Samtale med sælgeren (1/5) — Piotr forklarer, hvad han leder efter:",
+                "contextDa": "Samtale med sælgeren (1/5) - Piotr forklarer, hvad han leder efter:",
                 "questionDa": "Goddag! Hvordan kan jeg hjælpe dig i dag?",
                 "keyHintDa": "Piotr beder høfligt om et spejl → vælg verbet for at bede om i nutid.",
                 "lines": [
@@ -908,7 +908,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **proszę o** (jeg beder om) er nutid af *prosić* (datid i eventyret: **poprosił**)."
             },
             {
-                "contextDa": "Samtale med sælgeren (2/5) — om glassets kvalitet:",
+                "contextDa": "Samtale med sælgeren (2/5) - om glassets kvalitet:",
                 "questionDa": "Hvad er vigtigst for dig ved spejlet til entréen?",
                 "keyHintDa": "Piotr vil have et klart og rent spejlglas → vælg tillægsordet for ren.",
                 "lines": [
@@ -933,7 +933,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **czyste** (rent) bøjes i intetkøn efter *szkło* (glas)."
             },
             {
-                "contextDa": "Samtale med sælgeren (3/5) — om hvorfor rammen skal være smal:",
+                "contextDa": "Samtale med sælgeren (3/5) - om hvorfor rammen skal være smal:",
                 "questionDa": "Skal trærammen være bred eller hellere enkel og smal?",
                 "keyHintDa": "Piotr beskriver sin entré som smal → vælg tillægsordet for smal.",
                 "lines": [
@@ -958,7 +958,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **wąski** (smal) passer til *przedpokój* (entré)."
             },
             {
-                "contextDa": "Samtale med sælgeren (4/5) — om formålet med beslaget:",
+                "contextDa": "Samtale med sælgeren (4/5) - om formålet med beslaget:",
                 "questionDa": "Skal vi også give dig kraftige beslag til væggen med?",
                 "keyHintDa": "Piotr forklarer formålet med beslagene → vælg formålsbindeordet.",
                 "lines": [
@@ -983,7 +983,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **aby** (for at) bruges her til at forklare formålet med de kraftige beslag."
             },
             {
-                "contextDa": "Samtale med sælgeren (5/5) — om afhentning i dag:",
+                "contextDa": "Samtale med sælgeren (5/5) - om afhentning i dag:",
                 "questionDa": "Vi kan pakke dette spejl ind til dig med det samme. Vil du tage det med i dag?",
                 "keyHintDa": "Piotr vil gerne have det med sig straks → vælg biordet for med det samme.",
                 "lines": [
@@ -1104,7 +1104,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
         },
         "dialogs": [
             {
-                "contextDa": "Samtale med kollegaen (1/5) — om at gennemgå præsentationen sammen:",
+                "contextDa": "Samtale med kollegaen (1/5) - om at gennemgå præsentationen sammen:",
                 "questionDa": "Skal vi se på dine slides sammen før mødet i morgen?",
                 "keyHintDa": "Maja udtrykker taknemmelighed over hjælpen → vælg verbet for at hjælpe i nutid.",
                 "lines": [
@@ -1129,7 +1129,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **pomagasz** (du hjælper) er nutid af *pomagać* (datid i eventyret: **pomógł / pomogli**)."
             },
             {
-                "contextDa": "Samtale med kollegaen (2/5) — om at tjekke tallene grundigt:",
+                "contextDa": "Samtale med kollegaen (2/5) - om at tjekke tallene grundigt:",
                 "questionDa": "Skal vi tjekke budgettet i tabellen på fjerde slide også?",
                 "keyHintDa": "Maja vil være særlig omhyggelig med tallene → vælg biordet for forsigtighed.",
                 "lines": [
@@ -1154,7 +1154,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **ostrożnie** (forsigtigt) understreger, at hvert tal skal tjekkes omhyggeligt."
             },
             {
-                "contextDa": "Samtale med kollegaen (3/5) — om tempoet i gennemgangen:",
+                "contextDa": "Samtale med kollegaen (3/5) - om tempoet i gennemgangen:",
                 "questionDa": "Går jeg for stærkt frem med kommentarerne?",
                 "keyHintDa": "Maja beder om et roligere tempo → vælg biordet for langsomt.",
                 "lines": [
@@ -1164,7 +1164,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Maja",
-                        "text": "»Trochę tak — idźmy ___, żebym zdążyła zapisać poprawki.«"
+                        "text": "»Trochę tak - idźmy ___, żebym zdążyła zapisać poprawki.«"
                     }
                 ],
                 "promptDa": "Vælg det rigtige adverbium:",
@@ -1175,11 +1175,11 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                     "znów"
                 ],
                 "correct": 0,
-                "feedbackPl": "Świetnie! »Trochę tak — idźmy **powoli**, żebym zdążyła zapisać poprawki.«",
+                "feedbackPl": "Świetnie! »Trochę tak - idźmy **powoli**, żebym zdążyła zapisać poprawki.«",
                 "feedbackDa": "Rigtigt! **powoli** (langsomt) er det modsatte af *za szybko* (for hurtigt)."
             },
             {
-                "contextDa": "Samtale med kollegaen (4/5) — om hvorfor denne præsentation betyder så meget:",
+                "contextDa": "Samtale med kollegaen (4/5) - om hvorfor denne præsentation betyder så meget:",
                 "questionDa": "Hvorfor er denne præsentation så vigtig for afdelingen?",
                 "keyHintDa": "Maja forklarer baggrunden → vælg bindeordet for årsag.",
                 "lines": [
@@ -1204,7 +1204,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **Ponieważ** (fordi) giver den direkte forklaring på *Dlaczego?* (Hvorfor?)."
             },
             {
-                "contextDa": "Samtale med kollegaen (5/5) — om resultatet af samarbejdet:",
+                "contextDa": "Samtale med kollegaen (5/5) - om resultatet af samarbejdet:",
                 "questionDa": "Nu er alle slides rene og overskuelige. Føler du dig mere tryg?",
                 "keyHintDa": "Maja peger på den gode følge af kollegaens hjælp → vælg bindeordet for en positiv konsekvens.",
                 "lines": [
@@ -1325,7 +1325,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
         },
         "dialogs": [
             {
-                "contextDa": "Samtale med bofællen (1/5) — om forberedelsen i køkkenet:",
+                "contextDa": "Samtale med bofællen (1/5) - om forberedelsen i køkkenet:",
                 "questionDa": "Sidder du stadig med dit CV? Klokken er allerede ti om aftenen.",
                 "keyHintDa": "Kamil forklarer formålet med at læse igen → vælg formålsbindeordet.",
                 "lines": [
@@ -1350,7 +1350,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **aby** (for at) følges her af navnemåde (*nie zapomnieć*), fordi det er samme person i begge led."
             },
             {
-                "contextDa": "Samtale med bofællen (2/5) — om at tale i et roligt tempo:",
+                "contextDa": "Samtale med bofællen (2/5) - om at tale i et roligt tempo:",
                 "questionDa": "Hvad er sværest for dig ved jobsamtaler?",
                 "keyHintDa": "Kamil vil undgå at tale for hurtigt → vælg biordet for et roligt tempo.",
                 "lines": [
@@ -1375,7 +1375,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **powoli** (langsomt) hjælper ham med at lyde rolig og sikker."
             },
             {
-                "contextDa": "Samtale med bofællen (3/5) — om at turde stille egne spørgsmål:",
+                "contextDa": "Samtale med bofællen (3/5) - om at turde stille egne spørgsmål:",
                 "questionDa": "Vil du også stille dem spørgsmål om løn og arbejdstider?",
                 "keyHintDa": "Kamil vil vise mod til samtalen → vælg tillægsordet for modig.",
                 "lines": [
@@ -1400,7 +1400,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **odważny** (modig) bruges her om hverdagsmot: at turde spørge direkte."
             },
             {
-                "contextDa": "Samtale med bofællen (4/5) — om at vælge sine ord med omhu:",
+                "contextDa": "Samtale med bofællen (4/5) - om at vælge sine ord med omhu:",
                 "questionDa": "Hvad hvis de spørger til det svære projekt på dit gamle arbejde?",
                 "keyHintDa": "Kamil vil formulere sig diplomatisk → vælg biordet for forsigtigt.",
                 "lines": [
@@ -1410,7 +1410,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Kamil",
-                        "text": "»Dobra uwaga — dobiorę słowa bardzo ___ i skupię się na wnioskach.«"
+                        "text": "»Dobra uwaga - dobiorę słowa bardzo ___ i skupię się na wnioskach.«"
                     }
                 ],
                 "promptDa": "Vælg det rigtige adverbium:",
@@ -1421,11 +1421,11 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                     "natychmiast"
                 ],
                 "correct": 0,
-                "feedbackPl": "Dobrze! »Dobra uwaga — dobiorę słowa bardzo **ostrożnie** i skupię się na wnioskach.«",
+                "feedbackPl": "Dobrze! »Dobra uwaga - dobiorę słowa bardzo **ostrożnie** i skupię się na wnioskach.«",
                 "feedbackDa": "Rigtigt! **ostrożnie** (forsigtigt) passer til *dobrać słowa* (at vælge sine ord)."
             },
             {
-                "contextDa": "Samtale med bofællen (5/5) — om at gå i seng i stedet for at bekymre sig:",
+                "contextDa": "Samtale med bofællen (5/5) - om at gå i seng i stedet for at bekymre sig:",
                 "questionDa": "Skal vi øve en halv time mere, eller går du i seng nu?",
                 "keyHintDa": "Kamil vælger søvn frem for at bekymre sig → vælg bindeordet for et alternativ.",
                 "lines": [
@@ -1435,7 +1435,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Kamil",
-                        "text": "»Idę spać — ___ martwić się w nocy, wolę być jutro wypoczęty.«"
+                        "text": "»Idę spać - ___ martwić się w nocy, wolę być jutro wypoczęty.«"
                     }
                 ],
                 "promptDa": "Vælg det rigtige sammenhængsord:",
@@ -1446,7 +1446,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                     "dzięki czemu"
                 ],
                 "correct": 0,
-                "feedbackPl": "Brawo! »Idę spać — **zamiast** martwić się w nocy, wolę być jutro wypoczęty.«",
+                "feedbackPl": "Brawo! »Idę spać - **zamiast** martwić się w nocy, wolę być jutro wypoczęty.«",
                 "feedbackDa": "Rigtigt! **zamiast** (i stedet for) står foran navnemåden *martwić się* (at bekymre sig)."
             }
         ],
@@ -1546,7 +1546,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
         },
         "dialogs": [
             {
-                "contextDa": "Samtale med veninden på caféen (1/5) — om at fejre resultatet:",
+                "contextDa": "Samtale med veninden på caféen (1/5) - om at fejre resultatet:",
                 "questionDa": "Stort tillykke! Hvordan fejrer du sådan en stor succes i dag?",
                 "keyHintDa": "Ania fortæller, at hun fejrer det lige nu → vælg verbet for at fejre i nutid.",
                 "lines": [
@@ -1571,7 +1571,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **świętuję** (jeg fejrer) er nutid af *świętować* (datid i eventyret: **świętowała**)."
             },
             {
-                "contextDa": "Samtale med veninden på caféen (2/5) — om hvornår hun fik nyheden:",
+                "contextDa": "Samtale med veninden på caféen (2/5) - om hvornår hun fik nyheden:",
                 "questionDa": "Hvornår fik du karakteren efter den mundtlige prøve?",
                 "keyHintDa": "Ania fik svaret uden ventetid → vælg biordet for øjeblikkeligt.",
                 "lines": [
@@ -1596,7 +1596,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **natychmiast** (straks / øjeblikkeligt) viser, at hun fik karakteren med det samme."
             },
             {
-                "contextDa": "Samtale med veninden på caféen (3/5) — om hvorfor det gik så godt:",
+                "contextDa": "Samtale med veninden på caféen (3/5) - om hvorfor det gik så godt:",
                 "questionDa": "Var spørgsmålene ikke virkelig svære i år?",
                 "keyHintDa": "Ania forbinder sin planlægning med det gode resultat → vælg bindeordet for en positiv følge.",
                 "lines": [
@@ -1621,7 +1621,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **dzięki czemu** (hvilket gjorde at) forklarer effekten af de gode noter."
             },
             {
-                "contextDa": "Samtale med veninden på caféen (4/5) — om humøret efter eksamen:",
+                "contextDa": "Samtale med veninden på caféen (4/5) - om humøret efter eksamen:",
                 "questionDa": "Man kan virkelig se, at en stor sten faldt fra dit hjerte!",
                 "keyHintDa": "Ania beskriver sin glade stemning → vælg tillægsordet for glad/munter.",
                 "lines": [
@@ -1643,10 +1643,10 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 ],
                 "correct": 0,
                 "feedbackPl": "Dobrze! »Tak, mam dzisiaj wyjątkowo **wesoły** nastrój.«",
-                "feedbackDa": "Rigtigt! **wesoły nastrój** (glad / munter stemning) — i Del 3 blev hele gaden *wesoła* igen."
+                "feedbackDa": "Rigtigt! **wesoły nastrój** (glad / munter stemning) - i Del 3 blev hele gaden *wesoła* igen."
             },
             {
-                "contextDa": "Samtale med veninden på caféen (5/5) — om at have fri igen:",
+                "contextDa": "Samtale med veninden på caféen (5/5) - om at have fri igen:",
                 "questionDa": "Og hvad er planen for weekenden nu, hvor eksamen er overstået?",
                 "keyHintDa": "Ania glæder sig til at slappe af som før → vælg biordet for igen.",
                 "lines": [
@@ -1767,7 +1767,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
         },
         "dialogs": [
             {
-                "contextDa": "Samtale med vennen (1/5) — om at opdage advarselstegnene på stress:",
+                "contextDa": "Samtale med vennen (1/5) - om at opdage advarselstegnene på stress:",
                 "questionDa": "Du virker meget mere afslappet i dag. Hvad har ændret sig?",
                 "keyHintDa": "Marek har indset noget vigtigt om sin hverdag → vælg verbet for at forstå i nutid.",
                 "lines": [
@@ -1792,7 +1792,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **rozumiem** (jeg forstår) er nutid af *rozumieć* (datid i eventyret: **zrozumieli**)."
             },
             {
-                "contextDa": "Samtale med vennen (2/5) — om at bevare overblikket:",
+                "contextDa": "Samtale med vennen (2/5) - om at bevare overblikket:",
                 "questionDa": "Og hvordan reagerer du nu, når telefonen ringer uafbrudt på kontoret?",
                 "keyHintDa": "Marek beskriver sin rolige tilstand → vælg tillægsordet for rolig.",
                 "lines": [
@@ -1817,7 +1817,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **zostać spokojny** (forblive rolig) udtrykker kontrol under pres."
             },
             {
-                "contextDa": "Samtale med vennen (3/5) — om at tage pauser trods travlhed:",
+                "contextDa": "Samtale med vennen (3/5) - om at tage pauser trods travlhed:",
                 "questionDa": "Har du virkelig tid til en gåtur i frokostpausen?",
                 "keyHintDa": "Marek holder pause trods mange opgaver → vælg bindeordet for indrømmelse.",
                 "lines": [
@@ -1842,7 +1842,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **Chociaż** (selvom) sætter travlheden op mod den gode effekt af en kort gåtur."
             },
             {
-                "contextDa": "Samtale med vennen (4/5) — om nye aftenrutiner:",
+                "contextDa": "Samtale med vennen (4/5) - om nye aftenrutiner:",
                 "questionDa": "Tjekker du stadig arbejdsmails sent om aftenen?",
                 "keyHintDa": "Marek har skiftet vanen ud med en bedre → vælg bindeordet for et alternativ.",
                 "lines": [
@@ -1867,7 +1867,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **zamiast patrzeć w ekran** (i stedet for at se på en skærm)."
             },
             {
-                "contextDa": "Samtale med vennen (5/5) — om at sove godt igen:",
+                "contextDa": "Samtale med vennen (5/5) - om at sove godt igen:",
                 "questionDa": "Sover du så bedre nu efter den ændring?",
                 "keyHintDa": "Marek fortæller, at han sover roligt som tidligere → vælg biordet for igen.",
                 "lines": [
@@ -1877,7 +1877,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Marek",
-                        "text": "»Zdecydowanie — ___ przesypiam całą noc bez budzenia się.«"
+                        "text": "»Zdecydowanie - ___ przesypiam całą noc bez budzenia się.«"
                     }
                 ],
                 "promptDa": "Vælg det rigtige adverbium:",
@@ -1888,7 +1888,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                     "powoli"
                 ],
                 "correct": 0,
-                "feedbackPl": "Brawo! »Zdecydowanie — **znów** przesypiam całą noc bez budzenia się.«",
+                "feedbackPl": "Brawo! »Zdecydowanie - **znów** przesypiam całą noc bez budzenia się.«",
                 "feedbackDa": "Rigtigt! **znów** (igen) viser, at den gode nattesøvn er vendt tilbage."
             }
         ],
@@ -1988,7 +1988,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
         },
         "dialogs": [
             {
-                "contextDa": "Samtale med bekendten på torvet (1/5) — et uventet gensyn:",
+                "contextDa": "Samtale med bekendten på torvet (1/5) - et uventet gensyn:",
                 "questionDa": "Ola, sikke en overraskelse! Jeg har ikke set dig i et helt år!",
                 "keyHintDa": "Ola er glad for at mødes efter lang tid → vælg biordet for igen.",
                 "lines": [
@@ -2013,7 +2013,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **znów** (igen) fremhæver gensynet efter et helt år."
             },
             {
-                "contextDa": "Samtale med bekendten på torvet (2/5) — om musikken og stemningen:",
+                "contextDa": "Samtale med bekendten på torvet (2/5) - om musikken og stemningen:",
                 "questionDa": "Kan du høre den gademusikant ved hjørnet? Stemningen her er fantastisk.",
                 "keyHintDa": "Ola beskriver den glade lørdagsstemning → vælg tillægsordet for glad/munter.",
                 "lines": [
@@ -2038,7 +2038,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **wesoły** (munter / glad) beskriver den livlige atmosfære på torvet."
             },
             {
-                "contextDa": "Samtale med bekendten på torvet (3/5) — om vejret og himlen:",
+                "contextDa": "Samtale med bekendten på torvet (3/5) - om vejret og himlen:",
                 "questionDa": "Vi var heldige med vejret efter regnen i går, ikke?",
                 "keyHintDa": "Ola beskriver den klare himmel → vælg tillægsordet for ren/klar.",
                 "lines": [
@@ -2060,10 +2060,10 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 ],
                 "correct": 0,
                 "feedbackPl": "Świetnie! »Oj tak, powietrze jest świeże, a niebo zupełnie **czyste**.«",
-                "feedbackDa": "Rigtigt! **czyste niebo** (ren / skyfri himmel) — intetkønsformen passer til *niebo*."
+                "feedbackDa": "Rigtigt! **czyste niebo** (ren / skyfri himmel) - intetkønsformen passer til *niebo*."
             },
             {
-                "contextDa": "Samtale med bekendten på torvet (4/5) — om hvorfor det er rart at gå her:",
+                "contextDa": "Samtale med bekendten på torvet (4/5) - om hvorfor det er rart at gå her:",
                 "questionDa": "Kommer du ofte her i weekenden?",
                 "keyHintDa": "Ola forklarer den gode virkning af at gå tur uden biler → vælg bindeordet for positiv konsekvens.",
                 "lines": [
@@ -2088,7 +2088,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 "feedbackDa": "Rigtigt! **dzięki czemu** (hvilket gør at) binder den bilfri gade sammen med den rolige gåtur."
             },
             {
-                "contextDa": "Samtale med bekendten på torvet (5/5) — om at tage en kop kaffe sammen:",
+                "contextDa": "Samtale med bekendten på torvet (5/5) - om at tage en kop kaffe sammen:",
                 "questionDa": "Skal vi drikke en kop kaffe her på hjørnet? Jeg har god tid.",
                 "keyHintDa": "Ola vil gerne blive siddende et stykke tid → vælg biordet for længe.",
                 "lines": [
@@ -2110,7 +2110,7 @@ export const BAZYLISZEK_NUTIDEN_TRACKS = [
                 ],
                 "correct": 0,
                 "feedbackPl": "Brawo! »Chętnie! Nie musimy się spieszyć, możemy posiedzieć trochę **dłużej**.«",
-                "feedbackDa": "Rigtigt! **dłużej** (længere — komparativ af **długo**) viser, at de har god tid i weekenden."
+                "feedbackDa": "Rigtigt! **dłużej** (længere - komparativ af **długo**) viser, at de har god tid i weekenden."
             }
         ],
         "personal": {

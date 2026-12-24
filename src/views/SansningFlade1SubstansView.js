@@ -553,7 +553,7 @@ export function renderSansningFlade1SubstansView(container, navigateFn, extraDat
     const hero = document.createElement('div');
     hero.className = 'gs-hero';
     hero.innerHTML = `
-        <div class="gs-hero-badge">Hovedflade 1 • Substans, Form & Bestemthed</div>
+        <div class="gs-hero-badge">Hovedflade 1 • Substans, Form & bestemthed</div>
         <h1>Substans, form og bestemthed – (tingene og deres grænser)</h1>
         <p>
             Før vi sætter verden i bevægelse, må vores sanser gribe om selve <strong>substansen</strong>:
@@ -576,7 +576,7 @@ export function renderSansningFlade1SubstansView(container, navigateFn, extraDat
     compass.innerHTML = `
         <div class="gs-realm-card tilstand">
             <div class="gs-realm-head">
-                <span class="gs-realm-badge">🔵 Åben Substans & Søgekegle</span>
+                <span class="gs-realm-badge">🔵 Åben Substans & søgekegle</span>
             </div>
             <h2 class="gs-realm-title">Uafgrænset stof, ubestemt mængde & baghængt anker</h2>
             <p class="gs-realm-desc">
@@ -604,7 +604,7 @@ export function renderSansningFlade1SubstansView(container, navigateFn, extraDat
 
         <div class="gs-realm-card forvandling">
             <div class="gs-realm-head">
-                <span class="gs-realm-badge">🟠 Afgrænset Enhed, Spotlight & Kile</span>
+                <span class="gs-realm-badge">🟠 Afgrænset Enhed, Spotlight & kile</span>
             </div>
             <h2 class="gs-realm-title">Fast kontur, tælleligt individ, spotlight & adjektiv-kile</h2>
             <p class="gs-realm-desc">
@@ -790,7 +790,7 @@ export function renderSansningFlade1SubstansView(container, navigateFn, extraDat
             tilstandLabel: 'Aktivitet (at + verbum)',
             tilstandSent: 'Det er sundt at træne hver dag.',
             forvandlingLabel: 'Fast ting (substantiv)',
-            forvandlingSent: 'Træning er sundt — træningen starter kl. 17.',
+            forvandlingSent: 'Træning er sundt - træningen starter kl. 17.',
             vrimmel: 'Taktilt støbelaboratorium (uden vrimlebillede)',
             noVrimmel: true
         }
@@ -873,9 +873,9 @@ export function renderSansningFlade1SubstansView(container, navigateFn, extraDat
     }
 
     renderShowcaseStage();
-    // Vrimlebillede-showcase fjernet — taktile diagrammer er i hovedrollen
+    // Vrimlebillede-showcase fjernet - taktile diagrammer er i hovedrollen
 
     // 7. Stations Grid
-    // Oversigtskortene er fjernet — det interaktive kort øverst har allerede alle stationer + link til dybdetræning.
+    // Oversigtskortene er fjernet - det interaktive kort øverst har allerede alle stationer + link til dybdetræning.
     container.appendChild(viewContainer);
 }

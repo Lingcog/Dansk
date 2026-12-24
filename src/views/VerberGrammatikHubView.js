@@ -210,7 +210,7 @@ export function renderVerberGrammatikHubView(container, navigateFn, extraData = 
             <button type="button" class="vg-pill active">Verbernes tider</button>
         </div>
         <div style="display:flex; gap:0.45rem; flex-wrap:wrap;">
-            <button type="button" class="vg-pill" id="vg-nav-pob">Punktet &amp; Broen →</button>
+            <button type="button" class="vg-pill" id="vg-nav-pob">Punktet &amp; broen →</button>
             <button type="button" class="vg-pill" id="vg-nav-top100">Top 100 Verber →</button>
         </div>
     `;
@@ -226,7 +226,7 @@ export function renderVerberGrammatikHubView(container, navigateFn, extraData = 
         <span class="vg-hero-badge">${renderDsIcon('activity', '', { size: 14 })} Verber i hverdagen · 4 trin</span>
         <h1>Verbernes tider</h1>
         <p>
-            Mærk forskellen på <strong>nu</strong>, <strong>før</strong> og <strong>broen til nu</strong> — og se hvornår dansk bruger <em>har/er</em>, <em>ligger/lægger</em> og <em>ligger og læser</em>.
+            Mærk forskellen på <strong>nu</strong>, <strong>før</strong> og <strong>broen til nu</strong> - og se hvornår dansk bruger <em>har/er</em>, <em>ligger/lægger</em> og <em>ligger og læser</em>.
         </p>
     `;
     viewContainer.appendChild(hero);
@@ -737,7 +737,7 @@ export function renderVerberGrammatikHubView(container, navigateFn, extraData = 
             title: '1. Nu (Nutid) · Sker lige nu eller som vane',
             color: '#38bdf8',
             ex: '»Malerne maler huset nu.« / »Hvad vil du have?«',
-            desc: 'Vi er midt i situationen lige nu — eller taler om en fast vane.'
+            desc: 'Vi er midt i situationen lige nu - eller taler om en fast vane.'
         },
         datid: {
             title: '2. Før (Datid) · Afsluttet i fortiden',

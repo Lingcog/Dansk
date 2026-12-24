@@ -968,7 +968,7 @@ export function renderNutidenWorkshop(container, config = {}) {
                     <div class="gr-nt-card-title" dir="ltr">${track.titleDa}</div>
                     ${showSupport ? `<div class="gr-nt-card-sub" dir="${sup.dir}">${l1.title}</div>` : ''}
                 </div>
-                ${track.introImage ? `<div class="gr-nt-card-thumb"><img src="${track.introImage}" alt="${track.person} — ${track.titleDa}" loading="lazy" /></div>` : ''}
+                ${track.introImage ? `<div class="gr-nt-card-thumb"><img src="${track.introImage}" alt="${track.person} - ${track.titleDa}" loading="lazy" /></div>` : ''}
                 <div class="gr-nt-card-words" dir="ltr">
                     ${track.transferWords.map(w => `<span class="gr-nt-word-pill">${w}</span>`).join('')}
                 </div>
@@ -1009,7 +1009,7 @@ export function renderNutidenWorkshop(container, config = {}) {
                 </div>
                 ${track.introImage ? `
                     <div class="gr-nt-intro-img-wrap">
-                        <img src="${track.introImage}" alt="${track.person} — ${track.titleDa}" class="gr-nt-intro-img" />
+                        <img src="${track.introImage}" alt="${track.person} - ${track.titleDa}" class="gr-nt-intro-img" />
                     </div>
                 ` : ''}
             </div>

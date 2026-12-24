@@ -116,7 +116,7 @@ export const juletraeetSamtaleG4 = {
                 ]
             },
             {
-                q: '你最喜欢圣诞树上的哪件装饰或细节——为什么？',
+                q: '你最喜欢圣诞树上的哪件装饰或细节 - 为什么？',
                 labels: ['你的选择', '装饰 / 细节', '为什么？', '结尾'],
                 chips: [
                     [
@@ -371,7 +371,7 @@ export const juletraeetSamtaleG4 = {
                 ]
             },
             {
-                q: 'Bạn thích món đồ trang trí hay chi tiết nào trên cây thông Noel nhất — và tại sao?',
+                q: 'Bạn thích món đồ trang trí hay chi tiết nào trên cây thông Noel nhất - và tại sao?',
                 labels: ['Lựa chọn của bạn', 'Đồ trang trí / Chi tiết', 'Tại sao?', 'Kết câu'],
                 chips: [
                     [
@@ -626,7 +626,7 @@ export const juletraeetSamtaleG4 = {
                 ]
             },
             {
-                q: 'คุณชอบของตกแต่งหรือรายละเอียดชิ้นไหนบนต้นคริสต์มาสมากที่สุด — และเพราะอะไร?',
+                q: 'คุณชอบของตกแต่งหรือรายละเอียดชิ้นไหนบนต้นคริสต์มาสมากที่สุด - และเพราะอะไร?',
                 labels: ['ตัวเลือกของคุณ', 'ของตกแต่ง / รายละเอียด', 'เพราะอะไร?', 'ลงท้าย'],
                 chips: [
                     [
@@ -881,7 +881,7 @@ export const juletraeetSamtaleG4 = {
                 ]
             },
             {
-                q: 'क्रिसमस ट्रीमा भएको कुन सजावट वा विवरण तपाईंलाई सबैभन्दा मन पर्छ — र किन?',
+                q: 'क्रिसमस ट्रीमा भएको कुन सजावट वा विवरण तपाईंलाई सबैभन्दा मन पर्छ - र किन?',
                 labels: ['तपाईंको रोजाइ', 'सजावट / विवरण', 'किन?', 'अन्त्य'],
                 chips: [
                     [

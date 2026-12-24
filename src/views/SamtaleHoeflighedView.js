@@ -6,7 +6,7 @@ import { createSamtalePrincipperTab } from '../components/SamtalePrincipperTab.j
 import { attachVrimmelControls } from '../utils/vrimmelPegefeltStandard.js';
 
 /**
- * SamtaleHoeflighedView — "Høflighed på dansk"
+ * SamtaleHoeflighedView - "Høflighed på dansk"
  * Placeret under hovedfladen "Samtaletræning" som 3. søjle sammen med
  * "Små lyde der får en samtale til at fungere" og "Små ord der får en samtale til at fungere".
  *
@@ -45,7 +45,7 @@ const PILLAR_META = {
         id: 'tak',
         label: 'Tak & svar',
         short: 'TAK & SVAR',
-        subtitle: 'Tak for..., Mange/Tusind tak, Det var så lidt & Velbekomme',
+        subtitle: 'Tak for..., Mange/Tusind tak, Det var så lidt & velbekomme',
         color: '#10b981',
         border: 'rgba(16, 185, 129, 0.82)',
         bg: 'rgba(16, 185, 129, 0.16)',
@@ -171,7 +171,7 @@ export const POLITENESS_EXPRESSIONS = [
         definition: 'Når danskere vil gøre et spørgsmål ekstra høfligt, bruger vi datids-modalverbet "skulle" (udtalt "sku\'") sammen med "tilfældigvis". Det giver modtageren en nem udvej, hvis de ikke har tingen.',
         dialogueA: '<strong>Skulle du tilfældigvis have en kuglepen, jeg må låne?</strong>',
         dialogueB: 'Ja da, du kan bare tage den blå her på bordet!',
-        trapTip: 'Almindeligt høfligt: "Må jeg låne din kuglepen?" — Ekstra høfligt: "Skulle du tilfældigvis have en kuglepen, jeg må låne?".',
+        trapTip: 'Almindeligt høfligt: "Må jeg låne din kuglepen?" - Ekstra høfligt: "Skulle du tilfældigvis have en kuglepen, jeg må låne?".',
         videoRef: 'Video 2: At være høflig på dansk (oOC-HES6Hk4 • 01:14–01:45)',
         videoTab: 'tab_video_please',
         ttsText: 'Skulle du tilfældigvis have en kuglepen, jeg må låne?',
@@ -850,7 +850,7 @@ const DUAL_SLOT_DIALOGUES = [
         title: '1. Hos bageren: Bestilling + Kvittering',
         setting: 'I bagerbutikken',
         rawHint: 'Fra rå tanke: "Giv mig 2 croissanter" + "Giv mig bonen"',
-        slotsText: 'Kunde: "Hej! [1] to croissanter." — Bager: "Værsgo!" — Kunde: "Tak, [2]?"',
+        slotsText: 'Kunde: "Hej! [1] to croissanter." - Bager: "Værsgo!" - Kunde: "Tak, [2]?"',
         slot1Options: ['Jeg vil gerne bede om', 'Jeg vil have', 'Du skulle vel ikke'],
         slot1Answer: 'Jeg vil gerne bede om',
         slot2Options: ['må jeg bede om bonen', 'tak for besøget', 'ellers tak'],
@@ -861,7 +861,7 @@ const DUAL_SLOT_DIALOGUES = [
         title: '2. Afsked i døren efter middag: Gæst ↔ Vært',
         setting: 'I entréen kl. 22:30',
         rawHint: 'Begge parter takker hinanden i døren',
-        slotsText: 'Gæst: "Tusind [1]! Det var så hyggeligt." — Vært: "Selv tak, og [2]!"',
+        slotsText: 'Gæst: "Tusind [1]! Det var så hyggeligt." - Vært: "Selv tak, og [2]!"',
         slot1Options: ['tak for i aften', 'tak for besøget', 'tak for i nat'],
         slot1Answer: 'tak for i aften',
         slot2Options: ['tak for besøget', 'tak for lån', 'velbekomme'],
@@ -872,7 +872,7 @@ const DUAL_SLOT_DIALOGUES = [
         title: '3. Efter måltidet: Gæst ↔ Vært',
         setting: 'Ved spisebordet',
         rawHint: 'Når alle er færdige med at spise',
-        slotsText: 'Gæst: "[1], det smagte rigtig godt!" — Vært: "[2]!"',
+        slotsText: 'Gæst: "[1], det smagte rigtig godt!" - Vært: "[2]!"',
         slot1Options: ['Tak for mad', 'Tak for sidst', 'Tak for lån'],
         slot1Answer: 'Tak for mad',
         slot2Options: ['Velbekomme', 'Ingen årsag', 'Ellers tak'],
@@ -883,7 +883,7 @@ const DUAL_SLOT_DIALOGUES = [
         title: '4. Ekstra høfligt spørgsmål + Svar på negativt spørgsmål',
         setting: 'På kontoret',
         rawHint: 'Spørgsmål med "skulle + vel ikke" kræver "Jo!" ved positivt svar',
-        slotsText: 'Kollega A: "Du [1] have set mine briller?" — Kollega B: "[2], de ligger lige her på printeren!"',
+        slotsText: 'Kollega A: "Du [1] have set mine briller?" - Kollega B: "[2], de ligger lige her på printeren!"',
         slot1Options: ['skulle vel ikke', 'vil gerne bede om', 'springer lige over'],
         slot1Answer: 'skulle vel ikke',
         slot2Options: ['Jo', 'Ja', 'Ellers tak'],
@@ -894,7 +894,7 @@ const DUAL_SLOT_DIALOGUES = [
         title: '5. Dagen efter firmafesten + Næste gang man ses',
         setting: 'Ved kaffemaskinen',
         rawHint: 'Pas på "i nat"-fælden!',
-        slotsText: 'Dagen efter festen: "Godmorgen og [1]!" — To uger senere på gangen: "Hej igen, og [2]!"',
+        slotsText: 'Dagen efter festen: "Godmorgen og [1]!" - To uger senere på gangen: "Hej igen, og [2]!"',
         slot1Options: ['tak for i aftes', 'tak for i nat', 'tak for lån'],
         slot1Answer: 'tak for i aftes',
         slot2Options: ['tak for sidst', 'velbekomme', 'ellers tak'],
@@ -905,7 +905,7 @@ const DUAL_SLOT_DIALOGUES = [
         title: '6. Hjælp mellem kolleger: Tak ↔ Svar på tak',
         setting: 'Ved skrivebordet',
         rawHint: 'Begge sider af en høflig tak-udveksling',
-        slotsText: 'Kollega A: "Tusind [1] med rapporten!" — Kollega B: "[2]! Du siger bare til en anden gang."',
+        slotsText: 'Kollega A: "Tusind [1] med rapporten!" - Kollega B: "[2]! Du siger bare til en anden gang."',
         slot1Options: ['tak for hjælpen', 'tak for mad', 'tak for besøget'],
         slot1Answer: 'tak for hjælpen',
         slot2Options: ['Det var så lidt', 'Velbekomme', 'Ellers tak'],
@@ -916,7 +916,7 @@ const DUAL_SLOT_DIALOGUES = [
         title: '7. Fremmed på gaden vs. Kollega på kontoret',
         setting: 'vs. Kontrast mellem fremmed og kendt',
         rawHint: 'Hvornår bruger man "Undskyld" som døråbner?',
-        slotsText: 'Til fremmed på gaden: "[1], må jeg spørge dig om noget?" — Til kollega du kender: "(Smiler) [2] forstyrre dig et øjeblik?"',
+        slotsText: 'Til fremmed på gaden: "[1], må jeg spørge dig om noget?" - Til kollega du kender: "(Smiler) [2] forstyrre dig et øjeblik?"',
         slot1Options: ['Undskyld', 'Velbekomme', 'Ellers tak'],
         slot1Answer: 'Undskyld',
         slot2Options: ['Må jeg lige', 'Undskyld, jeg vil have', 'Tak for sidst'],
@@ -927,7 +927,7 @@ const DUAL_SLOT_DIALOGUES = [
         title: '8. To typer høflige afslag: Ved kaffebordet vs. Frisk løbetur',
         setting: '& Høfligt nej i to forskellige registre',
         rawHint: 'Klassisk ved bordet vs. lunt blandt kolleger',
-        slotsText: 'Værten tilbyder en 3. kop kaffe: "[1], jeg har fint!" — Kollegaen spørger, om du vil med ud at vinterbade kl. 06: "Haha, [2]!"',
+        slotsText: 'Værten tilbyder en 3. kop kaffe: "[1], jeg har fint!" - Kollegaen spørger, om du vil med ud at vinterbade kl. 06: "Haha, [2]!"',
         slot1Options: ['Ellers tak', 'Aldrig i livet', 'Tak for lån'],
         slot1Answer: ['Ellers tak'][0],
         slot2Options: ['der springer jeg lige over', 'velbekomme', 'må jeg bede om bonen'],
@@ -959,7 +959,7 @@ const DUAL_SLOT_DIALOGUES = [
 ];
 
 // =========================================================================
-// FANE 3: VIDEO-BANE A — HØFLIG UDEN "PLEASE" (VIDEO 1, 2 & 3) + ØVELSER
+// FANE 3: VIDEO-BANE A - HØFLIG UDEN "PLEASE" (VIDEO 1, 2 & 3) + ØVELSER
 // =========================================================================
 const VIDEO_LANE_A_VIDEOS = [
     {
@@ -1092,7 +1092,7 @@ const LANE_A_EXERCISES = [
 ];
 
 // =========================================================================
-// FANE 4: VIDEO-BANE B — TAK, SVAR PÅ TAK & "TAK FOR SIDST" (VIDEO 4, 5 & 6)
+// FANE 4: VIDEO-BANE B - TAK, SVAR PÅ TAK & "TAK FOR SIDST" (VIDEO 4, 5 & 6)
 // =========================================================================
 const VIDEO_LANE_B_VIDEOS = [
     {
@@ -1224,7 +1224,7 @@ const LANE_B_EXERCISES = [
 ];
 
 // =========================================================================
-// FANE 5: VIDEO-BANE C — HØFLIGE AFSLAG & DANSK AFTALEKULTUR (VIDEO 7 & 8)
+// FANE 5: VIDEO-BANE C - HØFLIGE AFSLAG & DANSK AFTALEKULTUR (VIDEO 7 & 8)
 // =========================================================================
 const VIDEO_LANE_C_VIDEOS = [
     {
@@ -1319,7 +1319,7 @@ const LANE_C_EXERCISES = [
 ];
 
 // =========================================================================
-// FANE 6: VIDEO-BANE D — HVERDAGENS 6 LYN-SITUATIONER (SHORTS) + TRÆNING
+// FANE 6: VIDEO-BANE D - HVERDAGENS 6 LYN-SITUATIONER (SHORTS) + TRÆNING
 // =========================================================================
 const VIDEO_LANE_D_SHORTS = [
     {
@@ -1668,7 +1668,7 @@ function injectSamtaleHoeflighedStyles() {
             box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.22);
         }
 
-        /* Vrimlebillede Stage & Pegefelter */
+        /* Vrimlebillede Stage & pegefelter */
         .sh-stage-wrap {
             position: relative;
             width: 100%;
@@ -1970,7 +1970,7 @@ export function renderSamtaleHoeflighedView(container, navigateFn, extraData = {
     topBar.appendChild(sisterWrap);
     viewContainer.appendChild(topBar);
 
-    // Kompakt Hero — ingen gentagelse af søjler eller fraselister
+    // Kompakt Hero - ingen gentagelse af søjler eller fraselister
     const hero = document.createElement('div');
     hero.className = 'sh-hero';
     hero.style.padding = '1rem 1.35rem';
@@ -2239,7 +2239,7 @@ export function renderSamtaleHoeflighedView(container, navigateFn, extraData = {
 
             ${activeItem ? `
                 <div style="margin-bottom:0.75rem; padding:0.65rem 0.9rem; border-radius:12px; background:rgba(16,185,129,0.12); border:1px solid #34d399; font-size:0.9rem;">
-                    <div><strong style="color:#ffffff;">»${activeItem.phrase}«</strong> <span${rtlAttr} style="color:#cbd5e1;"> — ${st(activeItem.socialContext, lang)}</span></div>
+                    <div><strong style="color:#ffffff;">»${activeItem.phrase}«</strong> <span${rtlAttr} style="color:#cbd5e1;"> - ${st(activeItem.socialContext, lang)}</span></div>
                     ${stSub(activeItem.phrase, 'st-tr-sent', lang)}
                 </div>
             ` : `
@@ -2737,7 +2737,7 @@ export function renderSamtaleHoeflighedView(container, navigateFn, extraData = {
     panelsHolder.appendChild(panel5);
 
     // =========================================================================
-    // FANE 6: VIDEO-BANE D — 6 HVERDAGS-SHORTS + LYN-TRÆNING
+    // FANE 6: VIDEO-BANE D - 6 HVERDAGS-SHORTS + LYN-TRÆNING
     // =========================================================================
     const panel6 = makePanel('tab_video_shorts');
     let activeShortIdx = 0;

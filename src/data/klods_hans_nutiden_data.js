@@ -2,7 +2,7 @@
  * klods_hans_nutiden_data.js
  *
  * Dansk hoveddata + engelsk reference-støtte (EN) til "Fra eventyr til nutiden"
- * i H.C. Andersens "Klods-Hans" (Del 1 · A1) — 3 realistiske hverdagspersoner:
+ * i H.C. Andersens "Klods-Hans" (Del 1 · A1) - 3 realistiske hverdagspersoner:
  * 1. Amira – Morgenmad med familien
  * 2. Yusuf – Fodboldtræning
  * 3. Sara – På vej til arbejde
@@ -12,7 +12,7 @@ export const KLODS_HANS_NUTIDEN_UI_DA = {
     tag: 'DA',
     badge: 'Fra eventyr til nutiden · Del 1 (A1) · 3 personer',
     title: 'Brug ordene fra Klods-Hans i din hverdag',
-    sub: 'Gård, slot og heste er skiftet ud med køkken, fodboldbane og cykel på vej til arbejde — men verberne, modalverberne (vil, kan, må, skal), adjektiverne, adverbierne og sammenhængsordene fra Del 1 er præcis de samme.',
+    sub: 'Gård, slot og heste er skiftet ud med køkken, fodboldbane og cykel på vej til arbejde - men verberne, modalverberne (vil, kan, må, skal), adjektiverne, adverbierne og sammenhængsordene fra Del 1 er præcis de samme.',
     supportOn: 'Støtte: Til',
     daOnly: 'Kun dansk',
     backpackTitle: 'Din ord-rygsæk fra Klods-Hans (Del 1 · A1)',
@@ -47,7 +47,7 @@ export const KLODS_HANS_NUTIDEN_UI_DA = {
     nextDialogBtn: 'Næste dialog',
     checkSentence: 'Tjek sætning',
     reset: 'Nulstil',
-    fillAllSlots: 'Udfyld alle 4 pladser først — klik på klodserne nedenfor.',
+    fillAllSlots: 'Udfyld alle 4 pladser først - klik på klodserne nedenfor.',
     nextBuilder: 'Næste trin: Byg sætningen →',
     nextDialog: 'Næste trin: Mini-dialog (5) →',
     nextPersonal: 'Næste trin: Din egen sætning →',
@@ -59,14 +59,14 @@ export const KLODS_HANS_NUTIDEN_UI_DA = {
     savedPrefix: 'Gemt! Din danske hverdagssætning:',
     slotsOkPrefix: 'pladser er allerede rigtige (låst i grønt).',
     slotErrHint: 'Kig på',
-    slotErrAction: '— klik på en rød brik for at flytte den (bemærk farvekanten).'
+    slotErrAction: '- klik på en rød brik for at flytte den (bemærk farvekanten).'
 };
 
 export const KLODS_HANS_NUTIDEN_UI_EN = {
     tag: 'EN',
     badge: 'From Fairy Tale to Today · Part 1 (A1) · 3 people',
     title: 'Use the words from Klods-Hans in everyday life',
-    sub: 'Farm, castle, and horses are replaced by kitchen, football pitch, and biking to work — while the verbs, modal verbs (vil, kan, må, skal), adjectives, adverbs, and connectors from Part 1 stay the same.',
+    sub: 'Farm, castle, and horses are replaced by kitchen, football pitch, and biking to work - while the verbs, modal verbs (vil, kan, må, skal), adjectives, adverbs, and connectors from Part 1 stay the same.',
     supportOn: 'Support: On',
     daOnly: 'Danish only',
     backpackTitle: 'Your word backpack from Klods-Hans (Part 1 · A1)',
@@ -101,7 +101,7 @@ export const KLODS_HANS_NUTIDEN_UI_EN = {
     nextDialogBtn: 'Next dialogue',
     checkSentence: 'Check sentence',
     reset: 'Reset',
-    fillAllSlots: 'Fill all 4 slots first — click the blocks below.',
+    fillAllSlots: 'Fill all 4 slots first - click the blocks below.',
     nextBuilder: 'Next step: Build the sentence →',
     nextDialog: 'Next step: Mini-dialogue (5) →',
     nextPersonal: 'Next step: Your own sentence →',
@@ -113,7 +113,7 @@ export const KLODS_HANS_NUTIDEN_UI_EN = {
     savedPrefix: 'Saved! Your Danish everyday sentence:',
     slotsOkPrefix: 'slots are already correct (locked in green).',
     slotErrHint: 'Check',
-    slotErrAction: '— click a red block to move it (notice the color border).'
+    slotErrAction: '- click a red block to move it (notice the color border).'
 };
 
 // Fix typo in fillBothFields above cleanly
@@ -164,7 +164,7 @@ export const KLODS_HANS_NUTIDEN_BACKPACK = [
 
 export const KLODS_HANS_NUTIDEN_TRACKS = [
     // =========================================================================
-    // 1. AMIRA — Morgenmad med familien
+    // 1. AMIRA - Morgenmad med familien
     // =========================================================================
     {
         id: 'amira',
@@ -178,7 +178,7 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
         storyIntroDa: 'Amira sidder i et lyst køkken med sin familie og spiser morgenmad. Hendes søn vil have en is, men Amira siger nej. Han får ingen is, men han får et rødt æble og er glad.',
         storyIntroEn: 'Amira sits in a bright kitchen with her family having breakfast. Her son wants an ice cream, but Amira says no. Notice the Part 1 words: **må** (may), **få** (get/have), **vil** (wants), **ingen** (no), **men** (but).',
         mirror: {
-            fairyQuote: '»Far, **må jeg få** en **hest**?« — »Nej! Du får **ingen hest**.«',
+            fairyQuote: '»Far, **må jeg få** en **hest**?« - »Nej! Du får **ingen hest**.«',
             everydayTemplate: 'Amira sidder i et lyst ___ med sin familie.',
             promptDa: 'Skift eventyr-stedet (**gård**) ud med det rigtige hverdagsord (*et*-ord):',
             promptEn: 'Swap the fairy-tale place (**gård**) for the right everyday noun (*et*-word):',
@@ -199,15 +199,15 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
             ],
             shuffleOrder: [2, 0, 3, 1],
             feedbackDa: 'Flot! »Hendes søn vil have en is, men Amira siger nej.«',
-            feedbackEn: 'Great! **vil have** (wants to have — modal + infinitive without -r), **men** (but).'
+            feedbackEn: 'Great! **vil have** (wants to have - modal + infinitive without -r), **men** (but).'
         },
         dialogs: [
             {
-                contextDa: 'Ved morgenbordet (1/5) — sønnen spørger om tilladelse:',
-                contextEn: 'At the breakfast table (1/5) — the son asks for permission:',
+                contextDa: 'Ved morgenbordet (1/5) - sønnen spørger om tilladelse:',
+                contextEn: 'At the breakfast table (1/5) - the son asks for permission:',
                 questionEn: 'What do you want for breakfast?',
-                keyHintDa: 'Han spørger om **tilladelse** — brug samme modalverbum som Klods-Hans (*___ jeg få en hest?*).',
-                keyHintEn: 'He is asking for **permission** — use the same modal verb as Klods-Hans.',
+                keyHintDa: 'Han spørger om **tilladelse** - brug samme modalverbum som Klods-Hans (*___ jeg få en hest?*).',
+                keyHintEn: 'He is asking for **permission** - use the same modal verb as Klods-Hans.',
                 lines: [
                     { speaker: 'Amira', text: '»Hvad vil du have til morgenmad?«' },
                     { speaker: 'Søn', text: '»Mor, ___ jeg få en is?«' }
@@ -216,12 +216,12 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
                 promptEn: 'Choose the right modal verb:',
                 options: ['må', 'bor', 'griner', 'rider'],
                 correct: 0,
-                feedbackDa: 'Rigtigt! »Mor, **må** jeg få en is?« — **må** bruges til at spørge om tilladelse.',
+                feedbackDa: 'Rigtigt! »Mor, **må** jeg få en is?« - **må** bruges til at spørge om tilladelse.',
                 feedbackEn: 'Correct! **må** = "may" (asking for permission).'
             },
             {
-                contextDa: 'Ved morgenbordet (2/5) — Amira svarer nej:',
-                contextEn: 'At the breakfast table (2/5) — Amira says no:',
+                contextDa: 'Ved morgenbordet (2/5) - Amira svarer nej:',
+                contextEn: 'At the breakfast table (2/5) - Amira says no:',
                 questionEn: 'Mom, may I have an ice cream?',
                 keyHintDa: 'Amira siger nej ligesom faren i Del 1: *Du får ___ hest* → *Du får ___ is*.',
                 keyHintEn: 'Amira refuses just like the father in Part 1: *Du får ___ is*.',
@@ -237,8 +237,8 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
                 feedbackEn: 'Correct! **ingen** = "no / none".'
             },
             {
-                contextDa: 'Ved morgenbordet (3/5) — et andet forslag:',
-                contextEn: 'At the breakfast table (3/5) — another option:',
+                contextDa: 'Ved morgenbordet (3/5) - et andet forslag:',
+                contextEn: 'At the breakfast table (3/5) - another option:',
                 questionEn: 'What may I have then?',
                 keyHintDa: 'Efter modalverbet *må* står verbet i **infinitiv uden -r**.',
                 keyHintEn: 'After the modal verb *må*, the verb is in the **infinitive without -r**.',
@@ -251,14 +251,14 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
                 options: ['få', 'får', 'fik', 'fået'],
                 correct: 0,
                 feedbackDa: 'Rigtigt! »Du **må få** et rødt æble.« (Ingen -r efter modalverbet **må**!)',
-                feedbackEn: 'Correct! **må få** — no **-r** after a modal verb.'
+                feedbackEn: 'Correct! **må få** - no **-r** after a modal verb.'
             },
             {
-                contextDa: 'Ved morgenbordet (4/5) — et-ord med adjektiv:',
-                contextEn: 'At the breakfast table (4/5) — *et*-word with adjective:',
+                contextDa: 'Ved morgenbordet (4/5) - et-ord med adjektiv:',
+                contextEn: 'At the breakfast table (4/5) - *et*-word with adjective:',
                 questionEn: 'Do you want this apple?',
-                keyHintDa: '**et æble** er et *et*-ord — vælg det rigtige demonstrative pronomen (*den her / det her / de her*).',
-                keyHintEn: '**et æble** is an *et*-word — pick the matching demonstrative.',
+                keyHintDa: '**et æble** er et *et*-ord - vælg det rigtige demonstrative pronomen (*den her / det her / de her*).',
+                keyHintEn: '**et æble** is an *et*-word - pick the matching demonstrative.',
                 lines: [
                     { speaker: 'Amira', text: '»Vil du have æblet?«' },
                     { speaker: 'Søn', text: '»Ja! ___ æble er godt!«' }
@@ -271,8 +271,8 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
                 feedbackEn: 'Correct! **et æble** (*et*-word) takes **Det her**.'
             },
             {
-                contextDa: 'Ved morgenbordet (5/5) — modsætning med *men*:',
-                contextEn: 'At the breakfast table (5/5) — contrast with *men*:',
+                contextDa: 'Ved morgenbordet (5/5) - modsætning med *men*:',
+                contextEn: 'At the breakfast table (5/5) - contrast with *men*:',
                 questionEn: 'Is he sad now?',
                 keyHintDa: 'Han får ingen is ↔ han er alligevel glad → vælg **modsætningsordet**.',
                 keyHintEn: 'He gets no ice cream ↔ yet he is happy → choose the **contrast connector**.',
@@ -314,7 +314,7 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
     },
 
     // =========================================================================
-    // 2. YUSUF — Fodboldtræning
+    // 2. YUSUF - Fodboldtræning
     // =========================================================================
     {
         id: 'yusuf',
@@ -353,8 +353,8 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
         },
         dialogs: [
             {
-                contextDa: 'På fodboldbanen (1/5) — Yusuf vil med:',
-                contextEn: 'On the football pitch (1/5) — Yusuf wants to join:',
+                contextDa: 'På fodboldbanen (1/5) - Yusuf vil med:',
+                contextEn: 'On the football pitch (1/5) - Yusuf wants to join:',
                 questionEn: 'We are going to football practice now.',
                 keyHintDa: 'Hvor står småordet **også**? Lige efter modalverbet *vil*.',
                 keyHintEn: 'Which word means "too / also" right after *vil*?',
@@ -370,8 +370,8 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
                 feedbackEn: 'Correct! **også** ("too / also") stands right after **vil**.'
             },
             {
-                contextDa: 'På fodboldbanen (2/5) — subjekt og objekt:',
-                contextEn: 'On the football pitch (2/5) — subject and object:',
+                contextDa: 'På fodboldbanen (2/5) - subjekt og objekt:',
+                contextEn: 'On the football pitch (2/5) - subject and object:',
                 questionEn: 'Why is Yusuf running after his brothers?',
                 keyHintDa: 'Efter forholdsordet **af** bruger vi **objektform** (*han* → ?).',
                 keyHintEn: 'After the preposition **af**, use the **object form** (*han* → ?).',
@@ -387,8 +387,8 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
                 feedbackEn: 'Correct! **ham** is the object form after *af*.'
             },
             {
-                contextDa: 'På fodboldbanen (3/5) — adverbium beskriver verbet:',
-                contextEn: 'On the football pitch (3/5) — adverb describes the verb:',
+                contextDa: 'På fodboldbanen (3/5) - adverbium beskriver verbet:',
+                contextEn: 'On the football pitch (3/5) - adverb describes the verb:',
                 questionEn: 'Can you play football, Yusuf?',
                 keyHintDa: 'Ordet beskriver verbet **spille** (hvordan han spiller) → husk **-t**!',
                 keyHintEn: 'The word describes the verb **spille** (how he plays) → add **-t**!',
@@ -404,11 +404,11 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
                 feedbackEn: 'Correct! **godt** (well) describes the verb *spille*.'
             },
             {
-                contextDa: 'På fodboldbanen (4/5) — adjektiv i flertal:',
-                contextEn: 'On the football pitch (4/5) — plural adjective:',
+                contextDa: 'På fodboldbanen (4/5) - adjektiv i flertal:',
+                contextEn: 'On the football pitch (4/5) - plural adjective:',
                 questionEn: 'Are those your brothers’ boots?',
-                keyHintDa: '**støvler** er i **flertal** — adjektivet får **-e** (*to ___ heste* → *to ___ støvler*).',
-                keyHintEn: '**støvler** (boots) is **plural** — adjectives take **-e**.',
+                keyHintDa: '**støvler** er i **flertal** - adjektivet får **-e** (*to ___ heste* → *to ___ støvler*).',
+                keyHintEn: '**støvler** (boots) is **plural** - adjectives take **-e**.',
                 lines: [
                     { speaker: 'Træner', text: '»Er det dine brødres støvler?«' },
                     { speaker: 'Yusuf', text: '»Ja, de har to ___ støvler!«' }
@@ -421,8 +421,8 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
                 feedbackEn: 'Correct! Plural nouns take **-e**: **fine støvler**.'
             },
             {
-                contextDa: 'På fodboldbanen (5/5) — mængde (flere / flest):',
-                contextEn: 'On the football pitch (5/5) — quantity (mange / flere / flest):',
+                contextDa: 'På fodboldbanen (5/5) - mængde (flere / flest):',
+                contextEn: 'On the football pitch (5/5) - quantity (mange / flere / flest):',
                 questionEn: 'Who scores the most goals on the team?',
                 keyHintDa: 'Højeste antal af noget man kan tælle (*mål*): *mange → flere → ___*.',
                 keyHintEn: 'Highest countable number: *mange → flere → ___*.',
@@ -464,7 +464,7 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
     },
 
     // =========================================================================
-    // 3. SARA — På vej til arbejde
+    // 3. SARA - På vej til arbejde
     // =========================================================================
     {
         id: 'sara',
@@ -503,8 +503,8 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
         },
         dialogs: [
             {
-                contextDa: 'Ved stoppestedet (1/5) — følge med *så*:',
-                contextEn: 'At the bus stop (1/5) — result with *så*:',
+                contextDa: 'Ved stoppestedet (1/5) - følge med *så*:',
+                contextEn: 'At the bus stop (1/5) - result with *så*:',
                 questionEn: 'Is the bus coming soon?',
                 keyHintDa: 'Ingen bus → derfor cykler hun. Brug **følge-ordet** fra Klods-Hans (*___ tager jeg min ged!*).',
                 keyHintEn: 'No bus → therefore she bikes. Use the **consequence connector** from Klods-Hans.',
@@ -516,15 +516,15 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
                 promptEn: 'Choose the right connector:',
                 options: ['Så', 'Men', 'Ikke', 'Hvornår'],
                 correct: 0,
-                feedbackDa: 'Rigtigt! »**Så** tager jeg min cykel!« — **Så** viser følgen og udløser V2 (*Så tager jeg*).',
+                feedbackDa: 'Rigtigt! »**Så** tager jeg min cykel!« - **Så** viser følgen og udløser V2 (*Så tager jeg*).',
                 feedbackEn: 'Correct! **Så** ("Then / So") shows the consequence and triggers V2 (*Så tager jeg*).'
             },
             {
-                contextDa: 'Ved stoppestedet (2/5) — demonstrativ (en cykel):',
-                contextEn: 'At the bus stop (2/5) — demonstrative (en cykel):',
+                contextDa: 'Ved stoppestedet (2/5) - demonstrativ (en cykel):',
+                contextEn: 'At the bus stop (2/5) - demonstrative (en cykel):',
                 questionEn: 'Is your old bicycle working?',
-                keyHintDa: '**en cykel** er et *en*-ord — ligesom *___ ged kan bære mig!*',
-                keyHintEn: '**en cykel** is an *en*-word — just like *___ ged kan bære mig!*',
+                keyHintDa: '**en cykel** er et *en*-ord - ligesom *___ ged kan bære mig!*',
+                keyHintEn: '**en cykel** is an *en*-word - just like *___ ged kan bære mig!*',
                 lines: [
                     { speaker: 'Nabo', text: '»Virker din gamle cykel?«' },
                     { speaker: 'Sara', text: '»Ja! ___ cykel kan bære mig til arbejde!«' }
@@ -537,8 +537,8 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
                 feedbackEn: 'Correct! **en cykel** (*en*-word) takes **Den her**.'
             },
             {
-                contextDa: 'På vej til arbejde (3/5) — bestemt form ental:',
-                contextEn: 'On the way to work (3/5) — definite singular:',
+                contextDa: 'På vej til arbejde (3/5) - bestemt form ental:',
+                contextEn: 'On the way to work (3/5) - definite singular:',
                 questionEn: 'Where is Sara going?',
                 keyHintDa: 'Først nævnes *en cykel*. Nu kender vi den → **bestemt form**.',
                 keyHintEn: 'First mentioned as *en cykel*. Now it is known → **definite form**.',
@@ -554,11 +554,11 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
                 feedbackEn: 'Correct! **en cykel → cyklen** ("the bicycle").'
             },
             {
-                contextDa: 'På arbejde (4/5) — tidsadverbium (En dag / Nu):',
-                contextEn: 'At work (4/5) — time adverbial:',
+                contextDa: 'På arbejde (4/5) - tidsadverbium (En dag / Nu):',
+                contextEn: 'At work (4/5) - time adverbial:',
                 questionEn: 'When are you arriving at work?',
-                keyHintDa: 'Sara er lige kommet ind ad døren — vælg **tidsadverbiet** for dette øjeblik.',
-                keyHintEn: 'Sara just walked in the door — choose the **time adverb** for right now.',
+                keyHintDa: 'Sara er lige kommet ind ad døren - vælg **tidsadverbiet** for dette øjeblik.',
+                keyHintEn: 'Sara just walked in the door - choose the **time adverb** for right now.',
                 lines: [
                     { speaker: 'Kollega', text: '»Hej Sara! Er du på arbejde allerede?«' },
                     { speaker: 'Sara', text: '»Ja, ___ er jeg her!«' }
@@ -571,8 +571,8 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
                 feedbackEn: 'Correct! **nu** ("now") is a time adverb and triggers V2 (*nu er jeg*).'
             },
             {
-                contextDa: 'På arbejde (5/5) — replikken først (V2):',
-                contextEn: 'At work (5/5) — quote first (V2):',
+                contextDa: 'På arbejde (5/5) - replikken først (V2):',
+                contextEn: 'At work (5/5) - quote first (V2):',
                 questionEn: 'Which sentence has the right word order after a quote?',
                 keyHintDa: 'Når replikken står først, kommer **verbet før navnet** (*»Her kommer jeg!« råber han*).',
                 keyHintEn: 'When the quote comes first, the **verb comes before the name**.',
@@ -585,7 +585,7 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
                 options: ['siger Sara', 'Sara siger', 'Sara at sige', 'sige Sara'],
                 correct: 0,
                 feedbackDa: 'Rigtigt! »Her kommer jeg!« **siger Sara**. (Verbet på plads 2 efter replikken!)',
-                feedbackEn: 'Correct! **siger Sara** — verb in position 2 after the quote.'
+                feedbackEn: 'Correct! **siger Sara** - verb in position 2 after the quote.'
             }
         ],
         personal: {

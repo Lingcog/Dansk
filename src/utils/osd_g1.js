@@ -5,9 +5,9 @@ export const OSD_G1 = {
     en: {
         // Top bar & Header
         btn_try_write: 'Try it yourself in Writing Help →',
-        badge: 'Word Order · Sentence Parts (Camera: Zoom in & Zoom out)',
+        badge: 'Word Order · Sentence Parts (Camera: Zoom in & zoom out)',
         title: 'Sentence Parts: From Single Words to Rich Sentences',
-        subtitle: '<strong>Zoom in</strong> on a colored block to add more details inside the same sentence part — and <strong>zoom out</strong> to see the whole picture with <strong>foreground</strong> (main clause) and <strong>background</strong> (cause, time, contrast).',
+        subtitle: '<strong>Zoom in</strong> on a colored block to add more details inside the same sentence part - and <strong>zoom out</strong> to see the whole picture with <strong>foreground</strong> (main clause) and <strong>background</strong> (cause, time, contrast).',
 
         // Main Tabs
         tab_zoom_in: '1. Zoom in (Expand the block)',
@@ -24,7 +24,7 @@ export const OSD_G1 = {
         lbl_hvornaar_bg: 'When? (Background clause)',
 
         // Tab 1: Zoom in
-        t1_title: 'Zoom in on one question — the action stays in Position 2',
+        t1_title: 'Zoom in on one question - the action stays in Position 2',
         t1_track_hvem: 'Who? (Green · Position 1)',
         t1_track_hvor: 'Where? (Blue · Place)',
         t1_track_hvornaar: 'When? (Purple · Time)',
@@ -35,22 +35,22 @@ export const OSD_G1 = {
         btn_listen: 'Listen',
         lbl_cam_insight: 'Camera insight:',
 
-        t1_hvem_1: 'The basic picture from Word Order: 1 simple green block in Position 1 — and the action "cykler" stands in Position 2.',
+        t1_hvem_1: 'The basic picture from Word Order: 1 simple green block in Position 1 - and the action "cykler" stands in Position 2.',
         t1_hvem_2: 'The camera zooms in: We place a describing word in front ("smilende"). The entire green block is still just Position 1!',
-        t1_hvem_3: 'Even more details afterward ("med orange hue og blå jakke"). Now Position 1 is 9 words long — yet "cykler" still stays firmly in Position 2!',
+        t1_hvem_3: 'Even more details afterward ("med orange hue og blå jakke"). Now Position 1 is 9 words long - yet "cykler" still stays firmly in Position 2!',
         t1_hvem_4: 'Maximum zoom: An entire "som"-clause lives inside the green block! Everything together still counts as Position 1, and "cykler" comes right after the comma.',
 
         t1_hvor_1: 'In its basic form, the place is just 2 words: "på gaden".',
         t1_hvor_2: 'We zoom in on the place: The small word "på" is joined by a more specific place ("den sneklædte cykelsti").',
-        t1_hvor_3: 'The entire blue block still answers just one single question — "Where?" — even though it now paints a whole street scene.',
+        t1_hvor_3: 'The entire blue block still answers just one single question - "Where?" - even though it now paints a whole street scene.',
 
         t1_hvornaar_1: 'A simple time expression: "om morgenen".',
-        t1_hvornaar_2: 'The time block grows with more details — and if you move the entire purple block to Position 1, "cykler" comes right after!',
+        t1_hvornaar_2: 'The time block grows with more details - and if you move the entire purple block to Position 1, "cykler" comes right after!',
         t1_hvornaar_3: 'Here the time block turns into a full background clause! This leads directly to Tab 3 (Zoom out: Foreground and background).',
 
         // Tab 2: Inside the block
         t2_title: 'Inside the 3 most important blocks',
-        t2_intro: 'Each sentence part has its own simple building pattern inside — yet from the outside it still acts as <strong>one single block</strong> in the sentence.',
+        t2_intro: 'Each sentence part has its own simple building pattern inside - yet from the outside it still acts as <strong>one single block</strong> in the sentence.',
         t2_c1_title: '1. The Who/What block',
         t2_c1_desc: 'A core noun (<strong>kvinde</strong>) can take details both <em>before</em> and <em>after</em> it. Toggle the layers on and off:',
         t2_c1_before: '+ Before-detail',
@@ -60,9 +60,9 @@ export const OSD_G1 = {
         t2_c2_desc: 'With two verbs (e.g. <em>vil + cykle</em> or <em>har + cyklet</em>), the block opens like a frame around the person:',
         t2_c2_1word: '1 word',
         t2_c2_2words: '2 words (frame)',
-        t2_c2_foot: 'The first action word always stays fixed in Position 2 — the second closes the frame further on in the sentence.',
+        t2_c2_foot: 'The first action word always stays fixed in Position 2 - the second closes the frame further on in the sentence.',
         t2_c3_title: '3. The Frame block (3 sizes)',
-        t2_c3_desc: 'The same question — e.g. <strong>Why?</strong> or <strong>When?</strong> — can be answered in three sizes:',
+        t2_c3_desc: 'The same question - e.g. <strong>Why?</strong> or <strong>When?</strong> - can be answered in three sizes:',
         t2_c3_s1: '1 WORD',
         t2_c3_s2: 'SMALL GROUP OF WORDS',
         t2_c3_s3: 'FULL BACKGROUND CLAUSE',
@@ -83,7 +83,7 @@ export const OSD_G1 = {
         t3_fg_label: 'Foreground (Main clause)',
         t3_fordi_q: 'Why?',
         t3_fordi_bg: 'Background · Cause ("fordi")',
-        t3_fordi_tip: 'When the background ("Fordi det sner og er koldt i dag,") is in Position 1, the entire background clause counts as one big block — so the action "har" immediately takes Position 2!',
+        t3_fordi_tip: 'When the background ("Fordi det sner og er koldt i dag,") is in Position 1, the entire background clause counts as one big block - so the action "har" immediately takes Position 2!',
         t3_selvom_q: 'Contrast?',
         t3_selvom_bg: 'Background · Contrast ("selvom")',
         t3_selvom_tip: 'Notice "ikke": In the foreground, "ikke" comes after the action ("er ikke"), but inside the background after "selvom", "ikke" moves in front of the action ("ikke er").',
@@ -92,7 +92,7 @@ export const OSD_G1 = {
         t3_mens_tip: 'With "mens", the background shows what is happening around her in the city. If the background moves to the front, the action "kører" comes directly after the comma.',
         t3_hvis_q: 'Condition?',
         t3_hvis_bg: 'Background · Condition ("hvis")',
-        t3_hvis_tip: 'The condition ("Hvis sneen ikke stopper snart,") sets the frame for the whole sentence — and inside the background, "ikke" stands before "stopper".',
+        t3_hvis_tip: 'The condition ("Hvis sneen ikke stopper snart,") sets the frame for the whole sentence - and inside the background, "ikke" stands before "stopper".',
 
         // Tab 4: Workshop UI
         t4_track_1: '1. Zoom in · Expand one block ({n})',
@@ -118,7 +118,7 @@ export const OSD_G1 = {
         t4_done_quiz_desc: 'You got <strong style="color:#4ade80;">{a} of {b}</strong> correct.',
         t4_ok_lead: 'Nicely built!',
         t4_wrong_lead: 'Not quite yet.',
-        t4_missing_bricks: 'You still have blocks missing in the field above — try adding the rest.',
+        t4_missing_bricks: 'You still have blocks missing in the field above - try adding the rest.',
         t4_quiz_ok: 'Correct!',
         t4_quiz_see: 'See the structure:',
 
@@ -130,10 +130,10 @@ export const OSD_G1 = {
         zi1_expl: 'An expanded Who? block is built as: small word ("Den") + description ("smilende") + core ("kvinde") + extra detail ("med den orange hue"). All of it fills only Position 1!',
 
         zi2_tag: 'Who? block + "som"-clause (Watch out for the decoy block!)',
-        zi2_instr: 'Build the entire Position 1 block with a "som"-clause inside — and put the action in Position 2:',
+        zi2_instr: 'Build the entire Position 1 block with a "som"-clause inside - and put the action in Position 2:',
         zi2_target: 'Position 1 + Position 2',
         zi2_decoy: 'Watch out: one decoy block must NOT be included.',
-        zi2_wrong: 'All of "Kvinden, som ..." is Position 1 — put the action ("cykler") directly in Position 2 and leave the decoy block out!',
+        zi2_wrong: 'All of "Kvinden, som ..." is Position 1 - put the action ("cykler") directly in Position 2 and leave the decoy block out!',
         zi2_expl: 'All of "Kvinden, som har en papirpose i kurven," is Position 1. An extra "hun" must not sneak in before the action "cykler"!',
 
         zi3_tag: 'Where? block · Place with details',
@@ -145,7 +145,7 @@ export const OSD_G1 = {
         zi4_tag: 'Action block · 2 verbs as a frame',
         zi4_instr: 'Start with "Om morgenen" (Position 1) and place the two red action words correctly around the person:',
         zi4_target: 'Position 2 + Person + Rest of action',
-        zi4_wrong: 'Put the first red action word ("vil") in Position 2, then the person ("hun") + the small word ("gerne") — and close the frame with "cykle".',
+        zi4_wrong: 'Put the first red action word ("vil") in Position 2, then the person ("hun") + the small word ("gerne") - and close the frame with "cykle".',
         zi4_expl: 'When the action has two verbs, the first ("vil") stands in Position 2, while the second ("cykle") closes the frame after the person and small word ("hun gerne").',
 
         zi5_tag: 'What? block · Before + Core + After',
@@ -157,20 +157,20 @@ export const OSD_G1 = {
         zi6_tag: 'Cause block in Position 1 (V2)',
         zi6_instr: 'Build the entire cause block ("På grund af...") in Position 1, and place the action in Position 2:',
         zi6_target: 'Position 1 (Cause) + Position 2 (Action)',
-        zi6_wrong: 'Build the entire cause block ("På grund af" + "den kolde sne") in Position 1 — then the red action word ("tager") comes in Position 2 before "hun".',
-        zi6_expl: 'The whole cause block "På grund af den kolde sne" counts as Position 1 — therefore the action "tager" comes immediately in Position 2 before "hun".',
+        zi6_wrong: 'Build the entire cause block ("På grund af" + "den kolde sne") in Position 1 - then the red action word ("tager") comes in Position 2 before "hun".',
+        zi6_expl: 'The whole cause block "På grund af den kolde sne" counts as Position 1 - therefore the action "tager" comes immediately in Position 2 before "hun".',
 
         // Part 2: Zoom out tasks (zo1..zo6)
         zo1_tag: 'Move the background to the front ("fordi" + Position 2)',
-        zo1_instr: 'Start with the background ("Fordi det sner i dag,") in Position 1 — and build the foreground in the right order:',
+        zo1_instr: 'Start with the background ("Fordi det sner i dag,") in Position 1 - and build the foreground in the right order:',
         zo1_target: 'Background (Position 1) + Foreground (Position 2)',
-        zo1_wrong: 'Put the background ("Fordi det sner i dag,") in Position 1 — then the red action word ("tager") comes in Position 2 before "kvinden".',
+        zo1_wrong: 'Put the background ("Fordi det sner i dag,") in Position 1 - then the red action word ("tager") comes in Position 2 before "kvinden".',
         zo1_expl: 'The entire background "Fordi det sner i dag," fills Position 1. Therefore the action "tager" jumps into Position 2 right after the comma!',
 
         zo2_tag: '"ikke" inside the background ("fordi" + "ikke")',
-        zo2_instr: 'Build the background clause after "Hun cykler på cykelstien," — remember where "ikke" goes in the background:',
+        zo2_instr: 'Build the background clause after "Hun cykler på cykelstien," - remember where "ikke" goes in the background:',
         zo2_target: 'Background with "ikke"',
-        zo2_wrong: 'Start with "fordi" + the person ("hun") — and remember that "ikke" stands BEFORE the action ("vil" + "tage bussen") in the background!',
+        zo2_wrong: 'Start with "fordi" + the person ("hun") - and remember that "ikke" stands BEFORE the action ("vil" + "tage bussen") in the background!',
         zo2_expl: 'Inside the background, "ikke" always sneaks in BEFORE the action: "fordi hun ikke vil tage bussen".',
 
         zo3_tag: 'Contrast in front ("selvom" + "ikke" + Position 2)',
@@ -182,11 +182,11 @@ export const OSD_G1 = {
         zo4_tag: 'Time as background in Position 1 ("mens" + Position 2)',
         zo4_instr: 'Put the background in front to frame the scene, and build the foreground correctly after the comma:',
         zo4_target: 'Background (Position 1) + Foreground (Position 2)',
-        zo4_wrong: 'Put the background ("Mens kvinden cykler forbi,") in Position 1 — then "kører" comes in Position 2 before "den grønne bus" and "forbi caféen".',
+        zo4_wrong: 'Put the background ("Mens kvinden cykler forbi,") in Position 1 - then "kører" comes in Position 2 before "den grønne bus" and "forbi caféen".',
         zo4_expl: 'The background ("Mens kvinden cykler forbi,") counts as one block in Position 1, so the action "kører" comes directly in Position 2.',
 
         zo5_tag: 'Condition with "ikke" ("hvis" + "ikke" + Position 2)',
-        zo5_instr: 'Build the entire conditional sentence with "hvis" in front — remember both "ikke" before the action and Position 2 after the comma:',
+        zo5_instr: 'Build the entire conditional sentence with "hvis" in front - remember both "ikke" before the action and Position 2 after the comma:',
         zo5_target: 'Condition (Position 1) + Foreground (Position 2)',
         zo5_wrong: 'Start with "Hvis sneen ikke stopper snart," ("ikke" before "stopper"), and then put "går" in Position 2 before "hun ind på caféen".',
         zo5_expl: 'Perfect long sentence: "ikke" before "stopper" inside the "hvis"-clause, and "går hun" right after the comma.',
@@ -200,11 +200,11 @@ export const OSD_G1 = {
         // Part 3: Quick Quiz (q1..q8)
         q1_type: 'Zoom in · Position 1 & Position 2',
         q1_prompt: 'You zoom in on "En kvinde" → "Den smilende kvinde med orange hue". Which sentence has the action in Position 2?',
-        q1_expl: 'The entire expanded green block ("Den smilende kvinde med orange hue") is Position 1 — and the action "cykler" stands right after it in Position 2.',
+        q1_expl: 'The entire expanded green block ("Den smilende kvinde med orange hue") is Position 1 - and the action "cykler" stands right after it in Position 2.',
 
         q2_type: 'Zoom in · "som"-clause in Position 1',
         q2_prompt: 'We pack a "som"-clause inside Position 1. Where should the action "cykler" stand?',
-        q2_expl: 'All of "Kvinden, som har en papirpose i kurven," is still one unified Position 1 block. No extra "hun" goes in — the action "cykler" comes directly after the comma.',
+        q2_expl: 'All of "Kvinden, som har en papirpose i kurven," is still one unified Position 1 block. No extra "hun" goes in - the action "cykler" comes directly after the comma.',
 
         q3_type: 'Zoom in · 2 action words as a frame',
         q3_prompt: 'When the action block has two verbs ("vil" + "cykle") and starts with "Om morgenen", where do the parts go?',
@@ -212,7 +212,7 @@ export const OSD_G1 = {
 
         q4_type: 'Zoom out · Background first (Position 2)',
         q4_prompt: 'You move the background ("Fordi det sner kraftigt") to the front of the sentence. What comes right after the comma?',
-        q4_expl: 'The entire background "Fordi det sner kraftigt" works as one unified Position 1 block — so the foreground action ("tager") stands in Position 2!',
+        q4_expl: 'The entire background "Fordi det sner kraftigt" works as one unified Position 1 block - so the foreground action ("tager") stands in Position 2!',
 
         q5_type: 'Zoom out · "ikke" in the background',
         q5_prompt: 'Where does "ikke" stand inside the background block after "fordi"?',
@@ -236,7 +236,7 @@ export const OSD_G1 = {
         btn_try_write: 'Selbst ausprobieren in der Schreibhilfe →',
         badge: 'Wortstellung · Satzteile (Kamera: Reinzoomen & Rauszoomen)',
         title: 'Satzteile: Vom einzelnen Wort zu reichen Sätzen',
-        subtitle: '<strong>Zoome hinein</strong> auf einen farbigen Baustein, um mehr Details im selben Satzteil zu bekommen — und <strong>zoome heraus</strong>, um das ganze Bild mit <strong>Vordergrund</strong> (Hauptsatz) und <strong>Hintergrund</strong> (Grund, Zeit, Gegensatz) zu sehen.',
+        subtitle: '<strong>Zoome hinein</strong> auf einen farbigen Baustein, um mehr Details im selben Satzteil zu bekommen - und <strong>zoome heraus</strong>, um das ganze Bild mit <strong>Vordergrund</strong> (Hauptsatz) und <strong>Hintergrund</strong> (Grund, Zeit, Gegensatz) zu sehen.',
 
         // Main Tabs
         tab_zoom_in: '1. Reinzoomen (Baustein erweitern)',
@@ -253,7 +253,7 @@ export const OSD_G1 = {
         lbl_hvornaar_bg: 'Wann? (Hintergrund-Teil)',
 
         // Tab 1: Zoom in
-        t1_title: 'Zoome auf eine Frage hinein — die Handlung bleibt auf Position 2',
+        t1_title: 'Zoome auf eine Frage hinein - die Handlung bleibt auf Position 2',
         t1_track_hvem: 'Wer? (Grün · Position 1)',
         t1_track_hvor: 'Wo? (Blau · Ort)',
         t1_track_hvornaar: 'Wann? (Lila · Zeit)',
@@ -264,22 +264,22 @@ export const OSD_G1 = {
         btn_listen: 'Anhören',
         lbl_cam_insight: 'Kamera-Einblick:',
 
-        t1_hvem_1: 'Das Grundbild aus der Wortstellung: 1 einfacher grüner Baustein auf Position 1 — und die Handlung "cykler" steht auf Position 2.',
+        t1_hvem_1: 'Das Grundbild aus der Wortstellung: 1 einfacher grüner Baustein auf Position 1 - und die Handlung "cykler" steht auf Position 2.',
         t1_hvem_2: 'Die Kamera zoomt hinein: Wir setzen ein beschreibendes Wort davor ("smilende"). Der ganze grüne Baustein ist immer noch nur Position 1!',
-        t1_hvem_3: 'Noch mehr Details dahinter ("med orange hue og blå jakke"). Jetzt ist Position 1 ganze 9 Wörter lang — aber "cykler" steht immer noch fest auf Position 2!',
+        t1_hvem_3: 'Noch mehr Details dahinter ("med orange hue og blå jakke"). Jetzt ist Position 1 ganze 9 Wörter lang - aber "cykler" steht immer noch fest auf Position 2!',
         t1_hvem_4: 'Maximaler Zoom: Ein ganzer "som"-Teil wohnt im Inneren des grünen Bausteins! Alles zusammen zählt weiterhin als Position 1, und "cykler" kommt direkt nach dem Komma.',
 
         t1_hvor_1: 'Der Ort besteht in der Grundform nur aus 2 Wörtern: "på gaden".',
         t1_hvor_2: 'Wir zoomen auf den Ort hinein: Das kleine Wort "på" bekommt Gesellschaft von einem genaueren Ort ("den sneklædte cykelsti").',
-        t1_hvor_3: 'Der gesamte blaue Baustein beantwortet immer noch eine einzige Frage — "Wo?" — obwohl er jetzt ein ganzes Straßenbild malt.',
+        t1_hvor_3: 'Der gesamte blaue Baustein beantwortet immer noch eine einzige Frage - "Wo?" - obwohl er jetzt ein ganzes Straßenbild malt.',
 
         t1_hvornaar_1: 'Ein einfacher Zeitausdruck: "om morgenen".',
-        t1_hvornaar_2: 'Der Zeitbaustein wächst mit mehr Details — und wenn du den ganzen lila Baustein auf Position 1 verschiebst, kommt "cykler" direkt danach!',
+        t1_hvornaar_2: 'Der Zeitbaustein wächst mit mehr Details - und wenn du den ganzen lila Baustein auf Position 1 verschiebst, kommt "cykler" direkt danach!',
         t1_hvornaar_3: 'Hier wird der Zeitbaustein zu einem ganzen Hintergrund-Teil! Das führt direkt weiter zu Tab 3 (Rauszoomen: Vordergrund und Hintergrund).',
 
         // Tab 2: Inside the block
         t2_title: 'Im Inneren der 3 wichtigsten Bausteine',
-        t2_intro: 'Jeder Satzteil hat innen sein eigenes einfaches Baumuster — doch von außen funktioniert er weiterhin als <strong>ein einziger Baustein</strong> im Satz.',
+        t2_intro: 'Jeder Satzteil hat innen sein eigenes einfaches Baumuster - doch von außen funktioniert er weiterhin als <strong>ein einziger Baustein</strong> im Satz.',
         t2_c1_title: '1. Der Wer/Was-Baustein',
         t2_c1_desc: 'Ein Kern (<strong>kvinde</strong>) kann sowohl <em>vor</em> als auch <em>nach</em> sich Details bekommen. Schalte die Ebenen ein und aus:',
         t2_c1_before: '+ Vor-Detail',
@@ -289,9 +289,9 @@ export const OSD_G1 = {
         t2_c2_desc: 'Mit zwei Verben (z. B. <em>vil + cykle</em> oder <em>har + cyklet</em>) öffnet sich der Baustein wie ein Rahmen um die Person:',
         t2_c2_1word: '1 Wort',
         t2_c2_2words: '2 Wörter (Rahmen)',
-        t2_c2_foot: 'Das erste Handlungswort steht immer fest auf Position 2 — das zweite schließt den Rahmen weiter hinten im Satz.',
+        t2_c2_foot: 'Das erste Handlungswort steht immer fest auf Position 2 - das zweite schließt den Rahmen weiter hinten im Satz.',
         t2_c3_title: '3. Der Rahmen-Baustein (3 Größen)',
-        t2_c3_desc: 'Dieselbe Frage — z. B. <strong>Warum?</strong> oder <strong>Wann?</strong> — kann in drei Größen beantwortet werden:',
+        t2_c3_desc: 'Dieselbe Frage - z. B. <strong>Warum?</strong> oder <strong>Wann?</strong> - kann in drei Größen beantwortet werden:',
         t2_c3_s1: '1 WORT',
         t2_c3_s2: 'KLEINE WORTGRUPPE',
         t2_c3_s3: 'GANZER HINTERGRUND-TEIL',
@@ -312,7 +312,7 @@ export const OSD_G1 = {
         t3_fg_label: 'Vordergrund (Hauptsatz)',
         t3_fordi_q: 'Warum?',
         t3_fordi_bg: 'Hintergrund · Grund ("fordi")',
-        t3_fordi_tip: 'Wenn der Hintergrund ("Fordi det sner og er koldt i dag,") auf Position 1 steht, zählt der gesamte Hintergrund-Teil als ein großer Baustein — deshalb steht die Handlung "har" sofort auf Position 2!',
+        t3_fordi_tip: 'Wenn der Hintergrund ("Fordi det sner og er koldt i dag,") auf Position 1 steht, zählt der gesamte Hintergrund-Teil als ein großer Baustein - deshalb steht die Handlung "har" sofort auf Position 2!',
         t3_selvom_q: 'Gegensatz?',
         t3_selvom_bg: 'Hintergrund · Gegensatz ("selvom")',
         t3_selvom_tip: 'Achte auf "ikke": Im Vordergrund steht "ikke" nach der Handlung ("er ikke"), aber im Inneren des Hintergrunds nach "selvom" wandert "ikke" vor die Handlung ("ikke er").',
@@ -321,7 +321,7 @@ export const OSD_G1 = {
         t3_mens_tip: 'Mit "mens" zeigt der Hintergrund, was um sie herum in der Stadt passiert. Wird der Hintergrund nach vorn geschoben, kommt die Handlung "kører" direkt nach dem Komma.',
         t3_hvis_q: 'Bedingung?',
         t3_hvis_bg: 'Hintergrund · Bedingung ("hvis")',
-        t3_hvis_tip: 'Die Bedingung ("Hvis sneen ikke stopper snart,") setzt den Rahmen für den ganzen Satz — und im Inneren des Hintergrunds steht "ikke" vor "stopper".',
+        t3_hvis_tip: 'Die Bedingung ("Hvis sneen ikke stopper snart,") setzt den Rahmen für den ganzen Satz - und im Inneren des Hintergrunds steht "ikke" vor "stopper".',
 
         // Tab 4: Workshop UI
         t4_track_1: '1. Reinzoomen · Einen Baustein erweitern ({n})',
@@ -347,7 +347,7 @@ export const OSD_G1 = {
         t4_done_quiz_desc: 'Du hast <strong style="color:#4ade80;">{a} von {b}</strong> richtig beantwortet.',
         t4_ok_lead: 'Super gebaut!',
         t4_wrong_lead: 'Noch nicht ganz.',
-        t4_missing_bricks: 'Dir fehlen noch Bausteine im Feld oben — versuche, den Rest hinzuzufügen.',
+        t4_missing_bricks: 'Dir fehlen noch Bausteine im Feld oben - versuche, den Rest hinzuzufügen.',
         t4_quiz_ok: 'Richtig!',
         t4_quiz_see: 'Sieh dir die Struktur an:',
 
@@ -359,10 +359,10 @@ export const OSD_G1 = {
         zi1_expl: 'Ein erweiterter Wer?-Baustein wird so gebaut: kleines Wort ("Den") + Beschreibung ("smilende") + Kern ("kvinde") + Zusatzdetail ("med den orange hue"). Alles zusammen füllt nur Position 1!',
 
         zi2_tag: 'Wer?-Baustein + "som"-Teil (Achtung, Lockbaustein!)',
-        zi2_instr: 'Baue den ganzen Position-1-Baustein mit einem "som"-Teil darin — und setze die Handlung auf Position 2:',
+        zi2_instr: 'Baue den ganzen Position-1-Baustein mit einem "som"-Teil darin - und setze die Handlung auf Position 2:',
         zi2_target: 'Position 1 + Position 2',
         zi2_decoy: 'Achtung: Ein Lockbaustein darf NICHT mit hinein.',
-        zi2_wrong: 'Das ganze "Kvinden, som ..." ist Position 1 — setze die Handlung ("cykler") direkt auf Position 2 und lass den Lockbaustein liegen!',
+        zi2_wrong: 'Das ganze "Kvinden, som ..." ist Position 1 - setze die Handlung ("cykler") direkt auf Position 2 und lass den Lockbaustein liegen!',
         zi2_expl: 'Das ganze "Kvinden, som har en papirpose i kurven," ist Position 1. Es darf sich kein extra "hun" vor der Handlung "cykler" einschleichen!',
 
         zi3_tag: 'Wo?-Baustein · Ort mit Details',
@@ -374,7 +374,7 @@ export const OSD_G1 = {
         zi4_tag: 'Handlungs-Baustein · 2 Verben als Rahmen',
         zi4_instr: 'Beginne mit "Om morgenen" (Position 1) und platziere die beiden roten Handlungswörter richtig um die Person herum:',
         zi4_target: 'Position 2 + Person + Rest der Handlung',
-        zi4_wrong: 'Setze das erste rote Handlungswort ("vil") auf Position 2, dann die Person ("hun") + das kleine Wort ("gerne") — und schließe den Rahmen mit "cykle".',
+        zi4_wrong: 'Setze das erste rote Handlungswort ("vil") auf Position 2, dann die Person ("hun") + das kleine Wort ("gerne") - und schließe den Rahmen mit "cykle".',
         zi4_expl: 'Wenn die Handlung zwei Verben hat, steht das erste ("vil") auf Position 2, während das zweite ("cykle") den Rahmen nach der Person und dem kleinen Wort ("hun gerne") schließt.',
 
         zi5_tag: 'Was?-Baustein · Vor + Kern + Nach',
@@ -386,20 +386,20 @@ export const OSD_G1 = {
         zi6_tag: 'Grund-Baustein auf Position 1 (V2)',
         zi6_instr: 'Baue den gesamten Grund-Baustein ("På grund af...") auf Position 1 und setze die Handlung auf Position 2:',
         zi6_target: 'Position 1 (Grund) + Position 2 (Handlung)',
-        zi6_wrong: 'Baue den gesamten Grund-Baustein ("På grund af" + "den kolde sne") auf Position 1 — dann kommt das rote Handlungswort ("tager") auf Position 2 vor "hun".',
-        zi6_expl: 'Der ganze Grund-Baustein "På grund af den kolde sne" zählt als Position 1 — deshalb kommt die Handlung "tager" sofort auf Position 2 vor "hun".',
+        zi6_wrong: 'Baue den gesamten Grund-Baustein ("På grund af" + "den kolde sne") auf Position 1 - dann kommt das rote Handlungswort ("tager") auf Position 2 vor "hun".',
+        zi6_expl: 'Der ganze Grund-Baustein "På grund af den kolde sne" zählt als Position 1 - deshalb kommt die Handlung "tager" sofort auf Position 2 vor "hun".',
 
         // Part 2: Zoom out tasks (zo1..zo6)
         zo1_tag: 'Hintergrund nach vorn schieben ("fordi" + Position 2)',
-        zo1_instr: 'Beginne mit dem Hintergrund ("Fordi det sner i dag,") auf Position 1 — und baue den Vordergrund in der richtigen Reihenfolge:',
+        zo1_instr: 'Beginne mit dem Hintergrund ("Fordi det sner i dag,") auf Position 1 - und baue den Vordergrund in der richtigen Reihenfolge:',
         zo1_target: 'Hintergrund (Position 1) + Vordergrund (Position 2)',
-        zo1_wrong: 'Setze den Hintergrund ("Fordi det sner i dag,") auf Position 1 — dann kommt das rote Handlungswort ("tager") auf Position 2 vor "kvinden".',
+        zo1_wrong: 'Setze den Hintergrund ("Fordi det sner i dag,") auf Position 1 - dann kommt das rote Handlungswort ("tager") auf Position 2 vor "kvinden".',
         zo1_expl: 'Der gesamte Hintergrund "Fordi det sner i dag," füllt Position 1. Deshalb springt die Handlung "tager" direkt nach dem Komma auf Position 2!',
 
         zo2_tag: '"ikke" im Inneren des Hintergrunds ("fordi" + "ikke")',
-        zo2_instr: 'Baue den Hintergrund-Teil nach "Hun cykler på cykelstien," — denk daran, wo "ikke" im Hintergrund steht:',
+        zo2_instr: 'Baue den Hintergrund-Teil nach "Hun cykler på cykelstien," - denk daran, wo "ikke" im Hintergrund steht:',
         zo2_target: 'Hintergrund mit "ikke"',
-        zo2_wrong: 'Beginne mit "fordi" + der Person ("hun") — und denk daran, dass "ikke" im Hintergrund VOR der Handlung ("vil" + "tage bussen") steht!',
+        zo2_wrong: 'Beginne mit "fordi" + der Person ("hun") - und denk daran, dass "ikke" im Hintergrund VOR der Handlung ("vil" + "tage bussen") steht!',
         zo2_expl: 'Im Inneren des Hintergrunds schleicht sich "ikke" immer VOR die Handlung: "fordi hun ikke vil tage bussen".',
 
         zo3_tag: 'Gegensatz vorn ("selvom" + "ikke" + Position 2)',
@@ -411,11 +411,11 @@ export const OSD_G1 = {
         zo4_tag: 'Zeit als Hintergrund auf Position 1 ("mens" + Position 2)',
         zo4_instr: 'Setze den Hintergrund nach vorn, um die Szene einzurahmen, und baue den Vordergrund richtig nach dem Komma:',
         zo4_target: 'Hintergrund (Position 1) + Vordergrund (Position 2)',
-        zo4_wrong: 'Setze den Hintergrund ("Mens kvinden cykler forbi,") auf Position 1 — dann kommt "kører" auf Position 2 vor "den grønne bus" und "forbi caféen".',
+        zo4_wrong: 'Setze den Hintergrund ("Mens kvinden cykler forbi,") auf Position 1 - dann kommt "kører" auf Position 2 vor "den grønne bus" und "forbi caféen".',
         zo4_expl: 'Der Hintergrund ("Mens kvinden cykler forbi,") zählt als ein Baustein auf Position 1, sodass die Handlung "kører" direkt auf Position 2 kommt.',
 
         zo5_tag: 'Bedingung mit "ikke" ("hvis" + "ikke" + Position 2)',
-        zo5_instr: 'Baue den gesamten Bedingungssatz mit "hvis" vorn — denk sowohl an "ikke" vor der Handlung als auch an Position 2 nach dem Komma:',
+        zo5_instr: 'Baue den gesamten Bedingungssatz mit "hvis" vorn - denk sowohl an "ikke" vor der Handlung als auch an Position 2 nach dem Komma:',
         zo5_target: 'Bedingung (Position 1) + Vordergrund (Position 2)',
         zo5_wrong: 'Beginne mit "Hvis sneen ikke stopper snart," ("ikke" vor "stopper"), und setze dann "går" auf Position 2 vor "hun ind på caféen".',
         zo5_expl: 'Perfekter langer Satz: "ikke" vor "stopper" im "hvis"-Teil und "går hun" direkt nach dem Komma.',
@@ -429,11 +429,11 @@ export const OSD_G1 = {
         // Part 3: Quick Quiz (q1..q8)
         q1_type: 'Reinzoomen · Position 1 & Position 2',
         q1_prompt: 'Du zoomst auf "En kvinde" → "Den smilende kvinde med orange hue" hinein. Welcher Satz hat die Handlung auf Position 2?',
-        q1_expl: 'Der gesamte erweiterte grüne Baustein ("Den smilende kvinde med orange hue") ist Position 1 — und die Handlung "cykler" steht direkt dahinter auf Position 2.',
+        q1_expl: 'Der gesamte erweiterte grüne Baustein ("Den smilende kvinde med orange hue") ist Position 1 - und die Handlung "cykler" steht direkt dahinter auf Position 2.',
 
         q2_type: 'Reinzoomen · "som"-Teil auf Position 1',
         q2_prompt: 'Wir packen einen "som"-Teil in Position 1 ein. Wo muss die Handlung "cykler" stehen?',
-        q2_expl: 'Das ganze "Kvinden, som har en papirpose i kurven," ist weiterhin ein einziger Position-1-Baustein. Es kommt kein extra "hun" hinein — die Handlung "cykler" steht direkt nach dem Komma.',
+        q2_expl: 'Das ganze "Kvinden, som har en papirpose i kurven," ist weiterhin ein einziger Position-1-Baustein. Es kommt kein extra "hun" hinein - die Handlung "cykler" steht direkt nach dem Komma.',
 
         q3_type: 'Reinzoomen · 2 Handlungswörter als Rahmen',
         q3_prompt: 'Wenn der Handlungs-Baustein zwei Verben hat ("vil" + "cykle") und der Satz mit "Om morgenen" beginnt, wo stehen die Teile dann?',
@@ -441,7 +441,7 @@ export const OSD_G1 = {
 
         q4_type: 'Rauszoomen · Hintergrund zuerst (Position 2)',
         q4_prompt: 'Du schiebst den Hintergrund ("Fordi det sner kraftigt") an den Satzanfang. Was kommt direkt nach dem Komma?',
-        q4_expl: 'Der gesamte Hintergrund "Fordi det sner kraftigt" funktioniert als ein gemeinsamer Position-1-Baustein — also steht die Handlung des Vordergrunds ("tager") auf Position 2!',
+        q4_expl: 'Der gesamte Hintergrund "Fordi det sner kraftigt" funktioniert als ein gemeinsamer Position-1-Baustein - also steht die Handlung des Vordergrunds ("tager") auf Position 2!',
 
         q5_type: 'Rauszoomen · "ikke" im Hintergrund',
         q5_prompt: 'Wo steht "ikke" im Inneren des Hintergrund-Bausteins nach "fordi"?',
@@ -465,7 +465,7 @@ export const OSD_G1 = {
         btn_try_write: 'Pruébalo en Ayuda para escribir →',
         badge: 'Orden de las palabras · Partes de la oración (Cámara: Acercar y Alejar)',
         title: 'Partes de la oración: de palabras sueltas a oraciones ricas',
-        subtitle: '<strong>Acerca el zoom</strong> a un bloque de color para añadir más detalles dentro de la misma parte de la oración — y <strong>aleja el zoom</strong> para ver la imagen completa con <strong>primer plano</strong> (oración principal) y <strong>fondo</strong> (causa, tiempo, contraste).',
+        subtitle: '<strong>Acerca el zoom</strong> a un bloque de color para añadir más detalles dentro de la misma parte de la oración - y <strong>aleja el zoom</strong> para ver la imagen completa con <strong>primer plano</strong> (oración principal) y <strong>fondo</strong> (causa, tiempo, contraste).',
 
         // Main Tabs
         tab_zoom_in: '1. Acercar (Ampliar el bloque)',
@@ -482,7 +482,7 @@ export const OSD_G1 = {
         lbl_hvornaar_bg: '¿Cuándo? (Parte de fondo)',
 
         // Tab 1: Zoom in
-        t1_title: 'Acerca el zoom a una pregunta — la acción se queda en Posición 2',
+        t1_title: 'Acerca el zoom a una pregunta - la acción se queda en Posición 2',
         t1_track_hvem: '¿Quién? (Verde · Posición 1)',
         t1_track_hvor: '¿Dónde? (Azul · Lugar)',
         t1_track_hvornaar: '¿Cuándo? (Morado · Tiempo)',
@@ -493,22 +493,22 @@ export const OSD_G1 = {
         btn_listen: 'Escuchar',
         lbl_cam_insight: 'Enfoque de cámara:',
 
-        t1_hvem_1: 'La imagen básica del Orden de las palabras: 1 bloque verde simple en Posición 1 — y la acción "cykler" está en Posición 2.',
+        t1_hvem_1: 'La imagen básica del Orden de las palabras: 1 bloque verde simple en Posición 1 - y la acción "cykler" está en Posición 2.',
         t1_hvem_2: 'La cámara acerca el zoom: ponemos una palabra descriptiva delante ("smilende"). ¡Todo el bloque verde sigue siendo solo Posición 1!',
-        t1_hvem_3: 'Aún más detalles detrás ("med orange hue og blå jakke"). Ahora la Posición 1 tiene 9 palabras — ¡pero "cykler" sigue firme en Posición 2!',
+        t1_hvem_3: 'Aún más detalles detrás ("med orange hue og blå jakke"). Ahora la Posición 1 tiene 9 palabras - ¡pero "cykler" sigue firme en Posición 2!',
         t1_hvem_4: 'Zoom máximo: ¡toda una parte con "som" vive dentro del bloque verde! Todo junto sigue contando como Posición 1, y "cykler" va justo después de la coma.',
 
         t1_hvor_1: 'En su forma básica, el lugar tiene solo 2 palabras: "på gaden".',
         t1_hvor_2: 'Acercamos el zoom al lugar: la palabrita "på" se acompaña de un lugar más preciso ("den sneklædte cykelsti").',
-        t1_hvor_3: 'Todo el bloque azul sigue respondiendo a una sola pregunta — "¿Dónde?" — aunque ahora pinta toda una escena callejera.',
+        t1_hvor_3: 'Todo el bloque azul sigue respondiendo a una sola pregunta - "¿Dónde?" - aunque ahora pinta toda una escena callejera.',
 
         t1_hvornaar_1: 'Una expresión de tiempo simple: "om morgenen".',
-        t1_hvornaar_2: 'El bloque de tiempo crece con más detalles — y si mueves todo el bloque morado a Posición 1, ¡"cykler" viene justo después!',
+        t1_hvornaar_2: 'El bloque de tiempo crece con más detalles - y si mueves todo el bloque morado a Posición 1, ¡"cykler" viene justo después!',
         t1_hvornaar_3: '¡Aquí el bloque de tiempo se convierte en una parte de fondo completa! Esto lleva directamente a la Pestaña 3 (Alejar: Primer plano y fondo).',
 
         // Tab 2: Inside the block
         t2_title: 'Dentro de los 3 bloques más importantes',
-        t2_intro: 'Cada parte de la oración tiene su propio patrón simple por dentro — pero desde fuera sigue funcionando como <strong>un solo bloque</strong> en la oración.',
+        t2_intro: 'Cada parte de la oración tiene su propio patrón simple por dentro - pero desde fuera sigue funcionando como <strong>un solo bloque</strong> en la oración.',
         t2_c1_title: '1. El bloque Quién/Qué',
         t2_c1_desc: 'Un núcleo (<strong>kvinde</strong>) puede recibir detalles tanto <em>antes</em> como <em>después</em>. Activa y desactiva las capas:',
         t2_c1_before: '+ Detalle previo',
@@ -518,9 +518,9 @@ export const OSD_G1 = {
         t2_c2_desc: 'Con dos verbos (p. ej. <em>vil + cykle</em> o <em>har + cyklet</em>), el bloque se abre como un marco alrededor de la persona:',
         t2_c2_1word: '1 palabra',
         t2_c2_2words: '2 palabras (marco)',
-        t2_c2_foot: 'La primera palabra de acción siempre está fija en Posición 2 — la segunda cierra el marco más adelante en la oración.',
+        t2_c2_foot: 'La primera palabra de acción siempre está fija en Posición 2 - la segunda cierra el marco más adelante en la oración.',
         t2_c3_title: '3. El bloque Marco (3 tamaños)',
-        t2_c3_desc: 'La misma pregunta — p. ej. <strong>¿Por qué?</strong> o <strong>¿Cuándo?</strong> — puede responderse en tres tamaños:',
+        t2_c3_desc: 'La misma pregunta - p. ej. <strong>¿Por qué?</strong> o <strong>¿Cuándo?</strong> - puede responderse en tres tamaños:',
         t2_c3_s1: '1 PALABRA',
         t2_c3_s2: 'PEQUEÑO GRUPO DE PALABRAS',
         t2_c3_s3: 'PARTE DE FONDO COMPLETA',
@@ -541,7 +541,7 @@ export const OSD_G1 = {
         t3_fg_label: 'Primer plano (Oración principal)',
         t3_fordi_q: '¿Por qué?',
         t3_fordi_bg: 'Fondo · Causa ("fordi")',
-        t3_fordi_tip: 'Cuando el fondo ("Fordi det sner og er koldt i dag,") está en Posición 1, toda la parte de fondo cuenta como un gran bloque — ¡por eso la acción "har" ocupa enseguida la Posición 2!',
+        t3_fordi_tip: 'Cuando el fondo ("Fordi det sner og er koldt i dag,") está en Posición 1, toda la parte de fondo cuenta como un gran bloque - ¡por eso la acción "har" ocupa enseguida la Posición 2!',
         t3_selvom_q: '¿Contraste?',
         t3_selvom_bg: 'Fondo · Contraste ("selvom")',
         t3_selvom_tip: 'Fíjate en "ikke": en el primer plano, "ikke" va después de la acción ("er ikke"), pero dentro del fondo tras "selvom", "ikke" pasa delante de la acción ("ikke er").',
@@ -550,7 +550,7 @@ export const OSD_G1 = {
         t3_mens_tip: 'Con "mens", el fondo muestra lo que ocurre a su alrededor en la ciudad. Si el fondo se mueve al principio, la acción "kører" viene justo después de la coma.',
         t3_hvis_q: '¿Condición?',
         t3_hvis_bg: 'Fondo · Condición ("hvis")',
-        t3_hvis_tip: 'La condición ("Hvis sneen ikke stopper snart,") marca el marco de toda la oración — y dentro del fondo, "ikke" va delante de "stopper".',
+        t3_hvis_tip: 'La condición ("Hvis sneen ikke stopper snart,") marca el marco de toda la oración - y dentro del fondo, "ikke" va delante de "stopper".',
 
         // Tab 4: Workshop UI
         t4_track_1: '1. Acercar · Ampliar un bloque ({n})',
@@ -576,7 +576,7 @@ export const OSD_G1 = {
         t4_done_quiz_desc: 'Obtuviste <strong style="color:#4ade80;">{a} de {b}</strong> respuestas correctas.',
         t4_ok_lead: '¡Muy bien construido!',
         t4_wrong_lead: 'Todavía no del todo.',
-        t4_missing_bricks: 'Aún faltan bloques en el campo de arriba — intenta añadir el resto.',
+        t4_missing_bricks: 'Aún faltan bloques en el campo de arriba - intenta añadir el resto.',
         t4_quiz_ok: '¡Correcto!',
         t4_quiz_see: 'Mira la estructura:',
 
@@ -588,10 +588,10 @@ export const OSD_G1 = {
         zi1_expl: 'Un bloque ¿Quién? ampliado se construye así: palabra pequeña ("Den") + descripción ("smilende") + núcleo ("kvinde") + detalle extra ("med den orange hue"). ¡Todo junto ocupa solo la Posición 1!',
 
         zi2_tag: 'Bloque ¿Quién? + parte con "som" (¡Cuidado con el bloque trampa!)',
-        zi2_instr: 'Construye todo el bloque de Posición 1 con una parte con "som" dentro — y coloca la acción en Posición 2:',
+        zi2_instr: 'Construye todo el bloque de Posición 1 con una parte con "som" dentro - y coloca la acción en Posición 2:',
         zi2_target: 'Posición 1 + Posición 2',
         zi2_decoy: 'Cuidado: un bloque trampa NO debe incluirse.',
-        zi2_wrong: 'Todo "Kvinden, som ..." es Posición 1 — pon la acción ("cykler") directamente en Posición 2 y deja fuera el bloque trampa.',
+        zi2_wrong: 'Todo "Kvinden, som ..." es Posición 1 - pon la acción ("cykler") directamente en Posición 2 y deja fuera el bloque trampa.',
         zi2_expl: 'Todo "Kvinden, som har en papirpose i kurven," es Posición 1. ¡No puede colarse un "hun" extra antes de la acción "cykler"!',
 
         zi3_tag: 'Bloque ¿Dónde? · Lugar con detalles',
@@ -603,7 +603,7 @@ export const OSD_G1 = {
         zi4_tag: 'Bloque de Acción · 2 verbos como marco',
         zi4_instr: 'Empieza con "Om morgenen" (Posición 1) y coloca las dos palabras rojas de acción correctamente alrededor de la persona:',
         zi4_target: 'Posición 2 + Persona + Resto de la acción',
-        zi4_wrong: 'Pon la primera palabra roja de acción ("vil") en Posición 2, luego la persona ("hun") + la palabrita ("gerne") — y cierra el marco con "cykle".',
+        zi4_wrong: 'Pon la primera palabra roja de acción ("vil") en Posición 2, luego la persona ("hun") + la palabrita ("gerne") - y cierra el marco con "cykle".',
         zi4_expl: 'Cuando la acción tiene dos verbos, el primero ("vil") va fijo en Posición 2, mientras que el segundo ("cykle") cierra el marco después de la persona y la palabrita ("hun gerne").',
 
         zi5_tag: 'Bloque ¿Qué? · Antes + Núcleo + Después',
@@ -615,20 +615,20 @@ export const OSD_G1 = {
         zi6_tag: 'Bloque de causa en Posición 1 (V2)',
         zi6_instr: 'Construye todo el bloque de causa ("På grund af...") en Posición 1, y coloca la acción en Posición 2:',
         zi6_target: 'Posición 1 (Causa) + Posición 2 (Acción)',
-        zi6_wrong: 'Construye todo el bloque de causa ("På grund af" + "den kolde sne") en Posición 1 — así la palabra roja de acción ("tager") va en Posición 2 antes de "hun".',
-        zi6_expl: 'Todo el bloque de causa "På grund af den kolde sne" cuenta como Posición 1 — por eso la acción "tager" viene enseguida en Posición 2 antes de "hun".',
+        zi6_wrong: 'Construye todo el bloque de causa ("På grund af" + "den kolde sne") en Posición 1 - así la palabra roja de acción ("tager") va en Posición 2 antes de "hun".',
+        zi6_expl: 'Todo el bloque de causa "På grund af den kolde sne" cuenta como Posición 1 - por eso la acción "tager" viene enseguida en Posición 2 antes de "hun".',
 
         // Part 2: Zoom out tasks (zo1..zo6)
         zo1_tag: 'Mover el fondo delante ("fordi" + Posición 2)',
-        zo1_instr: 'Empieza con el fondo ("Fordi det sner i dag,") en Posición 1 — y construye el primer plano en el orden correcto:',
+        zo1_instr: 'Empieza con el fondo ("Fordi det sner i dag,") en Posición 1 - y construye el primer plano en el orden correcto:',
         zo1_target: 'Fondo (Posición 1) + Primer plano (Posición 2)',
-        zo1_wrong: 'Pon el fondo ("Fordi det sner i dag,") en Posición 1 — así la palabra roja de acción ("tager") va en Posición 2 antes de "kvinden".',
+        zo1_wrong: 'Pon el fondo ("Fordi det sner i dag,") en Posición 1 - así la palabra roja de acción ("tager") va en Posición 2 antes de "kvinden".',
         zo1_expl: '¡Todo el fondo "Fordi det sner i dag," ocupa la Posición 1. Por eso la acción "tager" salta a Posición 2 justo después de la coma!',
 
         zo2_tag: '"ikke" dentro del fondo ("fordi" + "ikke")',
-        zo2_instr: 'Construye la parte de fondo después de "Hun cykler på cykelstien," — recuerda dónde va "ikke" en el fondo:',
+        zo2_instr: 'Construye la parte de fondo después de "Hun cykler på cykelstien," - recuerda dónde va "ikke" en el fondo:',
         zo2_target: 'Fondo con "ikke"',
-        zo2_wrong: 'Empieza con "fordi" + la persona ("hun") — ¡y recuerda que en el fondo "ikke" va DELANTE de la acción ("vil" + "tage bussen")!',
+        zo2_wrong: 'Empieza con "fordi" + la persona ("hun") - ¡y recuerda que en el fondo "ikke" va DELANTE de la acción ("vil" + "tage bussen")!',
         zo2_expl: 'Dentro del fondo, "ikke" siempre se cuela DELANTE de la acción: "fordi hun ikke vil tage bussen".',
 
         zo3_tag: 'Contraste delante ("selvom" + "ikke" + Posición 2)',
@@ -640,11 +640,11 @@ export const OSD_G1 = {
         zo4_tag: 'Tiempo como fondo en Posición 1 ("mens" + Posición 2)',
         zo4_instr: 'Pon el fondo delante para enmarcar la escena, y construye el primer plano correctamente después de la coma:',
         zo4_target: 'Fondo (Posición 1) + Primer plano (Posición 2)',
-        zo4_wrong: 'Pon el fondo ("Mens kvinden cykler forbi,") en Posición 1 — así "kører" viene en Posición 2 antes de "den grønne bus" y "forbi caféen".',
+        zo4_wrong: 'Pon el fondo ("Mens kvinden cykler forbi,") en Posición 1 - así "kører" viene en Posición 2 antes de "den grønne bus" y "forbi caféen".',
         zo4_expl: 'El fondo ("Mens kvinden cykler forbi,") cuenta como un bloque en Posición 1, así que la acción "kører" viene directamente en Posición 2.',
 
         zo5_tag: 'Condición con "ikke" ("hvis" + "ikke" + Posición 2)',
-        zo5_instr: 'Construye toda la oración condicional con "hvis" delante — recuerda tanto "ikke" delante de la acción como Posición 2 tras la coma:',
+        zo5_instr: 'Construye toda la oración condicional con "hvis" delante - recuerda tanto "ikke" delante de la acción como Posición 2 tras la coma:',
         zo5_target: 'Condición (Posición 1) + Primer plano (Posición 2)',
         zo5_wrong: 'Empieza con "Hvis sneen ikke stopper snart," ("ikke" antes de "stopper"), y luego pon "går" en Posición 2 antes de "hun ind på caféen".',
         zo5_expl: 'Oración larga perfecta: "ikke" delante de "stopper" dentro de la parte con "hvis", y "går hun" justo después de la coma.',
@@ -658,11 +658,11 @@ export const OSD_G1 = {
         // Part 3: Quick Quiz (q1..q8)
         q1_type: 'Acercar · Posición 1 y Posición 2',
         q1_prompt: 'Acercas el zoom a "En kvinde" → "Den smilende kvinde med orange hue". ¿Qué oración tiene la acción en Posición 2?',
-        q1_expl: 'Todo el bloque verde ampliado ("Den smilende kvinde med orange hue") es Posición 1 — y la acción "cykler" va justo detrás en Posición 2.',
+        q1_expl: 'Todo el bloque verde ampliado ("Den smilende kvinde med orange hue") es Posición 1 - y la acción "cykler" va justo detrás en Posición 2.',
 
         q2_type: 'Acercar · parte con "som" en Posición 1',
         q2_prompt: 'Metemos una parte con "som" dentro de Posición 1. ¿Dónde debe ir la acción "cykler"?',
-        q2_expl: 'Todo "Kvinden, som har en papirpose i kurven," sigue siendo un único bloque de Posición 1. No debe entrar ningún "hun" extra — la acción "cykler" viene directamente después de la coma.',
+        q2_expl: 'Todo "Kvinden, som har en papirpose i kurven," sigue siendo un único bloque de Posición 1. No debe entrar ningún "hun" extra - la acción "cykler" viene directamente después de la coma.',
 
         q3_type: 'Acercar · 2 palabras de acción como marco',
         q3_prompt: 'Cuando el bloque de acción tiene dos verbos ("vil" + "cykle") y empieza con "Om morgenen", ¿dónde van las partes?',
@@ -670,7 +670,7 @@ export const OSD_G1 = {
 
         q4_type: 'Alejar · Fondo primero (Posición 2)',
         q4_prompt: 'Mueves el fondo ("Fordi det sner kraftigt") al principio de la oración. ¿Qué viene justo después de la coma?',
-        q4_expl: '¡Todo el fondo "Fordi det sner kraftigt" funciona como un único bloque de Posición 1 — así que la acción del primer plano ("tager") va en Posición 2!',
+        q4_expl: '¡Todo el fondo "Fordi det sner kraftigt" funciona como un único bloque de Posición 1 - así que la acción del primer plano ("tager") va en Posición 2!',
 
         q5_type: 'Alejar · "ikke" en el fondo',
         q5_prompt: '¿Dónde va "ikke" dentro del bloque de fondo después de "fordi"?',
@@ -694,7 +694,7 @@ export const OSD_G1 = {
         btn_try_write: 'Experimente na Ajuda para escrever →',
         badge: 'Ordem das palavras · Partes da frase (Câmera: Aproximar e Afastar)',
         title: 'Partes da frase: de palavras isoladas a frases ricas',
-        subtitle: '<strong>Aproxime o zoom</strong> em um bloco colorido para obter mais detalhes na mesma parte da frase — e <strong>afaste o zoom</strong> para ver a imagem inteira com <strong>primeiro plano</strong> (oração principal) e <strong>fundo</strong> (causa, tempo, contraste).',
+        subtitle: '<strong>Aproxime o zoom</strong> em um bloco colorido para obter mais detalhes na mesma parte da frase - e <strong>afaste o zoom</strong> para ver a imagem inteira com <strong>primeiro plano</strong> (oração principal) e <strong>fundo</strong> (causa, tempo, contraste).',
 
         // Main Tabs
         tab_zoom_in: '1. Aproximar (Expandir o bloco)',
@@ -711,7 +711,7 @@ export const OSD_G1 = {
         lbl_hvornaar_bg: 'Quando? (Parte de fundo)',
 
         // Tab 1: Zoom in
-        t1_title: 'Aproxime o zoom em uma pergunta — a ação fica na Posição 2',
+        t1_title: 'Aproxime o zoom em uma pergunta - a ação fica na Posição 2',
         t1_track_hvem: 'Quem? (Verde · Posição 1)',
         t1_track_hvor: 'Onde? (Azul · Lugar)',
         t1_track_hvornaar: 'Quando? (Roxo · Tempo)',
@@ -722,22 +722,22 @@ export const OSD_G1 = {
         btn_listen: 'Ouvir',
         lbl_cam_insight: 'Foco da câmera:',
 
-        t1_hvem_1: 'A imagem básica da Ordem das palavras: 1 bloco verde simples na Posição 1 — e a ação "cykler" fica na Posição 2.',
+        t1_hvem_1: 'A imagem básica da Ordem das palavras: 1 bloco verde simples na Posição 1 - e a ação "cykler" fica na Posição 2.',
         t1_hvem_2: 'A câmera aproxima o zoom: colocamos uma palavra descritiva na frente ("smilende"). O bloco verde inteiro continua sendo apenas Posição 1!',
-        t1_hvem_3: 'Ainda mais detalhes depois ("med orange hue og blå jakke"). Agora a Posição 1 tem 9 palavras — mas "cykler" continua firme na Posição 2!',
+        t1_hvem_3: 'Ainda mais detalhes depois ("med orange hue og blå jakke"). Agora a Posição 1 tem 9 palavras - mas "cykler" continua firme na Posição 2!',
         t1_hvem_4: 'Zoom máximo: toda uma parte com "som" mora dentro do bloco verde! Tudo junto ainda conta como Posição 1, e "cykler" vem logo depois da vírgula.',
 
         t1_hvor_1: 'Na forma básica, o lugar tem apenas 2 palavras: "på gaden".',
         t1_hvor_2: 'Aproximamos o zoom no lugar: a palavrinha "på" ganha a companhia de um lugar mais preciso ("den sneklædte cykelsti").',
-        t1_hvor_3: 'O bloco azul inteiro ainda responde a uma única pergunta — "Onde?" — mesmo agora pintando uma cena inteira de rua.',
+        t1_hvor_3: 'O bloco azul inteiro ainda responde a uma única pergunta - "Onde?" - mesmo agora pintando uma cena inteira de rua.',
 
         t1_hvornaar_1: 'Uma expressão simples de tempo: "om morgenen".',
-        t1_hvornaar_2: 'O bloco de tempo cresce com mais detalhes — e se você mover o bloco roxo inteiro para a Posição 1, "cykler" vem logo depois!',
+        t1_hvornaar_2: 'O bloco de tempo cresce com mais detalhes - e se você mover o bloco roxo inteiro para a Posição 1, "cykler" vem logo depois!',
         t1_hvornaar_3: 'Aqui o bloco de tempo vira uma parte de fundo completa! Isso leva diretamente à Aba 3 (Afastar: Primeiro plano e fundo).',
 
         // Tab 2: Inside the block
         t2_title: 'Dentro dos 3 blocos mais importantes',
-        t2_intro: 'Cada parte da frase tem seu próprio padrão simples por dentro — mas por fora continua funcionando como <strong>um único bloco</strong> na frase.',
+        t2_intro: 'Cada parte da frase tem seu próprio padrão simples por dentro - mas por fora continua funcionando como <strong>um único bloco</strong> na frase.',
         t2_c1_title: '1. O bloco Quem/O quê',
         t2_c1_desc: 'Um núcleo (<strong>kvinde</strong>) pode receber detalhes tanto <em>antes</em> quanto <em>depois</em>. Ligue e desligue as camadas:',
         t2_c1_before: '+ Detalhe antes',
@@ -747,9 +747,9 @@ export const OSD_G1 = {
         t2_c2_desc: 'Com dois verbos (ex.: <em>vil + cykle</em> ou <em>har + cyklet</em>), o bloco se abre como uma moldura ao redor da pessoa:',
         t2_c2_1word: '1 palavra',
         t2_c2_2words: '2 palavras (moldura)',
-        t2_c2_foot: 'A primeira palavra de ação fica sempre fixa na Posição 2 — a segunda fecha a moldura mais adiante na frase.',
+        t2_c2_foot: 'A primeira palavra de ação fica sempre fixa na Posição 2 - a segunda fecha a moldura mais adiante na frase.',
         t2_c3_title: '3. O bloco Moldura (3 tamanhos)',
-        t2_c3_desc: 'A mesma pergunta — ex.: <strong>Por quê?</strong> ou <strong>Quando?</strong> — pode ser respondida em três tamanhos:',
+        t2_c3_desc: 'A mesma pergunta - ex.: <strong>Por quê?</strong> ou <strong>Quando?</strong> - pode ser respondida em três tamanhos:',
         t2_c3_s1: '1 PALAVRA',
         t2_c3_s2: 'PEQUENO GRUPO DE PALAVRAS',
         t2_c3_s3: 'PARTE DE FUNDO COMPLETA',
@@ -770,7 +770,7 @@ export const OSD_G1 = {
         t3_fg_label: 'Primeiro plano (Oração principal)',
         t3_fordi_q: 'Por quê?',
         t3_fordi_bg: 'Fundo · Causa ("fordi")',
-        t3_fordi_tip: 'Quando o fundo ("Fordi det sner og er koldt i dag,") está na Posição 1, toda a parte de fundo conta como um grande bloco — por isso a ação "har" vai imediatamente para a Posição 2!',
+        t3_fordi_tip: 'Quando o fundo ("Fordi det sner og er koldt i dag,") está na Posição 1, toda a parte de fundo conta como um grande bloco - por isso a ação "har" vai imediatamente para a Posição 2!',
         t3_selvom_q: 'Contraste?',
         t3_selvom_bg: 'Fundo · Contraste ("selvom")',
         t3_selvom_tip: 'Repare no "ikke": no primeiro plano, "ikke" fica depois da ação ("er ikke"), mas dentro do fundo após "selvom", "ikke" passa para antes da ação ("ikke er").',
@@ -779,7 +779,7 @@ export const OSD_G1 = {
         t3_mens_tip: 'Com "mens", o fundo mostra o que acontece ao redor dela na cidade. Se o fundo for movido para a frente, a ação "kører" vem logo depois da vírgula.',
         t3_hvis_q: 'Condição?',
         t3_hvis_bg: 'Fundo · Condição ("hvis")',
-        t3_hvis_tip: 'A condição ("Hvis sneen ikke stopper snart,") define a moldura da frase inteira — e dentro do fundo, "ikke" fica antes de "stopper".',
+        t3_hvis_tip: 'A condição ("Hvis sneen ikke stopper snart,") define a moldura da frase inteira - e dentro do fundo, "ikke" fica antes de "stopper".',
 
         // Tab 4: Workshop UI
         t4_track_1: '1. Aproximar · Expandir um bloco ({n})',
@@ -805,7 +805,7 @@ export const OSD_G1 = {
         t4_done_quiz_desc: 'Você acertou <strong style="color:#4ade80;">{a} de {b}</strong>.',
         t4_ok_lead: 'Muito bem construído!',
         t4_wrong_lead: 'Ainda não está totalmente certo.',
-        t4_missing_bricks: 'Ainda faltam blocos no campo acima — tente adicionar o restante.',
+        t4_missing_bricks: 'Ainda faltam blocos no campo acima - tente adicionar o restante.',
         t4_quiz_ok: 'Correto!',
         t4_quiz_see: 'Veja a estrutura:',
 
@@ -817,10 +817,10 @@ export const OSD_G1 = {
         zi1_expl: 'Um bloco Quem? expandido é construído assim: palavrinha ("Den") + descrição ("smilende") + núcleo ("kvinde") + detalhe extra ("med den orange hue"). Tudo isso ocupa apenas a Posição 1!',
 
         zi2_tag: 'Bloco Quem? + parte com "som" (Cuidado com o bloco isca!)',
-        zi2_instr: 'Construa todo o bloco da Posição 1 com uma parte com "som" dentro — e coloque a ação na Posição 2:',
+        zi2_instr: 'Construa todo o bloco da Posição 1 com uma parte com "som" dentro - e coloque a ação na Posição 2:',
         zi2_target: 'Posição 1 + Posição 2',
         zi2_decoy: 'Cuidado: um bloco isca NÃO deve entrar.',
-        zi2_wrong: 'Todo "Kvinden, som ..." é Posição 1 — coloque a ação ("cykler") diretamente na Posição 2 e deixe o bloco isca de fora!',
+        zi2_wrong: 'Todo "Kvinden, som ..." é Posição 1 - coloque a ação ("cykler") diretamente na Posição 2 e deixe o bloco isca de fora!',
         zi2_expl: 'Todo "Kvinden, som har en papirpose i kurven," é Posição 1. Não pode entrar um "hun" extra antes da ação "cykler"!',
 
         zi3_tag: 'Bloco Onde? · Lugar com detalhes',
@@ -832,7 +832,7 @@ export const OSD_G1 = {
         zi4_tag: 'Bloco de Ação · 2 verbos como moldura',
         zi4_instr: 'Comece com "Om morgenen" (Posição 1) e posicione as duas palavras vermelhas de ação corretamente ao redor da pessoa:',
         zi4_target: 'Posição 2 + Pessoa + Restante da ação',
-        zi4_wrong: 'Coloque a primeira palavra vermelha de ação ("vil") na Posição 2, depois a pessoa ("hun") + a palavrinha ("gerne") — e feche a moldura com "cykle".',
+        zi4_wrong: 'Coloque a primeira palavra vermelha de ação ("vil") na Posição 2, depois a pessoa ("hun") + a palavrinha ("gerne") - e feche a moldura com "cykle".',
         zi4_expl: 'Quando a ação tem dois verbos, o primeiro ("vil") fica na Posição 2, enquanto o segundo ("cykle") fecha a moldura depois da pessoa e da palavrinha ("hun gerne").',
 
         zi5_tag: 'Bloco O quê? · Antes + Núcleo + Depois',
@@ -844,20 +844,20 @@ export const OSD_G1 = {
         zi6_tag: 'Bloco de causa na Posição 1 (V2)',
         zi6_instr: 'Construa todo o bloco de causa ("På grund af...") na Posição 1 e coloque a ação na Posição 2:',
         zi6_target: 'Posição 1 (Causa) + Posição 2 (Ação)',
-        zi6_wrong: 'Construa todo o bloco de causa ("På grund af" + "den kolde sne") na Posição 1 — assim a palavra vermelha de ação ("tager") vem na Posição 2 antes de "hun".',
-        zi6_expl: 'Todo o bloco de causa "På grund af den kolde sne" conta como Posição 1 — por isso a ação "tager" vem imediatamente na Posição 2 antes de "hun".',
+        zi6_wrong: 'Construa todo o bloco de causa ("På grund af" + "den kolde sne") na Posição 1 - assim a palavra vermelha de ação ("tager") vem na Posição 2 antes de "hun".',
+        zi6_expl: 'Todo o bloco de causa "På grund af den kolde sne" conta como Posição 1 - por isso a ação "tager" vem imediatamente na Posição 2 antes de "hun".',
 
         // Part 2: Zoom out tasks (zo1..zo6)
         zo1_tag: 'Mover o fundo para a frente ("fordi" + Posição 2)',
-        zo1_instr: 'Comece com o fundo ("Fordi det sner i dag,") na Posição 1 — e construa o primeiro plano na ordem certa:',
+        zo1_instr: 'Comece com o fundo ("Fordi det sner i dag,") na Posição 1 - e construa o primeiro plano na ordem certa:',
         zo1_target: 'Fundo (Posição 1) + Primeiro plano (Posição 2)',
-        zo1_wrong: 'Coloque o fundo ("Fordi det sner i dag,") na Posição 1 — assim a palavra vermelha de ação ("tager") vem na Posição 2 antes de "kvinden".',
+        zo1_wrong: 'Coloque o fundo ("Fordi det sner i dag,") na Posição 1 - assim a palavra vermelha de ação ("tager") vem na Posição 2 antes de "kvinden".',
         zo1_expl: 'Todo o fundo "Fordi det sner i dag," ocupa a Posição 1. Por isso a ação "tager" salta para a Posição 2 logo depois da vírgula!',
 
         zo2_tag: '"ikke" dentro do fundo ("fordi" + "ikke")',
-        zo2_instr: 'Construa a parte de fundo depois de "Hun cykler på cykelstien," — lembre-se de onde "ikke" fica no fundo:',
+        zo2_instr: 'Construa a parte de fundo depois de "Hun cykler på cykelstien," - lembre-se de onde "ikke" fica no fundo:',
         zo2_target: 'Fundo com "ikke"',
-        zo2_wrong: 'Comece com "fordi" + a pessoa ("hun") — e lembre-se de que no fundo "ikke" fica ANTES da ação ("vil" + "tage bussen")!',
+        zo2_wrong: 'Comece com "fordi" + a pessoa ("hun") - e lembre-se de que no fundo "ikke" fica ANTES da ação ("vil" + "tage bussen")!',
         zo2_expl: 'Dentro do fundo, "ikke" sempre se encaixa ANTES da ação: "fordi hun ikke vil tage bussen".',
 
         zo3_tag: 'Contraste na frente ("selvom" + "ikke" + Posição 2)',
@@ -869,11 +869,11 @@ export const OSD_G1 = {
         zo4_tag: 'Tempo como fundo na Posição 1 ("mens" + Posição 2)',
         zo4_instr: 'Coloque o fundo na frente para emoldurar a cena e construa o primeiro plano corretamente depois da vírgula:',
         zo4_target: 'Fundo (Posição 1) + Primeiro plano (Posição 2)',
-        zo4_wrong: 'Coloque o fundo ("Mens kvinden cykler forbi,") na Posição 1 — assim "kører" vem na Posição 2 antes de "den grønne bus" e "forbi caféen".',
+        zo4_wrong: 'Coloque o fundo ("Mens kvinden cykler forbi,") na Posição 1 - assim "kører" vem na Posição 2 antes de "den grønne bus" e "forbi caféen".',
         zo4_expl: 'O fundo ("Mens kvinden cykler forbi,") conta como um bloco na Posição 1, então a ação "kører" vem diretamente na Posição 2.',
 
         zo5_tag: 'Condição com "ikke" ("hvis" + "ikke" + Posição 2)',
-        zo5_instr: 'Construa toda a frase condicional com "hvis" na frente — lembre-se tanto de "ikke" antes da ação quanto da Posição 2 após a vírgula:',
+        zo5_instr: 'Construa toda a frase condicional com "hvis" na frente - lembre-se tanto de "ikke" antes da ação quanto da Posição 2 após a vírgula:',
         zo5_target: 'Condição (Posição 1) + Primeiro plano (Posição 2)',
         zo5_wrong: 'Comece com "Hvis sneen ikke stopper snart," ("ikke" antes de "stopper"), e depois coloque "går" na Posição 2 antes de "hun ind på caféen".',
         zo5_expl: 'Frase longa perfeita: "ikke" antes de "stopper" dentro da parte com "hvis", e "går hun" logo depois da vírgula.',
@@ -887,11 +887,11 @@ export const OSD_G1 = {
         // Part 3: Quick Quiz (q1..q8)
         q1_type: 'Aproximar · Posição 1 e Posição 2',
         q1_prompt: 'Você aproxima o zoom em "En kvinde" → "Den smilende kvinde med orange hue". Qual frase tem a ação na Posição 2?',
-        q1_expl: 'Todo o bloco verde expandido ("Den smilende kvinde med orange hue") é Posição 1 — e a ação "cykler" fica logo depois na Posição 2.',
+        q1_expl: 'Todo o bloco verde expandido ("Den smilende kvinde med orange hue") é Posição 1 - e a ação "cykler" fica logo depois na Posição 2.',
 
         q2_type: 'Aproximar · parte com "som" na Posição 1',
         q2_prompt: 'Colocamos uma parte com "som" dentro da Posição 1. Onde deve ficar a ação "cykler"?',
-        q2_expl: 'Todo "Kvinden, som har en papirpose i kurven," continua sendo um único bloco da Posição 1. Não entra nenhum "hun" extra — a ação "cykler" vem diretamente depois da vírgula.',
+        q2_expl: 'Todo "Kvinden, som har en papirpose i kurven," continua sendo um único bloco da Posição 1. Não entra nenhum "hun" extra - a ação "cykler" vem diretamente depois da vírgula.',
 
         q3_type: 'Aproximar · 2 palavras de ação como moldura',
         q3_prompt: 'Quando o bloco de ação tem dois verbos ("vil" + "cykle") e começa com "Om morgenen", onde ficam as partes?',
@@ -899,7 +899,7 @@ export const OSD_G1 = {
 
         q4_type: 'Afastar · Fundo primeiro (Posição 2)',
         q4_prompt: 'Você move o fundo ("Fordi det sner kraftigt") para o início da frase. O que vem logo depois da vírgula?',
-        q4_expl: 'Todo o fundo "Fordi det sner kraftigt" funciona como um único bloco da Posição 1 — então a ação do primeiro plano ("tager") fica na Posição 2!',
+        q4_expl: 'Todo o fundo "Fordi det sner kraftigt" funciona como um único bloco da Posição 1 - então a ação do primeiro plano ("tager") fica na Posição 2!',
 
         q5_type: 'Afastar · "ikke" no fundo',
         q5_prompt: 'Onde fica "ikke" dentro do bloco de fundo depois de "fordi"?',

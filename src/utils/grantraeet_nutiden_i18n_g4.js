@@ -4,7 +4,7 @@ export const grantraeetNutidenG4 = {
       "tag": "ZH",
       "badge": "从童话到现实 · 9位人物",
       "title": "在日常生活中使用《冷杉树》里的词",
-      "sub": "森林、金星和阁楼换成了公寓、工作、火车、派对和家庭——但童话里的动词、形容词、副词和连词完全一样。",
+      "sub": "森林、金星和阁楼换成了公寓、工作、火车、派对和家庭 - 但童话里的动词、形容词、副词和连词完全一样。",
       "supportOn": "语言支持：开",
       "daOnly": "仅丹麦语",
       "backpackTitle": "你的《冷杉树》词汇背包",
@@ -40,7 +40,7 @@ export const grantraeetNutidenG4 = {
       "nextDialogBtn": "下一段对话",
       "checkSentence": "检查句子",
       "reset": "重置",
-      "fillAllSlots": "请先填满全部4个空位——点击下方的词块。",
+      "fillAllSlots": "请先填满全部4个空位 - 点击下方的词块。",
       "nextBuilder": "下一步：组合句子 →",
       "nextDialog": "下一步：迷你对话 (5) →",
       "nextPersonal": "下一步：造自己的句子 →",
@@ -52,7 +52,7 @@ export const grantraeetNutidenG4 = {
       "savedPrefix": "已保存！你的丹麦语日常句子：",
       "slotsOkPrefix": "个位置已经正确（已锁定为绿色）。",
       "slotErrHint": "请查看",
-      "slotErrAction": "——点击红色词块来移动它（注意边框颜色）。"
+      "slotErrAction": " - 点击红色词块来移动它（注意边框颜色）。"
     },
     "backpack": {
       "står (stod)": "站着 / 摆着（曾站着 / 曾摆着）",
@@ -97,39 +97,39 @@ export const grantraeetNutidenG4 = {
             "3. 什么",
             "4. 转折"
           ],
-          "feedback": "太棒了！**stod der**（摆着——在 *I stuen* 之后用 V2 语序）、**stort**（大的）、**men**（但是）、**kold**（寒冷的）。"
+          "feedback": "太棒了！**stod der**（摆着 - 在 *I stuen* 之后用 V2 语序）、**stort**（大的）、**men**（但是）、**kold**（寒冷的）。"
         },
         "dialogs": [
           {
-            "context": "给物业管理员打电话（1/5）——Sofie 反映暖气问题：",
+            "context": "给物业管理员打电话（1/5） - Sofie 反映暖气问题：",
             "question": "你好，我是物业管理员。请问有什么可以帮你的？",
             "keyHint": "回答先是肯定的，然后转向一个问题 → 选择**转折连词**。",
             "prompt": "选择正确的连词：",
             "feedback": "正确！**men**（但是）把语气从 **fin**（不错）转向了坏掉的暖气。"
           },
           {
-            "context": "给物业管理员打电话（2/5）——关于室温：",
+            "context": "给物业管理员打电话（2/5） - 关于室温：",
             "question": "客厅里现在完全是冷的吗？",
             "keyHint": "Sofie 表示确认，使用表示低温的**形容词**。",
             "prompt": "选择正确的形容词：",
             "feedback": "正确！**kold**（冷的）与 *stuen*（*en*-词，不加 *-t*）保持一致。"
           },
           {
-            "context": "给物业管理员打电话（3/5）——关于其他房间：",
+            "context": "给物业管理员打电话（3/5） - 关于其他房间：",
             "question": "好的，卧室里的暖气好用吗？",
             "keyHint": "Sofie 在说*现在*（**现在时**）→ 选择 *at virke* 的现在时形式。",
             "prompt": "选择正确的现在时动词：",
             "feedback": "正确！**virker**（正常工作）是 *at virke*（正常运转）的现在时。"
           },
           {
-            "context": "给物业管理员打电话（4/5）——关于暖气旁的家具：",
+            "context": "给物业管理员打电话（4/5） - 关于暖气旁的家具：",
             "question": "暖气前面放着什么东西吗？",
             "keyHint": "Sofie 在说*现在*（**现在时**）→ 选择 *at stå* 的现在时形式（童话里用了过去时 *stod*）。",
             "prompt": "选择正确的现在时动词：",
             "feedback": "正确！**står**（摆着/站着）是 *at stå* 的现在时（童话里的过去时：**stod**）。"
           },
           {
-            "context": "给物业管理员打电话（5/5）——约定上门时间：",
+            "context": "给物业管理员打电话（5/5） - 约定上门时间：",
             "question": "我两点上来。你在家吗？",
             "keyHint": "Sofie 描述安静的公寓 → 选择表示安静的词。",
             "prompt": "选择正确的词：",
@@ -170,43 +170,43 @@ export const grantraeetNutidenG4 = {
             "3. 地点",
             "4. 时间"
           ],
-          "feedback": "太棒了！**stod**（站着——V2 语序）、**da**（当……时，过去）、**pludselig**（突然）、**kom**（来了）。"
+          "feedback": "太棒了！**stod**（站着 - V2 语序）、**da**（当……时，过去）、**pludselig**（突然）、**kom**（来了）。"
         },
         "dialogs": [
           {
-            "context": "在公交车站（1/5）——公交车开走了吗？",
+            "context": "在公交车站（1/5） - 公交车开走了吗？",
             "question": "打扰一下，你知道 5A 路公交车开走了吗？",
             "keyHint": "Nadia **每一次**都这样做（100%）→ 选择**时间副词**。",
             "prompt": "选择正确的时间副词：",
             "feedback": "正确！**altid**（总是）⟷ **aldrig**（从不）。"
           },
           {
-            "context": "在公交车站（2/5）——关于天气：",
+            "context": "在公交车站（2/5） - 关于天气：",
             "question": "哎呀，站在这儿等车真挺冷的。",
             "keyHint": "Nadia 表示赞同，使用表示低温的**形容词**。",
             "prompt": "选择正确的形容词：",
             "feedback": "正确！**kold**（冷的）与 *en morgen*（*en*-词）保持一致。"
           },
           {
-            "context": "在公交车站（3/5）——关于晚点：",
+            "context": "在公交车站（3/5） - 关于晚点：",
             "question": "公交车早上经常晚点吗？",
             "keyHint": "这种情况发生**很多次** → 选择**时间副词**。",
             "prompt": "选择正确的时间副词：",
             "feedback": "正确！**ofte**（经常）表示频繁发生。"
           },
           {
-            "context": "在公交车站（4/5）——公交车来了：",
+            "context": "在公交车站（4/5） - 公交车来了：",
             "question": "看，它好像正从拐角处开过来！",
             "keyHint": "某事**在一瞬间出乎意料地**发生 → 选择**时间副词**。",
             "prompt": "选择正确的时间副词：",
             "feedback": "正确！**pludselig**（突然）表示出乎意料的瞬间。"
           },
           {
-            "context": "在公交车站（5/5）——关于昨天：",
+            "context": "在公交车站（5/5） - 关于昨天：",
             "question": "幸好我们没有走去坐火车。",
             "keyHint": "指**过去**某一次具体的时间 → 选择**过去时间连词**。",
             "prompt": "选择正确的连词：",
-            "feedback": "正确！**da**（当……时——用于过去某一次）连接两个过去的动作。"
+            "feedback": "正确！**da**（当……时 - 用于过去某一次）连接两个过去的动作。"
           }
         ],
         "personal": {
@@ -247,35 +247,35 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "在门口和邻居聊天（1/5）——语言学校下课后：",
+            "context": "在门口和邻居聊天（1/5） - 语言学校下课后：",
             "question": "嗨 Emil！你今天去语言学校了吗？",
             "keyHint": "表示在户外的静态位置（与 *inde* 相反）→ 选择**地点副词**。",
             "prompt": "选择正确的地点副词：",
-            "feedback": "正确！**ude**（在外面——静态位置）对比 **ud**（出去——移动方向）。"
+            "feedback": "正确！**ude**（在外面 - 静态位置）对比 **ud**（出去 - 移动方向）。"
           },
           {
-            "context": "和邻居聊天（2/5）——去公园散步：",
+            "context": "和邻居聊天（2/5） - 去公园散步：",
             "question": "你要去公园吗？",
             "keyHint": "Emil 解释**原因** → 选择**因果连词**。",
             "prompt": "选择正确的连词：",
             "feedback": "正确！**for**（因为）说明原因，且 **frisk luft**（新鲜空气）不加冠词。"
           },
           {
-            "context": "和邻居聊天（3/5）——关于公园：",
+            "context": "和邻居聊天（3/5） - 关于公园：",
             "question": "湖边那边也很舒服。",
             "keyHint": "*træer* 是**复数** → 选择正确的形容词形式。",
             "prompt": "选择正确的形容词形式：",
-            "feedback": "正确！**høje**（高大的——复数加 **-e**）与 **træer**（树）一致。"
+            "feedback": "正确！**høje**（高大的 - 复数加 **-e**）与 **træer**（树）一致。"
           },
           {
-            "context": "在楼道里和邻居聊天（4/5）——关于阳台：",
+            "context": "在楼道里和邻居聊天（4/5） - 关于阳台：",
             "question": "对了，你阳台上的植物长得怎么样了？",
             "keyHint": "Emil 在说*现在*（**现在时**）→ 选择 *at vokse* 的现在时形式（童话里用了过去时 *voksede*）。",
             "prompt": "选择正确的现在时动词：",
             "feedback": "正确！**vokser**（生长/长大）是 *at vokse* 的现在时（童话里的过去时：**voksede**）。"
           },
           {
-            "context": "和邻居聊天（5/5）——约喝咖啡：",
+            "context": "和邻居聊天（5/5） - 约喝咖啡：",
             "question": "我们哪天一起喝杯咖啡吧？",
             "keyHint": "Emil 同时提到**两天** → 选择**并列连词**。",
             "prompt": "选择正确的连词：",
@@ -320,35 +320,35 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "在面包店（1/5）——Kasper 买面包：",
+            "context": "在面包店（1/5） - Kasper 买面包：",
             "question": "你好，今天想要点什么？",
             "keyHint": "Kasper 解释**原因** → 选择**因果连词**。",
             "prompt": "选择正确的连词：",
             "feedback": "正确！**for**（因为）解释他为什么需要多买面包。"
           },
           {
-            "context": "在面包店（2/5）——大面包还是小圆面包：",
+            "context": "在面包店（2/5） - 大面包还是小圆面包：",
             "question": "要一个大面包还是小圆面包？",
             "keyHint": "*boller* 是**复数** → 选择 *lille* 的复数形式。",
             "prompt": "选择正确的形容词形式：",
             "feedback": "正确！**lille**（小的，单数）在复数形式下变为 **små**（小的）。"
           },
           {
-            "context": "在面包店 / 收银台（3/5）——水果：",
+            "context": "在面包店 / 收银台（3/5） - 水果：",
             "question": "你也要买点水果吗？",
             "keyHint": "Kasper *此刻*正在挑选（**现在时**）→ 选择 *at tage* 的现在时形式（童话里用了过去时 *tog*）。",
             "prompt": "选择正确的现在时动词：",
             "feedback": "正确！**tager**（拿/买）是 *at tage* 的现在时（童话里的过去时：**tog**）。"
           },
           {
-            "context": "在收银台（4/5）——哪一种苹果：",
+            "context": "在收银台（4/5） - 哪一种苹果：",
             "question": "那是青苹果还是红苹果？",
             "keyHint": "*æbler* 是**复数** → 选择 *rød* 的正确形式。",
             "prompt": "选择正确的形容词：",
-            "feedback": "正确！**røde**（红色的——复数加 **-e**）与 **æbler**（苹果）一致。"
+            "feedback": "正确！**røde**（红色的 - 复数加 **-e**）与 **æbler**（苹果）一致。"
           },
           {
-            "context": "在收银台（5/5）——配咖啡的肉桂卷：",
+            "context": "在收银台（5/5） - 配咖啡的肉桂卷：",
             "question": "还要带点蛋糕吗？",
             "keyHint": "Kasper 谈论刚才的情况（**过去时**）→ 选择 *at kigge* 的过去时形式。",
             "prompt": "选择正确的过去时动词：",
@@ -393,39 +393,39 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "在医生诊所（1/5）——Henrik 说明喉咙痛的情况：",
+            "context": "在医生诊所（1/5） - Henrik 说明喉咙痛的情况：",
             "question": "嗨 Henrik，你今天哪里不舒服？",
             "keyHint": "疼痛**在一瞬间出乎意料地**出现 → 选择**时间副词**。",
             "prompt": "选择正确的副词：",
             "feedback": "正确！**pludselig**（突然）表示症状突然发作。"
           },
           {
-            "context": "在医生诊所（2/5）——关于睡眠：",
+            "context": "在医生诊所（2/5） - 关于睡眠：",
             "question": "你昨晚睡得好吗？",
             "keyHint": "Henrik 描述他**怎样**躺在床上（一动不动）→ 选择**方式副词**。",
             "prompt": "选择正确的副词：",
             "feedback": "正确！**helt stille**（完全不动/完全安静）。"
           },
           {
-            "context": "在医生诊所（3/5）——Henrik 试过的方法：",
+            "context": "在医生诊所（3/5） - Henrik 试过的方法：",
             "question": "你试过喝点东西缓解喉咙痛吗？",
             "keyHint": "选择表示温暖/热的**形容词**（*en* kop te）。",
             "prompt": "选择正确的形容词：",
             "feedback": "正确！**varm**（热的/温暖的）与 *en kop te*（*en*-词）一致。"
           },
           {
-            "context": "在医生诊所（4/5）——医生的判断：",
+            "context": "在医生诊所（4/5） - 医生的判断：",
             "question": "幸好看起来只是普通感冒。",
             "keyHint": "Henrik 询问**结果/推论** → 选择**结果连词**。",
             "prompt": "选择正确的连词：",
             "feedback": "正确！**så**（所以/那么）引出合乎逻辑的结论。"
           },
           {
-            "context": "在医生诊所（5/5）——后续安排：",
+            "context": "在医生诊所（5/5） - 后续安排：",
             "question": "是的，明天在家休息，看看感觉怎么样。",
             "keyHint": "这里涉及**时间先后顺序** → 选择**时间连词**。",
             "prompt": "选择正确的连词：",
-            "feedback": "正确！**før**（在……之前——时间）对比 **for**（因为——原因）。"
+            "feedback": "正确！**før**（在……之前 - 时间）对比 **for**（因为 - 原因）。"
           }
         ],
         "personal": {
@@ -466,35 +466,35 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "生日邀请（1/5）——时间安排：",
+            "context": "生日邀请（1/5） - 时间安排：",
             "question": "嗨 Clara，你周六办生日派对吗？",
             "keyHint": "这里涉及**时间先后顺序** → 选择**时间连词**。",
             "prompt": "选择正确的连词：",
-            "feedback": "正确！**før**（在……之前——时间）对比 **for**（因为——原因）。"
+            "feedback": "正确！**før**（在……之前 - 时间）对比 **for**（因为 - 原因）。"
           },
           {
-            "context": "生日邀请（2/5）——需要带东西吗：",
+            "context": "生日邀请（2/5） - 需要带东西吗：",
             "question": "我很乐意来！我需要带什么吗？",
             "keyHint": "*gaver* 是**复数** → 选择 *fin* 的正确形式。",
             "prompt": "选择正确的形容词：",
-            "feedback": "正确！**fine**（精致的/好看的——复数加 **-e**）与 **gaver**（礼物）一致。"
+            "feedback": "正确！**fine**（精致的/好看的 - 复数加 **-e**）与 **gaver**（礼物）一致。"
           },
           {
-            "context": "生日邀请（3/5）——会有多少人来：",
+            "context": "生日邀请（3/5） - 会有多少人来：",
             "question": "晚饭会有很多人吗？",
             "keyHint": "选择表示**100% / 完全**的程度副词。",
             "prompt": "选择正确的程度副词：",
             "feedback": "正确！**helt**（完全）加强 **roligt**（平静/轻松）的程度。"
           },
           {
-            "context": "生日邀请（4/5）——回忆去年：",
+            "context": "生日邀请（4/5） - 回忆去年：",
             "question": "去年那晚真的很有趣。",
             "keyHint": "选择 *at synge* 的**过去时**形式。",
             "prompt": "选择正确的过去时动词：",
             "feedback": "正确！**sang**（唱了）是 *at synge* 的不规则过去时。"
           },
           {
-            "context": "生日邀请（5/5）——之后的音乐：",
+            "context": "生日邀请（5/5） - 之后的音乐：",
             "question": "后来我们还放了音乐！",
             "keyHint": "选择 *at danse* 的**过去时**形式。",
             "prompt": "选择正确的过去时动词：",
@@ -539,35 +539,35 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "新工作第一天（1/5）——欢迎加入：",
+            "context": "新工作第一天（1/5） - 欢迎加入：",
             "question": "欢迎加入，Jonas！你高兴开始这份工作吗？",
             "keyHint": "Jonas 说明**原因** → 选择**因果连词**。",
             "prompt": "选择正确的连词：",
             "feedback": "正确！**fordi**（因为）引出原因。"
           },
           {
-            "context": "新工作第一天（2/5）——等待之后：",
+            "context": "新工作第一天（2/5） - 等待之后：",
             "question": "招聘过程也花了一点时间，对吧？",
             "keyHint": "Jonas 表达**漫长等待后的如释重负** → 选择**时间副词**。",
             "prompt": "选择正确的时间副词：",
             "feedback": "正确！**endelig**（终于）表达等待之后的欣慰。"
           },
           {
-            "context": "新工作第一天（3/5）——排班和会议：",
+            "context": "新工作第一天（3/5） - 排班和会议：",
             "question": "我们要不要快速过一下你的排班表？",
             "keyHint": "表示日常惯例时使用 *at begynde* 的**现在时**。",
             "prompt": "选择正确的现在时动词：",
             "feedback": "正确！**begynder**（开始）是 *at begynde* 的现在时。"
           },
           {
-            "context": "新工作第一天（4/5）——许多新事物：",
+            "context": "新工作第一天（4/5） - 许多新事物：",
             "question": "八点半。这么多新东西能记住吗？",
             "keyHint": "Jonas 可能会**再一次**询问 → 选择表示重复的**时间副词**。",
             "prompt": "选择正确的副词：",
             "feedback": "正确！**igen**（再次/又）表示再一次。"
           },
           {
-            "context": "新工作第一天（5/5）——对办公室的印象：",
+            "context": "新工作第一天（5/5） - 对办公室的印象：",
             "question": "尽管问就好！你觉得办公室这里怎么样？",
             "keyHint": "办公室很平和、没有噪音 → 选择表示安静的**形容词**。",
             "prompt": "选择正确的词：",
@@ -612,39 +612,39 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "去幼儿园接孩子（1/5）——今天过得怎么样：",
+            "context": "去幼儿园接孩子（1/5） - 今天过得怎么样：",
             "question": "嗨 Maja！今天对 Noah 来说是非常愉快的一天。",
             "keyHint": "Noah 今天早上一直期待着这一天（**过去时** + 反身代词）。",
             "prompt": "选择正确的过去时形式：",
             "feedback": "正确！**glædede sig**（很期待）是 *at glæde sig* 的过去时。"
           },
           {
-            "context": "去幼儿园接孩子（2/5）——在操场上：",
+            "context": "去幼儿园接孩子（2/5） - 在操场上：",
             "question": "他在外面的操场上和其他孩子玩得很好。",
             "keyHint": "两件事**同时**发生 → 选择表示同时性的连词。",
             "prompt": "选择正确的连词：",
             "feedback": "正确！**mens**（当……的同时）连接两个同时进行的动作。"
           },
           {
-            "context": "去幼儿园接孩子（3/5）——周末计划：",
+            "context": "去幼儿园接孩子（3/5） - 周末计划：",
             "question": "你们周末有什么特别安排吗？",
             "keyHint": "在 *hans*（他的）之后，选择 *gammel* 的正确形式。",
             "prompt": "选择正确的形容词形式：",
             "feedback": "正确！**gammel**（年老的）在 *hans* 后面缩合为 **gamle**。"
           },
           {
-            "context": "去幼儿园接孩子（4/5）——在奶奶家：",
+            "context": "去幼儿园接孩子（4/5） - 在奶奶家：",
             "question": "他一定会很开心的！",
             "keyHint": "0%（与 *altid* 相反）→ 选择表示否定的**时间副词**。",
             "prompt": "选择正确的时间副词：",
             "feedback": "正确！**aldrig**（从不）⟷ **altid**（总是）。"
           },
           {
-            "context": "去幼儿园接孩子（5/5）——道别与致谢：",
+            "context": "去幼儿园接孩子（5/5） - 道别与致谢：",
             "question": "如果下雨的话，周一记得带雨衣。",
             "keyHint": "*billeder* 是**复数** → 选择 *dejlig* 的正确形式。",
             "prompt": "选择正确的形容词：",
-            "feedback": "正确！**dejlige**（可爱的/美好的——复数加 **-e**）与 **billeder**（照片）一致。"
+            "feedback": "正确！**dejlige**（可爱的/美好的 - 复数加 **-e**）与 **billeder**（照片）一致。"
           }
         ],
         "personal": {
@@ -685,35 +685,35 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "在院子里和邻居聊日常事务（1/5）——整理阁楼：",
+            "context": "在院子里和邻居聊日常事务（1/5） - 整理阁楼：",
             "question": "嗨 Omar，你在整理阁楼吗？",
             "keyHint": "Omar 承认这**确实/其实**早该做了 → 选择**态度副词**。",
             "prompt": "选择正确的副词：",
             "feedback": "正确！**faktisk**（其实/确实）增添自然的语气。"
           },
           {
-            "context": "在院子里聊日常事务（2/5）——关于大件垃圾：",
+            "context": "在院子里聊日常事务（2/5） - 关于大件垃圾：",
             "question": "你知道大件垃圾清运车什么时候来收吗？",
             "keyHint": "持续到某个**时间节点**（周四）为止 → 选择**时间连词**。",
             "prompt": "选择正确的连词：",
             "feedback": "正确！**indtil**（直到）标明结束的时间点。"
           },
           {
-            "context": "在院子里聊日常事务（3/5）——帮忙搬箱子：",
+            "context": "在院子里聊日常事务（3/5） - 帮忙搬箱子：",
             "question": "需要帮忙搬那个大箱子吗？",
             "keyHint": "沿楼梯向下的**移动方向**（短形式 = 移动）→ 选择**方向副词**。",
             "prompt": "选择正确的方向副词：",
-            "feedback": "正确！**ned**（向下——移动）对比 **nede**（在下面——静态位置）。"
+            "feedback": "正确！**ned**（向下 - 移动）对比 **nede**（在下面 - 静态位置）。"
           },
           {
-            "context": "在院子里聊日常事务（4/5）——什么时候能忙完：",
+            "context": "在院子里聊日常事务（4/5） - 什么时候能忙完：",
             "question": "当然可以！你今天能忙完吗？",
             "keyHint": "Omar 估计自己大概能完成 → 选择**态度副词**。",
             "prompt": "选择正确的副词：",
             "feedback": "正确！**sikkert**（大概/肯定）表达很有可能的估计。"
           },
           {
-            "context": "在院子里聊日常事务（5/5）——箱子放哪里：",
+            "context": "在院子里聊日常事务（5/5） - 箱子放哪里：",
             "question": "我们把箱子放在哪里？",
             "keyHint": "**朝着**某个具体地点（垃圾箱）移动 → 选择**方向短语**。",
             "prompt": "选择正确的表达：",
@@ -745,7 +745,7 @@ export const grantraeetNutidenG4 = {
       "tag": "VI",
       "badge": "Từ truyện cổ tích đến đời thường · 9 nhân vật",
       "title": "Dùng các từ trong Cây thông trong cuộc sống hằng ngày",
-      "sub": "Khu rừng, ngôi sao vàng và gác mái được thay bằng căn hộ, công việc, tàu hỏa, bữa tiệc và gia đình — nhưng động từ, tính từ, trạng từ và từ nối từ truyện cổ tích vẫn giữ nguyên.",
+      "sub": "Khu rừng, ngôi sao vàng và gác mái được thay bằng căn hộ, công việc, tàu hỏa, bữa tiệc và gia đình - nhưng động từ, tính từ, trạng từ và từ nối từ truyện cổ tích vẫn giữ nguyên.",
       "supportOn": "Hỗ trợ: Bật",
       "daOnly": "Chỉ tiếng Đan Mạch",
       "backpackTitle": "Ba lô từ vựng từ Cây thông",
@@ -781,7 +781,7 @@ export const grantraeetNutidenG4 = {
       "nextDialogBtn": "Hội thoại tiếp theo",
       "checkSentence": "Kiểm tra câu",
       "reset": "Làm lại",
-      "fillAllSlots": "Hãy điền đủ cả 4 ô trước — nhấn vào các mảnh từ bên dưới.",
+      "fillAllSlots": "Hãy điền đủ cả 4 ô trước - nhấn vào các mảnh từ bên dưới.",
       "nextBuilder": "Bước tiếp theo: Ghép câu →",
       "nextDialog": "Bước tiếp theo: Hội thoại ngắn (5) →",
       "nextPersonal": "Bước tiếp theo: Câu của riêng bạn →",
@@ -793,7 +793,7 @@ export const grantraeetNutidenG4 = {
       "savedPrefix": "Đã lưu! Câu tiếng Đan Mạch hằng ngày của bạn:",
       "slotsOkPrefix": "ô đã đúng (đã khóa màu xanh lá).",
       "slotErrHint": "Hãy xem lại",
-      "slotErrAction": "— nhấn vào mảnh màu đỏ để di chuyển nó (chú ý viền màu)."
+      "slotErrAction": "- nhấn vào mảnh màu đỏ để di chuyển nó (chú ý viền màu)."
     },
     "backpack": {
       "står (stod)": "đứng / đặt (đã đứng / đặt)",
@@ -838,39 +838,39 @@ export const grantraeetNutidenG4 = {
             "3. Cái gì",
             "4. Tương phản"
           ],
-          "feedback": "Tuyệt vời! **stod der** (có đặt — trật tự V2 sau *I stuen*), **stort** (lớn), **men** (nhưng), **kold** (lạnh)."
+          "feedback": "Tuyệt vời! **stod der** (có đặt - trật tự V2 sau *I stuen*), **stort** (lớn), **men** (nhưng), **kold** (lạnh)."
         },
         "dialogs": [
           {
-            "context": "Gọi điện cho người quản lý tòa nhà (1/5) — Sofie gọi về lò sưởi:",
+            "context": "Gọi điện cho người quản lý tòa nhà (1/5) - Sofie gọi về lò sưởi:",
             "question": "Xin chào, đây là người quản lý tòa nhà. Tôi có thể giúp gì?",
             "keyHint": "Câu trả lời bắt đầu tích cực rồi chuyển sang một vấn đề → chọn **từ nối tương phản**.",
             "prompt": "Chọn từ nối đúng:",
             "feedback": "Chính xác! **men** (nhưng) chuyển hướng từ **fin** (ổn/đẹp) sang chiếc lò sưởi bị hỏng."
           },
           {
-            "context": "Gọi điện cho người quản lý tòa nhà (2/5) — về nhiệt độ:",
+            "context": "Gọi điện cho người quản lý tòa nhà (2/5) - về nhiệt độ:",
             "question": "Bây giờ trong phòng khách có lạnh hoàn toàn không?",
             "keyHint": "Sofie xác nhận bằng **tính từ** chỉ nhiệt độ thấp.",
             "prompt": "Chọn tính từ đúng:",
             "feedback": "Chính xác! **kold** (lạnh) hợp với *stuen* (danh từ giống *en*, không thêm *-t*)."
           },
           {
-            "context": "Gọi điện cho người quản lý tòa nhà (3/5) — về các phòng khác:",
+            "context": "Gọi điện cho người quản lý tòa nhà (3/5) - về các phòng khác:",
             "question": "Được rồi, lò sưởi trong phòng ngủ có hoạt động không?",
             "keyHint": "Sofie nói về *bây giờ* (**thì hiện tại**) → chọn dạng hiện tại của *at virke*.",
             "prompt": "Chọn đúng động từ ở thì hiện tại:",
             "feedback": "Chính xác! **virker** (hoạt động) là thì hiện tại của *at virke* (hoạt động)."
           },
           {
-            "context": "Gọi điện cho người quản lý tòa nhà (4/5) — về đồ đạc gần lò sưởi:",
+            "context": "Gọi điện cho người quản lý tòa nhà (4/5) - về đồ đạc gần lò sưởi:",
             "question": "Có thứ gì đặt trước lò sưởi không?",
             "keyHint": "Sofie nói về *bây giờ* (**thì hiện tại**) → chọn dạng hiện tại của *at stå* (truyện cổ tích dùng quá khứ *stod*).",
             "prompt": "Chọn đúng động từ ở thì hiện tại:",
             "feedback": "Chính xác! **står** (đứng/đặt) là thì hiện tại của *at stå* (thì quá khứ trong truyện cổ tích: **stod**)."
           },
           {
-            "context": "Gọi điện cho người quản lý tòa nhà (5/5) — hẹn giờ ghé qua:",
+            "context": "Gọi điện cho người quản lý tòa nhà (5/5) - hẹn giờ ghé qua:",
             "question": "Tôi sẽ lên lúc hai giờ. Bạn có ở nhà không?",
             "keyHint": "Sofie mô tả căn hộ yên tĩnh → chọn từ chỉ sự yên tĩnh.",
             "prompt": "Chọn từ đúng:",
@@ -897,7 +897,7 @@ export const grantraeetNutidenG4 = {
       },
       "nadia": {
         "title": "Thành phố & giao thông",
-        "storyIntro": "Nadia luôn đợi xe buýt 5A từ sớm. Chú ý các từ từ Phần 1: **altid** (luôn luôn), **kold** (lạnh), **stod** (đứng), **da** (khi — quá khứ), **pludselig** (đột nhiên), **ofte** (thường xuyên).",
+        "storyIntro": "Nadia luôn đợi xe buýt 5A từ sớm. Chú ý các từ từ Phần 1: **altid** (luôn luôn), **kold** (lạnh), **stod** (đứng), **da** (khi - quá khứ), **pludselig** (đột nhiên), **ofte** (thường xuyên).",
         "mirror": {
           "prompt": "Chọn danh từ xác định đời thường đúng cho buổi sáng của Nadia:",
           "feedback": "Chính xác! **bussen** (xe buýt) hợp với nhà ga, còn **kold** (lạnh), **kom** (đến) và **endelig** (cuối cùng) lấy thẳng từ truyện cổ tích."
@@ -911,43 +911,43 @@ export const grantraeetNutidenG4 = {
             "3. Nơi chốn",
             "4. Thời gian"
           ],
-          "feedback": "Tuyệt vời! **stod** (đứng — V2), **da** (khi, quá khứ), **pludselig** (đột nhiên), **kom** (đến)."
+          "feedback": "Tuyệt vời! **stod** (đứng - V2), **da** (khi, quá khứ), **pludselig** (đột nhiên), **kom** (đến)."
         },
         "dialogs": [
           {
-            "context": "Ở trạm xe buýt (1/5) — xe buýt đã chạy chưa?",
+            "context": "Ở trạm xe buýt (1/5) - xe buýt đã chạy chưa?",
             "question": "Xin lỗi, bạn có biết xe buýt 5A đã chạy chưa?",
             "keyHint": "Nadia làm điều này **mỗi lần** (100%) → chọn **trạng từ chỉ thời gian**.",
             "prompt": "Chọn trạng từ chỉ thời gian đúng:",
             "feedback": "Chính xác! **altid** (luôn luôn) ⟷ **aldrig** (không bao giờ)."
           },
           {
-            "context": "Ở trạm xe buýt (2/5) — về thời tiết:",
+            "context": "Ở trạm xe buýt (2/5) - về thời tiết:",
             "question": "Chà, đứng đây chờ khá là lạnh.",
             "keyHint": "Nadia đồng ý bằng **tính từ** chỉ nhiệt độ thấp.",
             "prompt": "Chọn tính từ đúng:",
             "feedback": "Chính xác! **kold** (lạnh) hợp với *en morgen* (danh từ giống *en*)."
           },
           {
-            "context": "Ở trạm xe buýt (3/5) — về việc trễ chuyến:",
+            "context": "Ở trạm xe buýt (3/5) - về việc trễ chuyến:",
             "question": "Buổi sáng xe buýt có hay đến muộn không?",
             "keyHint": "Điều đó xảy ra **nhiều lần** → chọn **trạng từ chỉ thời gian**.",
             "prompt": "Chọn trạng từ chỉ thời gian đúng:",
             "feedback": "Chính xác! **ofte** (thường xuyên) có nghĩa là hay xảy ra."
           },
           {
-            "context": "Ở trạm xe buýt (4/5) — xe buýt xuất hiện:",
+            "context": "Ở trạm xe buýt (4/5) - xe buýt xuất hiện:",
             "question": "Nhìn kìa, hình như xe đang rẽ qua góc đường tới rồi!",
             "keyHint": "Điều gì đó xảy ra **bất ngờ trong chốc lát** → chọn **trạng từ chỉ thời gian**.",
             "prompt": "Chọn trạng từ chỉ thời gian đúng:",
             "feedback": "Chính xác! **pludselig** (đột nhiên) đánh dấu khoảnh khắc bất ngờ."
           },
           {
-            "context": "Ở trạm xe buýt (5/5) — về hôm qua:",
+            "context": "Ở trạm xe buýt (5/5) - về hôm qua:",
             "question": "May mà chúng ta không đi bộ sang ga tàu.",
             "keyHint": "Một lần cụ thể trong **quá khứ** → chọn **từ nối thời gian quá khứ**.",
             "prompt": "Chọn từ nối đúng:",
-            "feedback": "Chính xác! **da** (khi — một lần trong quá khứ) nối hai hành động quá khứ."
+            "feedback": "Chính xác! **da** (khi - một lần trong quá khứ) nối hai hành động quá khứ."
           }
         ],
         "personal": {
@@ -988,35 +988,35 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "Trò chuyện với hàng xóm ở lối vào (1/5) — sau giờ học ở trường ngôn ngữ:",
+            "context": "Trò chuyện với hàng xóm ở lối vào (1/5) - sau giờ học ở trường ngôn ngữ:",
             "question": "Chào Emil! Hôm nay bạn có đi học ở trường ngôn ngữ không?",
             "keyHint": "Vị trí tĩnh ở ngoài trời (trái nghĩa với *inde*) → chọn **trạng từ chỉ nơi chốn**.",
             "prompt": "Chọn trạng từ chỉ nơi chốn đúng:",
-            "feedback": "Chính xác! **ude** (ở bên ngoài — vị trí tĩnh) so với **ud** (ra ngoài — chuyển động)."
+            "feedback": "Chính xác! **ude** (ở bên ngoài - vị trí tĩnh) so với **ud** (ra ngoài - chuyển động)."
           },
           {
-            "context": "Trò chuyện với hàng xóm (2/5) — đi dạo trong công viên:",
+            "context": "Trò chuyện với hàng xóm (2/5) - đi dạo trong công viên:",
             "question": "Bạn đang đi sang công viên à?",
             "keyHint": "Emil giải thích **lý do** → chọn **từ nối chỉ nguyên nhân**.",
             "prompt": "Chọn từ nối đúng:",
             "feedback": "Chính xác! **for** (vì) nêu lý do, và **frisk luft** (không khí trong lành) không dùng mạo từ."
           },
           {
-            "context": "Trò chuyện với hàng xóm (3/5) — về công viên:",
+            "context": "Trò chuyện với hàng xóm (3/5) - về công viên:",
             "question": "Bên hồ ở đằng kia cũng dễ chịu lắm.",
             "keyHint": "*træer* là **số nhiều** → chọn dạng tính từ đúng.",
             "prompt": "Chọn dạng tính từ đúng:",
-            "feedback": "Chính xác! **høje** (cao — số nhiều thêm **-e**) hợp với **træer** (những cái cây)."
+            "feedback": "Chính xác! **høje** (cao - số nhiều thêm **-e**) hợp với **træer** (những cái cây)."
           },
           {
-            "context": "Trò chuyện với hàng xóm ở hành lang (4/5) — về ban công:",
+            "context": "Trò chuyện với hàng xóm ở hành lang (4/5) - về ban công:",
             "question": "Nhân tiện, mấy cây trên ban công của bạn dạo này thế nào rồi?",
             "keyHint": "Emil nói về *bây giờ* (**thì hiện tại**) → chọn dạng hiện tại của *at vokse* (truyện cổ tích dùng quá khứ *voksede*).",
             "prompt": "Chọn đúng động từ ở thì hiện tại:",
             "feedback": "Chính xác! **vokser** (lớn lên/phát triển) là thì hiện tại của *at vokse* (thì quá khứ trong truyện cổ tích: **voksede**)."
           },
           {
-            "context": "Trò chuyện với hàng xóm (5/5) — hẹn uống cà phê:",
+            "context": "Trò chuyện với hàng xóm (5/5) - hẹn uống cà phê:",
             "question": "Hôm nào chúng ta đi uống một tách cà phê nhé?",
             "keyHint": "Emil nêu **hai ngày** cùng nhau → chọn **từ nối bổ sung**.",
             "prompt": "Chọn từ nối đúng:",
@@ -1061,35 +1061,35 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "Ở tiệm bánh (1/5) — Kasper mua bánh mì:",
+            "context": "Ở tiệm bánh (1/5) - Kasper mua bánh mì:",
             "question": "Xin chào, hôm nay bạn muốn mua gì?",
             "keyHint": "Kasper giải thích **lý do** → chọn **từ nối chỉ nguyên nhân**.",
             "prompt": "Chọn từ nối đúng:",
             "feedback": "Chính xác! **for** (vì) giải thích lý do anh ấy cần mua thêm bánh mì."
           },
           {
-            "context": "Ở tiệm bánh (2/5) — ổ bánh lớn hay bánh tròn nhỏ:",
+            "context": "Ở tiệm bánh (2/5) - ổ bánh lớn hay bánh tròn nhỏ:",
             "question": "Bạn muốn một ổ bánh mì lớn hay bánh tròn nhỏ?",
             "keyHint": "*boller* là **số nhiều** → chọn dạng số nhiều của *lille*.",
             "prompt": "Chọn dạng tính từ đúng:",
             "feedback": "Chính xác! **lille** (nhỏ, số ít) chuyển thành **små** (nhỏ) ở số nhiều."
           },
           {
-            "context": "Ở tiệm bánh / quầy thanh toán (3/5) — trái cây:",
+            "context": "Ở tiệm bánh / quầy thanh toán (3/5) - trái cây:",
             "question": "Bạn có muốn mua thêm trái cây không?",
             "keyHint": "Kasper chọn *ngay bây giờ* (**thì hiện tại**) → chọn dạng hiện tại của *at tage* (truyện cổ tích dùng quá khứ *tog*).",
             "prompt": "Chọn đúng động từ ở thì hiện tại:",
             "feedback": "Chính xác! **tager** (lấy) là thì hiện tại của *at tage* (thì quá khứ trong truyện cổ tích: **tog**)."
           },
           {
-            "context": "Ở quầy thanh toán (4/5) — loại táo nào:",
+            "context": "Ở quầy thanh toán (4/5) - loại táo nào:",
             "question": "Đó là táo xanh hay táo đỏ vậy?",
             "keyHint": "*æbler* là **số nhiều** → chọn dạng đúng của *rød*.",
             "prompt": "Chọn tính từ đúng:",
-            "feedback": "Chính xác! **røde** (đỏ — số nhiều thêm **-e**) hợp với **æbler** (những quả táo)."
+            "feedback": "Chính xác! **røde** (đỏ - số nhiều thêm **-e**) hợp với **æbler** (những quả táo)."
           },
           {
-            "context": "Ở quầy thanh toán (5/5) — bánh cuộn quế ăn kèm cà phê:",
+            "context": "Ở quầy thanh toán (5/5) - bánh cuộn quế ăn kèm cà phê:",
             "question": "Bạn có muốn mua thêm bánh ngọt không?",
             "keyHint": "Kasper nói về lúc nãy (**thì quá khứ**) → chọn dạng quá khứ của *at kigge*.",
             "prompt": "Chọn động từ quá khứ đúng:",
@@ -1134,39 +1134,39 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "Ở phòng khám bác sĩ (1/5) — Henrik kể về cơn đau họng:",
+            "context": "Ở phòng khám bác sĩ (1/5) - Henrik kể về cơn đau họng:",
             "question": "Chào Henrik, hôm nay anh đến khám vì vấn đề gì?",
             "keyHint": "Cơn đau xuất hiện **bất ngờ trong chốc lát** → chọn **trạng từ chỉ thời gian**.",
             "prompt": "Chọn trạng từ đúng:",
             "feedback": "Chính xác! **pludselig** (đột nhiên) diễn tả sự khởi phát bất ngờ."
           },
           {
-            "context": "Ở phòng khám bác sĩ (2/5) — về giấc ngủ:",
+            "context": "Ở phòng khám bác sĩ (2/5) - về giấc ngủ:",
             "question": "Đêm qua anh có ngủ ngon giấc không?",
             "keyHint": "Henrik mô tả **cách** anh nằm trên giường (không cử động) → chọn **trạng từ chỉ cách thức**.",
             "prompt": "Chọn trạng từ đúng:",
             "feedback": "Chính xác! **helt stille** (hoàn toàn nằm yên/yên lặng)."
           },
           {
-            "context": "Ở phòng khám bác sĩ (3/5) — điều Henrik đã thử:",
+            "context": "Ở phòng khám bác sĩ (3/5) - điều Henrik đã thử:",
             "question": "Anh đã thử uống gì đó cho cổ họng chưa?",
             "keyHint": "Chọn **tính từ** nghĩa là ấm (*en* kop te).",
             "prompt": "Chọn tính từ đúng:",
             "feedback": "Chính xác! **varm** (ấm/nóng) hợp với *en kop te* (danh từ giống *en*)."
           },
           {
-            "context": "Ở phòng khám bác sĩ (4/5) — nhận định của bác sĩ:",
+            "context": "Ở phòng khám bác sĩ (4/5) - nhận định của bác sĩ:",
             "question": "May mắn là trông chỉ giống cảm lạnh thông thường thôi.",
             "keyHint": "Henrik hỏi về **kết quả/hệ quả** → chọn **từ nối chỉ kết quả**.",
             "prompt": "Chọn từ nối đúng:",
             "feedback": "Chính xác! **så** (vậy nên) mở đầu kết luận hợp lý."
           },
           {
-            "context": "Ở phòng khám bác sĩ (5/5) — theo dõi tiếp:",
+            "context": "Ở phòng khám bác sĩ (5/5) - theo dõi tiếp:",
             "question": "Vâng, ngày mai cứ ở nhà nghỉ ngơi và xem anh thấy thế nào.",
             "keyHint": "Đây là về **trình tự thời gian** → chọn **từ nối thời gian**.",
             "prompt": "Chọn từ nối đúng:",
-            "feedback": "Chính xác! **før** (trước khi — thời gian) so với **for** (vì — nguyên nhân)."
+            "feedback": "Chính xác! **før** (trước khi - thời gian) so với **for** (vì - nguyên nhân)."
           }
         ],
         "personal": {
@@ -1207,35 +1207,35 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "Lời mời sinh nhật (1/5) — thời gian:",
+            "context": "Lời mời sinh nhật (1/5) - thời gian:",
             "question": "Chào Clara, thứ Bảy này bạn có tổ chức sinh nhật không?",
             "keyHint": "Đây là về **trình tự thời gian** → chọn **từ nối thời gian**.",
             "prompt": "Chọn từ nối đúng:",
-            "feedback": "Chính xác! **før** (trước khi — thời gian) so với **for** (vì — nguyên nhân)."
+            "feedback": "Chính xác! **før** (trước khi - thời gian) so với **for** (vì - nguyên nhân)."
           },
           {
-            "context": "Lời mời sinh nhật (2/5) — có cần mang gì không?",
+            "context": "Lời mời sinh nhật (2/5) - có cần mang gì không?",
             "question": "Mình rất muốn đến! Mình có cần mang gì theo không?",
             "keyHint": "*gaver* là **số nhiều** → chọn dạng đúng của *fin*.",
             "prompt": "Chọn tính từ đúng:",
-            "feedback": "Chính xác! **fine** (đẹp/xịn — số nhiều thêm **-e**) hợp với **gaver** (quà tặng)."
+            "feedback": "Chính xác! **fine** (đẹp/xịn - số nhiều thêm **-e**) hợp với **gaver** (quà tặng)."
           },
           {
-            "context": "Lời mời sinh nhật (3/5) — có bao nhiêu người đến?",
+            "context": "Lời mời sinh nhật (3/5) - có bao nhiêu người đến?",
             "question": "Bữa tối sẽ có đông người không?",
             "keyHint": "Chọn từ nhấn mạnh có nghĩa là **100% / hoàn toàn**.",
             "prompt": "Chọn trạng từ chỉ mức độ đúng:",
             "feedback": "Chính xác! **helt** (hoàn toàn) nhấn mạnh cho **roligt** (êm ả/thoải mái)."
           },
           {
-            "context": "Lời mời sinh nhật (4/5) — kỷ niệm năm ngoái:",
+            "context": "Lời mời sinh nhật (4/5) - kỷ niệm năm ngoái:",
             "question": "Năm ngoái thực sự là một buổi tối rất vui.",
             "keyHint": "Chọn dạng **thì quá khứ** của *at synge*.",
             "prompt": "Chọn động từ quá khứ đúng:",
             "feedback": "Chính xác! **sang** (đã hát) là dạng quá khứ bất quy tắc của *at synge*."
           },
           {
-            "context": "Lời mời sinh nhật (5/5) — bật nhạc sau đó:",
+            "context": "Lời mời sinh nhật (5/5) - bật nhạc sau đó:",
             "question": "Và sau đó chúng ta còn bật nhạc lên nữa!",
             "keyHint": "Chọn dạng **thì quá khứ** của *at danse*.",
             "prompt": "Chọn động từ quá khứ đúng:",
@@ -1280,35 +1280,35 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "Ngày đầu ở công việc mới (1/5) — chào mừng:",
+            "context": "Ngày đầu ở công việc mới (1/5) - chào mừng:",
             "question": "Chào mừng Jonas! Bạn có vui khi bắt đầu không?",
             "keyHint": "Jonas nêu **lý do** → chọn **từ nối chỉ nguyên nhân**.",
             "prompt": "Chọn từ nối đúng:",
             "feedback": "Chính xác! **fordi** (bởi vì) mở đầu lý do."
           },
           {
-            "context": "Ngày đầu ở công việc mới (2/5) — sau thời gian chờ đợi:",
+            "context": "Ngày đầu ở công việc mới (2/5) - sau thời gian chờ đợi:",
             "question": "Quá trình tuyển dụng cũng mất một chút thời gian, phải không?",
             "keyHint": "Jonas bày tỏ sự nhẹ nhõm **sau thời gian dài chờ đợi** → chọn **trạng từ chỉ thời gian**.",
             "prompt": "Chọn trạng từ chỉ thời gian đúng:",
             "feedback": "Chính xác! **endelig** (cuối cùng thì) thể hiện sự nhẹ nhõm sau khi chờ đợi."
           },
           {
-            "context": "Ngày đầu ở công việc mới (3/5) — lịch làm việc và cuộc họp:",
+            "context": "Ngày đầu ở công việc mới (3/5) - lịch làm việc và cuộc họp:",
             "question": "Chúng ta xem nhanh qua lịch làm việc của bạn nhé?",
             "keyHint": "**Thì hiện tại** của *at begynde* được dùng cho thói quen định kỳ.",
             "prompt": "Chọn động từ hiện tại đúng:",
             "feedback": "Chính xác! **begynder** (bắt đầu) là thì hiện tại của *at begynde*."
           },
           {
-            "context": "Ngày đầu ở công việc mới (4/5) — nhiều điều mới:",
+            "context": "Ngày đầu ở công việc mới (4/5) - nhiều điều mới:",
             "question": "Tám giờ rưỡi. Có dễ nhớ hết tất cả những điều mới không?",
             "keyHint": "Jonas có thể sẽ hỏi **thêm một lần nữa** → chọn **trạng từ chỉ thời gian** diễn tả sự lặp lại.",
             "prompt": "Chọn trạng từ đúng:",
             "feedback": "Chính xác! **igen** (lại/một lần nữa) có nghĩa là thêm lần nữa."
           },
           {
-            "context": "Ngày đầu ở công việc mới (5/5) — cảm nhận về văn phòng:",
+            "context": "Ngày đầu ở công việc mới (5/5) - cảm nhận về văn phòng:",
             "question": "Bạn cứ hỏi thoải mái nhé! Bạn thấy văn phòng ở đây thế nào?",
             "keyHint": "Văn phòng êm ả, không ồn ào → chọn **tính từ** chỉ sự yên tĩnh.",
             "prompt": "Chọn từ đúng:",
@@ -1353,39 +1353,39 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "Đón con ở nhà trẻ (1/5) — một ngày diễn ra thế nào:",
+            "context": "Đón con ở nhà trẻ (1/5) - một ngày diễn ra thế nào:",
             "question": "Chào Maja! Hôm nay là một ngày thực sự vui với Noah.",
             "keyHint": "Noah đã mong chờ ngày này suốt buổi sáng (**thì quá khứ** + đại từ phản thân).",
             "prompt": "Chọn dạng quá khứ đúng:",
             "feedback": "Chính xác! **glædede sig** (đã rất mong chờ) là thì quá khứ của *at glæde sig*."
           },
           {
-            "context": "Đón con ở nhà trẻ (2/5) — ngoài sân chơi:",
+            "context": "Đón con ở nhà trẻ (2/5) - ngoài sân chơi:",
             "question": "Bé đã chơi rất vui với các bạn khác ngoài sân chơi.",
             "keyHint": "Hai việc xảy ra **cùng một lúc** → chọn từ nối chỉ sự đồng thời.",
             "prompt": "Chọn từ nối đúng:",
             "feedback": "Chính xác! **mens** (trong khi) nối hai hành động xảy ra đồng thời."
           },
           {
-            "context": "Đón con ở nhà trẻ (3/5) — kế hoạch cuối tuần:",
+            "context": "Đón con ở nhà trẻ (3/5) - kế hoạch cuối tuần:",
             "question": "Cuối tuần này nhà mình có kế hoạch gì đặc biệt không?",
             "keyHint": "Sau *hans* (của bé), chọn dạng đúng của *gammel*.",
             "prompt": "Chọn dạng tính từ đúng:",
             "feedback": "Chính xác! **gammel** (già/lớn tuổi) rút gọn thành **gamle** sau *hans*."
           },
           {
-            "context": "Đón con ở nhà trẻ (4/5) — ở nhà bà nội:",
+            "context": "Đón con ở nhà trẻ (4/5) - ở nhà bà nội:",
             "question": "Bé chắc sẽ vui lắm đấy!",
             "keyHint": "0% (trái nghĩa với *altid*) → chọn **trạng từ chỉ thời gian** phủ định.",
             "prompt": "Chọn trạng từ chỉ thời gian đúng:",
             "feedback": "Chính xác! **aldrig** (không bao giờ) ⟷ **altid** (luôn luôn)."
           },
           {
-            "context": "Đón con ở nhà trẻ (5/5) — chào tạm biệt và cảm ơn:",
+            "context": "Đón con ở nhà trẻ (5/5) - chào tạm biệt và cảm ơn:",
             "question": "Nhớ mang đồ đi mưa vào thứ Hai nếu trời mưa nhé.",
             "keyHint": "*billeder* là **số nhiều** → chọn dạng đúng của *dejlig*.",
             "prompt": "Chọn tính từ đúng:",
-            "feedback": "Chính xác! **dejlige** (đáng yêu/tuyệt đẹp — số nhiều thêm **-e**) hợp với **billeder** (những bức ảnh)."
+            "feedback": "Chính xác! **dejlige** (đáng yêu/tuyệt đẹp - số nhiều thêm **-e**) hợp với **billeder** (những bức ảnh)."
           }
         ],
         "personal": {
@@ -1426,35 +1426,35 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "Trò chuyện thực tế với hàng xóm ngoài sân (1/5) — dọn gác mái:",
+            "context": "Trò chuyện thực tế với hàng xóm ngoài sân (1/5) - dọn gác mái:",
             "question": "Chào Omar, bạn đang dọn dẹp gác mái à?",
             "keyHint": "Omar thừa nhận đã **thực sự** đến lúc phải dọn → chọn **trạng từ chỉ thái độ**.",
             "prompt": "Chọn trạng từ đúng:",
             "feedback": "Chính xác! **faktisk** (thực ra/thực sự) thêm sắc thái tự nhiên."
           },
           {
-            "context": "Trò chuyện ngoài sân (2/5) — về rác cồng kềnh:",
+            "context": "Trò chuyện ngoài sân (2/5) - về rác cồng kềnh:",
             "question": "Bạn có biết khi nào xe thu gom rác cồng kềnh đến lấy không?",
             "keyHint": "Khoảng thời gian kéo dài tới một **mốc kết thúc** (thứ Năm) → chọn **từ nối thời gian**.",
             "prompt": "Chọn từ nối đúng:",
             "feedback": "Chính xác! **indtil** (cho đến khi) đánh dấu thời điểm kết thúc."
           },
           {
-            "context": "Trò chuyện ngoài sân (3/5) — giúp bê thùng:",
+            "context": "Trò chuyện ngoài sân (3/5) - giúp bê thùng:",
             "question": "Bạn có cần phụ một tay với cái thùng lớn đó không?",
             "keyHint": "**Chuyển động** đi xuống cầu thang (dạng ngắn = chuyển động) → chọn **trạng từ chỉ phương hướng**.",
             "prompt": "Chọn trạng từ chỉ phương hướng đúng:",
-            "feedback": "Chính xác! **ned** (xuống — chuyển động) so với **nede** (ở dưới — vị trí tĩnh)."
+            "feedback": "Chính xác! **ned** (xuống - chuyển động) so với **nede** (ở dưới - vị trí tĩnh)."
           },
           {
-            "context": "Trò chuyện ngoài sân (4/5) — khi nào xong:",
+            "context": "Trò chuyện ngoài sân (4/5) - khi nào xong:",
             "question": "Tất nhiên rồi! Hôm nay bạn có làm xong không?",
             "keyHint": "Omar ước tính mình có lẽ sẽ xong → chọn **trạng từ chỉ thái độ**.",
             "prompt": "Chọn trạng từ đúng:",
             "feedback": "Chính xác! **sikkert** (chắc hẳn/có lẽ) diễn tả một ước đoán có khả năng cao."
           },
           {
-            "context": "Trò chuyện ngoài sân (5/5) — đặt thùng ở đâu:",
+            "context": "Trò chuyện ngoài sân (5/5) - đặt thùng ở đâu:",
             "question": "Chúng ta đặt cái thùng ở đâu đây?",
             "keyHint": "Chuyển động **sang hướng tới** một vị trí cụ thể (thùng rác lớn) → chọn **cụm từ chỉ phương hướng**.",
             "prompt": "Chọn cách diễn đạt đúng:",
@@ -1486,7 +1486,7 @@ export const grantraeetNutidenG4 = {
       "tag": "TH",
       "badge": "จากนิทานสู่ชีวิตประจำวัน · 9 ตัวละคร",
       "title": "ใช้คำศัพท์จากเรื่องต้นสนในชีวิตประจำวัน",
-      "sub": "ป่า ดาวทอง และห้องใต้หลังคาถูกเปลี่ยนเป็นอพาร์ตเมนต์ ที่ทำงาน รถไฟ งานเลี้ยง และครอบครัว — แต่คำกริยา คำคุณศัพท์ คำวิเศษณ์ และคำเชื่อมจากนิทานยังคงเหมือนเดิมทุกประการ",
+      "sub": "ป่า ดาวทอง และห้องใต้หลังคาถูกเปลี่ยนเป็นอพาร์ตเมนต์ ที่ทำงาน รถไฟ งานเลี้ยง และครอบครัว - แต่คำกริยา คำคุณศัพท์ คำวิเศษณ์ และคำเชื่อมจากนิทานยังคงเหมือนเดิมทุกประการ",
       "supportOn": "ตัวช่วยภาษา: เปิด",
       "daOnly": "เฉพาะภาษาเดนมาร์ก",
       "backpackTitle": "กระเป๋าคำศัพท์ของคุณจากเรื่องต้นสน",
@@ -1522,7 +1522,7 @@ export const grantraeetNutidenG4 = {
       "nextDialogBtn": "บทสนทนาถัดไป",
       "checkSentence": "ตรวจประโยค",
       "reset": "เริ่มใหม่",
-      "fillAllSlots": "เติมให้ครบทั้ง 4 ช่องก่อน — คลิกที่บล็อกคำด้านล่าง",
+      "fillAllSlots": "เติมให้ครบทั้ง 4 ช่องก่อน - คลิกที่บล็อกคำด้านล่าง",
       "nextBuilder": "ขั้นต่อไป: สร้างประโยค →",
       "nextDialog": "ขั้นต่อไป: บทสนทนาสั้น (5) →",
       "nextPersonal": "ขั้นต่อไป: ประโยคของคุณเอง →",
@@ -1534,7 +1534,7 @@ export const grantraeetNutidenG4 = {
       "savedPrefix": "บันทึกแล้ว! ประโยคภาษาเดนมาร์กในชีวิตประจำวันของคุณ:",
       "slotsOkPrefix": "ช่องถูกต้องแล้ว (ล็อกเป็นสีเขียว)",
       "slotErrHint": "ลองดูที่",
-      "slotErrAction": "— คลิกที่บล็อกสีแดงเพื่อย้ายตำแหน่ง (สังเกตสีขอบ)"
+      "slotErrAction": "- คลิกที่บล็อกสีแดงเพื่อย้ายตำแหน่ง (สังเกตสีขอบ)"
     },
     "backpack": {
       "står (stod)": "ยืน / ตั้งอยู่ (เคยยืน / ตั้งอยู่)",
@@ -1579,39 +1579,39 @@ export const grantraeetNutidenG4 = {
             "3. อะไร",
             "4. ข้อขัดแย้ง"
           ],
-          "feedback": "ยอดเยี่ยม! **stod der** (มีตั้งอยู่ — เรียงคำแบบ V2 หลัง *I stuen*), **stort** (ใหญ่), **men** (แต่), **kold** (หนาว)"
+          "feedback": "ยอดเยี่ยม! **stod der** (มีตั้งอยู่ - เรียงคำแบบ V2 หลัง *I stuen*), **stort** (ใหญ่), **men** (แต่), **kold** (หนาว)"
         },
         "dialogs": [
           {
-            "context": "โทรคุยกับผู้ดูแลอาคาร (1/5) — Sofie โทรแจ้งเรื่องเครื่องทำความร้อน:",
+            "context": "โทรคุยกับผู้ดูแลอาคาร (1/5) - Sofie โทรแจ้งเรื่องเครื่องทำความร้อน:",
             "question": "สวัสดีครับ ผู้ดูแลอาคารครับ มีอะไรให้ช่วยไหมครับ?",
             "keyHint": "คำตอบเริ่มในเชิงบวกแล้วเปลี่ยนไปสู่ปัญหา → เลือก**คำเชื่อมแสดงความขัดแย้ง**",
             "prompt": "เลือกคำเชื่อมที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **men** (แต่) เปลี่ยนทิศทางจาก **fin** (ดี/เรียบร้อย) ไปสู่เครื่องทำความร้อนที่เสีย"
           },
           {
-            "context": "โทรคุยกับผู้ดูแลอาคาร (2/5) — เรื่องอุณหภูมิ:",
+            "context": "โทรคุยกับผู้ดูแลอาคาร (2/5) - เรื่องอุณหภูมิ:",
             "question": "ตอนนี้ในห้องนั่งเล่นหนาวไปหมดเลยไหม?",
             "keyHint": "Sofie ยืนยันด้วย**คำคุณศัพท์**ที่บอกอุณหภูมิต่ำ",
             "prompt": "เลือกคำคุณศัพท์ที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **kold** (หนาว/เย็น) สอดคล้องกับ *stuen* (คำนามกลุ่ม *en* ไม่เติม *-t*)"
           },
           {
-            "context": "โทรคุยกับผู้ดูแลอาคาร (3/5) — เรื่องห้องอื่นๆ:",
+            "context": "โทรคุยกับผู้ดูแลอาคาร (3/5) - เรื่องห้องอื่นๆ:",
             "question": "โอเค เครื่องทำความร้อนในห้องนอนทำงานไหม?",
             "keyHint": "Sofie พูดถึง*ตอนนี้* (**ปัจจุบันกาล**) → เลือกรูปปัจจุบันของ *at virke*",
             "prompt": "เลือกคำกริยารูปปัจจุบันที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **virker** (ทำงาน) เป็นรูปปัจจุบันกาลของ *at virke* (ทำงาน/ใช้ได้)"
           },
           {
-            "context": "โทรคุยกับผู้ดูแลอาคาร (4/5) — เรื่องเฟอร์นิเจอร์ใกล้เครื่องทำความร้อน:",
+            "context": "โทรคุยกับผู้ดูแลอาคาร (4/5) - เรื่องเฟอร์นิเจอร์ใกล้เครื่องทำความร้อน:",
             "question": "มีอะไรตั้งอยู่หน้าเครื่องทำความร้อนไหม?",
             "keyHint": "Sofie พูดถึง*ตอนนี้* (**ปัจจุบันกาล**) → เลือกรูปปัจจุบันของ *at stå* (ในนิทานใช้รูปอดีต *stod*)",
             "prompt": "เลือกคำกริยารูปปัจจุบันที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **står** (ตั้งอยู่/ยืนอยู่) เป็นรูปปัจจุบันกาลของ *at stå* (รูปอดีตกาลในนิทาน: **stod**)"
           },
           {
-            "context": "โทรคุยกับผู้ดูแลอาคาร (5/5) — นัดเวลาเข้ามาดู:",
+            "context": "โทรคุยกับผู้ดูแลอาคาร (5/5) - นัดเวลาเข้ามาดู:",
             "question": "ผมจะขึ้นไปตอนบ่ายสองโมง คุณอยู่บ้านไหม?",
             "keyHint": "Sofie อธิบายอพาร์ตเมนต์ที่สงบ → เลือกคำที่หมายถึงเงียบ",
             "prompt": "เลือกคำที่ถูกต้อง:",
@@ -1638,7 +1638,7 @@ export const grantraeetNutidenG4 = {
       },
       "nadia": {
         "title": "เมืองและการเดินทาง",
-        "storyIntro": "Nadia มารอรถเมล์สาย 5A ก่อนเวลาเสมอ สังเกตคำศัพท์จากตอนที่ 1: **altid** (เสมอ), **kold** (หนาว), **stod** (ยืน), **da** (เมื่อ — อดีต), **pludselig** (ทันใดนั้น), **ofte** (บ่อยๆ)",
+        "storyIntro": "Nadia มารอรถเมล์สาย 5A ก่อนเวลาเสมอ สังเกตคำศัพท์จากตอนที่ 1: **altid** (เสมอ), **kold** (หนาว), **stod** (ยืน), **da** (เมื่อ - อดีต), **pludselig** (ทันใดนั้น), **ofte** (บ่อยๆ)",
         "mirror": {
           "prompt": "เลือกคำนามชี้เฉพาะในชีวิตประจำวันที่เหมาะกับเช้าวันนั้นของ Nadia:",
           "feedback": "ถูกต้อง! **bussen** (รถเมล์) เข้ากับสถานี ขณะที่ **kold** (หนาว), **kom** (มา) และ **endelig** (ในที่สุด) มาจากนิทานโดยตรง"
@@ -1652,43 +1652,43 @@ export const grantraeetNutidenG4 = {
             "3. สถานที่",
             "4. เวลา"
           ],
-          "feedback": "ยอดเยี่ยม! **stod** (ยืน — V2), **da** (เมื่อ, อดีต), **pludselig** (ทันใดนั้น), **kom** (มาแล้ว)"
+          "feedback": "ยอดเยี่ยม! **stod** (ยืน - V2), **da** (เมื่อ, อดีต), **pludselig** (ทันใดนั้น), **kom** (มาแล้ว)"
         },
         "dialogs": [
           {
-            "context": "ที่ป้ายรถเมล์ (1/5) — รถเมล์ออกไปแล้วหรือยัง?",
+            "context": "ที่ป้ายรถเมล์ (1/5) - รถเมล์ออกไปแล้วหรือยัง?",
             "question": "ขอโทษนะครับ รู้ไหมว่ารถเมล์สาย 5A ออกไปแล้วหรือยัง?",
             "keyHint": "Nadia ทำแบบนี้**ทุกครั้ง** (100%) → เลือก**คำวิเศษณ์บอกเวลา**",
             "prompt": "เลือกคำวิเศษณ์บอกเวลาที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **altid** (เสมอ) ⟷ **aldrig** (ไม่เคย)"
           },
           {
-            "context": "ที่ป้ายรถเมล์ (2/5) — เรื่องอากาศ:",
+            "context": "ที่ป้ายรถเมล์ (2/5) - เรื่องอากาศ:",
             "question": "เฮ้อ ยืนรอตรงนี้ค่อนข้างหนาวเลยนะ",
             "keyHint": "Nadia เห็นด้วยด้วย**คำคุณศัพท์**ที่บอกอุณหภูมิต่ำ",
             "prompt": "เลือกคำคุณศัพท์ที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **kold** (หนาว) สอดคล้องกับ *en morgen* (คำนามกลุ่ม *en*)"
           },
           {
-            "context": "ที่ป้ายรถเมล์ (3/5) — เรื่องรถมาช้า:",
+            "context": "ที่ป้ายรถเมล์ (3/5) - เรื่องรถมาช้า:",
             "question": "ตอนเช้ารถเมล์มาสายบ่อยไหม?",
             "keyHint": "เรื่องนี้เกิดขึ้น**หลายครั้ง** → เลือก**คำวิเศษณ์บอกเวลา**",
             "prompt": "เลือกคำวิเศษณ์บอกเวลาที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **ofte** (บ่อย) หมายถึงเกิดขึ้นเป็นประจำ"
           },
           {
-            "context": "ที่ป้ายรถเมล์ (4/5) — รถเมล์โผล่มาแล้ว:",
+            "context": "ที่ป้ายรถเมล์ (4/5) - รถเมล์โผล่มาแล้ว:",
             "question": "ดูสิ เหมือนรถกำลังเลี้ยวหัวมุมมาแล้วนะ!",
             "keyHint": "บางสิ่งเกิดขึ้น**อย่างไม่คาดคิดในชั่วพริบตา** → เลือก**คำวิเศษณ์บอกเวลา**",
             "prompt": "เลือกคำวิเศษณ์บอกเวลาที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **pludselig** (จู่ๆ/ทันใดนั้น) แสดงช่วงเวลาที่เกิดขึ้นอย่างไม่คาดคิด"
           },
           {
-            "context": "ที่ป้ายรถเมล์ (5/5) — เรื่องเมื่อวาน:",
+            "context": "ที่ป้ายรถเมล์ (5/5) - เรื่องเมื่อวาน:",
             "question": "ดีนะที่เราไม่ได้เดินไปขึ้นรถไฟ",
             "keyHint": "เหตุการณ์เฉพาะครั้งหนึ่งใน**อดีต** → เลือก**คำเชื่อมเวลาในอดีต**",
             "prompt": "เลือกคำเชื่อมที่ถูกต้อง:",
-            "feedback": "ถูกต้อง! **da** (เมื่อ — ครั้งหนึ่งในอดีต) เชื่อมเหตุการณ์ในอดีตสองอย่างเข้าด้วยกัน"
+            "feedback": "ถูกต้อง! **da** (เมื่อ - ครั้งหนึ่งในอดีต) เชื่อมเหตุการณ์ในอดีตสองอย่างเข้าด้วยกัน"
           }
         ],
         "personal": {
@@ -1729,35 +1729,35 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "คุยกับเพื่อนบ้านหน้าทางเข้า (1/5) — หลังเลิกเรียนโรงเรียนภาษา:",
+            "context": "คุยกับเพื่อนบ้านหน้าทางเข้า (1/5) - หลังเลิกเรียนโรงเรียนภาษา:",
             "question": "หวัดดี Emil! วันนี้ไปโรงเรียนภาษามาหรือเปล่า?",
             "keyHint": "ตำแหน่งอยู่กับที่กลางแจ้ง (ตรงข้ามกับ *inde*) → เลือก**คำวิเศษณ์บอกสถานที่**",
             "prompt": "เลือกคำวิเศษณ์บอกสถานที่ที่ถูกต้อง:",
-            "feedback": "ถูกต้อง! **ude** (ข้างนอก — ตำแหน่งอยู่กับที่) เทียบกับ **ud** (ออกไป — การเคลื่อนที่)"
+            "feedback": "ถูกต้อง! **ude** (ข้างนอก - ตำแหน่งอยู่กับที่) เทียบกับ **ud** (ออกไป - การเคลื่อนที่)"
           },
           {
-            "context": "คุยกับเพื่อนบ้าน (2/5) — เดินเล่นในสวนสาธารณะ:",
+            "context": "คุยกับเพื่อนบ้าน (2/5) - เดินเล่นในสวนสาธารณะ:",
             "question": "กำลังจะเดินข้ามไปสวนสาธารณะเหรอ?",
             "keyHint": "Emil อธิบาย**เหตุผล** → เลือก**คำเชื่อมบอกเหตุผล**",
             "prompt": "เลือกคำเชื่อมที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **for** (เพราะ) ใช้บอกเหตุผล และ **frisk luft** (อากาศบริสุทธิ์) ไม่ต้องมีคำนำหน้านาม"
           },
           {
-            "context": "คุยกับเพื่อนบ้าน (3/5) — เรื่องสวนสาธารณะ:",
+            "context": "คุยกับเพื่อนบ้าน (3/5) - เรื่องสวนสาธารณะ:",
             "question": "แถวริมทะเลสาบตรงนั้นก็บรรยากาศดีนะ",
             "keyHint": "*træer* เป็น**พหูพจน์** → เลือกรูปคำคุณศัพท์ที่ถูกต้อง",
             "prompt": "เลือกรูปคำคุณศัพท์ที่ถูกต้อง:",
-            "feedback": "ถูกต้อง! **høje** (สูง — พหูพจน์เติม **-e**) สอดคล้องกับ **træer** (ต้นไม้)"
+            "feedback": "ถูกต้อง! **høje** (สูง - พหูพจน์เติม **-e**) สอดคล้องกับ **træer** (ต้นไม้)"
           },
           {
-            "context": "คุยกับเพื่อนบ้านที่โถงทางเดิน (4/5) — เรื่องระเบียง:",
+            "context": "คุยกับเพื่อนบ้านที่โถงทางเดิน (4/5) - เรื่องระเบียง:",
             "question": "ว่าแต่ ต้นไม้บนระเบียงของคุณเป็นยังไงบ้าง?",
             "keyHint": "Emil พูดถึง*ตอนนี้* (**ปัจจุบันกาล**) → เลือกรูปปัจจุบันของ *at vokse* (ในนิทานใช้รูปอดีต *voksede*)",
             "prompt": "เลือกคำกริยารูปปัจจุบันที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **vokser** (เติบโต) เป็นรูปปัจจุบันกาลของ *at vokse* (รูปอดีตกาลในนิทาน: **voksede**)"
           },
           {
-            "context": "คุยกับเพื่อนบ้าน (5/5) — นัดดื่มกาแฟ:",
+            "context": "คุยกับเพื่อนบ้าน (5/5) - นัดดื่มกาแฟ:",
             "question": "วันไหนเราไปดื่มกาแฟกันสักแก้วไหม?",
             "keyHint": "Emil บอก**สองวัน**รวมกัน → เลือก**คำเชื่อมแสดงการเพิ่มเติม**",
             "prompt": "เลือกคำเชื่อมที่ถูกต้อง:",
@@ -1802,35 +1802,35 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "ที่ร้านเบเกอรี่ (1/5) — Kasper สั่งขนมปัง:",
+            "context": "ที่ร้านเบเกอรี่ (1/5) - Kasper สั่งขนมปัง:",
             "question": "สวัสดีครับ วันนี้รับอะไรดีครับ?",
             "keyHint": "Kasper อธิบาย**เหตุผล** → เลือก**คำเชื่อมบอกเหตุผล**",
             "prompt": "เลือกคำเชื่อมที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **for** (เพราะ) อธิบายเหตุผลที่เขาต้องซื้อขนมปังเพิ่ม"
           },
           {
-            "context": "ที่ร้านเบเกอรี่ (2/5) — ขนมปังก้อนใหญ่หรือขนมปังก้อนเล็ก:",
+            "context": "ที่ร้านเบเกอรี่ (2/5) - ขนมปังก้อนใหญ่หรือขนมปังก้อนเล็ก:",
             "question": "รับเป็นขนมปังก้อนใหญ่หรือขนมปังก้อนกลมดีครับ?",
             "keyHint": "*boller* เป็น**พหูพจน์** → เลือกรูปพหูพจน์ของ *lille*",
             "prompt": "เลือกรูปคำคุณศัพท์ที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **lille** (เล็ก, เอกพจน์) เปลี่ยนเป็น **små** (เล็ก) ในรูปพหูพจน์"
           },
           {
-            "context": "ที่ร้านเบเกอรี่ / เคาน์เตอร์คิดเงิน (3/5) — ผลไม้:",
+            "context": "ที่ร้านเบเกอรี่ / เคาน์เตอร์คิดเงิน (3/5) - ผลไม้:",
             "question": "ต้องการรับผลไม้ด้วยไหมครับ?",
             "keyHint": "Kasper เลือก*ตอนนี้เลย* (**ปัจจุบันกาล**) → เลือกรูปปัจจุบันของ *at tage* (ในนิทานใช้รูปอดีต *tog*)",
             "prompt": "เลือกคำกริยารูปปัจจุบันที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **tager** (หยิบ/เอา) เป็นรูปปัจจุบันกาลของ *at tage* (รูปอดีตกาลในนิทาน: **tog**)"
           },
           {
-            "context": "ที่เคาน์เตอร์คิดเงิน (4/5) — แอปเปิลแบบไหน:",
+            "context": "ที่เคาน์เตอร์คิดเงิน (4/5) - แอปเปิลแบบไหน:",
             "question": "นั่นแอปเปิลเขียวหรือแอปเปิลแดงครับ?",
             "keyHint": "*æbler* เป็น**พหูพจน์** → เลือกรูปที่ถูกต้องของ *rød*",
             "prompt": "เลือกคำคุณศัพท์ที่ถูกต้อง:",
-            "feedback": "ถูกต้อง! **røde** (สีแดง — พหูพจน์เติม **-e**) สอดคล้องกับ **æbler** (แอปเปิล)"
+            "feedback": "ถูกต้อง! **røde** (สีแดง - พหูพจน์เติม **-e**) สอดคล้องกับ **æbler** (แอปเปิล)"
           },
           {
-            "context": "ที่เคาน์เตอร์คิดเงิน (5/5) — ชินนามอนโรลกินกับกาแฟ:",
+            "context": "ที่เคาน์เตอร์คิดเงิน (5/5) - ชินนามอนโรลกินกับกาแฟ:",
             "question": "รับเค้กไปด้วยไหมครับ?",
             "keyHint": "Kasper พูดถึงเมื่อสักครู่ (**อดีตกาล**) → เลือกรูปอดีตของ *at kigge*",
             "prompt": "เลือกคำกริยารูปอดีตที่ถูกต้อง:",
@@ -1875,39 +1875,39 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "ที่คลินิกหมอ (1/5) — Henrik อธิบายอาการเจ็บคอ:",
+            "context": "ที่คลินิกหมอ (1/5) - Henrik อธิบายอาการเจ็บคอ:",
             "question": "สวัสดี Henrik วันนี้มาหาหมอด้วยอาการอะไรครับ?",
             "keyHint": "อาการเจ็บเกิดขึ้น**อย่างไม่คาดคิดในชั่วพริบตา** → เลือก**คำวิเศษณ์บอกเวลา**",
             "prompt": "เลือกคำวิเศษณ์ที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **pludselig** (จู่ๆ/ทันใดนั้น) แสดงอาการที่เริ่มขึ้นอย่างกะทันหัน"
           },
           {
-            "context": "ที่คลินิกหมอ (2/5) — เรื่องการนอน:",
+            "context": "ที่คลินิกหมอ (2/5) - เรื่องการนอน:",
             "question": "เมื่อคืนนอนหลับดีไหมครับ?",
             "keyHint": "Henrik อธิบาย**ลักษณะ**ที่เขานอนบนเตียง (ไม่ขยับตัว) → เลือก**คำวิเศษณ์บอกลักษณะ**",
             "prompt": "เลือกคำวิเศษณ์ที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **helt stille** (นิ่งสนิท/เงียบสนิท)"
           },
           {
-            "context": "ที่คลินิกหมอ (3/5) — สิ่งที่ Henrik ลองทำ:",
+            "context": "ที่คลินิกหมอ (3/5) - สิ่งที่ Henrik ลองทำ:",
             "question": "ลองดื่มอะไรเพื่อบรรเทาอาการเจ็บคอหรือยังครับ?",
             "keyHint": "เลือก**คำคุณศัพท์**ที่หมายถึงอุ่น (*en* kop te)",
             "prompt": "เลือกคำคุณศัพท์ที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **varm** (อุ่น/ร้อน) สอดคล้องกับ *en kop te* (คำนามกลุ่ม *en*)"
           },
           {
-            "context": "ที่คลินิกหมอ (4/5) — การวินิจฉัยของหมอ:",
+            "context": "ที่คลินิกหมอ (4/5) - การวินิจฉัยของหมอ:",
             "question": "โชคดีที่ดูเหมือนจะเป็นแค่ไข้หวัดธรรมดาครับ",
             "keyHint": "Henrik ถามถึง**ผลลัพธ์/ข้อสรุป** → เลือก**คำเชื่อมแสดงผลลัพธ์**",
             "prompt": "เลือกคำเชื่อมที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **så** (ดังนั้น/งั้น) นำเข้าสู่ข้อสรุปที่สมเหตุสมผล"
           },
           {
-            "context": "ที่คลินิกหมอ (5/5) — การติดตามอาการ:",
+            "context": "ที่คลินิกหมอ (5/5) - การติดตามอาการ:",
             "question": "ครับ พรุ่งนี้พักอยู่บ้านแล้วดูอาการก่อนนะครับ",
             "keyHint": "เรื่องนี้เกี่ยวกับ**ลำดับเวลา** → เลือก**คำเชื่อมบอกเวลา**",
             "prompt": "เลือกคำเชื่อมที่ถูกต้อง:",
-            "feedback": "ถูกต้อง! **før** (ก่อน — เวลา) เทียบกับ **for** (เพราะ — เหตุผล)"
+            "feedback": "ถูกต้อง! **før** (ก่อน - เวลา) เทียบกับ **for** (เพราะ - เหตุผล)"
           }
         ],
         "personal": {
@@ -1948,35 +1948,35 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "คำเชิญงานวันเกิด (1/5) — เวลานัด:",
+            "context": "คำเชิญงานวันเกิด (1/5) - เวลานัด:",
             "question": "หวัดดี Clara วันเสาร์นี้จัดงานวันเกิดไหม?",
             "keyHint": "เรื่องนี้เกี่ยวกับ**ลำดับเวลา** → เลือก**คำเชื่อมบอกเวลา**",
             "prompt": "เลือกคำเชื่อมที่ถูกต้อง:",
-            "feedback": "ถูกต้อง! **før** (ก่อน — เวลา) เทียบกับ **for** (เพราะ — เหตุผล)"
+            "feedback": "ถูกต้อง! **før** (ก่อน - เวลา) เทียบกับ **for** (เพราะ - เหตุผล)"
           },
           {
-            "context": "คำเชิญงานวันเกิด (2/5) — ต้องเอาอะไรไปไหม:",
+            "context": "คำเชิญงานวันเกิด (2/5) - ต้องเอาอะไรไปไหม:",
             "question": "อยากไปมากเลย! ต้องเอาอะไรติดมือไปด้วยไหม?",
             "keyHint": "*gaver* เป็น**พหูพจน์** → เลือกรูปที่ถูกต้องของ *fin*",
             "prompt": "เลือกคำคุณศัพท์ที่ถูกต้อง:",
-            "feedback": "ถูกต้อง! **fine** (สวย/หรู — พหูพจน์เติม **-e**) สอดคล้องกับ **gaver** (ของขวัญ)"
+            "feedback": "ถูกต้อง! **fine** (สวย/หรู - พหูพจน์เติม **-e**) สอดคล้องกับ **gaver** (ของขวัญ)"
           },
           {
-            "context": "คำเชิญงานวันเกิด (3/5) — มากันกี่คน:",
+            "context": "คำเชิญงานวันเกิด (3/5) - มากันกี่คน:",
             "question": "มื้อเย็นจะมีคนมากันเยอะไหม?",
             "keyHint": "เลือกคำขยายระดับที่หมายถึง **100% / โดยสิ้นเชิง**",
             "prompt": "เลือกคำวิเศษณ์บอกระดับที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **helt** (โดยสิ้นเชิง/อย่างเต็มที่) ขยายความ **roligt** (สงบ/สบายๆ)"
           },
           {
-            "context": "คำเชิญงานวันเกิด (4/5) — ความทรงจำปีที่แล้ว:",
+            "context": "คำเชิญงานวันเกิด (4/5) - ความทรงจำปีที่แล้ว:",
             "question": "ปีที่แล้วเป็นคืนที่สนุกมากจริงๆ",
             "keyHint": "เลือกรูป**อดีตกาล**ของ *at synge*",
             "prompt": "เลือกคำกริยารูปอดีตที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **sang** (ร้องเพลง) เป็นรูปอดีตกาลไม่ปกติของ *at synge*"
           },
           {
-            "context": "คำเชิญงานวันเกิด (5/5) — เปิดเพลงหลังจากนั้น:",
+            "context": "คำเชิญงานวันเกิด (5/5) - เปิดเพลงหลังจากนั้น:",
             "question": "แล้วหลังจากนั้นเราก็เปิดเพลงกันด้วย!",
             "keyHint": "เลือกรูป**อดีตกาล**ของ *at danse*",
             "prompt": "เลือกคำกริยารูปอดีตที่ถูกต้อง:",
@@ -2021,35 +2021,35 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "วันแรกในงานใหม่ (1/5) — ต้อนรับ:",
+            "context": "วันแรกในงานใหม่ (1/5) - ต้อนรับ:",
             "question": "ยินดีต้อนรับ Jonas! ดีใจไหมที่ได้เริ่มงานแล้ว?",
             "keyHint": "Jonas ให้**เหตุผล** → เลือก**คำเชื่อมบอกเหตุผล**",
             "prompt": "เลือกคำเชื่อมที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **fordi** (เพราะว่า) นำเข้าสู่เหตุผล"
           },
           {
-            "context": "วันแรกในงานใหม่ (2/5) — หลังการรอคอย:",
+            "context": "วันแรกในงานใหม่ (2/5) - หลังการรอคอย:",
             "question": "ขั้นตอนการรับเข้าทำงานก็ใช้เวลาหน่อยเหมือนกันเนอะ?",
             "keyHint": "Jonas แสดงความโล่งใจ**หลังรอคอยมานาน** → เลือก**คำวิเศษณ์บอกเวลา**",
             "prompt": "เลือกคำวิเศษณ์บอกเวลาที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **endelig** (ในที่สุด) แสดงความโล่งใจหลังการรอคอย"
           },
           {
-            "context": "วันแรกในงานใหม่ (3/5) — ตารางงานและการประชุม:",
+            "context": "วันแรกในงานใหม่ (3/5) - ตารางงานและการประชุม:",
             "question": "เรามาดูตารางงานของคุณคร่าวๆ กันไหม?",
             "keyHint": "ใช้**ปัจจุบันกาล**ของ *at begynde* สำหรับกิจวัตรประจำ",
             "prompt": "เลือกคำกริยารูปปัจจุบันที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **begynder** (เริ่ม) เป็นรูปปัจจุบันกาลของ *at begynde*"
           },
           {
-            "context": "วันแรกในงานใหม่ (4/5) — เรื่องใหม่ๆ เยอะแยะ:",
+            "context": "วันแรกในงานใหม่ (4/5) - เรื่องใหม่ๆ เยอะแยะ:",
             "question": "แปดโมงครึ่ง จำเรื่องใหม่ๆ ทั้งหมดไหวไหม?",
             "keyHint": "Jonas อาจถาม**อีกครั้งหนึ่ง** → เลือก**คำวิเศษณ์บอกเวลา**ที่แสดงการทำซ้ำ",
             "prompt": "เลือกคำวิเศษณ์ที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **igen** (อีกครั้ง) หมายถึงอีกหนึ่งครั้ง"
           },
           {
-            "context": "วันแรกในงานใหม่ (5/5) — ความประทับใจต่อออฟฟิศ:",
+            "context": "วันแรกในงานใหม่ (5/5) - ความประทับใจต่อออฟฟิศ:",
             "question": "ถามได้เลย! คุณคิดว่าออฟฟิศที่นี่เป็นยังไงบ้าง?",
             "keyHint": "ออฟฟิศสงบไม่มีเสียงรบกวน → เลือก**คำคุณศัพท์**ที่หมายถึงเงียบ",
             "prompt": "เลือกคำที่ถูกต้อง:",
@@ -2094,39 +2094,39 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "รับลูกที่โรงเรียนอนุบาล (1/5) — วันนี้เป็นอย่างไรบ้าง:",
+            "context": "รับลูกที่โรงเรียนอนุบาล (1/5) - วันนี้เป็นอย่างไรบ้าง:",
             "question": "สวัสดี Maja! วันนี้เป็นวันที่ดีมากสำหรับ Noah เลยค่ะ",
             "keyHint": "Noah ตั้งตารอวันนี้มาตลอดเช้า (**อดีตกาล** + สรรพนามสะท้อน)",
             "prompt": "เลือกรูปอดีตกาลที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **glædede sig** (ตั้งตารอ/ดีใจรอคอย) เป็นรูปอดีตกาลของ *at glæde sig*"
           },
           {
-            "context": "รับลูกที่โรงเรียนอนุบาล (2/5) — ที่สนามเด็กเล่น:",
+            "context": "รับลูกที่โรงเรียนอนุบาล (2/5) - ที่สนามเด็กเล่น:",
             "question": "น้องเล่นกับเพื่อนคนอื่นๆ ที่สนามเด็กเล่นข้างนอกได้ดีมากเลยค่ะ",
             "keyHint": "สองเหตุการณ์เกิดขึ้น**พร้อมกัน** → เลือกคำเชื่อมแสดงความพร้อมกัน",
             "prompt": "เลือกคำเชื่อมที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **mens** (ขณะที่) เชื่อมสองเหตุการณ์ที่เกิดขึ้นพร้อมกัน"
           },
           {
-            "context": "รับลูกที่โรงเรียนอนุบาล (3/5) — แผนวันหยุดสุดสัปดาห์:",
+            "context": "รับลูกที่โรงเรียนอนุบาล (3/5) - แผนวันหยุดสุดสัปดาห์:",
             "question": "สุดสัปดาห์นี้มีแผนทำอะไรพิเศษไหมคะ?",
             "keyHint": "หลังคำว่า *hans* (ของเขา) ให้เลือกรูปที่ถูกต้องของ *gammel*",
             "prompt": "เลือกรูปคำคุณศัพท์ที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **gammel** (แก่/ชรา) ลดรูปเป็น **gamle** หลังคำว่า *hans*"
           },
           {
-            "context": "รับลูกที่โรงเรียนอนุบาล (4/5) — ที่บ้านคุณย่า:",
+            "context": "รับลูกที่โรงเรียนอนุบาล (4/5) - ที่บ้านคุณย่า:",
             "question": "น้องต้องดีใจแน่ๆ เลยค่ะ!",
             "keyHint": "0% (ตรงข้ามกับ *altid*) → เลือก**คำวิเศษณ์บอกเวลา**เชิงปฏิเสธ",
             "prompt": "เลือกคำวิเศษณ์บอกเวลาที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **aldrig** (ไม่เคย) ⟷ **altid** (เสมอ)"
           },
           {
-            "context": "รับลูกที่โรงเรียนอนุบาล (5/5) — บอกลาและขอบคุณ:",
+            "context": "รับลูกที่โรงเรียนอนุบาล (5/5) - บอกลาและขอบคุณ:",
             "question": "วันจันทร์อย่าลืมชุดกันฝนนะคะถ้าฝนตก",
             "keyHint": "*billeder* เป็น**พหูพจน์** → เลือกรูปที่ถูกต้องของ *dejlig*",
             "prompt": "เลือกคำคุณศัพท์ที่ถูกต้อง:",
-            "feedback": "ถูกต้อง! **dejlige** (น่ารัก/ดีงาม — พหูพจน์เติม **-e**) สอดคล้องกับ **billeder** (รูปภาพ)"
+            "feedback": "ถูกต้อง! **dejlige** (น่ารัก/ดีงาม - พหูพจน์เติม **-e**) สอดคล้องกับ **billeder** (รูปภาพ)"
           }
         ],
         "personal": {
@@ -2167,35 +2167,35 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "คุยธุระกับเพื่อนบ้านในลานบ้าน (1/5) — จัดห้องใต้หลังคา:",
+            "context": "คุยธุระกับเพื่อนบ้านในลานบ้าน (1/5) - จัดห้องใต้หลังคา:",
             "question": "หวัดดี Omar กำลังจัดห้องใต้หลังคาอยู่เหรอ?",
             "keyHint": "Omar ยอมรับว่า**จริงๆ แล้ว**ถึงเวลาต้องจัดเสียที → เลือก**คำวิเศษณ์แสดงท่าที**",
             "prompt": "เลือกคำวิเศษณ์ที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **faktisk** (จริงๆ แล้ว/ที่จริง) เพิ่มน้ำเสียงที่เป็นธรรมชาติ"
           },
           {
-            "context": "คุยธุระในลานบ้าน (2/5) — เรื่องขยะชิ้นใหญ่:",
+            "context": "คุยธุระในลานบ้าน (2/5) - เรื่องขยะชิ้นใหญ่:",
             "question": "รู้ไหมว่ารถเก็บขยะชิ้นใหญ่จะมาเก็บเมื่อไหร่?",
             "keyHint": "ระยะเวลาต่อเนื่องจนถึง**จุดสิ้นสุด** (วันพฤหัสบดี) → เลือก**คำเชื่อมบอกเวลา**",
             "prompt": "เลือกคำเชื่อมที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **indtil** (จนกระทั่ง) บอกจุดสิ้นสุดของเวลา"
           },
           {
-            "context": "คุยธุระในลานบ้าน (3/5) — ช่วยยกกล่อง:",
+            "context": "คุยธุระในลานบ้าน (3/5) - ช่วยยกกล่อง:",
             "question": "ให้ช่วยยกกล่องใหญ่ใบนั้นไหม?",
             "keyHint": "**การเคลื่อนที่**ลงบันได (รูปสั้น = การเคลื่อนที่) → เลือก**คำวิเศษณ์บอกทิศทาง**",
             "prompt": "เลือกคำวิเศษณ์บอกทิศทางที่ถูกต้อง:",
-            "feedback": "ถูกต้อง! **ned** (ลง — การเคลื่อนที่) เทียบกับ **nede** (ข้างล่าง — ตำแหน่งอยู่กับที่)"
+            "feedback": "ถูกต้อง! **ned** (ลง - การเคลื่อนที่) เทียบกับ **nede** (ข้างล่าง - ตำแหน่งอยู่กับที่)"
           },
           {
-            "context": "คุยธุระในลานบ้าน (4/5) — จะเสร็จเมื่อไหร่:",
+            "context": "คุยธุระในลานบ้าน (4/5) - จะเสร็จเมื่อไหร่:",
             "question": "ได้เลย! วันนี้จะทำเสร็จไหม?",
             "keyHint": "Omar คาดว่าตัวเองน่าจะทำเสร็จ → เลือก**คำวิเศษณ์แสดงท่าที**",
             "prompt": "เลือกคำวิเศษณ์ที่ถูกต้อง:",
             "feedback": "ถูกต้อง! **sikkert** (คงจะ/น่าจะ) แสดงการคาดคะเนที่มีความเป็นไปได้สูง"
           },
           {
-            "context": "คุยธุระในลานบ้าน (5/5) — จะวางกล่องไว้ตรงไหน:",
+            "context": "คุยธุระในลานบ้าน (5/5) - จะวางกล่องไว้ตรงไหน:",
             "question": "เราจะวางกล่องไว้ตรงไหนดี?",
             "keyHint": "การเคลื่อนที่**ไปยัง**จุดที่เจาะจง (ถังคอนเทนเนอร์) → เลือก**วลีบอกทิศทาง**",
             "prompt": "เลือกสำนวนที่ถูกต้อง:",
@@ -2227,7 +2227,7 @@ export const grantraeetNutidenG4 = {
       "tag": "NE",
       "badge": "परीकथाबाट आजको दैनिकीमा · ९ पात्र",
       "title": "सल्लाको रूख कथाका शब्दहरू दैनिक जीवनमा प्रयोग गर्नुहोस्",
-      "sub": "जङ्गल, सुनका तारा र बुइँगलको सट्टा अपार्टमेन्ट, काम, रेल, पार्टी र परिवार आएका छन् — तर कथाका क्रिया, विशेषण, क्रियाविशेषण र संयोजक शब्दहरू ठ्याक्कै उही छन्।",
+      "sub": "जङ्गल, सुनका तारा र बुइँगलको सट्टा अपार्टमेन्ट, काम, रेल, पार्टी र परिवार आएका छन् - तर कथाका क्रिया, विशेषण, क्रियाविशेषण र संयोजक शब्दहरू ठ्याक्कै उही छन्।",
       "supportOn": "सहयोग: चालु",
       "daOnly": "डेनिस मात्र",
       "backpackTitle": "सल्लाको रूखबाट तपाईंको शब्द झोला",
@@ -2263,7 +2263,7 @@ export const grantraeetNutidenG4 = {
       "nextDialogBtn": "अर्को संवाद",
       "checkSentence": "वाक्य जाँच्नुहोस्",
       "reset": "फेरि सुरु गर्नुहोस्",
-      "fillAllSlots": "पहिले सबै ४ स्थान भर्नुहोस् — तलका शब्द खण्डहरूमा क्लिक गर्नुहोस्।",
+      "fillAllSlots": "पहिले सबै ४ स्थान भर्नुहोस् - तलका शब्द खण्डहरूमा क्लिक गर्नुहोस्।",
       "nextBuilder": "अर्को चरण: वाक्य बनाउनुहोस् →",
       "nextDialog": "अर्को चरण: सानो संवाद (५) →",
       "nextPersonal": "अर्को चरण: आफ्नै वाक्य →",
@@ -2275,7 +2275,7 @@ export const grantraeetNutidenG4 = {
       "savedPrefix": "सुरक्षित भयो! तपाईंको दैनिक डेनिस वाक्य:",
       "slotsOkPrefix": "स्थान पहिल्यै सही छन् (हरियोमा लक गरिएको)।",
       "slotErrHint": "यहाँ हेर्नुहोस्:",
-      "slotErrAction": "— सार्नको लागि रातो खण्डमा क्लिक गर्नुहोस् (रङ्गिन किनारा ध्यान दिनुहोस्)।"
+      "slotErrAction": "- सार्नको लागि रातो खण्डमा क्लिक गर्नुहोस् (रङ्गिन किनारा ध्यान दिनुहोस्)।"
     },
     "backpack": {
       "står (stod)": "उभिन्छ / राखिन्छ (उभियो / राखियो)",
@@ -2320,39 +2320,39 @@ export const grantraeetNutidenG4 = {
             "३. के",
             "४. विरोध"
           ],
-          "feedback": "बधाई छ! **stod der** (राखिएको थियो — *I stuen* पछि V2 क्रम), **stort** (ठूलो), **men** (तर), **kold** (चिसो)।"
+          "feedback": "बधाई छ! **stod der** (राखिएको थियो - *I stuen* पछि V2 क्रम), **stort** (ठूलो), **men** (तर), **kold** (चिसो)।"
         },
         "dialogs": [
           {
-            "context": "भवन व्यवस्थापकसँग फोन कुराकानी (1/5) — Sofie रेडिएटरबारे फोन गर्छिन्:",
+            "context": "भवन व्यवस्थापकसँग फोन कुराकानी (1/5) - Sofie रेडिएटरबारे फोन गर्छिन्:",
             "question": "नमस्ते, म भवन व्यवस्थापक बोल्दैछु। म के मद्दत गर्न सक्छु?",
             "keyHint": "जवाफ सकारात्मक रूपमा सुरु हुन्छ र त्यसपछि समस्यातिर मोडिन्छ → **विरोध जनाउने संयोजक** छान्नुहोस्।",
             "prompt": "सही संयोजक छान्नुहोस्:",
             "feedback": "सही! **men** (तर) ले **fin** (राम्रो) बाट बिग्रिएको रेडिएटरतिर दिशा बदल्छ।"
           },
           {
-            "context": "भवन व्यवस्थापकसँग फोन कुराकानी (2/5) — तापक्रमबारे:",
+            "context": "भवन व्यवस्थापकसँग फोन कुराकानी (2/5) - तापक्रमबारे:",
             "question": "अहिले बैठक कोठामा पूरै चिसो छ?",
             "keyHint": "Sofie कम तापक्रम जनाउने **विशेषण** प्रयोग गरेर पुष्टि गर्छिन्।",
             "prompt": "सही विशेषण छान्नुहोस्:",
             "feedback": "सही! **kold** (चिसो) *stuen* (*en*-शब्द, *-t* बिना) सँग मिल्छ।"
           },
           {
-            "context": "भवन व्यवस्थापकसँग फोन कुराकानी (3/5) — अरू कोठाबारे:",
+            "context": "भवन व्यवस्थापकसँग फोन कुराकानी (3/5) - अरू कोठाबारे:",
             "question": "ठीक छ, सुत्ने कोठाको रेडिएटर चल्छ?",
             "keyHint": "Sofie *अहिले* (**वर्तमानकाल**) को कुरा गर्दैछिन् → *at virke* को वर्तमानकाल रूप छान्नुहोस्।",
             "prompt": "सही वर्तमानकाल क्रिया छान्नुहोस्:",
             "feedback": "सही! **virker** (चल्छ) *at virke* (चल्नु/काम गर्नु) को वर्तमानकाल रूप हो।"
           },
           {
-            "context": "भवन व्यवस्थापकसँग फोन कुराकानी (4/5) — रेडिएटरनजिकको फर्निचरबारे:",
+            "context": "भवन व्यवस्थापकसँग फोन कुराकानी (4/5) - रेडिएटरनजिकको फर्निचरबारे:",
             "question": "रेडिएटरको अगाडि केही राखिएको छ?",
             "keyHint": "Sofie *अहिले* (**वर्तमानकाल**) को कुरा गर्दैछिन् → *at stå* को वर्तमानकाल रूप छान्नुहोस् (कथामा भूतकाल *stod* प्रयोग भएको थियो)।",
             "prompt": "सही वर्तमानकाल क्रिया छान्नुहोस्:",
             "feedback": "सही! **står** (राखिएको छ/उभिएको छ) *at stå* को वर्तमानकाल रूप हो (कथामा भूतकाल रूप: **stod**)।"
           },
           {
-            "context": "भवन व्यवस्थापकसँग फोन कुराकानी (5/5) — आउने समय मिलाउँदै:",
+            "context": "भवन व्यवस्थापकसँग फोन कुराकानी (5/5) - आउने समय मिलाउँदै:",
             "question": "म दुई बजे माथि आउँछु। तिमी घरमै छौ?",
             "keyHint": "Sofie शान्त अपार्टमेन्टको वर्णन गर्छिन् → शान्त जनाउने शब्द छान्नुहोस्।",
             "prompt": "सही शब्द छान्नुहोस्:",
@@ -2379,7 +2379,7 @@ export const grantraeetNutidenG4 = {
       },
       "nadia": {
         "title": "सहर र यातायात",
-        "storyIntro": "Nadia सधैँ समयमै बस 5A पर्खिन्छिन्। भाग १ का शब्दहरू ध्यान दिनुहोस्: **altid** (सधैँ), **kold** (चिसो), **stod** (उभिएकी थिइन्), **da** (जब — भूतकाल), **pludselig** (अचानक), **ofte** (प्रायः)।",
+        "storyIntro": "Nadia सधैँ समयमै बस 5A पर्खिन्छिन्। भाग १ का शब्दहरू ध्यान दिनुहोस्: **altid** (सधैँ), **kold** (चिसो), **stod** (उभिएकी थिइन्), **da** (जब - भूतकाल), **pludselig** (अचानक), **ofte** (प्रायः)।",
         "mirror": {
           "prompt": "Nadia को बिहानीका लागि सही निश्चित दैनिक नाम छान्नुहोस्:",
           "feedback": "सही! **bussen** (बस) स्टेसनसँग मिल्छ, जबकि **kold** (चिसो), **kom** (आयो) र **endelig** (अन्ततः) सिधै कथाबाट आएका हुन्।"
@@ -2393,43 +2393,43 @@ export const grantraeetNutidenG4 = {
             "३. स्थान",
             "४. समय"
           ],
-          "feedback": "बधाई छ! **stod** (उभिएकी थिइन् — V2), **da** (जब, भूतकाल), **pludselig** (अचानक), **kom** (आयो)।"
+          "feedback": "बधाई छ! **stod** (उभिएकी थिइन् - V2), **da** (जब, भूतकाल), **pludselig** (अचानक), **kom** (आयो)।"
         },
         "dialogs": [
           {
-            "context": "बस स्टपमा (1/5) — बस गइसक्यो?",
+            "context": "बस स्टपमा (1/5) - बस गइसक्यो?",
             "question": "माफ गर्नुहोस्, बस 5A गइसक्यो कि थाहा छ?",
             "keyHint": "Nadia यो काम **हरेक पटक** (100%) गर्छिन् → **समय क्रियाविशेषण** छान्नुहोस्।",
             "prompt": "सही समय क्रियाविशेषण छान्नुहोस्:",
             "feedback": "सही! **altid** (सधैं) ⟷ **aldrig** (कहिल्यै होइन)।"
           },
           {
-            "context": "बस स्टपमा (2/5) — मौसमबारे:",
+            "context": "बस स्टपमा (2/5) - मौसमबारे:",
             "question": "ओहो, यहाँ उभिएर पर्खन निकै चिसो छ।",
             "keyHint": "Nadia कम तापक्रम जनाउने **विशेषण** प्रयोग गरेर सहमत हुन्छिन्।",
             "prompt": "सही विशेषण छान्नुहोस्:",
             "feedback": "सही! **kold** (चिसो) *en morgen* (*en*-शब्द) सँग मिल्छ।"
           },
           {
-            "context": "बस स्टपमा (3/5) — ढिलाइबारे:",
+            "context": "बस स्टपमा (3/5) - ढिलाइबारे:",
             "question": "बिहान बस अक्सर ढिलो आउँछ?",
             "keyHint": "यो **धेरै पटक** हुन्छ → **समय क्रियाविशेषण** छान्नुहोस्।",
             "prompt": "सही समय क्रियाविशेषण छान्नुहोस्:",
             "feedback": "सही! **ofte** (अक्सर/प्रायः) को अर्थ बारम्बार हुन्छ।"
           },
           {
-            "context": "बस स्टपमा (4/5) — बस देखा पर्छ:",
+            "context": "बस स्टपमा (4/5) - बस देखा पर्छ:",
             "question": "हेर, सायद कुनाबाट बस आउँदैछ!",
             "keyHint": "कुनै कुरा **एकैछिनमा अप्रत्याशित रूपमा** हुनु → **समय क्रियाविशेषण** छान्नुहोस्।",
             "prompt": "सही समय क्रियाविशेषण छान्नुहोस्:",
             "feedback": "सही! **pludselig** (अचानक) ले अप्रत्याशित क्षण जनाउँछ।"
           },
           {
-            "context": "बस स्टपमा (5/5) — हिजोबारे:",
+            "context": "बस स्टपमा (5/5) - हिजोबारे:",
             "question": "राम्रो भयो हामी रेलतिर हिँडेर गएनौं।",
             "keyHint": "**भूतकाल**को एक निश्चित समय → **भूतकाल समय संयोजक** छान्नुहोस्।",
             "prompt": "सही संयोजक छान्नुहोस्:",
-            "feedback": "सही! **da** (जब — भूतकालमा एक पटक) ले दुई भूतकालका कार्य जोड्छ।"
+            "feedback": "सही! **da** (जब - भूतकालमा एक पटक) ले दुई भूतकालका कार्य जोड्छ।"
           }
         ],
         "personal": {
@@ -2470,35 +2470,35 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "प्रवेशद्वारमा छिमेकीसँग कुराकानी (1/5) — भाषा विद्यालयपछि:",
+            "context": "प्रवेशद्वारमा छिमेकीसँग कुराकानी (1/5) - भाषा विद्यालयपछि:",
             "question": "नमस्ते Emil! आज तिमी भाषा विद्यालय गएका थियौ?",
             "keyHint": "बाहिरको स्थिर स्थान (*inde* को विपरीत) → **स्थान क्रियाविशेषण** छान्नुहोस्।",
             "prompt": "सही स्थान क्रियाविशेषण छान्नुहोस्:",
-            "feedback": "सही! **ude** (बाहिर — स्थिर स्थान) बनाम **ud** (बाहिरतिर — गति)।"
+            "feedback": "सही! **ude** (बाहिर - स्थिर स्थान) बनाम **ud** (बाहिरतिर - गति)।"
           },
           {
-            "context": "छिमेकीसँग कुराकानी (2/5) — पार्कमा टहल्न:",
+            "context": "छिमेकीसँग कुराकानी (2/5) - पार्कमा टहल्न:",
             "question": "के तिमी पार्कतिर जाँदैछौ?",
             "keyHint": "Emil **कारण** बताउँछन् → **कारण संयोजक** छान्नुहोस्।",
             "prompt": "सही संयोजक छान्नुहोस्:",
             "feedback": "सही! **for** (किनकि) ले कारण बताउँछ, र **frisk luft** (ताजा हावा) मा उपपद लाग्दैन।"
           },
           {
-            "context": "छिमेकीसँग कुराकानी (3/5) — पार्कबारे:",
+            "context": "छिमेकीसँग कुराकानी (3/5) - पार्कबारे:",
             "question": "उता तालको छेउमा पनि रमाइलो छ।",
             "keyHint": "*træer* **बहुवचन** हो → सही विशेषण रूप छान्नुहोस्।",
             "prompt": "सही विशेषण रूप छान्नुहोस्:",
-            "feedback": "सही! **høje** (अग्ला — बहुवचनमा **-e** लाग्छ) **træer** (रूखहरू) सँग मिल्छ।"
+            "feedback": "सही! **høje** (अग्ला - बहुवचनमा **-e** लाग्छ) **træer** (रूखहरू) सँग मिल्छ।"
           },
           {
-            "context": "हलवेमा छिमेकीसँग कुराकानी (4/5) — बाल्कोनीबारे:",
+            "context": "हलवेमा छिमेकीसँग कुराकानी (4/5) - बाल्कोनीबारे:",
             "question": "अनि तिम्रो बाल्कोनीका बिरुवाहरू कस्ता छन् नि?",
             "keyHint": "Emil *अहिले* (**वर्तमानकाल**) को कुरा गर्दैछन् → *at vokse* को वर्तमानकाल रूप छान्नुहोस् (कथामा भूतकाल *voksede* प्रयोग भएको थियो)।",
             "prompt": "सही वर्तमानकाल क्रिया छान्नुहोस्:",
             "feedback": "सही! **vokser** (बढ्छन्) *at vokse* को वर्तमानकाल रूप हो (कथामा भूतकाल रूप: **voksede**)।"
           },
           {
-            "context": "छिमेकीसँग कुराकानी (5/5) — कफीको योजना:",
+            "context": "छिमेकीसँग कुराकानी (5/5) - कफीको योजना:",
             "question": "कुनै दिन एक कप कफी पिउने हो त?",
             "keyHint": "Emil **दुई दिन** सँगै बताउँछन् → **जोड्ने संयोजक** छान्नुहोस्।",
             "prompt": "सही संयोजक छान्नुहोस्:",
@@ -2543,35 +2543,35 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "बेकरीमा (1/5) — Kasper पाउरोटी अर्डर गर्छन्:",
+            "context": "बेकरीमा (1/5) - Kasper पाउरोटी अर्डर गर्छन्:",
             "question": "नमस्ते, आज के लिनुहुन्छ?",
             "keyHint": "Kasper **कारण** बताउँछन् → **कारण संयोजक** छान्नुहोस्।",
             "prompt": "सही संयोजक छान्नुहोस्:",
             "feedback": "सही! **for** (किनकि) ले उनलाई किन अतिरिक्त पाउरोटी चाहिन्छ भन्ने बताउँछ।"
           },
           {
-            "context": "बेकरीमा (2/5) — ठूलो पाउरोटी कि सानो बन:",
+            "context": "बेकरीमा (2/5) - ठूलो पाउरोटी कि सानो बन:",
             "question": "ठूलो पाउरोटी लिने कि सानो गोलो बन?",
             "keyHint": "*boller* **बहुवचन** हो → *lille* को बहुवचन रूप छान्नुहोस्।",
             "prompt": "सही विशेषण रूप छान्नुहोस्:",
             "feedback": "सही! **lille** (सानो, एकवचन) बहुवचनमा **små** (साना) बन्छ।"
           },
           {
-            "context": "बेकरीमा / काउन्टरमा (3/5) — फलफूल:",
+            "context": "बेकरीमा / काउन्टरमा (3/5) - फलफूल:",
             "question": "फलफूल पनि चाहिन्छ?",
             "keyHint": "Kasper *अहिले नै* छान्दैछन् (**वर्तमानकाल**) → *at tage* को वर्तमानकाल रूप छान्नुहोस् (कथामा भूतकाल *tog* प्रयोग भएको थियो)।",
             "prompt": "सही वर्तमानकाल क्रिया छान्नुहोस्:",
             "feedback": "सही! **tager** (लिन्छु) *at tage* को वर्तमानकाल रूप हो (कथामा भूतकाल रूप: **tog**)।"
           },
           {
-            "context": "काउन्टरमा (4/5) — कुन स्याउ:",
+            "context": "काउन्टरमा (4/5) - कुन स्याउ:",
             "question": "ती हरिया स्याउ हुन् कि राता स्याउ?",
             "keyHint": "*æbler* **बहुवचन** हो → *rød* को सही रूप छान्नुहोस्।",
             "prompt": "सही विशेषण छान्नुहोस्:",
-            "feedback": "सही! **røde** (राता — बहुवचनमा **-e** लाग्छ) **æbler** (स्याउहरू) सँग मिल्छ।"
+            "feedback": "सही! **røde** (राता - बहुवचनमा **-e** लाग्छ) **æbler** (स्याउहरू) सँग मिल्छ।"
           },
           {
-            "context": "काउन्टरमा (5/5) — कफीको लागि दालचिनी रोल:",
+            "context": "काउन्टरमा (5/5) - कफीको लागि दालचिनी रोल:",
             "question": "केक पनि लैजाने हो?",
             "keyHint": "Kasper अघिको कुरा गर्दैछन् (**भूतकाल**) → *at kigge* को भूतकाल रूप छान्नुहोस्।",
             "prompt": "सही भूतकाल क्रिया छान्नुहोस्:",
@@ -2616,39 +2616,39 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "डाक्टरकहाँ (1/5) — Henrik घाँटी दुखाइ बताउँछन्:",
+            "context": "डाक्टरकहाँ (1/5) - Henrik घाँटी दुखाइ बताउँछन्:",
             "question": "नमस्ते Henrik, आज के समस्या लिएर आउनुभयो?",
             "keyHint": "दुखाइ **एकैछिनमा अप्रत्याशित रूपमा** आयो → **समय क्रियाविशेषण** छान्नुहोस्।",
             "prompt": "सही क्रियाविशेषण छान्नुहोस्:",
             "feedback": "सही! **pludselig** (अचानक) ले एक्कासि सुरु भएको अवस्थालाई जनाउँछ।"
           },
           {
-            "context": "डाक्टरकहाँ (2/5) — निद्राबारे:",
+            "context": "डाक्टरकहाँ (2/5) - निद्राबारे:",
             "question": "हिजो राति राम्ररी सुत्नुभयो?",
             "keyHint": "Henrik ओछ्यानमा **कसरी** पल्टिए (नहल्लिइकन) भनेर बताउँछन् → **रीति क्रियाविशेषण** छान्नुहोस्।",
             "prompt": "सही क्रियाविशेषण छान्नुहोस्:",
             "feedback": "सही! **helt stille** (पूरै स्थिर/शान्त)।"
           },
           {
-            "context": "डाक्टरकहाँ (3/5) — Henrik ले प्रयास गरेको उपाय:",
+            "context": "डाक्टरकहाँ (3/5) - Henrik ले प्रयास गरेको उपाय:",
             "question": "घाँटीको लागि केही पिउने प्रयास गर्नुभयो?",
             "keyHint": "तातो/न्यानो जनाउने **विशेषण** छान्नुहोस् (*en* kop te)।",
             "prompt": "सही विशेषण छान्नुहोस्:",
             "feedback": "सही! **varm** (तातो/न्यानो) *en kop te* (*en*-शब्द) सँग मिल्छ।"
           },
           {
-            "context": "डाक्टरकहाँ (4/5) — डाक्टरको मूल्याङ्कन:",
+            "context": "डाक्टरकहाँ (4/5) - डाक्टरको मूल्याङ्कन:",
             "question": "भाग्यवश यो सामान्य रुघाखोकी मात्र जस्तो देखिन्छ।",
             "keyHint": "Henrik **परिणाम/निष्कर्ष** सोध्छन् → **परिणाम संयोजक** छान्नुहोस्।",
             "prompt": "सही संयोजक छान्नुहोस्:",
             "feedback": "सही! **så** (त्यसैले/त्यसोभए) ले तार्किक निष्कर्ष सुरु गर्छ।"
           },
           {
-            "context": "डाक्टरकहाँ (5/5) — फलो-अप:",
+            "context": "डाक्टरकहाँ (5/5) - फलो-अप:",
             "question": "हो, भोलि घरमै बस्नुहोस् र कस्तो महसुस हुन्छ हेर्नुहोस्।",
             "keyHint": "यो **समय क्रम** बारे हो → **समय संयोजक** छान्नुहोस्।",
             "prompt": "सही संयोजक छान्नुहोस्:",
-            "feedback": "सही! **før** (अघि — समय) बनाम **for** (किनकि — कारण)।"
+            "feedback": "सही! **før** (अघि - समय) बनाम **for** (किनकि - कारण)।"
           }
         ],
         "personal": {
@@ -2689,35 +2689,35 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "जन्मदिनको निम्तो (1/5) — समय:",
+            "context": "जन्मदिनको निम्तो (1/5) - समय:",
             "question": "नमस्ते Clara, के तिमी शनिबार जन्मदिन मनाउँदैछौ?",
             "keyHint": "यो **समय क्रम** बारे हो → **समय संयोजक** छान्नुहोस्।",
             "prompt": "सही संयोजक छान्नुहोस्:",
-            "feedback": "सही! **før** (अघि — समय) बनाम **for** (किनकि — कारण)।"
+            "feedback": "सही! **før** (अघि - समय) बनाम **for** (किनकि - कारण)।"
           },
           {
-            "context": "जन्मदिनको निम्तो (2/5) — केही ल्याउनुपर्छ?",
+            "context": "जन्मदिनको निम्तो (2/5) - केही ल्याउनुपर्छ?",
             "question": "म पक्कै आउन चाहन्छु! मैले केही ल्याउनुपर्छ?",
             "keyHint": "*gaver* **बहुवचन** हो → *fin* को सही रूप छान्नुहोस्।",
             "prompt": "सही विशेषण छान्नुहोस्:",
-            "feedback": "सही! **fine** (राम्रा/भव्य — बहुवचनमा **-e** लाग्छ) **gaver** (उपहारहरू) सँग मिल्छ।"
+            "feedback": "सही! **fine** (राम्रा/भव्य - बहुवचनमा **-e** लाग्छ) **gaver** (उपहारहरू) सँग मिल्छ।"
           },
           {
-            "context": "जन्मदिनको निम्तो (3/5) — कति जना आउँदैछन्?",
+            "context": "जन्मदिनको निम्तो (3/5) - कति जना आउँदैछन्?",
             "question": "रातिको खानामा हामी धेरै जना हुनेछौं?",
             "keyHint": "**100% / पूरै** अर्थ दिने तीव्रता क्रियाविशेषण छान्नुहोस्।",
             "prompt": "सही मात्रा क्रियाविशेषण छान्नुहोस्:",
             "feedback": "सही! **helt** (पूरै) ले **roligt** (शान्त/आरामदायी) लाई जोड दिन्छ।"
           },
           {
-            "context": "जन्मदिनको निम्तो (4/5) — गत वर्षको सम्झना:",
+            "context": "जन्मदिनको निम्तो (4/5) - गत वर्षको सम्झना:",
             "question": "गत वर्ष साँच्चै रमाइलो साँझ थियो।",
             "keyHint": "*at synge* को **भूतकाल** रूप छान्नुहोस्।",
             "prompt": "सही भूतकाल क्रिया छान्नुहोस्:",
             "feedback": "सही! **sang** (गायौं) *at synge* को अनियमित भूतकाल रूप हो।"
           },
           {
-            "context": "जन्मदिनको निम्तो (5/5) — पछि संगीत:",
+            "context": "जन्मदिनको निम्तो (5/5) - पछि संगीत:",
             "question": "अनि त्यसपछि हामीले संगीत पनि बजायौं!",
             "keyHint": "*at danse* को **भूतकाल** रूप छान्नुहोस्।",
             "prompt": "सही भूतकाल क्रिया छान्नुहोस्:",
@@ -2762,35 +2762,35 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "नयाँ जागिरको पहिलो दिन (1/5) — स्वागत:",
+            "context": "नयाँ जागिरको पहिलो दिन (1/5) - स्वागत:",
             "question": "स्वागत छ, Jonas! काम सुरु गर्न पाउँदा खुसी छौ?",
             "keyHint": "Jonas **कारण** बताउँछन् → **कारण संयोजक** छान्नुहोस्।",
             "prompt": "सही संयोजक छान्नुहोस्:",
             "feedback": "सही! **fordi** (किनकि) ले कारण प्रस्तुत गर्छ।"
           },
           {
-            "context": "नयाँ जागिरको पहिलो दिन (2/5) — प्रतीक्षापछि:",
+            "context": "नयाँ जागिरको पहिलो दिन (2/5) - प्रतीक्षापछि:",
             "question": "भर्ना प्रक्रियामा पनि अलि समय लाग्यो, होइन?",
             "keyHint": "Jonas **लामो प्रतीक्षापछिको राहत** व्यक्त गर्छन् → **समय क्रियाविशेषण** छान्नुहोस्।",
             "prompt": "सही समय क्रियाविशेषण छान्नुहोस्:",
             "feedback": "सही! **endelig** (अन्ततः/आखिरकार) ले प्रतीक्षापछिको राहत जनाउँछ।"
           },
           {
-            "context": "नयाँ जागिरको पहिलो दिन (3/5) — तालिका र बैठक:",
+            "context": "नयाँ जागिरको पहिलो दिन (3/5) - तालिका र बैठक:",
             "question": "के हामी तिम्रो कामको तालिका छिटो हेरौं?",
             "keyHint": "नियमित दिनचर्याको लागि *at begynde* को **वर्तमानकाल** प्रयोग हुन्छ।",
             "prompt": "सही वर्तमानकाल क्रिया छान्नुहोस्:",
             "feedback": "सही! **begynder** (सुरु हुन्छ) *at begynde* को वर्तमानकाल रूप हो।"
           },
           {
-            "context": "नयाँ जागिरको पहिलो दिन (4/5) — धेरै नयाँ कुरा:",
+            "context": "नयाँ जागिरको पहिलो दिन (4/5) - धेरै नयाँ कुरा:",
             "question": "साढे आठ बजे। यी सबै नयाँ कुरा सम्झन सजिलो छ?",
             "keyHint": "Jonas ले **फेरि एक पटक** सोध्न सक्छन् → दोहोरिने अर्थ दिने **समय क्रियाविशेषण** छान्नुहोस्।",
             "prompt": "सही क्रियाविशेषण छान्नुहोस्:",
             "feedback": "सही! **igen** (फेरि) को अर्थ एक पटक अझै हुन्छ।"
           },
           {
-            "context": "नयाँ जागिरको पहिलो दिन (5/5) — कार्यालयको अनुभूति:",
+            "context": "नयाँ जागिरको पहिलो दिन (5/5) - कार्यालयको अनुभूति:",
             "question": "धक नमानी सोध! यहाँ कार्यालय कस्तो लाग्यो?",
             "keyHint": "कार्यालय हल्लाबिना शान्त छ → शान्त जनाउने **विशेषण** छान्नुहोस्।",
             "prompt": "सही शब्द छान्नुहोस्:",
@@ -2835,39 +2835,39 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "बालविहारबाट बच्चा लिन जाँदा (1/5) — दिन कस्तो बित्यो:",
+            "context": "बालविहारबाट बच्चा लिन जाँदा (1/5) - दिन कस्तो बित्यो:",
             "question": "नमस्ते Maja! आज Noah को लागि साँच्चै राम्रो दिन रह्यो।",
             "keyHint": "Noah आज बिहानभर यो दिनको प्रतीक्षामा उत्साहित थियो (**भूतकाल** + निजवाचक सर्वनाम)।",
             "prompt": "सही भूतकाल रूप छान्नुहोस्:",
             "feedback": "सही! **glædede sig** (उत्साहित भएर प्रतीक्षा गर्‍यो) *at glæde sig* को भूतकाल रूप हो।"
           },
           {
-            "context": "बालविहारबाट बच्चा लिन जाँदा (2/5) — खेलमैदानमा:",
+            "context": "बालविहारबाट बच्चा लिन जाँदा (2/5) - खेलमैदानमा:",
             "question": "ऊ बाहिर खेलमैदानमा अरू बच्चाहरूसँग राम्ररी खेल्यो।",
             "keyHint": "दुई काम **एकै समयमा** भए → समकालीनता जनाउने संयोजक छान्नुहोस्।",
             "prompt": "सही संयोजक छान्नुहोस्:",
             "feedback": "सही! **mens** (जबकि/गर्दागर्दै) ले एकै समयमा भएका दुई कार्य जोड्छ।"
           },
           {
-            "context": "बालविहारबाट बच्चा लिन जाँदा (3/5) — सप्ताहान्तको योजना:",
+            "context": "बालविहारबाट बच्चा लिन जाँदा (3/5) - सप्ताहान्तको योजना:",
             "question": "सप्ताहान्तमा केही विशेष योजना छ?",
             "keyHint": "*hans* (उसको) पछि *gammel* को सही रूप छान्नुहोस्।",
             "prompt": "सही विशेषण रूप छान्नुहोस्:",
             "feedback": "सही! **gammel** (वृद्ध/पुरानो) *hans* पछि छोटिएर **gamle** बन्छ।"
           },
           {
-            "context": "बालविहारबाट बच्चा लिन जाँदा (4/5) — हजुरआमाको घरमा:",
+            "context": "बालविहारबाट बच्चा लिन जाँदा (4/5) - हजुरआमाको घरमा:",
             "question": "त्यसबाट ऊ पक्कै खुसी हुनेछ!",
             "keyHint": "0% (*altid* को विपरीत) → नकारात्मक **समय क्रियाविशेषण** छान्नुहोस्।",
             "prompt": "सही समय क्रियाविशेषण छान्नुहोस्:",
             "feedback": "सही! **aldrig** (कहिल्यै होइन) ⟷ **altid** (सधैं)।"
           },
           {
-            "context": "बालविहारबाट बच्चा लिन जाँदा (5/5) — बिदाइ र धन्यवाद:",
+            "context": "बालविहारबाट बच्चा लिन जाँदा (5/5) - बिदाइ र धन्यवाद:",
             "question": "सोमबार पानी पर्‍यो भने रेनकोट ल्याउन नबिर्सिनुहोला।",
             "keyHint": "*billeder* **बहुवचन** हो → *dejlig* को सही रूप छान्नुहोस्।",
             "prompt": "सही विशेषण छान्नुहोस्:",
-            "feedback": "सही! **dejlige** (प्यारा/सुन्दर — बहुवचनमा **-e** लाग्छ) **billeder** (तस्बिरहरू) सँग मिल्छ।"
+            "feedback": "सही! **dejlige** (प्यारा/सुन्दर - बहुवचनमा **-e** लाग्छ) **billeder** (तस्बिरहरू) सँग मिल्छ।"
           }
         ],
         "personal": {
@@ -2908,35 +2908,35 @@ export const grantraeetNutidenG4 = {
         },
         "dialogs": [
           {
-            "context": "आँगनमा छिमेकीसँग व्यावहारिक कुराकानी (1/5) — बुइँगल सफा गर्दै:",
+            "context": "आँगनमा छिमेकीसँग व्यावहारिक कुराकानी (1/5) - बुइँगल सफा गर्दै:",
             "question": "नमस्ते Omar, तिमी बुइँगल सफा गर्दैछौ?",
             "keyHint": "Omar स्वीकार गर्छन् कि यो **साँच्चै/वास्तवमा** गर्ने बेला भइसकेको थियो → **दृष्टिकोण क्रियाविशेषण** छान्नुहोस्।",
             "prompt": "सही क्रियाविशेषण छान्नुहोस्:",
             "feedback": "सही! **faktisk** (वास्तवमा) ले स्वाभाविक भाव थप्छ।"
           },
           {
-            "context": "आँगनमा व्यावहारिक कुराकानी (2/5) — ठूलो फोहोरबारे:",
+            "context": "आँगनमा व्यावहारिक कुराकानी (2/5) - ठूलो फोहोरबारे:",
             "question": "ठूलो फोहोर उठाउने गाडी कहिले आउँछ थाहा छ?",
             "keyHint": "एउटा **अन्तिम विन्दु** (बिहीबार) सम्मको अवधि → **समय संयोजक** छान्नुहोस्।",
             "prompt": "सही संयोजक छान्नुहोस्:",
             "feedback": "सही! **indtil** (जबसम्म/नआउन्जेल) ले अन्तिम समय जनाउँछ।"
           },
           {
-            "context": "आँगनमा व्यावहारिक कुराकानी (3/5) — बाकस बोक्न मद्दत:",
+            "context": "आँगनमा व्यावहारिक कुराकानी (3/5) - बाकस बोक्न मद्दत:",
             "question": "त्यो ठूलो बाकस बोक्न मद्दत चाहिन्छ?",
             "keyHint": "भर्‍याङबाट तलतिरको **गति** (छोटो रूप = गति) → **दिशा क्रियाविशेषण** छान्नुहोस्।",
             "prompt": "सही दिशा क्रियाविशेषण छान्नुहोस्:",
-            "feedback": "सही! **ned** (तलतिर — गति) बनाम **nede** (तल — स्थिर स्थान)।"
+            "feedback": "सही! **ned** (तलतिर - गति) बनाम **nede** (तल - स्थिर स्थान)।"
           },
           {
-            "context": "आँगनमा व्यावहारिक कुराकानी (4/5) — कहिले सकिन्छ?",
+            "context": "आँगनमा व्यावहारिक कुराकानी (4/5) - कहिले सकिन्छ?",
             "question": "अवश्य! के आजै सकिन्छ?",
             "keyHint": "Omar अनुमान गर्छन् कि सायद आजै सकिनेछ → **दृष्टिकोण क्रियाविशेषण** छान्नुहोस्।",
             "prompt": "सही क्रियाविशेषण छान्नुहोस्:",
             "feedback": "सही! **sikkert** (पक्कै/सायद) ले सम्भावित अनुमान व्यक्त गर्छ।"
           },
           {
-            "context": "आँगनमा व्यावहारिक कुराकानी (5/5) — बाकस कहाँ राख्ने?",
+            "context": "आँगनमा व्यावहारिक कुराकानी (5/5) - बाकस कहाँ राख्ने?",
             "question": "हामीले बाकस कहाँ राख्ने?",
             "keyHint": "कुनै निश्चित ठाउँ (कन्टेनर) **तिरको गति** → **दिशा वाक्यांश** छान्नुहोस्।",
             "prompt": "सही अभिव्यक्ति छान्नुहोस्:",

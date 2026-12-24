@@ -33,7 +33,7 @@ export function renderHistorierSygdomJobView(container, navigateFn) {
             icon: '🩺',
             title: isEn ? '1. An employee calls the doctor' : '1. En ansat ringer til lægen',
             desc: isEn 
-                ? 'Series: Illness & Job (Part 1). Build lines in the word puzzle and speak with the doctor about symptoms.'
+                ? 'Series: Illness & job (Part 1). Build lines in the word puzzle and speak with the doctor about symptoms.'
                 : 'Serie: Sygdom & job (Del 1). Byg replikkerne i ordpuslespillet og tal med lægen om symptomer.',
             status: 'active',
             action: () => navigateFn('laege_story')
@@ -42,7 +42,7 @@ export function renderHistorierSygdomJobView(container, navigateFn) {
             icon: '📞',
             title: isEn ? '2. The employee calls the boss' : '2. Den ansatte ringer til chefen',
             desc: isEn 
-                ? 'Series: Illness & Job (Part 2). Build lines in the word puzzle and call in sick to the boss.'
+                ? 'Series: Illness & job (Part 2). Build lines in the word puzzle and call in sick to the boss.'
                 : 'Serie: Sygdom & job (Del 2). Byg replikkerne i ordpuslespillet og meld dig syg hos chefen.',
             status: 'active',
             action: () => navigateFn('chef_story')
@@ -51,7 +51,7 @@ export function renderHistorierSygdomJobView(container, navigateFn) {
             icon: '💊',
             title: isEn ? '3. At the pharmacy' : '3. På apoteket',
             desc: isEn 
-                ? 'Series: Illness & Job (Part 3). Coming soon.'
+                ? 'Series: Illness & job (Part 3). Coming soon.'
                 : 'Serie: Sygdom & job (Del 3). Kommer snart.',
             status: 'coming_soon'
         },
@@ -59,7 +59,7 @@ export function renderHistorierSygdomJobView(container, navigateFn) {
             icon: '💼',
             title: isEn ? '4. Back to work after illness' : '4. Tilbage på job efter sygdom',
             desc: isEn 
-                ? 'Series: Illness & Job (Part 4). Build your lines in the word puzzle and talk with your manager Lene.'
+                ? 'Series: Illness & job (Part 4). Build your lines in the word puzzle and talk with your manager Lene.'
                 : 'Serie: Sygdom & job (Del 4). Byg dine replikker i ordpuslespillet og tal med din leder Lene.',
             status: 'active',
             action: () => navigateFn('job_story')

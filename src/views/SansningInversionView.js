@@ -20,7 +20,7 @@ const INVERSION_HOTSPOTS = [
         y: 60,
         badge: 'Lige frem (SVO) • Plads 1: Subjekt',
         word: 'Plads 1: Subjekt (Jeg)',
-        title: 'Plads 1 — subjektet går roligt forrest',
+        title: 'Plads 1 - subjektet går roligt forrest',
         sentence: 'Jeg cykler gennem parken hver morgen klokken otte.',
         translation: {
             en: 'I cycle through the park every morning (standard SVO)',
@@ -39,7 +39,7 @@ const INVERSION_HOTSPOTS = [
         y: 62,
         badge: 'Lige frem • Plads 2: Låst verbum',
         word: 'Plads 2: Verbum (cykler)',
-        title: 'Plads 2 — verbet står altid på sin faste trone!',
+        title: 'Plads 2 - verbet står altid på sin faste trone!',
         sentence: 'Cyklen ruller lige efter vandreren i rolig takt.',
         translation: {
             en: 'Position 2 belongs to the finite verb',
@@ -77,7 +77,7 @@ const INVERSION_HOTSPOTS = [
         y: 58,
         badge: 'V2-dans • Plads 1: Forfeltet',
         word: 'Plads 1: Tid / sted / årsag',
-        title: 'Fjederen spændes — et andet led tager Plads 1!',
+        title: 'Fjederen spændes - et andet led tager Plads 1!',
         sentence: 'I dag cykler jeg hurtigt gennem parken.',
         translation: {
             en: 'Today, cycle I quickly (Today I cycle...)',
@@ -86,7 +86,7 @@ const INVERSION_HOTSPOTS = [
             ar: 'اليوم أركب أنا (الظرف في الأول يدفع الفعل للموقع الثاني)'
         },
         mechDesc: 'Tid ("I dag"), sted ("På stien") eller en hel ledsætning ("Hvis det regner,") hopper ind på Plads 1 og trykker på messingspiralen.',
-        contrastDesc: 'Spiralen skyder hele sætningens tyngdepunkt én plads mod højre — undtagen verbet, der holder fast i Plads 2!',
+        contrastDesc: 'Spiralen skyder hele sætningens tyngdepunkt én plads mod højre - undtagen verbet, der holder fast i Plads 2!',
         aha: 'Det er helt mekanisk: når ét led tager Plads 1, er der simpelthen ikke plads til både subjektet og verbet før Plads 3!'
     },
     {
@@ -115,7 +115,7 @@ const INVERSION_HOTSPOTS = [
         y: 60,
         badge: 'V2-dans • Plads 3: Subjektet følger efter',
         word: 'Plads 3: Subjekt (jeg / vi)',
-        title: 'Sætningsdansen — subjektet valser ind bag verbet',
+        title: 'Sætningsdansen - subjektet valser ind bag verbet',
         sentence: 'Gennem den grønne skov vandrer vi helt til solnedgang.',
         translation: {
             en: 'Through the green forest hike we until sunset',
@@ -245,7 +245,7 @@ const DANCE_FRONT_MODES = [
             f3: null,
             f4: `${sc.objPlace} ${sc.time}`
         }),
-        explain: 'Pas på forskellen! Sideordnende bindeord ("og", "men", "for", "eller", "så") sidder på Plads 0 — udenfor selve fjederen. Så subjektet kan blive på Plads 1!'
+        explain: 'Pas på forskellen! Sideordnende bindeord ("og", "men", "for", "eller", "så") sidder på Plads 0 - udenfor selve fjederen. Så subjektet kan blive på Plads 1!'
     }
 ];
 

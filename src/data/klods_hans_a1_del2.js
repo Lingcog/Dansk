@@ -1,7 +1,7 @@
 /**
  * klods_hans_a1_del2.js
  *
- * A1-version af Del 2 i H.C. Andersens "Klods-Hans" (På landevejen — levende prosa i nutid)
+ * A1-version af Del 2 i H.C. Andersens "Klods-Hans" (På landevejen - levende prosa i nutid)
  * med 45 målrettede A1-opgaver fordelt på 7 kategorier:
  * detektiv (5), verber (8), substantiver (8), pronominer (6),
  * adjektiver (6), adverbier (6), sammenhaeng (6).
@@ -560,7 +560,7 @@ export const KLODS_HANS_A1_DEL2_SECTION = {
                     promptEn: 'Choose **Den** or **Det** for *mudder* (an *et*-word): "___ er den fineste slags!"',
                     options: ['Den', 'Det', 'De', 'Han'],
                     correct: 1,
-                    explanation: '**mudder** er et et-ord (*mudderet*) — og vi bruger **Det** til at præsentere noget: **Det er den fineste slags!**',
+                    explanation: '**mudder** er et et-ord (*mudderet*) - og vi bruger **Det** til at præsentere noget: **Det er den fineste slags!**',
                     explanationEn: '**mudder** is an *et*-word, and Danish uses **Det** to introduce things: **Det er den fineste slags!**'
                 },
                 {
@@ -580,8 +580,8 @@ export const KLODS_HANS_A1_DEL2_SECTION = {
                     line: 8,
                     badge: 'sin vs. hans (transfer)',
                     diagramFocus: 'ejestedord',
-                    prompt: 'I hverdagen (Yusuf): »Yusuf fylder ___ taske med bolde.« (Det er Yusufs egen taske — *en taske*.)',
-                    promptEn: 'Everyday transfer: "Yusuf fills ___ bag with balls." (It is Yusuf’s own bag — *en taske*.)',
+                    prompt: 'I hverdagen (Yusuf): »Yusuf fylder ___ taske med bolde.« (Det er Yusufs egen taske - *en taske*.)',
+                    promptEn: 'Everyday transfer: "Yusuf fills ___ bag with balls." (It is Yusuf’s own bag - *en taske*.)',
                     options: ['sin', 'sit', 'deres', 'ham'],
                     correct: 0,
                     explanation: 'Ligesom *Klods-Hans fylder **sin** lomme* bruger vi **sin** om subjektets egen *en*-ting: **sin taske**.',
@@ -714,7 +714,7 @@ export const KLODS_HANS_A1_DEL2_SECTION = {
                     promptEn: 'What does **Pludselig** mean?',
                     options: ['Meget langsomt', 'Uventet og med det samme', 'Hver mandag', 'Aldrig'],
                     correct: 1,
-                    explanation: '**Pludselig** betyder *uventet / lige med ét* — og fordi det står på plads 1, kommer verbet på plads 2: *Pludselig **finder** han...*',
+                    explanation: '**Pludselig** betyder *uventet / lige med ét* - og fordi det står på plads 1, kommer verbet på plads 2: *Pludselig **finder** han...*',
                     explanationEn: '**Pludselig** means *suddenly / unexpectedly*.'
                 },
                 {
@@ -726,8 +726,8 @@ export const KLODS_HANS_A1_DEL2_SECTION = {
                     promptEn: 'What does **Lidt senere** ("A little later") tell us?',
                     options: ['Hvor han er (sted)', 'Hvornår det sker (tid)', 'Hvem han taler med', 'Hvilken farve træskoen har'],
                     correct: 1,
-                    explanation: '**Lidt senere** svarer på spørgsmålet **hvornår?** — det flytter historien frem i tid.',
-                    explanationEn: '**Lidt senere** answers **when?** — moving the story forward in time.'
+                    explanation: '**Lidt senere** svarer på spørgsmålet **hvornår?** - det flytter historien frem i tid.',
+                    explanationEn: '**Lidt senere** answers **when?** - moving the story forward in time.'
                 },
                 {
                     id: 'a1_s2_adv5',

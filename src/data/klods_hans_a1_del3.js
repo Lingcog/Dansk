@@ -2,7 +2,7 @@
  * klods_hans_a1_del3.js
  *
  * A1-version af Del 3 i H.C. Andersens "Klods-Hans" (levende prosa i nutid)
- * — På slottet hos prinsessen — med 45 målrettede A1-opgaver fordelt på
+ * - På slottet hos prinsessen - med 45 målrettede A1-opgaver fordelt på
  * 7 kategorier (detektiv, verber, substantiver, pronominer, adjektiver,
  * adverbier og sammenhængsord) inkl. fejl-spejl og hverdags-transfer.
  */
@@ -295,8 +295,8 @@ export const KLODS_HANS_A1_DEL3_SECTION = {
                     promptEn: 'What is behind the princess making the room very hot?',
                     options: ['En stor varm ovn', 'Et koldt vindue', 'En swimmingpool', 'En cykel'],
                     correct: 0,
-                    explanation: 'Der står en **varm ovn** i salen — derfor sveder storebror og mellembror og glemmer alt.',
-                    explanationEn: 'There is a **hot oven/stove** in the hall — that is why the older brothers sweat and forget everything.'
+                    explanation: 'Der står en **varm ovn** i salen - derfor sveder storebror og mellembror og glemmer alt.',
+                    explanationEn: 'There is a **hot oven/stove** in the hall - that is why the older brothers sweat and forget everything.'
                 },
                 {
                     id: 'a1_d3_3',
@@ -366,7 +366,7 @@ export const KLODS_HANS_A1_DEL3_SECTION = {
                     promptEn: 'Choose the two present tense verbs: "Storebror sweats and stammers."',
                     options: ['svede / stamme', 'sveder / stammer', 'svedte / stammede', 'sveder / stamme'],
                     correct: 1,
-                    explanation: 'Begge handlinger sker nu: **sveder** (*at svede*) og **stammer** (*at stamme*) — begge ender på **-r**.',
+                    explanation: 'Begge handlinger sker nu: **sveder** (*at svede*) og **stammer** (*at stamme*) - begge ender på **-r**.',
                     explanationEn: 'Both actions happen now: **sveder** and **stammer** (both end in **-r**).'
                 },
                 {
@@ -568,7 +568,7 @@ export const KLODS_HANS_A1_DEL3_SECTION = {
                     promptEn: 'Choose subject vs. object pronoun: "___ are truly different! ___ I want!"',
                     options: ['Dig / Du', 'Du / Dig', 'Du / Du', 'Dig / Dig'],
                     correct: 1,
-                    explanation: '**Du** er subjekt (*Du er anderledes*). **Dig** er objekt (*Dig vil jeg have* — »jeg« er subjektet, der vælger »dig«).',
+                    explanation: '**Du** er subjekt (*Du er anderledes*). **Dig** er objekt (*Dig vil jeg have* - »jeg« er subjektet, der vælger »dig«).',
                     explanationEn: '**Du** is the subject (*Du er*), while **Dig** is the object (*Dig vil jeg have*).'
                 },
                 {
@@ -794,7 +794,7 @@ export const KLODS_HANS_A1_DEL3_SECTION = {
                     promptEn: 'Everyday transfer (Amira): "The children play ___ in the living room. Then Amira walks ___ with dinner."',
                     options: ['ind / inde', 'inde / ind', 'ind / ind', 'inde / inde'],
                     correct: 1,
-                    explanation: '**leger inde** (sted — hvor er de?) og **går ind** (bevægelse — hvorhen går hun?).',
+                    explanation: '**leger inde** (sted - hvor er de?) og **går ind** (bevægelse - hvorhen går hun?).',
                     explanationEn: '**leger inde** (static place) and **går ind** (movement into the room).'
                 }
             ]

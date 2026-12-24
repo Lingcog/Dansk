@@ -66,7 +66,7 @@ export function renderKoekkenHjemmetView(container, navigateFn, extraData = {}) 
 
     // Sentence match evaluator comparing spoken transcript against target sentence
     function evaluateSentenceMatch(targetSentence, spokenText) {
-        const cleanWord = (w) => w.toLowerCase().replace(/[.,!?:;—–"']/g, '').trim();
+        const cleanWord = (w) => w.toLowerCase().replace(/[.,!?:;\-–"']/g, '').trim();
         const targetWords = targetSentence.trim().split(/\s+/);
         const targetClean = targetWords.map(cleanWord);
         const spokenWords = spokenText.trim().split(/\s+/).map(cleanWord).filter(Boolean);
@@ -2819,11 +2819,11 @@ export function renderKoekkenHjemmetView(container, navigateFn, extraData = {}) 
 
     const subTab1Btn = document.createElement('button');
     subTab1Btn.className = 'sb-sub-btn active';
-    subTab1Btn.innerHTML = `<span>${renderDsIcon('edit', '', { size: 16 })}</span> <span>1. Udforsk & Byg selv</span>`;
+    subTab1Btn.innerHTML = `<span>${renderDsIcon('edit', '', { size: 16 })}</span> <span>1. Udforsk & byg selv</span>`;
 
     const subTab2Btn = document.createElement('button');
     subTab2Btn.className = 'sb-sub-btn';
-    subTab2Btn.innerHTML = `<span>${renderDsIcon('puzzle', '', { size: 16 })}</span> <span>2. Opgave & Puslespil</span>`;
+    subTab2Btn.innerHTML = `<span>${renderDsIcon('puzzle', '', { size: 16 })}</span> <span>2. Opgave & puslespil</span>`;
 
     sbSubNav.appendChild(subTab1Btn);
     sbSubNav.appendChild(subTab2Btn);

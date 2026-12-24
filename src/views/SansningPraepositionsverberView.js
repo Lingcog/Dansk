@@ -291,14 +291,14 @@ export function renderSansningPraepositionsverberView(container, navigateFn, ext
                         <polygon points="210,36 168,66 252,66" fill="#1e293b" stroke="#7dd3fc" stroke-width="2.2"/>
                         <rect x="176" y="66" width="68" height="34" fill="#1e293b" stroke="#7dd3fc" stroke-width="2.2"/>
                         <rect x="202" y="78" width="16" height="22" fill="#38bdf8" opacity="0.5"/>
-                        <text x="210" y="124" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="800">Lukket ramme — hele huset står færdigt</text>
+                        <text x="210" y="124" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="800">Lukket ramme - hele huset står færdigt</text>
                     </svg>
                 `
             },
             b: {
                 sentenceHtml: `De byggede <strong style="color:#fbbf24;">på huset</strong>. <span style="color:#94a3b8; font-size:0.86rem; font-weight:500;">(Proces: De arbejder stadig på det.)</span>`,
                 speak: 'De byggede på huset.',
-                rule: 'Med <strong>på</strong> (<em>byggede på huset</em>) peger fokus ind på selve arbejdsprocessen — huset er endnu ikke færdigt.',
+                rule: 'Med <strong>på</strong> (<em>byggede på huset</em>) peger fokus ind på selve arbejdsprocessen - huset er endnu ikke færdigt.',
                 svg: `
                     <svg viewBox="0 0 420 148" width="100%" style="max-width:460px; display:block; margin:0 auto;">
                         <rect x="20" y="14" width="380" height="118" rx="14" fill="#151a21" stroke="#334155" stroke-width="1.5"/>
@@ -311,7 +311,7 @@ export function renderSansningPraepositionsverberView(container, navigateFn, ext
                         <!-- Ufærdigt hus (stiplet tag) -->
                         <polyline points="240,64 282,36 324,64" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="5 4"/>
                         <rect x="248" y="64" width="68" height="36" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
-                        <text x="210" y="124" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="800">Stiplet pil på overfladen — arbejdet er i gang</text>
+                        <text x="210" y="124" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="800">Stiplet pil på overfladen - arbejdet er i gang</text>
                     </svg>
                 `
             }
@@ -329,7 +329,7 @@ export function renderSansningPraepositionsverberView(container, navigateFn, ext
                         <rect x="20" y="14" width="380" height="118" rx="14" fill="#151a21" stroke="#334155" stroke-width="1.5"/>
                         <rect x="135" y="28" width="150" height="80" rx="12" fill="rgba(56,189,248,0.14)" stroke="#38bdf8" stroke-width="2.5"/>
                         <polygon points="198,54 198,82 226,68" fill="#7dd3fc"/>
-                        <text x="210" y="124" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="800">Helhed — vi oplevede hele filmen</text>
+                        <text x="210" y="124" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="800">Helhed - vi oplevede hele filmen</text>
                     </svg>
                 `
             },
@@ -347,7 +347,7 @@ export function renderSansningPraepositionsverberView(container, navigateFn, ext
                         <rect x="246" y="40" width="76" height="58" rx="6" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
                         <circle cx="272" cy="60" r="7" fill="#38bdf8" opacity="0.6"/>
                         <path d="M254 90 L274 72 L292 84 L306 70 L316 90 Z" fill="#5eead4" opacity="0.45"/>
-                        <text x="210" y="124" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="800">Lyskegle — aktivt blik rettet mod billedet</text>
+                        <text x="210" y="124" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="800">Lyskegle - aktivt blik rettet mod billedet</text>
                     </svg>
                 `
             }
@@ -359,7 +359,7 @@ export function renderSansningPraepositionsverberView(container, navigateFn, ext
             a: {
                 sentenceHtml: `Hun hørte <strong style="color:#7dd3fc;">et brag</strong>. <span style="color:#94a3b8; font-size:0.86rem; font-weight:500;">(Lyden ramte hende direkte.)</span>`,
                 speak: 'Hun hørte et brag.',
-                rule: 'Uden præposition (<em>hørte et brag</em>) rammer lyden dig direkte som én hel hændelse — uden at du aktivt lyttede efter den.',
+                rule: 'Uden præposition (<em>hørte et brag</em>) rammer lyden dig direkte som én hel hændelse - uden at du aktivt lyttede efter den.',
                 svg: `
                     <svg viewBox="0 0 420 148" width="100%" style="max-width:460px; display:block; margin:0 auto;">
                         <rect x="20" y="14" width="380" height="118" rx="14" fill="#151a21" stroke="#334155" stroke-width="1.5"/>
@@ -367,7 +367,7 @@ export function renderSansningPraepositionsverberView(container, navigateFn, ext
                         <circle cx="210" cy="68" r="14" fill="#38bdf8" opacity="0.35"/>
                         <circle cx="210" cy="68" r="24" fill="none" stroke="#7dd3fc" stroke-width="2"/>
                         <circle cx="210" cy="68" r="34" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 4"/>
-                        <text x="210" y="124" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="800">Direkte indtryk — lyden ramte hende</text>
+                        <text x="210" y="124" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="800">Direkte indtryk - lyden ramte hende</text>
                     </svg>
                 `
             },
@@ -385,7 +385,7 @@ export function renderSansningPraepositionsverberView(container, navigateFn, ext
                         <rect x="246" y="44" width="80" height="50" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
                         <line x1="260" y1="62" x2="312" y2="62" stroke="#99f6e4" stroke-width="2.5" stroke-linecap="round"/>
                         <line x1="260" y1="74" x2="298" y2="74" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round"/>
-                        <text x="210" y="124" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="800">Rettet fokus — aktiv opmærksomhed på foredraget</text>
+                        <text x="210" y="124" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="800">Rettet fokus - aktiv opmærksomhed på foredraget</text>
                     </svg>
                 `
             }
@@ -474,7 +474,7 @@ export function renderSansningPraepositionsverberView(container, navigateFn, ext
     topBar.className = 'sppv-topbar';
     const backBtn = document.createElement('button');
     backBtn.className = 'ss-back-btn';
-    backBtn.textContent = '← Tilbage til 3. Rum, Tid & Relationer';
+    backBtn.textContent = '← Tilbage til 3. Rum, Tid & relationer';
     backBtn.onclick = () => navigateFn(extraData.from === 'overview' ? 'grammatik_sansning' : 'sansning_flade3');
 
     const badge = document.createElement('span');
@@ -526,8 +526,8 @@ export function renderSansningPraepositionsverberView(container, navigateFn, ext
                     <div class="sppv-stage">
                         <div class="sppv-banner ${modeKey}">
                             ${modeKey === 'a'
-                                ? 'HELHED & RESULTAT — Verbet griber direkte om tingen'
-                                : 'KONTAKT & PROCES — Præpositionen retter din opmærksomhed'}
+                                ? 'HELHED & RESULTAT - Verbet griber direkte om tingen'
+                                : 'KONTAKT & PROCES - Præpositionen retter din opmærksomhed'}
                         </div>
                         ${m.svg}
                         <div class="sppv-sent-bar">

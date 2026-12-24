@@ -7764,7 +7764,7 @@ export const adverbierWordTranslations = {
     },
     "ru": {
       "meaning": "конечно / да ведь (ободрение)",
-      "sentence": "Не бойся этой задачи — ты же, конечно, легко справишься!"
+      "sentence": "Не бойся этой задачи - ты же, конечно, легко справишься!"
     },
     "uk": {
       "meaning": "звісно / авжеж",
@@ -7772,7 +7772,7 @@ export const adverbierWordTranslations = {
     },
     "zh": {
       "meaning": "当然 / 肯定（鼓励语气词）",
-      "sentence": "别害怕这项任务——你当然能轻松搞定！"
+      "sentence": "别害怕这项任务 - 你当然能轻松搞定！"
     },
     "vi": {
       "meaning": "chắc chắn rồi / chứ sao (khích lệ)",
@@ -10164,7 +10164,7 @@ export const adverbierWordTranslations = {
     },
     "ru": {
       "meaning": "невозможно (0%)",
-      "sentence": "Счёт завышен на тысячи крон — это никак не может соответствовать нашей договорённости!"
+      "sentence": "Счёт завышен на тысячи крон - это никак не может соответствовать нашей договорённости!"
     },
     "uk": {
       "meaning": "неможливо",
@@ -10172,7 +10172,7 @@ export const adverbierWordTranslations = {
     },
     "zh": {
       "meaning": "不可能（0%）",
-      "sentence": "账单金额高出了数千克朗——这绝不可能符合我们的约定！"
+      "sentence": "账单金额高出了数千克朗 - 这绝不可能符合我们的约定！"
     },
     "vi": {
       "meaning": "không thể nào / bất khả thi (0%)",
@@ -10389,7 +10389,7 @@ export const adverbierWordTranslations = {
     },
     "ru": {
       "meaning": "будем надеяться / с надеждой",
-      "sentence": "Спасибо за отличное сотрудничество над проектом — будем надеяться, скоро снова увидимся!"
+      "sentence": "Спасибо за отличное сотрудничество над проектом - будем надеяться, скоро снова увидимся!"
     },
     "uk": {
       "meaning": "сподіваюся / з надією",
@@ -10397,7 +10397,7 @@ export const adverbierWordTranslations = {
     },
     "zh": {
       "meaning": "但愿 / 希望",
-      "sentence": "感谢在项目中的愉快合作——希望我们很快能再次见面！"
+      "sentence": "感谢在项目中的愉快合作 - 希望我们很快能再次见面！"
     },
     "vi": {
       "meaning": "hy vọng rằng / mong là",
@@ -11597,7 +11597,7 @@ export const adverbierWordTranslations = {
     },
     "zh": {
       "meaning": "顺便说一下 / 还有啊",
-      "sentence": "明天早晨见！哦，顺便问一句——你会记得带上项目草案吧？"
+      "sentence": "明天早晨见！哦，顺便问一句 - 你会记得带上项目草案吧？"
     },
     "vi": {
       "meaning": "tiện thể / à mà này",

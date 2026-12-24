@@ -5,12 +5,12 @@ import { st, stSub, stRtlAttr, isSamtaleLangLoaded, ensureSamtaleLang, SAMTALE_T
 import { attachVrimmelControls } from '../utils/vrimmelPegefeltStandard.js';
 
 /**
- * SamtaleSmaaordView — "Små ord og lyde der får en samtale til at fungere"
+ * SamtaleSmaaordView - "Små ord og lyde der får en samtale til at fungere"
  * Placeret under hovedfladen "Samtaletræning".
  *
  * Overordnet grafisk & pædagogisk linje:
- * TALER-SIGNALER (8 ord & lyde — når du tager, holder, blødgør eller afleverer taleturen)
- * LYTTER-SIGNALER (7 ord & lyde — når du viser aktiv lytning og reagerer uden at stjæle ordet)
+ * TALER-SIGNALER (8 ord & lyde - når du tager, holder, blødgør eller afleverer taleturen)
+ * LYTTER-SIGNALER (7 ord & lyde - når du viser aktiv lytning og reagerer uden at stjæle ordet)
  *
  * Indeholder:
  * 1. Vrimlebillede med 15 grafiske pegefelter (Taler vs. Lytter) + Rolle-sortering
@@ -806,10 +806,10 @@ const INTONATION_LAB_ITEMS = [
         ttsSample: 'Nåååh, okay! Nu forstår jeg dig!',
         correctIdx: 0,
         variants: [
-            { label: 'Nåååh! (okay) — langt & åbent ⌒↘', curve: 'M10,10 Q42,8 90,30', color: '#4ade80', meaning: 'Pludselig aha-forståelse: "Ah, nu giver det mening!"' },
-            { label: 'Nårrh... — lavt & skeptisk ~', curve: 'M10,22 Q35,14 60,26 T90,22', color: '#f87171', meaning: 'Uenig / tvivlende: "Det kan ikke passe"' },
-            { label: 'Nå! (kom nu) — kort & bestemt ↓', curve: 'M10,14 L65,32', color: '#f59e0b', meaning: 'Utålmodig: "Vi skal gå nu"' },
-            { label: 'Nå nå... — dobbelt & dæmpende ↘↘', curve: 'M10,16 L40,28 M52,16 L85,28', color: '#a78bfa', meaning: '"Rolig nu, stop diskussionen"' }
+            { label: 'Nåååh! (okay) - langt & åbent ⌒↘', curve: 'M10,10 Q42,8 90,30', color: '#4ade80', meaning: 'Pludselig aha-forståelse: "Ah, nu giver det mening!"' },
+            { label: 'Nårrh... - lavt & skeptisk ~', curve: 'M10,22 Q35,14 60,26 T90,22', color: '#f87171', meaning: 'Uenig / tvivlende: "Det kan ikke passe"' },
+            { label: 'Nå! (kom nu) - kort & bestemt ↓', curve: 'M10,14 L65,32', color: '#f59e0b', meaning: 'Utålmodig: "Vi skal gå nu"' },
+            { label: 'Nå nå... - dobbelt & dæmpende ↘↘', curve: 'M10,16 L40,28 M52,16 L85,28', color: '#a78bfa', meaning: '"Rolig nu, stop diskussionen"' }
         ],
         explanation: 'I videoen (0:20) trækker hun vokalen langt ud med åben mund: "Nåååh, okay! Nu forstår jeg!" – det klassiske danske lytter-signal for pludselig forståelse.'
     },
@@ -824,10 +824,10 @@ const INTONATION_LAB_ITEMS = [
         ttsSample: 'Nåårh, hvor er den sød!',
         correctIdx: 1,
         variants: [
-            { label: 'Nå! (da) — kort & brat stigende ↗', curve: 'M10,32 Q48,28 88,7', color: '#38bdf8', meaning: 'Fakta-overraskelse over noget nyt' },
-            { label: 'Nåårh! — blødt, langt & r-farvet faldende ↘', curve: 'M10,14 Q45,28 90,33', color: '#4ade80', meaning: 'Varme & nuttethed: "Hvor er den sød!"' },
-            { label: 'Nå, hvad så? — frisk & åbent →↗', curve: 'M10,24 L45,22 L88,10', color: '#f59e0b', meaning: 'Samtale-åbner ved frokostbordet' },
-            { label: 'Nårrh... — rynkede bryn ~', curve: 'M10,22 Q35,14 60,26 T90,22', color: '#f87171', meaning: 'Skepsis og uenighed' }
+            { label: 'Nå! (da) - kort & brat stigende ↗', curve: 'M10,32 Q48,28 88,7', color: '#38bdf8', meaning: 'Fakta-overraskelse over noget nyt' },
+            { label: 'Nåårh! - blødt, langt & r-farvet faldende ↘', curve: 'M10,14 Q45,28 90,33', color: '#4ade80', meaning: 'Varme & nuttethed: "Hvor er den sød!"' },
+            { label: 'Nå, hvad så? - frisk & åbent →↗', curve: 'M10,24 L45,22 L88,10', color: '#f59e0b', meaning: 'Samtale-åbner ved frokostbordet' },
+            { label: 'Nårrh... - rynkede bryn ~', curve: 'M10,22 Q35,14 60,26 T90,22', color: '#f87171', meaning: 'Skepsis og uenighed' }
         ],
         explanation: 'I videoen (0:41) lægger hun hovedet på skrå og siger med blød, dybt faldende stemme: "Nåårh, hvor er den sød!"'
     },
@@ -842,10 +842,10 @@ const INTONATION_LAB_ITEMS = [
         ttsSample: 'Nårrh, ej, det lyder mærkeligt. Det kan ikke passe.',
         correctIdx: 2,
         variants: [
-            { label: 'Nåå... (mm, nå) — bløde lytter-nik →', curve: 'M10,22 Q35,17 60,22 T90,19', color: '#38bdf8', meaning: 'Stille aktiv lytning' },
-            { label: 'Nåå ja! — højt gisp ↗↘', curve: 'M10,30 L35,8 L90,26', color: '#f59e0b', meaning: 'Kommer pludselig i tanke om noget glemt' },
-            { label: 'Nårrh... / Nåh? — sammenknebent & tvivlende ~', curve: 'M10,22 Q35,14 60,26 T90,22', color: '#4ade80', meaning: 'Uenig / skeptisk: "Ej, det lyder mærkeligt!"' },
-            { label: 'Nåå nej... — hånden på brystet ↘', curve: 'M10,12 Q45,24 90,32', color: '#a78bfa', meaning: 'Indrømmer at man selv tog fejl' }
+            { label: 'Nåå... (mm, nå) - bløde lytter-nik →', curve: 'M10,22 Q35,17 60,22 T90,19', color: '#38bdf8', meaning: 'Stille aktiv lytning' },
+            { label: 'Nåå ja! - højt gisp ↗↘', curve: 'M10,30 L35,8 L90,26', color: '#f59e0b', meaning: 'Kommer pludselig i tanke om noget glemt' },
+            { label: 'Nårrh... / Nåh? - sammenknebent & tvivlende ~', curve: 'M10,22 Q35,14 60,26 T90,22', color: '#4ade80', meaning: 'Uenig / skeptisk: "Ej, det lyder mærkeligt!"' },
+            { label: 'Nåå nej... - hånden på brystet ↘', curve: 'M10,12 Q45,24 90,32', color: '#a78bfa', meaning: 'Indrømmer at man selv tog fejl' }
         ],
         explanation: 'I videoen (0:56) rynker hun brynene og siger et tvivlende "Nårrh... nåh... ej, det lyder mærkeligt, det kan ikke passe!"'
     },
@@ -860,10 +860,10 @@ const INTONATION_LAB_ITEMS = [
         ttsSample: 'Nååå ja! Ej, nåå ja!',
         correctIdx: 0,
         variants: [
-            { label: 'Nåå ja! — pludseligt gisp + højt udbrud ↗↘', curve: 'M10,30 L35,8 L90,26', color: '#4ade80', meaning: 'Pludselig erindring: "Det havde jeg glemt!"' },
-            { label: 'Nå nå... — roligt dæmpende ↘↘', curve: 'M10,16 L40,28 M52,16 L85,28', color: '#a78bfa', meaning: 'Dæmper en diskussion' },
-            { label: 'Nåårh! — blødt smeltende ↘', curve: 'M10,14 Q45,28 90,33', color: '#f472b6', meaning: '"Hvor er den sød"' },
-            { label: 'Nå! (kom nu) — kort & utålmodigt ↓', curve: 'M10,14 L65,32', color: '#f87171', meaning: 'Vil have de andre med ud ad døren' }
+            { label: 'Nåå ja! - pludseligt gisp + højt udbrud ↗↘', curve: 'M10,30 L35,8 L90,26', color: '#4ade80', meaning: 'Pludselig erindring: "Det havde jeg glemt!"' },
+            { label: 'Nå nå... - roligt dæmpende ↘↘', curve: 'M10,16 L40,28 M52,16 L85,28', color: '#a78bfa', meaning: 'Dæmper en diskussion' },
+            { label: 'Nåårh! - blødt smeltende ↘', curve: 'M10,14 Q45,28 90,33', color: '#f472b6', meaning: '"Hvor er den sød"' },
+            { label: 'Nå! (kom nu) - kort & utålmodigt ↓', curve: 'M10,14 L65,32', color: '#f87171', meaning: 'Vil have de andre med ud ad døren' }
         ],
         explanation: 'I videoen (1:11) gisper hun og tager hænderne op til hovedet: "Nååå ja! Ej! Nåå ja!" – signalet når man pludselig husker noget vigtigt.'
     },
@@ -878,10 +878,10 @@ const INTONATION_LAB_ITEMS = [
         ttsSample: 'Nå! Ej! Nå!',
         correctIdx: 1,
         variants: [
-            { label: 'Nå (kom nu) — kort & faldende med suk ↓', curve: 'M10,14 L65,32', color: '#f87171', meaning: 'Utålmodighed' },
-            { label: 'Nå! (da) — kort, brat stigende & store øjne ↗', curve: 'M10,32 Q48,28 88,7', color: '#4ade80', meaning: 'Spontan overraskelse & vågen interesse' },
-            { label: 'Nåå nej... — undskyldende faldende ↘', curve: 'M10,12 Q45,24 90,32', color: '#f59e0b', meaning: 'Erkender egen fejl' },
-            { label: 'Nå nå... — dobbelt afvæbnende ↘↘', curve: 'M10,16 L40,28 M52,16 L85,28', color: '#a78bfa', meaning: 'Stop diskussionen' }
+            { label: 'Nå (kom nu) - kort & faldende med suk ↓', curve: 'M10,14 L65,32', color: '#f87171', meaning: 'Utålmodighed' },
+            { label: 'Nå! (da) - kort, brat stigende & store øjne ↗', curve: 'M10,32 Q48,28 88,7', color: '#4ade80', meaning: 'Spontan overraskelse & vågen interesse' },
+            { label: 'Nåå nej... - undskyldende faldende ↘', curve: 'M10,12 Q45,24 90,32', color: '#f59e0b', meaning: 'Erkender egen fejl' },
+            { label: 'Nå nå... - dobbelt afvæbnende ↘↘', curve: 'M10,16 L40,28 M52,16 L85,28', color: '#a78bfa', meaning: 'Stop diskussionen' }
         ],
         explanation: 'I videoen (1:22) spærrer hun øjnene op med et kort, stigende "Nå! Ej! Nå!" – det viser taleren, at nyheden er spændende.'
     },
@@ -896,10 +896,10 @@ const INTONATION_LAB_ITEMS = [
         ttsSample: 'Nå, kom nu! Nå, skal vi gå?',
         correctIdx: 3,
         variants: [
-            { label: 'Nåååh! (okay) — lang aha-lyd ⌒↘', curve: 'M10,10 Q42,8 90,30', color: '#38bdf8', meaning: 'Pludselig forståelse' },
-            { label: 'Nåårh! — varmt & blødt ↘', curve: 'M10,14 Q45,28 90,33', color: '#f472b6', meaning: 'Når man ser en hundehvalp' },
-            { label: 'Nåå... (mm, nå) — stille lytter-nik →', curve: 'M10,22 Q35,17 60,22 T90,19', color: '#22d3ee', meaning: 'Aktiv lytning' },
-            { label: 'Nå! (kom nu / skal vi gå?) — kort & bestemt ↓', curve: 'M10,14 L65,32', color: '#4ade80', meaning: 'Utålmodig igangsætter: "Vi skal afsted nu!"' }
+            { label: 'Nåååh! (okay) - lang aha-lyd ⌒↘', curve: 'M10,10 Q42,8 90,30', color: '#38bdf8', meaning: 'Pludselig forståelse' },
+            { label: 'Nåårh! - varmt & blødt ↘', curve: 'M10,14 Q45,28 90,33', color: '#f472b6', meaning: 'Når man ser en hundehvalp' },
+            { label: 'Nåå... (mm, nå) - stille lytter-nik →', curve: 'M10,22 Q35,17 60,22 T90,19', color: '#22d3ee', meaning: 'Aktiv lytning' },
+            { label: 'Nå! (kom nu / skal vi gå?) - kort & bestemt ↓', curve: 'M10,14 L65,32', color: '#4ade80', meaning: 'Utålmodig igangsætter: "Vi skal afsted nu!"' }
         ],
         explanation: 'I videoen (1:38) sætter hun hænderne i siden og vinker: "Nå... kom nu! Nå, skal vi gå?" – et kort, handlekraftigt taler-signal.'
     },
@@ -914,10 +914,10 @@ const INTONATION_LAB_ITEMS = [
         ttsSample: 'Nå, hvad så? Hvordan går det?',
         correctIdx: 0,
         variants: [
-            { label: 'Nå, hvad så? (hvasså) — frisk & åbent →↗', curve: 'M10,24 L45,22 L88,10', color: '#4ade80', meaning: 'Samtale-åbner: "Er der sket noget nyt / hvordan går det?"' },
-            { label: 'Nårrh... — skeptisk & lavt ~', curve: 'M10,22 Q35,14 60,26 T90,22', color: '#f87171', meaning: 'Tvivl og uenighed' },
-            { label: 'Nåå nej... — undskyldende ↘', curve: 'M10,12 Q45,24 90,32', color: '#f59e0b', meaning: 'Indrømmer fejl' },
-            { label: 'Nå nå... — dæmpende ↘↘', curve: 'M10,16 L40,28 M52,16 L85,28', color: '#a78bfa', meaning: 'Stopper en diskussion' }
+            { label: 'Nå, hvad så? (hvasså) - frisk & åbent →↗', curve: 'M10,24 L45,22 L88,10', color: '#4ade80', meaning: 'Samtale-åbner: "Er der sket noget nyt / hvordan går det?"' },
+            { label: 'Nårrh... - skeptisk & lavt ~', curve: 'M10,22 Q35,14 60,26 T90,22', color: '#f87171', meaning: 'Tvivl og uenighed' },
+            { label: 'Nåå nej... - undskyldende ↘', curve: 'M10,12 Q45,24 90,32', color: '#f59e0b', meaning: 'Indrømmer fejl' },
+            { label: 'Nå nå... - dæmpende ↘↘', curve: 'M10,16 L40,28 M52,16 L85,28', color: '#a78bfa', meaning: 'Stopper en diskussion' }
         ],
         explanation: 'I videoen (1:48) smiler hun stort ved frokostbordet: "Nå, hvad så?" (udtalt "Nå, hvasså?") – danskernes foretrukne uformelle samtale-starter.'
     },
@@ -932,10 +932,10 @@ const INTONATION_LAB_ITEMS = [
         ttsSample: 'Nå... mm, nå... nå, ja.',
         correctIdx: 2,
         variants: [
-            { label: 'Nå! (kom nu) — kort & utålmodigt ↓', curve: 'M10,14 L65,32', color: '#f87171', meaning: 'Vil afbryde og gå' },
-            { label: 'Nåå ja! — højt gisp ↗↘', curve: 'M10,30 L35,8 L90,26', color: '#f59e0b', meaning: 'Kommer i tanke om noget glemt' },
-            { label: 'Nåå... (mm, nå... ja) — stille, rytmisk & blødt →', curve: 'M10,22 Q35,17 60,22 T90,19', color: '#4ade80', meaning: 'Aktiv lytning: "Jeg lytter og er interesseret i, hvad du siger"' },
-            { label: 'Nårrh... — rynkede bryn ~', curve: 'M10,22 Q35,14 60,26 T90,22', color: '#a78bfa', meaning: 'Tro ikke på dig' }
+            { label: 'Nå! (kom nu) - kort & utålmodigt ↓', curve: 'M10,14 L65,32', color: '#f87171', meaning: 'Vil afbryde og gå' },
+            { label: 'Nåå ja! - højt gisp ↗↘', curve: 'M10,30 L35,8 L90,26', color: '#f59e0b', meaning: 'Kommer i tanke om noget glemt' },
+            { label: 'Nåå... (mm, nå... ja) - stille, rytmisk & blødt →', curve: 'M10,22 Q35,17 60,22 T90,19', color: '#4ade80', meaning: 'Aktiv lytning: "Jeg lytter og er interesseret i, hvad du siger"' },
+            { label: 'Nårrh... - rynkede bryn ~', curve: 'M10,22 Q35,14 60,26 T90,22', color: '#a78bfa', meaning: 'Tro ikke på dig' }
         ],
         explanation: 'I videoen (2:01) viser hun, hvordan "Nå... mm, nå... ja" med rolige nik betyder: "Jeg lytter! Fortsæt bare din historie."'
     },
@@ -950,10 +950,10 @@ const INTONATION_LAB_ITEMS = [
         ttsSample: 'Nå, nå-nå... okay, nå-nå.',
         correctIdx: 1,
         variants: [
-            { label: 'Nå! (da) — brat stigende ↗', curve: 'M10,32 Q48,28 88,7', color: '#38bdf8', meaning: 'Opmuntrer til at fortælle mere' },
-            { label: 'Nå nå (rolig nu)... — dobbelt & dæmpende ↘↘', curve: 'M10,16 L40,28 M52,16 L85,28', color: '#4ade80', meaning: 'Afvæbnende: "Tag det roligt / lad os stoppe diskussionen her"' },
-            { label: 'Nåårh! — smeltende ↘', curve: 'M10,14 Q45,28 90,33', color: '#f472b6', meaning: '"Hvor er den sød"' },
-            { label: 'Nå, hvad så? — frisk åbner →↗', curve: 'M10,24 L45,22 L88,10', color: '#f59e0b', meaning: 'Starter ny frokostsnak' }
+            { label: 'Nå! (da) - brat stigende ↗', curve: 'M10,32 Q48,28 88,7', color: '#38bdf8', meaning: 'Opmuntrer til at fortælle mere' },
+            { label: 'Nå nå (rolig nu)... - dobbelt & dæmpende ↘↘', curve: 'M10,16 L40,28 M52,16 L85,28', color: '#4ade80', meaning: 'Afvæbnende: "Tag det roligt / lad os stoppe diskussionen her"' },
+            { label: 'Nåårh! - smeltende ↘', curve: 'M10,14 Q45,28 90,33', color: '#f472b6', meaning: '"Hvor er den sød"' },
+            { label: 'Nå, hvad så? - frisk åbner →↗', curve: 'M10,24 L45,22 L88,10', color: '#f59e0b', meaning: 'Starter ny frokostsnak' }
         ],
         explanation: 'I videoen (2:21) siger hun dobbelt "Nå, nå-nå... okay, nå-nå" for at signalere "rolig nu – lad os stoppe diskussionen".'
     },
@@ -968,17 +968,17 @@ const INTONATION_LAB_ITEMS = [
         ttsSample: 'Nåå nej, det er jo rigtigt, undskyld! Du har ret.',
         correctIdx: 3,
         variants: [
-            { label: 'Nårrh... — skeptisk & afvisende ~', curve: 'M10,22 Q35,14 60,26 T90,22', color: '#f87171', meaning: 'Fastholder at den anden tager fejl' },
-            { label: 'Nå! (kom nu) — utålmodigt ↓', curve: 'M10,14 L65,32', color: '#f59e0b', meaning: 'Vil gå med det samme' },
-            { label: 'Nå, hvad så? — frisk →↗', curve: 'M10,24 L45,22 L88,10', color: '#38bdf8', meaning: 'Samtale-åbner' },
-            { label: 'Nå (nej)... — blødt, selverkendende & faldende ↘', curve: 'M10,12 Q45,24 90,32', color: '#4ade80', meaning: 'Indrømmer fejl: "Nåå nej, det er jo rigtigt, undskyld!"' }
+            { label: 'Nårrh... - skeptisk & afvisende ~', curve: 'M10,22 Q35,14 60,26 T90,22', color: '#f87171', meaning: 'Fastholder at den anden tager fejl' },
+            { label: 'Nå! (kom nu) - utålmodigt ↓', curve: 'M10,14 L65,32', color: '#f59e0b', meaning: 'Vil gå med det samme' },
+            { label: 'Nå, hvad så? - frisk →↗', curve: 'M10,24 L45,22 L88,10', color: '#38bdf8', meaning: 'Samtale-åbner' },
+            { label: 'Nå (nej)... - blødt, selverkendende & faldende ↘', curve: 'M10,12 Q45,24 90,32', color: '#4ade80', meaning: 'Indrømmer fejl: "Nåå nej, det er jo rigtigt, undskyld!"' }
         ],
         explanation: 'I videoen (2:34) tager hun hånden til brystet og panden og smiler undskyldende: "Nåå nej, nej, det er jo rigtigt, undskyld! Nå nej."'
     },
     {
         isNaaVideo: false,
         role: 'lytter',
-        title: '11. Familie "JA" — Rolig lytter vs. utålmodig lytter',
+        title: '11. Familie "JA" - Rolig lytter vs. utålmodig lytter',
         situation: 'En kollega forklarer dig venligt en arbejdsopgave. Hvordan viser du som lytter, at du følger roligt med (uden at virke irriteret)?',
         ttsSample: 'Ja... mm-hm... det giver god mening.',
         correctIdx: 0,
@@ -992,7 +992,7 @@ const INTONATION_LAB_ITEMS = [
     {
         isNaaVideo: false,
         role: 'taler',
-        title: '12. Familie "JA / JO" — Spørgsmål med "ikke"',
+        title: '12. Familie "JA / JO" - Spørgsmål med "ikke"',
         situation: 'Din ven spørger: "Kommer du ikke med til fodbold i aften?" Du VIL gerne med! Hvad svarer du?',
         ttsSample: 'Jo, selvfølgelig kommer jeg med!',
         correctIdx: 1,
@@ -1006,7 +1006,7 @@ const INTONATION_LAB_ITEMS = [
     {
         isNaaVideo: false,
         role: 'lytter',
-        title: '13. Familie "MMM" — Lukket mund i samtalen',
+        title: '13. Familie "MMM" - Lukket mund i samtalen',
         situation: 'Du sidder til kaffe hos en ven, der fortæller om sin ferie. Hvilken "mm"-lyd viser, at hun trygt skal fortælle videre?',
         ttsSample: 'Mm-hm! Hvor lyder det dejligt.',
         correctIdx: 0,
@@ -1040,7 +1040,7 @@ const INTONATION_LAB_ITEMS = [
         variants: [
             { label: '"...hvad hedder det..." (hurtigt indskud →)', curve: 'M10,22 L90,22', color: '#4ade80', meaning: 'Holder din taletur åben, mens du finder ordet' },
             { label: '"Nå, men..." (emneskift →)', curve: 'M10,22 L50,22 L90,14', color: '#f59e0b', meaning: 'Skifter helt emne' },
-            { label: '3 sekunders helt tavshed (—)', curve: 'M10,30 L90,30', color: '#f87171', meaning: 'Lytteren tror du er færdig og tager ordet!' }
+            { label: '3 sekunders helt tavshed (-)', curve: 'M10,30 L90,30', color: '#f87171', meaning: 'Lytteren tror du er færdig og tager ordet!' }
         ],
         explanation: '"Hvad hedder det..." (eller "øhm...") viser tydeligt lægen, at du stadig er midt i din sætning.'
     },
@@ -1420,7 +1420,7 @@ const ENIG_VIDEO_VARIANTS = [
         num: 3,
         id: 'enig_3_lige_mine_ord',
         label: '3. Lige mine ord',
-        badgeText: '3) Lige mine ord (0:44) — Match: Ord #7 (lige)',
+        badgeText: '3) Lige mine ord (0:44) - Match: Ord #7 (lige)',
         matchTag: 'Match: Ord #7 (lige) som præciserende opbakning',
         role: 'lytter',
         startSec: 44,
@@ -1437,7 +1437,7 @@ const ENIG_VIDEO_VARIANTS = [
         num: 4,
         id: 'enig_4_praecis_det_samme',
         label: '4. Jeg tænker præcis det samme',
-        badgeText: '4) Jeg tænker præcis det samme (0:54) — Match: Ord #15 (Præcis!)',
+        badgeText: '4) Jeg tænker præcis det samme (0:54) - Match: Ord #15 (Præcis!)',
         matchTag: 'Match: Ord #15 (Præcis! / Nemlig!)',
         role: 'lytter',
         startSec: 54,
@@ -1761,8 +1761,8 @@ const ROBOT_UPGRADES = [
     },
     {
         title: '3. Svare ja til et negativt spørgsmål',
-        robotText: 'Robot-dansk: A: "Er du ikke sulten?" — B: "Ja."',
-        slotsText: 'Levende dansk: A: "Er du ikke sulten?" — B: "[1], jeg er [2] ret sulten!"',
+        robotText: 'Robot-dansk: A: "Er du ikke sulten?" - B: "Ja."',
+        slotsText: 'Levende dansk: A: "Er du ikke sulten?" - B: "[1], jeg er [2] ret sulten!"',
         slot1Options: ['Jo', 'Ja', 'Nå'],
         slot1Answer: 'Jo',
         slot2Options: ['faktisk', 'vel', 'mm-hm'],
@@ -1771,8 +1771,8 @@ const ROBOT_UPGRADES = [
     },
     {
         title: '4. Være en god lytter når nogen forklarer en årsag',
-        robotText: 'Robot-dansk: A: "Jeg kom for sent, fordi bussen punkterede." — B: "Okay."',
-        slotsText: 'Levende dansk: A: "Jeg kom for sent, fordi bussen punkterede." — B: "[1], det var derfor! [2], hvor uheldigt!"',
+        robotText: 'Robot-dansk: A: "Jeg kom for sent, fordi bussen punkterede." - B: "Okay."',
+        slotsText: 'Levende dansk: A: "Jeg kom for sent, fordi bussen punkterede." - B: "[1], det var derfor! [2], hvor uheldigt!"',
         slot1Options: ['Nååå...', 'Nå, men...', 'Øhm...'],
         slot1Answer: 'Nååå...',
         slot2Options: ['Virkelig', 'Ej', 'Vel'],
@@ -1791,8 +1791,8 @@ const ROBOT_UPGRADES = [
     },
     {
         title: '6. Reagere på en overraskende nyhed',
-        robotText: 'Robot-dansk: A: "Jeg har fået nyt job i Aarhus!" — B: "Det er ny information. Tillykke."',
-        slotsText: 'Levende dansk: A: "Jeg har fået nyt job i Aarhus!" — B: "[1] [2]?! Kæmpe tillykke!"',
+        robotText: 'Robot-dansk: A: "Jeg har fået nyt job i Aarhus!" - B: "Det er ny information. Tillykke."',
+        slotsText: 'Levende dansk: A: "Jeg har fået nyt job i Aarhus!" - B: "[1] [2]?! Kæmpe tillykke!"',
         slot1Options: ['Nå!', 'Nå, men...', 'Øhm...'],
         slot1Answer: 'Nå!',
         slot2Options: ['Virkelig', 'Vel', 'Lige'],
@@ -1811,8 +1811,8 @@ const ROBOT_UPGRADES = [
     },
     {
         title: '8. Vise 100 % enighed i en diskussion',
-        robotText: 'Robot-dansk: A: "Det er vigtigt at lytte i en samtale." — B: "Jeg har samme mening."',
-        slotsText: 'Levende dansk: A: "Det er vigtigt at lytte i en samtale." — B: "[1]! Det er [2] lige så vigtigt som at tale!"',
+        robotText: 'Robot-dansk: A: "Det er vigtigt at lytte i en samtale." - B: "Jeg har samme mening."',
+        slotsText: 'Levende dansk: A: "Det er vigtigt at lytte i en samtale." - B: "[1]! Det er [2] lige så vigtigt som at tale!"',
         slot1Options: ['Præcis', 'Øhm', 'Nå'],
         slot1Answer: 'Præcis',
         slot2Options: ['nemlig', 'vel', 'hvad hedder det'],
@@ -2355,7 +2355,7 @@ export function renderSamtaleSmaaordView(container, navigateFn, extraData = {}) 
 
     viewContainer.appendChild(topBar);
 
-    // Kompakt Hero — ingen gentagelse af ordlister eller rolle-søjler
+    // Kompakt Hero - ingen gentagelse af ordlister eller rolle-søjler
     const hero = document.createElement('div');
     hero.className = 'ss-hero';
     hero.style.padding = '1rem 1.35rem';
@@ -2592,7 +2592,7 @@ export function renderSamtaleSmaaordView(container, navigateFn, extraData = {}) 
             ${activeItem ? `
                 <div${rtlAttr} style="margin-bottom:0.75rem; padding:0.6rem 0.9rem; border-radius:12px; background:rgba(56,189,248,0.12); border:1px solid #38bdf8; font-size:0.9rem;">
                     <strong style="color:#ffffff;">${activeItem.word}</strong>
-                    <span style="color:#cbd5e1;"> — ${st(activeItem.turnAction, lang)}</span>
+                    <span style="color:#cbd5e1;"> - ${st(activeItem.turnAction, lang)}</span>
                 </div>
             ` : `
                 <div class="ss-feedback ok"${rtlAttr} style="margin-bottom:0.75rem;">
@@ -2872,7 +2872,7 @@ export function renderSamtaleSmaaordView(container, navigateFn, extraData = {}) 
     videoCard4.innerHTML = `
         <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.65rem; margin-bottom:0.85rem;">
             <h3${rtlAttr} style="margin:0; font-size:1.18rem; font-weight:900; color:#ffffff;">
-                ${st('"Nå… på dansk" — 10 betydninger', lang)}
+                ${st('"Nå… på dansk" - 10 betydninger', lang)}
             </h3>
             <div style="display:flex; gap:0.45rem; flex-wrap:wrap;">
                 <button type="button" class="ss-btn-secondary" id="ss-naa-play-start" style="display:inline-flex; align-items:center; gap:0.35rem;">
@@ -3121,7 +3121,7 @@ export function renderSamtaleSmaaordView(container, navigateFn, extraData = {}) 
     videoCardJaJo.innerHTML = `
         <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.65rem; margin-bottom:0.85rem;">
             <h3${rtlAttr} style="margin:0; font-size:1.18rem; font-weight:900; color:#ffffff;">
-                ${st('"Svar med ja eller jo på dansk" — 8 klip', lang)}
+                ${st('"Svar med ja eller jo på dansk" - 8 klip', lang)}
             </h3>
             <div style="display:flex; gap:0.45rem; flex-wrap:wrap;">
                 <button type="button" class="ss-btn-secondary" id="ss-jajo-play-start" style="display:inline-flex; align-items:center; gap:0.35rem;">
@@ -3368,7 +3368,7 @@ export function renderSamtaleSmaaordView(container, navigateFn, extraData = {}) 
     videoCardEnig.innerHTML = `
         <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.65rem; margin-bottom:0.85rem;">
             <h3${rtlAttr} style="margin:0; font-size:1.18rem; font-weight:900; color:#ffffff;">
-                ${st('"At være enig i noget" — 6 lytter-reaktioner', lang)}
+                ${st('"At være enig i noget" - 6 lytter-reaktioner', lang)}
             </h3>
             <div style="display:flex; gap:0.45rem; flex-wrap:wrap;">
                 <button type="button" class="ss-btn-secondary" id="ss-enig-play-start" style="display:inline-flex; align-items:center; gap:0.35rem;">

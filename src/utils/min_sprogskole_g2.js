@@ -1,5 +1,5 @@
 /**
- * Oversættelser til "Min sprogskole" (Mit hverdagsliv · Mindmap & Mundtlig prøve) — Sproggruppe 2:
+ * Oversættelser til "Min sprogskole" (Mit hverdagsliv · Mindmap & Mundtlig prøve) - Sproggruppe 2:
  * tr (Tyrkisk), ar (Arabisk), fa (Persisk/Farsi), ku (Kurdisk Kurmanji, latinsk alfabet).
  * Indeholder nøjagtig de samme nøgler som MIN_SPROGSKOLE_DA.
  */
@@ -56,7 +56,7 @@ export const MIN_SPROGSKOLE_G2 = {
         f1_sort_done: '20 kelimenin tamamı zihin haritasına yerleştirildi!',
         f1_sort_restart: 'Tekrar sırala',
         f1_sort_right: 'Doğru!',
-        f1_sort_wrong: 'Tam değil — başka bir kutu deneyin.',
+        f1_sort_wrong: 'Tam değil - başka bir kutu deneyin.',
 
         // 20 målord (meaning + sentence)
         w_sprogskole_m: 'Yetişkinlerin Danca öğrendiği okul.',
@@ -96,7 +96,7 @@ export const MIN_SPROGSKOLE_G2 = {
         w_pause_m: 'Dersler arasındaki kısa serbest zaman.',
         w_pause_s: 'Öğleden önce ortasında on beş dakikalık molamız var.',
 
-        w_cykel_m: 'İki tekerlekli ulaşım aracı — Danimarka\'da çok kullanılır.',
+        w_cykel_m: 'İki tekerlekli ulaşım aracı - Danimarka\'da çok kullanılır.',
         w_cykel_s: 'Dil okuluna bisikletle gidiyorum.',
         w_bus_m: 'Okulun yakınında duran toplu taşıma aracı.',
         w_bus_s: 'Kışın okula otobüsle gidiyorum.',
@@ -125,7 +125,7 @@ export const MIN_SPROGSKOLE_G2 = {
         f3_next: 'Sonraki →',
         f3_restart: 'Tekrar dene',
         f3_right: 'Doğru!',
-        f3_wrong: 'Tekrar dene — açıklamaya bakın:',
+        f3_wrong: 'Tekrar dene - açıklamaya bakın:',
 
         // Fane 4: Byg sætninger
         f4_title: 'Dil okulun hakkında cümleler kur',
@@ -154,7 +154,7 @@ export const MIN_SPROGSKOLE_G2 = {
 
         // Fane 6: Mindmap (Del 1)
         f6_title: 'Sözlü sınav için zihin haritan (Bölüm 1)',
-        f6_sub: 'Kısa anahtar kelimeler oluşturmak için Sekme 5\'teki kendi cümlelerinizdeki anahtar sözcüklere tıklayın — ve metinden okumadan serbestçe konuşma pratiği yapın.',
+        f6_sub: 'Kısa anahtar kelimeler oluşturmak için Sekme 5\'teki kendi cümlelerinizdeki anahtar sözcüklere tıklayın - ve metinden okumadan serbestçe konuşma pratiği yapın.',
         f6_btn_suggest: 'Metnimden anahtar kelime öner',
         f6_btn_exam_hide: 'Sınav modu: Cümleleri gizle',
         f6_btn_exam_show: 'Cümlelerimi tekrar göster',
@@ -162,7 +162,7 @@ export const MIN_SPROGSKOLE_G2 = {
         f6_no_text: 'Bu kutu için henüz cümle yazmadınız (Sekme 5\'e gidin veya doğrudan buraya anahtar kelimeler yazın).',
         f6_stikord_ph: 'Kısa anahtar kelimeler yazın (örn. Odense · merkez · aydınlık)...',
         f6_quiz_title: 'Sınav kuralı: Anahtar kelime vs. tam cümle',
-        f6_quiz_sub: 'Sözlü sınavda zihin haritanızda anahtar kelimeler bulundurabilirsiniz — tam cümleler değil. İyi bir anahtar kelime nedir?',
+        f6_quiz_sub: 'Sözlü sınavda zihin haritanızda anahtar kelimeler bulundurabilirsiniz - tam cümleler değil. İyi bir anahtar kelime nedir?',
 
         // Fane 7: Træn udtale
         f7_title: 'Kendi cümlelerinin telaffuzunu çalış',
@@ -174,7 +174,7 @@ export const MIN_SPROGSKOLE_G2 = {
         f7_rec_btn: 'Şimdi konuş',
         f7_stop_btn: 'Durdur',
         f7_retry_btn: 'Tekrar dene',
-        f7_empty: 'Henüz cümle yok — "Cümleleri Sekme 5\'ten getir" düğmesine basın veya aşağıdaki örnek cümleleri kullanın.',
+        f7_empty: 'Henüz cümle yok - "Cümleleri Sekme 5\'ten getir" düğmesine basın veya aşağıdaki örnek cümleleri kullanın.',
         f7_load_models: '6 örnek cümleyi yükle',
 
         // Fane 8: Spørgsmål (Del 2)
@@ -249,7 +249,7 @@ export const MIN_SPROGSKOLE_G2 = {
         f1_sort_done: 'تم تصنيف جميع الكلمات الـ 20 في الخريطة الذهنية!',
         f1_sort_restart: 'صنّف مرة أخرى',
         f1_sort_right: 'صحيح!',
-        f1_sort_wrong: 'ليس تمامًا — جرّب صندوقًا آخر.',
+        f1_sort_wrong: 'ليس تمامًا - جرّب صندوقًا آخر.',
 
         // 20 målord (meaning + sentence)
         w_sprogskole_m: 'مدرسة يتعلّم فيها الكبار اللغة الدنماركية.',
@@ -289,7 +289,7 @@ export const MIN_SPROGSKOLE_G2 = {
         w_pause_m: 'وقت راحة قصير بين الدروس.',
         w_pause_s: 'لدينا استراحة مدتها خمس عشرة دقيقة في منتصف الضحى.',
 
-        w_cykel_m: 'وسيلة نقل بعجلتين — تُستخدم كثيرًا في الدنمارك.',
+        w_cykel_m: 'وسيلة نقل بعجلتين - تُستخدم كثيرًا في الدنمارك.',
         w_cykel_s: 'أركب الدراجة إلى مدرسة اللغة.',
         w_bus_m: 'مواصلات عامة تتوقف قريبًا من المدرسة.',
         w_bus_s: 'في الشتاء أذهب بالحافلة إلى المدرسة.',
@@ -318,7 +318,7 @@ export const MIN_SPROGSKOLE_G2 = {
         f3_next: 'التالي ←',
         f3_restart: 'حاول مرة أخرى',
         f3_right: 'صحيح!',
-        f3_wrong: 'حاول مرة أخرى — انظر إلى الشرح:',
+        f3_wrong: 'حاول مرة أخرى - انظر إلى الشرح:',
 
         // Fane 4: Byg sætninger
         f4_title: 'ابنِ جملًا عن مدرستك للغة',
@@ -347,7 +347,7 @@ export const MIN_SPROGSKOLE_G2 = {
 
         // Fane 6: Mindmap (Del 1)
         f6_title: 'خريطتك الذهنية للامتحان الشفهي (الجزء 1)',
-        f6_sub: 'انقر على الكلمات المفتاحية في جملك الخاصة من التبويب 5 لصنع كلمات إرشادية قصيرة — وتدرّب على التحدث بحرية دون قراءة النص.',
+        f6_sub: 'انقر على الكلمات المفتاحية في جملك الخاصة من التبويب 5 لصنع كلمات إرشادية قصيرة - وتدرّب على التحدث بحرية دون قراءة النص.',
         f6_btn_suggest: 'اقترح كلمات مفتاحية من نصّي',
         f6_btn_exam_hide: 'وضع الامتحان: إخفاء الجمل',
         f6_btn_exam_show: 'إظهار جملي مرة أخرى',
@@ -355,7 +355,7 @@ export const MIN_SPROGSKOLE_G2 = {
         f6_no_text: 'لم تكتب جملًا لهذا الصندوق بعد (اذهب إلى التبويب 5، أو اكتب كلمات مفتاحية هنا مباشرة).',
         f6_stikord_ph: 'اكتب كلمات مفتاحية قصيرة (مثلًا Odense · المركز · مُشرق)...',
         f6_quiz_title: 'قاعدة الامتحان: كلمات مفتاحية مقابل جملة كاملة',
-        f6_quiz_sub: 'في الامتحان الشفهي يُسمح لك بوضع كلمات مفتاحية على خريطتك الذهنية — وليس جملًا كاملة. ما هي الكلمة المفتاحية الجيدة؟',
+        f6_quiz_sub: 'في الامتحان الشفهي يُسمح لك بوضع كلمات مفتاحية على خريطتك الذهنية - وليس جملًا كاملة. ما هي الكلمة المفتاحية الجيدة؟',
 
         // Fane 7: Træn udtale
         f7_title: 'تدرّب على نطق جملك الخاصة',
@@ -367,7 +367,7 @@ export const MIN_SPROGSKOLE_G2 = {
         f7_rec_btn: 'تحدّث الآن',
         f7_stop_btn: 'إيقاف',
         f7_retry_btn: 'حاول مرة أخرى',
-        f7_empty: 'لا توجد جمل بعد — اضغط "جلب الجمل من التبويب 5" أو استخدم الجمل النموذجية أدناه.',
+        f7_empty: 'لا توجد جمل بعد - اضغط "جلب الجمل من التبويب 5" أو استخدم الجمل النموذجية أدناه.',
         f7_load_models: 'تحميل 6 جمل نموذجية',
 
         // Fane 8: Spørgsmål (Del 2)
@@ -442,7 +442,7 @@ export const MIN_SPROGSKOLE_G2 = {
         f1_sort_done: 'هر ۲۰ واژه در نقشه ذهنی دسته‌بندی شدند!',
         f1_sort_restart: 'دوباره دسته‌بندی کن',
         f1_sort_right: 'درست است!',
-        f1_sort_wrong: 'کاملاً نه — کادر دیگری را امتحان کنید.',
+        f1_sort_wrong: 'کاملاً نه - کادر دیگری را امتحان کنید.',
 
         // 20 målord (meaning + sentence)
         w_sprogskole_m: 'مدرسه‌ای که بزرگسالان در آن دانمارکی می‌آموزند.',
@@ -482,7 +482,7 @@ export const MIN_SPROGSKOLE_G2 = {
         w_pause_m: 'یک زمان استراحت کوتاه بین درس‌ها.',
         w_pause_s: 'اواسط صبح پانزده دقیقه زنگ تفریح داریم.',
 
-        w_cykel_m: 'وسیله نقلیه دوچرخ — در دانمارک بسیار پرکاربرد است.',
+        w_cykel_m: 'وسیله نقلیه دوچرخ - در دانمارک بسیار پرکاربرد است.',
         w_cykel_s: 'با دوچرخه به مدرسه زبان می‌روم.',
         w_bus_m: 'حمل‌ونقل عمومی که نزدیک مدرسه توقف می‌کند.',
         w_bus_s: 'در زمستان با اتوبوس به مدرسه می‌روم.',
@@ -511,7 +511,7 @@ export const MIN_SPROGSKOLE_G2 = {
         f3_next: 'بعدی ←',
         f3_restart: 'دوباره امتحان کن',
         f3_right: 'درست است!',
-        f3_wrong: 'دوباره امتحان کن — توضیح را ببینید:',
+        f3_wrong: 'دوباره امتحان کن - توضیح را ببینید:',
 
         // Fane 4: Byg sætninger
         f4_title: 'درباره مدرسه زبانت جمله بساز',
@@ -540,7 +540,7 @@ export const MIN_SPROGSKOLE_G2 = {
 
         // Fane 6: Mindmap (Del 1)
         f6_title: 'نقشه ذهنی شما برای امتحان شفاهی (بخش ۱)',
-        f6_sub: 'روی واژه‌های کلیدی در جملات خودتان از تب ۵ کلیک کنید تا کلیدواژه‌های کوتاه بسازید — و تمرین کنید بدون روخوانی آزادانه صحبت کنید.',
+        f6_sub: 'روی واژه‌های کلیدی در جملات خودتان از تب ۵ کلیک کنید تا کلیدواژه‌های کوتاه بسازید - و تمرین کنید بدون روخوانی آزادانه صحبت کنید.',
         f6_btn_suggest: 'پیشنهاد کلیدواژه از متن من',
         f6_btn_exam_hide: 'حالت امتحان: پنهان کردن جملات',
         f6_btn_exam_show: 'نمایش دوباره جملات من',
@@ -548,7 +548,7 @@ export const MIN_SPROGSKOLE_G2 = {
         f6_no_text: 'هنوز جمله‌ای برای این کادر ننوشته‌اید (به تب ۵ بروید یا مستقیماً اینجا کلیدواژه بنویسید).',
         f6_stikord_ph: 'کلیدواژه‌های کوتاه بنویسید (مثلاً Odense · مرکز · روشن)...',
         f6_quiz_title: 'قانون امتحان: کلیدواژه در برابر جمله کامل',
-        f6_quiz_sub: 'در امتحان شفاهی مجاز هستید روی نقشه ذهنی خود کلیدواژه داشته باشید — نه جملات کامل. یک کلیدواژه خوب چیست؟',
+        f6_quiz_sub: 'در امتحان شفاهی مجاز هستید روی نقشه ذهنی خود کلیدواژه داشته باشید - نه جملات کامل. یک کلیدواژه خوب چیست؟',
 
         // Fane 7: Træn udtale
         f7_title: 'تلفظ جملات خودتان را تمرین کنید',
@@ -560,7 +560,7 @@ export const MIN_SPROGSKOLE_G2 = {
         f7_rec_btn: 'اکنون صحبت کن',
         f7_stop_btn: 'توقف',
         f7_retry_btn: 'دوباره امتحان کن',
-        f7_empty: 'هنوز جمله‌ای نیست — «آوردن جملات از تب ۵» را بزنید یا از جملات نمونه زیر استفاده کنید.',
+        f7_empty: 'هنوز جمله‌ای نیست - «آوردن جملات از تب ۵» را بزنید یا از جملات نمونه زیر استفاده کنید.',
         f7_load_models: 'بارگذاری ۶ جمله نمونه',
 
         // Fane 8: Spørgsmål (Del 2)
@@ -635,7 +635,7 @@ export const MIN_SPROGSKOLE_G2 = {
         f1_sort_done: 'Hemû 20 peyv di nexşeya hizrî de hatin rêzkirin!',
         f1_sort_restart: 'Dîsa rêz bike',
         f1_sort_right: 'Rast e!',
-        f1_sort_wrong: 'Ne tam — qutîkeke din biceribînin.',
+        f1_sort_wrong: 'Ne tam - qutîkeke din biceribînin.',
 
         // 20 målord (meaning + sentence)
         w_sprogskole_m: 'Dibistanek ku mezin lê danîmarkî fêr dibin.',
@@ -675,7 +675,7 @@ export const MIN_SPROGSKOLE_G2 = {
         w_pause_m: 'Demeke kurt a bêhnvedanê di navbera dersan de.',
         w_pause_s: 'Di nîvê berî nîvro de navbera me ya panzdeh deqîqeyî heye.',
 
-        w_cykel_m: 'Amûreke veguhastinê ya duçerx — li Danîmarkayê pir tê bikaranîn.',
+        w_cykel_m: 'Amûreke veguhastinê ya duçerx - li Danîmarkayê pir tê bikaranîn.',
         w_cykel_s: 'Ez bi duçerxeyê diçim dibistana zimanî.',
         w_bus_m: 'Veguhastina giştî ya ku nêzîkî dibistanê disekine.',
         w_bus_s: 'Zivistanê ez bi otobusê diçim dibistanê.',
@@ -704,7 +704,7 @@ export const MIN_SPROGSKOLE_G2 = {
         f3_next: 'Yê din →',
         f3_restart: 'Dîsa biceribîne',
         f3_right: 'Rast e!',
-        f3_wrong: 'Dîsa biceribîne — li şiroveyê binêre:',
+        f3_wrong: 'Dîsa biceribîne - li şiroveyê binêre:',
 
         // Fane 4: Byg sætninger
         f4_title: 'Li ser dibistana xwe ya zimanî hevokan çêke',
@@ -733,7 +733,7 @@ export const MIN_SPROGSKOLE_G2 = {
 
         // Fane 6: Mindmap (Del 1)
         f6_title: 'Nexşeya te ya hizrî ji bo ezmûna devkî (Beşa 1)',
-        f6_sub: 'Ji bo çêkirina peyvên sereke yên kurt li ser peyvên kilît di hevokên xwe yên ji Beşa 5an de bikirtîne — û bêyî xwendina ji kaxezê axaftina azad pratîk bike.',
+        f6_sub: 'Ji bo çêkirina peyvên sereke yên kurt li ser peyvên kilît di hevokên xwe yên ji Beşa 5an de bikirtîne - û bêyî xwendina ji kaxezê axaftina azad pratîk bike.',
         f6_btn_suggest: 'Ji nivîsa min peyvên sereke pêşniyar bike',
         f6_btn_exam_hide: 'Moda ezmûnê: Hevokan veşêre',
         f6_btn_exam_show: 'Hevokên min dîsa nîşan bide',
@@ -741,7 +741,7 @@ export const MIN_SPROGSKOLE_G2 = {
         f6_no_text: 'Te hîn ji bo vê qutîkê hevok nenivîsandine (biçe Beşa 5an, an rasterast li vir peyvên sereke binivîse).',
         f6_stikord_ph: 'Peyvên sereke yên kurt binivîse (mînak: Odense · navend · ronî)...',
         f6_quiz_title: 'Rêgeza ezmûnê: Peyva sereke li hember hevoka temam',
-        f6_quiz_sub: 'Di ezmûna devkî de tu dikarî li ser nexşeya xwe ya hizrî peyvên sereke bihêlî — ne hevokên temam. Peyveke sereke ya baş çi ye?',
+        f6_quiz_sub: 'Di ezmûna devkî de tu dikarî li ser nexşeya xwe ya hizrî peyvên sereke bihêlî - ne hevokên temam. Peyveke sereke ya baş çi ye?',
 
         // Fane 7: Træn udtale
         f7_title: 'Bilêvkirina hevokên xwe pratîk bike',
@@ -753,7 +753,7 @@ export const MIN_SPROGSKOLE_G2 = {
         f7_rec_btn: 'Niha biaxive',
         f7_stop_btn: 'Rawestîne',
         f7_retry_btn: 'Dîsa biceribîne',
-        f7_empty: 'Hîn hevok tune ne — pêl "Hevokan ji Beşa 5an bîne" bike an hevokên mînak ên li jêr bi kar bîne.',
+        f7_empty: 'Hîn hevok tune ne - pêl "Hevokan ji Beşa 5an bîne" bike an hevokên mînak ên li jêr bi kar bîne.',
         f7_load_models: '6 hevokên mînak bar bike',
 
         // Fane 8: Spørgsmål (Del 2)

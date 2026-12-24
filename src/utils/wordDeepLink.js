@@ -10,8 +10,8 @@
  *        #/da/byrummet_vrimmel/ord/cykel
  *        #/da/konjunktioner_helsaetning/ord/men
  *
- * 2. Når man åbner en sådan URL direkte — eller klikker "Gå til træning" i Ordsøgning
- *    (SpotlightSearch) — klikker motoren automatisk på det præcise pegefelt, åbner
+ * 2. Når man åbner en sådan URL direkte - eller klikker "Gå til træning" i Ordsøgning
+ *    (SpotlightSearch) - klikker motoren automatisk på det præcise pegefelt, åbner
  *    målordspræsentationen, fremhæver pegefeltet + kortet og scroller direkte dertil.
  */
 

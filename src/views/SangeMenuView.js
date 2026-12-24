@@ -266,7 +266,7 @@ export function renderSangeMenuView(container, navigateFn) {
         }</p>
         <div class="hub-facts-badge">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-            <span>${isEn ? '3 interactive song scenes with wimmelbilder' : '3 sange med hver sit vrimlebillede · Billedjagt · Udtale & Grammatik'}</span>
+            <span>${isEn ? '3 interactive song scenes with wimmelbilder' : '3 sange med hver sit vrimlebillede · Billedjagt · Udtale & grammatik'}</span>
         </div>
     `;
     viewContainer.appendChild(hero);
@@ -282,7 +282,7 @@ export function renderSangeMenuView(container, navigateFn) {
         <div class="scene-card-img-wrap">
             <img src="assets/sang_enebaerbusk_vrimmel.jpg" alt="Så går vi rundt om en enebærbusk vrimlebillede" class="scene-card-img">
             <div class="scene-pill-badge badge-scene-enebaer">
-                ${renderDsIcon('volume', '', { size: 14 })} ${isEn ? 'DU1 · Module 4 · Household care' : (isZh ? 'DU1 第4级 · 家务劳动与星期' : 'DU1 · Modul 4 · Husarbejde & Ugens dage')}
+                ${renderDsIcon('volume', '', { size: 14 })} ${isEn ? 'DU1 · Module 4 · Household care' : (isZh ? 'DU1 第4级 · 家务劳动与星期' : 'DU1 · Modul 4 · Husarbejde & ugens dage')}
             </div>
         </div>
         <div class="scene-card-content">

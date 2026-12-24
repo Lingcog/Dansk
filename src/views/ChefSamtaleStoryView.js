@@ -59,7 +59,7 @@ export function renderChefSamtaleStoryView(container, navigateFn) {
     subTitle.style.margin = '0 auto';
     subTitle.style.maxWidth = '700px';
     subTitle.textContent = isEn
-        ? 'Series: Illness & Job (Part 2 of 4) • Build lines in the word puzzle and call in sick to your boss'
+        ? 'Series: Illness & job (Part 2 of 4) • Build lines in the word puzzle and call in sick to your boss'
         : 'Serie: Sygdom & job (Del 2 af 4) • Byg sætningerne i ordpuslespillet og meld dig syg hos din chef';
     headerDiv.appendChild(subTitle);
 
@@ -306,7 +306,7 @@ export function renderChefSamtaleStoryView(container, navigateFn) {
 
         const p = document.createElement('p');
         p.textContent = isEn
-            ? 'Series: Illness & Job (Part 2 of 4) • Build your lines in the word puzzle and call in sick to your boss in a realistic phone conversation.'
+            ? 'Series: Illness & job (Part 2 of 4) • Build your lines in the word puzzle and call in sick to your boss in a realistic phone conversation.'
             : 'Serie: Sygdom & job (Del 2 af 4) • Byg dine replikker i ordpuslespillet og meld dig syg hos din chef i en realistisk telefonsamtale.';
         p.style.marginBottom = '1.8rem';
         p.style.color = 'var(--text-muted)';

@@ -116,7 +116,7 @@ export const juletraeetSamtaleG2 = {
                 ]
             },
             {
-                q: 'أي زينة أو تفصيل على شجرة عيد الميلاد يعجبك أكثر — ولماذا؟',
+                q: 'أي زينة أو تفصيل على شجرة عيد الميلاد يعجبك أكثر - ولماذا؟',
                 labels: ['اختيارك', 'الزينة / التفصيل', 'لماذا؟', 'الخاتمة'],
                 chips: [
                     [
@@ -371,7 +371,7 @@ export const juletraeetSamtaleG2 = {
                 ]
             },
             {
-                q: 'کدام تزئین یا جزئیات روی درخت کریسمس را بیشتر دوست دارید — و چرا؟',
+                q: 'کدام تزئین یا جزئیات روی درخت کریسمس را بیشتر دوست دارید - و چرا؟',
                 labels: ['انتخاب شما', 'تزئین / جزئیات', 'چرا؟', 'پایان‌بندی'],
                 chips: [
                     [
@@ -626,7 +626,7 @@ export const juletraeetSamtaleG2 = {
                 ]
             },
             {
-                q: 'Kîjan xemil an hûrgulî li ser dara Noelê herî zêde xweşa te tê — û çima?',
+                q: 'Kîjan xemil an hûrgulî li ser dara Noelê herî zêde xweşa te tê - û çima?',
                 labels: ['Hilbijartina te', 'Xemil / Hûrgulî', 'Çima?', 'Dawî'],
                 chips: [
                     [
@@ -881,7 +881,7 @@ export const juletraeetSamtaleG2 = {
                 ]
             },
             {
-                q: 'کرسمس ٹری کی کون سی سجاوٹ یا تفصیل آپ کو سب سے زیادہ پسند ہے — اور کیوں؟',
+                q: 'کرسمس ٹری کی کون سی سجاوٹ یا تفصیل آپ کو سب سے زیادہ پسند ہے - اور کیوں؟',
                 labels: ['آپ کا انتخاب', 'سجاوٹ / تفصیل', 'کیوں؟', 'اختتامیہ'],
                 chips: [
                     [

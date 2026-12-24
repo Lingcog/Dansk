@@ -215,7 +215,7 @@ const basisTraitsByCharacter = {
             word: 'retfærdig',
             adv: 'helt retfærdig',
             type: 'adj',
-            hintDa: 'Respekterer datterens valg og lader den bedste vinde — også på en ged.',
+            hintDa: 'Respekterer datterens valg og lader den bedste vinde - også på en ged.',
             hintEn: 'Fair-minded; respects his daughter’s choice regardless of status.'
         },
         {

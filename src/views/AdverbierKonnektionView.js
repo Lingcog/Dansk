@@ -1152,7 +1152,7 @@ export function renderAdverbierKonnektionView(container, navigateFn, extraData =
             color: white;
         }
 
-        /* Tab 3: Detektiven & Quizzer */
+        /* Tab 3: Detektiven & quizzer */
         .detektiv-container {
             background: var(--adv-surface, #0A192F);
             border-radius: 20px;

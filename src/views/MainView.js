@@ -26,7 +26,7 @@ export function renderMainView(container, navigateFn) {
             titleKey: 'mitSprogSammenlignetTitle',
             descKey: 'mitSprogSammenlignetDesc',
             fallbackTitle: 'Mit sprog sammenlignet med dansk',
-            fallbackDesc: 'Fra mindste lydtræk til hel samtale — se forskellen mellem dansk og dit eget sprog trin for trin.',
+            fallbackDesc: 'Fra mindste lydtræk til hel samtale - se forskellen mellem dansk og dit eget sprog trin for trin.',
             badgeText: '🇩🇰 🇬🇧 🇸🇦 🇺🇦 🇻🇳 🇵🇰 🇮🇷 🇪🇸 🇵🇹 🇨🇳',
             action: () => navigateFn('mit_sprog_sammenlignet')
         },

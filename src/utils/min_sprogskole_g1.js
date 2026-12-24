@@ -55,7 +55,7 @@ export const MIN_SPROGSKOLE_G1 = {
         f1_sort_done: 'All 20 words are sorted into the mind map!',
         f1_sort_restart: 'Sort again',
         f1_sort_right: 'Correct!',
-        f1_sort_wrong: 'Not quite — try another box.',
+        f1_sort_wrong: 'Not quite - try another box.',
 
         // 20 target words (meaning + sentence)
         w_sprogskole_m: 'A school where adults learn Danish.',
@@ -95,7 +95,7 @@ export const MIN_SPROGSKOLE_G1 = {
         w_pause_m: 'A short free period between lessons.',
         w_pause_s: 'We have a fifteen-minute break in the middle of the morning.',
 
-        w_cykel_m: 'Two-wheeled means of transport — very widely used in Denmark.',
+        w_cykel_m: 'Two-wheeled means of transport - very widely used in Denmark.',
         w_cykel_s: 'I ride my bike to language school.',
         w_bus_m: 'Public transport that stops close to the school.',
         w_bus_s: 'In winter, I take the bus to school.',
@@ -124,7 +124,7 @@ export const MIN_SPROGSKOLE_G1 = {
         f3_next: 'Next →',
         f3_restart: 'Try again',
         f3_right: 'Correct!',
-        f3_wrong: 'Try again — see the explanation:',
+        f3_wrong: 'Try again - see the explanation:',
 
         // Tab 4: Build sentences
         f4_title: 'Build sentences about your language school',
@@ -153,7 +153,7 @@ export const MIN_SPROGSKOLE_G1 = {
 
         // Tab 6: Mind map (Part 1)
         f6_title: 'Your mind map for the oral exam (Part 1)',
-        f6_sub: 'Click on keywords in your own sentences from Tab 5 to create short cue words — and practice speaking freely without reading aloud.',
+        f6_sub: 'Click on keywords in your own sentences from Tab 5 to create short cue words - and practice speaking freely without reading aloud.',
         f6_btn_suggest: 'Suggest keywords from my text',
         f6_btn_exam_hide: 'Exam mode: Hide sentences',
         f6_btn_exam_show: 'Show my sentences again',
@@ -161,7 +161,7 @@ export const MIN_SPROGSKOLE_G1 = {
         f6_no_text: 'You have not written sentences for this box yet (go to Tab 5, or type keywords directly here).',
         f6_stikord_ph: 'Write short keywords (e.g. Odense · center · bright)...',
         f6_quiz_title: 'Exam rule: Keywords vs. full sentence',
-        f6_quiz_sub: 'At the oral exam, you may have keywords on your mind map — not full sentences. What is a good keyword?',
+        f6_quiz_sub: 'At the oral exam, you may have keywords on your mind map - not full sentences. What is a good keyword?',
 
         // Tab 7: Practice pronunciation
         f7_title: 'Practice pronunciation of your own sentences',
@@ -173,7 +173,7 @@ export const MIN_SPROGSKOLE_G1 = {
         f7_rec_btn: 'Speak now',
         f7_stop_btn: 'Stop',
         f7_retry_btn: 'Try again',
-        f7_empty: 'No sentences yet — press "Import sentences from Tab 5" or use the default sentences below.',
+        f7_empty: 'No sentences yet - press "Import sentences from Tab 5" or use the default sentences below.',
         f7_load_models: 'Load 6 model sentences',
 
         // Tab 8: Questions (Part 2)
@@ -245,7 +245,7 @@ export const MIN_SPROGSKOLE_G1 = {
         f1_sort_done: 'Alle 20 Wörter sind in die Mindmap einsortiert!',
         f1_sort_restart: 'Neu sortieren',
         f1_sort_right: 'Richtig!',
-        f1_sort_wrong: 'Nicht ganz — versuche ein anderes Feld.',
+        f1_sort_wrong: 'Nicht ganz - versuche ein anderes Feld.',
 
         // 20 Zielwörter (Bedeutung + Satz)
         w_sprogskole_m: 'Eine Schule, an der Erwachsene Dänisch lernen.',
@@ -285,7 +285,7 @@ export const MIN_SPROGSKOLE_G1 = {
         w_pause_m: 'Eine kurze freie Zeit zwischen den Unterrichtsstunden.',
         w_pause_s: 'Wir haben am Vormittag fünfzehn Minuten Pause.',
 
-        w_cykel_m: 'Zweirädriges Verkehrsmittel — in Dänemark sehr verbreitet.',
+        w_cykel_m: 'Zweirädriges Verkehrsmittel - in Dänemark sehr verbreitet.',
         w_cykel_s: 'Ich fahre mit dem Fahrrad zur Sprachschule.',
         w_bus_m: 'Öffentliches Verkehrsmittel, das nah an der Schule hält.',
         w_bus_s: 'Im Winter fahre ich mit dem Bus zur Schule.',
@@ -314,7 +314,7 @@ export const MIN_SPROGSKOLE_G1 = {
         f3_next: 'Weiter →',
         f3_restart: 'Nochmal versuchen',
         f3_right: 'Richtig!',
-        f3_wrong: 'Versuch es nochmal — sieh dir die Erklärung an:',
+        f3_wrong: 'Versuch es nochmal - sieh dir die Erklärung an:',
 
         // Tab 4: Sätze bauen
         f4_title: 'Sätze über deine Sprachschule bauen',
@@ -343,7 +343,7 @@ export const MIN_SPROGSKOLE_G1 = {
 
         // Tab 6: Mindmap (Teil 1)
         f6_title: 'Deine Mindmap für die mündliche Prüfung (Teil 1)',
-        f6_sub: 'Klicke in deinen eigenen Sätzen aus Tab 5 auf Schlüsselwörter, um kurze Stichwörter zu erstellen — und übe, frei zu sprechen, ohne abzulesen.',
+        f6_sub: 'Klicke in deinen eigenen Sätzen aus Tab 5 auf Schlüsselwörter, um kurze Stichwörter zu erstellen - und übe, frei zu sprechen, ohne abzulesen.',
         f6_btn_suggest: 'Stichwörter aus meinem Text vorschlagen',
         f6_btn_exam_hide: 'Prüfungsmodus: Sätze ausblenden',
         f6_btn_exam_show: 'Meine Sätze wieder anzeigen',
@@ -351,7 +351,7 @@ export const MIN_SPROGSKOLE_G1 = {
         f6_no_text: 'Du hast für dieses Feld noch keine Sätze geschrieben (gehe zu Tab 5 oder schreibe direkt hier Stichwörter hinein).',
         f6_stikord_ph: 'Kurze Stichwörter schreiben (z. B. Odense · Zentrum · hell)...',
         f6_quiz_title: 'Prüfungsregel: Stichwort vs. ganzer Satz',
-        f6_quiz_sub: 'In der mündlichen Prüfung darfst du Stichwörter auf deiner Mindmap haben — keine ganzen Sätze. Was ist ein gutes Stichwort?',
+        f6_quiz_sub: 'In der mündlichen Prüfung darfst du Stichwörter auf deiner Mindmap haben - keine ganzen Sätze. Was ist ein gutes Stichwort?',
 
         // Tab 7: Aussprache üben
         f7_title: 'Aussprache deiner eigenen Sätze üben',
@@ -363,7 +363,7 @@ export const MIN_SPROGSKOLE_G1 = {
         f7_rec_btn: 'Jetzt sprechen',
         f7_stop_btn: 'Stopp',
         f7_retry_btn: 'Nochmal versuchen',
-        f7_empty: 'Noch keine Sätze — drücke „Sätze aus Tab 5 holen“ oder verwende die Standardsätze unten.',
+        f7_empty: 'Noch keine Sätze - drücke „Sätze aus Tab 5 holen“ oder verwende die Standardsätze unten.',
         f7_load_models: '6 Modellsätze laden',
 
         // Tab 8: Fragen (Teil 2)
@@ -435,7 +435,7 @@ export const MIN_SPROGSKOLE_G1 = {
         f1_sort_done: '¡Todas las 20 palabras están clasificadas en el mapa mental!',
         f1_sort_restart: 'Clasificar de nuevo',
         f1_sort_right: '¡Correcto!',
-        f1_sort_wrong: 'No del todo — prueba otro cuadro.',
+        f1_sort_wrong: 'No del todo - prueba otro cuadro.',
 
         // 20 palabras objetivo
         w_sprogskole_m: 'Una escuela donde los adultos aprenden danés.',
@@ -475,7 +475,7 @@ export const MIN_SPROGSKOLE_G1 = {
         w_pause_m: 'Un breve tiempo libre entre las clases.',
         w_pause_s: 'Tenemos quince minutos de descanso a media mañana.',
 
-        w_cykel_m: 'Medio de transporte de dos ruedas — muy usado en Dinamarca.',
+        w_cykel_m: 'Medio de transporte de dos ruedas - muy usado en Dinamarca.',
         w_cykel_s: 'Voy en bicicleta a la escuela de idiomas.',
         w_bus_m: 'Transporte público que para cerca de la escuela.',
         w_bus_s: 'En invierno voy en autobús a la escuela.',
@@ -504,7 +504,7 @@ export const MIN_SPROGSKOLE_G1 = {
         f3_next: 'Siguiente →',
         f3_restart: 'Intentar de nuevo',
         f3_right: '¡Correcto!',
-        f3_wrong: 'Inténtalo de nuevo — mira la explicación:',
+        f3_wrong: 'Inténtalo de nuevo - mira la explicación:',
 
         // Pestaña 4: Construir frases
         f4_title: 'Construye frases sobre tu escuela de idiomas',
@@ -533,7 +533,7 @@ export const MIN_SPROGSKOLE_G1 = {
 
         // Pestaña 6: Mapa mental (Parte 1)
         f6_title: 'Tu mapa mental para el examen oral (Parte 1)',
-        f6_sub: 'Haz clic en palabras clave de tus propias frases de la Pestaña 5 para crear notas breves — y practica hablar libremente sin leer.',
+        f6_sub: 'Haz clic en palabras clave de tus propias frases de la Pestaña 5 para crear notas breves - y practica hablar libremente sin leer.',
         f6_btn_suggest: 'Sugerir palabras clave de mi texto',
         f6_btn_exam_hide: 'Modo examen: Ocultar frases',
         f6_btn_exam_show: 'Mostrar mis frases de nuevo',
@@ -553,7 +553,7 @@ export const MIN_SPROGSKOLE_G1 = {
         f7_rec_btn: 'Habla ahora',
         f7_stop_btn: 'Detener',
         f7_retry_btn: 'Intentar de nuevo',
-        f7_empty: 'Aún no hay frases — pulsa "Traer frases de la Pestaña 5" o usa las frases de ejemplo de abajo.',
+        f7_empty: 'Aún no hay frases - pulsa "Traer frases de la Pestaña 5" o usa las frases de ejemplo de abajo.',
         f7_load_models: 'Cargar 6 frases modelo',
 
         // Pestaña 8: Preguntas (Parte 2)
@@ -625,7 +625,7 @@ export const MIN_SPROGSKOLE_G1 = {
         f1_sort_done: 'Todas as 20 palavras foram organizadas no mapa mental!',
         f1_sort_restart: 'Organizar novamente',
         f1_sort_right: 'Correto!',
-        f1_sort_wrong: 'Ainda não — tente outra caixa.',
+        f1_sort_wrong: 'Ainda não - tente outra caixa.',
 
         // 20 palavras-alvo
         w_sprogskole_m: 'Uma escola onde adultos aprendem dinamarquês.',
@@ -665,7 +665,7 @@ export const MIN_SPROGSKOLE_G1 = {
         w_pause_m: 'Um curto tempo livre entre as aulas.',
         w_pause_s: 'Nós temos quinze minutos de intervalo no meio da manhã.',
 
-        w_cykel_m: 'Meio de transporte de duas rodas — muito usado na Dinamarca.',
+        w_cykel_m: 'Meio de transporte de duas rodas - muito usado na Dinamarca.',
         w_cykel_s: 'Eu vou de bicicleta para a escola de idiomas.',
         w_bus_m: 'Transporte público que para perto da escola.',
         w_bus_s: 'No inverno, eu vou de ônibus para a escola.',
@@ -694,7 +694,7 @@ export const MIN_SPROGSKOLE_G1 = {
         f3_next: 'Próxima →',
         f3_restart: 'Tentar novamente',
         f3_right: 'Correto!',
-        f3_wrong: 'Tente novamente — veja a explicação:',
+        f3_wrong: 'Tente novamente - veja a explicação:',
 
         // Aba 4: Construir frases
         f4_title: 'Construa frases sobre sua escola de idiomas',
@@ -723,7 +723,7 @@ export const MIN_SPROGSKOLE_G1 = {
 
         // Aba 6: Mapa mental (Parte 1)
         f6_title: 'Seu mapa mental para a prova oral (Parte 1)',
-        f6_sub: 'Clique em palavras-chave nas suas próprias frases da Aba 5 para criar tópicos curtos — e treine falar livremente sem ler.',
+        f6_sub: 'Clique em palavras-chave nas suas próprias frases da Aba 5 para criar tópicos curtos - e treine falar livremente sem ler.',
         f6_btn_suggest: 'Sugerir palavras-chave do meu texto',
         f6_btn_exam_hide: 'Modo prova: Ocultar frases',
         f6_btn_exam_show: 'Mostrar minhas frases novamente',
@@ -731,7 +731,7 @@ export const MIN_SPROGSKOLE_G1 = {
         f6_no_text: 'Você ainda não escreveu frases para esta caixa (vá para a Aba 5 ou digite palavras-chave diretamente aqui).',
         f6_stikord_ph: 'Escreva palavras-chave curtas (ex.: Odense · centro · claro)...',
         f6_quiz_title: 'Regra da prova: Palavra-chave vs. frase inteira',
-        f6_quiz_sub: 'Na prova oral, você pode ter palavras-chave no seu mapa mental — não frases inteiras. O que é uma boa palavra-chave?',
+        f6_quiz_sub: 'Na prova oral, você pode ter palavras-chave no seu mapa mental - não frases inteiras. O que é uma boa palavra-chave?',
 
         // Aba 7: Treinar pronúncia
         f7_title: 'Treine a pronúncia das suas próprias frases',
@@ -743,7 +743,7 @@ export const MIN_SPROGSKOLE_G1 = {
         f7_rec_btn: 'Falar agora',
         f7_stop_btn: 'Parar',
         f7_retry_btn: 'Tentar novamente',
-        f7_empty: 'Nenhuma frase ainda — toque em "Importar frases da Aba 5" ou use as frases padrão abaixo.',
+        f7_empty: 'Nenhuma frase ainda - toque em "Importar frases da Aba 5" ou use as frases padrão abaixo.',
         f7_load_models: 'Carregar 6 frases modelo',
 
         // Aba 8: Perguntas (Parte 2)

@@ -45,7 +45,7 @@ const EFFICIENCY_RULES = [
         num: 4,
         title: 'Udtryk dig klart og direkte',
         desc: 'Uden flertydighed og omsvøb.',
-        example: 'Direkte: "Luk vinduet!" — er 100 % klart, men føles ofte for hårdt på dansk.'
+        example: 'Direkte: "Luk vinduet!" - er 100 % klart, men føles ofte for hårdt på dansk.'
     }
 ];
 
@@ -59,20 +59,20 @@ const POLITENESS_RULES = [
     {
         num: 2,
         title: 'Vær gavmild',
-        desc: 'Vis, at du gerne vil opfylde andres ønsker — pålæg dig selv besværet.',
+        desc: 'Vis, at du gerne vil opfylde andres ønsker - pålæg dig selv besværet.',
         example: '"Vil du ikke have en kop kaffe? Det tager mig kun et øjeblik!"'
     },
     {
         num: 3,
         title: 'Vær positiv',
         desc: 'Undgå hård kritik; giv ros og vis sympati først.',
-        example: '"Jeg kan rigtig godt lide starten — måske kunne slutningen bare være lidt kortere?"'
+        example: '"Jeg kan rigtig godt lide starten - måske kunne slutningen bare være lidt kortere?"'
     },
     {
         num: 4,
         title: 'Vær beskeden',
         desc: 'Undgå at rose dig selv, og tag imod ros på en afdæmpet måde.',
-        example: '"Hvor er din mad lækker!" → "Åh, tak — det var nu bare en helt enkel opskrift."'
+        example: '"Hvor er din mad lækker!" → "Åh, tak - det var nu bare en helt enkel opskrift."'
     },
     {
         num: 5,
@@ -141,7 +141,7 @@ const SLIDER_CASES = [
                 effPct: 25,
                 polPct: 95,
                 text: 'Undskyld, må jeg låne din kuglepen et øjeblik, hvis du ikke lige bruger den?',
-                analysis: 'Giver en nem udvej ("hvis du ikke lige bruger den") — klassisk dansk Høflighedsregel 1.'
+                analysis: 'Giver en nem udvej ("hvis du ikke lige bruger den") - klassisk dansk Høflighedsregel 1.'
             }
         ]
     },
@@ -164,7 +164,7 @@ const SLIDER_CASES = [
                 effPct: 55,
                 polPct: 75,
                 text: 'Jeg er ikke helt sikker på, at vi har tid nok.',
-                analysis: 'Nedtoner kritikken med "ikke helt sikker på" — beskytter relationen (Høflighed 3).'
+                analysis: 'Nedtoner kritikken med "ikke helt sikker på" - beskytter relationen (Høflighed 3).'
             },
             {
                 badge: 'Trin 3 · Ekstra hensynsfuld (Høflighed)',
@@ -202,7 +202,7 @@ const SLIDER_CASES = [
                 tilt: 14,
                 effPct: 25,
                 polPct: 95,
-                text: 'Åh, tusind tak — den var nu heldigvis helt nem at lave!',
+                text: 'Åh, tusind tak - den var nu heldigvis helt nem at lave!',
                 analysis: 'Klassisk dansk beskedenhed (Høflighedsregel 4): man nedtoner sin egen indsats, selvom den tog tid.'
             }
         ]
@@ -264,7 +264,7 @@ const SLIDER_CASES = [
                 tilt: 14,
                 effPct: 25,
                 polPct: 95,
-                text: 'Jeg kan rigtig godt lide starten — måske kunne slutningen bare strammes lidt op?',
+                text: 'Jeg kan rigtig godt lide starten - måske kunne slutningen bare strammes lidt op?',
                 analysis: 'Ros før forslag (Høflighed 3: vær positiv) + lille blødgører ("bare", "lidt").'
             }
         ]
@@ -276,9 +276,9 @@ const DILEMMA_CASES = [
         ruleTag: 'Høflighedsregel 1 · Hensynsfuld',
         prompt: 'Du vil gerne have din nabo til at passe dine planter i weekenden. Hvad er mest naturligt på dansk?',
         options: [
-            { text: 'Du skal vande mine planter i weekenden.', ok: false, why: 'For direkte — indskrænker naboens handlefrihed (bryder Høflighedsregel 1).' },
+            { text: 'Du skal vande mine planter i weekenden.', ok: false, why: 'For direkte - indskrænker naboens handlefrihed (bryder Høflighedsregel 1).' },
             { text: 'Undskyld, har du måske mulighed for at vande mine planter i weekenden, hvis det ikke er til besvær?', ok: true, why: 'Spot on! Du giver naboen frihed til at sige nej og viser, at du ikke vil være til besvær (Høflighedsregel 1).' },
-            { text: 'Mine planter dør snart, hvis ingen gør noget.', ok: false, why: 'For uklart og indirekte — bryder Effektivitet 4 uden at stille et pænt spørgsmål.' }
+            { text: 'Mine planter dør snart, hvis ingen gør noget.', ok: false, why: 'For uklart og indirekte - bryder Effektivitet 4 uden at stille et pænt spørgsmål.' }
         ]
     },
     {
@@ -286,7 +286,7 @@ const DILEMMA_CASES = [
         prompt: 'En kollega spørger tøvende, om du har tid til at vise et program på computeren. Hvordan svarer du gavmildt?',
         options: [
             { text: 'Okay, men kun i to minutter, jeg har travlt.', ok: false, why: 'Får kollegaen til at føle sig til besvær (modsat Høflighedsregel 2).' },
-            { text: 'Ja, selvfølgelig! Det tager kun et øjeblik — lad os kigge på det sammen.', ok: true, why: 'Helt rigtigt! Du viser villighed og nedtoner dit eget besvær (Høflighedsregel 2: vær gavmild).' },
+            { text: 'Ja, selvfølgelig! Det tager kun et øjeblik - lad os kigge på det sammen.', ok: true, why: 'Helt rigtigt! Du viser villighed og nedtoner dit eget besvær (Høflighedsregel 2: vær gavmild).' },
             { text: 'Det står i manualen på side 14.', ok: false, why: 'Effektivt faktasvar, men afvisende i en kollegial samtale.' }
         ]
     },
@@ -305,7 +305,7 @@ const DILEMMA_CASES = [
         options: [
             { text: 'Ja, den var virkelig bedre end de andres.', ok: false, why: 'Selvros bryder Høflighedsregel 4 (vær beskeden) på dansk.' },
             { text: 'Tusind tak! Jeg var ellers lidt nervøs, men det var sjovt at lave den.', ok: true, why: 'Naturlig dansk balance: du siger tak, men holder tonen beskeden og nede på jorden (Høflighedsregel 4).' },
-            { text: 'Nej, den var faktisk rigtig dårlig.', ok: false, why: 'Overdreven selvkritik kan virke akavet — let beskedenhed + tak fungerer bedst.' }
+            { text: 'Nej, den var faktisk rigtig dårlig.', ok: false, why: 'Overdreven selvkritik kan virke akavet - let beskedenhed + tak fungerer bedst.' }
         ]
     },
     {

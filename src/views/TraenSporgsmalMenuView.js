@@ -120,7 +120,7 @@ export function renderTraenSporgsmalMenuView(container, navigateFn) {
         masteryStatus.style.marginBottom = '1rem';
         masteryStatus.style.color = isFullyMastered ? '#81c784' : '#ffcc80';
         masteryStatus.textContent = isFullyMastered
-            ? `🔓 ${t('traen_menu_unlocked_status', '3/3 (100%) — Oplåst i Lav spørgsmål!')}`
+            ? `🔓 ${t('traen_menu_unlocked_status', '3/3 (100%) - Oplåst i Lav spørgsmål!')}`
             : `🔒 ${t('traen_menu_locked_status', '{count}/3 baner gennemført med 100%').replace('{count}', masteredSet.size)}`;
 
         cardHeader.appendChild(cardTitle);

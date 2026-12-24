@@ -167,18 +167,18 @@ export function initConjunctionChoiceExerciseView(container, navigateFn, extraDa
                     <div class="menu-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem;">
                         <div class="card" id="btn-vrimmel-da-naar" style="border: 2px solid #0284c7; background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);">
                             <div class="card-icon">📌🔁</div>
-                            <h3 class="card-title" style="color: #0369a1;">Da & Når (Fuld Flade)</h3>
-                            <p class="card-desc" style="color: #075985;">Vrimlebillede + Tegnestiften & Cirklen + Fortids-Duellen</p>
+                            <h3 class="card-title" style="color: #0369a1;">Da & når (Fuld Flade)</h3>
+                            <p class="card-desc" style="color: #075985;">Vrimlebillede + Tegnestiften & cirklen + Fortids-Duellen</p>
                         </div>
                         <div class="card" id="btn-vrimmel-fordi-derfor" style="border: 2px solid #d97706; background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);">
                             <div class="card-icon">⛽➡️</div>
-                            <h3 class="card-title" style="color: #92400e;">Fordi & Derfor (Fuld Flade)</h3>
-                            <p class="card-desc" style="color: #78350f;">Vrimlebillede + Årsag & Virkning + Sætnings-Vendemaskinen</p>
+                            <h3 class="card-title" style="color: #92400e;">Fordi & derfor (Fuld Flade)</h3>
+                            <p class="card-desc" style="color: #78350f;">Vrimlebillede + Årsag & virkning + Sætnings-Vendemaskinen</p>
                         </div>
                         <div class="card" id="btn-vrimmel-selvom-alligevel" style="border: 2px solid #dc2626; background: linear-gradient(135deg, #fef2f2 0%, #f5f3ff 100%);">
                             <div class="card-icon">🧱☄️</div>
-                            <h3 class="card-title" style="color: #991b1b;">Selvom & Alligevel (Fuld Flade)</h3>
-                            <p class="card-desc" style="color: #7f1d1d;">Vrimlebillede + Muren & Bolden + Sætnings-Transformeren</p>
+                            <h3 class="card-title" style="color: #991b1b;">Selvom & alligevel (Fuld Flade)</h3>
+                            <p class="card-desc" style="color: #7f1d1d;">Vrimlebillede + Muren & bolden + Sætnings-Transformeren</p>
                         </div>
                     </div>
                 </div>

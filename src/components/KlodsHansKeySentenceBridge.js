@@ -53,7 +53,7 @@ const STAGE_I18N = {
         receiver: { q: 'TIL HVEM?', fn: 'Modtager', block: 'dem' },
         wordRoles: { art: 'Bestemmer', adj: 'Beskrivelse', noun: 'Person' },
         orderLabel: 'Dansk rækkefølge (V2):',
-        footNote: 'På scenen udfører personen aktiviteten over for modtageren — men når tid (1) står først på dansk, låses aktiviteten altid på plads 2.'
+        footNote: 'På scenen udfører personen aktiviteten over for modtageren - men når tid (1) står først på dansk, låses aktiviteten altid på plads 2.'
     },
     en: {
         kickerOrd: 'Stage Diagram · Words on Stage',
@@ -66,7 +66,7 @@ const STAGE_I18N = {
         receiver: { q: 'TO WHOM?', fn: 'Receiver', block: 'them' },
         wordRoles: { art: 'Determiner', adj: 'Description', noun: 'Person' },
         orderLabel: 'Danish word order (V2):',
-        footNote: 'On the mental stage, the person performs the action for the receiver — in Danish, when time (1) opens the sentence, the action stays locked in position 2.'
+        footNote: 'On the mental stage, the person performs the action for the receiver - in Danish, when time (1) opens the sentence, the action stays locked in position 2.'
     },
     de: {
         kickerOrd: 'Bühnendiagramm · Wörter auf der Bühne',

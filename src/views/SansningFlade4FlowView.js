@@ -10,7 +10,7 @@ import {
 /**
  * SansningFlade4FlowView - Hovedflade 4: Kraftoverførsel og tekstflow (hængslerne)
  *
- * Metafor: Scenernes mekaniske led — hvordan forbinder ordene årsag, modstand, valg og syntaktisk dans?
+ * Metafor: Scenernes mekaniske led - hvordan forbinder ordene årsag, modstand, valg og syntaktisk dans?
  * Uden dominobrikker: bygger på vandring i natur og trafik i byen.
  * Rummer:
  * 1. De to riger (Fri fremdrift & åbne valg vs. Modstand & syntaktisk V2-fjeder)
@@ -634,7 +634,7 @@ export function renderSansningFlade4FlowView(container, navigateFn, extraData = 
         <h1>Kraftoverførsel & tekstflow (hængslerne)</h1>
         <p>
             Scenernes mekaniske led: hvordan forbinder små danske bindeord årsag, fremdrift, modstand og skilleveje
-            i bytrafikken og på vandreturen — og hvornår skubber <strong>V2-fjederen</strong> verbet frem på plads 2?
+            i bytrafikken og på vandreturen - og hvornår skubber <strong>V2-fjederen</strong> verbet frem på plads 2?
         </p>
     `;
     viewContainer.appendChild(hero);
@@ -780,7 +780,7 @@ export function renderSansningFlade4FlowView(container, navigateFn, extraData = 
             tag: 'V2-fjederen i dans',
             accent: '#f472b6',
             title: 'Sætningsdansen: inversion & felt 1–3',
-            sub: 'Fjederen der skubber verbet ind på plads 2 hver gang tid, sted eller ledsætning træder frem på plads 1 — så subjektet må danse bagved.',
+            sub: 'Fjederen der skubber verbet ind på plads 2 hver gang tid, sted eller ledsætning træder frem på plads 1 - så subjektet må danse bagved.',
             leftImg: `${baseUrl}assets/sansning_inversion_venstre.svg`,
             rightImg: `${baseUrl}assets/sansning_inversion_hoejre.svg`,
             leftLabel: 'Lige frem (subjekt + verbum)',
@@ -831,7 +831,7 @@ export function renderSansningFlade4FlowView(container, navigateFn, extraData = 
             leftLabel: 'Hængebroen (hvis)',
             rightLabel: 'Skillevejen (eller)',
             leftEx: 'Hvis vi krydser broen, når vi hytten.',
-            rightEx: 'Kyststi eller skovvej — sporvogn eller cykel?',
+            rightEx: 'Kyststi eller skovvej - sporvogn eller cykel?',
             vrimmelBadge: 'Hængebro- & skillevejs-lab'
         }
     ];
@@ -899,8 +899,8 @@ export function renderSansningFlade4FlowView(container, navigateFn, extraData = 
     }
 
     renderShowcaseStage();
-    // Vrimlebillede-showcase fjernet — taktile diagrammer er i hovedrollen
+    // Vrimlebillede-showcase fjernet - taktile diagrammer er i hovedrollen
 
-    // Oversigtskortene er fjernet — det interaktive diagram øverst har allerede alle 4 stationer (5.1–5.4) og direkte link til dybdetræning.
+    // Oversigtskortene er fjernet - det interaktive diagram øverst har allerede alle 4 stationer (5.1–5.4) og direkte link til dybdetræning.
     container.appendChild(viewContainer);
 }

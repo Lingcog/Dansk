@@ -4,9 +4,9 @@
 export const OSD_DA = {
     // Top bar & Header
     btn_try_write: 'Prøv selv i Skrivehjælp →',
-    badge: 'Ordstilling · Sætningsdele (Kamera: Zoom ind & Zoom ud)',
+    badge: 'Ordstilling · Sætningsdele (Kamera: Zoom ind & zoom ud)',
     title: 'Sætningsdele: Fra enkeltord til rige sætninger',
-    subtitle: '<strong>Zoom ind</strong> på én farvet brik for at få flere detaljer i samme sætningsdel — og <strong>zoom ud</strong> for at se hele billedet med <strong>forgrund</strong> (hoved-del) og <strong>baggrund</strong> (årsag, tid, modstand).',
+    subtitle: '<strong>Zoom ind</strong> på én farvet brik for at få flere detaljer i samme sætningsdel - og <strong>zoom ud</strong> for at se hele billedet med <strong>forgrund</strong> (hoved-del) og <strong>baggrund</strong> (årsag, tid, modstand).',
 
     // Main Tabs
     tab_zoom_in: '1. Zoom ind (Udvid brikken)',
@@ -23,7 +23,7 @@ export const OSD_DA = {
     lbl_hvornaar_bg: 'Hvornår? (Baggrunds-del)',
 
     // Tab 1: Zoom ind
-    t1_title: 'Zoom ind på ét spørgsmål — handlingen bliver på Plads 2',
+    t1_title: 'Zoom ind på ét spørgsmål - handlingen bliver på Plads 2',
     t1_track_hvem: 'Hvem? (Grøn · Plads 1)',
     t1_track_hvor: 'Hvor? (Blå · Sted)',
     t1_track_hvornaar: 'Hvornår? (Lilla · Tid)',
@@ -34,22 +34,22 @@ export const OSD_DA = {
     btn_listen: 'Lyt',
     lbl_cam_insight: 'Kamera-indsigt:',
 
-    t1_hvem_1: 'Grundbilledet fra Ordstilling: 1 enkel grøn brik på Plads 1 — og handlingen "cykler" står på Plads 2.',
+    t1_hvem_1: 'Grundbilledet fra Ordstilling: 1 enkel grøn brik på Plads 1 - og handlingen "cykler" står på Plads 2.',
     t1_hvem_2: 'Kameraet zoomer ind: Vi sætter et beskrivende ord foran ("smilende"). Hele den grønne brik er stadig kun Plads 1!',
-    t1_hvem_3: 'Endnu flere detaljer bagefter ("med orange hue og blå jakke"). Nu er Plads 1 på 9 ord — men "cykler" står stadig fast på Plads 2!',
+    t1_hvem_3: 'Endnu flere detaljer bagefter ("med orange hue og blå jakke"). Nu er Plads 1 på 9 ord - men "cykler" står stadig fast på Plads 2!',
     t1_hvem_4: 'Maksimal zoom: En hel "som"-del bor inde i den grønne brik! Alt sammen tæller stadig som Plads 1, og "cykler" kommer lige efter kommaet.',
 
     t1_hvor_1: 'Stedet er i grundformen bare 2 ord: "på gaden".',
     t1_hvor_2: 'Vi zoomer ind på stedet: Det lille ord "på" får selskab af et mere præcist sted ("den sneklædte cykelsti").',
-    t1_hvor_3: 'Hele den blå brik besvarer stadig ét eneste spørgsmål — "Hvor?" — selvom den nu maler et helt gadebillede.',
+    t1_hvor_3: 'Hele den blå brik besvarer stadig ét eneste spørgsmål - "Hvor?" - selvom den nu maler et helt gadebillede.',
 
     t1_hvornaar_1: 'Et enkelt tidsudtryk: "om morgenen".',
-    t1_hvornaar_2: 'Tidsbrikken vokser med flere detaljer — og hvis du flytter hele den lilla brik til Plads 1, kommer "cykler" lige efter!',
+    t1_hvornaar_2: 'Tidsbrikken vokser med flere detaljer - og hvis du flytter hele den lilla brik til Plads 1, kommer "cykler" lige efter!',
     t1_hvornaar_3: 'Her bliver tidsbrikken til en hel baggrunds-del! Det leder direkte videre til Fane 3 (Zoom ud: Forgrund og baggrund).',
 
     // Tab 2: Inde i brikken
     t2_title: 'Inde i de 3 vigtigste brikker',
-    t2_intro: 'Hver sætningsdel har sit eget enkle byggemønster indeni — men udefra fungerer den stadig som <strong>én samlet brik</strong> i sætningen.',
+    t2_intro: 'Hver sætningsdel har sit eget enkle byggemønster indeni - men udefra fungerer den stadig som <strong>én samlet brik</strong> i sætningen.',
     t2_c1_title: '1. Hvem/Hvad-brikken',
     t2_c1_desc: 'En kerne (<strong>kvinde</strong>) kan få detaljer både <em>før</em> og <em>efter</em> sig. Slå lagene til og fra:',
     t2_c1_before: '+ Før-detalje',
@@ -59,9 +59,9 @@ export const OSD_DA = {
     t2_c2_desc: 'Med to udsagnsord (fx <em>vil + cykle</em> eller <em>har + cyklet</em>) åbner brikken sig som en ramme omkring personen:',
     t2_c2_1word: '1 ord',
     t2_c2_2words: '2 ord (ramme)',
-    t2_c2_foot: 'Det første handlingsord står altid fast på Plads 2 — det andet lukker rammen længere henne i sætningen.',
+    t2_c2_foot: 'Det første handlingsord står altid fast på Plads 2 - det andet lukker rammen længere henne i sætningen.',
     t2_c3_title: '3. Ramme-brikken (3 størrelser)',
-    t2_c3_desc: 'Det samme spørgsmål — fx <strong>Hvorfor?</strong> eller <strong>Hvornår?</strong> — kan besvares i tre størrelser:',
+    t2_c3_desc: 'Det samme spørgsmål - fx <strong>Hvorfor?</strong> eller <strong>Hvornår?</strong> - kan besvares i tre størrelser:',
     t2_c3_s1: '1 ORD',
     t2_c3_s2: 'LILLE GRUPPE AF ORD',
     t2_c3_s3: 'HEL BAGGRUNDS-DEL',
@@ -82,7 +82,7 @@ export const OSD_DA = {
     t3_fg_label: 'Forgrund (Hoved-del)',
     t3_fordi_q: 'Hvorfor?',
     t3_fordi_bg: 'Baggrund · Årsag (fordi)',
-    t3_fordi_tip: 'Når baggrunden ("Fordi det sner og er koldt i dag,") står på Plads 1, tæller hele baggrunds-delen som én stor brik — derfor står handlingen "har" straks på Plads 2!',
+    t3_fordi_tip: 'Når baggrunden ("Fordi det sner og er koldt i dag,") står på Plads 1, tæller hele baggrunds-delen som én stor brik - derfor står handlingen "har" straks på Plads 2!',
     t3_selvom_q: 'Modstand?',
     t3_selvom_bg: 'Baggrund · Modstand (selvom)',
     t3_selvom_tip: 'Læg mærke til "ikke": I forgrunden står "ikke" efter handlingen ("er ikke"), men inde i baggrunden efter "selvom" flytter "ikke" foran handlingen ("ikke er").',
@@ -91,7 +91,7 @@ export const OSD_DA = {
     t3_mens_tip: 'Med "mens" viser baggrunden, hvad der sker omkring hende i byen. Flyttes baggrunden forrest, kommer handlingen "kører" direkte efter kommaet.',
     t3_hvis_q: 'Betingelse?',
     t3_hvis_bg: 'Baggrund · Betingelse (hvis)',
-    t3_hvis_tip: 'Betingelsen ("Hvis sneen ikke stopper snart,") sætter rammen for hele sætningen — og inde i baggrunden står "ikke" foran "stopper".',
+    t3_hvis_tip: 'Betingelsen ("Hvis sneen ikke stopper snart,") sætter rammen for hele sætningen - og inde i baggrunden står "ikke" foran "stopper".',
 
     // Tab 4: Workshop UI
     t4_track_1: '1. Zoom ind · Udvid én brik ({n})',
@@ -117,7 +117,7 @@ export const OSD_DA = {
     t4_done_quiz_desc: 'Du fik <strong style="color:#4ade80;">{a} af {b}</strong> rigtige.',
     t4_ok_lead: 'Flot bygget!',
     t4_wrong_lead: 'Ikke helt endnu.',
-    t4_missing_bricks: 'Du mangler stadig brikker i feltet ovenfor — prøv at tilføje resten.',
+    t4_missing_bricks: 'Du mangler stadig brikker i feltet ovenfor - prøv at tilføje resten.',
     t4_quiz_ok: 'Rigtigt!',
     t4_quiz_see: 'Se strukturen:',
 
@@ -129,10 +129,10 @@ export const OSD_DA = {
     zi1_expl: 'En udvidet Hvem?-brik bygges som: lille ord ("Den") + beskrivelse ("smilende") + kerne ("kvinde") + ekstra detalje ("med den orange hue"). Alt sammen fylder kun Plads 1!',
 
     zi2_tag: 'Hvem?-brikken + som-del (Pas på lokkebrik!)',
-    zi2_instr: 'Byg hele Plads 1-brikken med en "som"-del indeni — og sæt handlingen på Plads 2:',
+    zi2_instr: 'Byg hele Plads 1-brikken med en "som"-del indeni - og sæt handlingen på Plads 2:',
     zi2_target: 'Plads 1 + Plads 2',
     zi2_decoy: 'Pas på: én lokkebrik skal IKKE med.',
-    zi2_wrong: 'Hele "Kvinden, som ..." er Plads 1 — sæt handlingen ("cykler") direkte på Plads 2 og lad lokkebrikken ligge!',
+    zi2_wrong: 'Hele "Kvinden, som ..." er Plads 1 - sæt handlingen ("cykler") direkte på Plads 2 og lad lokkebrikken ligge!',
     zi2_expl: 'Hele "Kvinden, som har en papirpose i kurven," er Plads 1. Der må ikke snige sig et ekstra "hun" ind før handlingen "cykler"!',
 
     zi3_tag: 'Hvor?-brikken · Sted med detaljer',
@@ -144,7 +144,7 @@ export const OSD_DA = {
     zi4_tag: 'Handlings-brikken · 2 udsagnsord som ramme',
     zi4_instr: 'Start med "Om morgenen" (Plads 1) og placer de to røde handlingsord rigtigt rundt om personen:',
     zi4_target: 'Plads 2 + Person + Rest af handling',
-    zi4_wrong: 'Sæt det første røde handlingsord ("vil") på Plads 2, så personen ("hun") + småordet ("gerne") — og luk rammen med "cykle".',
+    zi4_wrong: 'Sæt det første røde handlingsord ("vil") på Plads 2, så personen ("hun") + småordet ("gerne") - og luk rammen med "cykle".',
     zi4_expl: 'Når handlingen har to udsagnsord, står det første ("vil") på Plads 2, mens det andet ("cykle") lukker rammen efter personen og småordet ("hun gerne").',
 
     zi5_tag: 'Hvad?-brikken · Før + Kerne + Efter',
@@ -156,20 +156,20 @@ export const OSD_DA = {
     zi6_tag: 'Årsags-brik på Plads 1 (V2)',
     zi6_instr: 'Byg hele årsags-brikken ("På grund af...") på Plads 1, og sæt handlingen på Plads 2:',
     zi6_target: 'Plads 1 (Årsag) + Plads 2 (Handling)',
-    zi6_wrong: 'Byg hele årsags-brikken ("På grund af" + "den kolde sne") på Plads 1 — så kommer det røde handlingsord ("tager") på Plads 2 før "hun".',
-    zi6_expl: 'Hele årsags-brikken "På grund af den kolde sne" tæller som Plads 1 — derfor kommer handlingen "tager" straks på Plads 2 før "hun".',
+    zi6_wrong: 'Byg hele årsags-brikken ("På grund af" + "den kolde sne") på Plads 1 - så kommer det røde handlingsord ("tager") på Plads 2 før "hun".',
+    zi6_expl: 'Hele årsags-brikken "På grund af den kolde sne" tæller som Plads 1 - derfor kommer handlingen "tager" straks på Plads 2 før "hun".',
 
     // Del 2: Zoom ud tasks (zo1..zo6)
     zo1_tag: 'Flyt baggrunden forrest (fordi + Plads 2)',
-    zo1_instr: 'Start med baggrunden ("Fordi det sner i dag,") på Plads 1 — og byg forgrunden i rigtig rækkefølge:',
+    zo1_instr: 'Start med baggrunden ("Fordi det sner i dag,") på Plads 1 - og byg forgrunden i rigtig rækkefølge:',
     zo1_target: 'Baggrund (Plads 1) + Forgrund (Plads 2)',
-    zo1_wrong: 'Sæt baggrunden ("Fordi det sner i dag,") på Plads 1 — så kommer det røde handlingsord ("tager") på Plads 2 før "kvinden".',
+    zo1_wrong: 'Sæt baggrunden ("Fordi det sner i dag,") på Plads 1 - så kommer det røde handlingsord ("tager") på Plads 2 før "kvinden".',
     zo1_expl: 'Hele baggrunden "Fordi det sner i dag," fylder Plads 1. Derfor springer handlingen "tager" frem på Plads 2 lige efter kommaet!',
 
     zo2_tag: '"ikke" inde i baggrunden (fordi + ikke)',
-    zo2_instr: 'Byg baggrunds-delen efter "Hun cykler på cykelstien," — husk hvor "ikke" står i baggrunden:',
+    zo2_instr: 'Byg baggrunds-delen efter "Hun cykler på cykelstien," - husk hvor "ikke" står i baggrunden:',
     zo2_target: 'Baggrund med "ikke"',
-    zo2_wrong: 'Start med "fordi" + personen ("hun") — og husk at "ikke" står FORAN handlingen ("vil" + "tage bussen") i baggrunden!',
+    zo2_wrong: 'Start med "fordi" + personen ("hun") - og husk at "ikke" står FORAN handlingen ("vil" + "tage bussen") i baggrunden!',
     zo2_expl: 'Inde i baggrunden sniger "ikke" sig altid ind FORAN handlingen: "fordi hun ikke vil tage bussen".',
 
     zo3_tag: 'Modstand forrest (selvom + ikke + Plads 2)',
@@ -181,11 +181,11 @@ export const OSD_DA = {
     zo4_tag: 'Tid som baggrund på Plads 1 (mens + Plads 2)',
     zo4_instr: 'Sæt baggrunden forrest for at ramme scenen ind, og byg forgrunden rigtigt efter kommaet:',
     zo4_target: 'Baggrund (Plads 1) + Forgrund (Plads 2)',
-    zo4_wrong: 'Sæt baggrunden ("Mens kvinden cykler forbi,") på Plads 1 — så kommer "kører" på Plads 2 før "den grønne bus" og "forbi caféen".',
+    zo4_wrong: 'Sæt baggrunden ("Mens kvinden cykler forbi,") på Plads 1 - så kommer "kører" på Plads 2 før "den grønne bus" og "forbi caféen".',
     zo4_expl: 'Baggrunden ("Mens kvinden cykler forbi,") tæller som én brik på Plads 1, så handlingen "kører" kommer direkte på Plads 2.',
 
     zo5_tag: 'Betingelse med "ikke" (hvis + ikke + Plads 2)',
-    zo5_instr: 'Byg hele betingelses-sætningen med "hvis" forrest — husk både "ikke" før handlingen og Plads 2 efter kommaet:',
+    zo5_instr: 'Byg hele betingelses-sætningen med "hvis" forrest - husk både "ikke" før handlingen og Plads 2 efter kommaet:',
     zo5_target: 'Betingelse (Plads 1) + Forgrund (Plads 2)',
     zo5_wrong: 'Start med "Hvis sneen ikke stopper snart," ("ikke" før "stopper"), og sæt så "går" på Plads 2 før "hun ind på caféen".',
     zo5_expl: 'Perfekt lang sætning: "ikke" foran "stopper" inde i hvis-delen, og "går hun" lige efter kommaet.',
@@ -199,11 +199,11 @@ export const OSD_DA = {
     // Del 3: Hurtig-quiz (q1..q8)
     q1_type: 'Zoom ind · Plads 1 & Plads 2',
     q1_prompt: 'Du zoomer ind på "En kvinde" → "Den smilende kvinde med orange hue". Hvilken sætning har handlingen på Plads 2?',
-    q1_expl: 'Hele den udvidede grønne brik ("Den smilende kvinde med orange hue") er Plads 1 — og handlingen "cykler" står samlet lige bagefter på Plads 2.',
+    q1_expl: 'Hele den udvidede grønne brik ("Den smilende kvinde med orange hue") er Plads 1 - og handlingen "cykler" står samlet lige bagefter på Plads 2.',
 
     q2_type: 'Zoom ind · som-del i Plads 1',
     q2_prompt: 'Vi pakker en "som"-del ind i Plads 1. Hvor skal handlingen "cykler" stå?',
-    q2_expl: 'Hele "Kvinden, som har en papirpose i kurven," er stadig én samlet Plads 1-brik. Der skal ikke et ekstra "hun" ind — handlingen "cykler" kommer direkte efter kommaet.',
+    q2_expl: 'Hele "Kvinden, som har en papirpose i kurven," er stadig én samlet Plads 1-brik. Der skal ikke et ekstra "hun" ind - handlingen "cykler" kommer direkte efter kommaet.',
 
     q3_type: 'Zoom ind · 2 handlingsord som ramme',
     q3_prompt: 'Når handlings-brikken har to udsagnsord ("vil" + "cykle") og starter med "Om morgenen", hvor står delene så?',
@@ -211,7 +211,7 @@ export const OSD_DA = {
 
     q4_type: 'Zoom ud · Baggrund først (Plads 2)',
     q4_prompt: 'Du flytter baggrunden ("Fordi det sner kraftigt") forrest i sætningen. Hvad kommer lige efter kommaet?',
-    q4_expl: 'Hele baggrunden "Fordi det sner kraftigt" fungerer som én samlet Plads 1-brik — så forgrundens handling ("tager") står på Plads 2!',
+    q4_expl: 'Hele baggrunden "Fordi det sner kraftigt" fungerer som én samlet Plads 1-brik - så forgrundens handling ("tager") står på Plads 2!',
 
     q5_type: 'Zoom ud · "ikke" i baggrunden',
     q5_prompt: 'Hvor står "ikke" inde i baggrunds-brikken efter "fordi"?',

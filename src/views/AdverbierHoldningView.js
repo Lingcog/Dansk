@@ -2390,7 +2390,7 @@ export function renderAdverbierHoldningView(container, navigateFn, extraData = {
                     </div>
                 </div>
 
-                <!-- Visuelt hjælpemiddel: Skala & Måleramme -->
+                <!-- Visuelt hjælpemiddel: Skala & måleramme -->
                 <div class="holdning-meter-box">
                     <div class="meter-label-row">
                         <span>

@@ -21,18 +21,18 @@ export const godmorgenTranslations = {
     gm_hsb_link: "Læs hele sangteksten på Højskolesangbogen.dk ↗",
 
     // Faner
-    gm_tab_vrimmel: "1. Vrimlebillede & Geografi (17 pegefelter)",
-    gm_tab_sang: "2. Nøgleudtryk & Udtalerytme (Geografi i sangen)",
+    gm_tab_vrimmel: "1. Vrimlebillede & geografi (17 pegefelter)",
+    gm_tab_sang: "2. Nøgleudtryk & udtalerytme (Geografi i sangen)",
     gm_tab_detektiv: "3. Ord-detektiv (Geografi-jagt på kortet)",
-    gm_tab_saetning: "4. Sætningsbygger & Puslespil (Geografi)",
-    gm_tab_udvikling: "5. Danmarks landsdele & Parring",
-    gm_tab_samtale: "6. Samtale & Puslesætninger: Dit Danmark (Byg svar)",
+    gm_tab_saetning: "4. Sætningsbygger & puslespil (Geografi)",
+    gm_tab_udvikling: "5. Danmarks landsdele & parring",
+    gm_tab_samtale: "6. Samtale & puslesætninger: Dit Danmark (Byg svar)",
 
     // Fane 1: Vrimlebillede
     gm_filter_all: "Alle (17)",
-    gm_filter_natur_vejr: "Natur & Kyst (1. vers) (8)",
-    gm_filter_oeer_broer: "Øer & Broer (2. vers) (4)",
-    gm_filter_nord_syd: "Nord til Syd & Mennesker (5)",
+    gm_filter_natur_vejr: "Natur & kyst (1. vers) (8)",
+    gm_filter_oeer_broer: "Øer & broer (2. vers) (4)",
+    gm_filter_nord_syd: "Nord til Syd & mennesker (5)",
     gm_pure_show: "Vis kun billedet:",
     gm_pure_fra: "FRA",
     gm_pure_til: "TIL",
@@ -108,7 +108,7 @@ export const godmorgenTranslations = {
     gm_item_slanke_lyse_broer_forklaring: "I forstørrelsesglasset direkte mellem Fyn og Sjælland ses Storebæltsbroen med dens to høje pyloner, biler og tog over det blå vand.",
     gm_item_slanke_lyse_broer_saetning: "Storebæltsbroen ses i forstørrelsesglasset mellem Fyn og Sjælland.",
 
-    gm_item_prik_mod_nord_title: "Sjælland & Hovedstaden København",
+    gm_item_prik_mod_nord_title: "Sjælland & hovedstaden København",
     gm_item_prik_mod_nord_vocab: "Sjælland · hovedstaden København · en prik mod nord · tårne og byliv",
     gm_item_prik_mod_nord_forklaring: "Sjælland er Danmarks største ø. På verdenskortet ligner det lille Danmark blot en lille prik mod nord på den runde jord.",
     gm_item_prik_mod_nord_saetning: "København ligger på Sjælland ved Øresund.",
@@ -123,7 +123,7 @@ export const godmorgenTranslations = {
     gm_item_gedsers_odde_forklaring: "Gedser Odde på Falster er Danmarks sydligste punkt ud mod Østersøen – modstykket til Skagen mod nord.",
     gm_item_gedsers_odde_saetning: "Gedser Odde på Falster er Danmarks sydligste spids.",
 
-    gm_item_bro_fra_sind_til_sind_title: "Bornholm & Bro fra sind til sind",
+    gm_item_bro_fra_sind_til_sind_title: "Bornholm & bro fra sind til sind",
     gm_item_bro_fra_sind_til_sind_vocab: "at bygge bro · fra sind til sind · forståelse · fællesskab · Bornholm",
     gm_item_bro_fra_sind_til_sind_forklaring: "Sangen minder os om, at de vigtigste broer er dem, vi bygger mellem hinanden gennem samtale og forståelse.",
     gm_item_bro_fra_sind_til_sind_saetning: "Når vi taler sammen, bygger vi bro fra menneske til menneske.",
@@ -133,8 +133,8 @@ export const godmorgenTranslations = {
     gm_sang_intro_sub: "Lær de vigtige geografiord med udtale og tryk. Klik på et nøgleudtryk for at høre udtalen og se udsnittet på Danmarkskortet. Læs hele den samlede originaltekst og lyt til melodien på Højskolesangbogens officielle hjemmeside.",
     gm_sang_intro_link: "Åbn sangteksten på Højskolesangbogen.dk ↗",
 
-    gm_meaning_label: "Betydning & Geografi",
-    gm_t2_meaning_label: "Betydning & Geografi",
+    gm_meaning_label: "Betydning & geografi",
+    gm_t2_meaning_label: "Betydning & geografi",
     gm_t2_banner_badge: "Nøgleudtryk med udtalerytme & stavelser (klik for udtale & kort):",
     gm_t2_crop_title: "Udsnit fra Danmarkskortet",
     gm_t2_crop_close: "Luk udsnit",
@@ -145,15 +145,15 @@ export const godmorgenTranslations = {
     gm_btn_listen_keywords: "Lyt til temaets nøgleudtryk",
 
     gm_theme_1_title: "Landskab, kyst og spor fra istiden",
-    gm_theme_1_tag: "Natur & Landskab",
+    gm_theme_1_tag: "Natur & landskab",
     gm_theme_1_expl: "Sangen indledes med en hyldest til det danske naturlandskab og vejr: morgendis (den lette tåge over markerne), de tusindvis af kilometer kyst med sand og sten, bølgernes skvulpen og de bløde bakker, som isen formede under den seneste istid.",
 
     gm_theme_2_title: "Ø-riget og de slanke broer",
-    gm_theme_2_tag: "Øer & Broer",
+    gm_theme_2_tag: "Øer & broer",
     gm_theme_2_expl: "Danmark består af over 400 øer (heraf ca. 70 beboede). Sangen hylder de slanke, lyse broer – som Storebæltsbroen og Lillebæltsbroen – der i sol, blæst og regn bærer folk fra egn til egn over hav og sø.",
 
     gm_theme_3_title: "Danmarks akse: Fra Skagen til Gedser Odde",
-    gm_theme_3_tag: "Nord & Syd",
+    gm_theme_3_tag: "Nord & syd",
     gm_theme_3_expl: "Sangen tegner en geografilinje tværs over kongeriget: Fra Skagens hvide gren i nord til Gedser Odde på Falster i syd. En strækning på ca. 360 km i fugleflugtslinje på vores lille prik mod nord på den runde jord.",
 
     gm_theme_4_title: "Mennesker, sprog og fællesskab",
@@ -269,7 +269,7 @@ export const godmorgenTranslations = {
     gm_ld_oer_sent: "Gedser Odde ligger på Falster, og Bornholm ligger i Østersøen.",
 
     // Fane 6: Samtale & Puslesætninger
-    gm_samtale_intro_badge: "Mundtlig samtale & Puslesætninger",
+    gm_samtale_intro_badge: "Mundtlig samtale & puslesætninger",
     gm_samtale_intro_title: "Byg dine egne svar: Fortæl om dit Danmark",
     gm_samtale_intro_desc: "Hvert spørgsmål er en puslesætning i stedet for en færdig skabelon. Vælg de brikker og ord i boksene, som passer bedst til dit liv og dine egne oplevelser i Danmark. Klik på brikkerne for at sammensætte dit svar, og lyt til sætningen for at øve udtalen!",
     gm_samtale_q_badge: "Puslesætning · Spørgsmål {num}",

@@ -21,7 +21,7 @@ export const VERB_PALETTES = {
         name: 'Dyb Granatrød',
         label: '🍷 Dyb Granat',
         icon: '🍷',
-        badge: 'Klassisk & Skarp (Anbefalet)',
+        badge: 'Klassisk & skarp (Anbefalet)',
         desc: 'Mørk granatflade (#24070B) på vinrød bund (#4A040B) med lysende karminrød verbum-accent (#FF2A55)',
         accentColor: '#FF2A55',
         vars: {
@@ -178,7 +178,7 @@ export const ADJ_PALETTES = {
         name: 'Mørk Rav',
         label: '🍯 Mørk Rav',
         icon: '🍯',
-        badge: 'Varm & Dyb Rav (Anbefalet)',
+        badge: 'Varm & dyb Rav (Anbefalet)',
         desc: 'Dyb ravbrun modulflade (#341808) på vinrød bund (#4A040B) med varm rav-orange accent (#ea580c)',
         accentColor: '#ea580c',
         vars: {
@@ -201,7 +201,7 @@ export const ADJ_PALETTES = {
         name: 'Brændt Terrakotta',
         label: '🧱 Brændt Terrakotta',
         icon: '🧱',
-        badge: 'Rustik & Dæmpet Tegl',
+        badge: 'Rustik & dæmpet Tegl',
         desc: 'Brændt ler/tegl (#2F160E) på vinrød bund (#4A040B) med terrakotta-orange (#c2410c)',
         accentColor: '#c2410c',
         vars: {
@@ -221,10 +221,10 @@ export const ADJ_PALETTES = {
     },
     'adj-kobber': {
         id: 'adj-kobber',
-        name: 'Mørk Kobber & Bronze',
+        name: 'Mørk Kobber & bronze',
         label: '🥉 Mørk Kobber',
         icon: '🥉',
-        badge: 'Antik & Gylden Metallegering',
+        badge: 'Antik & gylden Metallegering',
         desc: 'Mørk patineret kobber/bronze (#281608) på vinrød bund (#4A040B) med gylden rav-accent (#d97706)',
         accentColor: '#d97706',
         vars: {
@@ -331,7 +331,7 @@ export const ADV_PALETTES = {
         name: 'Dyb Safirblå',
         label: '💎 Dyb Safirblå',
         icon: '💎',
-        badge: 'Klassisk & Skarp (Anbefalet)',
+        badge: 'Klassisk & skarp (Anbefalet)',
         desc: 'Mørk safirblå flade (#0A192F) på vinrød bund (#4A040B) med ren kongeblå adverbium-accent (#3B82F6)',
         accentColor: '#3B82F6',
         vars: {
@@ -355,7 +355,7 @@ export const ADV_PALETTES = {
         name: 'Preussisk Havblå',
         label: '🌊 Preussisk Havblå',
         icon: '🌊',
-        badge: 'Nordisk Petrol & Cyan',
+        badge: 'Nordisk Petrol & cyan',
         desc: 'Dyb petrol/havblå flade (#061D28) på vinrød bund (#4A040B) med lysende azurblå accent (#0EA5E9)',
         accentColor: '#0EA5E9',
         vars: {
@@ -403,7 +403,7 @@ export const ADV_PALETTES = {
         name: 'Arktisk Skiferblå',
         label: '🏔️ Arktisk Skiferblå',
         icon: '🏔️',
-        badge: 'Kølig Koks & Isblå',
+        badge: 'Kølig Koks & isblå',
         desc: 'Ultra-mørk kold skiferblå (#0D1620) på vinrød bund (#4A040B) med krystalklar isblå accent (#38BDF8)',
         accentColor: '#38BDF8',
         vars: {
@@ -488,7 +488,7 @@ export const KONJ_PALETTES = {
         name: 'Dyb Ametyst-Nat',
         label: '🔮 Dyb Ametyst',
         icon: '🔮',
-        badge: 'Klassisk & Kongelig',
+        badge: 'Klassisk & kongelig',
         desc: 'Dyb mørkelilla ametystflade (#1E0E2E) på vinrød bund (#4A040B) med lysende ametyst-accent (#A855F7)',
         accentColor: '#A855F7',
         vars: {
@@ -533,10 +533,10 @@ export const KONJ_PALETTES = {
     },
     'konj-bromaer': {
         id: 'konj-bromaer',
-        name: 'Mørk Brombær & Orkidé',
+        name: 'Mørk Brombær & orkidé',
         label: '🍇 Mørk Brombær',
         icon: '🍇',
-        badge: 'Varm & Fyldig Harmoni',
+        badge: 'Varm & fyldig Harmoni',
         desc: 'Mørk fløjlsbrombær flade (#240B2B) på vinrød bund (#4A040B) med neon-orkidé accent (#C026D3)',
         accentColor: '#C026D3',
         vars: {

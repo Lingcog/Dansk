@@ -242,8 +242,9 @@ Formålet er **kontekstuel transfer**: at bevare eventyrets **verber, adjektiver
 4. **Scenediagram & Lag 2 (Sætningsdele):** Vælg én central nøglesætning pr. scene til det rumlige Scenediagram (med de 6 kognitive funktioner på brugerens sprog) og opret scene-specifikke klods-opgaver i de 4 kategorier med aktiv tekst-farvelægning (`.hc-parts-phrase-match`).
 5. **Skuespil til download (`.docx`):** Generér `public/downloads/[Eventyr_Navn]_Skuespil.docx` og kobl `.hc-script-download-btn` ind nederst i **Del 3**.
 6. **Tema & Visning (`src/views/HcAndersenView.js`):** Aktivér `.hc-theme-nordic`, deep-link URL'er, forside-vrimlebillede, `proseFlow`, gating-reglerne, interaktive ordklasse-diagrammer med hjælpe-spejl og lille billed-anker.
-7. **Verifikation (lokalt på `http://localhost:5175/Dansk/#/da/hc_andersen_eventyr` — hold H.C. Andersen låst til `localhost` via `src/utils/devMode.js` medmindre brugeren eksplicit beder om deploy):**
+7. **Verifikation (lokalt på `http://localhost:5175/Dansk/#/da/hc_andersen_eventyr` - hold H.C. Andersen låst til `localhost` via `src/utils/devMode.js` medmindre brugeren eksplicit beder om deploy):**
    - `node --check` + `HTTP 200` på alle ændrede filer
    - `0` Unicode-emojis i UI, ingen *"highlighted in the text above"*-piller
-   - Alle billeder indlæst (`naturalWidth > 0`), auto-luk på *«Jeg forstår sætningen – Næste sætning»*
+   - **Dansk retskrivning & tegnsætning:** Kun første bogstav i en sætning/overskrift samt egennavne skrives med stort (ingen engelsk Title Case efter `og`, `&`, `,` eller `-`). Brug aldrig em-dash (`—`) - brug almindelig bindestreg (`-`), og husk `\-` i regex-tegnfelter (`[...]`).
+   - Alle billeder indlæst (`naturalWidth > 0`), auto-luk på *«Jeg forstår sætningen - Næste sætning»*
    - Scenediagram skifter rent mellem `1. Ord` og `2. Sætningsdele`, klik i `Sætningsdele` farvelægger teksten ovenfor, hjælpe-spejl blinker ved fejl, billed-anker folder ud ved klik, og `sectionIndex`-quizzer viser de rette spørgsmål pr. del.

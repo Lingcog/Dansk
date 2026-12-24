@@ -410,7 +410,7 @@ export function renderTraenTidsudtrykView(container, navigateFn, extraData = {})
             line-height: 1.45;
         }
 
-        /* Ugedage & Præpositioner: Didaktisk Signallampe */
+        /* Ugedage & præpositioner: Didaktisk Signallampe */
         .weekday-signal-card {
             background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
             border: 1.5px solid rgba(56, 189, 248, 0.35);
@@ -858,7 +858,7 @@ export function renderTraenTidsudtrykView(container, navigateFn, extraData = {})
             background: #0284c7;
         }
 
-        /* TAB 4: Tidslinje og Frekvens */
+        /* TAB 4: Tidslinje og frekvens */
         .timeline-section-card {
             background: #1e293b;
             border: 1px solid rgba(255, 255, 255, 0.1);
@@ -1136,7 +1136,7 @@ export function renderTraenTidsudtrykView(container, navigateFn, extraData = {})
             color: #f87171 !important;
         }
 
-        /* TAB 5: i eller på? (Ugedage & Tidsudtryk-illustration) */
+        /* TAB 5: i eller på? (Ugedage & tidsudtryk-illustration) */
         .ip-guide-card {
             background: #1e293b;
             border: 1px solid rgba(255, 255, 255, 0.1);
@@ -3428,7 +3428,7 @@ export function renderTraenTidsudtrykView(container, navigateFn, extraData = {})
             <img class="ip-guide-img" src="${baseUrl}tider_guide.png" alt="Illustration af tidsudtryk: i og på i datid og fremtid (i tirsdags, på tirsdag, i morges, i morgen)" />
             <div class="ip-rules-grid">
                 <div class="ip-rule-box datid">
-                    <div class="ip-rule-title">${isEn ? 'Past (Datid — happened)' : 'Datid (sket)'}</div>
+                    <div class="ip-rule-title">${isEn ? 'Past (Datid - happened)' : 'Datid (sket)'}</div>
                     <ul class="ip-rule-list">
                         <li><strong>i + ugedag + -s</strong>: i tirsdags, i mandags, i lørdags</li>
                         <li><strong>i morges</strong> · <strong>i sidste uge</strong></li>
@@ -3436,7 +3436,7 @@ export function renderTraenTidsudtrykView(container, navigateFn, extraData = {})
                     </ul>
                 </div>
                 <div class="ip-rule-box fremtid">
-                    <div class="ip-rule-title">${isEn ? 'Future (Fremtid — coming)' : 'Fremtid (kommer)'}</div>
+                    <div class="ip-rule-title">${isEn ? 'Future (Fremtid - coming)' : 'Fremtid (kommer)'}</div>
                     <ul class="ip-rule-list">
                         <li><strong>på + ugedag</strong> (uden -s): på tirsdag, på lørdag</li>
                         <li><strong>i morgen</strong> · <strong>i næste uge</strong></li>

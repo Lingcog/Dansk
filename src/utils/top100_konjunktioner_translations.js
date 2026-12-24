@@ -2334,7 +2334,7 @@ export const konjunktionerTranslations = {
     "at_golden_f4": "4. Предлог + at: god til at / glad for, at",
     "at_golden_f5": "5. Цель и следствие: for at / så ... at",
     "at_cog_title": "💭 Когнитивный ключ к «AT»: Облако мыслей и Рамка для картины",
-    "at_cog_lead": "Почему такие слова, как derfor и så, кажутся простыми и логичными, а at вызывает путаницу? Потому что derfor/så — это мост между двумя отдельными картинками, стоящими рядом, тогда как at — это облако мыслей или рамка, помещающая Картинку 2 ВНУТРЬ Картинки 1!",
+    "at_cog_lead": "Почему такие слова, как derfor и så, кажутся простыми и логичными, а at вызывает путаницу? Потому что derfor/så - это мост между двумя отдельными картинками, стоящими рядом, тогда как at - это облако мыслей или рамка, помещающая Картинку 2 ВНУТРЬ Картинки 1!",
     "at_cog_card_a_badge": "🌉 МОСТ МЕЖДУ 2 ОТДЕЛЬНЫМИ КАРТИНКАМИ (så / derfor / men)",
     "at_cog_card_a_title": "Две самостоятельные киносцены рядом друг с другом:",
     "at_cog_card_a_img1_label": "Завершённая картинка 1",
@@ -2345,13 +2345,13 @@ export const konjunktionerTranslations = {
     "at_cog_card_b_frame_label": "Предложение-рамка (Пустое без облака!)",
     "at_cog_card_b_bubble_badge": "📦 AT = Рамка облака",
     "at_cog_card_b_bubble_note": "🎬 Весь фильм упакован как ОДНА мысль внутри головы!",
-    "at_cog_card_b_aha": "<strong>Момент озарения:</strong> <em>«Jeg tror» (Я думаю / полагаю)</em> — это не законченная картина! Слово <strong><em>at</em></strong> — это <strong>сам край облака мыслей</strong>, который сообщает слушателю: <em>«Загляни в мою голову — вот картина, в которую я верю!»</em>",
+    "at_cog_card_b_aha": "<strong>Момент озарения:</strong> <em>«Jeg tror» (Я думаю / полагаю)</em> - это не законченная картина! Слово <strong><em>at</em></strong> - это <strong>сам край облака мыслей</strong>, который сообщает слушателю: <em>«Загляни в мою голову - вот картина, в которую я верю!»</em>",
     "at_cog_det_title": "🖼️ «Трюк с рамкой» (тест с DET): почему hellere и ikke меняют место после «at»?",
-    "at_cog_det_desc": "Глаголы вроде <em>tror, siger, ved, synes, håber</em> хотят держать в руке одну <strong>вещь (объект/дополнение)</strong> — например, слово <strong>DET (ЭТО)</strong>: <em>«Jeg tror <strong>DET</strong>.»</em><br>Когда же вы хотите поставить целое предложение на место слова <strong>DET</strong>, вы используете <strong><em>at</em> как рамку для картины (или упаковочную ленту)</strong>, которая замораживает всё предложение в единый блок:",
+    "at_cog_det_desc": "Глаголы вроде <em>tror, siger, ved, synes, håber</em> хотят держать в руке одну <strong>вещь (объект/дополнение)</strong> - например, слово <strong>DET (ЭТО)</strong>: <em>«Jeg tror <strong>DET</strong>.»</em><br>Когда же вы хотите поставить целое предложение на место слова <strong>DET</strong>, вы используете <strong><em>at</em> как рамку для картины (или упаковочную ленту)</strong>, которая замораживает всё предложение в единый блок:",
     "at_cog_det_box1_title": "1. Свободное главное предложение (Живое действие в открытом пространстве)",
-    "at_cog_det_box1_desc": "Здесь глагол (<em>vil</em>) — свободный мотор предложения на позиции 2, поэтому наречия вроде <em>hellere / ikke</em> стоят <strong>после</strong> глагола.",
+    "at_cog_det_box1_desc": "Здесь глагол (<em>vil</em>) - свободный мотор предложения на позиции 2, поэтому наречия вроде <em>hellere / ikke</em> стоят <strong>после</strong> глагола.",
     "at_cog_det_box2_title": "2. Упаковано в рамку «AT» (Заморожено как одна картина)",
-    "at_cog_det_box2_desc": "Внутри рамки предложение больше не является свободным главным — поэтому <em>hellere / ikke</em> <strong>перемещается вперед, перед глаголом</strong>!",
+    "at_cog_det_box2_desc": "Внутри рамки предложение больше не является свободным главным - поэтому <em>hellere / ikke</em> <strong>перемещается вперед, перед глаголом</strong>!",
     "at_cog_4types_title": "🧭 Как ВСЕ конструкции с «AT» в датском языке связаны между собой когнитивно:",
     "at_cog_type1_title": "1. Облако мыслей (Придаточное предложение)",
     "at_cog_type1_desc": "Высказывания и убеждения: 'Han siger / tror / ved, at han ikke kommer.' Новое лицо внутри облака = придаточное предложение.",
@@ -2373,7 +2373,7 @@ export const konjunktionerTranslations = {
     "at_sub2_allowed_desc": "После <em>kan, skal, vil, må, bør, gider</em> НИКОГДА не должно стоять 'at':<br><em>«Jeg kan svømme»</em> (НИ В КОЕМ СЛУЧАЕ НЕ: 'kan at svømme').",
     "at_sub2_required_title": "✅ С «at»: Обычные смысловые глаголы действия",
     "at_sub2_required_desc": "Обычные глаголы всегда требуют инфинитивную частицу 'at' перед следующим действием:<br><em>«Jeg elsker at svømme», «Hun husker at ringe», «Vi plejer at spise».</em>",
-    "at_sub3_title": "📐 5 конструкций с «AT» — полный обзор",
+    "at_sub3_title": "📐 5 конструкций с «AT» - полный обзор",
     "at_sub3_c1_title": "1. Облако мыслей (Придаточное предложение)",
     "at_sub3_c1_desc": "После глаголов мысли, речи и чувств (siger at, tror at, synes at, håber at). Требует нового подлежащего и порядка слов придаточного предложения ('ikke' перед глаголом).",
     "at_sub3_c2_title": "2. Показатель инфинитива (Действие-at)",
@@ -2387,11 +2387,11 @@ export const konjunktionerTranslations = {
     "danaar_hero_title": "«Da» или «når»?",
     "danaar_hero_desc": "Во многих языках оба слова переводятся одинаково (например, как <em>«когда»</em>), но в датском мы четко различаем <strong>📌 Кнопку-гвоздик (<em>da</em> = один конкретный раз в прошлом)</strong>, <strong>🔁 Круг (<em>når</em> = повторяющиеся привычки)</strong> и <strong>🏹 Стрелу (<em>når</em> = будущее время)</strong>.",
     "danaar_guide_title": "🧭 3 когнитивных календарных символа (из Тренировки 2)",
-    "danaar_guide_desc": "Посмотрите на три календаря на иллюстрации слева — они дадут вам ответ за 1 секунду:",
+    "danaar_guide_desc": "Посмотрите на три календаря на иллюстрации слева - они дадут вам ответ за 1 секунду:",
     "danaar_sym1_title": "📌 1. Кнопка-гвоздик = DA",
     "danaar_sym1_desc": "Определенная точка во времени или завершенный период в <strong>прошлом</strong>:<br><em style=\"color:#fde68a;\">«Jeg var i Italien, <strong>da</strong> jeg var barn.»</em>",
     "danaar_sym2_title": "🔁 2. Круг = NÅR",
-    "danaar_sym2_desc": "Повторяющиеся <strong>привычки («каждый раз, когда»)</strong> — как в настоящем, так и в прошлом:<br><em style=\"color:#fde68a;\">«<strong>Når</strong> det regner, tager jeg altid paraply med.»</em>",
+    "danaar_sym2_desc": "Повторяющиеся <strong>привычки («каждый раз, когда»)</strong> - как в настоящем, так и в прошлом:<br><em style=\"color:#fde68a;\">«<strong>Når</strong> det regner, tager jeg altid paraply med.»</em>",
     "danaar_sym3_title": "🏹 3. Стрела = NÅR",
     "danaar_sym3_desc": "Всё, что указывает на <strong>будущее</strong> (в будущем НИКОГДА не используется <em>da</em>!):<br><em style=\"color:#fde68a;\">«<strong>Når</strong> jeg kommer hjem, ringer jeg til dig.»</em>",
     "danaar_kognitiv_title": "🔬 Когнитивная мастерская: Кнопка-гвоздик 📌, Круг 🔁 и Стрела будущего 🏹",
@@ -2400,8 +2400,8 @@ export const konjunktionerTranslations = {
     "danaar_kognitiv_when_da_p2": "Только когда действие или период происходили <strong>ОДИН конкретный раз</strong> (будто кнопка-гвоздик на временной шкале).",
     "danaar_kognitiv_when_da_p3": "Сигнальные слова: <em>i går, i morges, i 2018, som barn, pludselig, første gang</em>.",
     "danaar_kognitiv_when_naar_title": "🔁🏹 Когда мы используем NÅR?",
-    "danaar_kognitiv_when_naar_p1": "<strong>Круг (Привычка):</strong> Каждый раз, когда что-то происходит — как в настоящем, ТАК И в прошлом! Сигнальные слова: <em>altid, hver gang, plejer, ofte, om morgenen</em>.",
-    "danaar_kognitiv_when_naar_p2": "<strong>Стрела (Будущее):</strong> Всё в будущем — даже если это произойдет всего один раз!",
+    "danaar_kognitiv_when_naar_p1": "<strong>Круг (Привычка):</strong> Каждый раз, когда что-то происходит - как в настоящем, ТАК И в прошлом! Сигнальные слова: <em>altid, hver gang, plejer, ofte, om morgenen</em>.",
+    "danaar_kognitiv_when_naar_p2": "<strong>Стрела (Будущее):</strong> Всё в будущем - даже если это произойдет всего один раз!",
     "danaar_rules_title": "🧲 Два важных правила порядка слов для ОБОИХ союзов «da» и «når»:",
     "danaar_rule1_title": "1. Магнит «ikke» в придаточном предложении:",
     "danaar_rule1_desc": "И <em>da</em>, и <em>når</em> образуют придаточное предложение, поэтому <em>ikke/altid/aldrig</em> притягиваются ПЕРЕД глаголом!",
@@ -2415,7 +2415,7 @@ export const konjunktionerTranslations = {
     "selvall_sym1_desc": "Стоит <strong>всегда перед самой проблемой/стеной</strong> в придаточном предложении (<em>Подлежащее + ikke + Глагол</em>):<br><em style=\"color:#fde68a;\">«<strong>Selvom</strong> det regner [стена], går vi en tur.»</em>",
     "selvall_sym2_title": "☄️ ALLIGEVEL = Прорыв (Мяч)",
     "selvall_sym2_desc": "Стоит <strong>в том предложении, которое пробивает стену</strong> (после того как стена уже была названа):<br><em style=\"color:#fde68a;\">«Det regner [стена], men vi går <strong>alligevel</strong> en tur [мяч]!»</em>",
-    "selvall_kognitiv_title": "🔬 Стена (Selvom) vs. Мяч (Alligevel) — когнитивно и грамматически",
+    "selvall_kognitiv_title": "🔬 Стена (Selvom) vs. Мяч (Alligevel) - когнитивно и грамматически",
     "selvall_selvom_rule_title": "🧱 SELVOM (Подчинительный союз)",
     "selvall_selvom_rule_desc": "Обозначает препятствие или уступку. Поскольку это придаточное предложение, 'ikke' всегда стоит ПЕРЕД глаголом: <em>'Selvom han <strong>ikke er</strong> rask, arbejder han.'</em>",
     "selvall_alligevel_rule_title": "☄️ ALLIGEVEL (Соединительное наречие)",
@@ -2425,7 +2425,7 @@ export const konjunktionerTranslations = {
     "fordiderf_hero_title": "«Fordi» или «derfor»?",
     "fordiderf_hero_desc": "Мастера причины и следствия: <strong>⛽ FORDI</strong> указывает назад на движущую причину и повод, тогда как <strong>➡️ DERFOR</strong> указывает вперед на следствие и результат.",
     "fordiderf_guide_title": "🧭 Следствие + FORDI → Причина  |  Причина. DERFOR → Следствие",
-    "fordiderf_guide_desc": "Посмотрите на стрелки на иллюстрации из Тренировки 2 слева — порядок <strong>Причины</strong> и <strong>Следствия</strong> определяет всё:",
+    "fordiderf_guide_desc": "Посмотрите на стрелки на иллюстрации из Тренировки 2 слева - порядок <strong>Причины</strong> и <strong>Следствия</strong> определяет всё:",
     "fordiderf_sym1_title": "⛽ Следствие + FORDI → Причина",
     "fordiderf_sym1_desc": "Слово <strong><em>fordi</em></strong> стоит непосредственно перед самой <strong>причиной</strong>:<br><em style=\"color:#fde68a;\">«Jeg kom for sent [следствие], <strong>fordi</strong> bussen var aflyst [причина].»</em>",
     "fordiderf_sym2_title": "➡️ Причина. DERFOR → Следствие",
@@ -2555,7 +2555,7 @@ export const konjunktionerTranslations = {
     "at_golden_f4": "4. Прийменник + at: god til at / glad for, at",
     "at_golden_f5": "5. Мета та наслідок: for at / så ... at",
     "at_cog_title": "💭 Когнітивний ключ до «AT»: Хмарка думок і Рамка для картини",
-    "at_cog_lead": "Чому такі слова, як derfor та så, здаються простими й логічними, а at заплутаним? Тому що derfor/så — це міст між двома окремими картинками поруч, тоді як at — це хмарка думок або рамка для картини, що вкладає Картинку 2 ВСЕРЕДИНУ Картинки 1!",
+    "at_cog_lead": "Чому такі слова, як derfor та så, здаються простими й логічними, а at заплутаним? Тому що derfor/så - це міст між двома окремими картинками поруч, тоді як at - це хмарка думок або рамка для картини, що вкладає Картинку 2 ВСЕРЕДИНУ Картинки 1!",
     "at_cog_card_a_badge": "🌉 МІСТ МІЖ 2 ОКРЕМИМИ КАРТИНКАМИ (så / derfor / men)",
     "at_cog_card_a_title": "Дві самостійні кіносцени поруч одна з одною:",
     "at_cog_card_a_img1_label": "Завершена картинка 1",
@@ -2566,13 +2566,13 @@ export const konjunktionerTranslations = {
     "at_cog_card_b_frame_label": "Речення-рамка (Порожнє без хмарки!)",
     "at_cog_card_b_bubble_badge": "📦 AT = Рамка хмарки",
     "at_cog_card_b_bubble_note": "🎬 Увесь фільм запаковано як ОДНУ думку всередині голови!",
-    "at_cog_card_b_aha": "<strong>Момент осяяння:</strong> <em>«Jeg tror» (Я вірю / вважаю)</em> — це не завершена картина! Слово <strong><em>at</em></strong> — це <strong>сам край хмарки думок</strong>, який сигналізує слухачеві: <em>«Зазирни в мою голову — ось картина, у яку я вірю!»</em>",
+    "at_cog_card_b_aha": "<strong>Момент осяяння:</strong> <em>«Jeg tror» (Я вірю / вважаю)</em> - це не завершена картина! Слово <strong><em>at</em></strong> - це <strong>сам край хмарки думок</strong>, який сигналізує слухачеві: <em>«Зазирни в мою голову - ось картина, у яку я вірю!»</em>",
     "at_cog_det_title": "🖼️ «Трюк із рамкою» (тест із DET): чому hellere та ikke змінюють місце після «at»?",
-    "at_cog_det_desc": "Дієслова на кшталт <em>tror, siger, ved, synes, håber</em> хочуть тримати в руці одну <strong>річ (об'єкт/додаток)</strong> — наприклад, слово <strong>DET (ЦЕ)</strong>: <em>«Jeg tror <strong>DET</strong>.»</em><br>Коли ви натомість хочете поставити ціле речення на місце слова <strong>DET</strong>, ви використовуєте <strong><em>at</em> як рамку для картини (або пакувальний скотч)</strong>, що «заморожує» все речення в єдине ціле:",
+    "at_cog_det_desc": "Дієслова на кшталт <em>tror, siger, ved, synes, håber</em> хочуть тримати в руці одну <strong>річ (об'єкт/додаток)</strong> - наприклад, слово <strong>DET (ЦЕ)</strong>: <em>«Jeg tror <strong>DET</strong>.»</em><br>Коли ви натомість хочете поставити ціле речення на місце слова <strong>DET</strong>, ви використовуєте <strong><em>at</em> як рамку для картини (або пакувальний скотч)</strong>, що «заморожує» все речення в єдине ціле:",
     "at_cog_det_box1_title": "1. Вільне головне речення (Жива дія у відкритому просторі)",
-    "at_cog_det_box1_desc": "Тут дієслово (<em>vil</em>) — вільний двигун речення на позиції 2, тому прислівники на кшталт <em>hellere / ikke</em> стоять <strong>після</strong> дієслова.",
+    "at_cog_det_box1_desc": "Тут дієслово (<em>vil</em>) - вільний двигун речення на позиції 2, тому прислівники на кшталт <em>hellere / ikke</em> стоять <strong>після</strong> дієслова.",
     "at_cog_det_box2_title": "2. Запаковано в рамку «AT» (Заморожено як одна картина)",
-    "at_cog_det_box2_desc": "Усередині рамки речення більше не є вільним головним — тому <em>hellere / ikke</em> <strong>пересувається вперед перед дієсловом</strong>!",
+    "at_cog_det_box2_desc": "Усередині рамки речення більше не є вільним головним - тому <em>hellere / ikke</em> <strong>пересувається вперед перед дієсловом</strong>!",
     "at_cog_4types_title": "🧭 Як УСІ конструкції з «AT» у данській мові пов'язані між собою когнітивно:",
     "at_cog_type1_title": "1. Хмарка думок (Підрядне речення)",
     "at_cog_type1_desc": "Висловлювання та переконання: 'Han siger / tror / ved, at han ikke kommer.' Нова особа всередині хмарки = підрядне речення.",
@@ -2594,7 +2594,7 @@ export const konjunktionerTranslations = {
     "at_sub2_allowed_desc": "Після <em>kan, skal, vil, må, bør, gider</em> НІКОЛИ не повинно бути 'at':<br><em>«Jeg kan svømme»</em> (НІ В ЯКОМУ РАЗІ НЕ: 'kan at svømme').",
     "at_sub2_required_title": "✅ З «at»: Звичайні смислові дієслова дії",
     "at_sub2_required_desc": "Звичайні дієслова завжди вимагають частку інфінітива 'at' перед наступною дією:<br><em>«Jeg elsker at svømme», «Hun husker at ringe», «Vi plejer at spise».</em>",
-    "at_sub3_title": "📐 5 конструкцій з «AT» — повний огляд",
+    "at_sub3_title": "📐 5 конструкцій з «AT» - повний огляд",
     "at_sub3_c1_title": "1. Хмарка думок (Підрядне речення)",
     "at_sub3_c1_desc": "Після дієслів думки, мовлення та почуттів (siger at, tror at, synes at, håber at). Вимагає нового підмета та порядку слів підрядного речення ('ikke' перед дієсловом).",
     "at_sub3_c2_title": "2. Показник інфінітива (Дія-at)",
@@ -2608,11 +2608,11 @@ export const konjunktionerTranslations = {
     "danaar_hero_title": "«Da» чи «når»?",
     "danaar_hero_desc": "У багатьох мовах обидва слова перекладаються однаково (наприклад, як <em>«коли»</em>), але в данській ми чітко розрізняємо <strong>📌 Канцелярську кнопку (<em>da</em> = один конкретний раз у минулому)</strong>, <strong>🔁 Коло (<em>når</em> = повторювані звички)</strong> та <strong>🏹 Стрілу (<em>når</em> = майбутнє)</strong>.",
     "danaar_guide_title": "🧭 3 когнітивні календарні символи (з Тренування 2)",
-    "danaar_guide_desc": "Подивіться на три календарі на ілюстрації ліворуч — вони дадуть відповідь за 1 секунду:",
+    "danaar_guide_desc": "Подивіться на три календарі на ілюстрації ліворуч - вони дадуть відповідь за 1 секунду:",
     "danaar_sym1_title": "📌 1. Канцелярська кнопка = DA",
     "danaar_sym1_desc": "Конкретна точка або завершений період у <strong>минулому</strong>:<br><em style=\"color:#fde68a;\">«Jeg var i Italien, <strong>da</strong> jeg var barn.»</em>",
     "danaar_sym2_title": "🔁 2. Коло = NÅR",
-    "danaar_sym2_desc": "Повторювані <strong>звички («щоразу, коли»)</strong> — як у теперішньому, так і в минулому:<br><em style=\"color:#fde68a;\">«<strong>Når</strong> det regner, tager jeg altid paraply med.»</em>",
+    "danaar_sym2_desc": "Повторювані <strong>звички («щоразу, коли»)</strong> - як у теперішньому, так і в минулому:<br><em style=\"color:#fde68a;\">«<strong>Når</strong> det regner, tager jeg altid paraply med.»</em>",
     "danaar_sym3_title": "🏹 3. Стріла = NÅR",
     "danaar_sym3_desc": "Усе, що вказує на <strong>майбутнє</strong> (у майбутньому НІКОЛИ не вживається <em>da</em>!):<br><em style=\"color:#fde68a;\">«<strong>Når</strong> jeg kommer hjem, ringer jeg til dig.»</em>",
     "danaar_kognitiv_title": "🔬 Когнітивна майстерня: Канцелярська кнопка 📌, Коло 🔁 та Стріла майбутнього 🏹",
@@ -2621,8 +2621,8 @@ export const konjunktionerTranslations = {
     "danaar_kognitiv_when_da_p2": "Тільки коли дія або період відбулися <strong>ОДИН конкретний раз</strong> (неначе канцелярська кнопка на часовій шкалі).",
     "danaar_kognitiv_when_da_p3": "Сигнальні слова: <em>i går, i morges, i 2018, som barn, pludselig, første gang</em>.",
     "danaar_kognitiv_when_naar_title": "🔁🏹 Коли ми вживаємо NÅR?",
-    "danaar_kognitiv_when_naar_p1": "<strong>Коло (Звичка):</strong> Щоразу, коли щось відбувається — як у теперішньому, ТАК І в минулому! Сигнальні слова: <em>altid, hver gang, plejer, ofte, om morgenen</em>.",
-    "danaar_kognitiv_when_naar_p2": "<strong>Стріла (Майбутнє):</strong> Усе в майбутньому — навіть якщо це станеться лише один раз!",
+    "danaar_kognitiv_when_naar_p1": "<strong>Коло (Звичка):</strong> Щоразу, коли щось відбувається - як у теперішньому, ТАК І в минулому! Сигнальні слова: <em>altid, hver gang, plejer, ofte, om morgenen</em>.",
+    "danaar_kognitiv_when_naar_p2": "<strong>Стріла (Майбутнє):</strong> Усе в майбутньому - навіть якщо це станеться лише один раз!",
     "danaar_rules_title": "🧲 Два важливих правила порядку слів для ОБОХ сполучників «da» та «når»:",
     "danaar_rule1_title": "1. Магніт «ikke» в підрядному реченні:",
     "danaar_rule1_desc": "І <em>da</em>, і <em>når</em> утворюють підрядне речення, тому <em>ikke/altid/aldrig</em> притягуються ПЕРЕД дієсловом!",
@@ -2636,7 +2636,7 @@ export const konjunktionerTranslations = {
     "selvall_sym1_desc": "Стоїть <strong>завжди перед самою проблемою/стіною</strong> в підрядному реченні (<em>Підмет + ikke + Дієслово</em>):<br><em style=\"color:#fde68a;\">«<strong>Selvom</strong> det regner [стіна], går vi en tur.»</em>",
     "selvall_sym2_title": "☄️ ALLIGEVEL = Прорив (М'яч)",
     "selvall_sym2_desc": "Стоїть <strong>у тому реченні, яке пробиває стіну</strong> (після того як стіну вже згадано):<br><em style=\"color:#fde68a;\">«Det regner [стіна], men vi går <strong>alligevel</strong> en tur [м'яч]!»</em>",
-    "selvall_kognitiv_title": "🔬 Стіна (Selvom) vs. М'яч (Alligevel) — когнітивно та граматично",
+    "selvall_kognitiv_title": "🔬 Стіна (Selvom) vs. М'яч (Alligevel) - когнітивно та граматично",
     "selvall_selvom_rule_title": "🧱 SELVOM (Підрядний сполучник)",
     "selvall_selvom_rule_desc": "Позначає перешкоду або поступку. Оскільки це підрядне речення, 'ikke' завжди стоїть ПЕРЕД дієсловом: <em>'Selvom han <strong>ikke er</strong> rask, arbejder han.'</em>",
     "selvall_alligevel_rule_title": "☄️ ALLIGEVEL (Сполучниковий прислівник)",
@@ -2646,7 +2646,7 @@ export const konjunktionerTranslations = {
     "fordiderf_hero_title": "«Fordi» чи «derfor»?",
     "fordiderf_hero_desc": "Майстри причини та наслідку: <strong>⛽ FORDI</strong> вказує назад на рушійну причину та підставу, тоді як <strong>➡️ DERFOR</strong> вказує вперед на наслідок та результат.",
     "fordiderf_guide_title": "🧭 Наслідок + FORDI → Причина  |  Причина. DERFOR → Наслідок",
-    "fordiderf_guide_desc": "Подивіться на стрілки на ілюстрації з Тренування 2 ліворуч — порядок <strong>Причини</strong> та <strong>Наслідку</strong> визначає все:",
+    "fordiderf_guide_desc": "Подивіться на стрілки на ілюстрації з Тренування 2 ліворуч - порядок <strong>Причини</strong> та <strong>Наслідку</strong> визначає все:",
     "fordiderf_sym1_title": "⛽ Наслідок + FORDI → Причина",
     "fordiderf_sym1_desc": "Слово <strong><em>fordi</em></strong> стоїть безпосередньо перед самою <strong>причиною</strong>:<br><em style=\"color:#fde68a;\">«Jeg kom for sent [наслідок], <strong>fordi</strong> bussen var aflyst [причина].»</em>",
     "fordiderf_sym2_title": "➡️ Причина. DERFOR → Наслідок",
@@ -2776,7 +2776,7 @@ export const konjunktionerTranslations = {
     "at_golden_f4": "4. 介词 + at：god til at / glad for, at",
     "at_golden_f5": "5. 目的与结果：for at / så ... at",
     "at_cog_title": "💭 理解“AT”的认知钥匙：思维气泡与图片画框",
-    "at_cog_lead": "为什么像 derfor 和 så 这样的词让人觉得逻辑清晰，而 at 却令人感到困惑？因为 derfor/så 是连接并排的两幅独立画面的桥梁——而 at 则是一个思维气泡或画框，将“画面 2”放入“画面 1”的脑海内部！",
+    "at_cog_lead": "为什么像 derfor 和 så 这样的词让人觉得逻辑清晰，而 at 却令人感到困惑？因为 derfor/så 是连接并排的两幅独立画面的桥梁 - 而 at 则是一个思维气泡或画框，将“画面 2”放入“画面 1”的脑海内部！",
     "at_cog_card_a_badge": "🌉 连接 2 幅独立画面的桥梁（så / derfor / men）",
     "at_cog_card_a_title": "并排的两个独立电影场景：",
     "at_cog_card_a_img1_label": "完整画面 1",
@@ -2787,13 +2787,13 @@ export const konjunktionerTranslations = {
     "at_cog_card_b_frame_label": "框架分句（没有气泡就是空的！）",
     "at_cog_card_b_bubble_badge": "📦 AT = 气泡画框",
     "at_cog_card_b_bubble_note": "🎬 整个电影画面都被封装为脑海中的单个想法！",
-    "at_cog_card_b_aha": "<strong>顿悟时刻：</strong><em>“Jeg tror”（我相信/我认为）</em>并不是一幅完整的画面！单词 <strong><em>at</em></strong> 正是<strong>思维气泡的边界</strong>，它向听者提示：<em>“往我的脑海里看——这就是我相信的那幅画面！”</em>",
+    "at_cog_card_b_aha": "<strong>顿悟时刻：</strong><em>“Jeg tror”（我相信/我认为）</em>并不是一幅完整的画面！单词 <strong><em>at</em></strong> 正是<strong>思维气泡的边界</strong>，它向听者提示：<em>“往我的脑海里看 - 这就是我相信的那幅画面！”</em>",
     "at_cog_det_title": "🖼️ “画框技巧”（DET 测试）：为什么 hellere 和 ikke 在“at”之后会变换位置？",
-    "at_cog_det_desc": "像 <em>tror、siger、ved、synes、håber</em> 这样的动词总想在手中握住一样<strong>东西（宾语/对象）</strong>——例如单词 <strong>DET（这个/它）</strong>：<em>“Jeg tror <strong>DET</strong>.”</em><br>当你想要把一整个句子塞入 <strong>DET</strong> 的位置时，你就使用 <strong><em>at</em> 作为画框（或打包胶带）</strong>，将整个句子定格封存为一个独立的单一整体：",
+    "at_cog_det_desc": "像 <em>tror、siger、ved、synes、håber</em> 这样的动词总想在手中握住一样<strong>东西（宾语/对象）</strong> - 例如单词 <strong>DET（这个/它）</strong>：<em>“Jeg tror <strong>DET</strong>.”</em><br>当你想要把一整个句子塞入 <strong>DET</strong> 的位置时，你就使用 <strong><em>at</em> 作为画框（或打包胶带）</strong>，将整个句子定格封存为一个独立的单一整体：",
     "at_cog_det_box1_title": "1. 独立主句（开阔空间中的鲜活动作）",
     "at_cog_det_box1_desc": "在这里，动词（<em>vil</em>）是第 2 位置上的自由引擎，因此 <em>hellere / ikke</em> 等副词位于动词<strong>之后</strong>。",
     "at_cog_det_box2_title": "2. 封装在“AT”画框内（定格为单张画面）",
-    "at_cog_det_box2_desc": "在画框内部，分句不再是独立主句——因此 <em>hellere / ikke</em> 会<strong>移动到动词前面</strong>！",
+    "at_cog_det_box2_desc": "在画框内部，分句不再是独立主句 - 因此 <em>hellere / ikke</em> 会<strong>移动到动词前面</strong>！",
     "at_cog_4types_title": "🧭 丹麦语中所有“AT”结构在认知逻辑上的内在关联：",
     "at_cog_type1_title": "1. 思维气泡（从属从句）",
     "at_cog_type1_desc": "陈述与信念：'Han siger / tror / ved, at han ikke kommer.' 气泡内出现新主语 = 从句。",
@@ -2815,7 +2815,7 @@ export const konjunktionerTranslations = {
     "at_sub2_allowed_desc": "在 <em>kan、skal、vil、må、bør、gider</em> 之后**绝不能**使用 'at'：<br><em>“Jeg kan svømme”</em>（绝对不能说：'kan at svømme'）。",
     "at_sub2_required_title": "✅ 带“at”：普通行为动词",
     "at_sub2_required_desc": "普通动词在下一个动作前总是必须带上不定式标记 'at'：<br><em>“Jeg elsker at svømme”、“Hun husker at ringe”、“Vi plejer at spise”。</em>",
-    "at_sub3_title": "📐 5 种“AT”句式结构——完整全览",
+    "at_sub3_title": "📐 5 种“AT”句式结构 - 完整全览",
     "at_sub3_c1_title": "1. 思维气泡（从属从句）",
     "at_sub3_c1_desc": "用于表示思考、言语和情感的动词之后（siger at、tror at、synes at、håber at）。需要新的主语并遵循从句语序（'ikke' 位于动词之前）。",
     "at_sub3_c2_title": "2. 不定式标记（动作 at）",
@@ -2829,11 +2829,11 @@ export const konjunktionerTranslations = {
     "danaar_hero_title": "“Da”还是“når”？",
     "danaar_hero_desc": "在英语中这两个词都翻译为 <em>\"when\"</em>，但在丹麦语中，我们要严格区分 <strong>📌 图钉（<em>da</em> = 过去发生过的单次具体事件）</strong>、<strong>🔁 循环圆圈（<em>når</em> = 重复性习惯）</strong> 和 <strong>🏹 未来之箭（<em>når</em> = 指向未来）</strong>。",
     "danaar_guide_title": "🧭 3 个认知日历符号（源自训练 2）",
-    "danaar_guide_desc": "查看左侧插图中的三个日历——它们能让你在 1 秒钟内得出答案：",
+    "danaar_guide_desc": "查看左侧插图中的三个日历 - 它们能让你在 1 秒钟内得出答案：",
     "danaar_sym1_title": "📌 1. 图钉 = DA",
     "danaar_sym1_desc": "<strong>过去</strong>的某一具体时间点或已结束的时期：<br><em style=\"color:#fde68a;\">\"Jeg var i Italien, <strong>da</strong> jeg var barn.\"</em>",
     "danaar_sym2_title": "🔁 2. 循环圆圈 = NÅR",
-    "danaar_sym2_desc": "重复发生的<strong>习惯（“每当 / 每次”）</strong>——无论在现在还是过去：<br><em style=\"color:#fde68a;\">\"<strong>Når</strong> det regner, tager jeg altid paraply med.\"</em>",
+    "danaar_sym2_desc": "重复发生的<strong>习惯（“每当 / 每次”）</strong> - 无论在现在还是过去：<br><em style=\"color:#fde68a;\">\"<strong>Når</strong> det regner, tager jeg altid paraply med.\"</em>",
     "danaar_sym3_title": "🏹 3. 箭头 = NÅR",
     "danaar_sym3_desc": "一切指向<strong>未来</strong>的动作（未来时态中绝不能用 <em>da</em>！）：<br><em style=\"color:#fde68a;\">\"<strong>Når</strong> jeg kommer hjem, ringer jeg til dig.\"</em>",
     "danaar_kognitiv_title": "🔬 认知工作坊：图钉 📌、循环圆圈 🔁 与未来之箭 🏹",
@@ -2842,8 +2842,8 @@ export const konjunktionerTranslations = {
     "danaar_kognitiv_when_da_p2": "仅在动作或时期发生了<strong>唯一一次特定事件</strong>时（如同在时间轴上钉了一枚图钉）。",
     "danaar_kognitiv_when_da_p3": "信号词：<em>i går、i morges、i 2018、som barn、pludselig、første gang</em>。",
     "danaar_kognitiv_when_naar_title": "🔁🏹 什么时候使用 NÅR？",
-    "danaar_kognitiv_when_naar_p1": "<strong>循环圆圈（习惯）：</strong>每当发生某事时——在现在和过去时态中皆适用！信号词：<em>altid、hver gang、plejer、ofte、om morgenen</em>。",
-    "danaar_kognitiv_when_naar_p2": "<strong>未来之箭（未来）：</strong>未来发生的所有事——哪怕它只发生一次！",
+    "danaar_kognitiv_when_naar_p1": "<strong>循环圆圈（习惯）：</strong>每当发生某事时 - 在现在和过去时态中皆适用！信号词：<em>altid、hver gang、plejer、ofte、om morgenen</em>。",
+    "danaar_kognitiv_when_naar_p2": "<strong>未来之箭（未来）：</strong>未来发生的所有事 - 哪怕它只发生一次！",
     "danaar_rules_title": "🧲 “da”和“når”都必须遵守的两个关键语序规则：",
     "danaar_rule1_title": "1. 从句中的“ikke”磁铁效应：",
     "danaar_rule1_desc": "<em>da</em> 和 <em>når</em> 都会构成从句，因此 <em>ikke/altid/aldrig</em> 会被吸到限定动词之**前**！",
@@ -2857,7 +2857,7 @@ export const konjunktionerTranslations = {
     "selvall_sym1_desc": "<strong>始终位于问题/阻碍之墙的前面</strong>，引导从句（<em>主语 + ikke + 动词</em>）：<br><em style=\"color:#fde68a;\">\"<strong>Selvom</strong> det regner [障碍之墙], går vi en tur.\"</em>",
     "selvall_sym2_title": "☄️ ALLIGEVEL = 突破（突破之球）",
     "selvall_sym2_desc": "位于<strong>冲破障碍之墙的分句中</strong>（在阻碍已被提及之后）：<br><em style=\"color:#fde68a;\">\"Det regner [障碍之墙], men vi går <strong>alligevel</strong> en tur [突破之球]!\"</em>",
-    "selvall_kognitiv_title": "🔬 障碍之墙（Selvom）vs. 突破之球（Alligevel）——认知与语法解析",
+    "selvall_kognitiv_title": "🔬 障碍之墙（Selvom）vs. 突破之球（Alligevel） - 认知与语法解析",
     "selvall_selvom_rule_title": "🧱 SELVOM（从属连词）",
     "selvall_selvom_rule_desc": "提出阻碍或让步。由于它构成从句，因此 'ikke' 总是置于动词之**前**：<em>'Selvom han <strong>ikke er</strong> rask, arbejder han.'</em>",
     "selvall_alligevel_rule_title": "☄️ ALLIGEVEL（连接副词）",
@@ -2867,7 +2867,7 @@ export const konjunktionerTranslations = {
     "fordiderf_hero_title": "“Fordi”还是“derfor”？",
     "fordiderf_hero_desc": "因果关系的掌控者：<strong>⛽ FORDI</strong> 指向后方驱动的起因与理由，而 <strong>➡️ DERFOR</strong> 则指向前方的后果与结果。",
     "fordiderf_guide_title": "🧭 结果 + FORDI → 原因  |  原因。DERFOR → 结果",
-    "fordiderf_guide_desc": "查看左侧训练 2 插图中的箭头——<strong>原因</strong>与<strong>结果</strong>的先后顺序决定了一切：",
+    "fordiderf_guide_desc": "查看左侧训练 2 插图中的箭头 - <strong>原因</strong>与<strong>结果</strong>的先后顺序决定了一切：",
     "fordiderf_sym1_title": "⛽ 结果 + FORDI → 原因",
     "fordiderf_sym1_desc": "单词 <strong><em>fordi</em></strong> 直接置于<strong>原因</strong>之前：<br><em style=\"color:#fde68a;\">\"Jeg kom for sent [结果], <strong>fordi</strong> bussen var aflyst [原因].\"</em>",
     "fordiderf_sym2_title": "➡️ 原因。DERFOR → 结果",
@@ -7149,19 +7149,19 @@ export const konjunktionerWordTranslations = {
       "sentence": "اگلے ہفتے جب جہاز چھٹیوں والے جزیرے پر اترے گا، تو ہم سیدھے ساحل کی طرف دوڑیں گے۔"
     },
     "ru": {
-      "meaning": "когда (в будущем — всегда «når»!)",
+      "meaning": "когда (в будущем - всегда «når»!)",
       "sentence": "Когда самолет приземлится на курортном острове на следующей неделе, мы сразу побежим на пляж."
     },
     "uk": {
-      "meaning": "коли (в майбутньому — завжди «når»!)",
+      "meaning": "коли (в майбутньому - завжди «når»!)",
       "sentence": "Коли літак приземлиться наступного тижня, ми одразу побіжимо на пляж."
     },
     "zh": {
-      "meaning": "当……时（未来事件——永远用 \"når\"！）",
+      "meaning": "当……时（未来事件 - 永远用 \"når\"！）",
       "sentence": "当下周飞机降落在度假岛屿时，我们会直接奔向海滩。"
     },
     "vi": {
-      "meaning": "khi (tương lai — luôn dùng \"når\"!)",
+      "meaning": "khi (tương lai - luôn dùng \"når\"!)",
       "sentence": "Khi máy bay hạ cánh xuống hòn đảo nghỉ dưỡng vào tuần tới, chúng tôi sẽ chạy thẳng ra bãi biển."
     },
     "th": {
@@ -7815,19 +7815,19 @@ export const konjunktionerWordTranslations = {
       "sentence": "اگرچہ وہ بیمار ہے، لیکن وہ کمپیوٹر پر کام کرتا ہے۔"
     },
     "ru": {
-      "meaning": "хотя (он болен — болезнь как препятствие)",
+      "meaning": "хотя (он болен - болезнь как препятствие)",
       "sentence": "Хотя он болен, он работает за компьютером."
     },
     "uk": {
-      "meaning": "хоча (він хворий — перешкода)",
+      "meaning": "хоча (він хворий - перешкода)",
       "sentence": "Хоча він хворий, він працює за комп'ютером."
     },
     "zh": {
-      "meaning": "尽管（他生病了——疾病作为阻碍）",
+      "meaning": "尽管（他生病了 - 疾病作为阻碍）",
       "sentence": "尽管他生病了，他依然在电脑前工作。"
     },
     "vi": {
-      "meaning": "mặc dù (anh ấy bị ốm — bệnh tật là trở ngại)",
+      "meaning": "mặc dù (anh ấy bị ốm - bệnh tật là trở ngại)",
       "sentence": "Mặc dù bị ốm, anh ấy vẫn làm việc bên máy tính."
     },
     "th": {
@@ -8037,7 +8037,7 @@ export const konjunktionerWordTranslations = {
       "sentence": "اگرچہ باہر سردیوں کا موسم ہے، لیکن گرین ہاؤس میں پھول کھلتے ہیں۔"
     },
     "ru": {
-      "meaning": "хотя (зима снаружи — контраст холода и тепла)",
+      "meaning": "хотя (зима снаружи - контраст холода и тепла)",
       "sentence": "Хотя на улице зима, цветы цветут в теплице."
     },
     "uk": {
@@ -8045,11 +8045,11 @@ export const konjunktionerWordTranslations = {
       "sentence": "Хоча надворі зима, квіти ростуть у теплиці."
     },
     "zh": {
-      "meaning": "尽管（外面是寒冬——温室内外的对比）",
+      "meaning": "尽管（外面是寒冬 - 温室内外的对比）",
       "sentence": "尽管外面是寒冬，温室里的花儿依然茁壮生长。"
     },
     "vi": {
-      "meaning": "mặc dù (bên ngoài là mùa đông — tương phản nhiệt độ)",
+      "meaning": "mặc dù (bên ngoài là mùa đông - tương phản nhiệt độ)",
       "sentence": "Mặc dù ngoài trời là mùa đông, những bông hoa vẫn tươi tốt trong nhà kính."
     },
     "th": {
@@ -8259,7 +8259,7 @@ export const konjunktionerWordTranslations = {
       "sentence": "میں چھتری ساتھ لایا ہوں کیونکہ بارش ہو رہی ہے۔"
     },
     "ru": {
-      "meaning": "потому что (идет дождь — объясняет причину)",
+      "meaning": "потому что (идет дождь - объясняет причину)",
       "sentence": "Я взял с собой зонт, потому что идет дождь."
     },
     "uk": {
@@ -8267,11 +8267,11 @@ export const konjunktionerWordTranslations = {
       "sentence": "Я взяв парасольку, тому що йде дощ."
     },
     "zh": {
-      "meaning": "因为（下雨了——解释带伞的原因）",
+      "meaning": "因为（下雨了 - 解释带伞的原因）",
       "sentence": "我带了伞，因为外面在下雨。"
     },
     "vi": {
-      "meaning": "vì / bởi vì (trời đang mưa — giải thích lý do mang ô)",
+      "meaning": "vì / bởi vì (trời đang mưa - giải thích lý do mang ô)",
       "sentence": "Tôi mang theo một chiếc ô vì trời đang mưa."
     },
     "th": {
@@ -8481,7 +8481,7 @@ export const konjunktionerWordTranslations = {
       "sentence": "فریج خالی ہے۔ اس لیے وہ سپر مارکیٹ جاتا ہے۔"
     },
     "ru": {
-      "meaning": "поэтому (он идет в супермаркет — следствие)",
+      "meaning": "поэтому (он идет в супермаркет - следствие)",
       "sentence": "Холодильник пуст. Поэтому он идет в супермаркет."
     },
     "uk": {
@@ -8489,11 +8489,11 @@ export const konjunktionerWordTranslations = {
       "sentence": "Холодильник порожній. Тому він іде до супермаркету."
     },
     "zh": {
-      "meaning": "因此（他去了超市——空冰箱引发的结果）",
+      "meaning": "因此（他去了超市 - 空冰箱引发的结果）",
       "sentence": "冰箱空了。因此他去了超市。"
     },
     "vi": {
-      "meaning": "vì vậy (anh ấy đi siêu thị — kết quả của tủ lạnh trống)",
+      "meaning": "vì vậy (anh ấy đi siêu thị - kết quả của tủ lạnh trống)",
       "sentence": "Tủ lạnh trống rỗng. Vì vậy anh ấy đi siêu thị."
     },
     "th": {
@@ -8555,7 +8555,7 @@ export const konjunktionerWordTranslations = {
       "sentence": "وہ تھکا ہوا ہے کیونکہ وہ کل رات نہیں سویا تھا۔"
     },
     "ru": {
-      "meaning": "потому что (он не спал этой ночью — причина)",
+      "meaning": "потому что (он не спал этой ночью - причина)",
       "sentence": "Он устал, потому что не спал прошлой ночью."
     },
     "uk": {
@@ -8563,11 +8563,11 @@ export const konjunktionerWordTranslations = {
       "sentence": "Він утомлений, тому що не спав цієї ночі."
     },
     "zh": {
-      "meaning": "因为（他昨晚没睡好——疲劳的原因）",
+      "meaning": "因为（他昨晚没睡好 - 疲劳的原因）",
       "sentence": "他很累，因为他昨晚没睡好。"
     },
     "vi": {
-      "meaning": "vì (đêm qua anh ấy không ngủ — lý do gây mệt mỏi)",
+      "meaning": "vì (đêm qua anh ấy không ngủ - lý do gây mệt mỏi)",
       "sentence": "Anh ấy mệt vì đêm qua không ngủ được."
     },
     "th": {
@@ -8629,7 +8629,7 @@ export const konjunktionerWordTranslations = {
       "sentence": "وہ کل رات نہیں سویا، اس لیے وہ تھکا ہوا ہے۔"
     },
     "ru": {
-      "meaning": "поэтому (он устал — следствие бессонницы)",
+      "meaning": "поэтому (он устал - следствие бессонницы)",
       "sentence": "Он не спал прошлой ночью, поэтому он устал."
     },
     "uk": {
@@ -8637,11 +8637,11 @@ export const konjunktionerWordTranslations = {
       "sentence": "Він не спав уночі, тому він утомлений."
     },
     "zh": {
-      "meaning": "因此（他很疲惫——失眠造成的结果）",
+      "meaning": "因此（他很疲惫 - 失眠造成的结果）",
       "sentence": "他昨晚没睡觉，因此他感到很疲惫。"
     },
     "vi": {
-      "meaning": "cho nên (anh ấy mệt mỏi — kết quả của việc mất ngủ)",
+      "meaning": "cho nên (anh ấy mệt mỏi - kết quả của việc mất ngủ)",
       "sentence": "Đêm qua anh ấy không ngủ, cho nên anh ấy thấy mệt."
     },
     "th": {
@@ -8703,7 +8703,7 @@ export const konjunktionerWordTranslations = {
       "sentence": "بیرا تیزی سے بھاگتا ہے کیونکہ بہت سے گاہک انتظار کر رہے ہیں۔"
     },
     "ru": {
-      "meaning": "потому что (много гостей ждут — причина спешки)",
+      "meaning": "потому что (много гостей ждут - причина спешки)",
       "sentence": "Официант быстро бегает, потому что ждет много гостей."
     },
     "uk": {
@@ -8711,11 +8711,11 @@ export const konjunktionerWordTranslations = {
       "sentence": "Офіціант швидко бігає, тому що багато гостей чекають."
     },
     "zh": {
-      "meaning": "因为（很多客人在等——服务员忙碌的原因）",
+      "meaning": "因为（很多客人在等 - 服务员忙碌的原因）",
       "sentence": "服务员小跑着，因为有许多客人在等待。"
     },
     "vi": {
-      "meaning": "vì (nhiều thực khách đang đợi — lý do bồi bàn chạy nhanh)",
+      "meaning": "vì (nhiều thực khách đang đợi - lý do bồi bàn chạy nhanh)",
       "sentence": "Người bồi bàn bước thoăn thoắt vì có rất nhiều thực khách đang đợi."
     },
     "th": {
@@ -8777,7 +8777,7 @@ export const konjunktionerWordTranslations = {
       "sentence": "آج دھوپ ہے۔ اس لیے بیرے کے پاس بہت کام ہے۔"
     },
     "ru": {
-      "meaning": "поэтому (у официанта много работы — следствие хорошей погоды)",
+      "meaning": "поэтому (у официанта много работы - следствие хорошей погоды)",
       "sentence": "Сегодня солнечно. Поэтому у официанта особенно много работы."
     },
     "uk": {
@@ -8785,11 +8785,11 @@ export const konjunktionerWordTranslations = {
       "sentence": "Сьогодні сонячно. Тому офіціант дуже зайнятий."
     },
     "zh": {
-      "meaning": "因此（服务员特别忙——晴好天气带来的结果）",
+      "meaning": "因此（服务员特别忙 - 晴好天气带来的结果）",
       "sentence": "今天阳光明媚。因此服务员格外繁忙。"
     },
     "vi": {
-      "meaning": "vì vậy (người bồi bàn bận rộn hơn — hệ quả của ngày nắng đẹp)",
+      "meaning": "vì vậy (người bồi bàn bận rộn hơn - hệ quả của ngày nắng đẹp)",
       "sentence": "Hôm nay trời nắng đẹp. Vì vậy người bồi bàn bận rộn hơn thường lệ."
     },
     "th": {

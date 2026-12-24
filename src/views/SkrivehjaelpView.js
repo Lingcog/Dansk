@@ -72,7 +72,7 @@ Eksempel på din feedback med link:
 Hvis den indsendte tekst er helt fejlfri eller blot handler om præferencer, så spild ikke tiden med rettelser, men giv blot stor og motiverende ros.`;
 
 // ============================================================================
-// MONOKROME SVG-IKONER (Kølig nordisk stil — nul emojis)
+// MONOKROME SVG-IKONER (Kølig nordisk stil - nul emojis)
 // ============================================================================
 const SVG_PEN = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>`;
 const SVG_HINT = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>`;
@@ -326,7 +326,7 @@ const SCENARIOS = {
 };
 
 // ============================================================================
-// GRADVIS, LOKAL TEKSTANALYSE (Skarp, ærlig lokal feedback — 0 netværkskald)
+// GRADVIS, LOKAL TEKSTANALYSE (Skarp, ærlig lokal feedback - 0 netværkskald)
 // ============================================================================
 const STOPWORDS_DA = new Set([
     'ikke', 'fordi', 'selvom', 'derfor', 'derefter', 'bagefter', 'hele', 'aldrig', 'altid',
@@ -571,7 +571,7 @@ function analyzeLocalHints(sentences, scenarioId, lang) {
 }
 
 // ============================================================================
-// STYLES (KØLIG SKANDINAVISK MINIMALISME — SAMME PALET SOM KLODS-HANS)
+// STYLES (KØLIG SKANDINAVISK MINIMALISME - SAMME PALET SOM KLODS-HANS)
 // ============================================================================
 export function injectSkrivehjaelpStyles() {
     injectStyles();
@@ -1867,8 +1867,8 @@ export function renderSkrivehjaelpView(container, navigateFn) {
                     ${startCategory === 'droem_ramme' ? `
                         <div class="sh-cog-note"${rtlAttr}>
                             <span>${isDroemDatid
-                                ? (lang === 'en' ? 'Distance (past tense): Imagine/wish — combine with "ville" or "kunne" in step 2.' : 'Afstand (datid): Drøm eller ønske — kombinér gerne med "ville" eller "kunne" i trin 2.')
-                                : (lang === 'en' ? 'Closeness (present tense): Real plan — combine with a present-tense verb in step 2.' : 'Nærhed (nutid): Fast plan — kombinér med nutidsverbum i trin 2.')
+                                ? (lang === 'en' ? 'Distance (past tense): Imagine/wish - combine with "ville" or "kunne" in step 2.' : 'Afstand (datid): Drøm eller ønske - kombinér gerne med "ville" eller "kunne" i trin 2.')
+                                : (lang === 'en' ? 'Closeness (present tense): Real plan - combine with a present-tense verb in step 2.' : 'Nærhed (nutid): Fast plan - kombinér med nutidsverbum i trin 2.')
                             }</span>
                             <button type="button" class="sh-hint-link" data-cog-route="sansning_hypotese_datid" style="margin-top:0;">${lang === 'en' ? 'See Station 3.6 →' : 'Se Station 3.6 (Nutid vs. Datid) →'}</button>
                         </div>

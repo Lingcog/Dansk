@@ -6,8 +6,8 @@ import { getActiveVerbNuance, applyVerbNuance } from '../components/DesignSystem
  * SansningVaereBliveView - Station 1: Væren & Tilblivelse
  * Diktomisk Split-Stage Vrimlebillede (som i adjektiver_kvalitet/tab_kontrast):
  * 
- *  🔵 VENSTRE SIDE: VÆREN (At være / Er) — Verden i Stilstand & Ro
- *  🟠 HØJRE SIDE: TILBLIVELSE (At blive / Bliver) — Verden i Forvandling & Bevægelse
+ *  🔵 VENSTRE SIDE: VÆREN (At være / Er) - Verden i Stilstand & Ro
+ *  🟠 HØJRE SIDE: TILBLIVELSE (At blive / Bliver) - Verden i Forvandling & Bevægelse
  */
 export function renderSansningVaereBliveView(container, navigateFn, extraData = {}) {
     container.innerHTML = '';
@@ -917,7 +917,7 @@ export function renderSansningVaereBliveView(container, navigateFn, extraData = 
             <div class="contrast-split-stage" id="split-stage">
                 <!-- VENSTRE HALVDEL: VÆREN (ER / RO) -->
                 <div class="stage-half left-half">
-                    <div class="stage-half-header cool">Venstre: Væren (er) — verden i ro</div>
+                    <div class="stage-half-header cool">Venstre: Væren (er) - verden i ro</div>
                     <img src="assets/sansning_vaere_venstre.jpg" alt="Væren og ro i havnebyen" class="stage-half-img" />
 
                     <!-- Hotspots Venstre -->
@@ -926,7 +926,7 @@ export function renderSansningVaereBliveView(container, navigateFn, extraData = 
 
                 <!-- HØJRE HALVDEL: TILBLIVELSE (BLIVER / FORVANDLING) -->
                 <div class="stage-half right-half">
-                    <div class="stage-half-header warm">Højre: Tilblivelse (bliver) — forvandling</div>
+                    <div class="stage-half-header warm">Højre: Tilblivelse (bliver) - forvandling</div>
                     <img src="assets/sansning_blive_hoejre.jpg" alt="Tilblivelse og forvandling i havnebyen" class="stage-half-img" />
 
                     <!-- Hotspots Højre -->

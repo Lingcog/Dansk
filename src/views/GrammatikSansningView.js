@@ -292,14 +292,14 @@ export function renderGrammatikSansningView(container, navigateFn, extraData = {
     hero.className = 'gs-hero';
     hero.innerHTML = `
         <h1>Grammatik og min sansning af verden</h1>
-        <p>Glem tørre regler og udenadslære. Her mærker du dansk grammatik i kroppen — fra ro og bevægelse til nærhed, tid og retning — gennem levende billeder og små interaktive øjeblikke.</p>
+        <p>Glem tørre regler og udenadslære. Her mærker du dansk grammatik i kroppen - fra ro og bevægelse til nærhed, tid og retning - gennem levende billeder og små interaktive øjeblikke.</p>
     `;
     viewContainer.appendChild(hero);
 
     // 3. Overordnet 4-Zoners Krops- & Verdens-Vrimlebillede + Den Røde Tråd
     viewContainer.appendChild(renderOverordnetVrimmelMaster(navigateFn));
 
-    // 5. De 5 Hovedflader — rene, indbydende hverdagskort
+    // 5. De 5 Hovedflader - rene, indbydende hverdagskort
     const realmsSection = document.createElement('div');
     realmsSection.className = 'gs-realms-section';
     realmsSection.innerHTML = `
@@ -396,7 +396,7 @@ export function renderGrammatikSansningView(container, navigateFn, extraData = {
     if (openFlade4Btn) openFlade4Btn.onclick = () => navigateFn('sansning_flade4');
     const openFlade5Btn = realmsSection.querySelector('#btn-open-flade5');
     if (openFlade5Btn) openFlade5Btn.onclick = () => navigateFn('sansning_flade5');
-    // realmsSection ("Appens 5 kognitive hovedflader (Model B)") fjernet — links til hovedfladerne ligger allerede under vrimlebilledet og i top-navigationen.
+    // realmsSection ("Appens 5 kognitive hovedflader (Model B)") fjernet - links til hovedfladerne ligger allerede under vrimlebilledet og i top-navigationen.
 
     // 4. Pedagogical Guide for Teachers and Students
     const guide = document.createElement('details');

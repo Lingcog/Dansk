@@ -684,7 +684,7 @@ export function renderKonjunktionerSelvomAlligevelView(container, navigateFn, ex
 
         const stage = document.createElement('div');
         stage.className = 'vrimmel-stage';
-        stage.innerHTML = `<img src="${baseUrl}assets/selvom_alligevel_vrimmel.jpg" alt="Selvom og Alligevel Vrimlebillede" class="vrimmel-img" />`;
+        stage.innerHTML = `<img src="${baseUrl}assets/selvom_alligevel_vrimmel.jpg" alt="Selvom og alligevel Vrimlebillede" class="vrimmel-img" />`;
 
         const visibleWords = SELVOM_ALLIGEVEL_DATA.filter(item => activeFilter === 'alle' || item.category === activeFilter);
 
@@ -742,7 +742,7 @@ export function renderKonjunktionerSelvomAlligevelView(container, navigateFn, ex
                         ${trans.sentence ? `<div style="color:#fde68a; font-size:0.92rem; margin-bottom:0.7rem;">"${trans.sentence}"</div>` : ''}
                     </div>
                     <div class="inspector-scene-box" style="border-left:3px solid #38bdf8;">
-                        <div style="font-size:0.8rem; font-weight:800; color:#7dd3fc;">Kognitiv & Grammatisk Regel</div>
+                        <div style="font-size:0.8rem; font-weight:800; color:#7dd3fc;">Kognitiv & grammatisk Regel</div>
                         <p style="color:#cbd5e1; margin:0.3rem 0 0;">${item.ruleHint}</p>
                     </div>
                     <div style="display:flex; gap:0.8rem;">
@@ -955,7 +955,7 @@ export function renderKonjunktionerSelvomAlligevelView(container, navigateFn, ex
     function renderTabDetektiv(parent) {
         const box = document.createElement('div');
         box.className = 'detektiv-container';
-        box.innerHTML = `<h2 style="text-align:center; color:#fdba74; margin-top:0;">Mur- eller Bold-Detektiven & Ordstilling</h2><div id="sa-det-list"></div>`;
+        box.innerHTML = `<h2 style="text-align:center; color:#fdba74; margin-top:0;">Mur- eller Bold-Detektiven & ordstilling</h2><div id="sa-det-list"></div>`;
         parent.appendChild(box);
         const list = box.querySelector('#sa-det-list');
 
@@ -1029,7 +1029,7 @@ export function renderKonjunktionerSelvomAlligevelView(container, navigateFn, ex
         const box = document.createElement('div');
         box.className = 'detektiv-container';
         box.innerHTML = `
-            <h2 style="text-align:center; color:#7dd3fc; margin-top:0;">Sætnings-Transformeren: Omskriv mellem Selvom og Alligevel</h2>
+            <h2 style="text-align:center; color:#7dd3fc; margin-top:0;">Sætnings-Transformeren: Omskriv mellem Selvom og alligevel</h2>
             <p style="text-align:center; color:#cbd5e1; max-width:740px; margin:0 auto 1.5rem;">
                 Når du kan omskrive en <strong><em>selvom</em></strong>-sætning til en <strong><em>alligevel</em></strong>-sætning (og omvendt), mestrer du både den kognitive forskel og ordstillingen!
             </p>

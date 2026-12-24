@@ -234,12 +234,12 @@ export function renderVanskeligeLydeEngelskView(container, navigateFn, extraData
             id: 'bloedt_d',
             badge: 'Focus 1',
             titleDa: '1. Blødt d – "Ånde på brillerne"',
-            titleEn: '1. The Soft D (blødt d) — "Fogging up glasses"',
-            descDa: 'Engelsktalende forveksler ofte dansk blødt d (mad, brød, gade) med engelsk "th" ("this") eller et hårdt "d/l". På dansk hviler tungespidsen helt fladt bag undertænderne, mens varm luft strømmer blødt over tungen — uden kontakt til fortænderne.',
-            descEn: 'English speakers often mistake the Danish <strong>soft d</strong> (<em>mad, brød, gade</em>) for English <em>"th"</em> (like <em>this</em>) or a hard <em>d/l</em>. In Danish, do <strong>NOT</strong> put your tongue between your teeth! Rest the tip of your tongue flat <strong>behind your lower teeth</strong> and let warm voiced air flow gently over the middle of your tongue — almost like fogging up a pair of glasses.',
+            titleEn: '1. The Soft D (blødt d) - "Fogging up glasses"',
+            descDa: 'Engelsktalende forveksler ofte dansk blødt d (mad, brød, gade) med engelsk "th" ("this") eller et hårdt "d/l". På dansk hviler tungespidsen helt fladt bag undertænderne, mens varm luft strømmer blødt over tungen - uden kontakt til fortænderne.',
+            descEn: 'English speakers often mistake the Danish <strong>soft d</strong> (<em>mad, brød, gade</em>) for English <em>"th"</em> (like <em>this</em>) or a hard <em>d/l</em>. In Danish, do <strong>NOT</strong> put your tongue between your teeth! Rest the tip of your tongue flat <strong>behind your lower teeth</strong> and let warm voiced air flow gently over the middle of your tongue - almost like fogging up a pair of glasses.',
             optA: { label: 'Danish soft d (brød, mad)', ex: 'brød, mad, sød, gade', words: ['brød', 'mad', 'sød', 'gade'] },
             optB: { label: 'English trap: "th" or hard "d"', ex: 'dag (hard d at the start only)', words: ['dag', 'dør', 'dansk'] },
-            trickEn: '<strong>Golden rule:</strong> At the start of a word (<em><strong>d</strong>ag, <strong>d</strong>ansk</em>), Danish "d" is firm. In the middle or at the end (<em>ma<strong>d</strong>, brø<strong>d</strong>, sø<strong>d</strong></em>), anchor the tip of your tongue behind your bottom teeth and relax your jaw — never bite your tongue like English "th"!',
+            trickEn: '<strong>Golden rule:</strong> At the start of a word (<em><strong>d</strong>ag, <strong>d</strong>ansk</em>), Danish "d" is firm. In the middle or at the end (<em>ma<strong>d</strong>, brø<strong>d</strong>, sø<strong>d</strong></em>), anchor the tip of your tongue behind your bottom teeth and relax your jaw - never bite your tongue like English "th"!',
             diagTitleA: 'Soft d (mad, brød): tongue tip anchored behind lower teeth, warm air flowing freely',
             diagTitleB: 'English trap: tongue moves up to upper teeth ("th" / hard "d")!',
             diagSvg: (isTargetA) => isTargetA ? `
@@ -273,9 +273,9 @@ export function renderVanskeligeLydeEngelskView(container, navigateFn, extraData
             id: 'y_oe_aa',
             badge: 'Focus 2',
             titleDa: '2. Rundede vokaler: Y / Ø / Å (ingen engelsk glidelyd)',
-            titleEn: '2. Rounded Vowels: Y / Ø / Å — "Tight lips, zero glide"',
+            titleEn: '2. Rounded Vowels: Y / Ø / Å - "Tight lips, zero glide"',
             descDa: 'Engelsk mangler de runde fortungevokaler Y og Ø og har en stærk tendens til at gøre vokaler til diftonger (glidelyde som i "go" / "too"). På dansk skal læberne holdes helt stille i en fast rund form hele vokalen igennem.',
-            descEn: 'Danish has three rounded vowels that English lacks in pure form:<br>1) <strong>Y (<em>lys, ny</em>):</strong> Put your tongue in English <em>"ee"</em> (<em>see</em>), then push your lips into a tight kiss!<br>2) <strong>Ø (<em>brød, dør</em>):</strong> Put your tongue in English <em>"eh/ay"</em>, then round your lips firmly — without sliding!<br>3) <strong>Å (<em>år, blå, gå</em>):</strong> A deep, steady rounded <em>"aw"</em> (like British <em>more</em>) — never let it glide into English <em>"oh-w"</em>!',
+            descEn: 'Danish has three rounded vowels that English lacks in pure form:<br>1) <strong>Y (<em>lys, ny</em>):</strong> Put your tongue in English <em>"ee"</em> (<em>see</em>), then push your lips into a tight kiss!<br>2) <strong>Ø (<em>brød, dør</em>):</strong> Put your tongue in English <em>"eh/ay"</em>, then round your lips firmly - without sliding!<br>3) <strong>Å (<em>år, blå, gå</em>):</strong> A deep, steady rounded <em>"aw"</em> (like British <em>more</em>) - never let it glide into English <em>"oh-w"</em>!',
             optA: { label: 'Rounded: Y / Ø / Å', ex: 'lys, ny, brød, dør, år, blå', words: ['lys', 'ny', 'brød', 'dør', 'år', 'blå'] },
             optB: { label: 'Unrounded contrast: I / E', ex: 'lis, ni, bred, der', words: ['lis', 'ni', 'bred', 'der'] },
             trickEn: '<strong>2-second mirror trick:</strong> Say a long English <em>"eeee..."</em>, freeze your tongue, and slowly round your lips into a tight O ➔ instant Danish <strong>Y</strong>! Do the same from <em>"eeeeh..."</em> ➔ instant Danish <strong>Ø</strong>! For <strong>Å</strong>, drop your jaw and keep your lips completely still.',
@@ -302,7 +302,7 @@ export function renderVanskeligeLydeEngelskView(container, navigateFn, extraData
                 { a: 'år', b: 'er', meanA: 'year (deep rounded Å)', meanB: 'is / are (flat E)', ctxA: 'Et år har tolv måneder.', ctxB: 'Det er en god dag.' }
             ],
             speechExercises: [
-                { text: 'Vi køber nyt brød og går ud i det blå år.', targetWords: ['køber', 'nyt', 'brød', 'går', 'blå', 'år'], hintDa: 'Hold læberne rundede og helt stille på køber, nyt, brød, går, blå og år.', hintEn: 'Keep your lips rounded and steady on køber, nyt, brød, går, blå, and år — no English glide!' },
+                { text: 'Vi køber nyt brød og går ud i det blå år.', targetWords: ['køber', 'nyt', 'brød', 'går', 'blå', 'år'], hintDa: 'Hold læberne rundede og helt stille på køber, nyt, brød, går, blå og år.', hintEn: 'Keep your lips rounded and steady on køber, nyt, brød, går, blå, and år - no English glide!' },
                 { text: 'Den nye dør i huset er lys og pæn.', targetWords: ['nye', 'dør', 'lys'], hintDa: 'Stram kyssemund på nye, dør og lys.', hintEn: 'Use tight rounded lips on nye, dør, and lys.' }
             ]
         },
@@ -310,14 +310,14 @@ export function renderVanskeligeLydeEngelskView(container, navigateFn, extraData
             id: 'dansk_r',
             badge: 'Focus 3',
             titleDa: '3. Dansk bagtunge-R (aldrig krøllet engelsk tungespids-R)',
-            titleEn: '3. Danish Back-Tongue R — "Deep in the throat, never curled"',
-            descDa: 'Engelsk R dannes ved at krølle tungespidsen bagud midt i munden ("red, car"). Dansk R dannes langt tilbage mod svælget i forlyd (rød, ris, regn), mens tungespidsen bliver helt stille nede i munden — og i udlyd (mor, spiser) smelter R helt sammen med vokalen.',
-            descEn: 'English <em>R</em> curls the tip of the tongue back in the middle of the mouth (<em>red, car</em>). In Danish, the tip of your tongue stays <strong>completely still at the bottom of your mouth</strong>!<br>1) <strong>At the start of a syllable (<em>rød, ris, regn</em>):</strong> Pull the back of your tongue gently toward the throat for a soft uvular breath.<br>2) <strong>At the end of a syllable (<em>mor, bor, spiser</em>):</strong> Never curl an English "r" — it melts into a relaxed open vowel (<em>"mo-ah", "spee-sah"</em>)!',
+            titleEn: '3. Danish Back-Tongue R - "Deep in the throat, never curled"',
+            descDa: 'Engelsk R dannes ved at krølle tungespidsen bagud midt i munden ("red, car"). Dansk R dannes langt tilbage mod svælget i forlyd (rød, ris, regn), mens tungespidsen bliver helt stille nede i munden - og i udlyd (mor, spiser) smelter R helt sammen med vokalen.',
+            descEn: 'English <em>R</em> curls the tip of the tongue back in the middle of the mouth (<em>red, car</em>). In Danish, the tip of your tongue stays <strong>completely still at the bottom of your mouth</strong>!<br>1) <strong>At the start of a syllable (<em>rød, ris, regn</em>):</strong> Pull the back of your tongue gently toward the throat for a soft uvular breath.<br>2) <strong>At the end of a syllable (<em>mor, bor, spiser</em>):</strong> Never curl an English "r" - it melts into a relaxed open vowel (<em>"mo-ah", "spee-sah"</em>)!',
             optA: { label: 'Initial throat-R (rød, ris)', ex: 'rød, ris, regn, rejse', words: ['rød', 'ris', 'regn', 'rejse'] },
             optB: { label: 'Final vocalic -r (mor, spiser)', ex: 'mor, far, bor, spiser', words: ['mor', 'far', 'bor', 'spiser'] },
-            trickEn: '<strong>Instant fix:</strong> Rest your tongue tip firmly against your bottom teeth so it <em>cannot</em> curl! Then gently tighten the very back of your throat (like a tiny silent gargle) for <em><strong>r</strong>ød, <strong>r</strong>is</em> — and completely relax it on final <em>-r</em> in <em>mo<strong>r</strong>, spise<strong>r</strong></em>.',
+            trickEn: '<strong>Instant fix:</strong> Rest your tongue tip firmly against your bottom teeth so it <em>cannot</em> curl! Then gently tighten the very back of your throat (like a tiny silent gargle) for <em><strong>r</strong>ød, <strong>r</strong>is</em> - and completely relax it on final <em>-r</em> in <em>mo<strong>r</strong>, spise<strong>r</strong></em>.',
             diagTitleA: 'Initial R (rød, ris): back of tongue pulls gently toward throat; tip stays down',
-            diagTitleB: 'Final -r (mor, spiser): zero tongue curl — melts smoothly into an open vowel',
+            diagTitleB: 'Final -r (mor, spiser): zero tongue curl - melts smoothly into an open vowel',
             diagSvg: (isTargetA) => isTargetA ? `
                 <svg viewBox="0 0 240 155" width="100%" height="155">
                     <path d="M 45 28 Q 95 16 145 28 Q 180 48 185 120" fill="none" stroke="#475569" stroke-width="3"/>
@@ -339,20 +339,20 @@ export function renderVanskeligeLydeEngelskView(container, navigateFn, extraData
                 { a: 'mor', b: 'mod', meanA: 'mother (vocalic final -r)', meanB: 'courage / toward (soft d)', ctxA: 'Min mor bor i Aarhus.', ctxB: 'Han har meget mod.' }
             ],
             speechExercises: [
-                { text: 'Min mor spiser rød frugt og ris i regnvejr.', targetWords: ['mor', 'spiser', 'rød', 'ris', 'regnvejr'], hintDa: 'Blødt bagtunge-r i rød/ris/regnvejr — og lad slut-r i mor/spiser smelte blødt ud.', hintEn: 'Soft throat-R in rød, ris, regnvejr — and let final -r in mor and spiser melt into a soft vowel!' },
-                { text: 'Vi rejser med far til en stor by.', targetWords: ['rejser', 'far', 'stor'], hintDa: 'Hold tungespidsen nede i munden på rejser, far og stor.', hintEn: 'Keep your tongue tip down on rejser, far, and stor — no curled English R!' }
+                { text: 'Min mor spiser rød frugt og ris i regnvejr.', targetWords: ['mor', 'spiser', 'rød', 'ris', 'regnvejr'], hintDa: 'Blødt bagtunge-r i rød/ris/regnvejr - og lad slut-r i mor/spiser smelte blødt ud.', hintEn: 'Soft throat-R in rød, ris, regnvejr - and let final -r in mor and spiser melt into a soft vowel!' },
+                { text: 'Vi rejser med far til en stor by.', targetWords: ['rejser', 'far', 'stor'], hintDa: 'Hold tungespidsen nede i munden på rejser, far og stor.', hintEn: 'Keep your tongue tip down on rejser, far, and stor - no curled English R!' }
             ]
         },
         {
             id: 'stoed',
             badge: 'Focus 4',
             titleDa: '4. Stød – det lille stemmebåndsknik der ændrer betydning',
-            titleEn: '4. Stød — The Danish Glottal Catch (hun vs. hund)',
-            descDa: 'Dansk stød er et kort, blødt knik eller knirk i stemmebåndene midt i en lang vokal eller stemt konsonant (n, l, r, d). Det er ikke et hårdt stop, men en hurtig opstramning — og det skiller helt almindelige ord som hun/hund, mor/mord og ven/vend.',
-            descEn: '<strong>Stød</strong> is Denmark\'s most famous sound feature: a tiny, gentle creaky catch in the vocal cords — similar to a much softer version of the little catch in English <em>"uh-oh"</em> or Cockney <em>"bu\'er"</em>, but occurring smoothly <strong>inside</strong> a long vowel or voiced consonant (<em>n, l, r, d</em>).<br><br>Why does it matter? Because stød changes meaning! <em>hun</em> (she) has no stød, while <em>hun\'d</em> (dog) has stød; <em>mor</em> (mother) has no stød, while <em>mor\'d</em> (murder) has stød!',
+            titleEn: '4. Stød - The Danish Glottal Catch (hun vs. hund)',
+            descDa: 'Dansk stød er et kort, blødt knik eller knirk i stemmebåndene midt i en lang vokal eller stemt konsonant (n, l, r, d). Det er ikke et hårdt stop, men en hurtig opstramning - og det skiller helt almindelige ord som hun/hund, mor/mord og ven/vend.',
+            descEn: '<strong>Stød</strong> is Denmark\'s most famous sound feature: a tiny, gentle creaky catch in the vocal cords - similar to a much softer version of the little catch in English <em>"uh-oh"</em> or Cockney <em>"bu\'er"</em>, but occurring smoothly <strong>inside</strong> a long vowel or voiced consonant (<em>n, l, r, d</em>).<br><br>Why does it matter? Because stød changes meaning! <em>hun</em> (she) has no stød, while <em>hun\'d</em> (dog) has stød; <em>mor</em> (mother) has no stød, while <em>mor\'d</em> (murder) has stød!',
             optA: { label: 'With stød (tiny catch)', ex: 'hund, mord, vend, bønder', words: ['hund', 'mord', 'vend', 'bønder'] },
             optB: { label: 'Without stød (smooth flow)', ex: 'hun, mor, ven, bønner', words: ['hun', 'mor', 'ven', 'bønner'] },
-            trickEn: '<strong>Feel it in your throat:</strong> Put two fingers lightly on your throat and say English <em>"uh-oh"</em> — feel that tiny squeeze in the middle? Now make it <strong>half as strong</strong> and tuck it onto the end of the vowel/n in <em>hun<strong>\'</strong>d</em> (dog) vs. smooth flowing <em>hun</em> (she)!',
+            trickEn: '<strong>Feel it in your throat:</strong> Put two fingers lightly on your throat and say English <em>"uh-oh"</em> - feel that tiny squeeze in the middle? Now make it <strong>half as strong</strong> and tuck it onto the end of the vowel/n in <em>hun<strong>\'</strong>d</em> (dog) vs. smooth flowing <em>hun</em> (she)!',
             diagTitleA: 'With stød (hund, mord): smooth voice + tiny creaky dip in vocal cords',
             diagTitleB: 'Without stød (hun, mor): smooth, uninterrupted vocal-cord wave',
             diagSvg: (isTargetA) => isTargetA ? `
@@ -455,7 +455,7 @@ export function renderVanskeligeLydeEngelskView(container, navigateFn, extraData
         hero.innerHTML = `
             <div class="vlen-hero-kicker">${isDa ? 'Danish Pronunciation Trainer for English Speakers • Level 2 (Trin 2)' : 'Danish Pronunciation Trainer for English Speakers • Level 2'}</div>
             <h1>${modData.titleEn}</h1>
-            <p>${isDa ? `${modData.titleDa} — ` : ''}Mouth &amp; tongue position, minimal-pair listening quiz, and live microphone practice</p>
+            <p>${isDa ? `${modData.titleDa} - ` : ''}Mouth &amp; tongue position, minimal-pair listening quiz, and live microphone practice</p>
         `;
         viewContainer.appendChild(hero);
 

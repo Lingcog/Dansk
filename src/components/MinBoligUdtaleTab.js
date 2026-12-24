@@ -11,7 +11,7 @@ const SVG_CHECK = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" s
 function normalizeDa(str) {
     return (str || '')
         .toLowerCase()
-        .replace(/[.,!?;:»«"()–—-]/g, ' ')
+        .replace(/[.,!?;:»«"()–-]/g, ' ')
         .replace(/\s+/g, ' ')
         .trim();
 }
@@ -330,7 +330,7 @@ export function createMinBoligUdtaleTab({ boxMetaMap, getImportedCandidates, swi
             listeningIdx = null;
             errorMsgByIdx[idx] = ev?.error === 'not-allowed'
                 ? 'Mikrofon-adgang blev afvist. Tillad mikrofonen i browseren for at få visuel udtale-feedback.'
-                : 'Kunne ikke høre noget — prøv at trykke Tal nu igen og tal tydeligt tæt på mikrofonen.';
+                : 'Kunne ikke høre noget - prøv at trykke Tal nu igen og tal tydeligt tæt på mikrofonen.';
             render();
         };
         recognition.onend = () => {
@@ -392,8 +392,8 @@ export function createMinBoligUdtaleTab({ boxMetaMap, getImportedCandidates, swi
             empty.innerHTML = `
                 <p style="margin:0 0 0.9rem; font-size:0.92rem; line-height:1.55;">
                     ${isEn
-                        ? 'No sentences imported yet. Go to <strong>6. Mindmap (Del 1)</strong> and press <em>Import sentences to 7. Practice pronunciation</em> — or import directly below.'
-                        : 'Der er ingen sætninger importeret endnu. Gå til <strong>6. Mindmap (Del 1)</strong> og tryk på <em>Importér til 7. Træn udtale</em> — eller hent dem direkte herunder.'}
+                        ? 'No sentences imported yet. Go to <strong>6. Mindmap (Del 1)</strong> and press <em>Import sentences to 7. Practice pronunciation</em> - or import directly below.'
+                        : 'Der er ingen sætninger importeret endnu. Gå til <strong>6. Mindmap (Del 1)</strong> og tryk på <em>Importér til 7. Træn udtale</em> - eller hent dem direkte herunder.'}
                 </p>
                 <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:0.55rem;">
                     <button type="button" class="mb-ud-btn-mic" id="mb-ud-empty-import">${SVG_REFRESH}<span>${isEn ? 'Import sentences now' : 'Importér sætninger nu'}</span></button>

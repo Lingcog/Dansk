@@ -225,7 +225,7 @@ export function renderVerberKraftHvileView(container, navigateFn, extraData = {}
     const tabs = [
         { id: 'aha', label: '1. Overblik: Flytter noget vs. I ro' },
         { id: 'nutid', label: '2. Øvelse 1: Nutid (lægger/ligger m.fl.)' },
-        { id: 'datid', label: '3. Øvelse 2: Datid & Førnutid (lagde/lå m.fl.)' },
+        { id: 'datid', label: '3. Øvelse 2: Datid & førnutid (lagde/lå m.fl.)' },
         { id: 'builder', label: '4. Øvelse 3: Byg sætninger' }
     ];
 
@@ -312,7 +312,7 @@ export function renderVerberKraftHvileView(container, navigateFn, extraData = {}
 
                 <!-- VÆLTEDE VASEN VS. VASEN VÆLTEDE -->
                 <div class="vkh-card" style="margin-bottom:0;">
-                    <span style="font-size:0.75rem; font-weight:900; color:#fbbf24; text-transform:uppercase;">Samme ord — to betydninger (Vælte og Knække)</span>
+                    <span style="font-size:0.75rem; font-weight:900; color:#fbbf24; text-transform:uppercase;">Samme ord - to betydninger (Vælte og knække)</span>
                     <h2 style="margin:0.2rem 0 0.85rem; font-size:1.3rem; font-weight:900;">"Katten væltede vasen (har væltet)" vs. "Vasen væltede (er væltet)"</h2>
                     <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(310px, 1fr)); gap:0.9rem;">
                         <div style="background:rgba(30,41,59,0.85); border-left:4px solid #f87171; border-radius:12px; padding:1rem;">

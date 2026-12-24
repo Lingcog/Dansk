@@ -275,7 +275,7 @@ export function renderSansningPartikelverberView(container, navigateFn, extraDat
                     <circle cx="290" cy="76" r="34" fill="rgba(56,189,248,0.1)" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 4"/>
                     <rect x="275" y="54" width="30" height="44" rx="4" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/>
                     <circle cx="298" cy="76" r="2.5" fill="#7dd3fc"/>
-                    <text x="290" y="126" text-anchor="middle" fill="#94a3b8" font-size="11" font-weight="700">Ingen pil — døren lukker i</text>
+                    <text x="290" y="126" text-anchor="middle" fill="#94a3b8" font-size="11" font-weight="700">Ingen pil - døren lukker i</text>
                 </svg>
             `
         },
@@ -441,7 +441,7 @@ export function renderSansningPartikelverberView(container, navigateFn, extraDat
     topBar.className = 'spv-topbar';
     const backBtn = document.createElement('button');
     backBtn.className = 'ss-back-btn';
-    backBtn.textContent = '← Tilbage til 2. Tilstand & Bevægelse';
+    backBtn.textContent = '← Tilbage til 2. Tilstand & bevægelse';
     backBtn.onclick = () => navigateFn(extraData.from === 'overview' ? 'grammatik_sansning' : 'sansning_flade2');
 
     const badge = document.createElement('span');
@@ -461,7 +461,7 @@ export function renderSansningPartikelverberView(container, navigateFn, extraDat
         bodyEl.innerHTML = `
             <div class="spv-card" style="padding-bottom:1rem;">
                 <h1 class="spv-title">Partikelverber &amp; tryk (stå 'af · lukke 'op · skrue 'ned)</h1>
-                <p class="spv-sub">Når et retningsord smelter sammen med et verbum, skaber det en ny handling — og overtager trykket.</p>
+                <p class="spv-sub">Når et retningsord smelter sammen med et verbum, skaber det en ny handling - og overtager trykket.</p>
             </div>
 
             <div class="spv-tabs">

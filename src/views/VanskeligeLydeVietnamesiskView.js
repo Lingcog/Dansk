@@ -234,7 +234,7 @@ export function renderVanskeligeLydeVietnamesiskView(container, navigateFn, extr
             id: 'slutkonsonanter_klynger',
             badge: 'Trọng tâm 1',
             titleDa: '1. Slutkonsonanter & konsonantklynger (-s, -st, sk-)',
-            titleVi: '1. Âm cuối & cụm phụ âm — Đừng «nuốt mất» đuôi từ!',
+            titleVi: '1. Âm cuối & cụm phụ âm - Đừng «nuốt mất» đuôi từ!',
             descDa: 'Vietnamesisk tillader kun få lukkede slutkonsonanter (-p, -t, -c, -m, -n, -ng) og ALDRIG konsonantklynger i udlyd eller forlyd. Derfor tabes danske -s, -t, -ld, -st ofte (hus → hu, fest → fe, kold → ko), og i forlyd (sp-, sk-) må man IKKE indsætte ekstra vokaler.',
             descVi: 'Đây là bẫy lớn nhất đối với người Việt! Tiếng Việt chỉ có vài phụ âm cuối khép (-p, -t, -c, -m, -n, -ng) và <strong>không bao giờ có phụ âm -s/-r/-l ở cuối hay cụm 2–3 phụ âm liền nhau</strong>. Vì vậy, người Việt hay làm rơi đuôi từ tiếng Đan Mạch (<em>lys</em> thành <em>ly</em>, <em>fest</em> thành <em>fe</em>, <em>kold</em> thành <em>ko</em>), hoặc chèn thêm âm «ơ» vào đầu từ (<em>spise</em> thành <em>sơ-pi-sơ</em>).',
             optA: { label: '🇩🇰 Phát âm đầy đủ âm cuối & cụm phụ âm', ex: 'fest, lys, kold, skat', words: ['fest', 'lys', 'kold', 'skat'] },
@@ -277,7 +277,7 @@ export function renderVanskeligeLydeVietnamesiskView(container, navigateFn, extr
             id: 'bloedt_d',
             badge: 'Trọng tâm 2',
             titleDa: '2. Blødt d – "Ånde på brillerne"',
-            titleVi: '2. Âm «d mềm» Đan Mạch — Như hà hơi lau kính',
+            titleVi: '2. Âm «d mềm» Đan Mạch - Như hà hơi lau kính',
             descDa: 'Vietnamesisk har hårdt implosivt [đ] forrest (og i sydvietnamesisk lyder "d" som [j]), men mangler helt dansk blødt d (brød, mad, gade). Undgå at sige hårdt [t/đ] eller helt droppe d-lyden!',
             descVi: 'Trong tiếng Việt có âm <em>đ</em> cứng ở đầu từ (hoặc âm <em>d</em> miền Nam như chữ y), nhưng <strong>hoàn toàn không có «d mềm» (blødt d)</strong> ở giữa và cuối từ (<em>mad, brød, gade</em>). Người Việt thường bỏ quên hẳn (<em>mad</em> thành <em>ma</em>) hoặc đọc thành <em>t/đ</em> cứng. Bí quyết: Đặt đầu lưỡi nằm phẳng sau hàm răng dưới và thổi nhẹ hơi ấm ra ngoài!',
             optA: { label: '🇩🇰 Âm d mềm (brød, mad)', ex: 'brød, mad, gade', words: ['brød', 'mad', 'sød', 'gade'] },
@@ -316,7 +316,7 @@ export function renderVanskeligeLydeVietnamesiskView(container, navigateFn, extr
             id: 'p_t_k_pust',
             badge: 'Trọng tâm 3',
             titleDa: '3. P / T / K med kraftigt pust vs. B / D / G',
-            titleVi: '3. Bật hơi mạnh P / T / K so với B / D / G — «Bài test tờ giấy»',
+            titleVi: '3. Bật hơi mạnh P / T / K so với B / D / G - «Bài test tờ giấy»',
             descDa: 'Vietnamesisk t og c/k har intet kraftigt luftpust (kun th- har pust), mens p næsten ikke bruges i starten af egne ord. Uden tydeligt pust hører danskere "pære, tale, kaffe" som "bære, dale, gaffe"!',
             descVi: 'Trong tiếng Việt, âm <strong>t</strong> và <strong>c/k</strong> không bật hơi mạnh (chỉ có <em>th</em> mới bật hơi!), còn <em>p</em> rất hiếm đứng đầu từ. Nhưng trong tiếng Đan Mạch, ranh giới giữa <strong>P, T, K</strong> và <strong>B, D, G</strong> nằm ở <strong>luồng hơi bật ra thật mạnh</strong>! Nếu bạn nói <em>kaffe</em> hoặc <em>tale</em> mà không bật hơi, người Đan Mạch sẽ nghe thành <em>gaffe</em> và <em>dale</em>!',
             optA: { label: '💨 Bật hơi thật mạnh: P, T, K', ex: 'pære, pande, tale, kaffe', words: ['pære', 'pande', 'tale', 'kaffe'] },
@@ -337,7 +337,7 @@ export function renderVanskeligeLydeVietnamesiskView(container, navigateFn, extr
                     <circle cx="80" cy="82" r="22" fill="none" stroke="#475569" stroke-width="3"/>
                     <ellipse cx="56" cy="84" rx="7" ry="5" fill="#38bdf8"/>
                     <line x1="16" y1="45" x2="16" y2="120" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
-                    <text x="108" y="75" fill="#7dd3fc" font-size="11" font-weight="bold">Không luồng gió — giấy đứng yên</text>
+                    <text x="108" y="75" fill="#7dd3fc" font-size="11" font-weight="bold">Không luồng gió - giấy đứng yên</text>
                     <text x="108" y="95" fill="#cbd5e1" font-size="11">bære • dale • gade</text>
                 </svg>`,
             minimalPairs: [
@@ -355,7 +355,7 @@ export function renderVanskeligeLydeVietnamesiskView(container, navigateFn, extr
             id: 'dansk_r',
             badge: 'Trọng tâm 4',
             titleDa: '4. Dansk svælg-R & smeltet slut-r',
-            titleVi: '4. Âm R từ cuống họng — Khác hẳn R/Z tiếng Việt',
+            titleVi: '4. Âm R từ cuống họng - Khác hẳn R/Z tiếng Việt',
             descDa: 'Nordvietnamesisk udtaler "r" som summende [z] foran tænderne, og sydvietnamesisk ruller med tungespidsen [ʐ]. Dansk for-R (rød, ris) laves dybt i svælget som en krage, mens slut-R (mor, spiser) smelter sammen med vokalen uden konsonant!',
             descVi: 'Ở miền Bắc Việt Nam, chữ <em>r</em> thường đọc giống <em>d/gi</em> (rung nhẹ [z] ở răng trước), còn miền Nam lại uốn đầu lưỡi lên vòm miệng. Nhưng <strong>R Đan Mạch ở đầu từ</strong> (<em>rød, ris</em>) phải phát ra từ <strong>cuống họng sâu bên trong</strong> (như tiếng quạ kêu hoặc súc miệng nhẹ, đầu lưỡi giữ yên bên dưới)! Còn <strong>R ở cuối từ</strong> (<em>mor, bror, spiser</em>) thì hòa tan thành nguyên âm mở, không rung lưỡi!',
             optA: { label: '🦅 R ở đầu từ (trong cuống họng: rød, ris)', ex: 'rød, ris, ret', words: ['rød', 'ris', 'ret', 'rugbrød'] },
@@ -425,12 +425,12 @@ export function renderVanskeligeLydeVietnamesiskView(container, navigateFn, extr
             id: 'l_vs_n',
             badge: 'Trọng tâm 6',
             titleDa: '6. L vs. N (Mundvigene mod næsen)',
-            titleVi: '6. L vs. N — Gió thổi qua hai khóe miệng vs. rung qua mũi',
+            titleVi: '6. L vs. N - Gió thổi qua hai khóe miệng vs. rung qua mũi',
             descDa: 'L-lyd: Tungespidsen er oppe, men luften suser frit ud af begge mundvige. N-lyd: Munden er helt lukket foran, og al luften presses ud igennem næsen. På dansk er forskellen afgørende: "læse" vs. "næse", "lys" vs. "nys".',
             descVi: 'Nhiều người học tiếng Việt (đặc biệt ở miền Bắc) rất dễ nhầm lẫn giữa <strong>L</strong> và <strong>N</strong>. Với <strong>âm L</strong>: đầu lưỡi chỉ chạm nhẹ vào một điểm nhỏ ngay sau răng cửa trên, hai bên mép lưỡi hạ xuống để <strong>luồng khí thổi tự do ra hai khóe miệng</strong> (đường mũi đóng kín). Với <strong>âm N</strong>: phần trước lưỡi ép rộng và <strong>đóng kín hoàn toàn khoang miệng phía trước</strong>, khiến 100% luồng hơi buộc phải đi lên và rung mạnh qua <strong>mũi</strong>. Trong tiếng Đan Mạch, nhầm L và N làm đổi nghĩa hoàn toàn (<em>læse</em> đọc ≠ <em>næse</em> mũi; <em>lys</em> ánh sáng ≠ <em>nys</em> hắt hơi).',
             optA: { label: '🌊 Âm L: gió thổi qua hai khóe miệng (đầu lưỡi sau răng trên)', ex: 'læse, lys, lave, lille', words: ['læse', 'lys', 'lave', 'lille'] },
             optB: { label: '🌸 Âm N: miệng đóng kín, hơi rung qua mũi', ex: 'næse, nys, nave, Nille', words: ['næse', 'nys', 'nave', 'Nille'] },
-            trickVi: '<strong>👃 Mẹo tự kiểm tra trong 1 giây — Bài test bịt mũi:</strong> Hãy dùng hai ngón tay <strong>bịt chặt hai lỗ mũi</strong> rồi phát âm kéo dài:<br>• Khi đọc <strong>«Lllll...»</strong>: luồng hơi thoát qua hai khóe miệng nên dù bịt mũi, âm thanh vẫn <strong>100% trong trẻo, không hề thay đổi</strong>!<br>• Khi đọc <strong>«Nnnnn...»</strong>: miệng đã bị lưỡi đóng kín, toàn bộ hơi phải đi qua mũi nên vừa bịt mũi là <strong>âm thanh lập tức bị nghẹt và tắt ngay</strong>!',
+            trickVi: '<strong>👃 Mẹo tự kiểm tra trong 1 giây - Bài test bịt mũi:</strong> Hãy dùng hai ngón tay <strong>bịt chặt hai lỗ mũi</strong> rồi phát âm kéo dài:<br>• Khi đọc <strong>«Lllll...»</strong>: luồng hơi thoát qua hai khóe miệng nên dù bịt mũi, âm thanh vẫn <strong>100% trong trẻo, không hề thay đổi</strong>!<br>• Khi đọc <strong>«Nnnnn...»</strong>: miệng đã bị lưỡi đóng kín, toàn bộ hơi phải đi qua mũi nên vừa bịt mũi là <strong>âm thanh lập tức bị nghẹt và tắt ngay</strong>!',
             diagTitleA: 'Âm L: đầu lưỡi chạm 1 điểm nhỏ • đường mũi đóng • hơi thoát tự do hai bên khóe miệng',
             diagTitleB: 'Âm N: lưỡi ép rộng đóng kín miệng phía trước • 100% hơi đi lên và rung qua mũi!',
             diagSvg: (isTargetA) => isTargetA ? `
@@ -453,7 +453,7 @@ export function renderVanskeligeLydeVietnamesiskView(container, navigateFn, extr
                     <path d="M 98 76 Q 112 36 174 22" fill="none" stroke="#f472b6" stroke-width="3.5" stroke-dasharray="5,3"/>
                     <polygon points="178,21 168,17 170,27" fill="#f472b6"/>
                     <text x="16" y="22" fill="#f472b6" font-size="11" font-weight="bold">Âm N: hơi đi lên qua mũi ⬆</text>
-                    <text x="16" y="142" fill="#fda4af" font-size="10">Miệng đóng kín — bịt mũi là tắt tiếng ngay!</text>
+                    <text x="16" y="142" fill="#fda4af" font-size="10">Miệng đóng kín - bịt mũi là tắt tiếng ngay!</text>
                 </svg>`,
             minimalPairs: [
                 { a: 'læse', b: 'næse', meanA: 'đọc sách (læse [l])', meanB: 'cái mũi (næse [n])', ctxA: 'Hun vil læse en bog.', ctxB: 'Puds din næse.' },
@@ -553,7 +553,7 @@ export function renderVanskeligeLydeVietnamesiskView(container, navigateFn, extr
         hero.innerHTML = `
             <div class="vlv-hero-kicker">${isDa ? '🇻🇳 Luyện phát âm chuyên sâu cho người Việt • Bước 2 (Trin 2)' : '🇻🇳 Luyện phát âm chuyên sâu cho người Việt • Bước 2'}</div>
             <h1>${modData.titleVi}</h1>
-            <p>${isDa ? `${modData.titleDa} — ` : ''}Hướng dẫn khẩu hình, bài tập nghe tương phản & thực hành micro</p>
+            <p>${isDa ? `${modData.titleDa} - ` : ''}Hướng dẫn khẩu hình, bài tập nghe tương phản & thực hành micro</p>
         `;
         viewContainer.appendChild(hero);
 
@@ -672,7 +672,7 @@ export function renderVanskeligeLydeVietnamesiskView(container, navigateFn, extr
                 const ok = pick === pair._target;
                 if (ok) pairScore++;
                 fbEl.innerHTML = `<div style="padding:0.75rem; border-radius:10px; font-weight:800; background:${ok ? 'rgba(34,197,94,0.2)' : 'rgba(239,68,68,0.2)'}; color:${ok ? '#4ade80' : '#f87171'};">
-                    ${ok ? `🎉 Chính xác! Đó là từ "${targetWord}".` : `❌ Chưa đúng — từ đúng là "${targetWord}".`}
+                    ${ok ? `🎉 Chính xác! Đó là từ "${targetWord}".` : `❌ Chưa đúng - từ đúng là "${targetWord}".`}
                 </div>`;
                 playAudio(targetWord, 0.75);
             }

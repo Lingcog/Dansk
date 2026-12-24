@@ -610,7 +610,7 @@ export function renderAdjectiveBridgeView(container, navigateFn, inheritedState 
                         </div>
                     </div>
 
-                    <!-- 2. Substantiv & Køn -->
+                    <!-- 2. Substantiv & køn -->
                     <div class="control-subgroup">
                         <span class="ctrl-legend">${getTranslation('adj_ctrl_noun_legend')}</span>
                         <div class="ctrl-btn-group">

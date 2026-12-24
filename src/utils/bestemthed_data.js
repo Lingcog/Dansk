@@ -12,12 +12,12 @@ export const BESTEMTHED_DA = {
   "bh_banner_item2_sub": "Bestemt form (-en/-et/-ene)",
 
   // --- Tabs ---
-  "bh_tab1_strong": "1. del: Reglen & Modellen",
+  "bh_tab1_strong": "1. del: Reglen & modellen",
   "bh_tab1_sub": "Fra ukendt til kendt",
   "bh_tab2_strong": "2. del: Korte historier",
   "bh_tab2_sub": "Tekstflow i praksis",
   "bh_tab3_strong": "3. del: Prøv selv",
-  "bh_tab3_sub": "Bygger & Puslespil",
+  "bh_tab3_sub": "Bygger & puslespil",
 
   // --- Part 1: Reglen & Modellen ---
   "bh_hero_title": "Hvorfor hedder det først \"en kat\" og bagefter \"katten\"?",
@@ -71,7 +71,7 @@ export const BESTEMTHED_DA = {
   "bh_goto_practice": "Gå til Prøv selv →",
 
   // --- Part 3: Prøv selv ---
-  "bh_p3_hero_title": "Prøv selv: Sætningsbygger & Puslespil",
+  "bh_p3_hero_title": "Prøv selv: Sætningsbygger & puslespil",
   "bh_p3_hero_desc": "Skab dine egne sætningspar eller saml puslespilsbrikker i den rigtige rækkefølge.",
   "bh_tab_builder": "Trin-for-trin bygger",
   "bh_tab_puzzle": "Puslespil: Rigtig rækkefølge",
@@ -103,7 +103,7 @@ export const BESTEMTHED_DA = {
   "artikler_done_title": "Flot gået!",
   "artikler_done_desc": "Du fik {score} ud af {total} rigtige.",
   "artikler_finish_btn": "Afslut",
-  "artikler_menu_title": "En kat / katten? (Artikler & Bestemthed)",
+  "artikler_menu_title": "En kat / katten? (Artikler & bestemthed)",
   "artikler_card_en_et": "En/et? (artikler)",
   "artikler_card_bestemthed": "En kat / katten? (bestemt og ubestemt)"
 };

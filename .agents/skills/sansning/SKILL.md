@@ -111,8 +111,10 @@ Hver hovedflade (`SansningFlade*View.js`) viser laboratoriet direkte uden redund
 ## 6. Visuelt designsystem (Nordisk skifer & petrol)
 
 - **Farvepalette:** Rolig mørk skifer (`#151a21` kort, `#1a212b` knapper, `rgba(203,213,225,0.14)` kanter), dæmpet petrol-accent (`#2b6e78` / `#3d8b96`) til primære handlingsknapper, varm rav/gul (`#fbbf24`) kun til opgavetags og fokusfelter, blød grøn (`#4ade80`) kun til korrekt svar / gennemført trin.
-- **Ingen Unicode-emojis** i ny/redigeret UI — brug monokrome inline-SVG'er (`stroke="currentColor"`).
+- **Ingen Unicode-emojis** i ny/redigeret UI - brug monokrome inline-SVG'er (`stroke="currentColor"`).
 - **Ingen duplikerede tællere eller oversigtskort** (ét klart trin/opgavenummer pr. visning).
+- **Stort begyndelsesbogstav (dansk retskrivning):** Brug aldrig engelsk Title Case i overskrifter, korttitler, faner, knapper eller diagram-labels. Kun det første ord i sætningen/overskriften og egennavne skrives med stort begyndelsesbogstav - aldrig efter `og`, `&`, `,` eller bindestreg (fx `Ordstilling & sætningsbygning`, ikke `Ordstilling & Sætningsbygning`).
+- **Ingen em-dash (`—`):** Brug aldrig lang tankestreg (`—`). Brug almindelig dansk bindestreg (`-`) med mellemrum omkring (` - `). Hvis bindestreg indgår i et regex-tegnfelt (`[...]`), skal den altid escapes som `\-` for ikke at danne et tegn-interval.
 
 ---
 

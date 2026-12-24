@@ -39,7 +39,7 @@ export function ensureVrimmelStandardStyles() {
         }
 
         /* Harmonisk standard for pegefelter (model: AarstiderVinterView .vinter-pin)
-           Ingen ikoner og ingen taleboble-trekant — kun ren rund cirkel + tal */
+           Ingen ikoner og ingen taleboble-trekant - kun ren rund cirkel + tal */
         .vrimmel-std-pins > button,
         .vrimmel-std-pin {
             transform: translate(-50%, -50%) !important;

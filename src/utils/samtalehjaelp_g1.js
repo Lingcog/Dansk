@@ -2,7 +2,7 @@ export const SAMTALEHJAELP_G1 = {
     en: {
         card_title: 'Conversation Aid',
         page_title: 'Conversation Aid',
-        page_subtitle: 'Build spoken sentences and speech acts step by step in the right order — for picture description, reasoned opinions, and personal experiences.',
+        page_subtitle: 'Build spoken sentences and speech acts step by step in the right order - for picture description, reasoned opinions, and personal experiences.',
 
         // Top document card ("Your spoken answer")
         doc_title: 'Your spoken answer',
@@ -34,7 +34,7 @@ export const SAMTALEHJAELP_G1 = {
         rev_q3_title: '3. Nuance and details',
         rev_q3_text: 'Have you elaborated with at least one extra detail (e.g. "som/der", "samtidig", or "på den ene side / på den anden side")?',
         rev_q4_title: '4. Tense (present vs. past)',
-        rev_q4_text: 'Do you use the present tense for picture descriptions and opinions — and the past tense when talking about your own childhood?',
+        rev_q4_text: 'Do you use the present tense for picture descriptions and opinions - and the past tense when talking about your own childhood?',
         rev_q5_title: '5. Say the answer out loud',
         rev_q5_text: 'Click "Listen to full answer", and then try saying the entire answer out loud without looking at the screen.',
 
@@ -55,10 +55,10 @@ export const SAMTALEHJAELP_G1 = {
         hint_erfaring_1_text: 'If you are talking about your children today, use the present tense ("spiller", "går til"). If you are talking about your childhood, use the past tense ("spillede", "lavede").',
         hint_erfaring_1_link: 'Practice past vs. present tense →',
         hint_erfaring_2_title: 'Start with a time expression',
-        hint_erfaring_2_text: 'Try "Da jeg var barn spillede jeg ..." — that way you demonstrate both past tense and solid V2 word order.',
+        hint_erfaring_2_text: 'Try "Da jeg var barn spillede jeg ..." - that way you demonstrate both past tense and solid V2 word order.',
 
         hint_dyn_reason_title: 'Add a reason',
-        hint_dyn_reason_text: 'Try expanding your next sentence in Step 4 with ", fordi ..." or ", men ..." — it elevates your answer at PD2.',
+        hint_dyn_reason_text: 'Try expanding your next sentence in Step 4 with ", fordi ..." or ", men ..." - it elevates your answer at PD2.',
         hint_dyn_reason_link: 'Practice conjunctions →',
         hint_dyn_jeg_title: 'Vary the start of your sentences',
         hint_dyn_jeg_text: 'Your last two sentences start with "Jeg". Try a V2 opening like "Derfor ...", "På den anden side ...", or "I fritiden ...".',
@@ -72,11 +72,11 @@ export const SAMTALEHJAELP_G1 = {
         flow_title: 'Build your sentence (speech act)',
         genre_label: 'Choose genre (PD2):',
         genre_beskriv_label: '1. Describe the picture',
-        genre_beskriv_tip: 'PD2 Part 2 · The examiner asks: "Vil du godt beskrive situationen på billedet?" — Start with an overview, tell who is in the picture, what they are doing, and what the mood is like.',
+        genre_beskriv_tip: 'PD2 Part 2 · The examiner asks: "Vil du godt beskrive situationen på billedet?" - Start with an overview, tell who is in the picture, what they are doing, and what the mood is like.',
         genre_mening_label: '2. Express your opinion on the situation (general question)',
-        genre_mening_tip: 'PD2 Part 2 · The examiner asks: "Synes du, det er en god idé, at ...? Hvorfor / hvorfor ikke?" — Express your opinion clearly, give a reason with "fordi", and optionally add nuance with "på den ene side / på den anden side".',
+        genre_mening_tip: 'PD2 Part 2 · The examiner asks: "Synes du, det er en god idé, at ...? Hvorfor / hvorfor ikke?" - Express your opinion clearly, give a reason with "fordi", and optionally add nuance with "på den ene side / på den anden side".',
         genre_erfaring_label: '3. Tell a bit about your own experiences',
-        genre_erfaring_tip: 'PD2 Part 2 · The examiner asks: "Har du selv børn? Hvad laver de i fritiden?" or "Hvad lavede du selv i fritiden, da du var barn?" — Use the present tense about today or the past tense about your childhood.',
+        genre_erfaring_tip: 'PD2 Part 2 · The examiner asks: "Har du selv børn? Hvad laver de i fritiden?" or "Hvad lavede du selv i fritiden, da du var barn?" - Use the present tense about today or the past tense about your childhood.',
 
         // Speech-act category labels
         cat_overblik: 'Overview / Place (V2)',
@@ -128,7 +128,7 @@ export const SAMTALEHJAELP_G1 = {
     de: {
         card_title: 'Gesprächshilfe',
         page_title: 'Gesprächshilfe',
-        page_subtitle: 'Baue mündliche Sätze und Sprechakte Schritt für Schritt in der richtigen Reihenfolge — für Bildbeschreibung, begründete Meinungen und eigene Erfahrungen.',
+        page_subtitle: 'Baue mündliche Sätze und Sprechakte Schritt für Schritt in der richtigen Reihenfolge - für Bildbeschreibung, begründete Meinungen und eigene Erfahrungen.',
 
         // Top document card ("Deine mündliche Antwort")
         doc_title: 'Deine mündliche Antwort',
@@ -160,7 +160,7 @@ export const SAMTALEHJAELP_G1 = {
         rev_q3_title: '3. Differenzierung und Details',
         rev_q3_text: 'Hast du mit mindestens einem zusätzlichen Detail erweitert (z. B. "som/der", "samtidig" oder "på den ene side / på den anden side")?',
         rev_q4_title: '4. Zeitform (Präsens vs. Präteritum)',
-        rev_q4_text: 'Verwendest du Präsens für Bildbeschreibung und Meinungen — und Präteritum, wenn du von deiner eigenen Kindheit erzählst?',
+        rev_q4_text: 'Verwendest du Präsens für Bildbeschreibung und Meinungen - und Präteritum, wenn du von deiner eigenen Kindheit erzählst?',
         rev_q5_title: '5. Antwort laut aussprechen',
         rev_q5_text: 'Klicke auf „Ganze Antwort anhören“ und versuche danach, die ganze Antwort laut zu sagen, ohne auf den Bildschirm zu schauen.',
 
@@ -181,10 +181,10 @@ export const SAMTALEHJAELP_G1 = {
         hint_erfaring_1_text: 'Erzählst du von deinen Kindern heute, verwende Präsens ("spiller", "går til"). Erzählst du von deiner Kindheit, verwende Präteritum ("spillede", "lavede").',
         hint_erfaring_1_link: 'Präteritum vs. Präsens üben →',
         hint_erfaring_2_title: 'Mit Zeitausdruck beginnen',
-        hint_erfaring_2_text: 'Probiere "Da jeg var barn spillede jeg ..." — so zeigst du sowohl Präteritum als auch sichere V2-Wortstellung.',
+        hint_erfaring_2_text: 'Probiere "Da jeg var barn spillede jeg ..." - so zeigst du sowohl Präteritum als auch sichere V2-Wortstellung.',
 
         hint_dyn_reason_title: 'Eine Begründung hinzufügen',
-        hint_dyn_reason_text: 'Versuche, deinen nächsten Satz in Schritt 4 mit ", fordi ..." oder ", men ..." zu erweitern — das wertet deine Antwort bei PD2 auf.',
+        hint_dyn_reason_text: 'Versuche, deinen nächsten Satz in Schritt 4 mit ", fordi ..." oder ", men ..." zu erweitern - das wertet deine Antwort bei PD2 auf.',
         hint_dyn_reason_link: 'Konjunktionen üben →',
         hint_dyn_jeg_title: 'Satzanfänge variieren',
         hint_dyn_jeg_text: 'Deine letzten beiden Sätze beginnen mit "Jeg". Probiere einen V2-Anfang wie "Derfor ...", "På den anden side ..." oder "I fritiden ...".',
@@ -198,11 +198,11 @@ export const SAMTALEHJAELP_G1 = {
         flow_title: 'Baue deinen Satz (Sprechakt)',
         genre_label: 'Genre wählen (PD2):',
         genre_beskriv_label: '1. Bild beschreiben',
-        genre_beskriv_tip: 'PD2 Teil 2 · Die prüfende Person fragt: "Vil du godt beskrive situationen på billedet?" — Beginne mit einem Überblick, erzähle, wer auf dem Bild ist, was sie machen und wie die Stimmung ist.',
+        genre_beskriv_tip: 'PD2 Teil 2 · Die prüfende Person fragt: "Vil du godt beskrive situationen på billedet?" - Beginne mit einem Überblick, erzähle, wer auf dem Bild ist, was sie machen und wie die Stimmung ist.',
         genre_mening_label: '2. Eigene Meinung zur Situation äußern (allgemeine Frage)',
-        genre_mening_tip: 'PD2 Teil 2 · Die prüfende Person fragt: "Synes du, det er en god idé, at ...? Hvorfor / hvorfor ikke?" — Äußere deine Meinung deutlich, begründe mit "fordi" und differenziere ggf. mit "på den ene side / på den anden side".',
+        genre_mening_tip: 'PD2 Teil 2 · Die prüfende Person fragt: "Synes du, det er en god idé, at ...? Hvorfor / hvorfor ikke?" - Äußere deine Meinung deutlich, begründe mit "fordi" und differenziere ggf. mit "på den ene side / på den anden side".',
         genre_erfaring_label: '3. Etwas über eigene Erfahrungen erzählen',
-        genre_erfaring_tip: 'PD2 Teil 2 · Die prüfende Person fragt: "Har du selv børn? Hvad laver de i fritiden?" oder "Hvad lavede du selv i fritiden, da du var barn?" — Verwende Präsens für heute oder Präteritum für deine Kindheit.',
+        genre_erfaring_tip: 'PD2 Teil 2 · Die prüfende Person fragt: "Har du selv børn? Hvad laver de i fritiden?" oder "Hvad lavede du selv i fritiden, da du var barn?" - Verwende Präsens für heute oder Präteritum für deine Kindheit.',
 
         // Speech-act category labels
         cat_overblik: 'Überblick / Ort (V2)',
@@ -241,7 +241,7 @@ export const SAMTALEHJAELP_G1 = {
         lbl_place3_subj: 'Position 3 (Subjekt):',
         ph_obj: 'Eigenes Detail schreiben...',
         step4_title: 'Satz begründen oder erweitern (optional)',
-        ext_tab_conj: 'Begründung & Kontrast (fordi / men)',
+        ext_tab_conj: 'Begründung & kontrast (fordi / men)',
         ext_tab_rel: 'Erweiterung (som / der)',
         ext_none: 'Keine Erweiterung',
         ph_ext: 'Z. B. , fordi ...',
@@ -254,7 +254,7 @@ export const SAMTALEHJAELP_G1 = {
     es: {
         card_title: 'Ayuda para conversar',
         page_title: 'Ayuda para conversar',
-        page_subtitle: 'Construye frases orales y actos de habla paso a paso en el orden correcto — para describir imágenes, expresar opiniones fundamentadas y contar experiencias propias.',
+        page_subtitle: 'Construye frases orales y actos de habla paso a paso en el orden correcto - para describir imágenes, expresar opiniones fundamentadas y contar experiencias propias.',
 
         // Top document card ("Tu respuesta oral")
         doc_title: 'Tu respuesta oral',
@@ -286,7 +286,7 @@ export const SAMTALEHJAELP_G1 = {
         rev_q3_title: '3. Matices y detalles',
         rev_q3_text: '¿Has ampliado con al menos un detalle extra (p. ej. "som/der", "samtidig" o "på den ene side / på den anden side")?',
         rev_q4_title: '4. Tiempo verbal (presente vs. pasado)',
-        rev_q4_text: '¿Usas presente para describir la imagen y dar opiniones — y pasado si cuentas algo de tu propia infancia?',
+        rev_q4_text: '¿Usas presente para describir la imagen y dar opiniones - y pasado si cuentas algo de tu propia infancia?',
         rev_q5_title: '5. Di la respuesta en voz alta',
         rev_q5_text: 'Pulsa "Escuchar toda la respuesta" e intenta después decir toda la respuesta en voz alta sin mirar la pantalla.',
 
@@ -307,10 +307,10 @@ export const SAMTALEHJAELP_G1 = {
         hint_erfaring_1_text: 'Si hablas de tus hijos hoy, usa presente ("spiller", "går til"). Si hablas de tu infancia, usa pasado ("spillede", "lavede").',
         hint_erfaring_1_link: 'Practica pasado vs. presente →',
         hint_erfaring_2_title: 'Empieza con una expresión de tiempo',
-        hint_erfaring_2_text: 'Prueba "Da jeg var barn spillede jeg ..." — así demuestras tanto pasado como un orden V2 seguro.',
+        hint_erfaring_2_text: 'Prueba "Da jeg var barn spillede jeg ..." - así demuestras tanto pasado como un orden V2 seguro.',
 
         hint_dyn_reason_title: 'Añade una justificación',
-        hint_dyn_reason_text: 'Intenta ampliar tu siguiente frase en el Paso 4 con ", fordi ..." o ", men ..." — esto eleva el nivel de tu respuesta en el PD2.',
+        hint_dyn_reason_text: 'Intenta ampliar tu siguiente frase en el Paso 4 con ", fordi ..." o ", men ..." - esto eleva el nivel de tu respuesta en el PD2.',
         hint_dyn_reason_link: 'Practica conjunciones →',
         hint_dyn_jeg_title: 'Varía el inicio de tus frases',
         hint_dyn_jeg_text: 'Tus últimas dos frases empiezan con "Jeg". Prueba un inicio V2 como "Derfor ...", "På den anden side ..." o "I fritiden ...".',
@@ -324,11 +324,11 @@ export const SAMTALEHJAELP_G1 = {
         flow_title: 'Construye tu frase (acto de habla)',
         genre_label: 'Elige género (PD2):',
         genre_beskriv_label: '1. Describe la imagen',
-        genre_beskriv_tip: 'PD2 Parte 2 · El examinador pregunta: "Vil du godt beskrive situationen på billedet?" — Empieza con una visión general, di quién está en la imagen, qué están haciendo y cómo es el ambiente.',
+        genre_beskriv_tip: 'PD2 Parte 2 · El examinador pregunta: "Vil du godt beskrive situationen på billedet?" - Empieza con una visión general, di quién está en la imagen, qué están haciendo y cómo es el ambiente.',
         genre_mening_label: '2. Expresa tu opinión sobre la situación (pregunta general)',
-        genre_mening_tip: 'PD2 Parte 2 · El examinador pregunta: "Synes du, det er en god idé, at ...? Hvorfor / hvorfor ikke?" — Expresa tu postura con claridad, justifica con "fordi" y matiza si quieres con "på den ene side / på den anden side".',
+        genre_mening_tip: 'PD2 Parte 2 · El examinador pregunta: "Synes du, det er en god idé, at ...? Hvorfor / hvorfor ikke?" - Expresa tu postura con claridad, justifica con "fordi" y matiza si quieres con "på den ene side / på den anden side".',
         genre_erfaring_label: '3. Cuenta un poco sobre tus propias experiencias',
-        genre_erfaring_tip: 'PD2 Parte 2 · El examinador pregunta: "Har du selv børn? Hvad laver de i fritiden?" o "Hvad lavede du selv i fritiden, da du var barn?" — Usa presente para hoy o pasado para tu infancia.',
+        genre_erfaring_tip: 'PD2 Parte 2 · El examinador pregunta: "Har du selv børn? Hvad laver de i fritiden?" o "Hvad lavede du selv i fritiden, da du var barn?" - Usa presente para hoy o pasado para tu infancia.',
 
         // Speech-act category labels
         cat_overblik: 'Visión general / Lugar (V2)',
@@ -380,7 +380,7 @@ export const SAMTALEHJAELP_G1 = {
     pt: {
         card_title: 'Ajuda para conversação',
         page_title: 'Ajuda para conversação',
-        page_subtitle: 'Construa frases orais e atos de fala passo a passo na ordem certa — para descrição de imagens, opiniões fundamentadas e experiências próprias.',
+        page_subtitle: 'Construa frases orais e atos de fala passo a passo na ordem certa - para descrição de imagens, opiniões fundamentadas e experiências próprias.',
 
         // Top document card ("A sua resposta oral")
         doc_title: 'A sua resposta oral',
@@ -412,7 +412,7 @@ export const SAMTALEHJAELP_G1 = {
         rev_q3_title: '3. Nuance e detalhes',
         rev_q3_text: 'Desenvolveu com pelo menos um detalhe extra (ex. "som/der", "samtidig" ou "på den ene side / på den anden side")?',
         rev_q4_title: '4. Tempo verbal (presente vs. passado)',
-        rev_q4_text: 'Usa o presente para descrição de imagens e opiniões — e o passado se estiver a falar da sua própria infância?',
+        rev_q4_text: 'Usa o presente para descrição de imagens e opiniões - e o passado se estiver a falar da sua própria infância?',
         rev_q5_title: '5. Diga a resposta em voz alta',
         rev_q5_text: 'Clique em "Ouvir toda a resposta" e depois tente dizer toda a resposta em voz alta sem olhar para o ecrã.',
 
@@ -433,10 +433,10 @@ export const SAMTALEHJAELP_G1 = {
         hint_erfaring_1_text: 'Se fala dos seus filhos hoje, use o presente ("spiller", "går til"). Se fala da sua infância, use o passado ("spillede", "lavede").',
         hint_erfaring_1_link: 'Praticar passado vs. presente →',
         hint_erfaring_2_title: 'Comece com uma expressão de tempo',
-        hint_erfaring_2_text: 'Experimente "Da jeg var barn spillede jeg ..." — assim mostra tanto o passado como uma ordem V2 segura.',
+        hint_erfaring_2_text: 'Experimente "Da jeg var barn spillede jeg ..." - assim mostra tanto o passado como uma ordem V2 segura.',
 
         hint_dyn_reason_title: 'Adicione uma justificação',
-        hint_dyn_reason_text: 'Tente expandir a sua próxima frase no Passo 4 com ", fordi ..." ou ", men ..." — isso eleva a sua resposta no PD2.',
+        hint_dyn_reason_text: 'Tente expandir a sua próxima frase no Passo 4 com ", fordi ..." ou ", men ..." - isso eleva a sua resposta no PD2.',
         hint_dyn_reason_link: 'Praticar conjunções →',
         hint_dyn_jeg_title: 'Varie o início das suas frases',
         hint_dyn_jeg_text: 'As suas últimas duas frases começam com "Jeg". Experimente um início V2 como "Derfor ...", "På den anden side ..." ou "I fritiden ...".',
@@ -450,11 +450,11 @@ export const SAMTALEHJAELP_G1 = {
         flow_title: 'Construa a sua frase (ato de fala)',
         genre_label: 'Escolha o género (PD2):',
         genre_beskriv_label: '1. Descreva a imagem',
-        genre_beskriv_tip: 'PD2 Parte 2 · O examinador pergunta: "Vil du godt beskrive situationen på billedet?" — Comece com uma visão geral, diga quem está na imagem, o que estão a fazer e como está o ambiente.',
+        genre_beskriv_tip: 'PD2 Parte 2 · O examinador pergunta: "Vil du godt beskrive situationen på billedet?" - Comece com uma visão geral, diga quem está na imagem, o que estão a fazer e como está o ambiente.',
         genre_mening_label: '2. Expresse a sua opinião sobre a situação (pergunta geral)',
-        genre_mening_tip: 'PD2 Parte 2 · O examinador pergunta: "Synes du, det er en god idé, at ...? Hvorfor / hvorfor ikke?" — Expresse a sua posição com clareza, justifique com "fordi" e, se quiser, dê nuance com "på den ene side / på den anden side".',
+        genre_mening_tip: 'PD2 Parte 2 · O examinador pergunta: "Synes du, det er en god idé, at ...? Hvorfor / hvorfor ikke?" - Expresse a sua posição com clareza, justifique com "fordi" e, se quiser, dê nuance com "på den ene side / på den anden side".',
         genre_erfaring_label: '3. Conte um pouco sobre as suas próprias experiências',
-        genre_erfaring_tip: 'PD2 Parte 2 · O examinador pergunta: "Har du selv børn? Hvad laver de i fritiden?" ou "Hvad lavede du selv i fritiden, da du var barn?" — Use o presente sobre hoje ou o passado sobre a sua infância.',
+        genre_erfaring_tip: 'PD2 Parte 2 · O examinador pergunta: "Har du selv børn? Hvad laver de i fritiden?" ou "Hvad lavede du selv i fritiden, da du var barn?" - Use o presente sobre hoje ou o passado sobre a sua infância.',
 
         // Speech-act category labels
         cat_overblik: 'Visão geral / Lugar (V2)',

@@ -135,7 +135,7 @@ export function renderSansningAdjektivBestemthedView(container, navigateFn, extr
     topBar.className = 'ss-top-bar';
     const backBtn = document.createElement('button');
     backBtn.className = 'ss-back-btn';
-    backBtn.innerHTML = `← Tilbage til Hovedflade 1 (Substans & Bestemthed)`;
+    backBtn.innerHTML = `← Tilbage til Hovedflade 1 (Substans & bestemthed)`;
     backBtn.onclick = () => navigateFn('sansning_flade1');
     topBar.appendChild(backBtn);
 
@@ -197,7 +197,7 @@ export function renderSansningAdjektivBestemthedView(container, navigateFn, extr
             wedges: [
                 { adj: 'ny / nyt / nye', phrase: 'En ny bil • Et nyt hus • Nye biler' }
             ],
-            rule: 'I ubestemt form står "en / et" allerede foran — her kiler adjektivet sig bare ind imellem og retter sig efter kønnet (ny / nyt / nye).'
+            rule: 'I ubestemt form står "en / et" allerede foran - her kiler adjektivet sig bare ind imellem og retter sig efter kønnet (ny / nyt / nye).'
         }
     ];
 
@@ -207,7 +207,7 @@ export function renderSansningAdjektivBestemthedView(container, navigateFn, extr
         { q: '3. Uden adjektiv: "Mads drikker af ___." (bestemt form af "en kop")', opts: ['koppen', 'den kop', 'en kop'], ans: 'koppen', exp: 'Uden adjektiv hænger "-en" bag på substantivet: "koppen".' },
         { q: '4. Med adjektiv-kile: "Mads drikker af ___." (bestemt form med "varm")', opts: ['den varme kop', 'den varme koppen', 'den varm kop'], ans: 'den varme kop', exp: 'Adjektiv-kilen skubber "-en" frem som "den", adjektivet får "-e" (varme), og "kop" står nøgent.' },
         { q: '5. Flertal med adjektiv-kile: "Vi kigger på ___ i havnen." (bestemt flertal med "stor")', opts: ['de store skibe', 'de store skibene', 'det store skibe'], ans: 'de store skibe', exp: 'I bestemt flertal med adjektiv rykker "-ne" frem som "de", og "skibe" mister "-ne": "de store skibe".' },
-        { q: '6. Hvilken sætning er 100% korrekt dansk?', opts: ['Den nye bil kører hurtigt.', 'Den nye bilen kører hurtigt.', 'Nye bilen kører hurtigt.'], ans: 'Den nye bil kører hurtigt.', exp: 'Dansk har ikke dobbelt bestemthed (*den nye bilen) — når "Den" står foran, står "bil" uden "-en".' },
+        { q: '6. Hvilken sætning er 100% korrekt dansk?', opts: ['Den nye bil kører hurtigt.', 'Den nye bilen kører hurtigt.', 'Nye bilen kører hurtigt.'], ans: 'Den nye bil kører hurtigt.', exp: 'Dansk har ikke dobbelt bestemthed (*den nye bilen) - når "Den" står foran, står "bil" uden "-en".' },
         { q: '7. Ubestemt t-ord med adjektiv: "De har købt ___ på Fyn."', opts: ['et gammelt hus', 'det gamle huset', 'et gamle hus'], ans: 'et gammelt hus', exp: 'Efter ubestemt "et" får adjektivet "-t" (men gammel -> gammelt): "et gammelt hus".' },
         { q: '8. Bestemt t-ord med adjektiv: "Nu bor de i ___ på Fyn."', opts: ['det gamle hus', 'det gammelt hus', 'det gamle huset'], ans: 'det gamle hus', exp: 'Efter bestemt "det" får adjektivet altid "-e" (gamle), og substantivet står uden "-et": "det gamle hus".' },
         { q: '9. Bestemt n-ord med adjektiv: "Har du talt med ___?"', opts: ['den venlige lærer', 'den venlig lærer', 'den venlige læreren'], ans: 'den venlige lærer', exp: 'Efter "den" får adjektivet "-e" (venlige), og "lærer" står uden "-en".' },
@@ -269,7 +269,7 @@ export function renderSansningAdjektivBestemthedView(container, navigateFn, extr
                 <div class="ss-card">
                     <h2 style="margin:0 0 0.5rem; font-size:1.35rem; color:#ffffff;">Den Gyldne Lov: Én sætning har kun ÉT bestemtheds-anker!</h2>
                     <p style="margin:0 0 1.1rem; color:#FFC9CD; font-size:0.92rem;">
-                        I modsætning til svensk og norsk (hvor man siger <em>"det röda huset"</em>) har dansk <strong>kun ét bestemtheds-anker</strong>. Ankeret sidder enten <strong>bagpå</strong> eller <strong>foran</strong> — aldrig begge steder samtidig:
+                        I modsætning til svensk og norsk (hvor man siger <em>"det röda huset"</em>) har dansk <strong>kun ét bestemtheds-anker</strong>. Ankeret sidder enten <strong>bagpå</strong> eller <strong>foran</strong> - aldrig begge steder samtidig:
                     </p>
                     <div class="ss-grid-2">
                         <div class="ss-pair-card" style="border-color:#38bdf8;">
@@ -300,7 +300,7 @@ export function renderSansningAdjektivBestemthedView(container, navigateFn, extr
                     <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.75rem; margin-bottom:1rem;">
                         <div>
                             <h2 style="margin:0; font-size:1.3rem; color:#ffffff;">Træningsværksted: Baghængt anker eller Adjektiv-kile?</h2>
-                            <p style="margin:0.2rem 0 0; color:#FFC9CD; font-size:0.88rem;">Husk: Kun ét bestemtheds-anker — enten bagpå (huset) eller foran (det røde hus)!</p>
+                            <p style="margin:0.2rem 0 0; color:#FFC9CD; font-size:0.88rem;">Husk: Kun ét bestemtheds-anker - enten bagpå (huset) eller foran (det røde hus)!</p>
                         </div>
                         <div style="background:#4A040B; border:1.5px solid #38bdf8; padding:0.45rem 0.9rem; border-radius:999px; font-weight:900; color:#7dd3fc;">
                             Score: ${solvedCount} / ${quizItems.length}

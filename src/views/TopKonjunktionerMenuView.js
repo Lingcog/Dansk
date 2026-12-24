@@ -361,7 +361,7 @@ export function renderTopKonjunktionerMenuView(container, navigateFn) {
     const sec1Header = document.createElement('div');
     sec1Header.className = 'hub-section-header';
     sec1Header.innerHTML = `
-        <h2 class="hub-section-title">${renderDsIcon('bridge', '', { size: 22 })} <span>1. De 4 Konjunktions-Familier & Tekstflow</span></h2>
+        <h2 class="hub-section-title">${renderDsIcon('bridge', '', { size: 22 })} <span>1. De 4 Konjunktions-Familier & tekstflow</span></h2>
         <p class="hub-section-subtitle">Hvert bindeord præsenteres kun ét sted efter sin grammatiske familie (sideordnende helsætningskonjunktioner vs. underordnende ledsætningskonjunktioner).</p>
     `;
     viewContainer.appendChild(sec1Header);
@@ -405,14 +405,14 @@ export function renderTopKonjunktionerMenuView(container, navigateFn) {
             badge: 'Felt 4 • Tankeboblen ("at" & "om")',
             icon: 'thought',
             img: 'assets/konjunktioner_at_vrimmel.jpg',
-            title: '4. Indholds-konjunktioner & Infinitiv ("at" og "om")',
+            title: '4. Indholds-konjunktioner & infinitiv ("at" og "om")',
             desc: 'Mestr forskellen på "at" (fakta/tankeboble) og "om" (tvivl/spørgsmål) samt alle 5 sætningskonstruktioner med "at" (for at, ved at, uden at).',
             btnText: 'Åbn Felt 4 ("at" & "om") →',
             action: () => navigateFn('konjunktioner_at', { from: 'top_konjunktioner' })
         },
         {
             id: 'konj_felt_5_tekstflow',
-            badge: 'Felt 5 • Helhed & Tekstbygning',
+            badge: 'Felt 5 • Helhed & tekstbygning',
             icon: 'compass',
             img: 'assets/tekstens_trafik_vrimmel.jpg',
             title: '5. Tekstens trafik og tekstflow',
@@ -451,7 +451,7 @@ export function renderTopKonjunktionerMenuView(container, navigateFn) {
     const sec2Header = document.createElement('div');
     sec2Header.className = 'hub-section-header';
     sec2Header.innerHTML = `
-        <h2 class="hub-section-title">${renderDsIcon('zap', '', { size: 22 })} <span>2. Tværgående Ordstillings-Dueller (Konjunktion vs. Adverbium & Tvillinger)</span></h2>
+        <h2 class="hub-section-title">${renderDsIcon('zap', '', { size: 22 })} <span>2. Tværgående Ordstillings-Dueller (Konjunktion vs. Adverbium & tvillinger)</span></h2>
         <p class="hub-section-subtitle">Kompakte kontrast-værksteder uden vrimlebilleder: Træn direkte forskellen på konjunktioner og adverbier, der ligner hinanden i betydning eller stavning, men kræver vidt forskellig ordstilling.</p>
     `;
     viewContainer.appendChild(sec2Header);
@@ -461,7 +461,7 @@ export function renderTopKonjunktionerMenuView(container, navigateFn) {
 
     const duels = [
         {
-            badge: 'Duel 1 • Årsag & Virkning',
+            badge: 'Duel 1 • Årsag & virkning',
             icon: 'zap',
             title: '"fordi" vs. "derfor" (og "for" / "så")',
             formula: 'fordi + Subjekt + ikke + Verbum  ↔  Derfor + Verbum + Subjekt',
@@ -470,7 +470,7 @@ export function renderTopKonjunktionerMenuView(container, navigateFn) {
             action: () => navigateFn('konjunktioner_fordi_derfor', { tab: 'kognitiv', from: 'top_konjunktioner' })
         },
         {
-            badge: 'Duel 2 • Modstand & Gennembrud',
+            badge: 'Duel 2 • Modstand & gennembrud',
             icon: 'prohibited',
             title: '"selvom" vs. "alligevel" (og "men")',
             formula: 'Selvom + Subjekt + ikke + Verbum  ↔  Alligevel + Verbum + Subjekt',
@@ -479,7 +479,7 @@ export function renderTopKonjunktionerMenuView(container, navigateFn) {
             action: () => navigateFn('konjunktioner_selvom_alligevel', { tab: 'kognitiv', from: 'top_konjunktioner' })
         },
         {
-            badge: 'Duel 3 • Fortid vs. Vane & Fremtid',
+            badge: 'Duel 3 • Fortid vs. Vane & fremtid',
             icon: 'pointInTime',
             title: '"da" vs. "når"',
             formula: 'da = 1 gang i fortiden (Tegnestift)  ↔  når = hver gang / fremtid (Cirkel)',

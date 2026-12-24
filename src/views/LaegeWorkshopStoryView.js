@@ -57,7 +57,7 @@ export function renderLaegeWorkshopStoryView(container, navigateFn) {
     subTitle.style.margin = '0 auto';
     subTitle.style.maxWidth = '700px';
     subTitle.textContent = isEn
-        ? 'Series: Illness & Job (Part 1 of 4) • Pronunciation and lenition training for D, R, and G without puzzles'
+        ? 'Series: Illness & job (Part 1 of 4) • Pronunciation and lenition training for D, R, and G without puzzles'
         : 'Serie: Sygdom & job (Del 1 af 4) • Træning i udtale og lenisering af D, R og G uden puslespil';
     headerDiv.appendChild(subTitle);
 
@@ -400,7 +400,7 @@ export function renderLaegeWorkshopStoryView(container, navigateFn) {
 
             const backToDialogerBtn = document.createElement('button');
             backToDialogerBtn.className = 'gemini-btn';
-            backToDialogerBtn.textContent = isEn ? '← Back to Illness & Job' : '← Tilbage til Sygdom & job';
+            backToDialogerBtn.textContent = isEn ? '← Back to Illness & job' : '← Tilbage til Sygdom & job';
             backToDialogerBtn.onclick = () => navigateFn('dialoger_sygdom_job');
 
             const restartBtn = document.createElement('button');
@@ -736,7 +736,7 @@ export function renderLaegeWorkshopStoryView(container, navigateFn) {
         container.appendChild(pronCont);
     }
 
-    // Initialize View — vis altid velkomstboksen ved tryk på fladen
+    // Initialize View - vis altid velkomstboksen ved tryk på fladen
     initStoryData(userName);
     renderStartScreen();
     attachArbejdeEmojiCleaner(viewContainer);

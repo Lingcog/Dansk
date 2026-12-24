@@ -1442,7 +1442,7 @@ export function renderAdverbierGradView(container, navigateFn, extraData = {}) {
             border-color: var(--adv-primary, #3B82F6);
         }
 
-        /* Streamlined Inspector Mode (Grad & Intensitet) */
+        /* Streamlined Inspector Mode (Grad & intensitet) */
         .vrimmel-inspector.is-streamlined {
             display: flex;
             flex-direction: column;
@@ -1694,7 +1694,7 @@ export function renderAdverbierGradView(container, navigateFn, extraData = {}) {
             background: var(--adv-primary-hover, #1D4ED8);
         }
 
-        /* Tab 2: Aha-værkstedet (Intensitetsskalaen & Meget vs. For) */
+        /* Tab 2: Aha-værkstedet (Intensitetsskalaen & meget vs. For) */
         .vaerksted-container {
             background: var(--adv-surface, #0A192F);
             border-radius: 20px;
@@ -2994,7 +2994,7 @@ export function renderAdverbierGradView(container, navigateFn, extraData = {}) {
                     </div>
                 </div>
 
-                <!-- Visuelt hjælpemiddel: Skala & Måleramme -->
+                <!-- Visuelt hjælpemiddel: Skala & måleramme -->
                 <div class="grad-meter-box">
                     <div class="meter-label-row">
                         <span><strong>Skala:</strong> ${item.levelPercent}% (${item.meaning})</span>
@@ -3007,7 +3007,7 @@ export function renderAdverbierGradView(container, navigateFn, extraData = {}) {
                     </div>
                 </div>
 
-                <!-- Scene og Replik fra torvet -->
+                <!-- Scene og replik fra torvet -->
                 <div class="streamlined-speech-box ${isExceeded ? 'speech-exceeded' : ''}">
                     <div class="streamlined-scene-context">
                         ${renderDsIcon('user', '', { size: 14 })} ${sceneContext}:
@@ -3022,7 +3022,7 @@ export function renderAdverbierGradView(container, navigateFn, extraData = {}) {
                     </div>
                 </div>
 
-                <!-- Bundrække: Huskeregel & Navigation -->
+                <!-- Bundrække: Huskeregel & navigation -->
                 <div class="streamlined-footer-row">
                     <div class="streamlined-rule-hint">
                         ${renderDsIcon('lightbulb', '', { size: 16 })}

@@ -169,7 +169,7 @@ export function renderMitHverdagslivMenuView(container, navigateFn) {
     const hero = document.createElement('div');
     hero.className = 'hub-hero';
     hero.innerHTML = `
-        <div class="hub-badge">${getTranslation('mit_hverdagsliv_badge', '🏡 Vrimlebilleder & Scenarier')}</div>
+        <div class="hub-badge">${getTranslation('mit_hverdagsliv_badge', '🏡 Vrimlebilleder & scenarier')}</div>
         <h1 style="margin-top: 0.8rem;">${getTranslation('mit_hverdagsliv_title', 'Mit hverdagsliv')}</h1>
         <p>${getTranslation('mit_hverdagsliv_desc', 'Udforsk forskellige emner og scenarier fra hverdagslivet gennem interaktive vrimlebilleder.')}</p>
     `;
@@ -219,10 +219,10 @@ export function renderMitHverdagslivMenuView(container, navigateFn) {
         },
         {
             id: 'mit_hverdagsliv_sprogskole',
-            badge: 'Scenarie 5 • Mindmap & Mundtlig prøve',
+            badge: 'Scenarie 5 • Mindmap & mundtlig prøve',
             icon: ARBEJDE_ICONS.book,
             title: 'Min sprogskole',
-            desc: 'Lær 24 centrale ord om sprogskole/by, dage/tid, kursister/lærer, aktiviteter, pauser og transport — med skrivehjælp, mindmap og udtaletræning.',
+            desc: 'Lær 24 centrale ord om sprogskole/by, dage/tid, kursister/lærer, aktiviteter, pauser og transport - med skrivehjælp, mindmap og udtaletræning.',
             btnText: 'Åbn Min sprogskole ➔',
             img: 'assets/min_sprogskole_vrimmel.jpg',
             accent: '#38bdf8'
@@ -549,7 +549,7 @@ export function renderMitHverdagslivArbejdeView(container, navigateFn, extraData
         },
         {
             id: 'mit_hverdagsliv_arbejde_koekken',
-            badge: stripArbejdeEmojis(getTranslation('arbejde_koekken_badge', 'Arbejdsplads 2 · Storkøkken & Kantine')),
+            badge: stripArbejdeEmojis(getTranslation('arbejde_koekken_badge', 'Arbejdsplads 2 · Storkøkken & kantine')),
             icon: ARBEJDE_ICONS.utensils,
             title: stripArbejdeEmojis(getTranslation('arbejde_koekken_title', 'Som køkkenassistent')),
             desc: stripArbejdeEmojis(getTranslation('arbejde_koekken_desc', 'Arbejd i et dansk storkøkken og kantine: Lær 32 vigtige ord om fødevaresikkerhed, hygiejne, køkkenudstyr og opvask, læs 4 historier med klikbare ord, løs køkkendialoger og træn faste sætninger med betoning.')),

@@ -289,8 +289,8 @@ export const KLODS_HANS_A1_DEL1_SECTION = {
                     promptEn: 'Which animal is Klods-Hans pointing at in the middle of the picture?',
                     options: ['En hund', 'Sin egen ged', 'En fugl', 'En kat'],
                     correct: 1,
-                    explanation: 'Klods-Hans peger på **sin egen ged** — den kan bære ham til slottet.',
-                    explanationEn: 'Klods-Hans points at **his own goat** — it can carry him to the castle.'
+                    explanation: 'Klods-Hans peger på **sin egen ged** - den kan bære ham til slottet.',
+                    explanationEn: 'Klods-Hans points at **his own goat** - it can carry him to the castle.'
                 },
                 {
                     id: 'a1_d5',
@@ -346,8 +346,8 @@ export const KLODS_HANS_A1_DEL1_SECTION = {
                     promptEn: 'Which tense are **kender** (know) and **synger** (sing) in?',
                     options: ['Datid (før)', 'Nutid (nu / altid)', 'Fremtid (senere)', 'Bydeform (ordre)'],
                     correct: 1,
-                    explanation: '**kender** og **synger** er **nutid** — de beskriver noget, der gælder nu.',
-                    explanationEn: '**kender** and **synger** are in the **present tense** — describing what is true now.'
+                    explanation: '**kender** og **synger** er **nutid** - de beskriver noget, der gælder nu.',
+                    explanationEn: '**kender** and **synger** are in the **present tense** - describing what is true now.'
                 },
                 {
                     id: 'a1_v4',
@@ -382,8 +382,8 @@ export const KLODS_HANS_A1_DEL1_SECTION = {
                     promptEn: 'Everyday transfer (Yusuf at football practice): Which modal verb shows Yusuf’s wish?',
                     options: ['vil', 'bor', 'griner', 'har'],
                     correct: 0,
-                    explanation: '»Jeg **vil** også spille fodbold!« — **vil** + infinitiv (*spille*) udtrykker ønske og fremtid.',
-                    explanationEn: '»Jeg **vil** også spille fodbold!« — **vil** + infinitive (*spille*) expresses a wish/future plan.'
+                    explanation: '»Jeg **vil** også spille fodbold!« - **vil** + infinitiv (*spille*) udtrykker ønske og fremtid.',
+                    explanationEn: '»Jeg **vil** også spille fodbold!« - **vil** + infinitive (*spille*) expresses a wish/future plan.'
                 },
                 {
                     id: 'a1_v7',
@@ -404,7 +404,7 @@ export const KLODS_HANS_A1_DEL1_SECTION = {
                     diagramFocus: 'nutid',
                     prompt: 'Storebror siger: »Jeg **kan** tale godt.« Faren siger til Klods-Hans: »Du **kan** ikke tale godt.« Hvad viser **kan**?',
                     promptEn: 'What does **kan** express in "Jeg kan tale godt"?',
-                    options: ['Evne — hvad man formår at gøre', 'Tilladelse — om man får lov', 'Fremtid — hvad der sker i morgen', 'Sted — hvor man bor'],
+                    options: ['Evne - hvad man formår at gøre', 'Tilladelse - om man får lov', 'Fremtid - hvad der sker i morgen', 'Sted - hvor man bor'],
                     correct: 0,
                     explanation: '**kan** viser **evne** (hvad man kan/formår): *Den her ged **kan** bære mig!*',
                     explanationEn: '**kan** expresses **ability** (what someone is able to do).'
@@ -846,8 +846,8 @@ export const KLODS_HANS_A1_DEL1_SECTION = {
                     promptEn: 'What does **En dag** ("One day") tell us?',
                     options: ['Hvor faren bor (sted)', 'Hvornår det sker (tid)', 'Hvor mange sønner han har', 'Hvordan han taler'],
                     correct: 1,
-                    explanation: '**En dag** er et **tidsudtryk / tidsadverbium** — det svarer på spørgsmålet **hvornår?**. Andre A1-tidsadverbier er *nu, i dag, så, altid*.',
-                    explanationEn: '**En dag** answers **when?** — it is a time adverbial.'
+                    explanation: '**En dag** er et **tidsudtryk / tidsadverbium** - det svarer på spørgsmålet **hvornår?**. Andre A1-tidsadverbier er *nu, i dag, så, altid*.',
+                    explanationEn: '**En dag** answers **when?** - it is a time adverbial.'
                 },
                 {
                     id: 'a1_adv2',
@@ -894,7 +894,7 @@ export const KLODS_HANS_A1_DEL1_SECTION = {
                     promptEn: 'Everyday transfer: Which sentence correctly uses an adverb (-t) to describe the verb?',
                     options: ['Yusuf spiller god fodbold.', 'Sara cykler hurtig til arbejde.', 'Yusuf spiller godt, og Sara cykler hurtigt.', 'Amira laver varmt morgenmad.'],
                     correct: 2,
-                    explanation: '**spiller godt** (hvordan spiller han?) og **cykler hurtigt** (hvordan cykler hun?) — begge adverbier beskriver verbet og får **-t**!',
+                    explanation: '**spiller godt** (hvordan spiller han?) og **cykler hurtigt** (hvordan cykler hun?) - begge adverbier beskriver verbet og får **-t**!',
                     explanationEn: '**spiller godt** and **cykler hurtigt** both describe the verb and take **-t**.'
                 },
                 {
@@ -918,7 +918,7 @@ export const KLODS_HANS_A1_DEL1_SECTION = {
                     promptEn: 'What is the opposite of **på landet** (in the countryside)?',
                     options: ['i byen', 'i gården', 'på hesten', 'om morgenen'],
                     correct: 0,
-                    explanation: 'Modsætningen til **på landet** (gårde og marker) er **i byen** (huse, busser og gader — som hvor Sara cykler på arbejde).',
+                    explanation: 'Modsætningen til **på landet** (gårde og marker) er **i byen** (huse, busser og gader - som hvor Sara cykler på arbejde).',
                     explanationEn: 'The opposite of **på landet** is **i byen** (in the city).'
                 }
             ]
@@ -1014,7 +1014,7 @@ export const KLODS_HANS_A1_DEL1_SECTION = {
     }
 };
 
-// 7. ENKEL SÆTNINGSOPBYGNING (Lag 2 · Sætningsdele — 8 A1-opgaver)
+// 7. ENKEL SÆTNINGSOPBYGNING (Lag 2 · Sætningsdele - 8 A1-opgaver)
 export const KLODS_HANS_A1_DEL1_PARTS_CATEGORIES = [
     {
         key: 'hvem_handling',
@@ -1030,7 +1030,7 @@ export const KLODS_HANS_A1_DEL1_PARTS_CATEGORIES = [
                     { text: 'griner', role: 'vrb' },
                     { text: 'af ham', role: 'obj' }
                 ],
-                feedbackOk: 'Rigtigt! »Brødrene« er subjektet — det er dem, der griner.',
+                feedbackOk: 'Rigtigt! »Brødrene« er subjektet - det er dem, der griner.',
                 feedbackNo: 'Spørg: Hvem griner? Klik på »Brødrene«.'
             },
             {
@@ -1040,7 +1040,7 @@ export const KLODS_HANS_A1_DEL1_PARTS_CATEGORIES = [
                 wordToInsert: 'også',
                 segments: ['Jeg', 'vil', 'med!'],
                 correctSlot: 2,
-                feedbackOk: 'Præcis! »Jeg vil også med!« — småord som »også« og »ikke« står lige efter modalverbet (vil).',
+                feedbackOk: 'Præcis! »Jeg vil også med!« - småord som »også« og »ikke« står lige efter modalverbet (vil).',
                 feedbackNo: 'Prøv pladsen lige efter »vil«: Jeg vil også med!'
             }
         ]
@@ -1065,7 +1065,7 @@ export const KLODS_HANS_A1_DEL1_PARTS_CATEGORIES = [
                 instruction: 'Saml navne-pakken i bestemt form (læg mærke til -e på »gamle«):',
                 pieces: ['ged', 'gamle', 'den'],
                 answer: ['den', 'gamle', 'ged'],
-                feedbackOk: 'Rigtigt! »den gamle ged« — efter »den« får adjektivet -e.',
+                feedbackOk: 'Rigtigt! »den gamle ged« - efter »den« får adjektivet -e.',
                 feedbackNo: 'Start med »den«, derefter »gamle«, og til sidst »ged«.'
             }
         ]
@@ -1114,7 +1114,7 @@ export const KLODS_HANS_A1_DEL1_PARTS_CATEGORIES = [
                 instruction: 'Byg Klods-Hans’ spørgsmål til faren (verbet først i ja/nej-spørgsmål):',
                 pieces: ['en hest?', 'jeg', 'Må', 'få'],
                 answer: ['Må', 'jeg', 'få', 'en hest?'],
-                feedbackOk: 'Flot! »Må jeg få en hest?« — i ja/nej-spørgsmål står verbet (Må) på plads 1!',
+                feedbackOk: 'Flot! »Må jeg få en hest?« - i ja/nej-spørgsmål står verbet (Må) på plads 1!',
                 feedbackNo: 'Start med modalverbet »Må«, derefter »jeg«, »få« og »en hest?«.'
             },
             {

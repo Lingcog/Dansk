@@ -2687,7 +2687,7 @@ export function renderPolskOrdstillingView(container, navigateFn, extraData = {}
         head.innerHTML = `
             <div>
                 <div class="plo-badge">${supportDa ? 'BANE 6 · SÆTNINGSDELE' : 'TOR 6 · CZĘŚCI ZDANIA'}</div>
-                <h2 class="plo-title">${supportDa ? 'Zoom ind & Zoom ud på sætningsled' : 'Przybliżaj i oddalaj części zdania'}</h2>
+                <h2 class="plo-title">${supportDa ? 'Zoom ind & zoom ud på sætningsled' : 'Przybliżaj i oddalaj części zdania'}</h2>
                 <p class="plo-sub">${supportDa
                     ? 'Et sætningsled kan være ét ord eller en hel gruppe. Klik på hver farveblok for at zoome ind i detaljer og se kasus og kongruens følge med.'
                     : 'Część zdania może być jednym słowem lub całą grupą. Kliknij każdy kolorowy blok, aby go rozbudować i zobaczyć odmianę.'}</p>

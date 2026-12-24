@@ -4,7 +4,7 @@ import { speakSansningDanish } from '../components/SansningIntegration.js';
 /**
  * SansningAktivitetTilTingView - Hovedflade 1 • Station 1.5:
  * Fra aktivitet til ting (at træne ➔ træning • at læse ➔ læsning • at bevæge sig ➔ bevægelse)
- * Uden vrimlebillede — med interaktivt taktilt SVG-støbelaboratorium og omformning af at-sætninger til substantiver.
+ * Uden vrimlebillede - med interaktivt taktilt SVG-støbelaboratorium og omformning af at-sætninger til substantiver.
  */
 export function renderSansningAktivitetTilTingView(container, navigateFn, extraData = {}) {
     container.innerHTML = '';
@@ -232,7 +232,7 @@ export function renderSansningAktivitetTilTingView(container, navigateFn, extraD
     topBar.className = 'ss-top-bar';
     const backBtn = document.createElement('button');
     backBtn.className = 'ss-back-btn';
-    backBtn.innerHTML = `← Tilbage til Hovedflade 1 (Substans & Bestemthed)`;
+    backBtn.innerHTML = `← Tilbage til Hovedflade 1 (Substans & bestemthed)`;
     backBtn.onclick = () => navigateFn('sansning_flade1');
     topBar.appendChild(backBtn);
 
@@ -248,7 +248,7 @@ export function renderSansningAktivitetTilTingView(container, navigateFn, extraD
         <h1>Fra aktivitet til ting – (at træne ➔ træning • at læse ➔ læsning)</h1>
         <p>
             Når vi ser en handling i bevægelse (<em>at træne, at svømme, at læse, at bevæge sig</em>), bruger vi et <strong>verbum</strong>.
-            Men når vi pakker hele aktiviteten ind i en fast form — typisk med endelsen <strong>-ing / -ning / -else</strong> — bliver den til en <strong>ting (et substantiv)</strong>,
+            Men når vi pakker hele aktiviteten ind i en fast form - typisk med endelsen <strong>-ing / -ning / -else</strong> - bliver den til en <strong>ting (et substantiv)</strong>,
             som vi kan pege på, tælle og sætte forrest i sætningen: <em>Træningen starter kl. 17</em>.
         </p>
     `;
@@ -273,7 +273,7 @@ export function renderSansningAktivitetTilTingView(container, navigateFn, extraD
             definite: 'træningen',
             verbSentence: 'Jeg elsker at træne hver tirsdag.',
             thingSentence: 'Træningen starter kl. 17 hver tirsdag.',
-            explain: 'Handlingen »at træne« (noget kroppen gør i tiden) bliver støbt fast med -ing til tingen »træning« — nu kan den have et starttidspunkt og stå som emne.'
+            explain: 'Handlingen »at træne« (noget kroppen gør i tiden) bliver støbt fast med -ing til tingen »træning« - nu kan den have et starttidspunkt og stå som emne.'
         },
         {
             id: 'laese',
@@ -344,7 +344,7 @@ export function renderSansningAktivitetTilTingView(container, navigateFn, extraD
             `;
         }
         if (stage === 1) {
-            // 1: Overgang — støbeformen lukker sig om stammen med endelsen (-ing / -else)
+            // 1: Overgang - støbeformen lukker sig om stammen med endelsen (-ing / -else)
             return `
                 <svg viewBox="0 0 640 210" width="100%" style="max-height:220px; display:block; border-radius:14px; background:#141320; border:1.5px solid rgba(253,224,71,0.55);">
                     <text x="320" y="38" text-anchor="middle" fill="#fde047" font-size="13" font-weight="800" letter-spacing="1.5">STØBEFORMEN LUKKER SIG OM AKTIVITETEN</text>
@@ -359,7 +359,7 @@ export function renderSansningAktivitetTilTingView(container, navigateFn, extraD
                     <text x="466" y="112" text-anchor="middle" fill="#fde047" font-size="28" font-weight="900">${item.suffix}</text>
                     <!-- Samlende klamme under -->
                     <path d="M 110 154 Q 320 184 530 154" fill="none" stroke="#fde047" stroke-width="2.5" stroke-dasharray="5,4"/>
-                    <text x="320" y="188" text-anchor="middle" fill="#cbd5e1" font-size="13" font-weight="700">»at« forsvinder — endelsen pakker handlingen ind som én fast enhed</text>
+                    <text x="320" y="188" text-anchor="middle" fill="#cbd5e1" font-size="13" font-weight="700">»at« forsvinder - endelsen pakker handlingen ind som én fast enhed</text>
                 </svg>
             `;
         }

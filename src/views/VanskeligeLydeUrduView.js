@@ -234,9 +234,9 @@ export function renderVanskeligeLydeUrduView(container, navigateFn, extraData = 
             id: 'bloedt_d',
             badge: 'توجہ 1',
             titleDa: '1. Blødt d – "Ånde på brillerne"',
-            titleUr: '1. ڈینش نرم d — «عینک پر گرم سانس دینا»',
-            descDa: 'Urdu har både tand-d (د) og retrofleks ḍ (ڈ), men mangler dansk blødt d (brød, mad, gade). Undgå at slå tungen mod tænder eller gane — læg tungespidsen fladt mod undertænderne og ånd lunt ud.',
-            descUr: 'اردو میں دانتوں والا <strong>د</strong> اور سخت پیچھے مڑا ہوا <strong>ڈ</strong> موجود ہے، لیکن ڈینش کا نرم <strong>d</strong> (<em>mad, brød, gade</em>) بالکل مختلف ہے! زبان کو نہ دانتوں سے ٹکرائیں اور نہ پیچھے موڑیں — بلکہ زبان کی نوک نیچے کے سامنے والے دانتوں کے پیچھے چپٹی رکھیں اور اوپر سے گرم سانس باہر چھوڑیں جیسے آپ عینک صاف کرنے کے لیے شیشے پر بھاپ دیتے ہیں!',
+            titleUr: '1. ڈینش نرم d - «عینک پر گرم سانس دینا»',
+            descDa: 'Urdu har både tand-d (د) og retrofleks ḍ (ڈ), men mangler dansk blødt d (brød, mad, gade). Undgå at slå tungen mod tænder eller gane - læg tungespidsen fladt mod undertænderne og ånd lunt ud.',
+            descUr: 'اردو میں دانتوں والا <strong>د</strong> اور سخت پیچھے مڑا ہوا <strong>ڈ</strong> موجود ہے، لیکن ڈینش کا نرم <strong>d</strong> (<em>mad, brød, gade</em>) بالکل مختلف ہے! زبان کو نہ دانتوں سے ٹکرائیں اور نہ پیچھے موڑیں - بلکہ زبان کی نوک نیچے کے سامنے والے دانتوں کے پیچھے چپٹی رکھیں اور اوپر سے گرم سانس باہر چھوڑیں جیسے آپ عینک صاف کرنے کے لیے شیشے پر بھاپ دیتے ہیں!',
             optA: { label: '🇩🇰 نرم d (brød, mad)', ex: 'brød, mad, gade', words: ['brød', 'mad', 'sød', 'gade'] },
             optB: { label: '🇵🇰 پھندا: سخت د / ڈ یا ٹ', ex: 'dag (شروع میں سخت d!)', words: ['dag', 'dør', 'dansk'] },
             trickUr: '<strong>سنہری اصول:</strong> لفظ کے شروع میں (<em><strong>d</strong>ag</em>) ڈینش d سخت ہوتا ہے (تقریباً اردو د جیسا، مگر ڈ کی طرح زبان پیچھے نہ موڑیں)۔ لیکن لفظ کے بیچ یا آخر میں (<em>ma<strong>d</strong>, brø<strong>d</strong>, sø<strong>d</strong></em>) زبان کو نیچے آرام سے رکھ کر صرف گرم ہوا باہر بہنے دیں!',
@@ -256,7 +256,7 @@ export function renderVanskeligeLydeUrduView(container, navigateFn, extraData = 
                     <rect x="64" y="66" width="8" height="16" rx="2" fill="#e2e8f0"/>
                     <path d="M 155 110 Q 112 95 72 78" fill="none" stroke="#ef4444" stroke-width="7" stroke-linecap="round"/>
                     <line x1="56" y1="68" x2="56" y2="95" stroke="#fde047" stroke-width="3"/>
-                    <text x="120" y="48" text-anchor="middle" fill="#fca5a5" font-size="11" font-weight="bold">زبان اوپر ٹکرا گئی [د/ڈ] — بہت سخت!</text>
+                    <text x="120" y="48" text-anchor="middle" fill="#fca5a5" font-size="11" font-weight="bold">زبان اوپر ٹکرا گئی [د/ڈ] - بہت سخت!</text>
                 </svg>`,
             minimalPairs: [
                 { a: 'mad', b: 'mat', meanA: 'کھانا (نرم d)', meanB: 'مدھم / بے رونق (سخت t)', ctxA: 'Vi laver mad i køkkenet.', ctxB: 'Farven er helt mat.' },
@@ -274,13 +274,13 @@ export function renderVanskeligeLydeUrduView(container, navigateFn, extraData = 
             badge: 'توجہ 2',
             titleDa: '2. P / T / K med pust (urdu پھ، تھ، کھ) vs. B / D / G',
             titleUr: '2. پھونک کے ساتھ P / T / K (اردو پھ، تھ، کھ جیسا) بمقابلہ B / D / G',
-            descDa: 'Urdu skelner præcis mellem upustede پ، ت، ک og pustede پھ، تھ، کھ! Danskere hører upustede پ، ت، ک som b, d, g — så brug ALTID "پھ، تھ، کھ"-pustet forrest i pære, tale, kaffe (og hold tungen fremme ved tænderne, ikke retrofleks ٹ/ڈ!).',
+            descDa: 'Urdu skelner præcis mellem upustede پ، ت، ک og pustede پھ، تھ، کھ! Danskere hører upustede پ، ت، ک som b, d, g - så brug ALTID "پھ، تھ، کھ"-pustet forrest i pære, tale, kaffe (og hold tungen fremme ved tænderne, ikke retrofleks ٹ/ڈ!).',
             descUr: 'اردو بولنے والوں کے لیے ایک شاندار ٹرک! اردو میں <strong>پ، ت، ک</strong> (بغیر ہوا) اور <strong>پھ، تھ، کھ</strong> (تیز ہوا کے ساتھ) الگ آوازیں ہیں۔ ڈینش میں لفظ کے شروع کے <strong>P, T, K</strong> کو ہمیشہ اردو کے <strong>پھ، تھ، کھ</strong> کی طرح تیز ہوا کے دھکے کے ساتھ بولا جاتا ہے! اگر آپ بغیر ہوا کے (پ، ت، ک کی طرح) بولیں تو ڈینش لوگ اسے <strong>B, D, G</strong> سمجھ لیں گے (مثلاً <em>kaffe</em> کی جگہ <em>gaffe</em>)! نیز T اور D دانتوں کے پاس آگے سے بولیں، پیچھے مڑے ہوئے ٹ/ڈ کی طرح نہیں۔',
             optA: { label: '💨 تیز ہوا (پھ، تھ، کھ): P, T, K', ex: 'pære, pande, tale, kaffe', words: ['pære', 'pande', 'tale', 'kaffe'] },
             optB: { label: '🤫 بغیر ہوا: B, D, G', ex: 'bære, bande, dale, gade', words: ['bære', 'bande', 'dale', 'gade'] },
             trickUr: '<strong>کاغذ والا ٹیسٹ:</strong> منہ سے 3 سینٹی میٹر آگے کاغذ رکھیں۔ جب <em><strong>p</strong>ære, <strong>t</strong>ale, <strong>k</strong>old</em> (گویا پھ، تھ، کھ!) کہیں تو ہوا کا جھونکا کاغذ کو ہلا دے! اور <em><strong>b</strong>ære, <strong>d</strong>ale, <strong>g</strong>ade</em> پر کاغذ ساکن رہے۔',
             diagTitleA: 'P, T, K شروع میں: تیز ہوا کا جھونکا (پھ، تھ، کھ) کاغذ ہلا دیتا ہے!',
-            diagTitleB: 'B, D, G: پُرسکون — ہوا کا جھونکا نہیں، کاغذ ساکن رہتا ہے',
+            diagTitleB: 'B, D, G: پُرسکون - ہوا کا جھونکا نہیں، کاغذ ساکن رہتا ہے',
             diagSvg: (isTargetA) => isTargetA ? `
                 <svg viewBox="0 0 240 155" width="100%" height="155">
                     <circle cx="80" cy="82" r="22" fill="none" stroke="#475569" stroke-width="3"/>
@@ -294,7 +294,7 @@ export function renderVanskeligeLydeUrduView(container, navigateFn, extraData = 
                     <circle cx="80" cy="82" r="22" fill="none" stroke="#475569" stroke-width="3"/>
                     <ellipse cx="56" cy="84" rx="7" ry="5" fill="#38bdf8"/>
                     <line x1="16" y1="45" x2="16" y2="120" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
-                    <text x="155" y="75" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="bold">بغیر ہوا — کاغذ ساکن ہے</text>
+                    <text x="155" y="75" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="bold">بغیر ہوا - کاغذ ساکن ہے</text>
                     <text x="155" y="95" text-anchor="middle" fill="#cbd5e1" font-size="11">bære • dale • gade</text>
                 </svg>`,
             minimalPairs: [
@@ -312,14 +312,14 @@ export function renderVanskeligeLydeUrduView(container, navigateFn, extraData = 
             id: 'dansk_r',
             badge: 'توجہ 3',
             titleDa: '3. Dansk R – Svælg-krage (tæt på غ) & smeltet slut-r',
-            titleUr: '3. ڈینش گلے والا R (غ کے قریب) — اردو ر / ڑ جیسا نہیں!',
+            titleUr: '3. ڈینش گلے والا R (غ کے قریب) - اردو ر / ڑ جیسا نہیں!',
             descDa: 'Urdu bruger tungespids-r (ر) eller retrofleks ṛ (ڑ). Dansk for-R (rød, ris) laves dybt i halsen tæt på urdu غ (ghain), og slut-R (mor, bror, spiser) forsvinder helt ind i vokalen!',
-            descUr: 'اردو میں <strong>ر</strong> زبان کی نوک سے تھرتھرا کر اور <strong>ڑ</strong> زبان کو پیچھے تالو پر مار کر بولا جاتا ہے۔ لیکن ڈینش کا ابتدائی <strong>R</strong> (<em>rød, ris</em>) گلے کی گہرائی سے نکلتا ہے — تقریباً اردو کے حرف <strong>غ</strong> (جیسے غبارہ) کے مخرج کے قریب، جس میں زبان کی نوک بالکل نہیں ہلتی! اور لفظ کے آخر میں آنے والا <strong>R</strong> (<em>mor, bror, spiser</em>) بالکل غائب ہو کر ایک کھلی نرم آواز بن جاتا ہے۔',
+            descUr: 'اردو میں <strong>ر</strong> زبان کی نوک سے تھرتھرا کر اور <strong>ڑ</strong> زبان کو پیچھے تالو پر مار کر بولا جاتا ہے۔ لیکن ڈینش کا ابتدائی <strong>R</strong> (<em>rød, ris</em>) گلے کی گہرائی سے نکلتا ہے - تقریباً اردو کے حرف <strong>غ</strong> (جیسے غبارہ) کے مخرج کے قریب، جس میں زبان کی نوک بالکل نہیں ہلتی! اور لفظ کے آخر میں آنے والا <strong>R</strong> (<em>mor, bror, spiser</em>) بالکل غائب ہو کر ایک کھلی نرم آواز بن جاتا ہے۔',
             optA: { label: '🦅 شروع والا R (گلے میں غ جیسا: rød, ris)', ex: 'rød, ris, ret', words: ['rød', 'ris', 'ret', 'rugbrød'] },
             optB: { label: '🌊 آخر والا R (گھل جانے والا: mor, spiser)', ex: 'mor, bror, spiser', words: ['mor', 'bror', 'spiser', 'lærer'] },
             trickUr: '<strong>آسان طریقہ:</strong> زبان کی نوک کو نیچے کے دانتوں کے پاس ساکن رکھیں تاکہ «ر» یا «ڑ» نہ بن سکے۔ آواز گلے کی جڑ سے نکالیں (<em>rød, ris</em>)۔ اور <em>mo<strong>r</strong>, spise<strong>r</strong></em> کے آخر میں صرف آرام سے منہ کھلا چھوڑ دیں۔',
             diagTitleA: 'ابتدائی R: گلے کے اندرونی حصے سے آواز (زبان کی نوک ساکن)',
-            diagTitleB: 'اختتامی R: کوئی ر یا ڑ نہیں — صرف نرم کھلی آواز',
+            diagTitleB: 'اختتامی R: کوئی ر یا ڑ نہیں - صرف نرم کھلی آواز',
             diagSvg: (isTargetA) => isTargetA ? `
                 <svg viewBox="0 0 240 155" width="100%" height="155">
                     <path d="M 45 28 Q 95 16 145 28 Q 180 48 185 120" fill="none" stroke="#475569" stroke-width="3"/>
@@ -384,10 +384,10 @@ export function renderVanskeligeLydeUrduView(container, navigateFn, extraData = 
             titleDa: '5. V (tænder mod læbe, ikke و) & klynger uden "i-"',
             titleUr: '5. ڈینش V (دانت نچلے ہونٹ پر، اردو «و» نہیں) اور شروع کے مجموعے (sk-, sp-)',
             descDa: 'Urdu و [ʋ/w] laves mellem begge læber uden tænder; dansk V (vand, vi, vinter) SKAL røre underlæben let med overtænderne! Og ved forlydsklynger som sk-, sp-, st- (skole, spiser) må man IKKE sætte en ekstra hjælpevokal ("i-skole / i-spiser") foran.',
-            descUr: 'ڈینش سیکھتے وقت اردو بولنے والوں کی دو خاص عادتیں فوراً پکڑی جاتی ہیں:<br>1) <strong>ڈینش V (<em>vand, vi, vinter</em>):</strong> اردو کا <strong>و</strong> دونوں ہونٹوں سے بولا جاتا ہے، لیکن ڈینش کے <strong>V</strong> کے لیے اوپر کے دانتوں کو نچلے ہونٹ سے ہلکا سا چھونا ضروری ہے (ور نہ ڈینش سننے میں ف/و کا فرق گڈمڈ لگتا ہے)!<br>2) <strong>شروع کے دو حرفی مجموعے (<em>skole, spiser, stor</em>):</strong> ان کے شروع میں کبھی «اِ» یا «اے» نہ لگائیں (<em>iskole</em> یا <em>ispiser</em> غلط ہے — سیدھا <strong>sss-kole</strong> سے شروع کریں)!',
+            descUr: 'ڈینش سیکھتے وقت اردو بولنے والوں کی دو خاص عادتیں فوراً پکڑی جاتی ہیں:<br>1) <strong>ڈینش V (<em>vand, vi, vinter</em>):</strong> اردو کا <strong>و</strong> دونوں ہونٹوں سے بولا جاتا ہے، لیکن ڈینش کے <strong>V</strong> کے لیے اوپر کے دانتوں کو نچلے ہونٹ سے ہلکا سا چھونا ضروری ہے (ور نہ ڈینش سننے میں ف/و کا فرق گڈمڈ لگتا ہے)!<br>2) <strong>شروع کے دو حرفی مجموعے (<em>skole, spiser, stor</em>):</strong> ان کے شروع میں کبھی «اِ» یا «اے» نہ لگائیں (<em>iskole</em> یا <em>ispiser</em> غلط ہے - سیدھا <strong>sss-kole</strong> سے شروع کریں)!',
             optA: { label: '🦷 V (اوپر کے دانت نچلے ہونٹ پر) & سیدھا sk-/sp-', ex: 'vand, vinter, skole, spiser', words: ['vand', 'vinter', 'skole', 'spiser'] },
             optB: { label: '👄 پھندا: دونوں ہونٹ (و) یا شروع میں "i-" لگانا', ex: 'hvad, hvor (خاموش h + دانت ہونٹ پر)', words: ['hvad', 'hvor', 'stor', 'station'] },
-            trickUr: '<strong>آئینے والی مشق:</strong> آئینے میں دیکھ کر <em><strong>v</strong>and</em> اور <em><strong>v</strong>inter</em> بولیں — آپ کے اوپر کے دانت نچلے ہونٹ پر نظر آنے چاہئیں! اور <em><strong>s</strong>kole</em> بولنے سے پہلے صرف لمبی «سسس» کی آواز نکالیں پھر «کولے» جوڑ دیں (<em>sss-kole</em>)، بیچ میں کوئی «اِ» نہیں!',
+            trickUr: '<strong>آئینے والی مشق:</strong> آئینے میں دیکھ کر <em><strong>v</strong>and</em> اور <em><strong>v</strong>inter</em> بولیں - آپ کے اوپر کے دانت نچلے ہونٹ پر نظر آنے چاہئیں! اور <em><strong>s</strong>kole</em> بولنے سے پہلے صرف لمبی «سسس» کی آواز نکالیں پھر «کولے» جوڑ دیں (<em>sss-kole</em>)، بیچ میں کوئی «اِ» نہیں!',
             diagTitleA: 'ڈینش V: اوپر کے سامنے والے دانت نچلے ہونٹ پر ہلکا سا لگتے ہیں',
             diagTitleB: 'پھندا (اردو و): صرف دونوں ہونٹ گول ملتے ہیں اور دانت ہونٹ کو نہیں چھوتے',
             diagSvg: (isTargetA) => isTargetA ? `
@@ -399,7 +399,7 @@ export function renderVanskeligeLydeUrduView(container, navigateFn, extraData = 
                 </svg>` : `
                 <svg viewBox="0 0 240 155" width="100%" height="155">
                     <circle cx="120" cy="76" r="24" fill="none" stroke="#ef4444" stroke-width="5"/>
-                    <text x="120" y="30" text-anchor="middle" fill="#fca5a5" font-size="11" font-weight="bold">دونوں ہونٹ گول (اردو و) — دانت نہیں لگے!</text>
+                    <text x="120" y="30" text-anchor="middle" fill="#fca5a5" font-size="11" font-weight="bold">دونوں ہونٹ گول (اردو و) - دانت نہیں لگے!</text>
                     <text x="120" y="134" text-anchor="middle" fill="#94a3b8" font-size="11">اور sk-/sp- کے شروع میں "i-" مت لگائیں</text>
                 </svg>`,
             minimalPairs: [
@@ -488,7 +488,7 @@ export function renderVanskeligeLydeUrduView(container, navigateFn, extraData = 
         hero.innerHTML = `
             <div class="vlur-hero-kicker">${isDa ? '🇵🇰 اردو بولنے والوں کے لیے ڈینش تلفظ کی خصوصی مشق • مرحلہ 2 (Trin 2)' : '🇵🇰 اردو بولنے والوں کے لیے ڈینش تلفظ کی خصوصی مشق • مرحلہ 2'}</div>
             <h1 dir="rtl">${modData.titleUr}</h1>
-            <p dir="rtl">${isDa ? `<span dir="ltr">${modData.titleDa}</span> — ` : ''}منہ اور زبان کی پوزیشن، سننے کا فرق اور مائیکروفون کے ساتھ بولنے کی مشق</p>
+            <p dir="rtl">${isDa ? `<span dir="ltr">${modData.titleDa}</span> - ` : ''}منہ اور زبان کی پوزیشن، سننے کا فرق اور مائیکروفون کے ساتھ بولنے کی مشق</p>
         `;
         viewContainer.appendChild(hero);
 
@@ -608,7 +608,7 @@ export function renderVanskeligeLydeUrduView(container, navigateFn, extraData = 
                 const ok = pick === pair._target;
                 if (ok) pairScore++;
                 fbEl.innerHTML = `<div style="padding:0.75rem; border-radius:10px; font-weight:800; background:${ok ? 'rgba(34,197,94,0.2)' : 'rgba(239,68,68,0.2)'}; color:${ok ? '#4ade80' : '#f87171'};" dir="rtl">
-                    ${ok ? `🎉 شاباش! درست لفظ "${targetWord}" ہے۔` : `❌ بالکل درست نہیں — صحیح لفظ "${targetWord}" ہے۔`}
+                    ${ok ? `🎉 شاباش! درست لفظ "${targetWord}" ہے۔` : `❌ بالکل درست نہیں - صحیح لفظ "${targetWord}" ہے۔`}
                 </div>`;
                 playAudio(targetWord, 0.75);
             }

@@ -1130,14 +1130,14 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 if (!cardEl || !phrase) return;
                 const cleanWords = phrase
                     .toLowerCase()
-                    .replace(/[»«.,!?;:—–()-]/g, ' ')
+                    .replace(/[»«.,!?;:\-–()]/g, ' ')
                     .split(/\s+/)
                     .filter(Boolean);
                 if (cleanWords.length === 0) return;
 
                 const tokens = Array.from(cardEl.querySelectorAll('.hc-word-token'));
                 const normTokens = tokens.map(el =>
-                    (el.textContent || '').toLowerCase().replace(/[»«.,!?;:—–()-]/g, '').trim()
+                    (el.textContent || '').toLowerCase().replace(/[»«.,!?;:\-–()]/g, '').trim()
                 );
 
                 let matchedAny = false;
@@ -1375,8 +1375,8 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 {
                     id: 'datid',
                     label: isEn ? 'Past (Datid)' : 'Datid',
-                    descDa: 'Afsluttet i fortiden — eventyrets fortælletid (var, havde, fortalte, sagde, red).',
-                    descEn: 'Finished in the past — the main storytelling tense (var, havde, fortalte, sagde, red).'
+                    descDa: 'Afsluttet i fortiden - eventyrets fortælletid (var, havde, fortalte, sagde, red).',
+                    descEn: 'Finished in the past - the main storytelling tense (var, havde, fortalte, sagde, red).'
                 },
                 {
                     id: 'foernutid',
@@ -1387,14 +1387,14 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 {
                     id: 'nutid',
                     label: isEn ? 'Present (Nutid)' : 'Nutid',
-                    descDa: 'Sker lige nu — bruges i replikkerne (tager, taler, vinder, er, får).',
-                    descEn: 'Happening right now — used in direct speech (tager, taler, vinder, er, får).'
+                    descDa: 'Sker lige nu - bruges i replikkerne (tager, taler, vinder, er, får).',
+                    descEn: 'Happening right now - used in direct speech (tager, taler, vinder, er, får).'
                 },
                 {
                     id: 'fremtid',
                     label: isEn ? '(Future)' : '(Fremtid)',
-                    descDa: 'Plan eller vilje fremad — dansk bruger "skal" eller "vil" (skal finde, vil).',
-                    descEn: 'Plan or intention ahead — Danish uses "skal" or "vil" (skal finde, vil).'
+                    descDa: 'Plan eller vilje fremad - dansk bruger "skal" eller "vil" (skal finde, vil).',
+                    descEn: 'Plan or intention ahead - Danish uses "skal" or "vil" (skal finde, vil).'
                 }
             ];
 
@@ -1516,14 +1516,14 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 {
                     id: 'ubestemt',
                     label: isEn ? 'Indefinite (en / et)' : 'Ubestemt (en / et)',
-                    descDa: 'Bruges når noget er NYT i historien eller én blandt flere — kendeordet står FORAN (en gård, en hest, en ged, et slot).',
-                    descEn: 'Used when something is NEW in the story or one of many — the article stands IN FRONT (en gård, en hest, en ged, et slot).'
+                    descDa: 'Bruges når noget er NYT i historien eller én blandt flere - kendeordet står FORAN (en gård, en hest, en ged, et slot).',
+                    descEn: 'Used when something is NEW in the story or one of many - the article stands IN FRONT (en gård, en hest, en ged, et slot).'
                 },
                 {
                     id: 'bestemt',
                     label: isEn ? 'Definite (-en / -et / -ne)' : 'Bestemt (-en / -et / -ne)',
-                    descDa: 'Bruges når vi KENDER tingen/personen — kendeordet flytter OM BAG ordet (gården, geden, slottet, Kongen, Faren, vejen).',
-                    descEn: 'Used when we KNOW the thing/person — the article moves to the END of the word (gården, geden, slottet, Kongen, Faren, vejen).'
+                    descDa: 'Bruges når vi KENDER tingen/personen - kendeordet flytter OM BAG ordet (gården, geden, slottet, Kongen, Faren, vejen).',
+                    descEn: 'Used when we KNOW the thing/person - the article moves to the END of the word (gården, geden, slottet, Kongen, Faren, vejen).'
                 }
             ];
 
@@ -1672,14 +1672,14 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 {
                     id: 'subjekt',
                     label: isEn ? 'Subject (jeg, du, han, hun, den/det, vi, I, de)' : 'Subjekt (jeg, du, han, hun, den/det, vi, I, de)',
-                    descDa: 'Den, der GØR handlingen i sætningen — f.eks. Jeg taler, Han red, Den sprang, Det havde, De lo.',
-                    descEn: 'The DOER of the action — usually stands before or right next to the verb (Jeg taler, Han red, Den sprang, Det havde, De lo).'
+                    descDa: 'Den, der GØR handlingen i sætningen - f.eks. Jeg taler, Han red, Den sprang, Det havde, De lo.',
+                    descEn: 'The DOER of the action - usually stands before or right next to the verb (Jeg taler, Han red, Den sprang, Det havde, De lo).'
                 },
                 {
                     id: 'objekt',
                     label: isEn ? 'Object (mig, dig, ham, hende, den/det, os, jer, dem)' : 'Objekt (mig, dig, ham, hende, den/det, os, jer, dem)',
-                    descDa: 'Den, handlingen RAMMER (eller efter et forholdsord) — f.eks. giv mig, lo af ham, kiggede på dem.',
-                    descEn: 'The RECEIVER of the action — stands after the verb or a preposition (giv mig, lo af ham, kiggede på dem).'
+                    descDa: 'Den, handlingen RAMMER (eller efter et forholdsord) - f.eks. giv mig, lo af ham, kiggede på dem.',
+                    descEn: 'The RECEIVER of the action - stands after the verb or a preposition (giv mig, lo af ham, kiggede på dem).'
                 },
                 {
                     id: 'refleksiv_eje',
@@ -1840,8 +1840,8 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 {
                     id: 'grad',
                     label: isEn ? 'Comparison (god → bedre → bedst)' : 'Gradbøjning (bedst)',
-                    descDa: 'Sammenligner grader: 1. trin (god), 2. trin (bedre), højeste trin (bedst — "Den, som taler bedst").',
-                    descEn: 'Compares degree: 1st step (god), 2nd step (bedre), highest step (bedst — "Den, som taler bedst").'
+                    descDa: 'Sammenligner grader: 1. trin (god), 2. trin (bedre), højeste trin (bedst - "Den, som taler bedst").',
+                    descEn: 'Compares degree: 1st step (god), 2nd step (bedre), highest step (bedst - "Den, som taler bedst").'
                 }
             ];
 
@@ -1985,7 +1985,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 {
                     id: 'grad_maade',
                     label: isEn ? 'Degree & Manner (meget, stolt, højt)' : 'Grad & måde (meget, stolt, højt)',
-                    descDa: 'Svarer på HVOR MEGET eller HVORDAN — f.eks. "meget klog" (grad foran adjektiv), "sagde stolt", "lo højt".',
+                    descDa: 'Svarer på HVOR MEGET eller HVORDAN - f.eks. "meget klog" (grad foran adjektiv), "sagde stolt", "lo højt".',
                     descEn: 'Answers HOW MUCH or HOW (så kloge, meget klog, sagde stolt, lo højt).'
                 },
                 {
@@ -2507,7 +2507,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             const headerRow = document.createElement('div');
             headerRow.className = 'hc-task-panel-header';
             if (storyId === 'grantraeet') {
-                const cleanBadge = (currentQ.badge || catData.badge || 'Opgave').replace(/^\s*\d+\s*\/\s*\d+\s*[·•\-–—:]?\s*/u, '');
+                const cleanBadge = (currentQ.badge || catData.badge || 'Opgave').replace(/^\s*\d+\s*\/\s*\d+\s*[·•\-–:]?\s*/u, '');
                 headerRow.innerHTML = `
                     <div style="display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap;">
                         <span class="hc-task-badge ${activeCatKey}">
@@ -2579,7 +2579,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 const boldMatches = Array.from(q.prompt.matchAll(/\*\*(.*?)\*\*/g)).map(m => m[1]);
                 const rawCandidates = (boldMatches.length > 0 ? boldMatches.join(' ') : q.prompt)
                     .toLowerCase()
-                    .replace(/[»«.,!?;:—–()"]/g, ' ')
+                    .replace(/[»«.,!?;:\-–()"]/g, ' ')
                     .split(/\s+/)
                     .filter(w => w.length >= 2 && !STOP_WORDS.has(w));
                 if (rawCandidates.length === 0) return null;
@@ -4775,7 +4775,7 @@ function injectStyles() {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
         }
 
-        /* Hero — Kølig Skandinavisk Minimalisme (Forslag 3) */
+        /* Hero - Kølig Skandinavisk Minimalisme (Forslag 3) */
         .hc-hero-card {
             background: #151a21;
             border: 1px solid rgba(203, 213, 225, 0.14);

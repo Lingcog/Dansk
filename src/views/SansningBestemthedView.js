@@ -135,7 +135,7 @@ export function renderSansningBestemthedView(container, navigateFn, extraData = 
     topBar.className = 'ss-top-bar';
     const backBtn = document.createElement('button');
     backBtn.className = 'ss-back-btn';
-    backBtn.innerHTML = `← Tilbage til Hovedflade 1 (Substans & Bestemthed)`;
+    backBtn.innerHTML = `← Tilbage til Hovedflade 1 (Substans & bestemthed)`;
     backBtn.onclick = () => navigateFn('sansning_flade1');
     topBar.appendChild(backBtn);
 
@@ -181,7 +181,7 @@ export function renderSansningBestemthedView(container, navigateFn, extraData = 
             title: '3. Del af en kendt ramme (Associativ bestemthed)',
             indef: 'Vi gik ind i en lejlighed.',
             def: 'Køkkenet var lyst, og vinduerne var nymalede.',
-            why: 'Selvom køkkenet og vinduerne ikke er nævnt før, ved vi begge, at en lejlighed har et køkken og vinduer — derfor er de straks bestemte (køkken-et, vinduer-ne)!'
+            why: 'Selvom køkkenet og vinduerne ikke er nævnt før, ved vi begge, at en lejlighed har et køkken og vinduer - derfor er de straks bestemte (køkken-et, vinduer-ne)!'
         },
         {
             title: '4. Unik i vores fælles verden',
@@ -200,7 +200,7 @@ export function renderSansningBestemthedView(container, navigateFn, extraData = 
         { q: '6. Kig op! ___ skinner fra en skyfri himmel i dag.', opts: ['Solen', 'En sol', 'Sole'], ans: 'Solen', exp: 'Solen er unik i vores fælles verden -> "Solen".' },
         { q: '7. Der står mange ___ rundt om mødebordet.', opts: ['stole', 'stolene', 'en stol'], ans: 'stole', exp: 'Efter "mange / nogle / to" introduceres et ubestemt antal -> ubestemt flertal: "stole".' },
         { q: '8. Alle ___ i lokalet er optaget nu.', opts: ['stolene', 'stole', 'stolen'], ans: 'stolene', exp: 'Det gælder de specifikke, kendte stole i lokalet ("alle stolene").' },
-        { q: '9. Jeg mangler ___ til at skrive under med — har du en?', opts: ['en blyant', 'blyanten', 'blyanterne'], ans: 'en blyant', exp: 'En hvilken som helst blyant -> ubestemt form: "en blyant".' },
+        { q: '9. Jeg mangler ___ til at skrive under med - har du en?', opts: ['en blyant', 'blyanten', 'blyanterne'], ans: 'en blyant', exp: 'En hvilken som helst blyant -> ubestemt form: "en blyant".' },
         { q: '10. Tak! Jeg lægger ___ tilbage på dit skrivebord bagefter.', opts: ['blyanten', 'en blyant', 'blyanter'], ans: 'blyanten', exp: 'Nu taler vi om præcis den blyant, du lige har lånt -> bestemt form: "blyanten".' }
     ];
 
@@ -263,7 +263,7 @@ export function renderSansningBestemthedView(container, navigateFn, extraData = 
                     </p>
                     <div class="ss-grid-2">
                         <div class="ss-pair-card" style="border-color:#38bdf8;">
-                            <div style="font-size:0.8rem; font-weight:900; color:#7dd3fc;">N-ORD (Fælleskøn — ca. 75% af danske substantiver)</div>
+                            <div style="font-size:0.8rem; font-weight:900; color:#7dd3fc;">N-ORD (Fælleskøn - ca. 75% af danske substantiver)</div>
                             <h3 style="margin:0.4rem 0; color:#ffffff;">en kop ➔ kop-pen • kopper ➔ kopper-ne</h3>
                             <p style="color:#FFC9CD; font-size:0.88rem; line-height:1.55;">
                                 • Ubestemt ental: <strong>en</strong> kop, <strong>en</strong> stol, <strong>en</strong> bil<br/>
@@ -273,7 +273,7 @@ export function renderSansningBestemthedView(container, navigateFn, extraData = 
                             </p>
                         </div>
                         <div class="ss-pair-card" style="border-color:#fb923c;">
-                            <div style="font-size:0.8rem; font-weight:900; color:#fdba74;">T-ORD (Intetkøn — ca. 25% af danske substantiver)</div>
+                            <div style="font-size:0.8rem; font-weight:900; color:#fdba74;">T-ORD (Intetkøn - ca. 25% af danske substantiver)</div>
                             <h3 style="margin:0.4rem 0; color:#ffffff;">et hus ➔ hus-et • huse ➔ huse-ne</h3>
                             <p style="color:#FFC9CD; font-size:0.88rem; line-height:1.55;">
                                 • Ubestemt ental: <strong>et</strong> hus, <strong>et</strong> bord, <strong>et</strong> træ<br/>

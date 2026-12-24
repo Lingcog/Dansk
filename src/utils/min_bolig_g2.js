@@ -1,5 +1,5 @@
 /**
- * Oversættelser til "Min bolig" (DU1, Modul 4) — Sproggruppe 2:
+ * Oversættelser til "Min bolig" (DU1, Modul 4) - Sproggruppe 2:
  * ar (Arabisk), fa (Persisk/Farsi), ku (Kurdisk Kurmanji, latinsk alfabet), ur (Urdu), ps (Pashto).
  * Indeholder nøjagtig de samme nøgler som MIN_BOLIG_DA.
  */
@@ -835,7 +835,7 @@ export const MIN_BOLIG_G2 = {
         pt1_q: 'Kîjan hevok rast e?',
         pt1_e: 'Piştî min/mit/mine em qet -en an -et bi kar nayînin: min lejlighed.',
         pt2_q: 'Kîjan hevok bi "vores" rast e?',
-        pt2_e: '"Vores" ji bo peyvên en, et û pirjimarê jî dibe — bêyî -en/-et.',
+        pt2_e: '"Vores" ji bo peyvên en, et û pirjimarê jî dibe - bêyî -en/-et.',
         pt3_q: 'Et værelse (yekjimar) → flere værelser (pirjimar):',
         pt3_e: 'Di pirjimarê de em her tim "mine" bi kar tînin: mine værelser.',
         pt4_q: 'Ji bo køkken (et), stue (en) û område (et) ya rast hilbijêre:',
@@ -905,7 +905,7 @@ export const MIN_BOLIG_G2 = {
         d2_5_tip: 'Peyva "men" (lê) bi kar bîne: «Jeg er glad for min bolig, men mit køkken er lille...» (metbex biçûk e / balkona min tune).',
         d2_6_q: 'Ezmûnkar: «Tu dixwazî li vir bimînî?»',
         d2_6_a: 'Erê, niha ez ji daîreya xwe kêfxweş im. Paşê ez dixwazim xaniyekî min hebe.',
-        d2_6_tip: 'Bi kurtî li ser niha bibêje — û heke bixwazî çi dixwazî paşê.',
+        d2_6_tip: 'Bi kurtî li ser niha bibêje - û heke bixwazî çi dixwazî paşê.',
         ai_title: 'Hemû ezmûnê bi ezmûnkarê AI re bixebite',
         ai_desc: 'Metnê kopî bike nav ChatGPT, Claude an Gemini da ku Beşa 1 û Beşa 2 bi danîmarkiya hêsan bixebitî.',
 
@@ -1217,7 +1217,7 @@ export const MIN_BOLIG_G2 = {
         d2_5_tip: '"men" (لیکن) استعمال کریں: «Jeg er glad for min bolig, men mit køkken er lille...» (کچن چھوٹا ہے / بالکونی نہیں ہے)۔',
         d2_6_q: 'ممتحن: «کیا آپ یہیں رہنا چاہتے ہیں؟»',
         d2_6_a: 'جی ہاں، ابھی میں اپنے فلیٹ سے خوش ہوں۔ بعد میں میں ایک گھر لینا چاہتا ہوں۔',
-        d2_6_tip: 'مختصراً ابھی کے بارے میں بتائیں — اور چاہیں تو بعد کی خواہش بھی۔',
+        d2_6_tip: 'مختصراً ابھی کے بارے میں بتائیں - اور چاہیں تو بعد کی خواہش بھی۔',
         ai_title: 'AI ممتحن کے ساتھ پورے امتحان کی مشق کریں',
         ai_desc: 'سادہ ڈینش میں حصہ 1 اور حصہ 2 کی مشق کے لیے متن ChatGPT، Claude یا Gemini میں کاپی کریں۔',
 
@@ -1529,7 +1529,7 @@ export const MIN_BOLIG_G2 = {
         d2_5_tip: 'د «men» (خو) کلمه وکاروه: «Jeg er glad for min bolig, men mit køkken er lille...» (پخلنځی وړوکی دی / بالکون نه لرم).',
         d2_6_q: 'ازموینه اخیستونکی: «ایا غواړې دلته پاتې شې؟»',
         d2_6_a: 'هو، اوس له خپل اپارتمان څخه خوښ یم. وروسته غواړم یو کور ولرم.',
-        d2_6_tip: 'لنډ د اوس په اړه ووایه — او که وغواړې چې وروسته څه هیله لرې.',
+        d2_6_tip: 'لنډ د اوس په اړه ووایه - او که وغواړې چې وروسته څه هیله لرې.',
         ai_title: 'ټوله ازموینه د AI ازموینه اخیستونکي سره تمرین کړه',
         ai_desc: 'متن په ChatGPT، Claude یا Gemini کې کاپي کړه چې 1 برخه او 2 برخه په ساده ډنمارکي تمرین کړې.',
 

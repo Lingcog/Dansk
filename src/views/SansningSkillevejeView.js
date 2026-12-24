@@ -20,7 +20,7 @@ const SKILLEVEJE_HOTSPOTS = [
         y: 48,
         badge: 'Hængebroen • Betingelsens første skridt',
         word: 'hvis (springbræt)',
-        title: 'Hvis — når du træder forsigtigt ud på betingelsen',
+        title: 'Hvis - når du træder forsigtigt ud på betingelsen',
         sentence: 'Hvis stien er tør i morgen, vandrer vi hele vejen over til hytten.',
         translation: {
             en: 'if (hypothetical condition)',
@@ -28,7 +28,7 @@ const SKILLEVEJE_HOTSPOTS = [
             es: 'si (condición)',
             ar: 'إذا / لو (شرط افتراضي)'
         },
-        mechDesc: 'Du ved endnu ikke med sikkerhed, om det sker — præcis som en vandrer, der mærker efter på det første bræt af hængebroen.',
+        mechDesc: 'Du ved endnu ikke med sikkerhed, om det sker - præcis som en vandrer, der mærker efter på det første bræt af hængebroen.',
         contrastDesc: 'Hvis vs. når: "Hvis" = måske sker det (usikkert). "Når" = det sker helt sikkert igen eller på et kendt tidspunkt ("Når bussen kommer...").',
         aha: 'Betingelsen med "Hvis" er en ledsætning: eventuelt "ikke" står FØR verbet ("Hvis det IKKE regner...").'
     },
@@ -39,7 +39,7 @@ const SKILLEVEJE_HOTSPOTS = [
         y: 54,
         badge: 'Hængebroen • V2-følge efter kommaet',
         word: 'hvis ..., så ...',
-        title: 'Hvis ..., (så) ... — hængebroen der bærer dig over kløften',
+        title: 'Hvis ..., (så) ... - hængebroen der bærer dig over kløften',
         sentence: 'Hvis det bliver koldt i dalen, tænder vi hurtigt et bål ved hytten.',
         translation: {
             en: 'if it gets cold, (then) we light...',
@@ -49,7 +49,7 @@ const SKILLEVEJE_HOTSPOTS = [
         },
         mechDesc: '"Hvis"-delen spænder broen ud. Den anden del fortæller, hvad der så sker ovre på den anden bred.',
         contrastDesc: 'Når "Hvis..." står forrest, fylder hele sætningen Plads 1! Verbet SKAL derfor komme først efter kommaet: "..., tænder vi" (aldrig *"..., vi tænder").',
-        aha: 'Ekstra blødt i tale: Danskere siger ofte "så" efter kommaet ("Hvis bussen er sen, SÅ tager vi metroen") — og efter "så" må subjektet også stå bag verbet eller først: "... så går vi"!'
+        aha: 'Ekstra blødt i tale: Danskere siger ofte "så" efter kommaet ("Hvis bussen er sen, SÅ tager vi metroen") - og efter "så" må subjektet også stå bag verbet eller først: "... så går vi"!'
     },
     {
         id: 'hvis_maal',
@@ -58,7 +58,7 @@ const SKILLEVEJE_HOTSPOTS = [
         y: 31,
         badge: 'Hængebroen • Betingelsen bagpå',
         word: 'betingelsens mål',
-        title: 'Betingelsen bagefter — start på den sikre side',
+        title: 'Betingelsen bagefter - start på den sikre side',
         sentence: 'Vi når frem til hytten før mørket, hvis vi holder et godt tempo nu.',
         translation: {
             en: 'we will reach the cabin if we keep pace',
@@ -68,7 +68,7 @@ const SKILLEVEJE_HOTSPOTS = [
         },
         mechDesc: 'Du kan vende hængebroen om: start med målet ("Vi når frem...") og hæng betingelsen på bagefter ("... hvis...").',
         contrastDesc: 'Her bevares helt normal lige-frem ordstilling i første del, fordi "hvis..." ikke sidder på Plads 1.',
-        aha: 'I skriftligt dansk bruges præsens (nutid) næsten altid i "hvis"-sætningen, selv om du taler om fremtiden ("Hvis det regner i morgen..." — ikke *"Hvis det vil regne").'
+        aha: 'I skriftligt dansk bruges præsens (nutid) næsten altid i "hvis"-sætningen, selv om du taler om fremtiden ("Hvis det regner i morgen..." - ikke *"Hvis det vil regne").'
     },
     {
         id: 'hvis_ikke',
@@ -77,7 +77,7 @@ const SKILLEVEJE_HOTSPOTS = [
         y: 82,
         badge: 'Hængebroen • Negativ betingelse',
         word: 'hvis ikke / medmindre',
-        title: 'Hvis ikke & medmindre — undtagelsen over kløften',
+        title: 'Hvis ikke & medmindre - undtagelsen over kløften',
         sentence: 'Vi kan ikke krydse floden, medmindre hængebroen holder.',
         translation: {
             en: 'unless / if not',
@@ -87,7 +87,7 @@ const SKILLEVEJE_HOTSPOTS = [
         },
         mechDesc: '"Medmindre" betyder præcis "hvis ikke" og fungerer som en sikkerhedsline over kløften.',
         contrastDesc: 'Med "hvis ikke" står "ikke" FØR verbet: "Hvis toget IKKE kommer til tiden...". Med "medmindre" ligger nægtelsen allerede indbygget.',
-        aha: 'Kombinér aldrig *"medmindre ikke" — "medmindre" betyder allerede "hvis ikke"!'
+        aha: 'Kombinér aldrig *"medmindre ikke" - "medmindre" betyder allerede "hvis ikke"!'
     },
     {
         id: 'eller_kyst',
@@ -96,7 +96,7 @@ const SKILLEVEJE_HOTSPOTS = [
         y: 46,
         badge: 'Skillevejen • Åbent valg',
         word: 'eller (kyststien)',
-        title: 'Eller — frit valg mellem to muligheder',
+        title: 'Eller - frit valg mellem to muligheder',
         sentence: 'Vil du have kaffe eller te, før vi går ud langs kysten?',
         translation: {
             en: 'or (open choice)',
@@ -104,7 +104,7 @@ const SKILLEVEJE_HOTSPOTS = [
             es: 'o',
             ar: 'أو (اختيار مفتوح بين مسارين)'
         },
-        mechDesc: 'En blød vejgaffel hvor begge stier er åbne — du kan vælge den ene, den anden, eller spørge frit.',
+        mechDesc: 'En blød vejgaffel hvor begge stier er åbne - du kan vælge den ene, den anden, eller spørge frit.',
         contrastDesc: 'Mellem to hele sætninger udløser "eller" IKKE inversion: "Tager vi kyststien, eller går vi ind i skoven?"',
         aha: 'Uden tryk er "eller" let og venligt. Vil du gøre valget skarpt ("kun én af delene!"), lægger du "enten" foran!'
     },
@@ -115,7 +115,7 @@ const SKILLEVEJE_HOTSPOTS = [
         y: 48,
         badge: 'Skillevejen • Skarp gaffel',
         word: 'enten ... eller ...',
-        title: 'Enten ... eller ... — vælg den ene af to retninger',
+        title: 'Enten ... eller ... - vælg den ene af to retninger',
         sentence: 'I dag må vi vælge: enten følger vi kysten til venstre, eller også går vi til søen til højre.',
         translation: {
             en: 'either ... or ...',
@@ -125,7 +125,7 @@ const SKILLEVEJE_HOTSPOTS = [
         },
         mechDesc: 'Vejgaflen låses til præcis ét af de to spor: hvis du går til venstre, vælger du automatisk højre fra.',
         contrastDesc: 'Hvis "Enten" står helt først foran en hel sætning, kommer subjektet normalt først: "Enten cykler vi, eller også tager vi bussen" (her står verbet efter enten i visse faste udtryk, men typisk sættes "enten" foran det led, der vælges!).',
-        aha: 'Vil du afvise BEGGE veje på én gang? Så skifter "enten ... eller" til "hverken ... eller": "Jeg tager hverken bus eller tog — jeg går!"'
+        aha: 'Vil du afvise BEGGE veje på én gang? Så skifter "enten ... eller" til "hverken ... eller": "Jeg tager hverken bus eller tog - jeg går!"'
     },
     {
         id: 'eller_skov',
@@ -142,7 +142,7 @@ const SKILLEVEJE_HOTSPOTS = [
             es: 'en tranvía o en bicicleta',
             ar: 'بالترام أو بالدراجة'
         },
-        mechDesc: 'Begge transportmidler fører dig frem — vælg den vej, der passer bedst til vejret.',
+        mechDesc: 'Begge transportmidler fører dig frem - vælg den vej, der passer bedst til vejret.',
         contrastDesc: 'Læg mærke til "eller også" mellem to helsætninger: det gør valget ekstra tydeligt i talesprog.',
         aha: 'Efter "eller" behøver du ikke gentage subjektet, hvis det er det samme: "Hun vil drikke te eller (hun vil) hvile sig."'
     },
@@ -153,7 +153,7 @@ const SKILLEVEJE_HOTSPOTS = [
         y: 64,
         badge: 'Skillevejen • Pause med kort',
         word: 'skillevejen',
-        title: 'Hverken ... eller ... — når begge veje lukkes',
+        title: 'Hverken ... eller ... - når begge veje lukkes',
         sentence: 'Vandreren havde hverken kompas eller paraply i tasken.',
         translation: {
             en: 'neither ... nor ...',
@@ -162,7 +162,7 @@ const SKILLEVEJE_HOTSPOTS = [
             ar: 'لا ... ولا ... (نفي المسارين معًا)'
         },
         mechDesc: 'En lukket bom på begge sider af vejgaflen: ingen af mulighederne gælder.',
-        contrastDesc: 'Brug IKKE "ikke" sammen med "hverken ... eller" — man siger "Jeg har hverken bil eller cykel", aldrig *"Jeg har ikke hverken...".',
+        contrastDesc: 'Brug IKKE "ikke" sammen med "hverken ... eller" - man siger "Jeg har hverken bil eller cykel", aldrig *"Jeg har ikke hverken...".',
         aha: 'Det svarer præcis til "næppe"-reglen fra Flade 3: ordet bærer allerede sin egen nægtelse!'
     }
 ];
@@ -235,7 +235,7 @@ const LAB_HINGES = [
         label: 'HVERKEN ... ELLER',
         badge: 'Begge veje lukket • Ingen "ikke"!',
         build: (sc) => sc.neitherText,
-        explain: '"Hverken ... eller" udelukker begge muligheder på én gang — og man sætter aldrig et ekstra "ikke" ind!'
+        explain: '"Hverken ... eller" udelukker begge muligheder på én gang - og man sætter aldrig et ekstra "ikke" ind!'
     }
 ];
 
@@ -254,7 +254,7 @@ const QUIZ_QUESTIONS = [
         sentenceSuffix: 'klokken slår halv otte, går vi ud ad døren.',
         options: ['Når', 'Hvis', 'Eller', 'Medmindre'],
         correct: 'Når',
-        explanation: 'Ved sikre tidspunkter og faste vaner ("hver gang") bruger man altid "Når" på dansk — aldrig "Hvis".'
+        explanation: 'Ved sikre tidspunkter og faste vaner ("hver gang") bruger man altid "Når" på dansk - aldrig "Hvis".'
     },
     {
         prompt: 'Du starter med "Hvis det regner i aften,". Hvilken fortsættelse har KORREKT ordstilling?',
@@ -301,7 +301,7 @@ const QUIZ_QUESTIONS = [
             'Jeg har enten kontanter eller ikke rejsekort på mig.'
         ],
         correct: 'Jeg har hverken kontanter eller rejsekort på mig.',
-        explanation: '"Hverken ... eller" indeholder allerede nægtelsen i sig — så man sætter ALDRIG "ikke" sammen med det.'
+        explanation: '"Hverken ... eller" indeholder allerede nægtelsen i sig - så man sætter ALDRIG "ikke" sammen med det.'
     },
     {
         prompt: 'Hvilken sætning bruger fremtid med "hvis" på naturligt dansk?',
@@ -335,7 +335,7 @@ const QUIZ_QUESTIONS = [
         sentenceSuffix: 'bussen allerede er kørt.',
         options: ['om', 'hvis', 'når', 'eller'],
         correct: 'om',
-        explanation: 'Efter "ved ikke" står et skjult ja/nej-spørgsmål ("om bussen er kørt eller ej") — på dansk bruges altid "om", aldrig "hvis".'
+        explanation: 'Efter "ved ikke" står et skjult ja/nej-spørgsmål ("om bussen er kørt eller ej") - på dansk bruges altid "om", aldrig "hvis".'
     },
     {
         prompt: 'Et indirekte ja/nej-spørgsmål efter "spurgte": Hvilket ord binder sætningen sammen?',
@@ -358,12 +358,12 @@ const QUIZ_QUESTIONS = [
         sentencePrefix: 'Find den rigtige sætning:',
         sentenceSuffix: '',
         options: [
-            'Jeg ved ikke, om det regner — men hvis det regner, tager vi toget.',
-            'Jeg ved ikke, hvis det regner — men om det regner, tager vi toget.',
-            'Jeg ved ikke, hvis det regner — men hvis det regner, tager vi toget.',
-            'Jeg ved ikke, om det regner — men om det regner, vi tager toget.'
+            'Jeg ved ikke, om det regner - men hvis det regner, tager vi toget.',
+            'Jeg ved ikke, hvis det regner - men om det regner, tager vi toget.',
+            'Jeg ved ikke, hvis det regner - men hvis det regner, tager vi toget.',
+            'Jeg ved ikke, om det regner - men om det regner, vi tager toget.'
         ],
-        correct: 'Jeg ved ikke, om det regner — men hvis det regner, tager vi toget.',
+        correct: 'Jeg ved ikke, om det regner - men hvis det regner, tager vi toget.',
         explanation: '"ved ikke, om …" er et skjult ja/nej-spørgsmål, mens "hvis det regner, tager vi toget" er en betingelse (med V2-inversion efter kommaet).'
     }
 ];

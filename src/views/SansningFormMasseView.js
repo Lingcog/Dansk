@@ -6,8 +6,8 @@ import { getActiveVerbNuance, applyVerbNuance } from '../components/DesignSystem
  * SansningFormMasseView - Station 1.3: Form & Masse (Tællelig vs. Utællelig)
  * Diktomisk Split-Stage Vrimlebillede (som i adjektiver_kvalitet/tab_kontrast):
  * 
- *  🔵 VENSTRE SIDE: UTÆLLELIG MASSE (Vand, Mælk, Kaffe, Mel, Sukker) — Det uafgrænsede, flydende
- *  🟠 HØJRE SIDE: TÆLLELIG FORM (En kop, en flaske, to æbler, tre boller) — Det afgrænsede med kontur
+ *  🔵 VENSTRE SIDE: UTÆLLELIG MASSE (Vand, Mælk, Kaffe, Mel, Sukker) - Det uafgrænsede, flydende
+ *  🟠 HØJRE SIDE: TÆLLELIG FORM (En kop, en flaske, to æbler, tre boller) - Det afgrænsede med kontur
  */
 export function renderSansningFormMasseView(container, navigateFn, extraData = {}) {
     container.innerHTML = '';
@@ -868,14 +868,14 @@ export function renderSansningFormMasseView(container, navigateFn, extraData = {
             <div class="contrast-split-stage" id="split-stage">
                 <!-- VENSTRE HALVDEL: UTÆLLELIG MASSE -->
                 <div class="stage-half left-half">
-                    <div class="stage-half-header cool">Venstre: Utællelig masse — uafgrænset substans</div>
+                    <div class="stage-half-header cool">Venstre: Utællelig masse - uafgrænset substans</div>
                     <img src="assets/sansning_masse_venstre.jpg" alt="Utællelig masse i køkkenet" class="stage-half-img" />
                     <div id="left-hotspots-container"></div>
                 </div>
 
                 <!-- HØJRE HALVDEL: TÆLLELIG FORM -->
                 <div class="stage-half right-half">
-                    <div class="stage-half-header warm">Højre: Tællelig form — afgrænset genstand</div>
+                    <div class="stage-half-header warm">Højre: Tællelig form - afgrænset genstand</div>
                     <img src="assets/sansning_form_hoejre.jpg" alt="Tællelige genstande med form" class="stage-half-img" />
                     <div id="right-hotspots-container"></div>
                 </div>

@@ -515,7 +515,7 @@ export function renderStationIndkoebView(container, navigateFn, extraData = {}) 
             padding: 1.2rem; margin-top: 1.5rem; font-size: 1rem; color: #4ade80; text-align: center;
         }
 
-        /* Overemne & Underemne (Model C) */
+        /* Overemne & underemne (Model C) */
         .category-card {
             max-width: 800px; margin: 0 auto; background: var(--by-surface, #073518);
             border: 1px solid var(--by-border, #136832); border-radius: 20px; padding: 2rem;
@@ -2308,11 +2308,11 @@ export function renderStationIndkoebView(container, navigateFn, extraData = {}) 
 
     const subTab1Btn = document.createElement('button');
     subTab1Btn.className = 'sb-sub-btn active';
-    subTab1Btn.innerHTML = `<span>${renderDsIcon('edit', '', { size: 16 })}</span> <span>1. Udforsk & Byg selv</span>`;
+    subTab1Btn.innerHTML = `<span>${renderDsIcon('edit', '', { size: 16 })}</span> <span>1. Udforsk & byg selv</span>`;
 
     const subTab2Btn = document.createElement('button');
     subTab2Btn.className = 'sb-sub-btn';
-    subTab2Btn.innerHTML = `<span>${renderDsIcon('puzzle', '', { size: 16 })}</span> <span>2. Opgave & Puslespil</span>`;
+    subTab2Btn.innerHTML = `<span>${renderDsIcon('puzzle', '', { size: 16 })}</span> <span>2. Opgave & puslespil</span>`;
 
     sbSubNav.appendChild(subTab1Btn);
     sbSubNav.appendChild(subTab2Btn);

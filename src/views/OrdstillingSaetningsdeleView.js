@@ -10,7 +10,7 @@ import {
 } from '../utils/ordstillingColorCodes.js';
 
 // ============================================================================
-// MONOKROME SVG-IKONER (Kølig nordisk stil — nul emojis)
+// MONOKROME SVG-IKONER (Kølig nordisk stil - nul emojis)
 // ============================================================================
 const SVG_CAMERA = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>`;
 const SVG_ZOOM_IN = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>`;
@@ -49,7 +49,7 @@ const ZOOM_TRACKS = {
                     { label: 'Hvor?', text: 'på gaden', color: 'blue' },
                     { label: 'Hvornår?', text: 'om morgenen', color: 'purple' }
                 ],
-                note: 'Grundbilledet fra Ordstilling: 1 enkel grøn brik på Plads 1 — og handlingen "cykler" står på Plads 2.'
+                note: 'Grundbilledet fra Ordstilling: 1 enkel grøn brik på Plads 1 - og handlingen "cykler" står på Plads 2.'
             },
             {
                 zoom: '2×',
@@ -75,7 +75,7 @@ const ZOOM_TRACKS = {
                     { label: 'Hvor?', text: 'på gaden', color: 'blue' },
                     { label: 'Hvornår?', text: 'om morgenen', color: 'purple' }
                 ],
-                note: 'Endnu flere detaljer bagefter ("med orange hue og blå jakke"). Nu er Plads 1 på 9 ord — men "cykler" står stadig fast på Plads 2!'
+                note: 'Endnu flere detaljer bagefter ("med orange hue og blå jakke"). Nu er Plads 1 på 9 ord - men "cykler" står stadig fast på Plads 2!'
             },
             {
                 zoom: '4×',
@@ -134,7 +134,7 @@ const ZOOM_TRACKS = {
                     { label: 'Hvor?', text: 'på cykelstien foran den lille café og den grønne bus', color: 'blue', active: true },
                     { label: 'Hvornår?', text: 'om morgenen', color: 'purple' }
                 ],
-                note: 'Hele den blå brik besvarer stadig ét eneste spørgsmål — "Hvor?" — selvom den nu maler et helt gadebillede.'
+                note: 'Hele den blå brik besvarer stadig ét eneste spørgsmål - "Hvor?" - selvom den nu maler et helt gadebillede.'
             }
         ]
     },
@@ -167,7 +167,7 @@ const ZOOM_TRACKS = {
                     { label: 'Hvor?', text: 'på gaden', color: 'blue' },
                     { label: 'Hvornår?', text: 'en kold vintermorgen i snevejr', color: 'purple', active: true }
                 ],
-                note: 'Tidsbrikken vokser med flere detaljer — og hvis du flytter hele den lilla brik til Plads 1, kommer "cykler" lige efter!'
+                note: 'Tidsbrikken vokser med flere detaljer - og hvis du flytter hele den lilla brik til Plads 1, kommer "cykler" lige efter!'
             },
             {
                 zoom: '3×',
@@ -187,7 +187,7 @@ const ZOOM_TRACKS = {
 };
 
 // ============================================================================
-// DATA: FANE 3 (ZOOM UD — DEN CYKLENDE KVINDE I STØRRE OMGIVELSER)
+// DATA: FANE 3 (ZOOM UD - DEN CYKLENDE KVINDE I STØRRE OMGIVELSER)
 // ============================================================================
 const ZOOM_OUT_SCENES = [
     {
@@ -211,7 +211,7 @@ const ZOOM_OUT_SCENES = [
             main: 'Hun <strong>tager ikke</strong> bussen i dag.',
             sub: 'Hun cykler gennem sneen, fordi hun <strong>ikke tager</strong> bussen i dag.'
         },
-        tip: 'Når baggrunden ("Fordi det sner og er koldt i dag,") står på Plads 1, tæller hele baggrunds-delen som én stor brik — derfor står handlingen "har" straks på Plads 2!'
+        tip: 'Når baggrunden ("Fordi det sner og er koldt i dag,") står på Plads 1, tæller hele baggrunds-delen som én stor brik - derfor står handlingen "har" straks på Plads 2!'
     },
     {
         id: 'selvom',
@@ -280,12 +280,12 @@ const ZOOM_OUT_SCENES = [
             main: 'Sneen <strong>stopper ikke</strong> endnu.',
             sub: 'Hun tager en pause på caféen, hvis sneen <strong>ikke stopper</strong> snart.'
         },
-        tip: 'Betingelsen ("Hvis sneen ikke stopper snart,") sætter rammen for hele sætningen — og inde i baggrunden står "ikke" foran "stopper".'
+        tip: 'Betingelsen ("Hvis sneen ikke stopper snart,") sætter rammen for hele sætningen - og inde i baggrunden står "ikke" foran "stopper".'
     }
 ];
 
 // ============================================================================
-// DATA: FANE 4 — DEL 1: ZOOM IND (6 FARVEKODEDE BYGGEOPGAVER INDE I ÉN BRIK)
+// DATA: FANE 4 - DEL 1: ZOOM IND (6 FARVEKODEDE BYGGEOPGAVER INDE I ÉN BRIK)
 // ============================================================================
 const ZOOM_IN_TASKS = [
     {
@@ -309,7 +309,7 @@ const ZOOM_IN_TASKS = [
     {
         id: 'zi2',
         tag: 'Hvem?-brikken + som-del (Pas på lokkebrik!)',
-        instruction: 'Byg hele Plads 1-brikken med en "som"-del indeni — og sæt handlingen på Plads 2:',
+        instruction: 'Byg hele Plads 1-brikken med en "som"-del indeni - og sæt handlingen på Plads 2:',
         fixedBefore: null,
         fixedAfter: { text: 'roligt forbi.', color: 'neutral' },
         targetLabel: 'Plads 1 + Plads 2',
@@ -321,7 +321,7 @@ const ZOOM_IN_TASKS = [
             { text: 'som har en papirpose i kurven,', color: 'purple' }
         ],
         decoyNote: 'Pas på: én lokkebrik skal IKKE med.',
-        wrongHint: 'Hele "Kvinden, som ..." er Plads 1 — sæt handlingen ("cykler") direkte på Plads 2 og lad lokkebrikken ligge!',
+        wrongHint: 'Hele "Kvinden, som ..." er Plads 1 - sæt handlingen ("cykler") direkte på Plads 2 og lad lokkebrikken ligge!',
         fullSentence: 'Kvinden, som har en papirpose i kurven, cykler roligt forbi.',
         expl: 'Hele "Kvinden, som har en papirpose i kurven," er Plads 1. Der må ikke snige sig et ekstra "hun" ind før handlingen "cykler"!'
     },
@@ -356,7 +356,7 @@ const ZOOM_IN_TASKS = [
             { text: 'vil', color: 'red' },
             { text: 'gerne', color: 'purple' }
         ],
-        wrongHint: 'Sæt det første røde handlingsord ("vil") på Plads 2, så personen ("hun") + småordet ("gerne") — og luk rammen med "cykle".',
+        wrongHint: 'Sæt det første røde handlingsord ("vil") på Plads 2, så personen ("hun") + småordet ("gerne") - og luk rammen med "cykle".',
         fullSentence: 'Om morgenen vil hun gerne cykle gennem byen.',
         expl: 'Når handlingen har to udsagnsord, står det første ("vil") på Plads 2, mens det andet ("cykle") lukker rammen efter personen og småordet ("hun gerne").'
     },
@@ -392,20 +392,20 @@ const ZOOM_IN_TASKS = [
             { text: 'tager', color: 'red' },
             { text: 'På grund af', color: 'purple' }
         ],
-        wrongHint: 'Byg hele årsags-brikken ("På grund af" + "den kolde sne") på Plads 1 — så kommer det røde handlingsord ("tager") på Plads 2 før "hun".',
+        wrongHint: 'Byg hele årsags-brikken ("På grund af" + "den kolde sne") på Plads 1 - så kommer det røde handlingsord ("tager") på Plads 2 før "hun".',
         fullSentence: 'På grund af den kolde sne tager hun den orange hue på.',
-        expl: 'Hele årsags-brikken "På grund af den kolde sne" tæller som Plads 1 — derfor kommer handlingen "tager" straks på Plads 2 før "hun".'
+        expl: 'Hele årsags-brikken "På grund af den kolde sne" tæller som Plads 1 - derfor kommer handlingen "tager" straks på Plads 2 før "hun".'
     }
 ];
 
 // ============================================================================
-// DATA: FANE 4 — DEL 2: ZOOM UD (6 FARVEKODEDE SÆTNINGSDELS-MANIPULATIONER)
+// DATA: FANE 4 - DEL 2: ZOOM UD (6 FARVEKODEDE SÆTNINGSDELS-MANIPULATIONER)
 // ============================================================================
 const ZOOM_OUT_TASKS = [
     {
         id: 'zo1',
         tag: 'Flyt baggrunden forrest (fordi + Plads 2)',
-        instruction: 'Start med baggrunden ("Fordi det sner i dag,") på Plads 1 — og byg forgrunden i rigtig rækkefølge:',
+        instruction: 'Start med baggrunden ("Fordi det sner i dag,") på Plads 1 - og byg forgrunden i rigtig rækkefølge:',
         fixedBefore: null,
         fixedAfter: { text: '.', color: 'neutral' },
         targetLabel: 'Baggrund (Plads 1) + Forgrund (Plads 2)',
@@ -416,14 +416,14 @@ const ZOOM_OUT_TASKS = [
             { text: 'Fordi det sner i dag,', color: 'purple' },
             { text: 'tager', color: 'red' }
         ],
-        wrongHint: 'Sæt baggrunden ("Fordi det sner i dag,") på Plads 1 — så kommer det røde handlingsord ("tager") på Plads 2 før "kvinden".',
+        wrongHint: 'Sæt baggrunden ("Fordi det sner i dag,") på Plads 1 - så kommer det røde handlingsord ("tager") på Plads 2 før "kvinden".',
         fullSentence: 'Fordi det sner i dag, tager kvinden sin varme vinterjakke på.',
         expl: 'Hele baggrunden "Fordi det sner i dag," fylder Plads 1. Derfor springer handlingen "tager" frem på Plads 2 lige efter kommaet!'
     },
     {
         id: 'zo2',
         tag: '"ikke" inde i baggrunden (fordi + ikke)',
-        instruction: 'Byg baggrunds-delen efter "Hun cykler på cykelstien," — husk hvor "ikke" står i baggrunden:',
+        instruction: 'Byg baggrunds-delen efter "Hun cykler på cykelstien," - husk hvor "ikke" står i baggrunden:',
         fixedBefore: { text: 'Hun cykler på cykelstien,', color: 'neutral' },
         fixedAfter: { text: '.', color: 'neutral' },
         targetLabel: 'Baggrund med "ikke"',
@@ -435,7 +435,7 @@ const ZOOM_OUT_TASKS = [
             { text: 'ikke', color: 'purple' },
             { text: 'hun', color: 'green' }
         ],
-        wrongHint: 'Start med "fordi" + personen ("hun") — og husk at "ikke" står FORAN handlingen ("vil" + "tage bussen") i baggrunden!',
+        wrongHint: 'Start med "fordi" + personen ("hun") - og husk at "ikke" står FORAN handlingen ("vil" + "tage bussen") i baggrunden!',
         fullSentence: 'Hun cykler på cykelstien, fordi hun ikke vil tage bussen.',
         expl: 'Inde i baggrunden sniger "ikke" sig altid ind FORAN handlingen: "fordi hun ikke vil tage bussen".'
     },
@@ -474,14 +474,14 @@ const ZOOM_OUT_TASKS = [
             { text: 'Mens kvinden cykler forbi,', color: 'purple' },
             { text: 'kører', color: 'red' }
         ],
-        wrongHint: 'Sæt baggrunden ("Mens kvinden cykler forbi,") på Plads 1 — så kommer "kører" på Plads 2 før "den grønne bus" og "forbi caféen".',
+        wrongHint: 'Sæt baggrunden ("Mens kvinden cykler forbi,") på Plads 1 - så kommer "kører" på Plads 2 før "den grønne bus" og "forbi caféen".',
         fullSentence: 'Mens kvinden cykler forbi, kører den grønne bus forbi caféen.',
         expl: 'Baggrunden ("Mens kvinden cykler forbi,") tæller som én brik på Plads 1, så handlingen "kører" kommer direkte på Plads 2.'
     },
     {
         id: 'zo5',
         tag: 'Betingelse med "ikke" (hvis + ikke + Plads 2)',
-        instruction: 'Byg hele betingelses-sætningen med "hvis" forrest — husk både "ikke" før handlingen og Plads 2 efter kommaet:',
+        instruction: 'Byg hele betingelses-sætningen med "hvis" forrest - husk både "ikke" før handlingen og Plads 2 efter kommaet:',
         fixedBefore: null,
         fixedAfter: { text: '.', color: 'neutral' },
         targetLabel: 'Betingelse (Plads 1) + Forgrund (Plads 2)',
@@ -521,7 +521,7 @@ const ZOOM_OUT_TASKS = [
 ];
 
 // ============================================================================
-// DATA: FANE 4 — DEL 3: HURTIG-QUIZ (8 KONTROLSPØRGSMÅL)
+// DATA: FANE 4 - DEL 3: HURTIG-QUIZ (8 KONTROLSPØRGSMÅL)
 // ============================================================================
 const WORKSHOP_QUIZ = [
     {
@@ -532,7 +532,7 @@ const WORKSHOP_QUIZ = [
             'Den smilende kvinde med orange hue på gaden cykler.'
         ],
         correct: 'Den smilende kvinde med orange hue cykler på gaden.',
-        expl: 'Hele den udvidede grønne brik ("Den smilende kvinde med orange hue") er Plads 1 — og handlingen "cykler" står samlet lige bagefter på Plads 2.'
+        expl: 'Hele den udvidede grønne brik ("Den smilende kvinde med orange hue") er Plads 1 - og handlingen "cykler" står samlet lige bagefter på Plads 2.'
     },
     {
         type: 'Zoom ind · som-del i Plads 1',
@@ -542,7 +542,7 @@ const WORKSHOP_QUIZ = [
             'Kvinden, som har en papirpose i kurven, hun cykler roligt forbi.'
         ],
         correct: 'Kvinden, som har en papirpose i kurven, cykler roligt forbi.',
-        expl: 'Hele "Kvinden, som har en papirpose i kurven," er stadig én samlet Plads 1-brik. Der skal ikke et ekstra "hun" ind — handlingen "cykler" kommer direkte efter kommaet.'
+        expl: 'Hele "Kvinden, som har en papirpose i kurven," er stadig én samlet Plads 1-brik. Der skal ikke et ekstra "hun" ind - handlingen "cykler" kommer direkte efter kommaet.'
     },
     {
         type: 'Zoom ind · 2 handlingsord som ramme',
@@ -562,7 +562,7 @@ const WORKSHOP_QUIZ = [
             'Fordi det sner kraftigt, hun tager sin varme hue på.'
         ],
         correct: 'Fordi det sner kraftigt, tager hun sin varme hue på.',
-        expl: 'Hele baggrunden "Fordi det sner kraftigt" fungerer som én samlet Plads 1-brik — så forgrundens handling ("tager") står på Plads 2!'
+        expl: 'Hele baggrunden "Fordi det sner kraftigt" fungerer som én samlet Plads 1-brik - så forgrundens handling ("tager") står på Plads 2!'
     },
     {
         type: 'Zoom ud · "ikke" i baggrunden',
@@ -1334,7 +1334,7 @@ export function renderOrdstillingSaetningsdeleView(container, navigateFn, extraD
     }
 
     // ========================================================================
-    // FANE 3: ZOOM UD — FORGRUND & BAGGRUND (DEN CYKLENDE KVINDE I OMGIVELSERNE)
+    // FANE 3: ZOOM UD - FORGRUND & BAGGRUND (DEN CYKLENDE KVINDE I OMGIVELSERNE)
     // ========================================================================
     function renderZoomOutTab(lang, rtlAttr, t) {
         const sc = ZOOM_OUT_SCENES.find(x => x.id === activeSceneId) || ZOOM_OUT_SCENES[0];

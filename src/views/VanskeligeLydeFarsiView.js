@@ -234,9 +234,9 @@ export function renderVanskeligeLydeFarsiView(container, navigateFn, extraData =
             id: 'bloedt_d',
             badge: 'تمرکز ۱',
             titleDa: '1. Blødt d – "Ånde på brillerne"',
-            titleFa: '۱. حرف d نرم دانمارکی — «ها کردن روی عینک»',
+            titleFa: '۱. حرف d نرم دانمارکی - «ها کردن روی عینک»',
             descDa: 'Persisk (farsi) har kun hårdt dental-d (د) og mangler dansk blødt d (brød, mad, gade). Læg tungespidsen fladt mod undertænderne og lad varm luft glide blødt ud uden at spærre af.',
-            descFa: 'در زبان فارسی حرف <strong>د</strong> همیشه با برخورد محکم نوک زبان به پشت دندان‌های بالا ساخته می‌شود، اما <strong>d</strong> نرم دانمارکی (<em>mad, brød, gade</em>) اصلاً مثل «د» یا «ز» نیست! نوک زبان را کاملاً آرام پشت دندان‌های پایین بخوابانید و فقط هوای گرم را روی آن جاری کنید — دقیقاً مثل وقتی که می‌خواهید روی شیشه عینک «ها» کنید تا تمیز شود!',
+            descFa: 'در زبان فارسی حرف <strong>د</strong> همیشه با برخورد محکم نوک زبان به پشت دندان‌های بالا ساخته می‌شود، اما <strong>d</strong> نرم دانمارکی (<em>mad, brød, gade</em>) اصلاً مثل «د» یا «ز» نیست! نوک زبان را کاملاً آرام پشت دندان‌های پایین بخوابانید و فقط هوای گرم را روی آن جاری کنید - دقیقاً مثل وقتی که می‌خواهید روی شیشه عینک «ها» کنید تا تمیز شود!',
             optA: { label: '🇩🇰 d نرم (brød, mad)', ex: 'brød, mad, gade', words: ['brød', 'mad', 'sød', 'gade'] },
             optB: { label: '🇮🇷 تله: «د» سفت یا «ت»', ex: 'dag (در اول کلمه سفت است!)', words: ['dag', 'dør', 'dansk'] },
             trickFa: '<strong>قانون طلایی:</strong> در اول کلمه (<em><strong>d</strong>ag</em>) صدای d سفت است (شبیه «د»). اما در وسط یا آخر کلمه (<em>ma<strong>d</strong>, brø<strong>d</strong>, sø<strong>d</strong></em>) زبان را پایین نگه دارید و فقط نفس گرم بیرون بدهید!',
@@ -256,7 +256,7 @@ export function renderVanskeligeLydeFarsiView(container, navigateFn, extraData =
                     <rect x="64" y="66" width="8" height="16" rx="2" fill="#e2e8f0"/>
                     <path d="M 155 110 Q 112 95 72 78" fill="none" stroke="#ef4444" stroke-width="7" stroke-linecap="round"/>
                     <line x1="56" y1="68" x2="56" y2="95" stroke="#fde047" stroke-width="3"/>
-                    <text x="120" y="48" text-anchor="middle" fill="#fca5a5" font-size="11" font-weight="bold">زبان به سقف دهان خورد [د/ت] — بیش از حد سفت!</text>
+                    <text x="120" y="48" text-anchor="middle" fill="#fca5a5" font-size="11" font-weight="bold">زبان به سقف دهان خورد [د/ت] - بیش از حد سفت!</text>
                 </svg>`,
             minimalPairs: [
                 { a: 'mad', b: 'mat', meanA: 'غذا (d نرم)', meanB: 'کدر / مات (t سفت)', ctxA: 'Vi laver mad i køkkenet.', ctxB: 'Farven er helt mat.' },
@@ -274,13 +274,13 @@ export function renderVanskeligeLydeFarsiView(container, navigateFn, extraData =
             badge: 'تمرکز ۲',
             titleDa: '2. P / T / K med pust ("papirtesten") vs. B / D / G',
             titleFa: '۲. حروف انفجاری P / T / K با فشار هوا در برابر B / D / G',
-            descDa: 'På dansk har P, T, K i forlyd et markant pust (pære, tale, kaffe), mens B, D, G er helt ustemte uden pust! Hvis P/T/K siges uden nok pust — eller hvis t holdes helt fladt ved tænderne — høres det for danskere som B/D/G.',
-            descFa: 'در زبان دانمارکی حروف <strong>B, D, G</strong> در اول کلمه مثل فارسی لرزش حنجره ندارند — تنها فرقشان با <strong>P, T, K</strong> میزان <strong>فشار هوا (پُف)</strong> است! یعنی اگر اول <em>pære, tale, kaffe</em> محکم هوا بیرون ندهید (پـِه، تـِه، کـِه)، دانمارکی‌ها فکر می‌کنند گفته‌اید <em>bære, dale, gaffe</em>!',
+            descDa: 'På dansk har P, T, K i forlyd et markant pust (pære, tale, kaffe), mens B, D, G er helt ustemte uden pust! Hvis P/T/K siges uden nok pust - eller hvis t holdes helt fladt ved tænderne - høres det for danskere som B/D/G.',
+            descFa: 'در زبان دانمارکی حروف <strong>B, D, G</strong> در اول کلمه مثل فارسی لرزش حنجره ندارند - تنها فرقشان با <strong>P, T, K</strong> میزان <strong>فشار هوا (پُف)</strong> است! یعنی اگر اول <em>pære, tale, kaffe</em> محکم هوا بیرون ندهید (پـِه، تـِه، کـِه)، دانمارکی‌ها فکر می‌کنند گفته‌اید <em>bære, dale, gaffe</em>!',
             optA: { label: '💨 با فشار هوا: P, T, K', ex: 'pære, pande, tale, kaffe', words: ['pære', 'pande', 'tale', 'kaffe'] },
             optB: { label: '🤫 بدون فشار هوا: B, D, G', ex: 'bære, bande, dale, gade', words: ['bære', 'bande', 'dale', 'gade'] },
             trickFa: '<strong>آزمایش کاغذ:</strong> یک برگ کاغذ را ۳ سانتی‌متر جلوی دهان بگیرید. وقتی <em><strong>p</strong>ære, <strong>t</strong>ale, <strong>k</strong>old</em> می‌گویید، فشار هوا باید کاغذ را تکان دهد! اما برای <em><strong>b</strong>ære, <strong>d</strong>ale, <strong>g</strong>ade</em> کاغذ باید کاملاً بی‌حرکت بماند.',
             diagTitleA: 'P, T, K اول کلمه: انفجار شدید هوا کاغذ را به حرکت در می‌آورد!',
-            diagTitleB: 'B, D, G: آرام و بی‌صدا — بدون پُف هوا، کاغذ تکان نمی‌خورد',
+            diagTitleB: 'B, D, G: آرام و بی‌صدا - بدون پُف هوا، کاغذ تکان نمی‌خورد',
             diagSvg: (isTargetA) => isTargetA ? `
                 <svg viewBox="0 0 240 155" width="100%" height="155">
                     <circle cx="80" cy="82" r="22" fill="none" stroke="#475569" stroke-width="3"/>
@@ -294,7 +294,7 @@ export function renderVanskeligeLydeFarsiView(container, navigateFn, extraData =
                     <circle cx="80" cy="82" r="22" fill="none" stroke="#475569" stroke-width="3"/>
                     <ellipse cx="56" cy="84" rx="7" ry="5" fill="#38bdf8"/>
                     <line x1="16" y1="45" x2="16" y2="120" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
-                    <text x="155" y="75" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="bold">بدون پُف هوا — کاغذ ثابت است</text>
+                    <text x="155" y="75" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="bold">بدون پُف هوا - کاغذ ثابت است</text>
                     <text x="155" y="95" text-anchor="middle" fill="#cbd5e1" font-size="11">bære • dale • gade</text>
                 </svg>`,
             minimalPairs: [
@@ -312,14 +312,14 @@ export function renderVanskeligeLydeFarsiView(container, navigateFn, extraData =
             id: 'dansk_r',
             badge: 'تمرکز ۳',
             titleDa: '3. Dansk R – Svælg-krage (tæt på غ) & smeltet slut-r',
-            titleFa: '۳. حرف R حلقی (مثل غ فارسی!) — نه «ر» نوک زبانی!',
+            titleFa: '۳. حرف R حلقی (مثل غ فارسی!) - نه «ر» نوک زبانی!',
             descDa: 'Farsi ruller "r" med tungespidsen (ر), men farsi HAR lyden غ (ghain) bagerst i svælget! Dansk for-R (rød, ris) laves præcis deromme som et blødt غ, og slut-R (mor, bror, spiser) smelter helt ind i vokalen.',
-            descFa: 'یک مزیت بزرگ برای فارسی‌زبان‌ها! در فارسی حرف <strong>ر</strong> با لرزش نوک زبان گفته می‌شود، اما دانمارکی‌ها اصلاً نوک زبان را نمی‌چرخانند. در عوض <strong>R</strong> اول کلمه دانمارکی (<em>rød, ris</em>) دقیقاً از ته گلو می‌آید — شبیه حرف <strong>غ</strong> (غذا / غروب) در فارسی! و در آخر کلمات (<em>mor, bror, spiser</em>)، صدای r کاملاً در مصوت حل و ناپدید می‌شود.',
+            descFa: 'یک مزیت بزرگ برای فارسی‌زبان‌ها! در فارسی حرف <strong>ر</strong> با لرزش نوک زبان گفته می‌شود، اما دانمارکی‌ها اصلاً نوک زبان را نمی‌چرخانند. در عوض <strong>R</strong> اول کلمه دانمارکی (<em>rød, ris</em>) دقیقاً از ته گلو می‌آید - شبیه حرف <strong>غ</strong> (غذا / غروب) در فارسی! و در آخر کلمات (<em>mor, bror, spiser</em>)، صدای r کاملاً در مصوت حل و ناپدید می‌شود.',
             optA: { label: '🦅 R اول کلمه (ته گلو مثل غ: rød, ris)', ex: 'rød, ris, ret', words: ['rød', 'ris', 'ret', 'rugbrød'] },
             optB: { label: '🌊 R آخر کلمه (محو در واکه: mor, spiser)', ex: 'mor, bror, spiser', words: ['mor', 'bror', 'spiser', 'lærer'] },
             trickFa: '<strong>ترفند عالی برای فارسی‌زبان‌ها:</strong> نوک زبان را پشت دندان‌های پایین قفل کنید تا اصلاً نتواند «ر» فارسی بسازد! بعد خیلی نرم یک <strong>«غ»</strong> ملایم ته گلو بگویید (<em>rød, ris</em>)۔ و آخر کلماتی مثل <em>mo<strong>r</strong></em> و <em>spise<strong>r</strong></em> دهان را فقط باز نگه دارید (هیچ «ر» نگویید!).',
-            diagTitleA: 'R اول کلمه: تولید صدا در عمق گلو (مثل غ — نوک زبان کاملاً بی‌حرکت)',
-            diagTitleB: 'R آخر کلمه: هیچ ر نوک‌زبانی نیست — پایان نرم و باز در واکه',
+            diagTitleA: 'R اول کلمه: تولید صدا در عمق گلو (مثل غ - نوک زبان کاملاً بی‌حرکت)',
+            diagTitleB: 'R آخر کلمه: هیچ ر نوک‌زبانی نیست - پایان نرم و باز در واکه',
             diagSvg: (isTargetA) => isTargetA ? `
                 <svg viewBox="0 0 240 155" width="100%" height="155">
                     <path d="M 45 28 Q 95 16 145 28 Q 180 48 185 120" fill="none" stroke="#475569" stroke-width="3"/>
@@ -384,7 +384,7 @@ export function renderVanskeligeLydeFarsiView(container, navigateFn, extraData =
             titleDa: '5. V (tænder mod læbe) & klynger uden støttevokalen "e-"',
             titleFa: '۵. حرف V (دندان روی لب) و خوشه‌های آوایی بدون «اِ-» اضافی (sk-, sp-, st-)',
             descDa: 'Farsi tillader ikke to konsonanter i starten af et ord og sætter derfor naturligt støttevokalen "e-" foran ("eskole", "espiser", "ebrød")! Hold desuden overtænderne let mod underlæben på V (især hvad, hvor, vand).',
-            descFa: 'فارسی‌زبان‌ها هنگام یادگیری دانمارکی دو تله بسیار رایج دارند:<br>۱) <strong>اضافه کردن «اِ-» اول خوشه‌ها (<em>skole, spiser, stor</em>):</strong> در فارسی هیچ کلمه‌ای با دو صامت شروع نمی‌شود، برای همین ناخودآگاه اولش «اِ» می‌گذاریم و می‌گوییم <em>«اِسکوله / اِسپیسِر»</em>! در دانمارکی یکسره از صدای کشیده <strong>sss-kole</strong> شروع کنید — اصلاً «اِ» نگویید!<br>۲) <strong>حرف V (<em>vand, vi, vinter, hvad</em>):</strong> دندان‌های بالا حتماً باید با لب پایین تماس داشته باشند (لب‌ها را مثل W انگلیسی غنچه نکنید).',
+            descFa: 'فارسی‌زبان‌ها هنگام یادگیری دانمارکی دو تله بسیار رایج دارند:<br>۱) <strong>اضافه کردن «اِ-» اول خوشه‌ها (<em>skole, spiser, stor</em>):</strong> در فارسی هیچ کلمه‌ای با دو صامت شروع نمی‌شود، برای همین ناخودآگاه اولش «اِ» می‌گذاریم و می‌گوییم <em>«اِسکوله / اِسپیسِر»</em>! در دانمارکی یکسره از صدای کشیده <strong>sss-kole</strong> شروع کنید - اصلاً «اِ» نگویید!<br>۲) <strong>حرف V (<em>vand, vi, vinter, hvad</em>):</strong> دندان‌های بالا حتماً باید با لب پایین تماس داشته باشند (لب‌ها را مثل W انگلیسی غنچه نکنید).',
             optA: { label: '🦷 V (دندان روی لب) & شروع مستقیم sk-/sp-', ex: 'vand, vinter, skole, spiser', words: ['vand', 'vinter', 'skole', 'spiser'] },
             optB: { label: '🚫 تله: گذاشتن «اِ-» (eskole) یا W با دو لب', ex: 'hvad, hvor (h خاموش + دندان روی لب)', words: ['hvad', 'hvor', 'stor', 'station'] },
             trickFa: '<strong>تمرین جلوی آینه:</strong> قبل از گفتن <em><strong>s</strong>kole</em> یا <em><strong>s</strong>piser</em>، دو ثانیه صدای مار «سسسس» بکشید و فوراً بچسبانید به «کوله»: <strong>sss-kole</strong> (بدون کوچک‌ترین «اِ» اولش)! و برای <em><strong>v</strong>and / <strong>hv</strong>ad</em> دندان بالا را روی لب پایین ببینید.',
@@ -404,7 +404,7 @@ export function renderVanskeligeLydeFarsiView(container, navigateFn, extraData =
                 </svg>`,
             minimalPairs: [
                 { a: 'vand', b: 'fand', meanA: 'آب (دندان روی لب + لرزش صدا V)', meanB: 'F (بدون لرزش حنجره)', ctxA: 'Jeg drikker koldt vand.', ctxB: 'در V گلو می‌لرزد اما در F نه.' },
-                { a: 'skole', b: 'kole', meanA: 'مدرسه (مستقیم sss-kole، بدون «اِ»)', meanB: 'بدون s اول', ctxA: 'Børnene går i skole.', ctxB: 'نگویید "اِسکوله" — بگویید sss-kole!' },
+                { a: 'skole', b: 'kole', meanA: 'مدرسه (مستقیم sss-kole، بدون «اِ»)', meanB: 'بدون s اول', ctxA: 'Børnene går i skole.', ctxB: 'نگویید "اِسکوله" - بگویید sss-kole!' },
                 { a: 'spis', b: 'is', meanA: 'بخور! (مستقیم sp-)', meanB: 'یخ / بستنی', ctxA: 'Spis nu din mad!', ctxB: 'Spis با کشش سسس-پیس شروع می‌شود.' }
             ],
             speechExercises: [
@@ -488,7 +488,7 @@ export function renderVanskeligeLydeFarsiView(container, navigateFn, extraData =
         hero.innerHTML = `
             <div class="vlfa-hero-kicker">${isDa ? '🇮🇷 تمرین ویژه تلفظ دانمارکی برای فارسی‌زبانان • سطح ۲ (Trin 2)' : '🇮🇷 تمرین ویژه تلفظ دانمارکی برای فارسی‌زبانان • سطح ۲'}</div>
             <h1 dir="rtl">${modData.titleFa}</h1>
-            <p dir="rtl">${isDa ? `<span dir="ltr">${modData.titleDa}</span> — ` : ''}وضعیت دهان و زبان، تشخیص تفاوت شنیداری و تمرین تلفظ با میکروفون</p>
+            <p dir="rtl">${isDa ? `<span dir="ltr">${modData.titleDa}</span> - ` : ''}وضعیت دهان و زبان، تشخیص تفاوت شنیداری و تمرین تلفظ با میکروفون</p>
         `;
         viewContainer.appendChild(hero);
 
@@ -608,7 +608,7 @@ export function renderVanskeligeLydeFarsiView(container, navigateFn, extraData =
                 const ok = pick === pair._target;
                 if (ok) pairScore++;
                 fbEl.innerHTML = `<div style="padding:0.75rem; border-radius:10px; font-weight:800; background:${ok ? 'rgba(34,197,94,0.2)' : 'rgba(239,68,68,0.2)'}; color:${ok ? '#4ade80' : '#f87171'};" dir="rtl">
-                    ${ok ? `🎉 آفرین! کلمه درست "${targetWord}" است.` : `❌ دقیق نبود — کلمه درست "${targetWord}" است.`}
+                    ${ok ? `🎉 آفرین! کلمه درست "${targetWord}" است.` : `❌ دقیق نبود - کلمه درست "${targetWord}" است.`}
                 </div>`;
                 playAudio(targetWord, 0.75);
             }

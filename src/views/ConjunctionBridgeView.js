@@ -190,7 +190,7 @@ export function renderConjunctionBridgeView(container, navigateFn, extraData = {
             id: 'fordi',
             word: 'fordi',
             category: 'cause',
-            categoryLabel: 'Årsag & Følge',
+            categoryLabel: 'Årsag & følge',
             dsIcon: 'activity',
             badge: 'Årsag (Hvorfor?)',
             color: '#22c55e', // Grøn
@@ -208,7 +208,7 @@ export function renderConjunctionBridgeView(container, navigateFn, extraData = {
             id: 'derfor',
             word: 'derfor',
             category: 'cause',
-            categoryLabel: 'Årsag & Følge',
+            categoryLabel: 'Årsag & følge',
             dsIcon: 'zap',
             badge: 'Konsekvens (Resultat)',
             color: '#f59e0b', // Amber / Guld
@@ -252,9 +252,9 @@ export function renderConjunctionBridgeView(container, navigateFn, extraData = {
             id: 'når',
             word: 'når',
             category: 'time',
-            categoryLabel: 'Tid & Tidsfæstelse',
+            categoryLabel: 'Tid & tidsfæstelse',
             dsIcon: 'clock',
-            badge: 'Nutid & Gentagelse',
+            badge: 'Nutid & gentagelse',
             color: '#38bdf8', // Himmelblå
             colorGlow: 'rgba(56, 189, 248, 0.45)',
             role: 'Hver gang eller i fremtiden',
@@ -270,7 +270,7 @@ export function renderConjunctionBridgeView(container, navigateFn, extraData = {
             id: 'da',
             word: 'da',
             category: 'time',
-            categoryLabel: 'Tid & Tidsfæstelse',
+            categoryLabel: 'Tid & tidsfæstelse',
             dsIcon: 'pointInTime',
             badge: 'Fortid (Dengang)',
             color: '#818cf8', // Indigo
@@ -288,7 +288,7 @@ export function renderConjunctionBridgeView(container, navigateFn, extraData = {
             id: 'selvom',
             word: 'selvom',
             category: 'contrast',
-            categoryLabel: 'Forhindring & Kontrast',
+            categoryLabel: 'Forhindring & kontrast',
             dsIcon: 'target',
             badge: 'Trods modstand',
             color: '#ec4899', // Pink / Magenta
@@ -306,7 +306,7 @@ export function renderConjunctionBridgeView(container, navigateFn, extraData = {
             id: 'men',
             word: 'men',
             category: 'contrast',
-            categoryLabel: 'Forhindring & Kontrast',
+            categoryLabel: 'Forhindring & kontrast',
             dsIcon: 'scale',
             badge: 'Modsætning (Kontrast)',
             color: '#ef4444', // Rød
@@ -324,7 +324,7 @@ export function renderConjunctionBridgeView(container, navigateFn, extraData = {
             id: 'og',
             word: 'og',
             category: 'connect',
-            categoryLabel: 'Forbindelse & Hensigt',
+            categoryLabel: 'Forbindelse & hensigt',
             dsIcon: 'bridge',
             badge: 'Forbindelse (Addition)',
             color: '#14b8a6', // Teal
@@ -342,9 +342,9 @@ export function renderConjunctionBridgeView(container, navigateFn, extraData = {
             id: 'så',
             word: 'så',
             category: 'connect',
-            categoryLabel: 'Forbindelse & Hensigt',
+            categoryLabel: 'Forbindelse & hensigt',
             dsIcon: 'keyRule',
-            badge: 'Hensigt & Mål',
+            badge: 'Hensigt & mål',
             color: '#a855f7', // Lilla
             colorGlow: 'rgba(168, 85, 247, 0.45)',
             role: 'Viser formålet bag handlingen',
@@ -706,10 +706,10 @@ export function renderConjunctionBridgeView(container, navigateFn, extraData = {
 
         // Gruppér i 4 pædagogiske familier
         const categories = [
-            { key: 'cause', title: getTranslation('conj_cat_cause', 'Årsag & Følge'), dsIcon: 'activity' },
-            { key: 'time', title: getTranslation('conj_cat_time', 'Tid & Tidsfæstelse'), dsIcon: 'clock' },
-            { key: 'contrast', title: getTranslation('conj_cat_contrast', 'Forhindring & Kontrast'), dsIcon: 'scale' },
-            { key: 'connect', title: getTranslation('conj_cat_connect', 'Forbindelse & Hensigt'), dsIcon: 'bridge' }
+            { key: 'cause', title: getTranslation('conj_cat_cause', 'Årsag & følge'), dsIcon: 'activity' },
+            { key: 'time', title: getTranslation('conj_cat_time', 'Tid & tidsfæstelse'), dsIcon: 'clock' },
+            { key: 'contrast', title: getTranslation('conj_cat_contrast', 'Forhindring & kontrast'), dsIcon: 'scale' },
+            { key: 'connect', title: getTranslation('conj_cat_connect', 'Forbindelse & hensigt'), dsIcon: 'bridge' }
         ];
 
         let cardsHtml = '';

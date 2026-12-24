@@ -1,7 +1,7 @@
 export const SAMTALEHJAELP_DA = {
     card_title: 'Samtalehjælp',
     page_title: 'Samtalehjælp',
-    page_subtitle: 'Opbyg mundtlige sætninger og sproghandlinger trin for trin i den rigtige rækkefølge — til billedbeskrivelse, begrundede holdninger og egne erfaringer.',
+    page_subtitle: 'Opbyg mundtlige sætninger og sproghandlinger trin for trin i den rigtige rækkefølge - til billedbeskrivelse, begrundede holdninger og egne erfaringer.',
 
     // Top document card ("Dit mundtlige svar")
     doc_title: 'Dit mundtlige svar',
@@ -33,7 +33,7 @@ export const SAMTALEHJAELP_DA = {
     rev_q3_title: '3. Nuancering og detaljer',
     rev_q3_text: 'Har du uddybet med mindst én ekstra detalje (fx "som/der", "samtidig" eller "på den ene side / på den anden side")?',
     rev_q4_title: '4. Tid (nutid vs. datid)',
-    rev_q4_text: 'Bruger du nutid til billedbeskrivelse og holdninger — og datid, hvis du fortæller om din egen barndom?',
+    rev_q4_text: 'Bruger du nutid til billedbeskrivelse og holdninger - og datid, hvis du fortæller om din egen barndom?',
     rev_q5_title: '5. Sig svaret højt',
     rev_q5_text: 'Tryk på "Lyt til hele svaret", og prøv derefter at sige hele svaret højt uden at kigge på skærmen.',
 
@@ -54,10 +54,10 @@ export const SAMTALEHJAELP_DA = {
     hint_erfaring_1_text: 'Fortæller du om dine børn i dag, så brug nutid ("spiller", "går til"). Fortæller du om din barndom, så brug datid ("spillede", "lavede").',
     hint_erfaring_1_link: 'Øv datid vs. nutid →',
     hint_erfaring_2_title: 'Start med tidsudtryk',
-    hint_erfaring_2_text: 'Prøv "Da jeg var barn spillede jeg ..." — så viser du både datid og sikker V2-ordstilling.',
+    hint_erfaring_2_text: 'Prøv "Da jeg var barn spillede jeg ..." - så viser du både datid og sikker V2-ordstilling.',
 
     hint_dyn_reason_title: 'Tilføj en begrundelse',
-    hint_dyn_reason_text: 'Prøv at udvide din næste sætning i Trin 4 med ", fordi ..." eller ", men ..." — det løfter dit svar ved PD2.',
+    hint_dyn_reason_text: 'Prøv at udvide din næste sætning i Trin 4 med ", fordi ..." eller ", men ..." - det løfter dit svar ved PD2.',
     hint_dyn_reason_link: 'Øv konjunktioner →',
     hint_dyn_jeg_title: 'Variér starten af dine sætninger',
     hint_dyn_jeg_text: 'Dine sidste to sætninger starter med "Jeg". Prøv en V2-start som "Derfor ...", "På den anden side ..." eller "I fritiden ...".',
@@ -71,11 +71,11 @@ export const SAMTALEHJAELP_DA = {
     flow_title: 'Byg din sætning (sproghandling)',
     genre_label: 'Vælg genre (PD2):',
     genre_beskriv_label: '1. Beskriv billedet',
-    genre_beskriv_tip: 'PD2 Del 2 · Eksaminator spørger: "Vil du godt beskrive situationen på billedet?" — Start med overblik, fortæl hvem der er på billedet, hvad de laver, og hvordan stemningen er.',
+    genre_beskriv_tip: 'PD2 Del 2 · Eksaminator spørger: "Vil du godt beskrive situationen på billedet?" - Start med overblik, fortæl hvem der er på billedet, hvad de laver, og hvordan stemningen er.',
     genre_mening_label: '2. Udtryk din mening om situationen (generelt spørgsmål)',
-    genre_mening_tip: 'PD2 Del 2 · Eksaminator spørger: "Synes du, det er en god idé, at ...? Hvorfor / hvorfor ikke?" — Udtryk din holdning tydeligt, begrund med "fordi" og nuancér evt. med "på den ene side / på den anden side".',
+    genre_mening_tip: 'PD2 Del 2 · Eksaminator spørger: "Synes du, det er en god idé, at ...? Hvorfor / hvorfor ikke?" - Udtryk din holdning tydeligt, begrund med "fordi" og nuancér evt. med "på den ene side / på den anden side".',
     genre_erfaring_label: '3. Fortæl lidt om dine egne erfaringer',
-    genre_erfaring_tip: 'PD2 Del 2 · Eksaminator spørger: "Har du selv børn? Hvad laver de i fritiden?" eller "Hvad lavede du selv i fritiden, da du var barn?" — Brug nutid om i dag eller datid om din barndom.',
+    genre_erfaring_tip: 'PD2 Del 2 · Eksaminator spørger: "Har du selv børn? Hvad laver de i fritiden?" eller "Hvad lavede du selv i fritiden, da du var barn?" - Brug nutid om i dag eller datid om din barndom.',
 
     // Speech-act category labels
     cat_overblik: 'Overblik / Sted (V2)',

@@ -684,7 +684,7 @@ export function renderKonjunktionerFordiDerforView(container, navigateFn, extraD
 
         const stage = document.createElement('div');
         stage.className = 'vrimmel-stage';
-        stage.innerHTML = `<img src="${baseUrl}assets/fordi_derfor_vrimmel.jpg" alt="Fordi og Derfor Vrimlebillede" class="vrimmel-img" />`;
+        stage.innerHTML = `<img src="${baseUrl}assets/fordi_derfor_vrimmel.jpg" alt="Fordi og derfor Vrimlebillede" class="vrimmel-img" />`;
 
         const visibleWords = FORDI_DERFOR_DATA.filter(item => activeFilter === 'alle' || item.category === activeFilter);
 
@@ -742,7 +742,7 @@ export function renderKonjunktionerFordiDerforView(container, navigateFn, extraD
                         ${trans.sentence ? `<div style="color:#fde68a; font-size:0.92rem; margin-bottom:0.7rem;">"${trans.sentence}"</div>` : ''}
                     </div>
                     <div class="inspector-scene-box" style="border-left:3px solid #f97316;">
-                        <div style="font-size:0.8rem; font-weight:800; color:#fdba74;">Kognitiv & Grammatisk Regel</div>
+                        <div style="font-size:0.8rem; font-weight:800; color:#fdba74;">Kognitiv & grammatisk Regel</div>
                         <p style="color:#cbd5e1; margin:0.3rem 0 0;">${item.ruleHint}</p>
                     </div>
                     <div style="display:flex; gap:0.8rem;">
@@ -955,7 +955,7 @@ export function renderKonjunktionerFordiDerforView(container, navigateFn, extraD
     function renderTabDetektiv(parent) {
         const box = document.createElement('div');
         box.className = 'detektiv-container';
-        box.innerHTML = `<h2 style="text-align:center; color:#7dd3fc; margin-top:0;">Årsag/Virkning-Detektiven & Ordstillings-Spor</h2><div id="fd-det-list"></div>`;
+        box.innerHTML = `<h2 style="text-align:center; color:#7dd3fc; margin-top:0;">Årsag/Virkning-Detektiven & ordstillings-Spor</h2><div id="fd-det-list"></div>`;
         parent.appendChild(box);
         const list = box.querySelector('#fd-det-list');
 
@@ -1029,7 +1029,7 @@ export function renderKonjunktionerFordiDerforView(container, navigateFn, extraD
         const box = document.createElement('div');
         box.className = 'detektiv-container';
         box.innerHTML = `
-            <h2 style="text-align:center; color:#fdba74; margin-top:0;">Sætnings-Vendemaskinen: Vend mellem Fordi og Derfor</h2>
+            <h2 style="text-align:center; color:#fdba74; margin-top:0;">Sætnings-Vendemaskinen: Vend mellem Fordi og derfor</h2>
             <p style="text-align:center; color:#cbd5e1; max-width:740px; margin:0 auto 1.5rem;">
                 Når du vender en <strong><em>fordi</em></strong>-sætning til en <strong><em>derfor</em></strong>-sætning, bytter <strong>Årsag</strong> og <strong>Virkning</strong> plads – og ordstillingen skifter fra ledsætning til inversion!
             </p>

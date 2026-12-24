@@ -2,7 +2,7 @@
  * grantraeet_nutiden_data.js
  *
  * Dansk hoveddata + engelsk reference-støtte (EN) til "Fra eventyr til nutiden"
- * i H.C. Andersens "Grantræet" — 9 hverdags-personer (3 fra Del 1, 3 fra Del 2, 3 fra Del 3),
+ * i H.C. Andersens "Grantræet" - 9 hverdags-personer (3 fra Del 1, 3 fra Del 2, 3 fra Del 3),
  * hver med 4 stilladserede trin og én sammenhængende 5-replikkers hverdagssamtale (45 replikker i alt).
  */
 
@@ -10,7 +10,7 @@ export const GRANTRAEET_NUTIDEN_UI_DA = {
     "tag": "DA",
     "badge": "Fra eventyr til nutiden · 9 personer",
     "title": "Brug ordene fra Grantræet i din hverdag",
-    "sub": "Skov, guldstjerner og loft er skiftet ud med lejlighed, arbejde, tog, fest og familie — men verberne, adjektiverne, adverbierne og sammenhængsordene fra eventyret er præcis de samme.",
+    "sub": "Skov, guldstjerner og loft er skiftet ud med lejlighed, arbejde, tog, fest og familie - men verberne, adjektiverne, adverbierne og sammenhængsordene fra eventyret er præcis de samme.",
     "supportOn": "Støtte: Til",
     "daOnly": "Kun dansk",
     "backpackTitle": "Din ord-rygsæk fra Grantræet",
@@ -46,7 +46,7 @@ export const GRANTRAEET_NUTIDEN_UI_DA = {
     "nextDialogBtn": "Næste dialog",
     "checkSentence": "Tjek sætning",
     "reset": "Nulstil",
-    "fillAllSlots": "Udfyld alle 4 pladser først — klik på klodserne nedenfor.",
+    "fillAllSlots": "Udfyld alle 4 pladser først - klik på klodserne nedenfor.",
     "nextBuilder": "Næste trin: Byg sætningen →",
     "nextDialog": "Næste trin: Mini-dialog (5) →",
     "nextPersonal": "Næste trin: Din egen sætning →",
@@ -58,14 +58,14 @@ export const GRANTRAEET_NUTIDEN_UI_DA = {
     "savedPrefix": "Gemt! Din danske hverdagssætning:",
     "slotsOkPrefix": "pladser er allerede rigtige (låst i grønt).",
     "slotErrHint": "Kig på",
-    "slotErrAction": "— klik på en rød brik for at flytte den (bemærk farvekanten)."
+    "slotErrAction": "- klik på en rød brik for at flytte den (bemærk farvekanten)."
 };
 
 export const GRANTRAEET_NUTIDEN_UI_EN = {
     "tag": "EN",
     "badge": "From Fairy Tale to Today · 9 people",
     "title": "Use the words from The Fir Tree in everyday life",
-    "sub": "Forest, gold stars, and attic are replaced by apartment, work, train, party, and family — while the verbs, adjectives, adverbs, and connectors from the fairy tale stay the same.",
+    "sub": "Forest, gold stars, and attic are replaced by apartment, work, train, party, and family - while the verbs, adjectives, adverbs, and connectors from the fairy tale stay the same.",
     "supportOn": "Support: On",
     "daOnly": "Danish only",
     "backpackTitle": "Your word backpack from The Fir Tree",
@@ -101,7 +101,7 @@ export const GRANTRAEET_NUTIDEN_UI_EN = {
     "nextDialogBtn": "Next dialogue",
     "checkSentence": "Check sentence",
     "reset": "Reset",
-    "fillAllSlots": "Fill all 4 slots first — click the blocks below.",
+    "fillAllSlots": "Fill all 4 slots first - click the blocks below.",
     "nextBuilder": "Next step: Build the sentence →",
     "nextDialog": "Next step: Mini-dialogue (5) →",
     "nextPersonal": "Next step: Your own sentence →",
@@ -113,7 +113,7 @@ export const GRANTRAEET_NUTIDEN_UI_EN = {
     "savedPrefix": "Saved! Your Danish everyday sentence:",
     "slotsOkPrefix": "slots are already correct (locked in green).",
     "slotErrHint": "Check",
-    "slotErrAction": "— click a red block to move it (notice the color border)."
+    "slotErrAction": "- click a red block to move it (notice the color border)."
 };
 
 export const GRANTRAEET_NUTIDEN_BACKPACK = [
@@ -333,12 +333,12 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 1
             ],
             "feedbackDa": "Flot! »I stuen stod der et stort bord, men stuen var kold.« (Husk V2 efter *I stuen*!)",
-            "feedbackEn": "Great! **stod der** (there stood — V2 after *I stuen*), **stort** (big), **men** (but), **kold** (cold)."
+            "feedbackEn": "Great! **stod der** (there stood - V2 after *I stuen*), **stort** (big), **men** (but), **kold** (cold)."
         },
         "dialogs": [
             {
-                "contextDa": "Samtale med viceværten (1/5) — Sofie ringer om radiatoren:",
-                "contextEn": "Call with the janitor (1/5) — Sofie calls about the radiator:",
+                "contextDa": "Samtale med viceværten (1/5) - Sofie ringer om radiatoren:",
+                "contextEn": "Call with the janitor (1/5) - Sofie calls about the radiator:",
                 "questionEn": "Hi, this is the janitor. How can I help?",
                 "keyHintDa": "Svaret starter positivt og skifter så til et problem → vælg **modsætningsordet**.",
                 "keyHintEn": "The reply starts positively and then turns to a problem → choose the **contrast connector**.",
@@ -365,8 +365,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **men** (but) flips the direction from **fin** (nice) to the broken radiator."
             },
             {
-                "contextDa": "Samtale med viceværten (2/5) — om temperaturen i stuen:",
-                "contextEn": "Call with the janitor (2/5) — about the temperature:",
+                "contextDa": "Samtale med viceværten (2/5) - om temperaturen i stuen:",
+                "contextEn": "Call with the janitor (2/5) - about the temperature:",
                 "questionEn": "Is it completely cold in the living room now?",
                 "keyHintDa": "Sofie bekræfter med **adjektivet** for lav temperatur (*en* stue).",
                 "keyHintEn": "Sofie confirms with the **adjective** for low temperature.",
@@ -393,8 +393,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **kold** (cold) agrees with *stuen* (*en*-word, no *-t*)."
             },
             {
-                "contextDa": "Samtale med viceværten (3/5) — om de andre rum:",
-                "contextEn": "Call with the janitor (3/5) — about the other rooms:",
+                "contextDa": "Samtale med viceværten (3/5) - om de andre rum:",
+                "contextEn": "Call with the janitor (3/5) - about the other rooms:",
                 "questionEn": "Okay, does the radiator in the bedroom work?",
                 "keyHintDa": "Sofie taler om *nu* (**nutid**) → vælg nutidsformen af *at virke*.",
                 "keyHintEn": "Sofie talks about *now* (**present tense**) → choose the present form of *at virke*.",
@@ -421,8 +421,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **virker** (works) is the present tense of *at virke* (to work/function)."
             },
             {
-                "contextDa": "Samtale med viceværten (4/5) — om møbler ved radiatoren:",
-                "contextEn": "Call with the janitor (4/5) — about furniture near the radiator:",
+                "contextDa": "Samtale med viceværten (4/5) - om møbler ved radiatoren:",
+                "contextEn": "Call with the janitor (4/5) - about furniture near the radiator:",
                 "questionEn": "Is anything standing in front of the radiator?",
                 "keyHintDa": "Sofie taler om *nu* (**nutid**) → vælg nutidsformen af *at stå* (eventyret brugte datid *stod*).",
                 "keyHintEn": "Sofie talks about *now* (**present tense**) → choose the present form of *at stå* (the fairy tale used past *stod*).",
@@ -433,7 +433,7 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Sofie",
-                        "text": "»Nej, der ___ kun en lille stol ved vinduet — bordet har jeg flyttet.«"
+                        "text": "»Nej, der ___ kun en lille stol ved vinduet - bordet har jeg flyttet.«"
                     }
                 ],
                 "promptDa": "Vælg det rigtige verbum i nutid:",
@@ -445,12 +445,12 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                     "stået"
                 ],
                 "correct": 0,
-                "feedbackDa": "Rigtigt! »Nej, der **står** kun en lille stol ved vinduet — bordet har jeg flyttet.«",
+                "feedbackDa": "Rigtigt! »Nej, der **står** kun en lille stol ved vinduet - bordet har jeg flyttet.«",
                 "feedbackEn": "Correct! **står** (stands) is present tense of *at stå* (past tense in the fairy tale: **stod**)."
             },
             {
-                "contextDa": "Samtale med viceværten (5/5) — aftale om besøg:",
-                "contextEn": "Call with the janitor (5/5) — agreeing on a visit:",
+                "contextDa": "Samtale med viceværten (5/5) - aftale om besøg:",
+                "contextEn": "Call with the janitor (5/5) - agreeing on a visit:",
                 "questionEn": "I will come up at two o’clock. Are you home?",
                 "keyHintDa": "Sofie beskriver roen i lejligheden → vælg ordet for ro og stilhed.",
                 "keyHintEn": "Sofie describes the calm apartment → choose the word for quiet.",
@@ -578,12 +578,12 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 1
             ],
             "feedbackDa": "Flot! »En kold morgen stod Nadia ved stationen, da bussen pludselig kom.«",
-            "feedbackEn": "Great! **stod** (stood — V2), **da** (when, past), **pludselig** (suddenly), **kom** (came)."
+            "feedbackEn": "Great! **stod** (stood - V2), **da** (when, past), **pludselig** (suddenly), **kom** (came)."
         },
         "dialogs": [
             {
-                "contextDa": "Samtale ved busstoppestedet (1/5) — er bussen kørt?",
-                "contextEn": "At the bus stop (1/5) — has the bus left?",
+                "contextDa": "Samtale ved busstoppestedet (1/5) - er bussen kørt?",
+                "contextEn": "At the bus stop (1/5) - has the bus left?",
                 "questionEn": "Excuse me, do you know if bus 5A has left?",
                 "keyHintDa": "Nadia gør det **hver eneste gang** (100 %) → vælg **tidsadverbiet**.",
                 "keyHintEn": "Nadia does this **every single time** (100%) → choose the **time adverb**.",
@@ -610,8 +610,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **altid** (always) ⟷ **aldrig** (never)."
             },
             {
-                "contextDa": "Samtale ved busstoppestedet (2/5) — om vejret:",
-                "contextEn": "At the bus stop (2/5) — about the weather:",
+                "contextDa": "Samtale ved busstoppestedet (2/5) - om vejret:",
+                "contextEn": "At the bus stop (2/5) - about the weather:",
                 "questionEn": "Ugh, it is quite cold standing here waiting.",
                 "keyHintDa": "Nadia giver ret med **adjektivet** for lav temperatur (*en* morgen).",
                 "keyHintEn": "Nadia agrees with the **adjective** for low temperature.",
@@ -638,8 +638,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **kold** (cold) agrees with *en morgen* (*en*-word)."
             },
             {
-                "contextDa": "Samtale ved busstoppestedet (3/5) — om forsinkelser:",
-                "contextEn": "At the bus stop (3/5) — about delays:",
+                "contextDa": "Samtale ved busstoppestedet (3/5) - om forsinkelser:",
+                "contextEn": "At the bus stop (3/5) - about delays:",
                 "questionEn": "Is the bus frequently late in the morning?",
                 "keyHintDa": "Det sker **mange gange** (synonym til *tit*) → vælg **tidsadverbiet**.",
                 "keyHintEn": "It happens **many times** → choose the **time adverb**.",
@@ -666,8 +666,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **ofte** (often) means frequently."
             },
             {
-                "contextDa": "Samtale ved busstoppestedet (4/5) — bussen dukker op:",
-                "contextEn": "At the bus stop (4/5) — the bus appears:",
+                "contextDa": "Samtale ved busstoppestedet (4/5) - bussen dukker op:",
+                "contextEn": "At the bus stop (4/5) - the bus appears:",
                 "questionEn": "Look, I think it is coming around the corner!",
                 "keyHintDa": "Noget der sker **uventet på et øjeblik** → vælg **tidsadverbiet**.",
                 "keyHintEn": "Something happening **unexpectedly in an instant** → choose the **time adverb**.",
@@ -694,8 +694,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **pludselig** (suddenly) marks the unexpected moment."
             },
             {
-                "contextDa": "Samtale ved busstoppestedet (5/5) — om i går:",
-                "contextEn": "At the bus stop (5/5) — about yesterday:",
+                "contextDa": "Samtale ved busstoppestedet (5/5) - om i går:",
+                "contextEn": "At the bus stop (5/5) - about yesterday:",
                 "questionEn": "Good thing we did not walk over to the train.",
                 "keyHintDa": "Én konkret gang i **datid** → vælg **tids-sammenhængsordet** for datid.",
                 "keyHintEn": "One specific time in the **past** → choose the **past-time connector**.",
@@ -719,7 +719,7 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 ],
                 "correct": 0,
                 "feedbackDa": "Rigtigt! »Ja, i går gik jeg mod stationen, **da** bussen lige kørte forbi!«",
-                "feedbackEn": "Correct! **da** (when — once in the past) links the two past actions."
+                "feedbackEn": "Correct! **da** (when - once in the past) links the two past actions."
             }
         ],
         "personal": {
@@ -827,8 +827,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
         },
         "dialogs": [
             {
-                "contextDa": "Samtale med naboen ved opgangen (1/5) — efter sprogskolen:",
-                "contextEn": "Chat with a neighbor at the entrance (1/5) — after language school:",
+                "contextDa": "Samtale med naboen ved opgangen (1/5) - efter sprogskolen:",
+                "contextEn": "Chat with a neighbor at the entrance (1/5) - after language school:",
                 "questionEn": "Hi Emil! Have you been to language school today?",
                 "keyHintDa": "Statisk ophold i fri luft (modsat *inde*) → vælg **stedsadverbiet**.",
                 "keyHintEn": "Static location outdoors (opposite of *inde*) → choose the **place adverb**.",
@@ -852,11 +852,11 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 ],
                 "correct": 0,
                 "feedbackDa": "Rigtigt! »Ja, men nu vil jeg gerne være lidt **ude** i det gode vejr.«",
-                "feedbackEn": "Correct! **ude** (outside — static location) vs. **ud** (out — movement)."
+                "feedbackEn": "Correct! **ude** (outside - static location) vs. **ud** (out - movement)."
             },
             {
-                "contextDa": "Samtale med naboen (2/5) — en tur i parken:",
-                "contextEn": "Chat with a neighbor (2/5) — a walk in the park:",
+                "contextDa": "Samtale med naboen (2/5) - en tur i parken:",
+                "contextEn": "Chat with a neighbor (2/5) - a walk in the park:",
                 "questionEn": "Are you heading over to the park?",
                 "keyHintDa": "Emil forklarer **grunden** i en hovedsætning → vælg **årsagsordet**.",
                 "keyHintEn": "Emil explains the **reason** → choose the **cause connector**.",
@@ -883,8 +883,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **for** (because/for) gives the reason, and **frisk luft** (fresh air) takes no article."
             },
             {
-                "contextDa": "Samtale med naboen (3/5) — om parken:",
-                "contextEn": "Chat with a neighbor (3/5) — about the park:",
+                "contextDa": "Samtale med naboen (3/5) - om parken:",
+                "contextEn": "Chat with a neighbor (3/5) - about the park:",
                 "questionEn": "It is nice over by the lake too.",
                 "keyHintDa": "*træer* står i **flertal** → vælg den rigtige form af adjektivet.",
                 "keyHintEn": "*træer* is **plural** → choose the right adjective form.",
@@ -908,11 +908,11 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 ],
                 "correct": 0,
                 "feedbackDa": "Rigtigt! »Ja, der er stille under de **høje** træer.«",
-                "feedbackEn": "Correct! **høje** (tall — plural takes **-e**) agrees with **træer** (trees)."
+                "feedbackEn": "Correct! **høje** (tall - plural takes **-e**) agrees with **træer** (trees)."
             },
             {
-                "contextDa": "Samtale med naboen i opgangen (4/5) — om altanen:",
-                "contextEn": "Chat with a neighbor in the hallway (4/5) — about the balcony:",
+                "contextDa": "Samtale med naboen i opgangen (4/5) - om altanen:",
+                "contextEn": "Chat with a neighbor in the hallway (4/5) - about the balcony:",
                 "questionEn": "How are your plants on the balcony doing otherwise?",
                 "keyHintDa": "Emil taler om *nu* (**nutid**) → vælg nutidsformen af *at vokse* (eventyret brugte datid *voksede*).",
                 "keyHintEn": "Emil talks about *now* (**present tense**) → choose the present form of *at vokse* (the fairy tale used past *voksede*).",
@@ -939,8 +939,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **vokser** (grow) is present tense of *at vokse* (past tense in the fairy tale: **voksede**)."
             },
             {
-                "contextDa": "Samtale med naboen (5/5) — aftale om kaffe:",
-                "contextEn": "Chat with a neighbor (5/5) — planning a coffee:",
+                "contextDa": "Samtale med naboen (5/5) - aftale om kaffe:",
+                "contextEn": "Chat with a neighbor (5/5) - planning a coffee:",
                 "questionEn": "Shall we grab a cup of coffee sometime?",
                 "keyHintDa": "Emil nævner **to dage** på samme linje → vælg **tilføjelsesordet**.",
                 "keyHintEn": "Emil names **two days** together → choose the **addition connector**.",
@@ -1072,8 +1072,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
         },
         "dialogs": [
             {
-                "contextDa": "Hos bageren (1/5) — Kasper bestiller brød:",
-                "contextEn": "At the bakery (1/5) — Kasper orders bread:",
+                "contextDa": "Hos bageren (1/5) - Kasper bestiller brød:",
+                "contextEn": "At the bakery (1/5) - Kasper orders bread:",
                 "questionEn": "Hi, what can I get you today?",
                 "keyHintDa": "Kasper forklarer **grunden** i en hovedsætning → vælg **årsagsordet**.",
                 "keyHintEn": "Kasper explains the **reason** → choose the **cause connector**.",
@@ -1100,8 +1100,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **for** (because/for) explains why he needs extra bread."
             },
             {
-                "contextDa": "Hos bageren (2/5) — brød eller boller:",
-                "contextEn": "At the bakery (2/5) — loaf or rolls:",
+                "contextDa": "Hos bageren (2/5) - brød eller boller:",
+                "contextEn": "At the bakery (2/5) - loaf or rolls:",
                 "questionEn": "Would you like a large loaf or rolls?",
                 "keyHintDa": "*boller* er **flertal** → vælg flertalsformen af *lille*.",
                 "keyHintEn": "*boller* is **plural** → choose the plural form of *lille*.",
@@ -1128,8 +1128,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **lille** (small, singular) becomes **små** (small) in the plural."
             },
             {
-                "contextDa": "Samtale hos bageren / ved kassen (3/5) — frugt:",
-                "contextEn": "At the bakery / checkout (3/5) — fruit:",
+                "contextDa": "Samtale hos bageren / ved kassen (3/5) - frugt:",
+                "contextEn": "At the bakery / checkout (3/5) - fruit:",
                 "questionEn": "Do you want some fruit as well?",
                 "keyHintDa": "Kasper vælger *lige nu* (**nutid**) → vælg nutidsformen af *at tage* (eventyret brugte datid *tog*).",
                 "keyHintEn": "Kasper chooses *right now* (**present tense**) → choose the present form of *at tage* (the fairy tale used past *tog*).",
@@ -1156,8 +1156,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **tager** (take) is present tense of *at tage* (past tense in the fairy tale: **tog**)."
             },
             {
-                "contextDa": "Ved kassen (4/5) — hvilke æbler:",
-                "contextEn": "At the checkout (4/5) — which apples:",
+                "contextDa": "Ved kassen (4/5) - hvilke æbler:",
+                "contextEn": "At the checkout (4/5) - which apples:",
                 "questionEn": "Are those the green or the red apples?",
                 "keyHintDa": "*æbler* er **flertal** → vælg den rigtige form af *rød*.",
                 "keyHintEn": "*æbler* is **plural** → choose the right form of *rød*.",
@@ -1168,7 +1168,7 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Kasper",
-                        "text": "»Det er de ___ æbler — de er sødere.«"
+                        "text": "»Det er de ___ æbler - de er sødere.«"
                     }
                 ],
                 "promptDa": "Vælg det rigtige adjektiv:",
@@ -1180,12 +1180,12 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                     "rødere"
                 ],
                 "correct": 0,
-                "feedbackDa": "Rigtigt! »Det er de **røde** æbler — de er sødere.«",
-                "feedbackEn": "Correct! **røde** (red — plural takes **-e**) agrees with **æbler**."
+                "feedbackDa": "Rigtigt! »Det er de **røde** æbler - de er sødere.«",
+                "feedbackEn": "Correct! **røde** (red - plural takes **-e**) agrees with **æbler**."
             },
             {
-                "contextDa": "Ved kassen (5/5) — kanelsnegle til kaffen:",
-                "contextEn": "At the checkout (5/5) — cinnamon rolls for coffee:",
+                "contextDa": "Ved kassen (5/5) - kanelsnegle til kaffen:",
+                "contextEn": "At the checkout (5/5) - cinnamon rolls for coffee:",
                 "questionEn": "Would you like cake as well?",
                 "keyHintDa": "Kasper taler om *før* (**datid**) → vælg datidsformen af *at kigge*.",
                 "keyHintEn": "Kasper talks about earlier (**past tense**) → choose the past form of *at kigge*.",
@@ -1196,7 +1196,7 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Kasper",
-                        "text": "»Ja tak, jeg ___ på kanelsneglene før — jeg tager fire.«"
+                        "text": "»Ja tak, jeg ___ på kanelsneglene før - jeg tager fire.«"
                     }
                 ],
                 "promptDa": "Vælg det rigtige verbum i datid:",
@@ -1208,7 +1208,7 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                     "kigget"
                 ],
                 "correct": 0,
-                "feedbackDa": "Rigtigt! »Ja tak, jeg **kiggede** på kanelsneglene før — jeg tager fire.«",
+                "feedbackDa": "Rigtigt! »Ja tak, jeg **kiggede** på kanelsneglene før - jeg tager fire.«",
                 "feedbackEn": "Correct! **kiggede** (looked) is past tense of *at kigge*."
             }
         ],
@@ -1317,8 +1317,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
         },
         "dialogs": [
             {
-                "contextDa": "Hos lægen (1/5) — Henrik fortæller om sin hals:",
-                "contextEn": "At the doctor’s (1/5) — Henrik explains his sore throat:",
+                "contextDa": "Hos lægen (1/5) - Henrik fortæller om sin hals:",
+                "contextEn": "At the doctor’s (1/5) - Henrik explains his sore throat:",
                 "questionEn": "Hi Henrik, what brings you in today?",
                 "keyHintDa": "Smerten kom **uventet på et øjeblik** → vælg **tidsadverbiet**.",
                 "keyHintEn": "The pain came **unexpectedly in an instant** → choose the **time adverb**.",
@@ -1345,8 +1345,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **pludselig** (suddenly) marks the sudden onset."
             },
             {
-                "contextDa": "Hos lægen (2/5) — om nattesøvnen:",
-                "contextEn": "At the doctor’s (2/5) — about sleep:",
+                "contextDa": "Hos lægen (2/5) - om nattesøvnen:",
+                "contextEn": "At the doctor’s (2/5) - about sleep:",
                 "questionEn": "Did you sleep properly last night?",
                 "keyHintDa": "Henrik beskriver **hvordan** han lå i sengen (uden bevægelse/larm) → vælg **mådesadverbiet**.",
                 "keyHintEn": "Henrik describes **how** he lay in bed (without moving) → choose the **manner adverb**.",
@@ -1373,8 +1373,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **helt stille** (completely still/quiet)."
             },
             {
-                "contextDa": "Hos lægen (3/5) — hvad Henrik har prøvet:",
-                "contextEn": "At the doctor’s (3/5) — what Henrik tried:",
+                "contextDa": "Hos lægen (3/5) - hvad Henrik har prøvet:",
+                "contextEn": "At the doctor’s (3/5) - what Henrik tried:",
                 "questionEn": "Have you tried drinking something for your throat?",
                 "keyHintDa": "Vælg **adjektivet** for høj temperatur (*en* kop te).",
                 "keyHintEn": "Choose the **adjective** for warm (*en* kop te).",
@@ -1401,8 +1401,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **varm** (warm) agrees with *en kop te* (*en*-word)."
             },
             {
-                "contextDa": "Hos lægen (4/5) — lægens vurdering:",
-                "contextEn": "At the doctor’s (4/5) — the doctor’s assessment:",
+                "contextDa": "Hos lægen (4/5) - lægens vurdering:",
+                "contextEn": "At the doctor’s (4/5) - the doctor’s assessment:",
                 "questionEn": "Luckily it just looks like an ordinary cold.",
                 "keyHintDa": "Henrik spørger til **konsekvensen/følgen** → vælg **følge-sammenhængsordet**.",
                 "keyHintEn": "Henrik asks about the **consequence/result** → choose the **result connector**.",
@@ -1429,8 +1429,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **så** (so) introduces the logical conclusion."
             },
             {
-                "contextDa": "Hos lægen (5/5) — opfølgning:",
-                "contextEn": "At the doctor’s (5/5) — follow-up:",
+                "contextDa": "Hos lægen (5/5) - opfølgning:",
+                "contextEn": "At the doctor’s (5/5) - follow-up:",
                 "questionEn": "Yes, stay home tomorrow and see how you feel.",
                 "keyHintDa": "Det handler om **rækkefølge i tid** → vælg **tids-sammenhængsordet**.",
                 "keyHintEn": "This is about **time sequence** → choose the **time connector**.",
@@ -1454,7 +1454,7 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 ],
                 "correct": 0,
                 "feedbackDa": "Rigtigt! »Tak, jeg ringer igen, **før** weekenden begynder…«",
-                "feedbackEn": "Correct! **før** (before — time) vs. **for** (because — cause)."
+                "feedbackEn": "Correct! **før** (before - time) vs. **for** (because - cause)."
             }
         ],
         "personal": {
@@ -1504,7 +1504,7 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
             "helt stille",
             "før"
         ],
-        "storyIntroDa": "På lørdag holder Clara fødselsdag for sine venner og kolleger. De skal spise klokken seks, før det bliver sent, og hun vil ikke have fine gaver — bare en helt rolig og hyggelig aften. Sidste år sang de og dansede i stuen til over midnat.",
+        "storyIntroDa": "På lørdag holder Clara fødselsdag for sine venner og kolleger. De skal spise klokken seks, før det bliver sent, og hun vil ikke have fine gaver - bare en helt rolig og hyggelig aften. Sidste år sang de og dansede i stuen til over midnat.",
         "storyIntroEn": "Clara is hosting a birthday dinner on Saturday. Notice the Part 2 words: **før** (before), **fine** (nice/fine), **helt** (completely), **sang** (sang), **dansede** (danced).",
         "mirror": {
             "fairyQuote": "Børnene dansede rundt om **juletræet** og sang højt.",
@@ -1562,8 +1562,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
         },
         "dialogs": [
             {
-                "contextDa": "Invitation til fødselsdag (1/5) — tidspunktet:",
-                "contextEn": "Birthday invitation (1/5) — the time:",
+                "contextDa": "Invitation til fødselsdag (1/5) - tidspunktet:",
+                "contextEn": "Birthday invitation (1/5) - the time:",
                 "questionEn": "Hi Clara, are you having a birthday party on Saturday?",
                 "keyHintDa": "Det handler om **rækkefølge i tid** → vælg **tids-sammenhængsordet**.",
                 "keyHintEn": "This is about **time sequence** → choose the **time connector**.",
@@ -1587,11 +1587,11 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 ],
                 "correct": 0,
                 "feedbackDa": "Rigtigt! »Kom klokken seks, så vi kan spise, **før** det bliver sent.«",
-                "feedbackEn": "Correct! **før** (before — time) vs. **for** (because — cause)."
+                "feedbackEn": "Correct! **før** (before - time) vs. **for** (because - cause)."
             },
             {
-                "contextDa": "Invitation til fødselsdag (2/5) — skal man tage noget med?",
-                "contextEn": "Birthday invitation (2/5) — should I bring anything?",
+                "contextDa": "Invitation til fødselsdag (2/5) - skal man tage noget med?",
+                "contextEn": "Birthday invitation (2/5) - should I bring anything?",
                 "questionEn": "I would love to! Should I bring anything?",
                 "keyHintDa": "*gaver* står i **flertal** → vælg den rigtige form af *fin*.",
                 "keyHintEn": "*gaver* is **plural** → choose the right form of *fin*.",
@@ -1602,7 +1602,7 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Clara",
-                        "text": "»Nej, du skal slet ikke tage ___ gaver med — bare kom!«"
+                        "text": "»Nej, du skal slet ikke tage ___ gaver med - bare kom!«"
                     }
                 ],
                 "promptDa": "Vælg det rigtige adjektiv:",
@@ -1614,12 +1614,12 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                     "finest"
                 ],
                 "correct": 0,
-                "feedbackDa": "Rigtigt! »Nej, du skal slet ikke tage **fine** gaver med — bare kom!«",
-                "feedbackEn": "Correct! **fine** (nice/fancy — plural takes **-e**) agrees with **gaver** (gifts)."
+                "feedbackDa": "Rigtigt! »Nej, du skal slet ikke tage **fine** gaver med - bare kom!«",
+                "feedbackEn": "Correct! **fine** (nice/fancy - plural takes **-e**) agrees with **gaver** (gifts)."
             },
             {
-                "contextDa": "Invitation til fødselsdag (3/5) — hvor mange kommer der?",
-                "contextEn": "Birthday invitation (3/5) — how many are coming?",
+                "contextDa": "Invitation til fødselsdag (3/5) - hvor mange kommer der?",
+                "contextEn": "Birthday invitation (3/5) - how many are coming?",
                 "questionEn": "Will there be many of us for dinner?",
                 "keyHintDa": "Vælg forstærkeren, der betyder **100 % / fuldstændig**.",
                 "keyHintEn": "Choose the intensifier meaning **100% / completely**.",
@@ -1646,8 +1646,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **helt** (completely) intensifies **roligt** (calm/relaxed)."
             },
             {
-                "contextDa": "Invitation til fødselsdag (4/5) — minder fra sidste år:",
-                "contextEn": "Birthday invitation (4/5) — memories from last year:",
+                "contextDa": "Invitation til fødselsdag (4/5) - minder fra sidste år:",
+                "contextEn": "Birthday invitation (4/5) - memories from last year:",
                 "questionEn": "Last year was a really fun evening.",
                 "keyHintDa": "Vælg **datidsformen** af *at synge*.",
                 "keyHintEn": "Choose the **past tense** form of *at synge*.",
@@ -1674,8 +1674,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **sang** (sang) is the irregular past tense of *at synge*."
             },
             {
-                "contextDa": "Invitation til fødselsdag (5/5) — musik bagefter:",
-                "contextEn": "Birthday invitation (5/5) — music afterwards:",
+                "contextDa": "Invitation til fødselsdag (5/5) - musik bagefter:",
+                "contextEn": "Birthday invitation (5/5) - music afterwards:",
                 "questionEn": "And afterwards we put music on!",
                 "keyHintDa": "Vælg **datidsformen** af *at danse*.",
                 "keyHintEn": "Choose the **past tense** form of *at danse*.",
@@ -1807,8 +1807,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
         },
         "dialogs": [
             {
-                "contextDa": "Første dag på nyt job (1/5) — velkomst:",
-                "contextEn": "First day at a new job (1/5) — welcome:",
+                "contextDa": "Første dag på nyt job (1/5) - velkomst:",
+                "contextEn": "First day at a new job (1/5) - welcome:",
                 "questionEn": "Welcome aboard, Jonas! Are you happy to have started?",
                 "keyHintDa": "Jonas giver **grunden** i en ledsætning → vælg **årsagsordet**.",
                 "keyHintEn": "Jonas gives the **reason** → choose the **cause connector**.",
@@ -1819,7 +1819,7 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Jonas",
-                        "text": "»Ja, meget — ___ jeg har glædet mig til det her job.«"
+                        "text": "»Ja, meget - ___ jeg har glædet mig til det her job.«"
                     }
                 ],
                 "promptDa": "Vælg det rigtige sammenhængsord:",
@@ -1831,12 +1831,12 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                     "eller"
                 ],
                 "correct": 0,
-                "feedbackDa": "Rigtigt! »Ja, meget — **fordi** jeg har glædet mig til det her job.«",
+                "feedbackDa": "Rigtigt! »Ja, meget - **fordi** jeg har glædet mig til det her job.«",
                 "feedbackEn": "Correct! **fordi** (because) introduces the reason."
             },
             {
-                "contextDa": "Første dag på nyt job (2/5) — efter ventetiden:",
-                "contextEn": "First day at a new job (2/5) — after the wait:",
+                "contextDa": "Første dag på nyt job (2/5) - efter ventetiden:",
+                "contextEn": "First day at a new job (2/5) - after the wait:",
                 "questionEn": "The hiring process took a little while too, didn’t it?",
                 "keyHintDa": "Jonas viser lettelse **efter en lang ventetid** → vælg **tidsadverbiet**.",
                 "keyHintEn": "Jonas expresses relief **after a long wait** → choose the **time adverb**.",
@@ -1863,8 +1863,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **endelig** (finally / at last) marks relief after waiting."
             },
             {
-                "contextDa": "Første dag på nyt job (3/5) — vagtplan og møder:",
-                "contextEn": "First day at a new job (3/5) — schedule and meetings:",
+                "contextDa": "Første dag på nyt job (3/5) - vagtplan og møder:",
+                "contextEn": "First day at a new job (3/5) - schedule and meetings:",
                 "questionEn": "Shall we go through your schedule quickly?",
                 "keyHintDa": "**Nutidsformen** af *at begynde* bruges om faste rutiner.",
                 "keyHintEn": "**Present tense** of *at begynde* is used for regular routines.",
@@ -1891,8 +1891,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **begynder** (begins/starts) is present tense of *at begynde*."
             },
             {
-                "contextDa": "Første dag på nyt job (4/5) — mange nye ting:",
-                "contextEn": "First day at a new job (4/5) — lots of new things:",
+                "contextDa": "Første dag på nyt job (4/5) - mange nye ting:",
+                "contextEn": "First day at a new job (4/5) - lots of new things:",
                 "questionEn": "Half past eight. Is it manageable to remember all the new things?",
                 "keyHintDa": "Jonas vil måske spørge **en gang til** → vælg **tidsadverbiet** for gentagelse.",
                 "keyHintEn": "Jonas might ask **once more** → choose the **time adverb** for repetition.",
@@ -1919,8 +1919,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **igen** (again) means once more."
             },
             {
-                "contextDa": "Første dag på nyt job (5/5) — indtryk af kontoret:",
-                "contextEn": "First day at a new job (5/5) — impression of the office:",
+                "contextDa": "Første dag på nyt job (5/5) - indtryk af kontoret:",
+                "contextEn": "First day at a new job (5/5) - impression of the office:",
                 "questionEn": "Just ask! What do you think of the office here?",
                 "keyHintDa": "Kontoret er roligt uden støj → vælg **adjektivet** for stilhed.",
                 "keyHintEn": "The office is calm without noise → choose the **adjective** for quiet.",
@@ -1931,7 +1931,7 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Jonas",
-                        "text": "»Rigtig rart — her er ___ og nemt at koncentrere sig.«"
+                        "text": "»Rigtig rart - her er ___ og nemt at koncentrere sig.«"
                     }
                 ],
                 "promptDa": "Vælg det rigtige ord:",
@@ -1943,7 +1943,7 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                     "gammelt"
                 ],
                 "correct": 0,
-                "feedbackDa": "Rigtigt! »Rigtig rart — her er **stille** og nemt at koncentrere sig.«",
+                "feedbackDa": "Rigtigt! »Rigtig rart - her er **stille** og nemt at koncentrere sig.«",
                 "feedbackEn": "Correct! **stille** (quiet) makes it easy to focus."
             }
         ],
@@ -1994,7 +1994,7 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
             "mens",
             "dejlige"
         ],
-        "storyIntroDa": "Majas søn Noah glædede sig hele morgenen til at komme i børnehave. Maja tænkte på ham, mens hun sad på arbejde, og så dejlige billeder på Aula. På søndag skal de besøge hans gamle farmor — hendes pandekager glemmer han aldrig.",
+        "storyIntroDa": "Majas søn Noah glædede sig hele morgenen til at komme i børnehave. Maja tænkte på ham, mens hun sad på arbejde, og så dejlige billeder på Aula. På søndag skal de besøge hans gamle farmor - hendes pandekager glemmer han aldrig.",
         "storyIntroEn": "Maja picks up her son Noah from kindergarten. Notice the Part 3 words: **glædede sig** (looked forward), **mens** (while), **dejlige** (lovely), **gamle** (old), **aldrig** (never).",
         "mirror": {
             "fairyQuote": "Det gamle grantræ fortalte sine **dejlige historier** til de små **mus**.",
@@ -2052,8 +2052,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
         },
         "dialogs": [
             {
-                "contextDa": "Afhentning i børnehaven (1/5) — hvordan dagen har været:",
-                "contextEn": "Pick-up at kindergarten (1/5) — how the day went:",
+                "contextDa": "Afhentning i børnehaven (1/5) - hvordan dagen har været:",
+                "contextEn": "Pick-up at kindergarten (1/5) - how the day went:",
                 "questionEn": "Hi Maja! Today has been a really good day for Noah.",
                 "keyHintDa": "Noah så frem til dagen i morges (**datid** + refleksivt pronomen).",
                 "keyHintEn": "Noah looked forward to the day this morning (**past tense** + reflexive pronoun).",
@@ -2080,8 +2080,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **glædede sig** (looked forward) is past tense of *at glæde sig*."
             },
             {
-                "contextDa": "Afhentning i børnehaven (2/5) — ude på legepladsen:",
-                "contextEn": "Pick-up at kindergarten (2/5) — out on the playground:",
+                "contextDa": "Afhentning i børnehaven (2/5) - ude på legepladsen:",
+                "contextEn": "Pick-up at kindergarten (2/5) - out on the playground:",
                 "questionEn": "He played well with the other children out on the playground.",
                 "keyHintDa": "To ting skete **på samme tid** → vælg sammenhængsordet for samtidighed.",
                 "keyHintEn": "Two things happened **at the same time** → choose the simultaneity connector.",
@@ -2108,8 +2108,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **mens** (while) links two simultaneous actions."
             },
             {
-                "contextDa": "Afhentning i børnehaven (3/5) — weekendplaner:",
-                "contextEn": "Pick-up at kindergarten (3/5) — weekend plans:",
+                "contextDa": "Afhentning i børnehaven (3/5) - weekendplaner:",
+                "contextEn": "Pick-up at kindergarten (3/5) - weekend plans:",
                 "questionEn": "Are you doing anything special this weekend?",
                 "keyHintDa": "Efter ejestedordet *hans* → vælg den rigtige form af *gammel*.",
                 "keyHintEn": "After *hans* (his), choose the right form of *gammel*.",
@@ -2136,8 +2136,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **gammel** (old) contracts to **gamle** after *hans*."
             },
             {
-                "contextDa": "Afhentning i børnehaven (4/5) — hos farmor:",
-                "contextEn": "Pick-up at kindergarten (4/5) — at grandmother’s:",
+                "contextDa": "Afhentning i børnehaven (4/5) - hos farmor:",
+                "contextEn": "Pick-up at kindergarten (4/5) - at grandmother’s:",
                 "questionEn": "He will be happy about that!",
                 "keyHintDa": "0 % (modsat *altid*) → vælg det nægtende **tidsadverbium**.",
                 "keyHintEn": "0% (opposite of *altid*) → choose the negative **time adverb**.",
@@ -2164,8 +2164,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **aldrig** (never) ⟷ **altid** (always)."
             },
             {
-                "contextDa": "Afhentning i børnehaven (5/5) — farvel og tak:",
-                "contextEn": "Pick-up at kindergarten (5/5) — goodbye and thanks:",
+                "contextDa": "Afhentning i børnehaven (5/5) - farvel og tak:",
+                "contextEn": "Pick-up at kindergarten (5/5) - goodbye and thanks:",
                 "questionEn": "Remember rainwear on Monday if it rains.",
                 "keyHintDa": "*billeder* står i **flertal** → vælg den rigtige form af *dejlig*.",
                 "keyHintEn": "*billeder* is **plural** → choose the right form of *dejlig*.",
@@ -2176,7 +2176,7 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Maja",
-                        "text": "»Tak for i dag — og tak for nogle ___ billeder på Aula!«"
+                        "text": "»Tak for i dag - og tak for nogle ___ billeder på Aula!«"
                     }
                 ],
                 "promptDa": "Vælg det rigtige adjektiv:",
@@ -2188,8 +2188,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                     "kedelig"
                 ],
                 "correct": 0,
-                "feedbackDa": "Rigtigt! »Tak for i dag — og tak for nogle **dejlige** billeder på Aula!«",
-                "feedbackEn": "Correct! **dejlige** (lovely — plural takes **-e**) agrees with **billeder** (photos)."
+                "feedbackDa": "Rigtigt! »Tak for i dag - og tak for nogle **dejlige** billeder på Aula!«",
+                "feedbackEn": "Correct! **dejlige** (lovely - plural takes **-e**) agrees with **billeder** (photos)."
             }
         ],
         "personal": {
@@ -2239,7 +2239,7 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
             "sikkert",
             "hen til"
         ],
-        "storyIntroDa": "I dag rydder Omar op på loftet — det var faktisk på tide, for kasserne har stået der i to år. Naboen hjælper ham med at bære en stor kasse ned ad trappen og hen til containeren. Tingene kan stå i gården, indtil storskrald kommer på torsdag, og Omar er sikkert færdig inden klokken fem.",
+        "storyIntroDa": "I dag rydder Omar op på loftet - det var faktisk på tide, for kasserne har stået der i to år. Naboen hjælper ham med at bære en stor kasse ned ad trappen og hen til containeren. Tingene kan stå i gården, indtil storskrald kommer på torsdag, og Omar er sikkert færdig inden klokken fem.",
         "storyIntroEn": "Omar is clearing out his attic with help from a neighbor. Notice the Part 3 words: **faktisk** (actually), **ned** (down), **hen til** (over to), **indtil** (until), **sikkert** (probably).",
         "mirror": {
             "fairyQuote": "Da foråret endelig kom, trak de det gamle træ ned i den **lyse gård**.",
@@ -2297,8 +2297,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
         },
         "dialogs": [
             {
-                "contextDa": "Praktisk snak med naboen i gården (1/5) — oprydning på loftet:",
-                "contextEn": "Practical chat with a neighbor in the courtyard (1/5) — tidying the attic:",
+                "contextDa": "Praktisk snak med naboen i gården (1/5) - oprydning på loftet:",
+                "contextEn": "Practical chat with a neighbor in the courtyard (1/5) - tidying the attic:",
                 "questionEn": "Hi Omar, are you tidying up the attic?",
                 "keyHintDa": "Omar erkender, at det **i virkeligheden** var på tide → vælg **holdningsadverbiet**.",
                 "keyHintEn": "Omar admits it was **really / actually** about time → choose the **attitude adverb**.",
@@ -2309,7 +2309,7 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                     },
                     {
                         "speaker": "Omar",
-                        "text": "»Ja, det var ___ på tide — kasserne har stået der i to år.«"
+                        "text": "»Ja, det var ___ på tide - kasserne har stået der i to år.«"
                     }
                 ],
                 "promptDa": "Vælg det rigtige adverbium:",
@@ -2321,12 +2321,12 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                     "oppe"
                 ],
                 "correct": 0,
-                "feedbackDa": "Rigtigt! »Ja, det var **faktisk** på tide — kasserne har stået der i to år.«",
+                "feedbackDa": "Rigtigt! »Ja, det var **faktisk** på tide - kasserne har stået der i to år.«",
                 "feedbackEn": "Correct! **faktisk** (actually) adds natural nuance."
             },
             {
-                "contextDa": "Praktisk snak i gården (2/5) — om storskrald:",
-                "contextEn": "Practical chat in the courtyard (2/5) — about bulky waste:",
+                "contextDa": "Praktisk snak i gården (2/5) - om storskrald:",
+                "contextEn": "Practical chat in the courtyard (2/5) - about bulky waste:",
                 "questionEn": "Do you know when bulky waste collection comes?",
                 "keyHintDa": "Varighed frem til et **vendepunkt** (torsdag) → vælg **tids-sammenhængsordet**.",
                 "keyHintEn": "Duration up to a **turning point** (Thursday) → choose the **time connector**.",
@@ -2353,8 +2353,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **indtil** (until) marks the endpoint."
             },
             {
-                "contextDa": "Praktisk snak i gården (3/5) — hjælp med en kasse:",
-                "contextEn": "Practical chat in the courtyard (3/5) — help with a box:",
+                "contextDa": "Praktisk snak i gården (3/5) - hjælp med en kasse:",
+                "contextEn": "Practical chat in the courtyard (3/5) - help with a box:",
                 "questionEn": "Do you need a hand with the big box?",
                 "keyHintDa": "Bevægelse **nedad** ad trappen (kort form = bevægelse) → vælg **retningsadverbiet**.",
                 "keyHintEn": "Downward **movement** down the stairs (short form = movement) → choose the **direction adverb**.",
@@ -2378,11 +2378,11 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 ],
                 "correct": 0,
                 "feedbackDa": "Rigtigt! »…hvis du lige hjælper mig med at bære den **ned** ad trappen.«",
-                "feedbackEn": "Correct! **ned** (down — movement) vs. **nede** (down there — static)."
+                "feedbackEn": "Correct! **ned** (down - movement) vs. **nede** (down there - static)."
             },
             {
-                "contextDa": "Praktisk snak i gården (4/5) — hvornår er du færdig?",
-                "contextEn": "Practical chat in the courtyard (4/5) — when will you finish?",
+                "contextDa": "Praktisk snak i gården (4/5) - hvornår er du færdig?",
+                "contextEn": "Practical chat in the courtyard (4/5) - when will you finish?",
                 "questionEn": "Of course! Will you finish today?",
                 "keyHintDa": "Omar vurderer sandsynligt, at han når det → vælg **holdningsadverbiet**.",
                 "keyHintEn": "Omar estimates he will probably finish → choose the **attitude adverb**.",
@@ -2409,8 +2409,8 @@ export const GRANTRAEET_NUTIDEN_TRACKS = [
                 "feedbackEn": "Correct! **sikkert** (probably / surely) expresses a likely estimate."
             },
             {
-                "contextDa": "Praktisk snak i gården (5/5) — hvor skal kassen stå?",
-                "contextEn": "Practical chat in the courtyard (5/5) — where should we put the box?",
+                "contextDa": "Praktisk snak i gården (5/5) - hvor skal kassen stå?",
+                "contextEn": "Practical chat in the courtyard (5/5) - where should we put the box?",
                 "questionEn": "Where should we put the box?",
                 "keyHintDa": "Bevægelse **hen imod** et bestemt sted (containeren) → vælg **retningsudtrykket**.",
                 "keyHintEn": "Movement **over towards** a specific spot (the container) → choose the **direction phrase**.",

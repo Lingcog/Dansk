@@ -10,7 +10,7 @@ const ddo = (word) => `https://ordnet.dk/ddo/ordbog?query=${encodeURIComponent(w
 
 export const ORD_SANSNING_FELTER = [
     // =========================================================================
-    // FELT 1–2: TRIN 1 (UDFORSK — 3 VISUELLE MÅLERE + SPORJAGT)
+    // FELT 1–2: TRIN 1 (UDFORSK - 3 VISUELLE MÅLERE + SPORJAGT)
     // =========================================================================
     {
         id: 'felt_1',
@@ -206,13 +206,13 @@ export const ORD_SANSNING_FELTER = [
         vrimmelImg: 'assets/ord_felt3_beroering.jpg',
         vrimmelAlt: 'Nordisk panoramabillede med fem grader af berøring og greb: slippe, røre, holde, gribe og klemme',
         vrimmelZones: [
-            { lemma: 'slippe', leftPct: 0, widthPct: 20, cue: 'Hånden åbner sig — ballonen slipper' },
+            { lemma: 'slippe', leftPct: 0, widthPct: 20, cue: 'Hånden åbner sig - ballonen slipper' },
             { lemma: 'røre', leftPct: 20, widthPct: 20, cue: 'Let fingerspids-kontakt på tæppet' },
             { lemma: 'holde', leftPct: 40, widthPct: 20, cue: 'Roligt greb om kaffekoppen' },
-            { lemma: 'gribe', leftPct: 60, widthPct: 20, cue: 'Fart og kraft — fanger bolden' },
+            { lemma: 'gribe', leftPct: 60, widthPct: 20, cue: 'Fart og kraft - fanger bolden' },
             { lemma: 'klemme', leftPct: 80, widthPct: 20, cue: 'Hårdt pres om citronen' }
         ],
-        hvorfor: 'Håndens verber måler <strong>kontaktkraft</strong> fra 0 (<em>slippe</em>) og 1 (<em>røre</em>) op til 5 (<em>klemme</em>) — og skelner mellem rolig fastholdelse (<em>holde</em>) og fart + greb (<em>gribe</em>).',
+        hvorfor: 'Håndens verber måler <strong>kontaktkraft</strong> fra 0 (<em>slippe</em>) og 1 (<em>røre</em>) op til 5 (<em>klemme</em>) - og skelner mellem rolig fastholdelse (<em>holde</em>) og fart + greb (<em>gribe</em>).',
         ord: [
             {
                 lemma: 'røre', kraft: 1, retning: 'ro', linse: 'smal',
@@ -302,7 +302,7 @@ export const ORD_SANSNING_FELTER = [
             { lemma: 'snuse', leftPct: 60, widthPct: 20, cue: 'Aktiv, nysgerrig indånding' },
             { lemma: 'stinke', leftPct: 80, widthPct: 20, cue: 'Stærk, ubehagelig lugt' }
         ],
-        hvorfor: '<em>lugte</em> og <em>dufte</em> har samme retning <strong>ud</strong> fra kilden — forskellen ligger i <strong>karakteren</strong>: <em>lugte</em> udsender en lugt af en bestemt (neutral) karakter, <em>dufte</em> udsender en behagelig lugt (+), og <em>stinke</em> en stærk, ubehagelig lugt (−). <em>snuse</em> og <em>fornemme</em> vender pilen <strong>ind</strong> mod den, der sanser.',
+        hvorfor: '<em>lugte</em> og <em>dufte</em> har samme retning <strong>ud</strong> fra kilden - forskellen ligger i <strong>karakteren</strong>: <em>lugte</em> udsender en lugt af en bestemt (neutral) karakter, <em>dufte</em> udsender en behagelig lugt (+), og <em>stinke</em> en stærk, ubehagelig lugt (−). <em>snuse</em> og <em>fornemme</em> vender pilen <strong>ind</strong> mod den, der sanser.',
         ord: [
             {
                 lemma: 'lugte', kraft: 2, retning: 'ud', retningLabel: 'Udsender lugt', linse: 'neutral_lugt',
@@ -367,7 +367,7 @@ export const ORD_SANSNING_FELTER = [
         ],
         sporjagt: [
             { saetning: 'Hver morgen ____ der skønt af nybagte rundstykker fra bageren.', svar: 'dufter', lemma: 'dufte', feedback: '»dufte« bruges altid om en behagelig lugt.' },
-            { saetning: 'Mælken er blevet for gammel — den ____ virkelig grimt!', svar: 'stinker', lemma: 'stinke', feedback: '»stinke« er en stærk, ubehagelig lugt.' },
+            { saetning: 'Mælken er blevet for gammel - den ____ virkelig grimt!', svar: 'stinker', lemma: 'stinke', feedback: '»stinke« er en stærk, ubehagelig lugt.' },
             { saetning: 'Hunden stopper ved hvert træ for at ____ til nye spor.', svar: 'snuse', feedback: '»snuse« er den aktive, nysgerrige bevægelse med næsen.' },
             { saetning: 'Kan du ____ om kaffen er brændt på?', svar: 'lugte', feedback: '»lugte« er det neutrale standardord.' },
             { saetning: 'Man kan svagt ____ lugten af saltvand, når man nærmer sig kysten.', svar: 'fornemme', feedback: '»fornemme« bruges om et helt svagt, fint indtryk.' }
@@ -662,7 +662,7 @@ export const ORD_SANSNING_FELTER = [
             { lemma: 'løbe', leftPct: 60, widthPct: 20, cue: 'Jævnt løb på parkstien' },
             { lemma: 'spurte', leftPct: 80, widthPct: 20, cue: 'Topfart mod togets dør' }
         ],
-        hvorfor: 'Danske bevægelsesverber pakker <strong>hastighed og kropsholdning</strong> direkte ind i ét ord — fra afslappet <em>slentre</em> (1) til målrettet <em>trave</em> (3) og maksimal <em>spurte</em> (5).',
+        hvorfor: 'Danske bevægelsesverber pakker <strong>hastighed og kropsholdning</strong> direkte ind i ét ord - fra afslappet <em>slentre</em> (1) til målrettet <em>trave</em> (3) og maksimal <em>spurte</em> (5).',
         ord: [
             {
                 lemma: 'slentre', kraft: 1, retning: 'frem', linse: 'bred',
@@ -751,7 +751,7 @@ export const ORD_SANSNING_FELTER = [
             { lemma: 'sidde', leftPct: 60, widthPct: 20, cue: 'Oprejst ved kaffebordet' },
             { lemma: 'stå', leftPct: 80, widthPct: 20, cue: 'Lodret balance ved vinduet' }
         ],
-        hvorfor: 'På dansk beskriver vi sjældent blot at noget "er" et sted — vi mærker straks kroppens eller tingens <strong>balance og spænding</strong>: helt afslappet (<em>hvile</em>), vandret (<em>ligge</em>), støttet (<em>læne sig</em>), siddende (<em>sidde</em>) eller lodret (<em>stå</em>).',
+        hvorfor: 'På dansk beskriver vi sjældent blot at noget "er" et sted - vi mærker straks kroppens eller tingens <strong>balance og spænding</strong>: helt afslappet (<em>hvile</em>), vandret (<em>ligge</em>), støttet (<em>læne sig</em>), siddende (<em>sidde</em>) eller lodret (<em>stå</em>).',
         ord: [
             {
                 lemma: 'hvile', kraft: 1, retning: 'ro', linse: 'bred',
@@ -815,7 +815,7 @@ export const ORD_SANSNING_FELTER = [
             }
         ],
         sporjagt: [
-            { saetning: 'Efter løbeturen har hun brug for at ____ sig lidt på sofaen.', svar: 'hvile', feedback: '»hvile« er helt nede på 1 i spænding — ren restitution.' },
+            { saetning: 'Efter løbeturen har hun brug for at ____ sig lidt på sofaen.', svar: 'hvile', feedback: '»hvile« er helt nede på 1 i spænding - ren restitution.' },
             { saetning: 'Nøglerne ____ fladt ved siden af telefonen.', svar: 'ligger', lemma: 'ligge', feedback: '»ligge« bruges om ting og kroppe i vandret position.' },
             { saetning: 'Han er træt i ryggen og ____ sig op ad muren.', svar: 'læner', lemma: 'læne sig', feedback: '»læne sig« viser skrå støtte mod en flade.' },
             { saetning: 'Alle kursisterne ____ klar ved deres borde.', svar: 'sidder', lemma: 'sidde', feedback: '»sidde« er opret hvile med frie hænder.' },
@@ -907,7 +907,7 @@ export const ORD_SANSNING_FELTER = [
             { saetning: 'Når bussen nærmer sig dit stop, skal du ____ på stopknappen.', svar: 'trykke', feedback: '»trykke« er målrettet pres på ét punkt.' },
             { saetning: 'Der står "TRÆK" på skiltet, så du skal ____ døren ind mod dig.', svar: 'trække', feedback: '»trække« flytter tingen ind mod din egen krop.' },
             { saetning: 'Bilen gik i stå, så vi måtte ____ den ind til siden.', svar: 'skubbe', feedback: '»skubbe« sender kraften væk fra kroppen.' },
-            { saetning: 'Kufferten er tung — kan du hjælpe mig med at ____ den op i bagagerummet?', svar: 'løfte', feedback: '»løfte« arbejder opad mod tyngdekraften.' },
+            { saetning: 'Kufferten er tung - kan du hjælpe mig med at ____ den op i bagagerummet?', svar: 'løfte', feedback: '»løfte« arbejder opad mod tyngdekraften.' },
             { saetning: 'Han ____ nøglerne over bordet til mig.', svar: 'kastede', lemma: 'kaste', feedback: '»kaste« sender tingen frit gennem luften.' }
         ]
     },
@@ -929,7 +929,7 @@ export const ORD_SANSNING_FELTER = [
             { lemma: 'flytte', leftPct: 60, widthPct: 20, cue: 'Flytter stolen fra A til B' },
             { lemma: 'hente', leftPct: 80, widthPct: 20, cue: 'Henter en pakke med hjem' }
         ],
-        hvorfor: 'På dansk afslører placeringsverbet tingens <strong>form</strong>: vandret (<em>lægge</em>), fast base (<em>sætte</em>) eller lodret/høj (<em>stille</em>) — og når tingen skifter sted i rummet bruges <em>flytte</em> og <em>hente</em>.',
+        hvorfor: 'På dansk afslører placeringsverbet tingens <strong>form</strong>: vandret (<em>lægge</em>), fast base (<em>sætte</em>) eller lodret/høj (<em>stille</em>) - og når tingen skifter sted i rummet bruges <em>flytte</em> og <em>hente</em>.',
         ord: [
             {
                 lemma: 'lægge', kraft: 1, retning: 'ned', linse: 'bred',
@@ -1023,7 +1023,7 @@ export const ORD_SANSNING_FELTER = [
             {
                 lemma: 'lukke', kraft: 1, retning: 'ro', linse: 'lukket',
                 ikonLabel: 'Lukke rammen i',
-                anker: 'Det trækker — kan du lukke vinduet?',
+                anker: 'Det trækker - kan du lukke vinduet?',
                 ordbog: {
                     metafor: 'at lukke øjnene for et problem (ignorere noget)',
                     metonymi: 'butikken lukker kl. 18 (døren står for åbningstiden)',
@@ -1077,13 +1077,13 @@ export const ORD_SANSNING_FELTER = [
                     metonymi: 'at bringe nyheder (leveringen står for meddelelsen)',
                     meronymi: 'tage med → bevæge sig → aflevere ved målet',
                     ddoUrl: ddo('bringe'),
-                    ddoTask: 'Sammenlign i DDO "bringe" med "hente" — hvilken vej går bevægelsen?'
+                    ddoTask: 'Sammenlign i DDO "bringe" med "hente" - hvilken vej går bevægelsen?'
                 }
             }
         ],
         sporjagt: [
             { saetning: 'Husk at ____ hoveddøren, når du går hjemmefra.', svar: 'lukke', feedback: '»lukke« forsegler åbningen igen.' },
-            { saetning: 'Der er meget varmt i lokalet — lad os ____ et vindue.', svar: 'åbne', feedback: '»åbne« skaber fri passage for luft og lys.' },
+            { saetning: 'Der er meget varmt i lokalet - lad os ____ et vindue.', svar: 'åbne', feedback: '»åbne« skaber fri passage for luft og lys.' },
             { saetning: 'Du må gerne ____ et stykke kage mere fra fadet.', svar: 'tage', feedback: '»tage« fører tingen ind mod dig selv.' },
             { saetning: 'På hendes fødselsdag ____ vi hende en buket blomster.', svar: 'giver', lemma: 'give', feedback: '»give« overleverer noget fra dig til en anden.' },
             { saetning: 'Postbuddet ____ breve og pakker ud i hele kvarteret.', svar: 'bringer', lemma: 'bringe', feedback: '»bringe« bærer noget ud gennem rummet til modtageren.' }
@@ -1170,7 +1170,7 @@ export const ORD_PARTIKEL_VAERKSTED = {
                             saetning: 'Kaffepletten på skjorten gik heldigvis helt ____ i vaskemaskinen.',
                             valg: ['op', 'ned', 'af', 'ud'],
                             svar: 'af',
-                            feedback: "»gå 'af« viser fysisk adskillelse — pletten slipper stoffet."
+                            feedback: "»gå 'af« viser fysisk adskillelse - pletten slipper stoffet."
                         },
                         {
                             anker: 'Retning: Fra et lukket rum til den friske luft.',
@@ -1325,7 +1325,7 @@ export const ORD_PARTIKEL_VAERKSTED = {
                         },
                         {
                             anker: 'Billede: Væske forlader glasset forbi den øverste kant.',
-                            saetning: 'Pas på — kaffen løber ____ over kanten af koppen!',
+                            saetning: 'Pas på - kaffen løber ____ over kanten af koppen!',
                             valg: ['op', 'af', 'på', 'ud'],
                             svar: 'ud',
                             feedback: "»løbe 'ud over kanten« viser bevægelsen forbi beholderens grænse."
@@ -1426,7 +1426,7 @@ export const ORD_PARTIKEL_VAERKSTED = {
                     trappe: [
                         { trin: '1. Fysisk', tekst: "Vi står 'af bussen ved Nørreport.", cue: 'træder fri af køretøjet', speak: 'Vi står af bussen ved Nørreport.' },
                         { trin: '2. Udvidet', tekst: "Han stod 'af cyklen op ad den stejle bakke.", cue: 'slipper kontakten til cyklen', speak: 'Han stod af cyklen op ad den stejle bakke.' },
-                        { trin: '3. Overført', tekst: "Her står jeg 'af — det forstår jeg simpelthen ikke.", cue: 'trækker sig mentalt fra samtalen', speak: 'Her står jeg af, det forstår jeg simpelthen ikke.' }
+                        { trin: '3. Overført', tekst: "Her står jeg 'af - det forstår jeg simpelthen ikke.", cue: 'trækker sig mentalt fra samtalen', speak: 'Her står jeg af, det forstår jeg simpelthen ikke.' }
                     ]
                 },
                 på: {
@@ -1476,7 +1476,7 @@ export const ORD_PARTIKEL_VAERKSTED = {
                         },
                         {
                             anker: 'Billede: En gren rækker frem fra stammen i rummet.',
-                            saetning: 'Pas på hovedet — en tyk gren står ____ over cykelstien.',
+                            saetning: 'Pas på hovedet - en tyk gren står ____ over cykelstien.',
                             valg: ['op', 'af', 'på', 'ud'],
                             svar: 'ud',
                             feedback: "»stå 'ud« viser, at noget rækker synligt frem i rummet."
@@ -1534,7 +1534,7 @@ export const ORD_PARTIKEL_VAERKSTED = {
                         },
                         {
                             anker: 'Fysisk billede: Man forlader en samtale, når det bliver for svært.',
-                            saetning: 'Nu bliver det alt for teknisk — her står jeg simpelthen ____.',
+                            saetning: 'Nu bliver det alt for teknisk - her står jeg simpelthen ____.',
                             valg: ['op', 'af', 'på', 'ud'],
                             svar: 'af',
                             feedback: "Fra det fysiske »stå 'af bussen«: at »stå 'af« betyder at stoppe med at følge med."
@@ -1606,7 +1606,7 @@ export const ORD_PARTIKEL_VAERKSTED = {
                     opgaver: [
                         {
                             anker: 'Retning: Hånden løfter en ting fra gulvet mod højden.',
-                            saetning: 'Du tabte dine nøgler — jeg tager dem lige ____ fra gulvet.',
+                            saetning: 'Du tabte dine nøgler - jeg tager dem lige ____ fra gulvet.',
                             valg: ['op', 'af', 'på', 'ud'],
                             svar: 'op',
                             feedback: "»tage 'op« viser den fysiske løftebevægelse med hånden."
@@ -1627,7 +1627,7 @@ export const ORD_PARTIKEL_VAERKSTED = {
                         },
                         {
                             anker: 'Retning: En varm ting hentes fri fra det lukkede rum i ovnen.',
-                            saetning: 'Brødet er færdigt — kan du tage det ____ af ovnen?',
+                            saetning: 'Brødet er færdigt - kan du tage det ____ af ovnen?',
                             valg: ['op', 'af', 'på', 'ud'],
                             svar: 'ud',
                             feedback: "»tage 'ud« viser bevægelsen fri fra det lukkede rum."
@@ -1914,7 +1914,7 @@ export const ORD_PARTIKEL_VAERKSTED = {
                         },
                         {
                             anker: 'Billede: Man lytter hele vejen til talerens sidste ord.',
-                            saetning: 'Afbryd ham ikke — lad ham lige tale færdig og hør ham ____.',
+                            saetning: 'Afbryd ham ikke - lad ham lige tale færdig og hør ham ____.',
                             valg: ['op', 'på', 'ud'],
                             svar: 'ud',
                             feedback: "»høre nogen 'ud« betyder at lytte helt til slutningen."
@@ -2007,7 +2007,7 @@ export const ORD_PARTIKEL_VAERKSTED = {
                 på: {
                     udtryk: "holde 'på",
                     trappe: [
-                        { trin: '1. Fysisk', tekst: "Hold godt 'på hatten — det blæser!", cue: 'fastholder tingen mod vind', speak: 'Hold godt på hatten, det blæser.' },
+                        { trin: '1. Fysisk', tekst: "Hold godt 'på hatten - det blæser!", cue: 'fastholder tingen mod vind', speak: 'Hold godt på hatten, det blæser.' },
                         { trin: '2. Udvidet', tekst: "Hun holder 'på, at mødet starter kl. ni.", cue: 'fastholder en påstand', speak: 'Hun holder på, at mødet starter klokken ni.' },
                         { trin: '3. Overført', tekst: "De holder fast 'på deres værdier.", cue: 'giver ikke slip på principper', speak: 'De holder fast på deres værdier.' }
                     ]
@@ -2044,7 +2044,7 @@ export const ORD_PARTIKEL_VAERKSTED = {
                         },
                         {
                             anker: 'Billede: Man griber fast, så vinden ikke blæser tingen væk.',
-                            saetning: 'Det blæser kraftigt ved havnen — hold godt ____ din kasket!',
+                            saetning: 'Det blæser kraftigt ved havnen - hold godt ____ din kasket!',
                             valg: ['op', 'af', 'på', 'ud'],
                             svar: 'på',
                             feedback: "»holde 'på« viser fast, stabil kontakt mod en ydre kraft."
@@ -2173,7 +2173,7 @@ export const ORD_PARTIKEL_VAERKSTED = {
                     opgaver: [
                         {
                             anker: 'Retning: Et rullegardin løftes mod toppen af vinduet.',
-                            saetning: 'Det er lyst udenfor — kan du trække gardinet ____?',
+                            saetning: 'Det er lyst udenfor - kan du trække gardinet ____?',
                             valg: ['op', 'ned', 'ud'],
                             svar: 'op',
                             feedback: "»trække gardinet 'op« viser en træk-bevægelse mod højden."
@@ -2302,7 +2302,7 @@ export const ORD_PARTIKEL_VAERKSTED = {
                         },
                         {
                             anker: 'Billede: En ren dug placeres vandret over bordets flade.',
-                            saetning: 'Gæsterne kommer snart — vil du lægge den hvide dug ____?',
+                            saetning: 'Gæsterne kommer snart - vil du lægge den hvide dug ____?',
                             valg: ['op', 'på', 'ud'],
                             svar: 'på',
                             feedback: "»lægge dug 'på« placerer noget direkte over en flade."
@@ -2424,7 +2424,7 @@ export const ORD_PARTIKEL_VAERKSTED = {
                         },
                         {
                             anker: 'Retning: En tung kuffert placeres roligt mod gulvets niveau.',
-                            saetning: 'Du ser træt ud — sæt bare den tunge taske ____ på gulvet.',
+                            saetning: 'Du ser træt ud - sæt bare den tunge taske ____ på gulvet.',
                             valg: ['op', 'ned', 'på'],
                             svar: 'ned',
                             feedback: "»sætte tasken 'ned« flytter tingen til et lavere niveau."
@@ -2460,7 +2460,7 @@ export const ORD_PARTIKEL_VAERKSTED = {
                         },
                         {
                             anker: 'Fysisk billede: Man tænder lyd eller en maskine, så den går i gang.',
-                            saetning: 'Det er helt stille her — skal jeg sætte noget jazz ____?',
+                            saetning: 'Det er helt stille her - skal jeg sætte noget jazz ____?',
                             valg: ['op', 'ned', 'på'],
                             svar: 'på',
                             feedback: "Fra det fysiske »sætte 'på«: man starter musik eller en maskine."
@@ -2619,7 +2619,7 @@ export const ORD_PARTIKEL_VAERKSTED = {
             saetning: 'I går løb jeg helt tilfældigt ____ min gamle dansklærer på stationen.',
             valg: ['på', 'ud', 'ned'],
             svar: 'på',
-            feedback: "Fra det fysiske »skibet løb 'på grund«: i »løbe 'på nogen« bruger man samme kontakt-billede — man støder pludselig ind i en person."
+            feedback: "Fra det fysiske »skibet løb 'på grund«: i »løbe 'på nogen« bruger man samme kontakt-billede - man støder pludselig ind i en person."
         },
         {
             anker: 'Fysisk billede: Malingen slipper væggen og skiller sig fra fladen.',
@@ -2629,7 +2629,7 @@ export const ORD_PARTIKEL_VAERKSTED = {
             feedback: "Fra det fysiske »malingen går 'af«: i »gå 'af« viser partiklen adskillelse fra en stilling eller post."
         },
         {
-            anker: 'Fysisk billede: Bevægelse mod kælderen — lavere og lavere i niveau.',
+            anker: 'Fysisk billede: Bevægelse mod kælderen - lavere og lavere i niveau.',
             saetning: 'Efter et meget travlt år gik han desværre helt ____ med stress.',
             valg: ['ned', 'ud', 'op'],
             svar: 'ned',
@@ -2684,9 +2684,9 @@ export const ORD_PARTIKEL_VAERKSTED = {
 // TRIN 3: INTERAKTIVT ORDBOGS-VÆRKSTED (3 TRÆNINGSBANER)
 // =============================================================================
 export const ORD_ORDBOG_VAERKSTED = {
-    hvorfor: 'I ordbogen ligner et enkelt verbum ofte 10–15 løse betydninger — men i kroppen hænger de sammen. Når du mærker den fysiske kraft i grundhandlingen (fx <em>grebet</em> i <strong>holde</strong> eller <em>skridtet</em> i <strong>gå</strong>), kan du se den lille historie bag hver ny betydning og huske den uden udenadslære.',
+    hvorfor: 'I ordbogen ligner et enkelt verbum ofte 10–15 løse betydninger - men i kroppen hænger de sammen. Når du mærker den fysiske kraft i grundhandlingen (fx <em>grebet</em> i <strong>holde</strong> eller <em>skridtet</em> i <strong>gå</strong>), kan du se den lille historie bag hver ny betydning og huske den uden udenadslære.',
 
-    // Bane A (Spor C): Mærk kraften i ordet — 8 højfrekvente kerneverber direkte fra DDO
+    // Bane A (Spor C): Mærk kraften i ordet - 8 højfrekvente kerneverber direkte fra DDO
     kraftOrd: [
         {
             id: 'holde',
@@ -2702,8 +2702,8 @@ export const ORD_ORDBOG_VAERKSTED = {
             ],
             opgaver: [
                 { ddo: 'DDO bet. 5', citat: 'Bussen <strong>holder</strong> lige ude foran stationen.', svar: 'stoppe', feedback: 'Før i tiden holdt kusken i tøjlerne, så hesten stoppede. I dag mærker vi stadig den samme kraft: bevægelsen er bremset helt ned.' },
-                { ddo: 'DDO bet. 10', citat: 'Tror du, isen på søen <strong>holder</strong>, hvis vi går ud på den?', svar: 'taale', feedback: 'Et stærkt greb giver ikke efter under vægt. Her mærker man modstanden mod pres — præcis som når et løfte »holder«.' },
-                { ddo: 'DDO bet. 9', citat: 'Mine bedsteforældre <strong>holder</strong> stadig en papiravis hver morgen.', svar: 'hos_sig', feedback: 'Det man holder tæt hos sig, har man fast i sin husholdning — ligesom at holde høns eller holde bil.' },
+                { ddo: 'DDO bet. 10', citat: 'Tror du, isen på søen <strong>holder</strong>, hvis vi går ud på den?', svar: 'taale', feedback: 'Et stærkt greb giver ikke efter under vægt. Her mærker man modstanden mod pres - præcis som når et løfte »holder«.' },
+                { ddo: 'DDO bet. 9', citat: 'Mine bedsteforældre <strong>holder</strong> stadig en papiravis hver morgen.', svar: 'hos_sig', feedback: 'Det man holder tæt hos sig, har man fast i sin husholdning - ligesom at holde høns eller holde bil.' },
                 { ddo: 'DDO bet. 2', citat: 'På lørdag <strong>holder</strong> vi en lille fest for naboerne.', svar: 'fastholde', feedback: 'Ligesom hånden holder sammen om koppen, holder værten sammen på rammen og stemningen hele aftenen.' }
             ]
         },
@@ -2720,9 +2720,9 @@ export const ORD_ORDBOG_VAERKSTED = {
                 { id: 'tilstand', icon: 'shift', color: '#c084fc', title: 'Skifte tilstand / bære i hverdagen', ddo: 'DDO bet. 2, 8, 12', ex: 'gå i stykker · gå i sort tøj · gå og tænke' }
             ],
             opgaver: [
-                { ddo: 'DDO bet. 5', citat: 'Ferien <strong>gik</strong> alt for hurtigt i år.', svar: 'tid', feedback: 'Vi oplever tiden som noget, der bevæger sig forbi os skridt for skridt — ligesom fødderne på en sti.' },
+                { ddo: 'DDO bet. 5', citat: 'Ferien <strong>gik</strong> alt for hurtigt i år.', svar: 'tid', feedback: 'Vi oplever tiden som noget, der bevæger sig forbi os skridt for skridt - ligesom fødderne på en sti.' },
                 { ddo: 'DDO bet. 9', citat: 'Den gamle cykelsti <strong>går</strong> hele vejen langs fjorden.', svar: 'linje', feedback: 'Stien bevæger sig ikke selv, men øjet »går« langs dens linje fra startpunkt til slutpunkt.' },
-                { ddo: 'DDO bet. 12', citat: 'Han <strong>går</strong> næsten altid i mørkeblå skjorter.', svar: 'tilstand', feedback: 'Det tøj man har på, følger med hvert eneste skridt i hverdagen — derfor siger dansk »at gå i« tøj.' },
+                { ddo: 'DDO bet. 12', citat: 'Han <strong>går</strong> næsten altid i mørkeblå skjorter.', svar: 'tilstand', feedback: 'Det tøj man har på, følger med hvert eneste skridt i hverdagen - derfor siger dansk »at gå i« tøj.' },
                 { ddo: 'DDO bet. 3', citat: 'I eftermiddag skal jeg <strong>gå</strong> til tandlægen.', svar: 'skridt', feedback: 'Her er vi tæt på selve den fysiske bevægelse hen til et bestemt sted for at gøre noget.' }
             ]
         },
@@ -2739,10 +2739,10 @@ export const ORD_ORDBOG_VAERKSTED = {
                 { id: 'stige', icon: 'rise', color: '#c084fc', title: 'Stige, strømme eller finde sted', ddo: 'DDO bet. 7, 8, 10', ex: 'stå på bussen · røgen står op · festen står i haven' }
             ],
             opgaver: [
-                { ddo: 'DDO bet. 4', citat: 'Hvad <strong>står</strong> der egentlig på skiltet ved indgangen?', svar: 'skrift', feedback: 'Ordene på et skilt eller en side »står« fast på deres plads — de flytter sig ikke, når man kigger på dem.' },
+                { ddo: 'DDO bet. 4', citat: 'Hvad <strong>står</strong> der egentlig på skiltet ved indgangen?', svar: 'skrift', feedback: 'Ordene på et skilt eller en side »står« fast på deres plads - de flytter sig ikke, når man kigger på dem.' },
                 { ddo: 'DDO bet. 5', citat: 'Selvom de andre er uenige, <strong>står</strong> hun fast ved sin mening.', svar: 'stand', feedback: 'Ligesom kroppen planter fødderne i jorden og ikke vælter, holder hun sin holdning oprejst under pres.' },
                 { ddo: 'DDO bet. 8', citat: 'Dampen <strong>stod</strong> tykt op fra gryden i køkkenet.', svar: 'stige', feedback: 'Når damp, røg eller lys rejser sig lodret i luften i stor mængde, danner det en slags oprejst søjle.' },
-                { ddo: 'DDO bet. 3', citat: 'Den blå kande <strong>står</strong> på øverste hylde i skabet.', svar: 'plads', feedback: 'Genstande med en bund hviler lodret og stabilt på fladen — præcis som en oprejst krop.' }
+                { ddo: 'DDO bet. 3', citat: 'Den blå kande <strong>står</strong> på øverste hylde i skabet.', svar: 'plads', feedback: 'Genstande med en bund hviler lodret og stabilt på fladen - præcis som en oprejst krop.' }
             ]
         },
         {
@@ -2758,7 +2758,7 @@ export const ORD_ORDBOG_VAERKSTED = {
                 { id: 'taale', icon: 'load', color: '#c084fc', title: 'Tåle & reagere på noget', ddo: 'DDO bet. 9, 14, 15', ex: 'tage det roligt · tage imod kritik · han tog det pænt' }
             ],
             opgaver: [
-                { ddo: 'DDO bet. 13', citat: 'Det regner — jeg tror, vi <strong>tager</strong> bussen i dag.', svar: 'vaelge', feedback: 'Når hånden rækker ud og griber én ting ud af flere, bliver det samme billede til at vælge én mulighed.' },
+                { ddo: 'DDO bet. 13', citat: 'Det regner - jeg tror, vi <strong>tager</strong> bussen i dag.', svar: 'vaelge', feedback: 'Når hånden rækker ud og griber én ting ud af flere, bliver det samme billede til at vælge én mulighed.' },
                 { ddo: 'DDO bet. 8', citat: 'Den lille elbil <strong>tager</strong> desværre kun fire passagerer.', svar: 'ind_i', feedback: 'Ligesom kroppen tager mad ind, »tager« et rum eller en bil mennesker ind inden for sine rammer.' },
                 { ddo: 'DDO bet. 14', citat: 'Hun <strong>tog</strong> den svære besked utroligt roligt.', svar: 'taale', feedback: 'At »tage« en besked eller kritik er som at tage imod et kast med hænderne uden at tabe balancen.' },
                 { ddo: 'DDO bet. 4', citat: 'Kan du ikke <strong>tage</strong> skoene af i gangen?', svar: 'flytte', feedback: 'Hånden griber fat om noget og fjerner det fra det sted, hvor det har siddet.' }
@@ -2777,8 +2777,8 @@ export const ORD_ORDBOG_VAERKSTED = {
                 { id: 'passe', icon: 'pillar', color: '#c084fc', title: 'Passe på & afvente', ddo: 'DDO bet. 9, 11', ex: 'se til børnene · lad os se tiden an' }
             ],
             opgaver: [
-                { ddo: 'DDO bet. 5', citat: 'Nu <strong>ser</strong> jeg endelig, hvorfor regnestykket ikke stemte!', svar: 'forstaa', feedback: 'Når lyset falder på en sag i tanken, bliver den tydelig — på dansk er »at se« tæt forbundet med »at forstå«.' },
-                { ddo: 'DDO bet. 8', citat: 'Jeg skal <strong>se</strong> min gamle studiekammerat i aften.', svar: 'moede', feedback: 'Når man mødes ansigt til ansigt, ser man hinanden — derfor står »se« for selve mødet.' },
+                { ddo: 'DDO bet. 5', citat: 'Nu <strong>ser</strong> jeg endelig, hvorfor regnestykket ikke stemte!', svar: 'forstaa', feedback: 'Når lyset falder på en sag i tanken, bliver den tydelig - på dansk er »at se« tæt forbundet med »at forstå«.' },
+                { ddo: 'DDO bet. 8', citat: 'Jeg skal <strong>se</strong> min gamle studiekammerat i aften.', svar: 'moede', feedback: 'Når man mødes ansigt til ansigt, ser man hinanden - derfor står »se« for selve mødet.' },
                 { ddo: 'DDO bet. 9', citat: 'Kan du lige <strong>se</strong> til suppen, mens jeg henter brødet?', svar: 'passe', feedback: 'Et vågent blik på gryden eller barnet betyder, at man holder øje og sørger for, at alt er i orden.' },
                 { ddo: 'DDO bet. 3', citat: 'Vi sad i sofaen og <strong>så</strong> en god dokumentar i går.', svar: 'oeje', feedback: 'Her retter man øjnene bevidst og koncentreret mod billederne over længere tid.' }
             ]
@@ -2796,10 +2796,10 @@ export const ORD_ORDBOG_VAERKSTED = {
                 { id: 'oploes', icon: 'shift', color: '#c084fc', title: 'Gå i opløsning (tråd/maske)', ddo: 'DDO bet. 6', ex: 'strømpen er løbet · masken løber' }
             ],
             opgaver: [
-                { ddo: 'DDO bet. 3', citat: 'Du glemte at lukke hanen — vandet <strong>løber</strong> stadig i køkkenet.', svar: 'vaeske', feedback: 'Vandet bevæger sig hurtigt og uafbrudt fremad i en strøm — samme jævne fart som et løb.' },
+                { ddo: 'DDO bet. 3', citat: 'Du glemte at lukke hanen - vandet <strong>løber</strong> stadig i køkkenet.', svar: 'vaeske', feedback: 'Vandet bevæger sig hurtigt og uafbrudt fremad i en strøm - samme jævne fart som et løb.' },
                 { ddo: 'DDO bet. 4', citat: 'Mit abonnement <strong>løber</strong> automatisk videre til næste måned.', svar: 'forloeb', feedback: 'En aftale eller vej har et sammenhængende forløb fremad, som om den »løber« langs en linje.' },
                 { ddo: 'DDO bet. 6', citat: 'Øv, min strømpebuks er <strong>løbet</strong> hele vejen ned ad benet.', svar: 'oploes', feedback: 'Når én maske slipper, »løber« tråden hurtigt nedad i ét langt, ustoppeligt træk.' },
-                { ddo: 'DDO bet. 2', citat: 'Om vinteren elsker børnene at <strong>løbe</strong> på skøjter.', svar: 'fart', feedback: 'Kroppen glider hurtigt og let fremad i afsæt — præcis som når man løber til fods.' }
+                { ddo: 'DDO bet. 2', citat: 'Om vinteren elsker børnene at <strong>løbe</strong> på skøjter.', svar: 'fart', feedback: 'Kroppen glider hurtigt og let fremad i afsæt - præcis som når man løber til fods.' }
             ]
         },
         {
@@ -2816,9 +2816,9 @@ export const ORD_ORDBOG_VAERKSTED = {
             ],
             opgaver: [
                 { ddo: 'DDO bet. 4', citat: 'Det er vigtigt at kunne <strong>sætte</strong> klare grænser på sit arbejde.', svar: 'graense', feedback: 'Ligesom man sætter en pæl fast i jorden, placerer man en tydelig linje, som andre ikke må krydse.' },
-                { ddo: 'DDO bet. 5', citat: 'Butikken har <strong>sat</strong> prisen på vinterjakker ned med 30 procent.', svar: 'niveau', feedback: 'Prisen forestiller vi os på en lodret skala — at »sætte ned« er at anbringe den et trin lavere.' },
-                { ddo: 'DDO bet. 8', citat: 'Allerede i marts begynder frugttræerne at <strong>sætte</strong> knopper.', svar: 'igang', feedback: 'Træet anbringer små nye knopper på grenene — en ny vækst sættes synligt i verden.' },
-                { ddo: 'DDO bet. 3', citat: 'Hver måned <strong>sætter</strong> han et lille beløb ind på sin opsparing.', svar: 'plads', feedback: 'Penge »sættes« i banken på en fast, sikker plads — samme billede som at sætte en ting på hylden.' }
+                { ddo: 'DDO bet. 5', citat: 'Butikken har <strong>sat</strong> prisen på vinterjakker ned med 30 procent.', svar: 'niveau', feedback: 'Prisen forestiller vi os på en lodret skala - at »sætte ned« er at anbringe den et trin lavere.' },
+                { ddo: 'DDO bet. 8', citat: 'Allerede i marts begynder frugttræerne at <strong>sætte</strong> knopper.', svar: 'igang', feedback: 'Træet anbringer små nye knopper på grenene - en ny vækst sættes synligt i verden.' },
+                { ddo: 'DDO bet. 3', citat: 'Hver måned <strong>sætter</strong> han et lille beløb ind på sin opsparing.', svar: 'plads', feedback: 'Penge »sættes« i banken på en fast, sikker plads - samme billede som at sætte en ting på hylden.' }
             ]
         },
         {
@@ -2864,7 +2864,7 @@ export const ORD_ORDBOG_VAERKSTED = {
         },
         {
             ord: 'tygge',
-            citat: 'Det er et stort forslag — jeg må lige <strong>tygge på</strong> det til i morgen.',
+            citat: 'Det er et stort forslag - jeg må lige <strong>tygge på</strong> det til i morgen.',
             svar: 'metafor',
             feedback: '<strong>Krop → Tanke (metafor):</strong> At bearbejde hård mad grundigt i munden flyttes over til at tænke grundigt over en idé.'
         },
@@ -2894,19 +2894,19 @@ export const ORD_ORDBOG_VAERKSTED = {
         }
     ],
 
-    // Bane B (Model 2): Byg broen — sæt det rigtige kropsverbum ind i hullet (____)
+    // Bane B (Model 2): Byg broen - sæt det rigtige kropsverbum ind i hullet (____)
     baneB: [
         {
             felt: 'Smag & mund',
-            saetning: 'Det er et stort forslag — jeg skal lige ____ på det til i morgen.',
+            saetning: 'Det er et stort forslag - jeg skal lige ____ på det til i morgen.',
             valg: [
                 { ord: 'tygge', kraft: 'bearbejde noget grundigt og langsomt' },
                 { ord: 'sluge', kraft: 'tage noget hurtigt ind i én stor bid' },
                 { ord: 'nippe', kraft: 'kun lige smage forsigtigt på overfladen' }
             ],
             correct: 0,
-            speak: 'Det er et stort forslag — jeg skal lige tygge på det til i morgen.',
-            feedback: 'At <strong>tygge</strong> er at bearbejde noget grundigt over tid — præcis som når man tænker et vigtigt forslag igennem.'
+            speak: 'Det er et stort forslag - jeg skal lige tygge på det til i morgen.',
+            feedback: 'At <strong>tygge</strong> er at bearbejde noget grundigt over tid - præcis som når man tænker et vigtigt forslag igennem.'
         },
         {
             felt: 'Berøring & greb',
@@ -2918,7 +2918,7 @@ export const ORD_ORDBOG_VAERKSTED = {
             ],
             correct: 1,
             speak: 'Da drømmejobbet blev slået op, måtte hun gribe chancen med det samme.',
-            feedback: 'At <strong>gribe</strong> kræver fart og timing — ligesom når man fanger en bold i luften, fanger man en god mulighed i nuet.'
+            feedback: 'At <strong>gribe</strong> kræver fart og timing - ligesom når man fanger en bold i luften, fanger man en god mulighed i nuet.'
         },
         {
             felt: 'Smag & mund',
@@ -2930,7 +2930,7 @@ export const ORD_ORDBOG_VAERKSTED = {
             ],
             correct: 2,
             speak: 'Krimien var så spændende, at han slugte hele bogen på én weekend.',
-            feedback: 'At <strong>sluge</strong> er at tage noget hurtigt og ivrigt ind — ligesom en sulten krop, der spiser i store bidder.'
+            feedback: 'At <strong>sluge</strong> er at tage noget hurtigt og ivrigt ind - ligesom en sulten krop, der spiser i store bidder.'
         },
         {
             felt: 'Kraft & tryk',
@@ -3001,9 +3001,9 @@ export const ORD_ORDBOG_VAERKSTED = {
             ddoUrl: ddo('overhøre'),
             mission: 'Slå <strong>overhøre</strong> op i Den Danske Ordbog. Hvilke to meget forskellige betydninger har ordet?',
             valg: [
-                'At lade som om man ikke hører noget — ELLER at stille spørgsmål/eksaminere en elev',
-                'At tale meget højt — ELLER at hviske i nogens øre',
-                'At høre musik i hovedtelefoner — ELLER at synge i kor'
+                'At lade som om man ikke hører noget - ELLER at stille spørgsmål/eksaminere en elev',
+                'At tale meget højt - ELLER at hviske i nogens øre',
+                'At høre musik i hovedtelefoner - ELLER at synge i kor'
             ],
             correct: 0,
             feedback: 'Præcis! I DDO kan du se, at »overhøre« både kan betyde at ignorere en lyd og at høre en elev i lektier.'
@@ -3018,7 +3018,7 @@ export const ORD_ORDBOG_VAERKSTED = {
                 'At tabe noget på gulvet ved et uheld'
             ],
             correct: 0,
-            feedback: 'Rigtigt — »gribe ind« bygger på håndens hurtige greb: man træder aktivt ind i en situation.'
+            feedback: 'Rigtigt - »gribe ind« bygger på håndens hurtige greb: man træder aktivt ind i en situation.'
         },
         {
             ord: 'løbe',
@@ -3030,7 +3030,7 @@ export const ORD_ORDBOG_VAERKSTED = {
                 'At tørre sit løbetøj efter regnvejr'
             ],
             correct: 1,
-            feedback: 'Rigtigt — i DDO ligger »løbe tør for« under de faste udtryk og betyder, at lageret er tomt (fx løbe tør for kaffe eller tid).'
+            feedback: 'Rigtigt - i DDO ligger »løbe tør for« under de faste udtryk og betyder, at lageret er tomt (fx løbe tør for kaffe eller tid).'
         },
         {
             ord: 'stå',
@@ -3042,7 +3042,7 @@ export const ORD_ORDBOG_VAERKSTED = {
                 'At sidde helt stille på en stol'
             ],
             correct: 0,
-            feedback: 'Rigtigt — den lodrette, urokkelige kropsbalance fra »stå« bliver til mental fasthed i »stå fast på sin mening«.'
+            feedback: 'Rigtigt - den lodrette, urokkelige kropsbalance fra »stå« bliver til mental fasthed i »stå fast på sin mening«.'
         },
         {
             ord: 'slippe',
@@ -3054,7 +3054,7 @@ export const ORD_ORDBOG_VAERKSTED = {
                 'At betale dobbelt pris for en vare'
             ],
             correct: 0,
-            feedback: 'Præcis — præpositionen »for« vender »slippe« til at blive fri for en pligt (fx slippe for at vaske op).'
+            feedback: 'Præcis - præpositionen »for« vender »slippe« til at blive fri for en pligt (fx slippe for at vaske op).'
         }
     ]
 };

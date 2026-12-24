@@ -966,8 +966,8 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
                     <div style="margin-top:0.75rem; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.5rem;">
                         <span style="font-size:0.85rem; color:${vrimmelChecked ? (correctCount === 5 ? '#86efac' : '#fde68a') : '#94a3b8'};">
                             ${!vrimmelChecked
-                                ? 'Vælg et ord i hver af de 5 rullemenuer — brug ordene du kender som holdepunkter.'
-                                : `${correctCount} / 5 rigtige${correctCount === 5 ? ' — hele billedet sidder i skabet!' : ' — ret de røde felter eller tjek i Udforsk.'}`}
+                                ? 'Vælg et ord i hver af de 5 rullemenuer - brug ordene du kender som holdepunkter.'
+                                : `${correctCount} / 5 rigtige${correctCount === 5 ? ' - hele billedet sidder i skabet!' : ' - ret de røde felter eller tjek i Udforsk.'}`}
                         </span>
                         <div style="display:flex; gap:0.45rem;">
                             ${vrimmelChecked ? `<button type="button" class="os-pill" id="os-vr-reset">Prøv igen ↻</button>` : ''}
@@ -1000,7 +1000,7 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
                 <div class="os-stage">
                     <div class="os-meters-grid">
                         <div class="os-meter-box">
-                            <div class="os-meter-label">Retning &amp; Rum</div>
+                            <div class="os-meter-label">Retning &amp; rum</div>
                             ${renderDirectionSvg(w.retning, w.retningLabel)}
                         </div>
                         <div class="os-meter-box">
@@ -1011,7 +1011,7 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
                             <div style="font-size:0.8rem; color:#cbd5e1; font-weight:700;">${w.ikonLabel}</div>
                         </div>
                         <div class="os-meter-box">
-                            <div class="os-meter-label">${field.meter3Label || 'Linse &amp; Perspektiv'}</div>
+                            <div class="os-meter-label">${field.meter3Label || 'Linse &amp; perspektiv'}</div>
                             ${renderLensSvg(w.linse)}
                         </div>
                     </div>
@@ -1113,7 +1113,7 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
                             return `
                                 <button type="button" class="${cls}" data-slot-remove="${i}" title="${lemma ? 'Klik for at fjerne' : 'Tom plads'}">
                                     <span style="font-size:0.7rem; font-weight:800; color:#94a3b8;">Trin ${i + 1}</span>
-                                    <span style="font-size:0.95rem; font-weight:800; color:#f8fafc;">${lemma || '—'}</span>
+                                    <span style="font-size:0.95rem; font-weight:800; color:#f8fafc;">${lemma || '-'}</span>
                                 </button>
                             `;
                         }).join('')}
@@ -1133,7 +1133,7 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
                                 ? 'Klik på ordene fra lavest (1) til højest (5). Klik på et felt for at flytte ordet tilbage.'
                                 : (allCorrect
                                     ? '✓ Skalaen sidder lige i skabet! Klar til sporjagten.'
-                                    : 'De røde felter står forkert — klik på dem for at bytte plads, eller se løsningen.')}
+                                    : 'De røde felter står forkert - klik på dem for at bytte plads, eller se løsningen.')}
                         </span>
                         <div style="display:flex; gap:0.45rem; flex-wrap:wrap;">
                             ${allFilled && !allCorrect ? `<button type="button" class="os-pill primary" id="os-scale-check">Tjek skala</button>` : ''}
@@ -1255,7 +1255,7 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
                             <p style="margin:0 0 0.9rem; color:#e2e8f0; font-size:0.94rem;">
                                 ${nextRound
                                     ? `Du har nu styr på <strong>${activeRound.kort.toLowerCase()}</strong> med <em>${vObj.lemma}</em>. Klar til næste trin på trappen?`
-                                    : `Hele trappen for <strong>${vObj.lemma}</strong> er gennemført — fra fysisk retning til overført betydning!`}
+                                    : `Hele trappen for <strong>${vObj.lemma}</strong> er gennemført - fra fysisk retning til overført betydning!`}
                             </p>
                             <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
                                 <button type="button" class="os-pill" id="os-pv-round-retry">Tag runden igen ↻</button>
@@ -1388,11 +1388,11 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
                 </div>
 
                 <h2 style="margin:0 0 0.2rem; font-size:1.3rem; font-weight:800; color:#f8fafc;">Præpositions- og partikelværksted</h2>
-                <p class="os-sub" style="margin-bottom:0.85rem;">Se hvordan den fysiske retning i rummet (1) vokser til hverdagsbrug (2) og overført betydning (3) — med trykket på partiklen.</p>
+                <p class="os-sub" style="margin-bottom:0.85rem;">Se hvordan den fysiske retning i rummet (1) vokser til hverdagsbrug (2) og overført betydning (3) - med trykket på partiklen.</p>
 
                 ${pvShowWhy ? `
                     <div style="margin-bottom:0.9rem; padding:0.7rem 0.9rem; border-left:3px solid #fbbf24; background:#0f141b; border-radius:8px; font-size:0.88rem; color:#cbd5e1; line-height:1.5;">
-                        Når en rumlig partikel (<em>op, ned, af, på, ud</em>) smelter sammen med et grundverbum på dansk, danner de én samlet handling — og <strong>partiklen overtager trykket</strong> (fx <em>gå 'op, løbe 'ud, stå 'af, tage 'på</em>). Den fysiske retning bliver broen til den overførte betydning.
+                        Når en rumlig partikel (<em>op, ned, af, på, ud</em>) smelter sammen med et grundverbum på dansk, danner de én samlet handling - og <strong>partiklen overtager trykket</strong> (fx <em>gå 'op, løbe 'ud, stå 'af, tage 'på</em>). Den fysiske retning bliver broen til den overførte betydning.
                     </div>
                 ` : ''}
 
@@ -1710,7 +1710,7 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
                             <div style="font-size:0.72rem; font-weight:800; color:#7dd3fc; text-transform:uppercase; margin-bottom:0.25rem;">Overført hverdagssætning</div>
                             <div style="font-size:1.06rem; color:#f8fafc; font-weight:700; line-height:1.5;">${filledSentence}</div>
                         </div>
-                        <div style="font-size:0.84rem; color:#94a3b8; margin-bottom:0.55rem;">Hvilket kropsverbum passer ind i hullet — ud fra den fysiske kraft?</div>
+                        <div style="font-size:0.84rem; color:#94a3b8; margin-bottom:0.55rem;">Hvilket kropsverbum passer ind i hullet - ud fra den fysiske kraft?</div>
                         <div style="display:flex; flex-direction:column; gap:0.5rem;">
                             ${item.valg.map((v, idx) => {
                                 let cls = 'os-opt-btn';
@@ -1823,7 +1823,7 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
                             </div>
                             ${portalVideoSubDa ? `
                                 <div id="os-trin3-sub-da" style="min-height:3.6rem; background:#151a21; border:1px solid rgba(56,189,248,0.3); border-left:3px solid #38bdf8; border-radius:10px; padding:0.65rem 0.85rem; font-size:0.93rem; font-weight:700; color:#f8fafc; line-height:1.45;">
-                                    Tryk play på videoen — den danske undertekst følger automatisk med her.
+                                    Tryk play på videoen - den danske undertekst følger automatisk med her.
                                 </div>
                             ` : ''}
                             <div style="display:flex; flex-direction:column; gap:0.4rem; font-size:0.84rem; color:#cbd5e1; line-height:1.45;">
@@ -2009,7 +2009,7 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
             <div class="os-card" style="padding-bottom:1.1rem;">
                 <span class="os-hero-badge">Søsterflade · 60 kropslige kerneverber</span>
                 <h1 class="os-h1">Ord og min sansning af verden</h1>
-                <p class="os-sub">Hvorfor kan man både »holde en kop«, »holde fest« og »tygge på en idé«? Opdag den kropslige kraft bag 60 danske kerneverber — og se hvordan ét fysisk greb åbner hele ordbogen.</p>
+                <p class="os-sub">Hvorfor kan man både »holde en kop«, »holde fest« og »tygge på en idé«? Opdag den kropslige kraft bag 60 danske kerneverber - og se hvordan ét fysisk greb åbner hele ordbogen.</p>
             </div>
 
             <!-- Tretrins-sti -->
@@ -2403,17 +2403,17 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
         if (trin3VideoEl && trin3SubEl) {
             const daCues = [
                 [0, 4.5, 'På dansk giver et udsagnsord som »holde« helt mening, når man holder en kop.'],
-                [4.5, 11.6, 'Så viser ordbogen 10 helt forskellige betydninger: bussen holder, isen holder, vi holder fest —'],
+                [4.5, 11.6, 'Så viser ordbogen 10 helt forskellige betydninger: bussen holder, isen holder, vi holder fest -'],
                 [11.6, 18.2, 'det virker umuligt at lære udenad. Men alle 10 betydninger vokser ud af fire enkle fysiske kræfter,'],
-                [18.2, 25.2, 'der starter i ét håndgreb. Kraft 1 er at holde ting sammen — grebet om koppen bliver til'],
+                [18.2, 25.2, 'der starter i ét håndgreb. Kraft 1 er at holde ting sammen - grebet om koppen bliver til'],
                 [25.2, 31.6, 'at holde en fest sammen i tid (»holde fest«) eller holde et løfte intakt (»holde et løfte«).'],
                 [31.6, 37.6, 'Kraft 2 stopper bevægelse. Hvordan stopper et greb en bus? Tænk på at trække hårdt tilbage i'],
-                [37.6, 43.8, 'en hests tøjler. Den bremse-kraft giver os »bussen holder« og »holde mund« — at stoppe med at tale.'],
-                [43.8, 49.4, 'Kraft 3 modstår pres oppefra. Et stærkt greb giver ikke efter — og det skaber direkte'],
+                [37.6, 43.8, 'en hests tøjler. Den bremse-kraft giver os »bussen holder« og »holde mund« - at stoppe med at tale.'],
+                [43.8, 49.4, 'Kraft 3 modstår pres oppefra. Et stærkt greb giver ikke efter - og det skaber direkte'],
                 [49.4, 56.2, '»isen holder« og »aftalen holder«. Kraft 4 holder ting tæt i din varetægt.'],
-                [56.2, 61.0, 'Det du passer på, hører til din husholdning — som »holde husdyr« og »holde avis«.'],
-                [61.0, 67.8, 'Den samme kropslige logik åbner andre danske verber: at tygge brød bliver til at tænke langsomt over en idé —'],
-                [67.8, 73.2, '»tygge på en idé«. At gribe en bold bliver til at fange en mulighed — »gribe chancen«.'],
+                [56.2, 61.0, 'Det du passer på, hører til din husholdning - som »holde husdyr« og »holde avis«.'],
+                [61.0, 67.8, 'Den samme kropslige logik åbner andre danske verber: at tygge brød bliver til at tænke langsomt over en idé -'],
+                [67.8, 73.2, '»tygge på en idé«. At gribe en bold bliver til at fange en mulighed - »gribe chancen«.'],
                 [73.2, 78.6, 'Ordbogsartikler er ikke tilfældige lister. De er levende, fysiske historier forankret i din egen krop.'],
                 [78.6, 88.0, 'Når du først mærker den fysiske kraft, hænger ordet fast. Dyk ned i Trin 3 og mærk det selv!']
             ];

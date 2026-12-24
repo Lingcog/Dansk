@@ -1,5 +1,5 @@
 /**
- * Oversættelser til Årstider: Vinter i Danmark — Sproggruppe 2:
+ * Oversættelser til Årstider: Vinter i Danmark - Sproggruppe 2:
  * tr (Tyrkisk), ar (Arabisk), fa (Persisk/Farsi), ku (Kurdisk Kurmanji).
  * Indeholder nøjagtig de samme nøgler som VINTER_DA.
  */
@@ -40,13 +40,13 @@ export const VINTER_G2 = {
         lbl_example: 'Örnek:',
         lbl_fixed: 'Kalıp ifadeler:',
         fb_correct: 'Doğru!',
-        fb_wrong: 'Tam değil — tekrar dene!',
+        fb_wrong: 'Tam değil - tekrar dene!',
         fb_sort_title: 'Kış kelimelerini doğru sözcük türüne göre sıralayın:',
         fb_sort_prompt: 'Bu kelime hangi sözcük türüne ait?',
         fb_sort_drop: 'Kelimeyi buraya yerleştirmek için tıklayın',
         fb_sort_done: 'Harika! Tüm kış kelimeleri doğru sözcük türlerine yerleştirildi.',
         fb_sort_ok: 'Doğru! Bu kelime bu sözcük türüne uyuyor.',
-        fb_sort_err: 'Tam değil — başka bir sözcük türü deneyin.',
+        fb_sort_err: 'Tam değil - başka bir sözcük türü deneyin.',
 
         // Fane 2: Detektiv UI
         det_title: 'Kelime Dedektifi (10 görev)',
@@ -59,10 +59,10 @@ export const VINTER_G2 = {
         opp_wrong_prefix: 'Doğru cevap:',
         scale_title: 'Danimarka\'da kış hava durumu ölçeği',
         scale_instr: 'Derecelere tıklayın ve Danimarkalıların sıcaklığı nasıl tanımladığını görün:',
-        scale0_desc: 'Serin hava — insanlar genelde sonbahar montu giyer.',
-        scale1_desc: 'Soğuk hava — artık kışlık mont ve belki bere giymek gerekir.',
+        scale0_desc: 'Serin hava - insanlar genelde sonbahar montu giyer.',
+        scale1_desc: 'Soğuk hava - artık kışlık mont ve belki bere giymek gerekir.',
         scale2_desc: 'Su ve bisiklet yolları gece kaygan buza dönüşür.',
-        scale3_desc: 'Rüzgârda çok soğuk — artık eldiven ve atkı takmak gerekir.',
+        scale3_desc: 'Rüzgârda çok soğuk - artık eldiven ve atkı takmak gerekir.',
 
         // Fane 4: Historier UI
         story_hint: 'Açıklama için mavi kelimelere tıklayın.',
@@ -79,7 +79,7 @@ export const VINTER_G2 = {
         dlg_instr: 'Konuşmanın ilerlediği sıraya göre cümlelere tıklayın.',
         dlg_empty: 'Diyaloğu oluşturmak için aşağıdaki ilk cümleye basın...',
         dlg_ok: 'Harika! Diyalog doğal sırasıyla oluştu.',
-        dlg_err: 'En doğal sıra tam bu değil — baştan tekrar deneyin!',
+        dlg_err: 'En doğal sıra tam bu değil - baştan tekrar deneyin!',
 
         // Fane 7: Tryk & Stavelser UI
         stress_title: 'Kış kelimelerinde vurgu ve heceler',
@@ -115,7 +115,7 @@ export const VINTER_G2 = {
         w13_sent: 'Çocuk dışarıda soğukta üşüyor.',
         w14_def: 'Bir mumu yakmak veya bir lambayı açmak.',
         w14_sent: 'Kadın oturma odasında bir mum yakıyor.',
-        w15_def: 'Gün ışığı olmadan — kışın hem sabah hem akşam karanlıktır.',
+        w15_def: 'Gün ışığı olmadan - kışın hem sabah hem akşam karanlıktır.',
         w15_sent: 'Sabahları hava karanlık.',
         w16_def: 'Üzerinde kolayca düşülebilecek buzlu yüzey.',
         w16_sent: 'Bisiklet yolu bugün çok kaygan.',
@@ -129,19 +129,19 @@ export const VINTER_G2 = {
         w20_sent: 'Adam içeride sıcak çay içiyor.',
         w21_def: 'Boynun etrafına sarılan sıcak yün veya kumaş parçası.',
         w21_sent: 'Kardan adamın boynunda bir atkı var.',
-        w22_def: 'Bisiklet üzerindeki lamba — hava karanlıkken yasal olarak zorunludur.',
+        w22_def: 'Bisiklet üzerindeki lamba - hava karanlıkken yasal olarak zorunludur.',
         w22_sent: 'Bisikletin parlak bir bisiklet lambası var.',
         w23_def: 'Kaygan buzda veya karda ayağının kayıp dengesini kaybetmek.',
         w23_sent: 'Dikkat et! Buzda kayabilirsin.',
         w24_def: 'Bir fincan çayla veya oturma odasının içinde tekrar ısınmak.',
         w24_sent: 'Bir fincan çayla ısınıyor.',
-        w25_def: 'Düşük sıcaklıklı — kışın genelde 0 derece civarında.',
+        w25_def: 'Düşük sıcaklıklı - kışın genelde 0 derece civarında.',
         w25_sent: 'Kar bugün çok soğuk.',
         w26_def: 'Kıyafette, odada veya içecekte hoş bir sıcaklık olan.',
         w26_sent: 'Üzerinde sıcak tutan bir kazak var.',
-        w27_def: 'Açık havada — örneğin parkta veya yolda.',
+        w27_def: 'Açık havada - örneğin parkta veya yolda.',
         w27_sent: 'Çocuklar dışarıda karda oynuyor.',
-        w28_def: 'Düşük hızla — kaygan kış yollarında önemlidir.',
+        w28_def: 'Düşük hızla - kaygan kış yollarında önemlidir.',
         w28_sent: 'Kaygan yolda yavaş bisiklet sürüyor.',
 
         // 10 detektiv-missioner (prompt + hint)
@@ -257,13 +257,13 @@ export const VINTER_G2 = {
         lbl_example: 'مثال:',
         lbl_fixed: 'تعبيرات ثابتة:',
         fb_correct: 'صحيح!',
-        fb_wrong: 'ليس تماماً — حاول مرة أخرى!',
+        fb_wrong: 'ليس تماماً - حاول مرة أخرى!',
         fb_sort_title: 'صنّف كلمات الشتاء في قسم الكلام الصحيح:',
         fb_sort_prompt: 'إلى أي قسم كلام تنتمي هذه الكلمة؟',
         fb_sort_drop: 'انقر هنا لوضع الكلمة',
         fb_sort_done: 'ممتاز! تم تصنيف جميع كلمات الشتاء في أقسام الكلام الصحيحة.',
         fb_sort_ok: 'صحيح! الكلمة تناسب هذا القسم من الكلام.',
-        fb_sort_err: 'ليس تماماً — جرّب قسم كلام آخر.',
+        fb_sort_err: 'ليس تماماً - جرّب قسم كلام آخر.',
 
         // Fane 2: Detektiv UI
         det_title: 'محقق الكلمات (10 مهام)',
@@ -276,10 +276,10 @@ export const VINTER_G2 = {
         opp_wrong_prefix: 'الإجابة الصحيحة هي:',
         scale_title: 'مقياس طقس الشتاء في الدنمارك',
         scale_instr: 'انقر على درجات الحرارة وشاهد كيف يصف الدنماركيون الطقس:',
-        scale0_desc: 'طقس مائل للبرودة — غالباً ما يرتدي الناس سترة الخريف.',
-        scale1_desc: 'هواء بارد — حان وقت ارتداء سترة الشتاء وربما القبعة الصوفية.',
+        scale0_desc: 'طقس مائل للبرودة - غالباً ما يرتدي الناس سترة الخريف.',
+        scale1_desc: 'هواء بارد - حان وقت ارتداء سترة الشتاء وربما القبعة الصوفية.',
         scale2_desc: 'يتجمّد الماء ومسارات الدراجات ليصبح جليداً زلقاً في الليل.',
-        scale3_desc: 'برد شديد مع الرياح — يجب الآن ارتداء القفازات والوشاح.',
+        scale3_desc: 'برد شديد مع الرياح - يجب الآن ارتداء القفازات والوشاح.',
 
         // Fane 4: Historier UI
         story_hint: 'انقر على الكلمات الزرقاء لقراءة الشرح.',
@@ -296,7 +296,7 @@ export const VINTER_G2 = {
         dlg_instr: 'انقر على الجمل بالترتيب الذي تجري به المحادثة.',
         dlg_empty: 'اضغط على الجملة الأولى أدناه لبناء الحوار...',
         dlg_ok: 'ممتاز! الحوار بترتيب طبيعي.',
-        dlg_err: 'ليس الترتيب الأكثر طبيعية — حاول مجدداً من البداية!',
+        dlg_err: 'ليس الترتيب الأكثر طبيعية - حاول مجدداً من البداية!',
 
         // Fane 7: Tryk & Stavelser UI
         stress_title: 'النبر والمقاطع في كلمات الشتاء',
@@ -332,7 +332,7 @@ export const VINTER_G2 = {
         w13_sent: 'يشعر الصبي بالبرد في الخارج.',
         w14_def: 'إشعال شمعة أو تشغيل مصباح.',
         w14_sent: 'تشعل المرأة شمعة في غرفة الجلوس.',
-        w15_def: 'بلا ضوء نهار — في الشتاء يكون الجو مظلماً صباحاً ومساءً.',
+        w15_def: 'بلا ضوء نهار - في الشتاء يكون الجو مظلماً صباحاً ومساءً.',
         w15_sent: 'الجو مظلم في الصباح.',
         w16_def: 'سطح مغطى بالجليد يسهل السقوط عليه.',
         w16_sent: 'مسار الدراجات زلق جداً اليوم.',
@@ -346,19 +346,19 @@ export const VINTER_G2 = {
         w20_sent: 'يشرب الرجل شاياً ساخناً في الداخل.',
         w21_def: 'قطعة دافئة من الصوف أو القماش تُلف حول الرقبة.',
         w21_sent: 'يرتدي رجل الثلج وشاحاً.',
-        w22_def: 'مصباح على الدراجة — إلزامي قانوناً عندما يكون الجو مظلماً.',
+        w22_def: 'مصباح على الدراجة - إلزامي قانوناً عندما يكون الجو مظلماً.',
         w22_sent: 'تحتوي الدراجة على مصباح واضح.',
         w23_def: 'فقدان التوازن والانزلاق على الجليد الزلق أو الثلج.',
         w23_sent: 'انتبه! قد تنزلق على الجليد.',
         w24_def: 'استعادة الدفء بكوب شاي أو داخل غرفة الجلوس.',
         w24_sent: 'يتدفأ بكوب من الشاي.',
-        w25_def: 'بدرجة حرارة منخفضة — غالباً حول 0 درجة مئوية في الشتاء.',
+        w25_def: 'بدرجة حرارة منخفضة - غالباً حول 0 درجة مئوية في الشتاء.',
         w25_sent: 'الثلج بارد جداً اليوم.',
         w26_def: 'بدفء لطيف في الملابس أو الغرفة أو المشروبات.',
         w26_sent: 'يرتدي كنزة دافئة.',
-        w27_def: 'في الهواء الطلق — مثل الحديقة أو الطريق.',
+        w27_def: 'في الهواء الطلق - مثل الحديقة أو الطريق.',
         w27_sent: 'يلعب الأطفال في الخارج في الثلج.',
-        w28_def: 'بسرعة منخفضة — مهم على طرق الشتاء الزلقة.',
+        w28_def: 'بسرعة منخفضة - مهم على طرق الشتاء الزلقة.',
         w28_sent: 'تقود الدراجة ببطء على الطريق الزلق.',
 
         // 10 detektiv-missioner (prompt + hint)
@@ -474,13 +474,13 @@ export const VINTER_G2 = {
         lbl_example: 'مثال:',
         lbl_fixed: 'عبارت‌های ثابت:',
         fb_correct: 'درست!',
-        fb_wrong: 'نه کاملاً — دوباره تلاش کن!',
+        fb_wrong: 'نه کاملاً - دوباره تلاش کن!',
         fb_sort_title: 'واژه‌های زمستانی را در بخش دستوری درست قرار دهید:',
         fb_sort_prompt: 'این واژه متعلق به کدام بخش دستوری است؟',
         fb_sort_drop: 'برای قرار دادن واژه اینجا کلیک کنید',
         fb_sort_done: 'عالی! همه واژه‌های زمستانی در دسته‌های درست قرار گرفتند.',
         fb_sort_ok: 'درست! این واژه با این بخش دستوری هماهنگ است.',
-        fb_sort_err: 'نه کاملاً — بخش دستوری دیگری را امتحان کنید.',
+        fb_sort_err: 'نه کاملاً - بخش دستوری دیگری را امتحان کنید.',
 
         // Fane 2: Detektiv UI
         det_title: 'کارآگاه واژه‌ها (۱۰ مأموریت)',
@@ -493,10 +493,10 @@ export const VINTER_G2 = {
         opp_wrong_prefix: 'پاسخ درست:',
         scale_title: 'مقیاس هوای زمستانی در دانمارک',
         scale_instr: 'روی دماها کلیک کنید و ببینید دانمارکی‌ها دما را چگونه توصیف می‌کنند:',
-        scale0_desc: 'هوای خنک — مردم معمولاً کاپشن پاییزی می‌پوشند.',
-        scale1_desc: 'هوای سرد — وقت پوشیدن کاپشن زمستانی و شاید کلاه پشمی است.',
+        scale0_desc: 'هوای خنک - مردم معمولاً کاپشن پاییزی می‌پوشند.',
+        scale1_desc: 'هوای سرد - وقت پوشیدن کاپشن زمستانی و شاید کلاه پشمی است.',
         scale2_desc: 'آب و مسیرهای دوچرخه‌سواری شب‌ها یخ می‌زنند و لغزنده می‌شوند.',
-        scale3_desc: 'در باد بسیار سرد است — حالا باید دستکش و شال‌گردن پوشید.',
+        scale3_desc: 'در باد بسیار سرد است - حالا باید دستکش و شال‌گردن پوشید.',
 
         // Fane 4: Historier UI
         story_hint: 'برای توضیح روی واژه‌های آبی کلیک کنید.',
@@ -513,7 +513,7 @@ export const VINTER_G2 = {
         dlg_instr: 'روی جمله‌ها به ترتیبی که گفتگو پیش می‌رود کلیک کنید.',
         dlg_empty: 'برای ساختن گفتگو روی اولین جمله در پایین کلیک کنید...',
         dlg_ok: 'عالی! گفتگو به ترتیب طبیعی چیده شده است.',
-        dlg_err: 'این طبیعی‌ترین ترتیب نیست — از ابتدا دوباره امتحان کنید!',
+        dlg_err: 'این طبیعی‌ترین ترتیب نیست - از ابتدا دوباره امتحان کنید!',
 
         // Fane 7: Tryk & Stavelser UI
         stress_title: 'تکیه و بخش‌ها در واژه‌های زمستانی',
@@ -549,7 +549,7 @@ export const VINTER_G2 = {
         w13_sent: 'پسرک بیرون در سرما یخ زده است.',
         w14_def: 'روشن کردن شمع یا چراغ.',
         w14_sent: 'زن در اتاق نشیمن یک شمع روشن می‌کند.',
-        w15_def: 'بدون نور روز — در زمستان هم صبح و هم عصر هوا تاریک است.',
+        w15_def: 'بدون نور روز - در زمستان هم صبح و هم عصر هوا تاریک است.',
         w15_sent: 'صبح‌ها هوا تاریک است.',
         w16_def: 'سطحی پوشیده از یخ که به‌آسانی می‌توان روی آن افتاد.',
         w16_sent: 'مسیر دوچرخه‌سواری امروز خیلی لغزنده است.',
@@ -563,19 +563,19 @@ export const VINTER_G2 = {
         w20_sent: 'مرد در داخل خانه چای داغ می‌نوشد.',
         w21_def: 'تکه‌ای گرم از پشم یا پارچه دور گردن.',
         w21_sent: 'آدم‌برفی یک شال‌گردن دور گردنش دارد.',
-        w22_def: 'چراغ روی دوچرخه — وقتی هوا تاریک است به‌طور قانونی اجباری است.',
+        w22_def: 'چراغ روی دوچرخه - وقتی هوا تاریک است به‌طور قانونی اجباری است.',
         w22_sent: 'دوچرخه یک چراغ روشن دارد.',
         w23_def: 'از دست دادن تعادل و سر خوردن روی یخ لغزنده یا برف.',
         w23_sent: 'مواظب باش! ممکن است روی یخ سر بخوری.',
         w24_def: 'دوباره گرم شدن با یک فنجان چای یا در داخل اتاق نشیمن.',
         w24_sent: 'او با یک فنجان چای خودش را گرم می‌کند.',
-        w25_def: 'با دمای پایین — در زمستان اغلب حدود صفر درجه.',
+        w25_def: 'با دمای پایین - در زمستان اغلب حدود صفر درجه.',
         w25_sent: 'برف امروز خیلی سرد است.',
         w26_def: 'دارای گرمای مطبوع در لباس، اتاق یا نوشیدنی.',
         w26_sent: 'او یک پلیور گرم پوشیده است.',
-        w27_def: 'در فضای آزاد — مثلاً در پارک یا خیابان.',
+        w27_def: 'در فضای آزاد - مثلاً در پارک یا خیابان.',
         w27_sent: 'بچه‌ها بیرون در برف بازی می‌کنند.',
-        w28_def: 'با سرعت کم — در جاده‌های لغزنده زمستانی مهم است.',
+        w28_def: 'با سرعت کم - در جاده‌های لغزنده زمستانی مهم است.',
         w28_sent: 'او در جاده لغزنده آهسته دوچرخه‌سواری می‌کند.',
 
         // 10 detektiv-missioner (prompt + hint)
@@ -691,13 +691,13 @@ export const VINTER_G2 = {
         lbl_example: 'Mînak:',
         lbl_fixed: 'Gotinên sabît:',
         fb_correct: 'Rast e!',
-        fb_wrong: 'Ne tam rast e — dîsa biceribîne!',
+        fb_wrong: 'Ne tam rast e - dîsa biceribîne!',
         fb_sort_title: 'Peyvên zivistanê di cureyê peyvê yê rast de bi rêz bike:',
         fb_sort_prompt: 'Ev peyv dikeve kîjan cureyê peyvê?',
         fb_sort_drop: 'Ji bo danîna peyvê li vir bikirtîne',
         fb_sort_done: 'Aferîn! Hemû peyvên zivistanê di cureyên rast de hatin rêzkirin.',
         fb_sort_ok: 'Rast e! Ev peyv dikeve vî cureyê peyvê.',
-        fb_sort_err: 'Ne tam rast e — cureyekî din biceribîne.',
+        fb_sort_err: 'Ne tam rast e - cureyekî din biceribîne.',
 
         // Fane 2: Detektiv UI
         det_title: 'Dedektîfê Peyvan (10 erk)',
@@ -710,10 +710,10 @@ export const VINTER_G2 = {
         opp_wrong_prefix: 'Bersiva rast ev e:',
         scale_title: 'Pîvana hewaya zivistanê li Danîmarkayê',
         scale_instr: 'Li ser pileyan bikirtîne û bibîne ka Danîmarkî germahiyê çawa vedibêjin:',
-        scale0_desc: 'Hewaya hênik — mirov piraniya caran çakêtê payîzê li xwe dikin.',
-        scale1_desc: 'Hewaya sar — êdî divê çakêtê zivistanê û belkî kum were lixwekirin.',
+        scale0_desc: 'Hewaya hênik - mirov piraniya caran çakêtê payîzê li xwe dikin.',
+        scale1_desc: 'Hewaya sar - êdî divê çakêtê zivistanê û belkî kum were lixwekirin.',
         scale2_desc: 'Av û rêyên bisîklêtan bi şev dicemidin û dibin cemedeke şemitok.',
-        scale3_desc: 'Di bayê de pir sar e — êdî divê lepik û şal werin bikaranîn.',
+        scale3_desc: 'Di bayê de pir sar e - êdî divê lepik û şal werin bikaranîn.',
 
         // Fane 4: Historier UI
         story_hint: 'Ji bo ravekirinê li ser peyvên şîn bikirtîne.',
@@ -730,7 +730,7 @@ export const VINTER_G2 = {
         dlg_instr: 'Li gorî rêza ku axaftin pêş ve diçe li ser gotinan bikirtîne.',
         dlg_empty: 'Ji bo avakirina diyalogê li jêr li ser gotina yekem bikirtîne...',
         dlg_ok: 'Aferîn! Diyalog di rêza xwezayî de ye.',
-        dlg_err: 'Ne rêza herî xwezayî ye — ji serî ve dîsa biceribîne!',
+        dlg_err: 'Ne rêza herî xwezayî ye - ji serî ve dîsa biceribîne!',
 
         // Fane 7: Tryk & Stavelser UI
         stress_title: 'Pêl (kirpandin) û kiteyên peyvên zivistanê',
@@ -766,7 +766,7 @@ export const VINTER_G2 = {
         w13_sent: 'Kurik li derve di sermayê de dicemide.',
         w14_def: 'Pêxistina mûmekê an vekirina çirayekê.',
         w14_sent: 'Jin di odeya rûniştinê de mûmekê pê dixe.',
-        w15_def: 'Bê ronahiya rojê — di zivistanê de hem sibehê û hem êvarê tarî ye.',
+        w15_def: 'Bê ronahiya rojê - di zivistanê de hem sibehê û hem êvarê tarî ye.',
         w15_sent: 'Sibehê hewa tarî ye.',
         w16_def: 'Rûyekî bi cemed ku mirov bi hêsanî dikare li ser bikeve.',
         w16_sent: 'Rêya bisîklêtan îro pir şemitok e.',
@@ -780,19 +780,19 @@ export const VINTER_G2 = {
         w20_sent: 'Mêr li hundir çaya germ vedixwe.',
         w21_def: 'Perçeyekî germ ê hirî an qumaş li dora stû.',
         w21_sent: 'Mirovê berfîn şalek li stûyê xwe pêçaye.',
-        w22_def: 'Çirayek li ser bisîklêtê — dema ku tarî ye bi qanûnî mecbûrî ye.',
+        w22_def: 'Çirayek li ser bisîklêtê - dema ku tarî ye bi qanûnî mecbûrî ye.',
         w22_sent: 'Çirayeke ronî ya bisîklêtê heye.',
         w23_def: 'Windakirina hevsengiyê û şemitîna li ser cemeda şemitok an berfê.',
         w23_sent: 'Hay ji xwe hebe! Tu dikarî li ser cemedê bişemitî.',
         w24_def: 'Bi fîncanek çay an di hundirê odeya rûniştinê de dîsa germbûn.',
         w24_sent: 'Ew bi fîncanek çay xwe germ dike.',
-        w25_def: 'Bi germahiya nizm — di zivistanê de pir caran li dora 0 pileyan.',
+        w25_def: 'Bi germahiya nizm - di zivistanê de pir caran li dora 0 pileyan.',
         w25_sent: 'Berf îro pir sar e.',
         w26_def: 'Bi germahiyeke xweş di cil, ode an vexwarinan de.',
         w26_sent: 'Kanzekî germ li wî ye.',
-        w27_def: 'Li derve di hewaya vekirî de — wek mînak li parkê an li ser rê.',
+        w27_def: 'Li derve di hewaya vekirî de - wek mînak li parkê an li ser rê.',
         w27_sent: 'Zarok li derve di berfê de dilîzin.',
-        w28_def: 'Bi leza kêm — li ser rêyên zivistanê yên şemitok girîng e.',
+        w28_def: 'Bi leza kêm - li ser rêyên zivistanê yên şemitok girîng e.',
         w28_sent: 'Ew li ser rêya şemitok hêdî bisîklêtê diajo.',
 
         // 10 detektiv-missioner (prompt + hint)

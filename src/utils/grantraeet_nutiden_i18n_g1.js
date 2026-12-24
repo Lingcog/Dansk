@@ -4,7 +4,7 @@ export const grantraeetNutidenG1 = {
       "tag": "DE",
       "badge": "Vom Märchen in den Alltag · 9 Personen",
       "title": "Nutze die Wörter aus dem Tannenbaum im Alltag",
-      "sub": "Wald, Goldsterne und Dachboden werden durch Wohnung, Arbeit, Zug, Feier und Familie ersetzt — aber die Verben, Adjektive, Adverbien und Bindewörter aus dem Märchen bleiben genau dieselben.",
+      "sub": "Wald, Goldsterne und Dachboden werden durch Wohnung, Arbeit, Zug, Feier und Familie ersetzt - aber die Verben, Adjektive, Adverbien und Bindewörter aus dem Märchen bleiben genau dieselben.",
       "supportOn": "Hilfe: An",
       "daOnly": "Nur Dänisch",
       "backpackTitle": "Dein Wort-Rucksack aus dem Tannenbaum",
@@ -40,7 +40,7 @@ export const grantraeetNutidenG1 = {
       "nextDialogBtn": "Nächster Dialog",
       "checkSentence": "Satz prüfen",
       "reset": "Zurücksetzen",
-      "fillAllSlots": "Fülle zuerst alle 4 Felder aus — klicke auf die Bausteine unten.",
+      "fillAllSlots": "Fülle zuerst alle 4 Felder aus - klicke auf die Bausteine unten.",
       "nextBuilder": "Nächster Schritt: Satz bauen →",
       "nextDialog": "Nächster Schritt: Mini-Dialog (5) →",
       "nextPersonal": "Nächster Schritt: Dein eigener Satz →",
@@ -52,7 +52,7 @@ export const grantraeetNutidenG1 = {
       "savedPrefix": "Gespeichert! Dein dänischer Alltagssatz:",
       "slotsOkPrefix": "Felder sind bereits richtig (grün fixiert).",
       "slotErrHint": "Schau dir an:",
-      "slotErrAction": "— klicke auf einen roten Baustein, um ihn zu verschieben (achte auf den Farbrand)."
+      "slotErrAction": "- klicke auf einen roten Baustein, um ihn zu verschieben (achte auf den Farbrand)."
     },
     "backpack": {
       "står (stod)": "steht (stand)",
@@ -97,39 +97,39 @@ export const grantraeetNutidenG1 = {
             "3. Was",
             "4. Gegensatz"
           ],
-          "feedback": "Super! **stod der** (stand dort — V2 nach *I stuen*), **stort** (groß), **men** (aber), **kold** (kalt)."
+          "feedback": "Super! **stod der** (stand dort - V2 nach *I stuen*), **stort** (groß), **men** (aber), **kold** (kalt)."
         },
         "dialogs": [
           {
-            "context": "Telefonat mit dem Hausmeister (1/5) — Sofie ruft wegen der Heizung an:",
+            "context": "Telefonat mit dem Hausmeister (1/5) - Sofie ruft wegen der Heizung an:",
             "question": "Hallo, hier ist der Hausmeister. Wobei kann ich helfen?",
             "keyHint": "Die Antwort beginnt positiv und wechselt dann zu einem Problem → wähle das **Gegensatzwort**.",
             "prompt": "Wähle das richtige Bindewort:",
             "feedback": "Richtig! **men** (aber) dreht die Richtung von **fin** (schön) zur kaputten Heizung."
           },
           {
-            "context": "Telefonat mit dem Hausmeister (2/5) — über die Temperatur:",
+            "context": "Telefonat mit dem Hausmeister (2/5) - über die Temperatur:",
             "question": "Ist es im Wohnzimmer jetzt ganz kalt?",
             "keyHint": "Sofie bestätigt mit dem **Adjektiv** für niedrige Temperatur.",
             "prompt": "Wähle das richtige Adjektiv:",
             "feedback": "Richtig! **kold** (kalt) passt zu *stuen* (*en*-Wort, ohne *-t*)."
           },
           {
-            "context": "Telefonat mit dem Hausmeister (3/5) — über die anderen Zimmer:",
+            "context": "Telefonat mit dem Hausmeister (3/5) - über die anderen Zimmer:",
             "question": "Okay, funktioniert die Heizung im Schlafzimmer?",
             "keyHint": "Sofie spricht über *jetzt* (**Gegenwart**) → wähle die Gegenwartsform von *at virke*.",
             "prompt": "Wähle das richtige Verb in der Gegenwart:",
             "feedback": "Richtig! **virker** (funktioniert) ist die Gegenwartsform von *at virke* (funktionieren)."
           },
           {
-            "context": "Telefonat mit dem Hausmeister (4/5) — über Möbel bei der Heizung:",
+            "context": "Telefonat mit dem Hausmeister (4/5) - über Möbel bei der Heizung:",
             "question": "Steht etwas vor der Heizung?",
             "keyHint": "Sofie spricht über *jetzt* (**Gegenwart**) → wähle die Gegenwartsform von *at stå* (das Märchen verwendete die Vergangenheit *stod*).",
             "prompt": "Wähle das richtige Verb in der Gegenwart:",
             "feedback": "Richtig! **står** (steht) ist die Gegenwartsform von *at stå* (Vergangenheit im Märchen: **stod**)."
           },
           {
-            "context": "Telefonat mit dem Hausmeister (5/5) — Termin vereinbaren:",
+            "context": "Telefonat mit dem Hausmeister (5/5) - Termin vereinbaren:",
             "question": "Ich komme um zwei Uhr hoch. Bist du zu Hause?",
             "keyHint": "Sofie beschreibt die ruhige Wohnung → wähle das Wort für ruhig.",
             "prompt": "Wähle das richtige Wort:",
@@ -156,7 +156,7 @@ export const grantraeetNutidenG1 = {
       },
       "nadia": {
         "title": "Stadt & Verkehr",
-        "storyIntro": "Nadia wartet immer rechtzeitig auf den Bus 5A. Achte auf die Wörter aus Teil 1: **altid** (immer), **kold** (kalt), **stod** (stand), **da** (als — Vergangenheit), **pludselig** (plötzlich), **ofte** (oft).",
+        "storyIntro": "Nadia wartet immer rechtzeitig auf den Bus 5A. Achte auf die Wörter aus Teil 1: **altid** (immer), **kold** (kalt), **stod** (stand), **da** (als - Vergangenheit), **pludselig** (plötzlich), **ofte** (oft).",
         "mirror": {
           "prompt": "Wähle das passende Alltagswort in bestimmter Form für Nadias Morgen:",
           "feedback": "Richtig! **bussen** (der Bus) passt zur Haltestelle, während **kold** (kalt), **kom** (kam) und **endelig** (endlich) direkt aus dem Märchen stammen."
@@ -170,43 +170,43 @@ export const grantraeetNutidenG1 = {
             "3. Ort",
             "4. Zeit"
           ],
-          "feedback": "Super! **stod** (stand — V2), **da** (als, Vergangenheit), **pludselig** (plötzlich), **kom** (kam)."
+          "feedback": "Super! **stod** (stand - V2), **da** (als, Vergangenheit), **pludselig** (plötzlich), **kom** (kam)."
         },
         "dialogs": [
           {
-            "context": "An der Bushaltestelle (1/5) — ist der Bus schon abgefahren?",
+            "context": "An der Bushaltestelle (1/5) - ist der Bus schon abgefahren?",
             "question": "Entschuldigung, wissen Sie, ob Bus 5A schon abgefahren ist?",
             "keyHint": "Nadia macht das **jedes einzelne Mal** (100%) → wähle das **Zeitadverb**.",
             "prompt": "Wähle das richtige Zeitadverb:",
             "feedback": "Richtig! **altid** (immer) ⟷ **aldrig** (nie)."
           },
           {
-            "context": "An der Bushaltestelle (2/5) — über das Wetter:",
+            "context": "An der Bushaltestelle (2/5) - über das Wetter:",
             "question": "Ach, es ist ziemlich kalt, hier zu stehen und zu warten.",
             "keyHint": "Nadia stimmt zu mit dem **Adjektiv** für niedrige Temperatur.",
             "prompt": "Wähle das richtige Adjektiv:",
             "feedback": "Richtig! **kold** (kalt) passt zu *en morgen* (*en*-Wort)."
           },
           {
-            "context": "An der Bushaltestelle (3/5) — über Verspätungen:",
+            "context": "An der Bushaltestelle (3/5) - über Verspätungen:",
             "question": "Kommt der Bus morgens oft zu spät?",
             "keyHint": "Es passiert **viele Male** → wähle das **Zeitadverb**.",
             "prompt": "Wähle das richtige Zeitadverb:",
             "feedback": "Richtig! **ofte** (oft) bedeutet häufig."
           },
           {
-            "context": "An der Bushaltestelle (4/5) — der Bus taucht auf:",
+            "context": "An der Bushaltestelle (4/5) - der Bus taucht auf:",
             "question": "Schau, da kommt er wohl um die Ecke!",
             "keyHint": "Etwas passiert **unerwartet in einem Augenblick** → wähle das **Zeitadverb**.",
             "prompt": "Wähle das richtige Zeitadverb:",
             "feedback": "Richtig! **pludselig** (plötzlich) markiert den unerwarteten Moment."
           },
           {
-            "context": "An der Bushaltestelle (5/5) — über gestern:",
+            "context": "An der Bushaltestelle (5/5) - über gestern:",
             "question": "Gut, dass wir nicht zum Zug hinübergegangen sind.",
             "keyHint": "Ein bestimmtes Mal in der **Vergangenheit** → wähle das **Zeit-Bindewort für die Vergangenheit**.",
             "prompt": "Wähle das richtige Bindewort:",
-            "feedback": "Richtig! **da** (als — einmal in der Vergangenheit) verbindet die beiden vergangenen Handlungen."
+            "feedback": "Richtig! **da** (als - einmal in der Vergangenheit) verbindet die beiden vergangenen Handlungen."
           }
         ],
         "personal": {
@@ -247,35 +247,35 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "Gespräch mit einem Nachbarn am Eingang (1/5) — nach der Sprachschule:",
+            "context": "Gespräch mit einem Nachbarn am Eingang (1/5) - nach der Sprachschule:",
             "question": "Hallo Emil! Warst du heute in der Sprachschule?",
             "keyHint": "Fester Ort im Freien (Gegenteil von *inde*) → wähle das **Ortsadverb**.",
             "prompt": "Wähle das richtige Ortsadverb:",
-            "feedback": "Richtig! **ude** (draußen — fester Ort) vs. **ud** (hinaus — Bewegung)."
+            "feedback": "Richtig! **ude** (draußen - fester Ort) vs. **ud** (hinaus - Bewegung)."
           },
           {
-            "context": "Gespräch mit einem Nachbarn (2/5) — ein Spaziergang im Park:",
+            "context": "Gespräch mit einem Nachbarn (2/5) - ein Spaziergang im Park:",
             "question": "Gehst du hinüber in den Park?",
             "keyHint": "Emil erklärt den **Grund** → wähle das **Begründungs-Bindewort**.",
             "prompt": "Wähle das richtige Bindewort:",
             "feedback": "Richtig! **for** (denn/weil) gibt den Grund an, und **frisk luft** (frische Luft) steht ohne Artikel."
           },
           {
-            "context": "Gespräch mit einem Nachbarn (3/5) — über den Park:",
+            "context": "Gespräch mit einem Nachbarn (3/5) - über den Park:",
             "question": "Es ist auch schön dort drüben am See.",
             "keyHint": "*træer* steht im **Plural** → wähle die richtige Adjektivform.",
             "prompt": "Wähle die richtige Adjektivform:",
-            "feedback": "Richtig! **høje** (hohe — im Plural mit **-e**) passt zu **træer** (Bäume)."
+            "feedback": "Richtig! **høje** (hohe - im Plural mit **-e**) passt zu **træer** (Bäume)."
           },
           {
-            "context": "Gespräch mit einem Nachbarn im Treppenhaus (4/5) — über den Balkon:",
+            "context": "Gespräch mit einem Nachbarn im Treppenhaus (4/5) - über den Balkon:",
             "question": "Wie geht es übrigens deinen Pflanzen auf dem Balkon?",
             "keyHint": "Emil spricht über *jetzt* (**Gegenwart**) → wähle die Gegenwartsform von *at vokse* (das Märchen verwendete die Vergangenheit *voksede*).",
             "prompt": "Wähle das richtige Verb in der Gegenwart:",
             "feedback": "Richtig! **vokser** (wachsen) ist die Gegenwartsform von *at vokse* (Vergangenheit im Märchen: **voksede**)."
           },
           {
-            "context": "Gespräch mit einem Nachbarn (5/5) — einen Kaffee planen:",
+            "context": "Gespräch mit einem Nachbarn (5/5) - einen Kaffee planen:",
             "question": "Sollen wir mal einen Kaffee trinken gehen?",
             "keyHint": "Emil nennt **zwei Tage** zusammen → wähle das **Aufzählungs-Bindewort**.",
             "prompt": "Wähle das richtige Bindewort:",
@@ -320,35 +320,35 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "In der Bäckerei (1/5) — Kasper bestellt Brot:",
+            "context": "In der Bäckerei (1/5) - Kasper bestellt Brot:",
             "question": "Hallo, was darf es heute sein?",
             "keyHint": "Kasper erklärt den **Grund** → wähle das **Begründungs-Bindewort**.",
             "prompt": "Wähle das richtige Bindewort:",
             "feedback": "Richtig! **for** (denn/weil) erklärt, warum er extra Brot braucht."
           },
           {
-            "context": "In der Bäckerei (2/5) — großes Brot oder Brötchen:",
+            "context": "In der Bäckerei (2/5) - großes Brot oder Brötchen:",
             "question": "Soll es ein großes Brot oder Brötchen sein?",
             "keyHint": "*boller* steht im **Plural** → wähle die Pluralform von *lille*.",
             "prompt": "Wähle die richtige Adjektivform:",
             "feedback": "Richtig! **lille** (klein, Singular) wird im Plural zu **små** (kleine)."
           },
           {
-            "context": "In der Bäckerei / an der Kasse (3/5) — Obst:",
+            "context": "In der Bäckerei / an der Kasse (3/5) - Obst:",
             "question": "Möchtest du auch etwas Obst mitnehmen?",
             "keyHint": "Kasper wählt *gerade jetzt* (**Gegenwart**) → wähle die Gegenwartsform von *at tage* (das Märchen verwendete die Vergangenheit *tog*).",
             "prompt": "Wähle das richtige Verb in der Gegenwart:",
             "feedback": "Richtig! **tager** (nehme) ist die Gegenwartsform von *at tage* (Vergangenheit im Märchen: **tog**)."
           },
           {
-            "context": "An der Kasse (4/5) — welche Äpfel:",
+            "context": "An der Kasse (4/5) - welche Äpfel:",
             "question": "Sind das die grünen oder die roten Äpfel?",
             "keyHint": "*æbler* steht im **Plural** → wähle die richtige Form von *rød*.",
             "prompt": "Wähle das richtige Adjektiv:",
-            "feedback": "Richtig! **røde** (rote — im Plural mit **-e**) passt zu **æbler** (Äpfel)."
+            "feedback": "Richtig! **røde** (rote - im Plural mit **-e**) passt zu **æbler** (Äpfel)."
           },
           {
-            "context": "An der Kasse (5/5) — Zimtschnecken zum Kaffee:",
+            "context": "An der Kasse (5/5) - Zimtschnecken zum Kaffee:",
             "question": "Möchtest du auch noch Kuchen mitnehmen?",
             "keyHint": "Kasper spricht über vorhin (**Vergangenheit**) → wähle die Vergangenheitsform von *at kigge*.",
             "prompt": "Wähle das richtige Verb in der Vergangenheit:",
@@ -393,39 +393,39 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "Beim Arzt (1/5) — Henrik erklärt seine Halsschmerzen:",
+            "context": "Beim Arzt (1/5) - Henrik erklärt seine Halsschmerzen:",
             "question": "Hallo Henrik, was führt dich heute her?",
             "keyHint": "Der Schmerz kam **unerwartet in einem Augenblick** → wähle das **Zeitadverb**.",
             "prompt": "Wähle das richtige Adverb:",
             "feedback": "Richtig! **pludselig** (plötzlich) markiert den plötzlichen Beginn."
           },
           {
-            "context": "Beim Arzt (2/5) — über den Schlaf:",
+            "context": "Beim Arzt (2/5) - über den Schlaf:",
             "question": "Hast du letzte Nacht ordentlich geschlafen?",
             "keyHint": "Henrik beschreibt, **wie** er im Bett lag (ohne sich zu bewegen) → wähle das **Adverb der Art und Weise**.",
             "prompt": "Wähle das richtige Adverb:",
             "feedback": "Richtig! **helt stille** (ganz still/ruhig)."
           },
           {
-            "context": "Beim Arzt (3/5) — was Henrik ausprobiert hat:",
+            "context": "Beim Arzt (3/5) - was Henrik ausprobiert hat:",
             "question": "Hast du versucht, etwas für den Hals zu trinken?",
             "keyHint": "Wähle das **Adjektiv** für warm (*en* kop te).",
             "prompt": "Wähle das richtige Adjektiv:",
             "feedback": "Richtig! **varm** (warm) passt zu *en kop te* (*en*-Wort)."
           },
           {
-            "context": "Beim Arzt (4/5) — die Einschätzung des Arztes:",
+            "context": "Beim Arzt (4/5) - die Einschätzung des Arztes:",
             "question": "Zum Glück sieht es nur nach einer gewöhnlichen Erkältung aus.",
             "keyHint": "Henrik fragt nach der **Folge/Konsequenz** → wähle das **Folge-Bindewort**.",
             "prompt": "Wähle das richtige Bindewort:",
             "feedback": "Richtig! **så** (also) leitet die logische Schlussfolgerung ein."
           },
           {
-            "context": "Beim Arzt (5/5) — weiteres Vorgehen:",
+            "context": "Beim Arzt (5/5) - weiteres Vorgehen:",
             "question": "Ja, bleib morgen zu Hause und schau, wie es dir geht.",
             "keyHint": "Es geht um die **zeitliche Reihenfolge** → wähle das **Zeit-Bindewort**.",
             "prompt": "Wähle das richtige Bindewort:",
-            "feedback": "Richtig! **før** (bevor — Zeit) vs. **for** (denn — Grund)."
+            "feedback": "Richtig! **før** (bevor - Zeit) vs. **for** (denn - Grund)."
           }
         ],
         "personal": {
@@ -466,35 +466,35 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "Geburtstagseinladung (1/5) — die Uhrzeit:",
+            "context": "Geburtstagseinladung (1/5) - die Uhrzeit:",
             "question": "Hallo Clara, feierst du am Samstag Geburtstag?",
             "keyHint": "Es geht um die **zeitliche Reihenfolge** → wähle das **Zeit-Bindewort**.",
             "prompt": "Wähle das richtige Bindewort:",
-            "feedback": "Richtig! **før** (bevor — Zeit) vs. **for** (denn — Grund)."
+            "feedback": "Richtig! **før** (bevor - Zeit) vs. **for** (denn - Grund)."
           },
           {
-            "context": "Geburtstagseinladung (2/5) — soll ich etwas mitbringen?",
+            "context": "Geburtstagseinladung (2/5) - soll ich etwas mitbringen?",
             "question": "Sehr gerne! Soll ich etwas mitbringen?",
             "keyHint": "*gaver* steht im **Plural** → wähle die richtige Form von *fin*.",
             "prompt": "Wähle das richtige Adjektiv:",
-            "feedback": "Richtig! **fine** (schöne/feine — im Plural mit **-e**) passt zu **gaver** (Geschenke)."
+            "feedback": "Richtig! **fine** (schöne/feine - im Plural mit **-e**) passt zu **gaver** (Geschenke)."
           },
           {
-            "context": "Geburtstagseinladung (3/5) — wie viele kommen?",
+            "context": "Geburtstagseinladung (3/5) - wie viele kommen?",
             "question": "Werden wir viele beim Abendessen sein?",
             "keyHint": "Wähle das Verstärkungswort für **100% / ganz**.",
             "prompt": "Wähle das richtige Gradadverb:",
             "feedback": "Richtig! **helt** (ganz) verstärkt **roligt** (ruhig/entspannt)."
           },
           {
-            "context": "Geburtstagseinladung (4/5) — Erinnerungen ans letzte Jahr:",
+            "context": "Geburtstagseinladung (4/5) - Erinnerungen ans letzte Jahr:",
             "question": "Letztes Jahr war es wirklich ein lustiger Abend.",
             "keyHint": "Wähle die **Vergangenheitsform** von *at synge*.",
             "prompt": "Wähle das richtige Verb in der Vergangenheit:",
             "feedback": "Richtig! **sang** (sangen) ist die unregelmäßige Vergangenheitsform von *at synge*."
           },
           {
-            "context": "Geburtstagseinladung (5/5) — Musik danach:",
+            "context": "Geburtstagseinladung (5/5) - Musik danach:",
             "question": "Und danach haben wir Musik angemacht!",
             "keyHint": "Wähle die **Vergangenheitsform** von *at danse*.",
             "prompt": "Wähle das richtige Verb in der Vergangenheit:",
@@ -539,35 +539,35 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "Erster Tag im neuen Job (1/5) — Willkommen:",
+            "context": "Erster Tag im neuen Job (1/5) - Willkommen:",
             "question": "Willkommen, Jonas! Freust du dich, angefangen zu haben?",
             "keyHint": "Jonas nennt den **Grund** → wähle das **Begründungs-Bindewort**.",
             "prompt": "Wähle das richtige Bindewort:",
             "feedback": "Richtig! **fordi** (weil) leitet den Grund ein."
           },
           {
-            "context": "Erster Tag im neuen Job (2/5) — nach dem Warten:",
+            "context": "Erster Tag im neuen Job (2/5) - nach dem Warten:",
             "question": "Das Einstellungsverfahren hat auch etwas gedauert, oder?",
             "keyHint": "Jonas drückt Erleichterung **nach langem Warten** aus → wähle das **Zeitadverb**.",
             "prompt": "Wähle das richtige Zeitadverb:",
             "feedback": "Richtig! **endelig** (endlich) drückt Erleichterung nach dem Warten aus."
           },
           {
-            "context": "Erster Tag im neuen Job (3/5) — Schichtplan und Besprechungen:",
+            "context": "Erster Tag im neuen Job (3/5) - Schichtplan und Besprechungen:",
             "question": "Sollen wir kurz deinen Schichtplan durchgehen?",
             "keyHint": "Die **Gegenwart** von *at begynde* wird für regelmäßige Routinen verwendet.",
             "prompt": "Wähle das richtige Verb in der Gegenwart:",
             "feedback": "Richtig! **begynder** (beginnt) ist die Gegenwartsform von *at begynde*."
           },
           {
-            "context": "Erster Tag im neuen Job (4/5) — viele neue Dinge:",
+            "context": "Erster Tag im neuen Job (4/5) - viele neue Dinge:",
             "question": "Um halb neun. Kann man sich all die neuen Sachen merken?",
             "keyHint": "Jonas fragt vielleicht **noch einmal** → wähle das **Zeitadverb** für Wiederholung.",
             "prompt": "Wähle das richtige Adverb:",
             "feedback": "Richtig! **igen** (wieder / noch einmal) bedeutet erneut."
           },
           {
-            "context": "Erster Tag im neuen Job (5/5) — Eindruck vom Büro:",
+            "context": "Erster Tag im neuen Job (5/5) - Eindruck vom Büro:",
             "question": "Frag einfach! Wie findest du es hier im Büro?",
             "keyHint": "Das Büro ist ruhig ohne Lärm → wähle das **Adjektiv** für ruhig.",
             "prompt": "Wähle das richtige Wort:",
@@ -593,7 +593,7 @@ export const grantraeetNutidenG1 = {
         }
       },
       "maja": {
-        "title": "Kindergarten & Familie",
+        "title": "Kindergarten & familie",
         "storyIntro": "Maja holt ihren Sohn Noah vom Kindergarten ab. Achte auf die Wörter aus Teil 3: **glædede sig** (freute sich), **mens** (während), **dejlige** (schöne/herrliche), **gamle** (alte), **aldrig** (nie).",
         "mirror": {
           "prompt": "Tausche *mus* (Mäuse) gegen das Familienwort aus Majas Text:",
@@ -612,39 +612,39 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "Abholen im Kindergarten (1/5) — wie der Tag lief:",
+            "context": "Abholen im Kindergarten (1/5) - wie der Tag lief:",
             "question": "Hallo Maja! Heute war ein richtig guter Tag für Noah.",
             "keyHint": "Noah hat sich heute Morgen auf den Tag gefreut (**Vergangenheit** + Reflexivpronomen).",
             "prompt": "Wähle die richtige Vergangenheitsform:",
             "feedback": "Richtig! **glædede sig** (freute sich) ist die Vergangenheitsform von *at glæde sig*."
           },
           {
-            "context": "Abholen im Kindergarten (2/5) — draußen auf dem Spielplatz:",
+            "context": "Abholen im Kindergarten (2/5) - draußen auf dem Spielplatz:",
             "question": "Er hat gut mit den anderen Kindern draußen auf dem Spielplatz gespielt.",
             "keyHint": "Zwei Dinge passierten **gleichzeitig** → wähle das Bindewort für Gleichzeitigkeit.",
             "prompt": "Wähle das richtige Bindewort:",
             "feedback": "Richtig! **mens** (während) verbindet zwei gleichzeitige Handlungen."
           },
           {
-            "context": "Abholen im Kindergarten (3/5) — Wochenendpläne:",
+            "context": "Abholen im Kindergarten (3/5) - Wochenendpläne:",
             "question": "Habt ihr am Wochenende etwas Besonderes vor?",
             "keyHint": "Nach *hans* (seine) wähle die richtige Form von *gammel*.",
             "prompt": "Wähle die richtige Adjektivform:",
             "feedback": "Richtig! **gammel** (alt) verkürzt sich nach *hans* zu **gamle**."
           },
           {
-            "context": "Abholen im Kindergarten (4/5) — bei der Großmutter:",
+            "context": "Abholen im Kindergarten (4/5) - bei der Großmutter:",
             "question": "Da wird er sich aber freuen!",
             "keyHint": "0% (Gegenteil von *altid*) → wähle das verneinende **Zeitadverb**.",
             "prompt": "Wähle das richtige Zeitadverb:",
             "feedback": "Richtig! **aldrig** (nie) ⟷ **altid** (immer)."
           },
           {
-            "context": "Abholen im Kindergarten (5/5) — Abschied und Dank:",
+            "context": "Abholen im Kindergarten (5/5) - Abschied und Dank:",
             "question": "Denk am Montag an Regenkleidung, falls es regnet.",
             "keyHint": "*billeder* steht im **Plural** → wähle die richtige Form von *dejlig*.",
             "prompt": "Wähle das richtige Adjektiv:",
-            "feedback": "Richtig! **dejlige** (schöne — im Plural mit **-e**) passt zu **billeder** (Fotos)."
+            "feedback": "Richtig! **dejlige** (schöne - im Plural mit **-e**) passt zu **billeder** (Fotos)."
           }
         ],
         "personal": {
@@ -685,35 +685,35 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "Praktisches Gespräch mit einem Nachbarn im Hof (1/5) — Dachboden aufräumen:",
+            "context": "Praktisches Gespräch mit einem Nachbarn im Hof (1/5) - Dachboden aufräumen:",
             "question": "Hallo Omar, räumst du gerade den Dachboden auf?",
             "keyHint": "Omar gibt zu, dass es **wirklich / tatsächlich** an der Zeit war → wähle das **Einstellungsadverb**.",
             "prompt": "Wähle das richtige Adverb:",
             "feedback": "Richtig! **faktisk** (tatsächlich) verleiht eine natürliche Nuance."
           },
           {
-            "context": "Praktisches Gespräch im Hof (2/5) — über den Sperrmüll:",
+            "context": "Praktisches Gespräch im Hof (2/5) - über den Sperrmüll:",
             "question": "Weißt du, wann der Sperrmüll abholt?",
             "keyHint": "Dauer bis zu einem **Wendepunkt** (Donnerstag) → wähle das **Zeit-Bindewort**.",
             "prompt": "Wähle das richtige Bindewort:",
             "feedback": "Richtig! **indtil** (bis) markiert den Endpunkt."
           },
           {
-            "context": "Praktisches Gespräch im Hof (3/5) — Hilfe mit einer Kiste:",
+            "context": "Praktisches Gespräch im Hof (3/5) - Hilfe mit einer Kiste:",
             "question": "Brauchst du Hilfe mit der großen Kiste?",
             "keyHint": "**Bewegung** nach unten die Treppe hinunter (Kurzform = Bewegung) → wähle das **Richtungsadverb**.",
             "prompt": "Wähle das richtige Richtungsadverb:",
-            "feedback": "Richtig! **ned** (hinunter — Bewegung) vs. **nede** (unten — statisch)."
+            "feedback": "Richtig! **ned** (hinunter - Bewegung) vs. **nede** (unten - statisch)."
           },
           {
-            "context": "Praktisches Gespräch im Hof (4/5) — wann wirst du fertig?",
+            "context": "Praktisches Gespräch im Hof (4/5) - wann wirst du fertig?",
             "question": "Natürlich! Wirst du heute fertig?",
             "keyHint": "Omar schätzt, dass er wahrscheinlich fertig wird → wähle das **Einstellungsadverb**.",
             "prompt": "Wähle das richtige Adverb:",
             "feedback": "Richtig! **sikkert** (sicherlich / wahrscheinlich) drückt eine wahrscheinliche Einschätzung aus."
           },
           {
-            "context": "Praktisches Gespräch im Hof (5/5) — wohin mit der Kiste?",
+            "context": "Praktisches Gespräch im Hof (5/5) - wohin mit der Kiste?",
             "question": "Wo sollen wir die Kiste hinstellen?",
             "keyHint": "Bewegung **hinüber zu** einem bestimmten Ort (dem Container) → wähle den **Richtungsausdruck**.",
             "prompt": "Wähle den richtigen Ausdruck:",
@@ -781,7 +781,7 @@ export const grantraeetNutidenG1 = {
       "nextDialogBtn": "Siguiente diálogo",
       "checkSentence": "Comprobar frase",
       "reset": "Reiniciar",
-      "fillAllSlots": "Rellena primero los 4 huecos — haz clic en los bloques de abajo.",
+      "fillAllSlots": "Rellena primero los 4 huecos - haz clic en los bloques de abajo.",
       "nextBuilder": "Siguiente paso: Construye la frase →",
       "nextDialog": "Siguiente paso: Minidiálogo (5) →",
       "nextPersonal": "Siguiente paso: Tu propia frase →",
@@ -793,7 +793,7 @@ export const grantraeetNutidenG1 = {
       "savedPrefix": "Guardado. Tu frase cotidiana en danés:",
       "slotsOkPrefix": "huecos ya están correctos (fijados en verde).",
       "slotErrHint": "Revisa",
-      "slotErrAction": "— haz clic en un bloque rojo para moverlo (fíjate en el borde de color)."
+      "slotErrAction": "- haz clic en un bloque rojo para moverlo (fíjate en el borde de color)."
     },
     "backpack": {
       "står (stod)": "está (estaba)",
@@ -838,39 +838,39 @@ export const grantraeetNutidenG1 = {
             "3. Qué",
             "4. Contraste"
           ],
-          "feedback": "¡Muy bien! **stod der** (había / estaba — V2 después de *I stuen*), **stort** (grande), **men** (pero), **kold** (fría)."
+          "feedback": "¡Muy bien! **stod der** (había / estaba - V2 después de *I stuen*), **stort** (grande), **men** (pero), **kold** (fría)."
         },
         "dialogs": [
           {
-            "context": "Llamada con el conserje (1/5) — Sofie llama por el radiador:",
+            "context": "Llamada con el conserje (1/5) - Sofie llama por el radiador:",
             "question": "Hola, soy el conserje. ¿En qué puedo ayudar?",
             "keyHint": "La respuesta empieza de forma positiva y luego pasa a un problema → elige el **conector de contraste**.",
             "prompt": "Elige el conector correcto:",
             "feedback": "¡Correcto! **men** (pero) cambia el rumbo de **fin** (bien/bonito) al radiador estropeado."
           },
           {
-            "context": "Llamada con el conserje (2/5) — sobre la temperatura:",
+            "context": "Llamada con el conserje (2/5) - sobre la temperatura:",
             "question": "¿Hace completamente frío en el salón ahora?",
             "keyHint": "Sofie confirma con el **adjetivo** para baja temperatura.",
             "prompt": "Elige el adjetivo correcto:",
             "feedback": "¡Correcto! **kold** (frío) concuerda con *stuen* (palabra *en*, sin *-t*)."
           },
           {
-            "context": "Llamada con el conserje (3/5) — sobre las otras habitaciones:",
+            "context": "Llamada con el conserje (3/5) - sobre las otras habitaciones:",
             "question": "Vale, ¿funciona el radiador del dormitorio?",
             "keyHint": "Sofie habla de *ahora* (**presente**) → elige la forma en presente de *at virke*.",
             "prompt": "Elige el verbo correcto en presente:",
             "feedback": "¡Correcto! **virker** (funciona) es el presente de *at virke* (funcionar)."
           },
           {
-            "context": "Llamada con el conserje (4/5) — sobre muebles junto al radiador:",
+            "context": "Llamada con el conserje (4/5) - sobre muebles junto al radiador:",
             "question": "¿Hay algo delante del radiador?",
             "keyHint": "Sofie habla de *ahora* (**presente**) → elige la forma en presente de *at stå* (el cuento usaba el pasado *stod*).",
             "prompt": "Elige el verbo correcto en presente:",
             "feedback": "¡Correcto! **står** (está / hay) es el presente de *at stå* (pasado en el cuento: **stod**)."
           },
           {
-            "context": "Llamada con el conserje (5/5) — acordando una visita:",
+            "context": "Llamada con el conserje (5/5) - acordando una visita:",
             "question": "Subo a las dos. ¿Estás en casa?",
             "keyHint": "Sofie describe el piso tranquilo → elige la palabra para tranquilo.",
             "prompt": "Elige la palabra correcta:",
@@ -897,7 +897,7 @@ export const grantraeetNutidenG1 = {
       },
       "nadia": {
         "title": "Ciudad y transporte",
-        "storyIntro": "Nadia siempre espera el autobús 5A con tiempo. Fíjate en las palabras de la Parte 1: **altid** (siempre), **kold** (frío), **stod** (estaba), **da** (cuando — pasado), **pludselig** (de repente), **ofte** (a menudo).",
+        "storyIntro": "Nadia siempre espera el autobús 5A con tiempo. Fíjate en las palabras de la Parte 1: **altid** (siempre), **kold** (frío), **stod** (estaba), **da** (cuando - pasado), **pludselig** (de repente), **ofte** (a menudo).",
         "mirror": {
           "prompt": "Elige el sustantivo cotidiano en forma definida para la mañana de Nadia:",
           "feedback": "¡Correcto! **bussen** (el autobús) encaja con la estación, mientras **kold** (frío), **kom** (llegó) y **endelig** (por fin) vienen directamente del cuento."
@@ -911,43 +911,43 @@ export const grantraeetNutidenG1 = {
             "3. Lugar",
             "4. Tiempo"
           ],
-          "feedback": "¡Muy bien! **stod** (estaba — V2), **da** (cuando, pasado), **pludselig** (de repente), **kom** (llegó)."
+          "feedback": "¡Muy bien! **stod** (estaba - V2), **da** (cuando, pasado), **pludselig** (de repente), **kom** (llegó)."
         },
         "dialogs": [
           {
-            "context": "En la parada del autobús (1/5) — ¿ha salido ya el autobús?",
+            "context": "En la parada del autobús (1/5) - ¿ha salido ya el autobús?",
             "question": "Perdona, ¿sabes si el autobús 5A ya ha salido?",
             "keyHint": "Nadia hace esto **todas las veces** (100%) → elige el **adverbio de tiempo**.",
             "prompt": "Elige el adverbio de tiempo correcto:",
             "feedback": "¡Correcto! **altid** (siempre) ⟷ **aldrig** (nunca)."
           },
           {
-            "context": "En la parada del autobús (2/5) — sobre el tiempo:",
+            "context": "En la parada del autobús (2/5) - sobre el tiempo:",
             "question": "Uf, hace bastante frío estando aquí esperando.",
             "keyHint": "Nadia está de acuerdo con el **adjetivo** para baja temperatura.",
             "prompt": "Elige el adjetivo correcto:",
             "feedback": "¡Correcto! **kold** (fría) concuerda con *en morgen* (palabra *en*)."
           },
           {
-            "context": "En la parada del autobús (3/5) — sobre los retrasos:",
+            "context": "En la parada del autobús (3/5) - sobre los retrasos:",
             "question": "¿El autobús llega a menudo tarde por la mañana?",
             "keyHint": "Ocurre **muchas veces** → elige el **adverbio de tiempo**.",
             "prompt": "Elige el adverbio de tiempo correcto:",
             "feedback": "¡Correcto! **ofte** (a menudo) significa con frecuencia."
           },
           {
-            "context": "En la parada del autobús (4/5) — aparece el autobús:",
+            "context": "En la parada del autobús (4/5) - aparece el autobús:",
             "question": "¡Mira, creo que viene doblando la esquina!",
             "keyHint": "Algo que ocurre **de forma inesperada en un instante** → elige el **adverbio de tiempo**.",
             "prompt": "Elige el adverbio de tiempo correcto:",
             "feedback": "¡Correcto! **pludselig** (de repente) marca el momento inesperado."
           },
           {
-            "context": "En la parada del autobús (5/5) — sobre ayer:",
+            "context": "En la parada del autobús (5/5) - sobre ayer:",
             "question": "Menos mal que no fuimos caminando al tren.",
             "keyHint": "Una vez concreta en el **pasado** → elige el **conector temporal de pasado**.",
             "prompt": "Elige el conector correcto:",
-            "feedback": "¡Correcto! **da** (cuando — una vez en el pasado) une las dos acciones pasadas."
+            "feedback": "¡Correcto! **da** (cuando - una vez en el pasado) une las dos acciones pasadas."
           }
         ],
         "personal": {
@@ -988,35 +988,35 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "Charla con un vecino en el portal (1/5) — después de la escuela de idiomas:",
+            "context": "Charla con un vecino en el portal (1/5) - después de la escuela de idiomas:",
             "question": "¡Hola, Emil! ¿Has estado hoy en la escuela de idiomas?",
             "keyHint": "Ubicación fija al aire libre (opuesto de *inde*) → elige el **adverbio de lugar**.",
             "prompt": "Elige el adverbio de lugar correcto:",
-            "feedback": "¡Correcto! **ude** (fuera — lugar fijo) vs. **ud** (hacia fuera — movimiento)."
+            "feedback": "¡Correcto! **ude** (fuera - lugar fijo) vs. **ud** (hacia fuera - movimiento)."
           },
           {
-            "context": "Charla con un vecino (2/5) — un paseo por el parque:",
+            "context": "Charla con un vecino (2/5) - un paseo por el parque:",
             "question": "¿Vas al parque?",
             "keyHint": "Emil explica el **motivo** → elige el **conector de causa**.",
             "prompt": "Elige el conector correcto:",
             "feedback": "¡Correcto! **for** (porque/pues) da el motivo, y **frisk luft** (aire fresco) no lleva artículo."
           },
           {
-            "context": "Charla con un vecino (3/5) — sobre el parque:",
+            "context": "Charla con un vecino (3/5) - sobre el parque:",
             "question": "También se está muy bien allá junto al lago.",
             "keyHint": "*træer* está en **plural** → elige la forma correcta del adjetivo.",
             "prompt": "Elige la forma correcta del adjetivo:",
-            "feedback": "¡Correcto! **høje** (altos — el plural lleva **-e**) concuerda con **træer** (árboles)."
+            "feedback": "¡Correcto! **høje** (altos - el plural lleva **-e**) concuerda con **træer** (árboles)."
           },
           {
-            "context": "Charla con un vecino en el portal (4/5) — sobre el balcón:",
+            "context": "Charla con un vecino en el portal (4/5) - sobre el balcón:",
             "question": "Por cierto, ¿qué tal van tus plantas del balcón?",
             "keyHint": "Emil habla de *ahora* (**presente**) → elige la forma en presente de *at vokse* (el cuento usaba el pasado *voksede*).",
             "prompt": "Elige el verbo correcto en presente:",
             "feedback": "¡Correcto! **vokser** (crecen) es el presente de *at vokse* (pasado en el cuento: **voksede**)."
           },
           {
-            "context": "Charla con un vecino (5/5) — planeando un café:",
+            "context": "Charla con un vecino (5/5) - planeando un café:",
             "question": "¿Tomamos un café algún día?",
             "keyHint": "Emil nombra **dos días** juntos → elige el **conector de adición**.",
             "prompt": "Elige el conector correcto:",
@@ -1061,35 +1061,35 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "En la panadería (1/5) — Kasper pide pan:",
+            "context": "En la panadería (1/5) - Kasper pide pan:",
             "question": "Hola, ¿qué va a ser hoy?",
             "keyHint": "Kasper explica el **motivo** → elige el **conector de causa**.",
             "prompt": "Elige el conector correcto:",
             "feedback": "¡Correcto! **for** (porque/pues) explica por qué necesita pan extra."
           },
           {
-            "context": "En la panadería (2/5) — pan grande o panecillos:",
+            "context": "En la panadería (2/5) - pan grande o panecillos:",
             "question": "¿Quiere una barra grande o panecillos?",
             "keyHint": "*boller* está en **plural** → elige la forma plural de *lille*.",
             "prompt": "Elige la forma correcta del adjetivo:",
             "feedback": "¡Correcto! **lille** (pequeño, singular) pasa a ser **små** (pequeños) en plural."
           },
           {
-            "context": "En la panadería / en la caja (3/5) — fruta:",
+            "context": "En la panadería / en la caja (3/5) - fruta:",
             "question": "¿Quieres llevar algo de fruta también?",
             "keyHint": "Kasper elige *ahora mismo* (**presente**) → elige la forma en presente de *at tage* (el cuento usaba el pasado *tog*).",
             "prompt": "Elige el verbo correcto en presente:",
             "feedback": "¡Correcto! **tager** (cojo / llevo) es el presente de *at tage* (pasado en el cuento: **tog**)."
           },
           {
-            "context": "En la caja (4/5) — qué manzanas:",
+            "context": "En la caja (4/5) - qué manzanas:",
             "question": "¿Son las manzanas verdes o las rojas?",
             "keyHint": "*æbler* está en **plural** → elige la forma correcta de *rød*.",
             "prompt": "Elige el adjetivo correcto:",
-            "feedback": "¡Correcto! **røde** (rojas — el plural lleva **-e**) concuerda con **æbler** (manzanas)."
+            "feedback": "¡Correcto! **røde** (rojas - el plural lleva **-e**) concuerda con **æbler** (manzanas)."
           },
           {
-            "context": "En la caja (5/5) — bollos de canela para el café:",
+            "context": "En la caja (5/5) - bollos de canela para el café:",
             "question": "¿Quieres llevar también algo de bollería?",
             "keyHint": "Kasper habla de antes (**pasado**) → elige la forma en pasado de *at kigge*.",
             "prompt": "Elige el verbo correcto en pasado:",
@@ -1134,39 +1134,39 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "En el médico (1/5) — Henrik explica su dolor de garganta:",
+            "context": "En el médico (1/5) - Henrik explica su dolor de garganta:",
             "question": "Hola, Henrik, ¿qué te trae por aquí hoy?",
             "keyHint": "El dolor apareció **de forma inesperada en un instante** → elige el **adverbio de tiempo**.",
             "prompt": "Elige el adverbio correcto:",
             "feedback": "¡Correcto! **pludselig** (de repente) marca el inicio repentino."
           },
           {
-            "context": "En el médico (2/5) — sobre el sueño:",
+            "context": "En el médico (2/5) - sobre el sueño:",
             "question": "¿Has dormido bien esta noche?",
             "keyHint": "Henrik describe **cómo** estuvo en la cama (sin moverse) → elige el **adverbio de modo**.",
             "prompt": "Elige el adverbio correcto:",
             "feedback": "¡Correcto! **helt stille** (completamente quieto/tranquilo)."
           },
           {
-            "context": "En el médico (3/5) — qué probó Henrik:",
+            "context": "En el médico (3/5) - qué probó Henrik:",
             "question": "¿Has probado a beber algo para la garganta?",
             "keyHint": "Elige el **adjetivo** para caliente (*en* kop te).",
             "prompt": "Elige el adjetivo correcto:",
             "feedback": "¡Correcto! **varm** (caliente) concuerda con *en kop te* (palabra *en*)."
           },
           {
-            "context": "En el médico (4/5) — la valoración del médico:",
+            "context": "En el médico (4/5) - la valoración del médico:",
             "question": "Por suerte solo parece un resfriado común.",
             "keyHint": "Henrik pregunta por la **consecuencia/resultado** → elige el **conector de resultado**.",
             "prompt": "Elige el conector correcto:",
             "feedback": "¡Correcto! **så** (así que) introduce la conclusión lógica."
           },
           {
-            "context": "En el médico (5/5) — seguimiento:",
+            "context": "En el médico (5/5) - seguimiento:",
             "question": "Sí, quédate en casa mañana y mira cómo te encuentras.",
             "keyHint": "Se trata de una **secuencia temporal** → elige el **conector temporal**.",
             "prompt": "Elige el conector correcto:",
-            "feedback": "¡Correcto! **før** (antes de que — tiempo) vs. **for** (porque — causa)."
+            "feedback": "¡Correcto! **før** (antes de que - tiempo) vs. **for** (porque - causa)."
           }
         ],
         "personal": {
@@ -1207,35 +1207,35 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "Invitación de cumpleaños (1/5) — la hora:",
+            "context": "Invitación de cumpleaños (1/5) - la hora:",
             "question": "Hola, Clara, ¿celebras tu cumpleaños el sábado?",
             "keyHint": "Se trata de una **secuencia temporal** → elige el **conector temporal**.",
             "prompt": "Elige el conector correcto:",
-            "feedback": "¡Correcto! **før** (antes de que — tiempo) vs. **for** (porque — causa)."
+            "feedback": "¡Correcto! **før** (antes de que - tiempo) vs. **for** (porque - causa)."
           },
           {
-            "context": "Invitación de cumpleaños (2/5) — ¿llevo algo?",
+            "context": "Invitación de cumpleaños (2/5) - ¿llevo algo?",
             "question": "¡Me encantaría! ¿Llevo algo?",
             "keyHint": "*gaver* está en **plural** → elige la forma correcta de *fin*.",
             "prompt": "Elige el adjetivo correcto:",
-            "feedback": "¡Correcto! **fine** (bonitos/elegantes — el plural lleva **-e**) concuerda con **gaver** (regalos)."
+            "feedback": "¡Correcto! **fine** (bonitos/elegantes - el plural lleva **-e**) concuerda con **gaver** (regalos)."
           },
           {
-            "context": "Invitación de cumpleaños (3/5) — ¿cuántos vendrán?",
+            "context": "Invitación de cumpleaños (3/5) - ¿cuántos vendrán?",
             "question": "¿Seremos muchos para cenar?",
             "keyHint": "Elige el intensificador que significa **100% / completamente**.",
             "prompt": "Elige el adverbio de grado correcto:",
             "feedback": "¡Correcto! **helt** (completamente) intensifica **roligt** (tranquilo/relajado)."
           },
           {
-            "context": "Invitación de cumpleaños (4/5) — recuerdos del año pasado:",
+            "context": "Invitación de cumpleaños (4/5) - recuerdos del año pasado:",
             "question": "El año pasado fue una noche muy divertida.",
             "keyHint": "Elige la forma en **pasado** de *at synge*.",
             "prompt": "Elige el verbo correcto en pasado:",
             "feedback": "¡Correcto! **sang** (cantamos) es el pasado irregular de *at synge*."
           },
           {
-            "context": "Invitación de cumpleaños (5/5) — música después:",
+            "context": "Invitación de cumpleaños (5/5) - música después:",
             "question": "¡Y después pusimos música!",
             "keyHint": "Elige la forma en **pasado** de *at danse*.",
             "prompt": "Elige el verbo correcto en pasado:",
@@ -1280,35 +1280,35 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "Primer día en un trabajo nuevo (1/5) — bienvenida:",
+            "context": "Primer día en un trabajo nuevo (1/5) - bienvenida:",
             "question": "¡Bienvenido, Jonas! ¿Estás contento de haber empezado?",
             "keyHint": "Jonas da el **motivo** → elige el **conector de causa**.",
             "prompt": "Elige el conector correcto:",
             "feedback": "¡Correcto! **fordi** (porque) introduce el motivo."
           },
           {
-            "context": "Primer día en un trabajo nuevo (2/5) — tras la espera:",
+            "context": "Primer día en un trabajo nuevo (2/5) - tras la espera:",
             "question": "El proceso de contratación también llevó un tiempo, ¿verdad?",
             "keyHint": "Jonas expresa alivio **tras una larga espera** → elige el **adverbio de tiempo**.",
             "prompt": "Elige el adverbio de tiempo correcto:",
             "feedback": "¡Correcto! **endelig** (por fin) marca el alivio después de esperar."
           },
           {
-            "context": "Primer día en un trabajo nuevo (3/5) — horario y reuniones:",
+            "context": "Primer día en un trabajo nuevo (3/5) - horario y reuniones:",
             "question": "¿Repasamos brevemente tu horario?",
             "keyHint": "El **presente** de *at begynde* se usa para rutinas habituales.",
             "prompt": "Elige el verbo correcto en presente:",
             "feedback": "¡Correcto! **begynder** (empieza) es el presente de *at begynde*."
           },
           {
-            "context": "Primer día en un trabajo nuevo (4/5) — muchas cosas nuevas:",
+            "context": "Primer día en un trabajo nuevo (4/5) - muchas cosas nuevas:",
             "question": "A las ocho y media. ¿Se pueden recordar todas las cosas nuevas?",
             "keyHint": "Jonas quizá pregunte **una vez más** → elige el **adverbio de tiempo** para repetición.",
             "prompt": "Elige el adverbio correcto:",
             "feedback": "¡Correcto! **igen** (otra vez) significa de nuevo."
           },
           {
-            "context": "Primer día en un trabajo nuevo (5/5) — impresión de la oficina:",
+            "context": "Primer día en un trabajo nuevo (5/5) - impresión de la oficina:",
             "question": "¡Pregunta sin problema! ¿Qué te parece la oficina?",
             "keyHint": "La oficina está tranquila sin ruido → elige el **adjetivo** para tranquilo.",
             "prompt": "Elige la palabra correcta:",
@@ -1353,39 +1353,39 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "Recogida en la guardería (1/5) — cómo fue el día:",
+            "context": "Recogida en la guardería (1/5) - cómo fue el día:",
             "question": "¡Hola, Maja! Hoy ha sido un día muy bueno para Noah.",
             "keyHint": "Noah tenía mucha ilusión esta mañana (**pasado** + pronombre reflexivo).",
             "prompt": "Elige la forma correcta en pasado:",
             "feedback": "¡Correcto! **glædede sig** (tenía mucha ilusión) es el pasado de *at glæde sig*."
           },
           {
-            "context": "Recogida en la guardería (2/5) — fuera en el patio:",
+            "context": "Recogida en la guardería (2/5) - fuera en el patio:",
             "question": "Jugó muy bien con los otros niños fuera en el parque infantil.",
             "keyHint": "Dos cosas ocurrieron **al mismo tiempo** → elige el conector de simultaneidad.",
             "prompt": "Elige el conector correcto:",
             "feedback": "¡Correcto! **mens** (mientras) une dos acciones simultáneas."
           },
           {
-            "context": "Recogida en la guardería (3/5) — planes de fin de semana:",
+            "context": "Recogida en la guardería (3/5) - planes de fin de semana:",
             "question": "¿Vais a hacer algo especial el fin de semana?",
             "keyHint": "Después de *hans* (su), elige la forma correcta de *gammel*.",
             "prompt": "Elige la forma correcta del adjetivo:",
             "feedback": "¡Correcto! **gammel** (viejo/mayor) se contrae a **gamle** después de *hans*."
           },
           {
-            "context": "Recogida en la guardería (4/5) — en casa de la abuela:",
+            "context": "Recogida en la guardería (4/5) - en casa de la abuela:",
             "question": "¡Seguro que se pone muy contento!",
             "keyHint": "0% (opuesto de *altid*) → elige el **adverbio de tiempo** negativo.",
             "prompt": "Elige el adverbio de tiempo correcto:",
             "feedback": "¡Correcto! **aldrig** (nunca) ⟷ **altid** (siempre)."
           },
           {
-            "context": "Recogida en la guardería (5/5) — despedida y gracias:",
+            "context": "Recogida en la guardería (5/5) - despedida y gracias:",
             "question": "Acuérdate de la ropa de lluvia el lunes si llueve.",
             "keyHint": "*billeder* está en **plural** → elige la forma correcta de *dejlig*.",
             "prompt": "Elige el adjetivo correcto:",
-            "feedback": "¡Correcto! **dejlige** (preciosas — el plural lleva **-e**) concuerda con **billeder** (fotos)."
+            "feedback": "¡Correcto! **dejlige** (preciosas - el plural lleva **-e**) concuerda con **billeder** (fotos)."
           }
         ],
         "personal": {
@@ -1426,35 +1426,35 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "Charla práctica con un vecino en el patio (1/5) — ordenando el desván:",
+            "context": "Charla práctica con un vecino en el patio (1/5) - ordenando el desván:",
             "question": "Hola, Omar, ¿estás ordenando el desván?",
             "keyHint": "Omar admite que ya era **realmente / de hecho** hora → elige el **adverbio de actitud**.",
             "prompt": "Elige el adverbio correcto:",
             "feedback": "¡Correcto! **faktisk** (de hecho / realmente) añade un matiz natural."
           },
           {
-            "context": "Charla práctica en el patio (2/5) — sobre los residuos voluminosos:",
+            "context": "Charla práctica en el patio (2/5) - sobre los residuos voluminosos:",
             "question": "¿Sabes cuándo pasa a recoger el camión de residuos voluminosos?",
             "keyHint": "Duración hasta un **punto límite** (el jueves) → elige el **conector temporal**.",
             "prompt": "Elige el conector correcto:",
             "feedback": "¡Correcto! **indtil** (hasta que) marca el punto final."
           },
           {
-            "context": "Charla práctica en el patio (3/5) — ayuda con una caja:",
+            "context": "Charla práctica en el patio (3/5) - ayuda con una caja:",
             "question": "¿Necesitas ayuda con la caja grande?",
             "keyHint": "**Movimiento** hacia abajo por las escaleras (forma corta = movimiento) → elige el **adverbio de dirección**.",
             "prompt": "Elige el adverbio de dirección correcto:",
-            "feedback": "¡Correcto! **ned** (hacia abajo — movimiento) vs. **nede** (abajo — estático)."
+            "feedback": "¡Correcto! **ned** (hacia abajo - movimiento) vs. **nede** (abajo - estático)."
           },
           {
-            "context": "Charla práctica en el patio (4/5) — ¿cuándo terminarás?",
+            "context": "Charla práctica en el patio (4/5) - ¿cuándo terminarás?",
             "question": "¡Por supuesto! ¿Terminarás hoy?",
             "keyHint": "Omar calcula que probablemente terminará → elige el **adverbio de actitud**.",
             "prompt": "Elige el adverbio correcto:",
             "feedback": "¡Correcto! **sikkert** (seguramente / probablemente) expresa una estimación probable."
           },
           {
-            "context": "Charla práctica en el patio (5/5) — ¿dónde ponemos la caja?",
+            "context": "Charla práctica en el patio (5/5) - ¿dónde ponemos la caja?",
             "question": "¿Dónde ponemos la caja?",
             "keyHint": "Movimiento **hacia** un punto concreto (el contenedor) → elige la **expresión de dirección**.",
             "prompt": "Elige la expresión correcta:",
@@ -1486,7 +1486,7 @@ export const grantraeetNutidenG1 = {
       "tag": "PT",
       "badge": "Do conto para hoje · 9 pessoas",
       "title": "Use as palavras de O Pinheiro no seu dia a dia",
-      "sub": "Floresta, estrelas douradas e sótão dão lugar a apartamento, trabalho, trem, festa e família — mas os verbos, adjetivos, advérbios e conectores do conto continuam exatamente os mesmos.",
+      "sub": "Floresta, estrelas douradas e sótão dão lugar a apartamento, trabalho, trem, festa e família - mas os verbos, adjetivos, advérbios e conectores do conto continuam exatamente os mesmos.",
       "supportOn": "Apoio: Ligado",
       "daOnly": "Só dinamarquês",
       "backpackTitle": "Sua mochila de palavras de O Pinheiro",
@@ -1522,7 +1522,7 @@ export const grantraeetNutidenG1 = {
       "nextDialogBtn": "Próximo diálogo",
       "checkSentence": "Verificar frase",
       "reset": "Reiniciar",
-      "fillAllSlots": "Preencha primeiro os 4 espaços — clique nos blocos abaixo.",
+      "fillAllSlots": "Preencha primeiro os 4 espaços - clique nos blocos abaixo.",
       "nextBuilder": "Próxima etapa: Monte a frase →",
       "nextDialog": "Próxima etapa: Minidiálogo (5) →",
       "nextPersonal": "Próxima etapa: Sua própria frase →",
@@ -1534,7 +1534,7 @@ export const grantraeetNutidenG1 = {
       "savedPrefix": "Salvo! Sua frase cotidiana em dinamarquês:",
       "slotsOkPrefix": "espaços já estão corretos (fixados em verde).",
       "slotErrHint": "Verifique",
-      "slotErrAction": "— clique em um bloco vermelho para movê-lo (repare na borda colorida)."
+      "slotErrAction": "- clique em um bloco vermelho para movê-lo (repare na borda colorida)."
     },
     "backpack": {
       "står (stod)": "está / fica (estava)",
@@ -1579,39 +1579,39 @@ export const grantraeetNutidenG1 = {
             "3. O quê",
             "4. Contraste"
           ],
-          "feedback": "Ótimo! **stod der** (havia / estava — V2 após *I stuen*), **stort** (grande), **men** (mas), **kold** (fria)."
+          "feedback": "Ótimo! **stod der** (havia / estava - V2 após *I stuen*), **stort** (grande), **men** (mas), **kold** (fria)."
         },
         "dialogs": [
           {
-            "context": "Ligação para o zelador (1/5) — Sofie liga sobre o aquecedor:",
+            "context": "Ligação para o zelador (1/5) - Sofie liga sobre o aquecedor:",
             "question": "Oi, aqui é o zelador. Como posso ajudar?",
             "keyHint": "A resposta começa positiva e depois passa para um problema → escolha o **conector de contraste**.",
             "prompt": "Escolha o conector certo:",
             "feedback": "Certo! **men** (mas) muda o rumo de **fin** (bom/bonito) para o aquecedor quebrado."
           },
           {
-            "context": "Ligação para o zelador (2/5) — sobre a temperatura:",
+            "context": "Ligação para o zelador (2/5) - sobre a temperatura:",
             "question": "Está completamente frio na sala agora?",
             "keyHint": "Sofie confirma com o **adjetivo** para temperatura baixa.",
             "prompt": "Escolha o adjetivo certo:",
             "feedback": "Certo! **kold** (fria) concorda com *stuen* (palavra *en*, sem *-t*)."
           },
           {
-            "context": "Ligação para o zelador (3/5) — sobre os outros cômodos:",
+            "context": "Ligação para o zelador (3/5) - sobre os outros cômodos:",
             "question": "Está bem, o aquecedor do quarto funciona?",
             "keyHint": "Sofie fala sobre *agora* (**presente**) → escolha a forma no presente de *at virke*.",
             "prompt": "Escolha o verbo certo no presente:",
             "feedback": "Certo! **virker** (funciona) é o presente de *at virke* (funcionar)."
           },
           {
-            "context": "Ligação para o zelador (4/5) — sobre móveis perto do aquecedor:",
+            "context": "Ligação para o zelador (4/5) - sobre móveis perto do aquecedor:",
             "question": "Tem alguma coisa na frente do aquecedor?",
             "keyHint": "Sofie fala sobre *agora* (**presente**) → escolha a forma no presente de *at stå* (o conto usava o passado *stod*).",
             "prompt": "Escolha o verbo certo no presente:",
             "feedback": "Certo! **står** (está / há) é o presente de *at stå* (passado no conto: **stod**)."
           },
           {
-            "context": "Ligação para o zelador (5/5) — combinando uma visita:",
+            "context": "Ligação para o zelador (5/5) - combinando uma visita:",
             "question": "Eu subo às duas horas. Você está em casa?",
             "keyHint": "Sofie descreve o apartamento calmo → escolha a palavra para tranquilo.",
             "prompt": "Escolha a palavra certa:",
@@ -1638,7 +1638,7 @@ export const grantraeetNutidenG1 = {
       },
       "nadia": {
         "title": "Cidade e transporte",
-        "storyIntro": "Nadia sempre espera o ônibus 5A com antecedência. Repare nas palavras da Parte 1: **altid** (sempre), **kold** (fria), **stod** (estava), **da** (quando — passado), **pludselig** (de repente), **ofte** (frequentemente).",
+        "storyIntro": "Nadia sempre espera o ônibus 5A com antecedência. Repare nas palavras da Parte 1: **altid** (sempre), **kold** (fria), **stod** (estava), **da** (quando - passado), **pludselig** (de repente), **ofte** (frequentemente).",
         "mirror": {
           "prompt": "Escolha o substantivo cotidiano na forma definida para a manhã de Nadia:",
           "feedback": "Certo! **bussen** (o ônibus) combina com a estação, enquanto **kold** (fria), **kom** (chegou) e **endelig** (finalmente) vêm direto do conto."
@@ -1652,43 +1652,43 @@ export const grantraeetNutidenG1 = {
             "3. Lugar",
             "4. Tempo"
           ],
-          "feedback": "Ótimo! **stod** (estava — V2), **da** (quando, passado), **pludselig** (de repente), **kom** (chegou)."
+          "feedback": "Ótimo! **stod** (estava - V2), **da** (quando, passado), **pludselig** (de repente), **kom** (chegou)."
         },
         "dialogs": [
           {
-            "context": "No ponto de ônibus (1/5) — o ônibus já passou?",
+            "context": "No ponto de ônibus (1/5) - o ônibus já passou?",
             "question": "Com licença, você sabe se o ônibus 5A já passou?",
             "keyHint": "Nadia faz isso **todas as vezes** (100%) → escolha o **advérbio de tempo**.",
             "prompt": "Escolha o advérbio de tempo certo:",
             "feedback": "Certo! **altid** (sempre) ⟷ **aldrig** (nunca)."
           },
           {
-            "context": "No ponto de ônibus (2/5) — sobre o tempo:",
+            "context": "No ponto de ônibus (2/5) - sobre o tempo:",
             "question": "Nossa, está bem frio ficar aqui esperando.",
             "keyHint": "Nadia concorda com o **adjetivo** para temperatura baixa.",
             "prompt": "Escolha o adjetivo certo:",
             "feedback": "Certo! **kold** (fria) concorda com *en morgen* (palavra *en*)."
           },
           {
-            "context": "No ponto de ônibus (3/5) — sobre atrasos:",
+            "context": "No ponto de ônibus (3/5) - sobre atrasos:",
             "question": "O ônibus costuma atrasar de manhã?",
             "keyHint": "Acontece **muitas vezes** → escolha o **advérbio de tempo**.",
             "prompt": "Escolha o advérbio de tempo certo:",
             "feedback": "Certo! **ofte** (frequentemente) significa muitas vezes."
           },
           {
-            "context": "No ponto de ônibus (4/5) — o ônibus aparece:",
+            "context": "No ponto de ônibus (4/5) - o ônibus aparece:",
             "question": "Olha, acho que ele está vindo ali na esquina!",
             "keyHint": "Algo que acontece **inesperadamente em um instante** → escolha o **advérbio de tempo**.",
             "prompt": "Escolha o advérbio de tempo certo:",
             "feedback": "Certo! **pludselig** (de repente) marca o momento inesperado."
           },
           {
-            "context": "No ponto de ônibus (5/5) — sobre ontem:",
+            "context": "No ponto de ônibus (5/5) - sobre ontem:",
             "question": "Ainda bem que não fomos a pé para o trem.",
             "keyHint": "Uma vez específica no **passado** → escolha o **conector temporal de passado**.",
             "prompt": "Escolha o conector certo:",
-            "feedback": "Certo! **da** (quando — uma vez no passado) liga as duas ações passadas."
+            "feedback": "Certo! **da** (quando - uma vez no passado) liga as duas ações passadas."
           }
         ],
         "personal": {
@@ -1729,35 +1729,35 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "Conversa com um vizinho na entrada (1/5) — depois da escola de idiomas:",
+            "context": "Conversa com um vizinho na entrada (1/5) - depois da escola de idiomas:",
             "question": "Oi, Emil! Você foi à escola de idiomas hoje?",
             "keyHint": "Local fixo ao ar livre (oposto de *inde*) → escolha o **advérbio de lugar**.",
             "prompt": "Escolha o advérbio de lugar certo:",
-            "feedback": "Certo! **ude** (lá fora — local fixo) vs. **ud** (para fora — movimento)."
+            "feedback": "Certo! **ude** (lá fora - local fixo) vs. **ud** (para fora - movimento)."
           },
           {
-            "context": "Conversa com um vizinho (2/5) — uma caminhada no parque:",
+            "context": "Conversa com um vizinho (2/5) - uma caminhada no parque:",
             "question": "Você vai lá para o parque?",
             "keyHint": "Emil explica o **motivo** → escolha o **conector de causa**.",
             "prompt": "Escolha o conector certo:",
             "feedback": "Certo! **for** (porque/pois) dá o motivo, e **frisk luft** (ar fresco) não leva artigo."
           },
           {
-            "context": "Conversa com um vizinho (3/5) — sobre o parque:",
+            "context": "Conversa com um vizinho (3/5) - sobre o parque:",
             "question": "Também é gostoso lá perto do lago.",
             "keyHint": "*træer* está no **plural** → escolha a forma certa do adjetivo.",
             "prompt": "Escolha a forma certa do adjetivo:",
-            "feedback": "Certo! **høje** (altas — o plural leva **-e**) concorda com **træer** (árvores)."
+            "feedback": "Certo! **høje** (altas - o plural leva **-e**) concorda com **træer** (árvores)."
           },
           {
-            "context": "Conversa com um vizinho no corredor (4/5) — sobre a varanda:",
+            "context": "Conversa com um vizinho no corredor (4/5) - sobre a varanda:",
             "question": "Aliás, como vão as suas plantas na varanda?",
             "keyHint": "Emil fala sobre *agora* (**presente**) → escolha a forma no presente de *at vokse* (o conto usava o passado *voksede*).",
             "prompt": "Escolha o verbo certo no presente:",
             "feedback": "Certo! **vokser** (crescem) é o presente de *at vokse* (passado no conto: **voksede**)."
           },
           {
-            "context": "Conversa com um vizinho (5/5) — combinando um café:",
+            "context": "Conversa com um vizinho (5/5) - combinando um café:",
             "question": "Vamos tomar um café qualquer dia?",
             "keyHint": "Emil cita **dois dias** juntos → escolha o **conector de adição**.",
             "prompt": "Escolha o conector certo:",
@@ -1802,35 +1802,35 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "Na padaria (1/5) — Kasper pede pão:",
+            "context": "Na padaria (1/5) - Kasper pede pão:",
             "question": "Oi, o que vai ser hoje?",
             "keyHint": "Kasper explica o **motivo** → escolha o **conector de causa**.",
             "prompt": "Escolha o conector certo:",
             "feedback": "Certo! **for** (porque/pois) explica por que ele precisa de pão extra."
           },
           {
-            "context": "Na padaria (2/5) — pão grande ou pãezinhos:",
+            "context": "Na padaria (2/5) - pão grande ou pãezinhos:",
             "question": "Vai querer um pão grande ou pãezinhos?",
             "keyHint": "*boller* está no **plural** → escolha a forma plural de *lille*.",
             "prompt": "Escolha a forma certa do adjetivo:",
             "feedback": "Certo! **lille** (pequeno, singular) vira **små** (pequenos) no plural."
           },
           {
-            "context": "Na padaria / no caixa (3/5) — frutas:",
+            "context": "Na padaria / no caixa (3/5) - frutas:",
             "question": "Você quer levar frutas também?",
             "keyHint": "Kasper escolhe *agora mesmo* (**presente**) → escolha a forma no presente de *at tage* (o conto usava o passado *tog*).",
             "prompt": "Escolha o verbo certo no presente:",
             "feedback": "Certo! **tager** (pego / levo) é o presente de *at tage* (passado no conto: **tog**)."
           },
           {
-            "context": "No caixa (4/5) — quais maçãs:",
+            "context": "No caixa (4/5) - quais maçãs:",
             "question": "São as maçãs verdes ou as vermelhas?",
             "keyHint": "*æbler* está no **plural** → escolha a forma certa de *rød*.",
             "prompt": "Escolha o adjetivo certo:",
-            "feedback": "Certo! **røde** (vermelhas — o plural leva **-e**) concorda com **æbler** (maçãs)."
+            "feedback": "Certo! **røde** (vermelhas - o plural leva **-e**) concorda com **æbler** (maçãs)."
           },
           {
-            "context": "No caixa (5/5) — rolinhos de canela para o café:",
+            "context": "No caixa (5/5) - rolinhos de canela para o café:",
             "question": "Você também quer levar bolo?",
             "keyHint": "Kasper fala de antes (**passado**) → escolha a forma no passado de *at kigge*.",
             "prompt": "Escolha o verbo certo no passado:",
@@ -1875,39 +1875,39 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "No médico (1/5) — Henrik explica a dor de garganta:",
+            "context": "No médico (1/5) - Henrik explica a dor de garganta:",
             "question": "Oi, Henrik, o que traz você aqui hoje?",
             "keyHint": "A dor apareceu **inesperadamente em um instante** → escolha o **advérbio de tempo**.",
             "prompt": "Escolha o advérbio certo:",
             "feedback": "Certo! **pludselig** (de repente) marca o início súbito."
           },
           {
-            "context": "No médico (2/5) — sobre o sono:",
+            "context": "No médico (2/5) - sobre o sono:",
             "question": "Você dormiu bem esta noite?",
             "keyHint": "Henrik descreve **como** ficou deitado na cama (sem se mexer) → escolha o **advérbio de modo**.",
             "prompt": "Escolha o advérbio certo:",
             "feedback": "Certo! **helt stille** (completamente quieto/parado)."
           },
           {
-            "context": "No médico (3/5) — o que Henrik tentou:",
+            "context": "No médico (3/5) - o que Henrik tentou:",
             "question": "Você tentou beber alguma coisa para a garganta?",
             "keyHint": "Escolha o **adjetivo** para quente (*en* kop te).",
             "prompt": "Escolha o adjetivo certo:",
             "feedback": "Certo! **varm** (quente) concorda com *en kop te* (palavra *en*)."
           },
           {
-            "context": "No médico (4/5) — a avaliação do médico:",
+            "context": "No médico (4/5) - a avaliação do médico:",
             "question": "Felizmente parece ser apenas um resfriado comum.",
             "keyHint": "Henrik pergunta sobre a **consequência/resultado** → escolha o **conector de resultado**.",
             "prompt": "Escolha o conector certo:",
             "feedback": "Certo! **så** (então) introduz a conclusão lógica."
           },
           {
-            "context": "No médico (5/5) — acompanhamento:",
+            "context": "No médico (5/5) - acompanhamento:",
             "question": "Sim, fique em casa amanhã e veja como você se sente.",
             "keyHint": "Trata-se de **sequência temporal** → escolha o **conector temporal**.",
             "prompt": "Escolha o conector certo:",
-            "feedback": "Certo! **før** (antes de — tempo) vs. **for** (porque — causa)."
+            "feedback": "Certo! **før** (antes de - tempo) vs. **for** (porque - causa)."
           }
         ],
         "personal": {
@@ -1948,35 +1948,35 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "Convite de aniversário (1/5) — o horário:",
+            "context": "Convite de aniversário (1/5) - o horário:",
             "question": "Oi, Clara, você vai fazer festa de aniversário no sábado?",
             "keyHint": "Trata-se de **sequência temporal** → escolha o **conector temporal**.",
             "prompt": "Escolha o conector certo:",
-            "feedback": "Certo! **før** (antes de — tempo) vs. **for** (porque — causa)."
+            "feedback": "Certo! **før** (antes de - tempo) vs. **for** (porque - causa)."
           },
           {
-            "context": "Convite de aniversário (2/5) — devo levar algo?",
+            "context": "Convite de aniversário (2/5) - devo levar algo?",
             "question": "Eu adoraria! Devo levar alguma coisa?",
             "keyHint": "*gaver* está no **plural** → escolha a forma certa de *fin*.",
             "prompt": "Escolha o adjetivo certo:",
-            "feedback": "Certo! **fine** (bonitos/chiques — o plural leva **-e**) concorda com **gaver** (presentes)."
+            "feedback": "Certo! **fine** (bonitos/chiques - o plural leva **-e**) concorda com **gaver** (presentes)."
           },
           {
-            "context": "Convite de aniversário (3/5) — quantas pessoas vêm?",
+            "context": "Convite de aniversário (3/5) - quantas pessoas vêm?",
             "question": "Vamos ser muitos para o jantar?",
             "keyHint": "Escolha o intensificador que significa **100% / completamente**.",
             "prompt": "Escolha o advérbio de grau certo:",
             "feedback": "Certo! **helt** (completamente) intensifica **roligt** (calmo/tranquilo)."
           },
           {
-            "context": "Convite de aniversário (4/5) — lembranças do ano passado:",
+            "context": "Convite de aniversário (4/5) - lembranças do ano passado:",
             "question": "No ano passado foi realmente uma noite muito divertida.",
             "keyHint": "Escolha a forma no **passado** de *at synge*.",
             "prompt": "Escolha o verbo certo no passado:",
             "feedback": "Certo! **sang** (cantamos) é o passado irregular de *at synge*."
           },
           {
-            "context": "Convite de aniversário (5/5) — música depois:",
+            "context": "Convite de aniversário (5/5) - música depois:",
             "question": "E depois colocamos música!",
             "keyHint": "Escolha a forma no **passado** de *at danse*.",
             "prompt": "Escolha o verbo certo no passado:",
@@ -2021,35 +2021,35 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "Primeiro dia no trabalho novo (1/5) — boas-vindas:",
+            "context": "Primeiro dia no trabalho novo (1/5) - boas-vindas:",
             "question": "Bem-vindo, Jonas! Está feliz por ter começado?",
             "keyHint": "Jonas dá o **motivo** → escolha o **conector de causa**.",
             "prompt": "Escolha o conector certo:",
             "feedback": "Certo! **fordi** (porque) introduz o motivo."
           },
           {
-            "context": "Primeiro dia no trabalho novo (2/5) — depois da espera:",
+            "context": "Primeiro dia no trabalho novo (2/5) - depois da espera:",
             "question": "O processo de contratação também demorou um pouco, não é?",
             "keyHint": "Jonas expressa alívio **após uma longa espera** → escolha o **advérbio de tempo**.",
             "prompt": "Escolha o advérbio de tempo certo:",
             "feedback": "Certo! **endelig** (finalmente) marca o alívio após esperar."
           },
           {
-            "context": "Primeiro dia no trabalho novo (3/5) — escala e reuniões:",
+            "context": "Primeiro dia no trabalho novo (3/5) - escala e reuniões:",
             "question": "Vamos dar uma olhada rápida na sua escala?",
             "keyHint": "O **presente** de *at begynde* é usado para rotinas regulares.",
             "prompt": "Escolha o verbo certo no presente:",
             "feedback": "Certo! **begynder** (começa) é o presente de *at begynde*."
           },
           {
-            "context": "Primeiro dia no trabalho novo (4/5) — muitas novidades:",
+            "context": "Primeiro dia no trabalho novo (4/5) - muitas novidades:",
             "question": "Às oito e meia. Dá para lembrar todas as coisas novas?",
             "keyHint": "Jonas talvez pergunte **mais uma vez** → escolha o **advérbio de tempo** para repetição.",
             "prompt": "Escolha o advérbio certo:",
             "feedback": "Certo! **igen** (novamente / de novo) significa mais uma vez."
           },
           {
-            "context": "Primeiro dia no trabalho novo (5/5) — impressão do escritório:",
+            "context": "Primeiro dia no trabalho novo (5/5) - impressão do escritório:",
             "question": "Pode perguntar! O que você está achando do escritório aqui?",
             "keyHint": "O escritório é calmo sem barulho → escolha o **adjetivo** para tranquilo.",
             "prompt": "Escolha a palavra certa:",
@@ -2094,39 +2094,39 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "Buscando na creche (1/5) — como foi o dia:",
+            "context": "Buscando na creche (1/5) - como foi o dia:",
             "question": "Oi, Maja! Hoje foi um dia muito bom para o Noah.",
             "keyHint": "Noah ficou animado esperando pelo dia hoje de manhã (**passado** + pronome reflexivo).",
             "prompt": "Escolha a forma certa no passado:",
             "feedback": "Certo! **glædede sig** (ficou animado / ansioso) é o passado de *at glæde sig*."
           },
           {
-            "context": "Buscando na creche (2/5) — lá fora no parquinho:",
+            "context": "Buscando na creche (2/5) - lá fora no parquinho:",
             "question": "Ele brincou bem com as outras crianças lá fora no parquinho.",
             "keyHint": "Duas coisas aconteceram **ao mesmo tempo** → escolha o conector de simultaneidade.",
             "prompt": "Escolha o conector certo:",
             "feedback": "Certo! **mens** (enquanto) liga duas ações simultâneas."
           },
           {
-            "context": "Buscando na creche (3/5) — planos de fim de semana:",
+            "context": "Buscando na creche (3/5) - planos de fim de semana:",
             "question": "Vocês vão fazer algo especial no fim de semana?",
             "keyHint": "Depois de *hans* (dele), escolha a forma certa de *gammel*.",
             "prompt": "Escolha a forma certa do adjetivo:",
             "feedback": "Certo! **gammel** (velha/idosa) contrai para **gamle** depois de *hans*."
           },
           {
-            "context": "Buscando na creche (4/5) — na casa da avó:",
+            "context": "Buscando na creche (4/5) - na casa da avó:",
             "question": "Ele vai ficar muito feliz com isso!",
             "keyHint": "0% (oposto de *altid*) → escolha o **advérbio de tempo** negativo.",
             "prompt": "Escolha o advérbio de tempo certo:",
             "feedback": "Certo! **aldrig** (nunca) ⟷ **altid** (sempre)."
           },
           {
-            "context": "Buscando na creche (5/5) — despedida e agradecimento:",
+            "context": "Buscando na creche (5/5) - despedida e agradecimento:",
             "question": "Lembre-se da roupa de chuva na segunda-feira se chover.",
             "keyHint": "*billeder* está no **plural** → escolha a forma certa de *dejlig*.",
             "prompt": "Escolha o adjetivo certo:",
-            "feedback": "Certo! **dejlige** (lindas — o plural leva **-e**) concorda com **billeder** (fotos)."
+            "feedback": "Certo! **dejlige** (lindas - o plural leva **-e**) concorda com **billeder** (fotos)."
           }
         ],
         "personal": {
@@ -2167,35 +2167,35 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "Conversa prática com um vizinho no pátio (1/5) — arrumando o sótão:",
+            "context": "Conversa prática com um vizinho no pátio (1/5) - arrumando o sótão:",
             "question": "Oi, Omar, você está arrumando o sótão?",
             "keyHint": "Omar admite que estava **realmente / de fato** na hora → escolha o **advérbio de atitude**.",
             "prompt": "Escolha o advérbio certo:",
             "feedback": "Certo! **faktisk** (na verdade / de fato) dá uma nuance natural."
           },
           {
-            "context": "Conversa prática no pátio (2/5) — sobre o lixo volumoso:",
+            "context": "Conversa prática no pátio (2/5) - sobre o lixo volumoso:",
             "question": "Você sabe quando a coleta de lixo volumoso passa para buscar?",
             "keyHint": "Duração até um **ponto limite** (quinta-feira) → escolha o **conector temporal**.",
             "prompt": "Escolha o conector certo:",
             "feedback": "Certo! **indtil** (até que) marca o ponto final."
           },
           {
-            "context": "Conversa prática no pátio (3/5) — ajuda com uma caixa:",
+            "context": "Conversa prática no pátio (3/5) - ajuda com uma caixa:",
             "question": "Precisa de ajuda com essa caixa grande?",
             "keyHint": "**Movimento** para baixo pela escada (forma curta = movimento) → escolha o **advérbio de direção**.",
             "prompt": "Escolha o advérbio de direção certo:",
-            "feedback": "Certo! **ned** (para baixo — movimento) vs. **nede** (lá embaixo — estático)."
+            "feedback": "Certo! **ned** (para baixo - movimento) vs. **nede** (lá embaixo - estático)."
           },
           {
-            "context": "Conversa prática no pátio (4/5) — quando vai terminar?",
+            "context": "Conversa prática no pátio (4/5) - quando vai terminar?",
             "question": "Com certeza! Você termina hoje?",
             "keyHint": "Omar estima que provavelmente vai terminar → escolha o **advérbio de atitude**.",
             "prompt": "Escolha o advérbio certo:",
             "feedback": "Certo! **sikkert** (provavelmente / certamente) expressa uma estimativa provável."
           },
           {
-            "context": "Conversa prática no pátio (5/5) — onde colocar a caixa?",
+            "context": "Conversa prática no pátio (5/5) - onde colocar a caixa?",
             "question": "Onde devemos colocar a caixa?",
             "keyHint": "Movimento **em direção a** um ponto específico (a caçamba) → escolha a **expressão de direção**.",
             "prompt": "Escolha a expressão certa:",
@@ -2227,7 +2227,7 @@ export const grantraeetNutidenG1 = {
       "tag": "TR",
       "badge": "Masaldan bugüne · 9 kişi",
       "title": "Köknar Ağacı masalındaki kelimeleri günlük hayatta kullan",
-      "sub": "Orman, altın yıldızlar ve tavan arası yerini daire, iş, tren, kutlama ve aileye bırakıyor — ama masaldaki fiiller, sıfatlar, zarflar ve bağlaçlar birebir aynı kalıyor.",
+      "sub": "Orman, altın yıldızlar ve tavan arası yerini daire, iş, tren, kutlama ve aileye bırakıyor - ama masaldaki fiiller, sıfatlar, zarflar ve bağlaçlar birebir aynı kalıyor.",
       "supportOn": "Destek: Açık",
       "daOnly": "Sadece Danca",
       "backpackTitle": "Köknar Ağacı kelime çantan",
@@ -2263,7 +2263,7 @@ export const grantraeetNutidenG1 = {
       "nextDialogBtn": "Sonraki diyalog",
       "checkSentence": "Cümleyi kontrol et",
       "reset": "Sıfırla",
-      "fillAllSlots": "Önce tüm 4 boşluğu doldur — aşağıdaki bloklara tıkla.",
+      "fillAllSlots": "Önce tüm 4 boşluğu doldur - aşağıdaki bloklara tıkla.",
       "nextBuilder": "Sonraki adım: Cümleyi kur →",
       "nextDialog": "Sonraki adım: Mini diyalog (5) →",
       "nextPersonal": "Sonraki adım: Kendi cümlen →",
@@ -2275,7 +2275,7 @@ export const grantraeetNutidenG1 = {
       "savedPrefix": "Kaydedildi! Günlük Danca cümlen:",
       "slotsOkPrefix": "boşluk zaten doğru (yeşille kilitlendi).",
       "slotErrHint": "Şuna bak:",
-      "slotErrAction": "— taşımak için kırmızı bir bloğa tıkla (renkli kenarlığa dikkat et)."
+      "slotErrAction": "- taşımak için kırmızı bir bloğa tıkla (renkli kenarlığa dikkat et)."
     },
     "backpack": {
       "står (stod)": "duruyor (duruyordu)",
@@ -2320,39 +2320,39 @@ export const grantraeetNutidenG1 = {
             "3. Ne",
             "4. Karşıtlık"
           ],
-          "feedback": "Harika! **stod der** (duruyordu — *I stuen* sonrası V2), **stort** (büyük), **men** (ama), **kold** (soğuk)."
+          "feedback": "Harika! **stod der** (duruyordu - *I stuen* sonrası V2), **stort** (büyük), **men** (ama), **kold** (soğuk)."
         },
         "dialogs": [
           {
-            "context": "Apartman görevlisiyle telefon görüşmesi (1/5) — Sofie kalorifer için arıyor:",
+            "context": "Apartman görevlisiyle telefon görüşmesi (1/5) - Sofie kalorifer için arıyor:",
             "question": "Merhaba, apartman görevlisiyim. Nasıl yardımcı olabilirim?",
             "keyHint": "Cevap olumlu başlıyor ve sonra bir soruna dönüyor → **karşıtlık bağlacını** seç.",
             "prompt": "Doğru bağlacı seç:",
             "feedback": "Doğru! **men** (ama) yönü **fin** (güzel) ifadesinden bozuk kalorifere çevirir."
           },
           {
-            "context": "Apartman görevlisiyle telefon görüşmesi (2/5) — sıcaklık hakkında:",
+            "context": "Apartman görevlisiyle telefon görüşmesi (2/5) - sıcaklık hakkında:",
             "question": "Oturma odası şu an tamamen soğuk mu?",
             "keyHint": "Sofie düşük sıcaklık için kullanılan **sıfatla** onaylıyor.",
             "prompt": "Doğru sıfatı seç:",
             "feedback": "Doğru! **kold** (soğuk) *stuen* (*en*-kelimesi, *-t* olmadan) ile uyumludur."
           },
           {
-            "context": "Apartman görevlisiyle telefon görüşmesi (3/5) — diğer odalar hakkında:",
+            "context": "Apartman görevlisiyle telefon görüşmesi (3/5) - diğer odalar hakkında:",
             "question": "Tamam, yatak odasındaki kalorifer çalışıyor mu?",
             "keyHint": "Sofie *şimdi* hakkında konuşuyor (**şimdiki zaman**) → *at virke* fiilinin şimdiki zaman halini seç.",
             "prompt": "Doğru şimdiki zaman fiilini seç:",
             "feedback": "Doğru! **virker** (çalışıyor) *at virke* (çalışmak/işlemek) fiilinin şimdiki zamanıdır."
           },
           {
-            "context": "Apartman görevlisiyle telefon görüşmesi (4/5) — kaloriferin yanındaki mobilyalar hakkında:",
+            "context": "Apartman görevlisiyle telefon görüşmesi (4/5) - kaloriferin yanındaki mobilyalar hakkında:",
             "question": "Kaloriferin önünde bir şey duruyor mu?",
             "keyHint": "Sofie *şimdi* hakkında konuşuyor (**şimdiki zaman**) → *at stå* fiilinin şimdiki zaman halini seç (masalda geçmiş zaman *stod* kullanılmıştı).",
             "prompt": "Doğru şimdiki zaman fiilini seç:",
             "feedback": "Doğru! **står** (duruyor) *at stå* fiilinin şimdiki zamanıdır (masaldaki geçmiş zamanı: **stod**)."
           },
           {
-            "context": "Apartman görevlisiyle telefon görüşmesi (5/5) — ziyaret için anlaşma:",
+            "context": "Apartman görevlisiyle telefon görüşmesi (5/5) - ziyaret için anlaşma:",
             "question": "Saat ikide yukarı çıkıyorum. Evde misin?",
             "keyHint": "Sofie sakin daireyi anlatıyor → sessiz anlamına gelen kelimeyi seç.",
             "prompt": "Doğru kelimeyi seç:",
@@ -2379,7 +2379,7 @@ export const grantraeetNutidenG1 = {
       },
       "nadia": {
         "title": "Şehir ve ulaşım",
-        "storyIntro": "Nadia 5A otobüsünü her zaman vaktinde bekler. 1. Bölümden gelen kelimelere dikkat et: **altid** (her zaman), **kold** (soğuk), **stod** (duruyordu), **da** (-dığında — geçmiş), **pludselig** (aniden), **ofte** (sık sık).",
+        "storyIntro": "Nadia 5A otobüsünü her zaman vaktinde bekler. 1. Bölümden gelen kelimelere dikkat et: **altid** (her zaman), **kold** (soğuk), **stod** (duruyordu), **da** (-dığında - geçmiş), **pludselig** (aniden), **ofte** (sık sık).",
         "mirror": {
           "prompt": "Nadia’nın sabahı için belirli haldeki doğru günlük ismi seç:",
           "feedback": "Doğru! **bussen** (otobüs) istasyona uyuyor; **kold** (soğuk), **kom** (geldi) ve **endelig** (sonunda) ise doğrudan masaldan geliyor."
@@ -2393,43 +2393,43 @@ export const grantraeetNutidenG1 = {
             "3. Yer",
             "4. Zaman"
           ],
-          "feedback": "Harika! **stod** (duruyordu — V2), **da** (-dığında, geçmiş), **pludselig** (aniden), **kom** (geldi)."
+          "feedback": "Harika! **stod** (duruyordu - V2), **da** (-dığında, geçmiş), **pludselig** (aniden), **kom** (geldi)."
         },
         "dialogs": [
           {
-            "context": "Otobüs durağında (1/5) — otobüs kalktı mı?",
+            "context": "Otobüs durağında (1/5) - otobüs kalktı mı?",
             "question": "Affedersiniz, 5A otobüsünün kalkıp kalkmadığını biliyor musunuz?",
             "keyHint": "Nadia bunu **her seferinde** yapıyor (%100) → **zaman zarfını** seç.",
             "prompt": "Doğru zaman zarfını seç:",
             "feedback": "Doğru! **altid** (her zaman) ⟷ **aldrig** (asla)."
           },
           {
-            "context": "Otobüs durağında (2/5) — hava durumu hakkında:",
+            "context": "Otobüs durağında (2/5) - hava durumu hakkında:",
             "question": "Of, burada durup beklemek oldukça soğuk.",
             "keyHint": "Nadia düşük sıcaklık için kullanılan **sıfatla** katılıyor.",
             "prompt": "Doğru sıfatı seç:",
             "feedback": "Doğru! **kold** (soğuk) *en morgen* (*en*-kelimesi) ile uyumludur."
           },
           {
-            "context": "Otobüs durağında (3/5) — gecikmeler hakkında:",
+            "context": "Otobüs durağında (3/5) - gecikmeler hakkında:",
             "question": "Otobüs sabahları sık sık geç mi kalır?",
             "keyHint": "**Birçok kez** oluyor → **zaman zarfını** seç.",
             "prompt": "Doğru zaman zarfını seç:",
             "feedback": "Doğru! **ofte** (sık sık) çoğu zaman anlamına gelir."
           },
           {
-            "context": "Otobüs durağında (4/5) — otobüs görünüyor:",
+            "context": "Otobüs durağında (4/5) - otobüs görünüyor:",
             "question": "Bak, sanırım köşeden dönüp geliyor!",
             "keyHint": "**Bir anda beklenmedik şekilde** olan bir şey → **zaman zarfını** seç.",
             "prompt": "Doğru zaman zarfını seç:",
             "feedback": "Doğru! **pludselig** (aniden) beklenmedik anı vurgular."
           },
           {
-            "context": "Otobüs durağında (5/5) — dün hakkında:",
+            "context": "Otobüs durağında (5/5) - dün hakkında:",
             "question": "İyi ki trene doğru yürümedik.",
             "keyHint": "**Geçmişte** belirli bir tek an → **geçmiş zaman bağlacını** seç.",
             "prompt": "Doğru bağlacı seç:",
-            "feedback": "Doğru! **da** (-dığında — geçmişte bir kez) iki geçmiş eylemi bağlar."
+            "feedback": "Doğru! **da** (-dığında - geçmişte bir kez) iki geçmiş eylemi bağlar."
           }
         ],
         "personal": {
@@ -2470,35 +2470,35 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "Girişte bir komşuyla sohbet (1/5) — dil okulundan sonra:",
+            "context": "Girişte bir komşuyla sohbet (1/5) - dil okulundan sonra:",
             "question": "Merhaba Emil! Bugün dil okulunda mıydın?",
             "keyHint": "Açık havada sabit konum (*inde* kelimesinin zıttı) → **yer zarfını** seç.",
             "prompt": "Doğru yer zarfını seç:",
-            "feedback": "Doğru! **ude** (dışarıda — sabit konum) ile **ud** (dışarıya — hareket) farkı."
+            "feedback": "Doğru! **ude** (dışarıda - sabit konum) ile **ud** (dışarıya - hareket) farkı."
           },
           {
-            "context": "Bir komşuyla sohbet (2/5) — parkta yürüyüş:",
+            "context": "Bir komşuyla sohbet (2/5) - parkta yürüyüş:",
             "question": "Parka mı gidiyorsun?",
             "keyHint": "Emil **sebebini** açıklıyor → **sebep bağlacını** seç.",
             "prompt": "Doğru bağlacı seç:",
             "feedback": "Doğru! **for** (çünkü) sebebi verir ve **frisk luft** (temiz hava) artikel almaz."
           },
           {
-            "context": "Bir komşuyla sohbet (3/5) — park hakkında:",
+            "context": "Bir komşuyla sohbet (3/5) - park hakkında:",
             "question": "Orada göl kenarında da çok güzel oluyor.",
             "keyHint": "*træer* **çoğul** → doğru sıfat biçimini seç.",
             "prompt": "Doğru sıfat biçimini seç:",
-            "feedback": "Doğru! **høje** (yüksek — çoğul **-e** alır) **træer** (ağaçlar) ile uyumludur."
+            "feedback": "Doğru! **høje** (yüksek - çoğul **-e** alır) **træer** (ağaçlar) ile uyumludur."
           },
           {
-            "context": "Koridorda bir komşuyla sohbet (4/5) — balkon hakkında:",
+            "context": "Koridorda bir komşuyla sohbet (4/5) - balkon hakkında:",
             "question": "Bu arada balkondaki bitkilerin nasıl gidiyor?",
             "keyHint": "Emil *şimdi* hakkında konuşuyor (**şimdiki zaman**) → *at vokse* fiilinin şimdiki zaman halini seç (masalda geçmiş zaman *voksede* kullanılmıştı).",
             "prompt": "Doğru şimdiki zaman fiilini seç:",
             "feedback": "Doğru! **vokser** (büyüyor) *at vokse* fiilinin şimdiki zamanıdır (masaldaki geçmiş zamanı: **voksede**)."
           },
           {
-            "context": "Bir komşuyla sohbet (5/5) — kahve planı:",
+            "context": "Bir komşuyla sohbet (5/5) - kahve planı:",
             "question": "Bir gün bir fincan kahve içelim mi?",
             "keyHint": "Emil **iki günü** birlikte söylüyor → **ekleme bağlacını** seç.",
             "prompt": "Doğru bağlacı seç:",
@@ -2543,35 +2543,35 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "Fırında (1/5) — Kasper ekmek sipariş ediyor:",
+            "context": "Fırında (1/5) - Kasper ekmek sipariş ediyor:",
             "question": "Merhaba, bugün ne arzu edersiniz?",
             "keyHint": "Kasper **sebebini** açıklıyor → **sebep bağlacını** seç.",
             "prompt": "Doğru bağlacı seç:",
             "feedback": "Doğru! **for** (çünkü) neden ekstra ekmeğe ihtiyacı olduğunu açıklar."
           },
           {
-            "context": "Fırında (2/5) — büyük ekmek mi, küçük ekmekçikler mi:",
+            "context": "Fırında (2/5) - büyük ekmek mi, küçük ekmekçikler mi:",
             "question": "Büyük bir ekmek mi olsun, yoksa küçük ekmekler mi?",
             "keyHint": "*boller* **çoğul** → *lille* sıfatının çoğul halini seç.",
             "prompt": "Doğru sıfat biçimini seç:",
             "feedback": "Doğru! **lille** (küçük, tekil) çoğulda **små** (küçük) olur."
           },
           {
-            "context": "Fırında / kasada (3/5) — meyve:",
+            "context": "Fırında / kasada (3/5) - meyve:",
             "question": "Yanında biraz meyve de ister misin?",
             "keyHint": "Kasper *tam şu an* seçiyor (**şimdiki zaman**) → *at tage* fiilinin şimdiki zaman halini seç (masalda geçmiş zaman *tog* kullanılmıştı).",
             "prompt": "Doğru şimdiki zaman fiilini seç:",
             "feedback": "Doğru! **tager** (alıyorum) *at tage* fiilinin şimdiki zamanıdır (masaldaki geçmiş zamanı: **tog**)."
           },
           {
-            "context": "Kasada (4/5) — hangi elmalar:",
+            "context": "Kasada (4/5) - hangi elmalar:",
             "question": "Bunlar yeşil elmalar mı, kırmızı elmalar mı?",
             "keyHint": "*æbler* **çoğul** → *rød* sıfatının doğru halini seç.",
             "prompt": "Doğru sıfatı seç:",
-            "feedback": "Doğru! **røde** (kırmızı — çoğul **-e** alır) **æbler** (elmalar) ile uyumludur."
+            "feedback": "Doğru! **røde** (kırmızı - çoğul **-e** alır) **æbler** (elmalar) ile uyumludur."
           },
           {
-            "context": "Kasada (5/5) — kahvenin yanına tarçınlı çörek:",
+            "context": "Kasada (5/5) - kahvenin yanına tarçınlı çörek:",
             "question": "Yanında pasta da ister misin?",
             "keyHint": "Kasper biraz öncesinden bahsediyor (**geçmiş zaman**) → *at kigge* fiilinin geçmiş zaman halini seç.",
             "prompt": "Doğru geçmiş zaman fiilini seç:",
@@ -2616,39 +2616,39 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "Doktorda (1/5) — Henrik boğaz ağrısını anlatıyor:",
+            "context": "Doktorda (1/5) - Henrik boğaz ağrısını anlatıyor:",
             "question": "Merhaba Henrik, bugün ne şikayetin var?",
             "keyHint": "Ağrı **bir anda beklenmedik şekilde** geldi → **zaman zarfını** seç.",
             "prompt": "Doğru zarfı seç:",
             "feedback": "Doğru! **pludselig** (aniden) ani başlangıcı belirtir."
           },
           {
-            "context": "Doktorda (2/5) — uyku hakkında:",
+            "context": "Doktorda (2/5) - uyku hakkında:",
             "question": "Dün gece düzgün uyuyabildin mi?",
             "keyHint": "Henrik yatakta **nasıl** yattığını (kıpırdamadan) anlatıyor → **durum zarfını** seç.",
             "prompt": "Doğru zarfı seç:",
             "feedback": "Doğru! **helt stille** (tamamen hareketsiz/sessiz)."
           },
           {
-            "context": "Doktorda (3/5) — Henrik'in denedikleri:",
+            "context": "Doktorda (3/5) - Henrik'in denedikleri:",
             "question": "Boğazın için bir şey içmeyi denedin mi?",
             "keyHint": "Sıcak için **sıfatı** seç (*en* kop te).",
             "prompt": "Doğru sıfatı seç:",
             "feedback": "Doğru! **varm** (sıcak) *en kop te* (*en*-kelimesi) ile uyumludur."
           },
           {
-            "context": "Doktorda (4/5) — doktorun değerlendirmesi:",
+            "context": "Doktorda (4/5) - doktorun değerlendirmesi:",
             "question": "Neyse ki sadece sıradan bir soğuk algınlığı gibi görünüyor.",
             "keyHint": "Henrik **sonucu** soruyor → **sonuç bağlacını** seç.",
             "prompt": "Doğru bağlacı seç:",
             "feedback": "Doğru! **så** (o zaman / yani) mantıklı sonucu başlatır."
           },
           {
-            "context": "Doktorda (5/5) — takip:",
+            "context": "Doktorda (5/5) - takip:",
             "question": "Evet, yarın evde kal ve kendini nasıl hissettiğine bak.",
             "keyHint": "Bu **zaman sırası** ile ilgili → **zaman bağlacını** seç.",
             "prompt": "Doğru bağlacı seç:",
-            "feedback": "Doğru! **før** (önce — zaman) ile **for** (çünkü — sebep) farkı."
+            "feedback": "Doğru! **før** (önce - zaman) ile **for** (çünkü - sebep) farkı."
           }
         ],
         "personal": {
@@ -2689,35 +2689,35 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "Doğum günü daveti (1/5) — saat:",
+            "context": "Doğum günü daveti (1/5) - saat:",
             "question": "Merhaba Clara, cumartesi günü doğum günü mü kutluyorsun?",
             "keyHint": "Bu **zaman sırası** ile ilgili → **zaman bağlacını** seç.",
             "prompt": "Doğru bağlacı seç:",
-            "feedback": "Doğru! **før** (önce — zaman) ile **for** (çünkü — sebep) farkı."
+            "feedback": "Doğru! **før** (önce - zaman) ile **for** (çünkü - sebep) farkı."
           },
           {
-            "context": "Doğum günü daveti (2/5) — bir şey getireyim mi?",
+            "context": "Doğum günü daveti (2/5) - bir şey getireyim mi?",
             "question": "Çok isterim! Bir şey getireyim mi?",
             "keyHint": "*gaver* **çoğul** → *fin* sıfatının doğru halini seç.",
             "prompt": "Doğru sıfatı seç:",
-            "feedback": "Doğru! **fine** (güzel/şık — çoğul **-e** alır) **gaver** (hediyeler) ile uyumludur."
+            "feedback": "Doğru! **fine** (güzel/şık - çoğul **-e** alır) **gaver** (hediyeler) ile uyumludur."
           },
           {
-            "context": "Doğum günü daveti (3/5) — kaç kişi geliyor?",
+            "context": "Doğum günü daveti (3/5) - kaç kişi geliyor?",
             "question": "Akşam yemeğinde kalabalık mı olacağız?",
             "keyHint": "**%100 / tamamen** anlamına gelen pekiştirme zarfını seç.",
             "prompt": "Doğru derece zarfını seç:",
             "feedback": "Doğru! **helt** (tamamen) **roligt** (sakin/rahat) kelimesini pekiştirir."
           },
           {
-            "context": "Doğum günü daveti (4/5) — geçen yıldan anılar:",
+            "context": "Doğum günü daveti (4/5) - geçen yıldan anılar:",
             "question": "Geçen yıl gerçekten çok eğlenceli bir akşamdı.",
             "keyHint": "*at synge* fiilinin **geçmiş zaman** halini seç.",
             "prompt": "Doğru geçmiş zaman fiilini seç:",
             "feedback": "Doğru! **sang** (söyledik) *at synge* fiilinin düzensiz geçmiş zamanıdır."
           },
           {
-            "context": "Doğum günü daveti (5/5) — sonrasında müzik:",
+            "context": "Doğum günü daveti (5/5) - sonrasında müzik:",
             "question": "Ve sonra müzik açtık!",
             "keyHint": "*at danse* fiilinin **geçmiş zaman** halini seç.",
             "prompt": "Doğru geçmiş zaman fiilini seç:",
@@ -2762,35 +2762,35 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "Yeni işte ilk gün (1/5) — hoş geldin:",
+            "context": "Yeni işte ilk gün (1/5) - hoş geldin:",
             "question": "Hoş geldin, Jonas! Başladığın için mutlu musun?",
             "keyHint": "Jonas **sebebini** söylüyor → **sebep bağlacını** seç.",
             "prompt": "Doğru bağlacı seç:",
             "feedback": "Doğru! **fordi** (çünkü) sebebi belirtir."
           },
           {
-            "context": "Yeni işte ilk gün (2/5) — bekleyişten sonra:",
+            "context": "Yeni işte ilk gün (2/5) - bekleyişten sonra:",
             "question": "İşe alım süreci de biraz zaman aldı, değil mi?",
             "keyHint": "Jonas **uzun bir bekleyişten sonra** rahatlama ifade ediyor → **zaman zarfını** seç.",
             "prompt": "Doğru zaman zarfını seç:",
             "feedback": "Doğru! **endelig** (sonunda) bekleyiş sonrası rahatlamayı vurgular."
           },
           {
-            "context": "Yeni işte ilk gün (3/5) — vardiya planı ve toplantılar:",
+            "context": "Yeni işte ilk gün (3/5) - vardiya planı ve toplantılar:",
             "question": "Vardiya planının üzerinden kısaca geçelim mi?",
             "keyHint": "Düzenli rutinler için *at begynde* fiilinin **şimdiki/geniş zamanı** kullanılır.",
             "prompt": "Doğru şimdiki zaman fiilini seç:",
             "feedback": "Doğru! **begynder** (başlar) *at begynde* fiilinin geniş/şimdiki zamanıdır."
           },
           {
-            "context": "Yeni işte ilk gün (4/5) — birçok yeni şey:",
+            "context": "Yeni işte ilk gün (4/5) - birçok yeni şey:",
             "question": "Sekiz buçukta. Bütün bu yeni şeyleri akılda tutmak mümkün mü?",
             "keyHint": "Jonas belki **bir kez daha** soracak → tekrar bildiren **zaman zarfını** seç.",
             "prompt": "Doğru zarfı seç:",
             "feedback": "Doğru! **igen** (tekrar) bir kez daha anlamına gelir."
           },
           {
-            "context": "Yeni işte ilk gün (5/5) — ofis izlenimi:",
+            "context": "Yeni işte ilk gün (5/5) - ofis izlenimi:",
             "question": "Çekinmeden sor! Buradaki ofisi nasıl buluyorsun?",
             "keyHint": "Ofis gürültüsüz ve sakin → sessiz anlamına gelen **sıfatı** seç.",
             "prompt": "Doğru kelimeyi seç:",
@@ -2835,39 +2835,39 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "Anaokulundan alma (1/5) — gün nasıl geçti:",
+            "context": "Anaokulundan alma (1/5) - gün nasıl geçti:",
             "question": "Merhaba Maja! Bugün Noah için gerçekten çok güzel bir gün oldu.",
             "keyHint": "Noah bu sabah günü dört gözle bekledi (**geçmiş zaman** + dönüşlü zamir).",
             "prompt": "Doğru geçmiş zaman biçimini seç:",
             "feedback": "Doğru! **glædede sig** (dört gözle bekledi / çok sevindi) *at glæde sig* fiilinin geçmiş zamanıdır."
           },
           {
-            "context": "Anaokulundan alma (2/5) — dışarıda oyun alanında:",
+            "context": "Anaokulundan alma (2/5) - dışarıda oyun alanında:",
             "question": "Dışarıda oyun alanında diğer çocuklarla çok güzel oynadı.",
             "keyHint": "İki şey **aynı anda** oldu → eşzamanlılık bağlacını seç.",
             "prompt": "Doğru bağlacı seç:",
             "feedback": "Doğru! **mens** (-iken) aynı anda olan iki eylemi bağlar."
           },
           {
-            "context": "Anaokulundan alma (3/5) — hafta sonu planları:",
+            "context": "Anaokulundan alma (3/5) - hafta sonu planları:",
             "question": "Hafta sonu özel bir planınız var mı?",
             "keyHint": "*hans* (onun) kelimesinden sonra *gammel* sıfatının doğru halini seç.",
             "prompt": "Doğru sıfat biçimini seç:",
             "feedback": "Doğru! **gammel** (yaşlı) *hans* sonrasında **gamle** şeklinde kısalır."
           },
           {
-            "context": "Anaokulundan alma (4/5) — babaannede:",
+            "context": "Anaokulundan alma (4/5) - babaannede:",
             "question": "Buna çok sevinecek!",
             "keyHint": "%0 (*altid* kelimesinin zıttı) → olumsuz **zaman zarfını** seç.",
             "prompt": "Doğru zaman zarfını seç:",
             "feedback": "Doğru! **aldrig** (asla) ⟷ **altid** (her zaman)."
           },
           {
-            "context": "Anaokulundan alma (5/5) — veda ve teşekkür:",
+            "context": "Anaokulundan alma (5/5) - veda ve teşekkür:",
             "question": "Yağmur yağarsa pazartesi günü yağmurluk getirmeyi unutma.",
             "keyHint": "*billeder* **çoğul** → *dejlig* sıfatının doğru halini seç.",
             "prompt": "Doğru sıfatı seç:",
-            "feedback": "Doğru! **dejlige** (harika — çoğul **-e** alır) **billeder** (fotoğraflar) ile uyumludur."
+            "feedback": "Doğru! **dejlige** (harika - çoğul **-e** alır) **billeder** (fotoğraflar) ile uyumludur."
           }
         ],
         "personal": {
@@ -2908,35 +2908,35 @@ export const grantraeetNutidenG1 = {
         },
         "dialogs": [
           {
-            "context": "Avluda bir komşuyla pratik sohbet (1/5) — tavan arasını toplama:",
+            "context": "Avluda bir komşuyla pratik sohbet (1/5) - tavan arasını toplama:",
             "question": "Merhaba Omar, tavan arasını mı topluyorsun?",
             "keyHint": "Omar **gerçekten / aslında** zamanı geldiğini kabul ediyor → **tutum zarfını** seç.",
             "prompt": "Doğru zarfı seç:",
             "feedback": "Doğru! **faktisk** (aslında / gerçekten) doğal bir nüans katar."
           },
           {
-            "context": "Avluda pratik sohbet (2/5) — büyük atıklar hakkında:",
+            "context": "Avluda pratik sohbet (2/5) - büyük atıklar hakkında:",
             "question": "Büyük atık toplama aracının ne zaman gelip alacağını biliyor musun?",
             "keyHint": "Bir **dönüm noktasına** (Perşembe) kadar geçen süre → **zaman bağlacını** seç.",
             "prompt": "Doğru bağlacı seç:",
             "feedback": "Doğru! **indtil** (-e kadar) bitiş noktasını belirtir."
           },
           {
-            "context": "Avluda pratik sohbet (3/5) — bir kutu için yardım:",
+            "context": "Avluda pratik sohbet (3/5) - bir kutu için yardım:",
             "question": "O büyük kutu için yardıma ihtiyacın var mı?",
             "keyHint": "Merdivenden aşağıya doğru **hareket** (kısa biçim = hareket) → **yön zarfını** seç.",
             "prompt": "Doğru yön zarfını seç:",
-            "feedback": "Doğru! **ned** (aşağıya — hareket) ile **nede** (aşağıda — sabit konum) farkı."
+            "feedback": "Doğru! **ned** (aşağıya - hareket) ile **nede** (aşağıda - sabit konum) farkı."
           },
           {
-            "context": "Avluda pratik sohbet (4/5) — ne zaman bitecek?",
+            "context": "Avluda pratik sohbet (4/5) - ne zaman bitecek?",
             "question": "Elbette! Bugün bitirebilecek misin?",
             "keyHint": "Omar muhtemelen bitireceğini tahmin ediyor → **tutum zarfını** seç.",
             "prompt": "Doğru zarfı seç:",
             "feedback": "Doğru! **sikkert** (muhtemelen / kesinlikle) olası bir tahmini ifade eder."
           },
           {
-            "context": "Avluda pratik sohbet (5/5) — kutuyu nereye koyalım?",
+            "context": "Avluda pratik sohbet (5/5) - kutuyu nereye koyalım?",
             "question": "Kutuyu nereye koyalım?",
             "keyHint": "Belirli bir noktaya (konteynere) **doğru hareket** → **yön ifadesini** seç.",
             "prompt": "Doğru ifadeyi seç:",

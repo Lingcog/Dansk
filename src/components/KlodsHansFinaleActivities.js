@@ -55,7 +55,7 @@ export function renderKlodsHansFinaleActivities(container, options = {}) {
         <button type="button" class="kh-finale-nav-btn ${currentActivity === 'indre_liv' ? 'active' : ''}" data-act="indre_liv">
             <span class="kh-act-icon">🎭</span>
             <span class="kh-act-title">${isEn ? '1. Inner Life of Characters' : '1. Karakterernes indre liv'}</span>
-            <span class="kh-act-tag">${isEn ? 'Adjectives & Traits' : 'Adjektiver & Udtryk'}</span>
+            <span class="kh-act-tag">${isEn ? 'Adjectives & Traits' : 'Adjektiver & udtryk'}</span>
         </button>
         <button type="button" class="kh-finale-nav-btn ${currentActivity === 'speeddating' ? 'active' : ''}" data-act="speeddating">
             <span class="kh-act-icon">💬</span>

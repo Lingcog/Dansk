@@ -851,7 +851,7 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
     });
     viewContainer.appendChild(switcher);
 
-    // Hero Header (skåret ind til benet — info står kun én gang)
+    // Hero Header (skåret ind til benet - info står kun én gang)
     const hero = document.createElement('div');
     hero.className = 'jt-hero';
     hero.innerHTML = `
@@ -1002,7 +1002,7 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
             title: t.items.kraemmerhus.title,
             vocab: 'et kræmmerhus · en hank · en skavank · grangiv’lig · kogleri',
             desc: t.items.kraemmerhus.desc,
-            saetning: 'Kræmmerhuset med nødder ligner ægte kogler — rent kogleri!',
+            saetning: 'Kræmmerhuset med nødder ligner ægte kogler - rent kogleri!',
             x: 52, y: 72
         },
         {
@@ -1255,7 +1255,7 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
                 ${[0, 1, 2, 3].map(i => `
                     <div class="jt-qslot" data-sp-rm="${i}" style="cursor:pointer; border-style:${sangPuzPlaced[i] ? 'solid' : 'dashed'}; border-color:${sangPuzPlaced[i] ? slotHex[i] : 'rgba(148,163,184,0.3)'};">
                         <span class="jt-qslot-q" style="color:${slotHex[i]};" ${dirAttr}>${i + 1}. ${puz.slots[i]}</span>
-                        <span class="${sangPuzPlaced[i] ? 'jt-qslot-val' : 'jt-qslot-empty'}">${sangPuzPlaced[i] || '—'}</span>
+                        <span class="${sangPuzPlaced[i] ? 'jt-qslot-val' : 'jt-qslot-empty'}">${sangPuzPlaced[i] || '-'}</span>
                     </div>
                 `).join('')}
             </div>
@@ -1676,7 +1676,7 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
                     chips: ['Når det er koldt udenfor, drikker jeg helst', 'På en mørk decemberaften elsker jeg', 'I vintermånederne laver jeg gerne', 'Efter en kold gåtur vil jeg gerne have', 'Sammen med venner nyder jeg ofte']
                 },
                 {
-                    label: 'Mad & Drikke',
+                    label: 'Mad & drikke',
                     color: '2',
                     chips: ['varm te med citron eller krydderier', 'en stor kop kaffe eller varm kakao', 'hjemmelavet suppe og frisk brød', 'lune æbleskiver og pebernødder', 'risengrød med kanel og smør', 'varm mad fra mit eget hjemland']
                 },
@@ -1730,7 +1730,7 @@ export function renderSangJuletraeetPyntView(container, navigateFn, extraData = 
                     chips: ['I december synes jeg, at mørket', 'Når dagene er korte i Danmark, bliver jeg', 'Jeg har lagt mærke til, at danskerne', 'Lige efter den 21. december glæder jeg mig over, at', 'Om vinteren har jeg ekstra meget brug for']
                 },
                 {
-                    label: 'Mørke & Lys',
+                    label: 'Mørke & lys',
                     color: '2',
                     chips: ['kan føles lidt tungt om eftermiddagen', 'tænder stearinlys og lyskæder overalt', 'det langsomt lysner dag for dag', 'solen kigger frem fra sit skjul', 'frisk luft og dagslys midt på dagen', 'træt tidligere end om sommeren']
                 },

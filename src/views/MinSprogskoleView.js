@@ -41,7 +41,7 @@ function speakDanish(text, rate = 0.88) {
 function normalizeDa(str) {
     return (str || '')
         .toLowerCase()
-        .replace(/[.,!?;:»«"()–—-]/g, ' ')
+        .replace(/[.,!?;:»«"()–\-]/g, ' ')
         .replace(/\s+/g, ' ')
         .trim();
 }
@@ -216,7 +216,7 @@ const STEP_BUILDER = {
 };
 
 // ============================================================================
-// 6. FANE 5: SKRIVEHJÆLP — 6 MINDMAP-SCENARIER (MED ORDSTILLING-FARVEKODER)
+// 6. FANE 5: SKRIVEHJÆLP - 6 MINDMAP-SCENARIER (MED ORDSTILLING-FARVEKODER)
 // ============================================================================
 const SKRIVE_SCENARIOS = {
     sprogskole_by: {
@@ -438,7 +438,7 @@ const DEL2_QUESTIONS = [
             { text: 'I pausen kører jeg te.', correct: false },
             { text: 'I pausen drikker jeg te.', correct: true }
         ],
-        tip: 'Til te, kaffe og vand bruger vi verbet "drikker" — ikke "spiser".'
+        tip: 'Til te, kaffe og vand bruger vi verbet "drikker" - ikke "spiser".'
     },
     {
         examinerQ: 'Hvem drikker du kaffe med i pausen?',
@@ -478,11 +478,11 @@ const DEL2_QUESTIONS = [
     }
 ];
 
-const AI_EXAM_PROMPT = `Du er en venlig og tålmodig dansk-eksaminator til mundtlig prøve (A1/A2 — DU1/DU2).
+const AI_EXAM_PROMPT = `Du er en venlig og tålmodig dansk-eksaminator til mundtlig prøve (A1/A2 - DU1/DU2).
 Emnet er "Min sprogskole" med de 6 punkter: 1) sprogskole / by, 2) dage / tid, 3) kursister / lærer, 4) aktiviteter, 5) pauser, 6) transport til sprogskolen.
 
 Start med at byde mig velkommen på enkelt dansk og bed mig fortælle om min sprogskole (Del 1).
-Når jeg har fortalt om min sprogskole, skal du stille 4–5 korte, venlige opfølgende spørgsmål ét ad gangen (Del 2) — fx om hvad der er lettest/sværest, hvordan jeg øver dansk hjemme, og hvad mine planer er bagefter.
+Når jeg har fortalt om min sprogskole, skal du stille 4–5 korte, venlige opfølgende spørgsmål ét ad gangen (Del 2) - fx om hvad der er lettest/sværest, hvordan jeg øver dansk hjemme, og hvad mine planer er bagefter.
 Brug korte, klare A1/A2-sætninger og giv kun blide sprogtips helt til sidst.`;
 
 function injectStyles() {
@@ -1035,7 +1035,7 @@ export function renderMinSprogskoleView(container, navigateFn, extraData = {}) {
                 if (detFeedback?.ok) return;
                 if (w.id === m.wordId) {
                     detScore++;
-                    detFeedback = { ok: true, msg: `${targetWord.word} — ${msT(`w_${targetWord.id}_s`, 'da')}` };
+                    detFeedback = { ok: true, msg: `${targetWord.word} - ${msT(`w_${targetWord.id}_s`, 'da')}` };
                     speakDanish(targetWord.word);
                 } else {
                     detFeedback = { ok: false, msg: `Det var nr. ${w.num} (${w.word}). Prøv et andet tal i samme kategori.` };
@@ -1064,7 +1064,7 @@ export function renderMinSprogskoleView(container, navigateFn, extraData = {}) {
     }
 
     // ========================================================================
-    // FANE 3: KERNE-GRAMMATIK (PRÆPOSITIONER I SKOLEHVERDAGEN — A, B, C)
+    // FANE 3: KERNE-GRAMMATIK (PRÆPOSITIONER I SKOLEHVERDAGEN - A, B, C)
     // ========================================================================
     function renderTab3(lang, rtlAttr) {
         const card = document.createElement('div');
@@ -1153,7 +1153,7 @@ export function renderMinSprogskoleView(container, navigateFn, extraData = {}) {
                 ${[0, 1, 2, 3].map(i => `
                     <div class="ms-slot" data-rm-slot="${i}" style="border-color:${puzPlaced[i] ? slotColors[i] : 'rgba(203,213,225,0.22)'};">
                         <span style="font-size:0.68rem; font-weight:800; color:${slotColors[i]}; margin-bottom:0.18rem;">${escapeHtml(slotLabels[i])}</span>
-                        <span style="font-size:0.9rem; font-weight:800; color:#ffffff;">${puzPlaced[i] || '—'}</span>
+                        <span style="font-size:0.9rem; font-weight:800; color:#ffffff;">${puzPlaced[i] || '-'}</span>
                     </div>
                 `).join('')}
             </div>
@@ -1168,7 +1168,7 @@ export function renderMinSprogskoleView(container, navigateFn, extraData = {}) {
                 ${puzStatus === 'ok' ? `<button type="button" class="ms-btn-ghost" id="ms-puz-listen">${SVG_SPEAK}<span>${escapeHtml(msT('f4_listen', lang))}</span></button>` : ''}
                 ${puzStatus === 'ok' ? `<button type="button" class="ms-btn-primary" id="ms-puz-next" style="margin-left:auto;">${escapeHtml(msT('f4_next', lang))}</button>` : ''}
             </div>
-            ${puzStatus ? `<div style="margin-top:0.7rem; font-size:0.88rem; font-weight:700; color:${puzStatus === 'ok' ? '#4ade80' : '#f87171'};">${puzStatus === 'ok' ? puz.target.join(' ') + '.' : 'Prøv at bytte rundt på brikkerne — husk verbet på Plads 2!'}</div>` : ''}
+            ${puzStatus ? `<div style="margin-top:0.7rem; font-size:0.88rem; font-weight:700; color:${puzStatus === 'ok' ? '#4ade80' : '#f87171'};">${puzStatus === 'ok' ? puz.target.join(' ') + '.' : 'Prøv at bytte rundt på brikkerne - husk verbet på Plads 2!'}</div>` : ''}
         `;
         cardA.querySelectorAll('[data-puz-w]').forEach(btn => {
             btn.onclick = () => {
@@ -1439,7 +1439,7 @@ export function renderMinSprogskoleView(container, navigateFn, extraData = {}) {
     }
 
     // ========================================================================
-    // FANE 6: MINDMAP (DEL 1) — BRO FRA FANE 5 + STIKORD + EKSPORT TIL FANE 7
+    // FANE 6: MINDMAP (DEL 1) - BRO FRA FANE 5 + STIKORD + EKSPORT TIL FANE 7
     // ========================================================================
     function renderTab6(lang, rtlAttr) {
         const card = document.createElement('div');
@@ -1569,7 +1569,7 @@ export function renderMinSprogskoleView(container, navigateFn, extraData = {}) {
         };
         recognition.onerror = () => {
             listeningIdx = null;
-            udtaleErr[idx] = 'Kunne ikke høre noget — prøv at trykke Tal nu igen.';
+            udtaleErr[idx] = 'Kunne ikke høre noget - prøv at trykke Tal nu igen.';
             render();
         };
         recognition.onend = () => {
@@ -1673,7 +1673,7 @@ export function renderMinSprogskoleView(container, navigateFn, extraData = {}) {
     }
 
     // ========================================================================
-    // FANE 8: SPØRGSMÅL (DEL 2) — 12 VERBUM-KONTRAST OPGAVER + AI-EKSAMINATOR
+    // FANE 8: SPØRGSMÅL (DEL 2) - 12 VERBUM-KONTRAST OPGAVER + AI-EKSAMINATOR
     // ========================================================================
     function renderTab8(lang, rtlAttr) {
         const modeBar = document.createElement('div');

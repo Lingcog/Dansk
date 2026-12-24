@@ -22,7 +22,7 @@ export function renderDialogerSygdomJobView(container, navigateFn) {
     title.style.alignItems = 'center';
     title.style.justifyContent = 'center';
     title.style.gap = '0.55rem';
-    title.innerHTML = `${monoIconSvg('stethoscope', 26)} <span>${isEn ? 'Illness & Job' : 'Sygdom & job'}</span>`;
+    title.innerHTML = `${monoIconSvg('stethoscope', 26)} <span>${isEn ? 'Illness & job' : 'Sygdom & job'}</span>`;
     viewContainer.appendChild(title);
 
     const subtitle = document.createElement('p');

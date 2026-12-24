@@ -234,12 +234,12 @@ export function renderVanskeligeLydeUkrainskView(container, navigateFn, extraDat
             id: 'bloedt_d',
             badge: 'Фокус 1',
             titleDa: '1. Blødt d – "Ånde på brillerne"',
-            titleUk: '1. М’яке данське d — «дихання на окуляри»',
+            titleUk: '1. М’яке данське d - «дихання на окуляри»',
             descDa: 'Ukrainsk har kun hårdt [д]. Dansk blødt d (brød, mad, gade) er IKKE et hårdt d og heller ikke engelsk th mellem tænderne. Læg tungespidsen fladt mod bagsiden af undertænderne og pust lunt ud.',
-            descUk: 'В українській мові є лише тверде [д] (як у слові «дім»). Данське м’яке <strong>d</strong> (<em>mad, brød, gade</em>) — це НЕ тверде [д] і НЕ англійське міжзубне «th». Покладіть кінчик язика рівно за нижні зуби і тепло видихніть, ніби грієте скельця окулярів перед тим, як їх протерти!',
+            descUk: 'В українській мові є лише тверде [д] (як у слові «дім»). Данське м’яке <strong>d</strong> (<em>mad, brød, gade</em>) - це НЕ тверде [д] і НЕ англійське міжзубне «th». Покладіть кінчик язика рівно за нижні зуби і тепло видихніть, ніби грієте скельця окулярів перед тим, як їх протерти!',
             optA: { label: '🇩🇰 М’яке d (brød, mad)', ex: 'brød, mad, gade', words: ['brød', 'mad', 'sød', 'gade'] },
-            optB: { label: '🇺🇦 Пастка: тверде [д] / англ. [th]', ex: 'dag, dør (попереду — тверде!)', words: ['dag', 'dør', 'dansk'] },
-            trickUk: '<strong>Золоте правило:</strong> На початку слова (<em><strong>d</strong>ag</em>) літера d звучить твердо, майже як українське «д». А в середині та кінці (<em>ma<strong>d</strong>, brø<strong>d</strong></em>) — розслабте язик за нижніми зубами і просто тепло видихніть, не перекриваючи повітря!',
+            optB: { label: '🇺🇦 Пастка: тверде [д] / англ. [th]', ex: 'dag, dør (попереду - тверде!)', words: ['dag', 'dør', 'dansk'] },
+            trickUk: '<strong>Золоте правило:</strong> На початку слова (<em><strong>d</strong>ag</em>) літера d звучить твердо, майже як українське «д». А в середині та кінці (<em>ma<strong>d</strong>, brø<strong>d</strong></em>) - розслабте язик за нижніми зубами і просто тепло видихніть, не перекриваючи повітря!',
             diagTitleA: 'М’яке d (наприкінці слова: mad, brød)',
             diagTitleB: 'Пастка: тверде українське [д] блокує повітря',
             diagSvg: (isTargetA) => isTargetA ? `
@@ -256,7 +256,7 @@ export function renderVanskeligeLydeUkrainskView(container, navigateFn, extraDat
                     <rect x="64" y="66" width="8" height="16" rx="2" fill="#e2e8f0"/>
                     <path d="M 155 110 Q 112 95 72 78" fill="none" stroke="#ef4444" stroke-width="7" stroke-linecap="round"/>
                     <line x1="56" y1="68" x2="56" y2="95" stroke="#fde047" stroke-width="3"/>
-                    <text x="20" y="48" fill="#fca5a5" font-size="11" font-weight="bold">Язик б’є вгору [д] — занадто твердо!</text>
+                    <text x="20" y="48" fill="#fca5a5" font-size="11" font-weight="bold">Язик б’є вгору [д] - занадто твердо!</text>
                 </svg>`,
             minimalPairs: [
                 { a: 'mad', b: 'mat', meanA: 'їжа (м’яке d)', meanB: 'матовий / тьмяний (тверде t)', ctxA: 'Vi laver mad i køkkenet.', ctxB: 'Farven er helt mat.' },
@@ -273,9 +273,9 @@ export function renderVanskeligeLydeUkrainskView(container, navigateFn, extraDat
             id: 'p_t_k_pust',
             badge: 'Фокус 2',
             titleDa: '2. P / T / K med kraftigt pust vs. B / D / G',
-            titleUk: '2. Придихові P / T / K проти B / D / G — «тест із папірцем»',
+            titleUk: '2. Придихові P / T / K проти B / D / G - «тест із папірцем»',
             descDa: 'Ukrainske п, т, к har næsten intet pust (ligesom danske b, d, g). Derfor hører danskere ukrainsk "pære / tale / kaffe" som "bære / dale / gaffe"! Hold et papir foran munden: P, T, K skal få papiret til at flyve.',
-            descUk: 'В українській мові звуки <strong>п, т, к</strong> вимовляються без сильного видиху! Для данського вуха українські «п, т, к» звучать точнісінько як данські <strong>b, d, g</strong> — тому <em>kaffe</em> чується як <em>gaffe</em>, а <em>pære</em> як <em>bære</em>. Тримайте аркуш паперу перед ротом: на <strong>p, t, k</strong> папірець має різко відхилитися від пориву повітря!',
+            descUk: 'В українській мові звуки <strong>п, т, к</strong> вимовляються без сильного видиху! Для данського вуха українські «п, т, к» звучать точнісінько як данські <strong>b, d, g</strong> - тому <em>kaffe</em> чується як <em>gaffe</em>, а <em>pære</em> як <em>bære</em>. Тримайте аркуш паперу перед ротом: на <strong>p, t, k</strong> папірець має різко відхилитися від пориву повітря!',
             optA: { label: '💨 Сильний видих: P, T, K', ex: 'pære, tale, kaffe', words: ['pære', 'penge', 'tale', 'kaffe'] },
             optB: { label: '🤫 Спокійно без видиху: B, D, G', ex: 'bære, dale, gade', words: ['bære', 'benge', 'dale', 'gade'] },
             trickUk: '<strong>Лайфхак із папірцем:</strong> Поставте долоню або тонкий папірець за 3 см від губ. Коли кажете <em><strong>p</strong>enge, <strong>t</strong>og, <strong>k</strong>old</em>, відчуйте різкий поштовх повітря («п-х», «т-х», «к-х»)!',
@@ -294,7 +294,7 @@ export function renderVanskeligeLydeUkrainskView(container, navigateFn, extraDat
                     <circle cx="80" cy="82" r="22" fill="none" stroke="#475569" stroke-width="3"/>
                     <ellipse cx="56" cy="84" rx="7" ry="5" fill="#38bdf8"/>
                     <line x1="16" y1="45" x2="16" y2="120" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
-                    <text x="108" y="75" fill="#7dd3fc" font-size="11" font-weight="bold">Без видиху — папір нерухомий</text>
+                    <text x="108" y="75" fill="#7dd3fc" font-size="11" font-weight="bold">Без видиху - папір нерухомий</text>
                     <text x="108" y="95" fill="#cbd5e1" font-size="11">bære • dale • gaffe</text>
                 </svg>`,
             minimalPairs: [
@@ -312,14 +312,14 @@ export function renderVanskeligeLydeUkrainskView(container, navigateFn, extraDat
             id: 'dansk_r',
             badge: 'Фокус 3',
             titleDa: '3. Dansk R – Kragen i halsen & smeltet slut-r',
-            titleUk: '3. Данське горлове R — без українського вібруючого «р»',
+            titleUk: '3. Данське горлове R - без українського вібруючого «р»',
             descDa: 'Ukrainsk ruller med tungespidsen [р]. Dansk R dannes langt tilbage i halsen (som en blid krage – tæt ved ukrainsk blødt г, uden spidsrul!), og i udlyd (mor, bror) smelter R helt sammen til en vokal.',
             descUk: 'В українській мові звук «р» вимагає вібрації кінчика язика попереду. У данській мові <strong>переднє R</strong> (<em>rød, ris</em>) утворюється глибоко в горлі (схоже на м’яке полоскання горла або легку вібрацію біля кореня язика, як глибоке українське «г» без участі кінчика язика!). А в кінці слова (<em>mor, spiser</em>) R взагалі перетворюється на м’який голосний звук!',
             optA: { label: '🦅 R попереду (в горлі: rød, ris)', ex: 'rød, ris, ret', words: ['rød', 'ris', 'ret', 'rugbrød'] },
             optB: { label: '🌊 R у кінці (розчиняється: mor, spiser)', ex: 'mor, bror, spiser', words: ['mor', 'bror', 'spiser', 'lærer'] },
             trickUk: '<strong>Підказка для українців:</strong> Опустіть кінчик язика вниз і зафіксуйте його біля нижніх зубів, щоб він не міг затремтіти як «р». Звук має народжуватися глибоко в горлі! А в слові <em>spise<strong>r</strong></em> просто розслаблено відкрийте рот наприкінці.',
             diagTitleA: 'Переднє R: вібрація в глибині горла (кінчик язика лежить нерухомо)',
-            diagTitleB: 'Кінцеве R: без приголосного — перетворюється на плавний голосний',
+            diagTitleB: 'Кінцеве R: без приголосного - перетворюється на плавний голосний',
             diagSvg: (isTargetA) => isTargetA ? `
                 <svg viewBox="0 0 240 155" width="100%" height="155">
                     <path d="M 45 28 Q 95 16 145 28 Q 180 48 185 120" fill="none" stroke="#475569" stroke-width="3"/>
@@ -352,7 +352,7 @@ export function renderVanskeligeLydeUkrainskView(container, navigateFn, extraDat
             descUk: 'В українській мові немає округлених передніх голосних <strong>y</strong> і <strong>ø</strong>. Часто трапляються дві помилки: 1) вимова стає плоскою (<em>lys</em> перетворюється на ім’я <em>Lis</em>), або 2) перед <strong>y</strong> мимоволі з’являється звук «й», як в українському «ю»! Секрет: скажіть чисте «і», зафіксуйте язик і міцно витягніть губи вперед, як для поцілунку!',
             optA: { label: '💋 Губи вперед трубочкою: Y, Ø', ex: 'lys, ny, brød, dør', words: ['lys', 'ny', 'brød', 'dør'] },
             optB: { label: '😊 Широка посмішка: I, E', ex: 'Lis, ni, bred, der', words: ['lis', 'ni', 'bred', 'der'] },
-            trickUk: '<strong>Подвійна вправа:</strong> Скажіть довге українське «і-і-і» і, не рухаючи язиком, витягніть губи в щільне колечко вперед — вийде данське <strong>Y</strong>! Те саме зробіть від звука «е-е-е» — отримаєте чисте данське <strong>Ø</strong>!',
+            trickUk: '<strong>Подвійна вправа:</strong> Скажіть довге українське «і-і-і» і, не рухаючи язиком, витягніть губи в щільне колечко вперед - вийде данське <strong>Y</strong>! Те саме зробіть від звука «е-е-е» - отримаєте чисте данське <strong>Ø</strong>!',
             diagTitleA: 'Y & Ø: язик попереду, губи щільно витягнуті вперед (без «й»!)',
             diagTitleB: 'I & E: губи розтягнуті в широкій посмішці',
             diagSvg: (isTargetA) => isTargetA ? `
@@ -383,11 +383,11 @@ export function renderVanskeligeLydeUkrainskView(container, navigateFn, extraDat
             badge: 'Фокус 5',
             titleDa: '5. Let pustet H & rent næse-NG (intet ekstra g/k)',
             titleUk: '5. Легкий видих H (не «х») та носове NG (без твердого «г/к»)',
-            descDa: 'Ukrainsk bruger ofte skrabende х [x] eller stemt г [ɦ] i stedet for et let dansk h-pust. Og i "lang, seng, sprogundervisning" er ng én blød næselyd — sig IKKE "-g" eller "-k" til sidst!',
-            descUk: 'В українській мові літеру <strong>h</strong> часто замінюють грубим звуком «х» або дзвінким «г», але данське <strong>h</strong> (<em>hej, hus</em>) — це просто беззвучний легкий видих повітря, ніби дмухаєте на пушинку! А буквосполучення <strong>ng</strong> (<em>lang, seng, ting</em>) дає один чистий носовий звук — у жодному разі не додавайте наприкінці тверде «г» або «к»!',
+            descDa: 'Ukrainsk bruger ofte skrabende х [x] eller stemt г [ɦ] i stedet for et let dansk h-pust. Og i "lang, seng, sprogundervisning" er ng én blød næselyd - sig IKKE "-g" eller "-k" til sidst!',
+            descUk: 'В українській мові літеру <strong>h</strong> часто замінюють грубим звуком «х» або дзвінким «г», але данське <strong>h</strong> (<em>hej, hus</em>) - це просто беззвучний легкий видих повітря, ніби дмухаєте на пушинку! А буквосполучення <strong>ng</strong> (<em>lang, seng, ting</em>) дає один чистий носовий звук - у жодному разі не додавайте наприкінці тверде «г» або «к»!',
             optA: { label: '🌬️ Чистий видих H (hej, hus)', ex: 'hej, hus, hue, have', words: ['hej', 'hus', 'hue', 'have'] },
             optB: { label: '👃 М’яке носове NG (lang, seng)', ex: 'lang, seng, ting, mange', words: ['lang', 'seng', 'ting', 'mange'] },
-            trickUk: '<strong>Перевірка на помилку:</strong> Прочитайте <em>la<strong>ng</strong></em>, опустивши кінчик язика вниз і піднявши лише спинку язика до м’якого піднебіння, випускаючи звук через ніс — звук просто плавно завмирає в носі, без клацання «г» або «к»!',
+            trickUk: '<strong>Перевірка на помилку:</strong> Прочитайте <em>la<strong>ng</strong></em>, опустивши кінчик язика вниз і піднявши лише спинку язика до м’якого піднебіння, випускаючи звук через ніс - звук просто плавно завмирає в носі, без клацання «г» або «к»!',
             diagTitleA: 'H: теплий легкий видих без тертя (не українське «х»)',
             diagTitleB: 'NG: один цілісний звук у ніс (без -g/-k у кінці!)',
             diagSvg: (isTargetA) => isTargetA ? `
@@ -490,7 +490,7 @@ export function renderVanskeligeLydeUkrainskView(container, navigateFn, extraDat
         hero.innerHTML = `
             <div class="vlu-hero-kicker">${isDa ? '🇺🇦 Фонетичний тренажер для українців • Крок 2 (Trin 2)' : '🇺🇦 Фонетичний тренажер для українців • Крок 2'}</div>
             <h1>${modData.titleUk}</h1>
-            <p>${isDa ? `${modData.titleDa} — ` : ''}порівняння артикуляції, аудіо-контрасти та практика вимови</p>
+            <p>${isDa ? `${modData.titleDa} - ` : ''}порівняння артикуляції, аудіо-контрасти та практика вимови</p>
         `;
         viewContainer.appendChild(hero);
 
@@ -609,7 +609,7 @@ export function renderVanskeligeLydeUkrainskView(container, navigateFn, extraDat
                 const ok = pick === pair._target;
                 if (ok) pairScore++;
                 fbEl.innerHTML = `<div style="padding:0.75rem; border-radius:10px; font-weight:800; background:${ok ? 'rgba(34,197,94,0.2)' : 'rgba(239,68,68,0.2)'}; color:${ok ? '#4ade80' : '#f87171'};">
-                    ${ok ? `🎉 Правильно! Це слово "${targetWord}".` : `❌ Не зовсім — правильне слово: "${targetWord}".`}
+                    ${ok ? `🎉 Правильно! Це слово "${targetWord}".` : `❌ Не зовсім - правильне слово: "${targetWord}".`}
                 </div>`;
                 playAudio(targetWord, 0.75);
             }

@@ -1073,9 +1073,9 @@ export function renderOrdstillingIntroView(container, navigateFn, extraData = {}
                 const optBtn = document.createElement('button');
                 optBtn.className = `chip-btn ${selections[catIdx] === opt ? 'selected' : ''}`;
                 optBtn.dataset.val = opt;
-                const displayLabel = opt === "" ? (getTranslation('part2_adv_no_obj') || "— (intet objekt)") : opt;
+                const displayLabel = opt === "" ? (getTranslation('part2_adv_no_obj') || "- (intet objekt)") : opt;
                 optBtn.textContent = displayLabel;
-                const lookupKey = opt === "" ? "— (intet objekt)" : opt;
+                const lookupKey = opt === "" ? "- (intet objekt)" : opt;
                 const wordTrans = ordstillingPart2BuilderWordTranslations[getLang()]?.[lookupKey];
                 if (wordTrans && getLang() !== 'da') {
                     optBtn.title = wordTrans;
@@ -3366,7 +3366,7 @@ export function renderOrdstillingIntroView(container, navigateFn, extraData = {}
             .puzzle-slot.slot6-gray .slot-role { color: #94a3b8; }
             .puzzle-slot.slot6-gray.filled { border-color: #94a3b8; }
 
-            /* Modifier Explanation Card & Adverb Switcher */
+            /* Modifier Explanation Card & adverb Switcher */
             .modifier-explanation-card {
                 background: rgba(2, 132, 199, 0.08);
                 border: 2px solid rgba(2, 132, 199, 0.35);

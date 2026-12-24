@@ -1,5 +1,5 @@
 /**
- * Oversættelser til Samtalehjælp (PD2 mundtlig) — Sproggruppe 2:
+ * Oversættelser til Samtalehjælp (PD2 mundtlig) - Sproggruppe 2:
  * tr (Tyrkisk), ar (Arabisk), fa (Persisk/Farsi), ku (Kurdisk Kurmanji).
  * Indeholder nøjagtig de samme nøgler som SAMTALEHJAELP_DA.
  */
@@ -42,7 +42,7 @@ export const SAMTALEHJAELP_G2 = {
         rev_q3_title: '3. Nüans ve ayrıntılar',
         rev_q3_text: 'En az bir ek ayrıntıyla genişlettin mi (ör. "som/der", "samtidig" veya "på den ene side / på den anden side")?',
         rev_q4_title: '4. Zaman (şimdiki/geniş zaman vs. geçmiş zaman)',
-        rev_q4_text: 'Resim betimlemesi ve görüşler için şimdiki/geniş zaman — kendi çocukluğunu anlatıyorsan geçmiş zaman kullanıyor musun?',
+        rev_q4_text: 'Resim betimlemesi ve görüşler için şimdiki/geniş zaman - kendi çocukluğunu anlatıyorsan geçmiş zaman kullanıyor musun?',
         rev_q5_title: '5. Yanıtı sesli söyle',
         rev_q5_text: '"Tüm yanıtı dinle" düğmesine bas, ardından ekrana bakmadan tüm yanıtı sesli söylemeyi dene.',
 
@@ -63,10 +63,10 @@ export const SAMTALEHJAELP_G2 = {
         hint_erfaring_1_text: 'Bugünkü çocuklarından bahsediyorsan şimdiki zaman ("spiller", "går til") kullan. Çocukluğundan bahsediyorsan geçmiş zaman ("spillede", "lavede") kullan.',
         hint_erfaring_1_link: 'Geçmiş zaman vs. şimdiki zaman çalış →',
         hint_erfaring_2_title: 'Zaman ifadesiyle başla',
-        hint_erfaring_2_text: '"Da jeg var barn spillede jeg ..." ifadesini dene — böylece hem geçmiş zamanı hem de sağlam V2 cümle dizilimini gösterirsin.',
+        hint_erfaring_2_text: '"Da jeg var barn spillede jeg ..." ifadesini dene - böylece hem geçmiş zamanı hem de sağlam V2 cümle dizilimini gösterirsin.',
 
         hint_dyn_reason_title: 'Bir gerekçe ekle',
-        hint_dyn_reason_text: 'Bir sonraki cümleni Adım 4\'te ", fordi ..." veya ", men ..." ile genişletmeyi dene — bu, PD2\'de yanıtını güçlendirir.',
+        hint_dyn_reason_text: 'Bir sonraki cümleni Adım 4\'te ", fordi ..." veya ", men ..." ile genişletmeyi dene - bu, PD2\'de yanıtını güçlendirir.',
         hint_dyn_reason_link: 'Bağlaçları çalış →',
         hint_dyn_jeg_title: 'Cümlelerinin başlangıcını çeşitlendir',
         hint_dyn_jeg_text: 'Son iki cümlen "Jeg" ile başlıyor. "Derfor ...", "På den anden side ..." veya "I fritiden ..." gibi bir V2 başlangıcı dene.',
@@ -80,11 +80,11 @@ export const SAMTALEHJAELP_G2 = {
         flow_title: 'Cümleni kur (konuşma eylemi)',
         genre_label: 'Tür seç (PD2):',
         genre_beskriv_label: '1. Resmi betimle',
-        genre_beskriv_tip: 'PD2 Bölüm 2 · Sınav görevlisi sorar: "Vil du godt beskrive situationen på billedet?" — Genel bir bakışla başla; resimde kimlerin olduğunu, ne yaptıklarını ve ortamın/havanın nasıl olduğunu anlat.',
+        genre_beskriv_tip: 'PD2 Bölüm 2 · Sınav görevlisi sorar: "Vil du godt beskrive situationen på billedet?" - Genel bir bakışla başla; resimde kimlerin olduğunu, ne yaptıklarını ve ortamın/havanın nasıl olduğunu anlat.',
         genre_mening_label: '2. Durum hakkındaki görüşünü ifade et (genel soru)',
-        genre_mening_tip: 'PD2 Bölüm 2 · Sınav görevlisi sorar: "Synes du, det er en god idé, at ...? Hvorfor / hvorfor ikke?" — Görüşünü açıkça belirt, "fordi" ile gerekçelendir ve gerekirse "på den ene side / på den anden side" ile nüans kat.',
+        genre_mening_tip: 'PD2 Bölüm 2 · Sınav görevlisi sorar: "Synes du, det er en god idé, at ...? Hvorfor / hvorfor ikke?" - Görüşünü açıkça belirt, "fordi" ile gerekçelendir ve gerekirse "på den ene side / på den anden side" ile nüans kat.',
         genre_erfaring_label: '3. Kendi deneyimlerinden biraz bahset',
-        genre_erfaring_tip: 'PD2 Bölüm 2 · Sınav görevlisi sorar: "Har du selv børn? Hvad laver de i fritiden?" veya "Hvad lavede du selv i fritiden, da du var barn?" — Bugün için şimdiki zamanı, çocukluğun için geçmiş zamanı kullan.',
+        genre_erfaring_tip: 'PD2 Bölüm 2 · Sınav görevlisi sorar: "Har du selv børn? Hvad laver de i fritiden?" veya "Hvad lavede du selv i fritiden, da du var barn?" - Bugün için şimdiki zamanı, çocukluğun için geçmiş zamanı kullan.',
 
         // Speech-act category labels
         cat_overblik: 'Genel bakış / Yer (V2)',
@@ -140,7 +140,7 @@ export const SAMTALEHJAELP_G2 = {
     ar: {
         card_title: 'مساعدة المحادثة',
         page_title: 'مساعدة المحادثة',
-        page_subtitle: 'ابنِ جُمَلًا شفهية وأفعالًا كلامية خطوةً بخطوة بالترتيب الصحيح — لوصف الصورة، والآراء المُعلَّلة، والتجارب الشخصية.',
+        page_subtitle: 'ابنِ جُمَلًا شفهية وأفعالًا كلامية خطوةً بخطوة بالترتيب الصحيح - لوصف الصورة، والآراء المُعلَّلة، والتجارب الشخصية.',
 
         // Top document card ("Dit mundtlige svar")
         doc_title: 'إجابتك الشفهية',
@@ -172,7 +172,7 @@ export const SAMTALEHJAELP_G2 = {
         rev_q3_title: '3. التفصيل الدقيق والتفاصيل',
         rev_q3_text: 'هل أضفت تفصيلًا واحدًا إضافيًا على الأقل (مثلًا "som/der" أو "samtidig" أو "på den ene side / på den anden side")؟',
         rev_q4_title: '4. الزمن (المضارع مقابل الماضي)',
-        rev_q4_text: 'هل تستخدم المضارع لوصف الصورة والآراء — والماضي إذا كنت تحكي عن طفولتك؟',
+        rev_q4_text: 'هل تستخدم المضارع لوصف الصورة والآراء - والماضي إذا كنت تحكي عن طفولتك؟',
         rev_q5_title: '5. قُل الإجابة بصوت عالٍ',
         rev_q5_text: 'اضغط على "استمع إلى الإجابة كاملةً"، ثم جرّب أن تقول الإجابة كلها بصوت عالٍ دون النظر إلى الشاشة.',
 
@@ -193,10 +193,10 @@ export const SAMTALEHJAELP_G2 = {
         hint_erfaring_1_text: 'إذا كنت تحكي عن أطفالك اليوم فاستخدم المضارع ("spiller"، "går til"). وإذا كنت تحكي عن طفولتك فاستخدم الماضي ("spillede"، "lavede").',
         hint_erfaring_1_link: 'تدرّب على الماضي مقابل المضارع ←',
         hint_erfaring_2_title: 'ابدأ بعبارة زمانية',
-        hint_erfaring_2_text: 'جرّب "Da jeg var barn spillede jeg ..." — وبذلك تُظهر زمن الماضي وترتيب V2 الصحيح معًا.',
+        hint_erfaring_2_text: 'جرّب "Da jeg var barn spillede jeg ..." - وبذلك تُظهر زمن الماضي وترتيب V2 الصحيح معًا.',
 
         hint_dyn_reason_title: 'أضف تعليلًا',
-        hint_dyn_reason_text: 'جرّب توسيع جملتك التالية في الخطوة 4 بعبارة ", fordi ..." أو ", men ..." — فهذا يرفع مستوى إجابتك في PD2.',
+        hint_dyn_reason_text: 'جرّب توسيع جملتك التالية في الخطوة 4 بعبارة ", fordi ..." أو ", men ..." - فهذا يرفع مستوى إجابتك في PD2.',
         hint_dyn_reason_link: 'تدرّب على أدوات الربط ←',
         hint_dyn_jeg_title: 'نوّع بداية جملك',
         hint_dyn_jeg_text: 'آخر جملتين لديك تبدآن بـ "Jeg". جرّب بدايةً بقاعدة V2 مثل "Derfor ..." أو "På den anden side ..." أو "I fritiden ...".',
@@ -210,11 +210,11 @@ export const SAMTALEHJAELP_G2 = {
         flow_title: 'ابنِ جملتك (فعل كلامي)',
         genre_label: 'اختر النوع (PD2):',
         genre_beskriv_label: '1. صِف الصورة',
-        genre_beskriv_tip: 'PD2 الجزء 2 · يسأل الممتحن: "Vil du godt beskrive situationen på billedet?" — ابدأ بنظرة عامة، واذكر مَن في الصورة وماذا يفعلون وكيف يبدو الجو العام.',
+        genre_beskriv_tip: 'PD2 الجزء 2 · يسأل الممتحن: "Vil du godt beskrive situationen på billedet?" - ابدأ بنظرة عامة، واذكر مَن في الصورة وماذا يفعلون وكيف يبدو الجو العام.',
         genre_mening_label: '2. عبّر عن رأيك في الموقف (سؤال عام)',
-        genre_mening_tip: 'PD2 الجزء 2 · يسأل الممتحن: "Synes du, det er en god idé, at ...? Hvorfor / hvorfor ikke?" — عبّر عن موقفك بوضوح، وعلّله بـ "fordi"، وأضف توازنًا عند الحاجة بـ "på den ene side / på den anden side".',
+        genre_mening_tip: 'PD2 الجزء 2 · يسأل الممتحن: "Synes du, det er en god idé, at ...? Hvorfor / hvorfor ikke?" - عبّر عن موقفك بوضوح، وعلّله بـ "fordi"، وأضف توازنًا عند الحاجة بـ "på den ene side / på den anden side".',
         genre_erfaring_label: '3. تحدّث قليلًا عن تجاربك الشخصية',
-        genre_erfaring_tip: 'PD2 الجزء 2 · يسأل الممتحن: "Har du selv børn? Hvad laver de i fritiden?" أو "Hvad lavede du selv i fritiden, da du var barn?" — استخدم المضارع لليوم أو الماضي لطفولتك.',
+        genre_erfaring_tip: 'PD2 الجزء 2 · يسأل الممتحن: "Har du selv børn? Hvad laver de i fritiden?" أو "Hvad lavede du selv i fritiden, da du var barn?" - استخدم المضارع لليوم أو الماضي لطفولتك.',
 
         // Speech-act category labels
         cat_overblik: 'نظرة عامة / مكان (V2)',
@@ -270,7 +270,7 @@ export const SAMTALEHJAELP_G2 = {
     fa: {
         card_title: 'کمک به مکالمه',
         page_title: 'کمک به مکالمه',
-        page_subtitle: 'جمله‌ها و کنش‌های گفتاری شفاهی را گام‌به‌گام با ترتیب درست بساز — برای توصیف تصویر، بیان نظر همراه با دلیل و تجربه‌های شخصی.',
+        page_subtitle: 'جمله‌ها و کنش‌های گفتاری شفاهی را گام‌به‌گام با ترتیب درست بساز - برای توصیف تصویر، بیان نظر همراه با دلیل و تجربه‌های شخصی.',
 
         // Top document card ("Dit mundtlige svar")
         doc_title: 'پاسخ شفاهی تو',
@@ -302,7 +302,7 @@ export const SAMTALEHJAELP_G2 = {
         rev_q3_title: '3. ظرافت و جزئیات',
         rev_q3_text: 'آیا دست‌کم یک جزئیات اضافه بیان کرده‌ای (مثلاً "som/der"، "samtidig" یا "på den ene side / på den anden side")؟',
         rev_q4_title: '4. زمان (حال در برابر گذشته)',
-        rev_q4_text: 'آیا برای توصیف تصویر و نظرها از زمان حال — و اگر درباره کودکی خودت می‌گویی از زمان گذشته استفاده می‌کنی؟',
+        rev_q4_text: 'آیا برای توصیف تصویر و نظرها از زمان حال - و اگر درباره کودکی خودت می‌گویی از زمان گذشته استفاده می‌کنی؟',
         rev_q5_title: '5. پاسخ را با صدای بلند بگو',
         rev_q5_text: 'روی «شنیدن کل پاسخ» کلیک کن و سپس سعی کن بدون نگاه کردن به صفحه، کل پاسخ را با صدای بلند بگویی.',
 
@@ -323,10 +323,10 @@ export const SAMTALEHJAELP_G2 = {
         hint_erfaring_1_text: 'اگر درباره فرزندان امروزت می‌گویی از زمان حال ("spiller", "går til") و اگر درباره کودکی خودت می‌گویی از زمان گذشته ("spillede", "lavede") استفاده کن.',
         hint_erfaring_1_link: 'تمرین گذشته در برابر حال ←',
         hint_erfaring_2_title: 'با قید زمان شروع کن',
-        hint_erfaring_2_text: '"Da jeg var barn spillede jeg ..." را امتحان کن — این‌طور هم زمان گذشته و هم ترتیب درست V2 را نشان می‌دهی.',
+        hint_erfaring_2_text: '"Da jeg var barn spillede jeg ..." را امتحان کن - این‌طور هم زمان گذشته و هم ترتیب درست V2 را نشان می‌دهی.',
 
         hint_dyn_reason_title: 'یک دلیل اضافه کن',
-        hint_dyn_reason_text: 'سعی کن جمله بعدی‌ات را در گام 4 با ", fordi ..." یا ", men ..." گسترش دهی — این کار پاسخت را در PD2 ارتقا می‌دهد.',
+        hint_dyn_reason_text: 'سعی کن جمله بعدی‌ات را در گام 4 با ", fordi ..." یا ", men ..." گسترش دهی - این کار پاسخت را در PD2 ارتقا می‌دهد.',
         hint_dyn_reason_link: 'تمرین حرف‌های ربط ←',
         hint_dyn_jeg_title: 'شروع جمله‌هایت را متنوع کن',
         hint_dyn_jeg_text: 'دو جمله آخر تو با "Jeg" شروع شده‌اند. یک شروع V2 مثل "Derfor ..." یا "På den anden side ..." یا "I fritiden ..." را امتحان کن.',
@@ -340,11 +340,11 @@ export const SAMTALEHJAELP_G2 = {
         flow_title: 'جمله‌ات را بساز (کنش گفتاری)',
         genre_label: 'ژانر را انتخاب کن (PD2):',
         genre_beskriv_label: '1. تصویر را توصیف کن',
-        genre_beskriv_tip: 'PD2 بخش 2 · ممتحن می‌پرسد: "Vil du godt beskrive situationen på billedet?" — با یک نگاه کلی شروع کن، بگو چه کسانی در تصویر هستند، چه کار می‌کنند و حال‌وهوا چطور است.',
+        genre_beskriv_tip: 'PD2 بخش 2 · ممتحن می‌پرسد: "Vil du godt beskrive situationen på billedet?" - با یک نگاه کلی شروع کن، بگو چه کسانی در تصویر هستند، چه کار می‌کنند و حال‌وهوا چطور است.',
         genre_mening_label: '2. نظرت را درباره موقعیت بگو (پرسش کلی)',
-        genre_mening_tip: 'PD2 بخش 2 · ممتحن می‌پرسد: "Synes du, det er en god idé, at ...? Hvorfor / hvorfor ikke?" — نظرت را روشن بگو، با "fordi" دلیل بیاور و در صورت امکان با "på den ene side / på den anden side" به آن ظرافت بده.',
+        genre_mening_tip: 'PD2 بخش 2 · ممتحن می‌پرسد: "Synes du, det er en god idé, at ...? Hvorfor / hvorfor ikke?" - نظرت را روشن بگو، با "fordi" دلیل بیاور و در صورت امکان با "på den ene side / på den anden side" به آن ظرافت بده.',
         genre_erfaring_label: '3. کمی درباره تجربه‌های خودت بگو',
-        genre_erfaring_tip: 'PD2 بخش 2 · ممتحن می‌پرسد: "Har du selv børn? Hvad laver de i fritiden?" یا "Hvad lavede du selv i fritiden, da du var barn?" — برای امروز از زمان حال و برای کودکی از زمان گذشته استفاده کن.',
+        genre_erfaring_tip: 'PD2 بخش 2 · ممتحن می‌پرسد: "Har du selv børn? Hvad laver de i fritiden?" یا "Hvad lavede du selv i fritiden, da du var barn?" - برای امروز از زمان حال و برای کودکی از زمان گذشته استفاده کن.',
 
         // Speech-act category labels
         cat_overblik: 'نگاه کلی / مکان (V2)',
@@ -395,12 +395,12 @@ export const SAMTALEHJAELP_G2 = {
     },
 
     // ==========================================
-    // Kurdish Kurmanji (Kurdî — Kurmancî)
+    // Kurdish Kurmanji (Kurdî - Kurmancî)
     // ==========================================
     ku: {
         card_title: 'Alîkariya axaftinê',
         page_title: 'Alîkariya axaftinê',
-        page_subtitle: 'Hevokên devkî û kiryarên axaftinê gav bi gav bi rêza rast ava bike — ji bo şîrovekirina wêneyan, nêrînên bi sedem û serpêhatiyên xwe.',
+        page_subtitle: 'Hevokên devkî û kiryarên axaftinê gav bi gav bi rêza rast ava bike - ji bo şîrovekirina wêneyan, nêrînên bi sedem û serpêhatiyên xwe.',
 
         // Top document card ("Dit mundtlige svar")
         doc_title: 'Bersiva te ya devkî',
@@ -432,7 +432,7 @@ export const SAMTALEHJAELP_G2 = {
         rev_q3_title: '3. Hûrgulî û rengînkirin',
         rev_q3_text: 'Gelo te bi kêmî ve bi hûrguliyeke din berfirehtir kir (mînak "som/der", "samtidig" an "på den ene side / på den anden side")?',
         rev_q4_title: '4. Dem (dema niha li hember dema borî)',
-        rev_q4_text: 'Gelo tu ji bo şîrovekirina wêne û nêrînan dema niha — û heke tu behsa zarokatiya xwe dikî dema borî bi kar tînî?',
+        rev_q4_text: 'Gelo tu ji bo şîrovekirina wêne û nêrînan dema niha - û heke tu behsa zarokatiya xwe dikî dema borî bi kar tînî?',
         rev_q5_title: '5. Bersivê bi deng bibêje',
         rev_q5_text: 'Li ser "Guhdarî li tevahiya bersivê bike" bikirtîne, û piştre hewl bide bêyî ku li ekranê binêrî hemû bersivê bi deng bibêjî.',
 
@@ -453,10 +453,10 @@ export const SAMTALEHJAELP_G2 = {
         hint_erfaring_1_text: 'Heke tu behsa zarokên xwe yên îro dikî, dema niha ("spiller", "går til") bi kar bîne. Heke tu behsa zarokatiya xwe dikî, dema borî ("spillede", "lavede") bi kar bîne.',
         hint_erfaring_1_link: 'Dema borî li hember dema niha bixebite →',
         hint_erfaring_2_title: 'Bi îfadeya demê dest pê bike',
-        hint_erfaring_2_text: '"Da jeg var barn spillede jeg ..." biceribîne — bi vî awayî tu hem dema borî û hem jî rêza peyvan a V2 ya saxlem nîşan didî.',
+        hint_erfaring_2_text: '"Da jeg var barn spillede jeg ..." biceribîne - bi vî awayî tu hem dema borî û hem jî rêza peyvan a V2 ya saxlem nîşan didî.',
 
         hint_dyn_reason_title: 'Sedemekê lê zêde bike',
-        hint_dyn_reason_text: 'Hewl bide hevoka xwe ya din di Gava 4. de bi ", fordi ..." an ", men ..." dirêj bikî — ev bersiva te di PD2 de bilind dike.',
+        hint_dyn_reason_text: 'Hewl bide hevoka xwe ya din di Gava 4. de bi ", fordi ..." an ", men ..." dirêj bikî - ev bersiva te di PD2 de bilind dike.',
         hint_dyn_reason_link: 'Gihanekan bixebite →',
         hint_dyn_jeg_title: 'Destpêka hevokên xwe cûrbecûr bike',
         hint_dyn_jeg_text: 'Du hevokên te yên dawî bi "Jeg" dest pê dikin. Destpêkeke V2 wek "Derfor ...", "På den anden side ..." an "I fritiden ..." biceribîne.',
@@ -470,11 +470,11 @@ export const SAMTALEHJAELP_G2 = {
         flow_title: 'Hevoka xwe ava bike (kiryara axaftinê)',
         genre_label: 'Cûre hilbijêre (PD2):',
         genre_beskriv_label: '1. Wêneyê şîrove bike',
-        genre_beskriv_tip: 'PD2 Beşa 2 · Ezmûnker dipirse: "Vil du godt beskrive situationen på billedet?" — Bi nêrîneke giştî dest pê bike, bibêje kî di wêneyê de ye, çi dikin û rewş/hewa çawa ye.',
+        genre_beskriv_tip: 'PD2 Beşa 2 · Ezmûnker dipirse: "Vil du godt beskrive situationen på billedet?" - Bi nêrîneke giştî dest pê bike, bibêje kî di wêneyê de ye, çi dikin û rewş/hewa çawa ye.',
         genre_mening_label: '2. Nêrîna xwe li ser rewşê bibêje (pirsa giştî)',
-        genre_mening_tip: 'PD2 Beşa 2 · Ezmûnker dipirse: "Synes du, det er en god idé, at ...? Hvorfor / hvorfor ikke?" — Helwesta xwe bi zelalî bibêje, bi "fordi" sedemê nîşan bide û heke hewce be bi "på den ene side / på den anden side" hûrgulî lê zêde bike.',
+        genre_mening_tip: 'PD2 Beşa 2 · Ezmûnker dipirse: "Synes du, det er en god idé, at ...? Hvorfor / hvorfor ikke?" - Helwesta xwe bi zelalî bibêje, bi "fordi" sedemê nîşan bide û heke hewce be bi "på den ene side / på den anden side" hûrgulî lê zêde bike.',
         genre_erfaring_label: '3. Hinekî behsa serpêhatiyên xwe bike',
-        genre_erfaring_tip: 'PD2 Beşa 2 · Ezmûnker dipirse: "Har du selv børn? Hvad laver de i fritiden?" an "Hvad lavede du selv i fritiden, da du var barn?" — Ji bo îro dema niha an ji bo zarokatiya xwe dema borî bi kar bîne.',
+        genre_erfaring_tip: 'PD2 Beşa 2 · Ezmûnker dipirse: "Har du selv børn? Hvad laver de i fritiden?" an "Hvad lavede du selv i fritiden, da du var barn?" - Ji bo îro dema niha an ji bo zarokatiya xwe dema borî bi kar bîne.',
 
         // Speech-act category labels
         cat_overblik: 'Nêrîna giştî / Cih (V2)',

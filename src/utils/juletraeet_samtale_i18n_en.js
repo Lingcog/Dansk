@@ -115,7 +115,7 @@ export const juletraeetSamtaleEn = {
             ]
         },
         {
-            q: 'Which ornament or detail on the Christmas tree do you like best — and why?',
+            q: 'Which ornament or detail on the Christmas tree do you like best - and why?',
             labels: ['Your choice', 'Ornament / Detail', 'Why?', 'Closing'],
             chips: [
                 [

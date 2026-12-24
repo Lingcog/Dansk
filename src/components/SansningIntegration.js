@@ -73,15 +73,15 @@ export const SANSNING_REALMS = {
         id: 'flade1',
         num: 1,
         route: 'sansning_flade1',
-        shortTitle: '1. Substans & Bestemthed',
+        shortTitle: '1. Substans & bestemthed',
         fullTitle: 'Flade 1: Substans, form og bestemthed (Tingene og deres grænser)',
         bodyAnchor: 'Hvordan sanserne skærer verden ud i flydende stof, enheder og udpegede ting',
         accent: '#38bdf8',
         secondaryAccent: '#fb923c',
         groundingRoute: 'grounding',
-        groundingLabel: 'Grounding: Substantiv-anker & Artikel-lås',
+        groundingLabel: 'Grounding: Substantiv-anker & artikel-lås',
         hotspot: { x: 13, y: 66 },
-        zoneTitle: 'Zone 1: Substansen på bordet — Stof, Enhed, Spotlight & Adjektiv-kile',
+        zoneTitle: 'Zone 1: Substansen på bordet - Stof, Enhed, Spotlight & adjektiv-kile',
         zoneQuestion: 'Møder vi uafgrænset stof (kaffe, træ), en tællelig enhed (en kop, et træ) eller en kendt, udpeget genstand (koppen, den varme kop)?',
         storyTitle: 'Den røde tråd i Flade 1: Fra rå kaffe og træ til den varme kop på bordet',
         storyDesc: 'Følg hvordan vores sanser først møder rå substans uden grænser (1.1), zoomer mellem materiale og individ (1.2), tænder spotlightet fra ubestemt til bestemt (1.3), kiler en egenskab ind foran tingen (1.4) og pakker en aktivitet ind til en fast ting (1.5):',
@@ -175,7 +175,7 @@ export const SANSNING_REALMS = {
                 title: 'Mentalt spotlight: Ny ukendt enhed (en kop / stole) vs. Kendt i fælles synsfelt (koppen / stolene)',
                 storyStep: 'Kapitel 3: Fra en tilfældig kop til koppen på bordet',
                 storyTilstand: 'Mads åbner skabet og tager en kop (hvilken som helst af mange).',
-                storyForvandling: 'Nu står koppen på bordet — både du og Mads kigger på koppen.',
+                storyForvandling: 'Nu står koppen på bordet - både du og Mads kigger på koppen.',
                 tactileTitle: 'Spotlight-keglen: Bred søgekegle i mængden (EN KOP) vs. Låst projektør (KOPPEN)',
                 tactilePrompt: 'Skift mellem at introducere en ny, ikke-udpeget ting på scenen (foranstillet en/et) og at låse fokus på den kendte ting (baghængt -en/-et/-ne):',
                 modes: [
@@ -190,7 +190,7 @@ export const SANSNING_REALMS = {
                             { label: 'Ubestemt flertal', text: 'og to stole.', role: 'pred' }
                         ],
                         sentence: 'Mads leder efter en kop og to stole.',
-                        explain: '<strong>UBESTEMT FORM (en kop / et bord / stole):</strong> Tingen er endnu ikke låst i lytterens bevidsthed — det kan være en hvilken som helst kop i skabet.',
+                        explain: '<strong>UBESTEMT FORM (en kop / et bord / stole):</strong> Tingen er endnu ikke låst i lytterens bevidsthed - det kan være en hvilken som helst kop i skabet.',
                         svgType: 'spotlight_indef'
                     },
                     {
@@ -298,15 +298,15 @@ export const SANSNING_REALMS = {
         id: 'flade2',
         num: 2,
         route: 'sansning_flade2',
-        shortTitle: '2. Tilstand & Bevægelse',
+        shortTitle: '2. Tilstand & bevægelse',
         fullTitle: 'Flade 2: Tilstand og bevægelse (Hvile, kraft og forandring)',
         bodyAnchor: 'Hviler kroppen og tingen i ro (0 N), eller sker der en kraftoverførsel og et faseskift?',
         accent: '#38bdf8',
         secondaryAccent: '#fb923c',
         groundingRoute: 'grounding',
-        groundingLabel: 'Grounding: Verbum-motor & Kraftoverførsel',
+        groundingLabel: 'Grounding: Verbum-motor & kraftoverførsel',
         hotspot: { x: 29, y: 54 },
-        zoneTitle: 'Zone 2: Kroppens Fysik — Tilstand i ro vs. Bevægelse, Kraft & Forandring',
+        zoneTitle: 'Zone 2: Kroppens Fysik - Tilstand i ro vs. Bevægelse, Kraft & forandring',
         zoneQuestion: 'Er noget i ro i en stabil tilstand (er, ligger, hjemme, har arbejdet, sidder og læser), eller sker der en aktiv bevægelse og faseovergang (bliver, lægger, hjem, er gået, sætter sig til)?',
         storyTitle: 'Den røde tråd i Flade 2: Fra stilstand og hvile i rummet til kraft, tærskelskift og forandring',
         storyDesc: 'Alle 5 stationer i Hovedflade 2 deler den samme kognitive kerne: Forskellen på tilstand i ro (🔵) og bevægelse, kraft eller grænseskift gennem rum og tid (🟠):',
@@ -319,7 +319,7 @@ export const SANSNING_REALMS = {
                 storyStep: 'Kapitel 1: Temperaturen',
                 storyTilstand: 'Kaffen er varm i kanden.',
                 storyForvandling: 'Kaffen bliver kold på bordet.',
-                tactileTitle: 'Termometer & Faseskift: Tilstand i ro (er) vs. Overgang (bliver)',
+                tactileTitle: 'Termometer & faseskift: Tilstand i ro (er) vs. Overgang (bliver)',
                 tactilePrompt: 'Skift mellem en fastfrosset tilstand uden ændring (🔵 ER) og en aktiv temperatur-forvandling i gang (🟠 BLIVER):',
                 modes: [
                     {
@@ -333,7 +333,7 @@ export const SANSNING_REALMS = {
                             { label: 'Egenskab', text: 'varm.', role: 'pred' }
                         ],
                         sentence: 'Kaffen er varm.',
-                        explain: '<strong>ER (Væren i ro):</strong> Termometeret står helt stille. Der sker intet omslag — vi fotograferer blot en eksisterende tilstand.',
+                        explain: '<strong>ER (Væren i ro):</strong> Termometeret står helt stille. Der sker intet omslag - vi fotograferer blot en eksisterende tilstand.',
                         svgType: 'thermometer_still'
                     },
                     {
@@ -444,7 +444,7 @@ export const SANSNING_REALMS = {
                 storyTilstand: 'Vi bliver hjemme, og bogen ligger inde i stuen.',
                 storyForvandling: 'Nu går vi ud ad døren og bærer bogen ind og tager hjem.',
                 tactileTitle: 'Dørtærskel-låsen: Hængelåsen "-E" i hvile vs. Foden der krydser tærsklen (0)',
-                tactilePrompt: 'Se hvordan bogstavet "-e" fungerer som en fysisk dørkarm, der holder dig i en tilstand af ro — og falder af i det sekund, du er i bevægelse over tærsklen:',
+                tactilePrompt: 'Se hvordan bogstavet "-e" fungerer som en fysisk dørkarm, der holder dig i en tilstand af ro - og falder af i det sekund, du er i bevægelse over tærsklen:',
                 modes: [
                     {
                         id: 'zone_e',
@@ -471,7 +471,7 @@ export const SANSNING_REALMS = {
                             { label: 'Over grænsen', text: 'gennem døren.', role: 'obj-warm' }
                         ],
                         sentence: 'Mads går hjem ind gennem døren.',
-                        explain: '<strong>UDEN -E (hjem, ind, ud, op, ned, frem):</strong> Foden løftes og krydser tærsklen fra ét rum til et andet — i bevægelsen blæser <strong>-e</strong> af (passer sammen med <em>går, lægger ind, er løbet ud</em>)!',
+                        explain: '<strong>UDEN -E (hjem, ind, ud, op, ned, frem):</strong> Foden løftes og krydser tærsklen fra ét rum til et andet - i bevægelsen blæser <strong>-e</strong> af (passer sammen med <em>går, lægger ind, er løbet ud</em>)!',
                         svgType: 'threshold_cross_0'
                     }
                 ]
@@ -544,7 +544,7 @@ export const SANSNING_REALMS = {
                         ],
                         sentenceHtml: `Vi <span style="color:#94a3b8;">₀står</span> <strong style="color:#fbbf24;">'af</strong>. &nbsp;·&nbsp; Jeg <span style="color:#94a3b8;">₀tager</span> jakken <strong style="color:#fbbf24;">'af</strong>.`,
                         sentence: 'Vi står af. Jeg tager jakken af.',
-                        explain: '<strong>+ AF (↘):</strong> To elementer slipper hinanden — man træder fri af bussen (<em>stå \'af</em>) eller løfter jakken væk fra skuldrene (<em>tage jakken \'af</em>).',
+                        explain: '<strong>+ AF (↘):</strong> To elementer slipper hinanden - man træder fri af bussen (<em>stå \'af</em>) eller løfter jakken væk fra skuldrene (<em>tage jakken \'af</em>).',
                         svgType: 'particle_af'
                     }
                 ]
@@ -614,7 +614,7 @@ export const SANSNING_REALMS = {
                             { label: 'Mål', text: 'teksten.', role: 'pred' }
                         ],
                         sentence: 'Hun arbejder på teksten. Han røvede pengene fra ham.',
-                        explain: '<strong>Præposition (afstand):</strong> Småordet <em>på</em> eller <em>fra</em> ligger som en buffer mellem handlingen og målet — projektøren holdes på afstand.',
+                        explain: '<strong>Præposition (afstand):</strong> Småordet <em>på</em> eller <em>fra</em> ligger som en buffer mellem handlingen og målet - projektøren holdes på afstand.',
                         svgType: 'prefix_distance'
                     },
                     {
@@ -628,7 +628,7 @@ export const SANSNING_REALMS = {
                             { label: 'Direkte mål', text: 'teksten.', role: 'obj-warm' }
                         ],
                         sentence: 'Hun bearbejder teksten. Han berøvede ham pengene.',
-                        explain: '<strong>Præfiks (direkte træffer):</strong> <em>Be-</em> fjerner bufferen og retter projektøren direkte ind på målet — teksten og personen rammes uden omvej.',
+                        explain: '<strong>Præfiks (direkte træffer):</strong> <em>Be-</em> fjerner bufferen og retter projektøren direkte ind på målet - teksten og personen rammes uden omvej.',
                         svgType: 'prefix_spotlight'
                     }
                 ]
@@ -640,18 +640,18 @@ export const SANSNING_REALMS = {
         id: 'flade3',
         num: 3,
         route: 'sansning_flade3',
-        shortTitle: '3. Rum, Tid & Relationer',
+        shortTitle: '3. Rum, Tid & relationer',
         fullTitle: 'Flade 3: Rum, tid og relationer (Nærhed vs. afstand)',
         bodyAnchor: 'Hvor står mit kamera? Tæt på kroppen her og nu eller i kikkerten på afstand?',
         accent: '#34d399',
         secondaryAccent: '#fb923c',
         groundingRoute: 'adjective_bridge',
-        groundingLabel: 'Grounding: Anker-magnet & Projektør',
+        groundingLabel: 'Grounding: Anker-magnet & projektør',
         hotspot: { x: 48, y: 50 },
-        zoneTitle: 'Zone 3: Hulen, Gribehånden & Kikkerten — Rum, Tid & Deiksis',
+        zoneTitle: 'Zone 3: Hulen, Gribehånden & kikkerten - Rum, Tid & deiksis',
         zoneQuestion: 'Er vi omsluttet tæt på kroppen her og nu (i, denne, nutid, sin, du), eller peger vi ud over en flade, en afstand eller en høflighedsbuffer (på, den, datid, hans, kunne du)?',
         storyTitle: 'Den røde tråd i Flade 3: Fra kaffekoppen i hånden til kikkerten og høfligheden',
-        storyDesc: 'Mærk hvordan alle 5 stationer i Hovedflade 3 styrer kameraets afstand fra taleren — i rummet (3.1–3.2), i tiden (3.3), i ejerskabet (3.4) og i den sociale relation (3.5):',
+        storyDesc: 'Mærk hvordan alle 5 stationer i Hovedflade 3 styrer kameraets afstand fra taleren - i rummet (3.1–3.2), i tiden (3.3), i ejerskabet (3.4) og i den sociale relation (3.5):',
         stations: [
             {
                 num: '3.1',
@@ -700,7 +700,7 @@ export const SANSNING_REALMS = {
                 short: 'Fokus & kontakt',
                 title: 'Griber du hele tingen – eller retter du fokus? (Præpositionsverber)',
                 storyStep: 'Kapitel 2: Greb vs. fokus og mentale broer',
-                storyTilstand: 'De byggede huset. (Helhed & resultat — huset står færdigt.)',
+                storyTilstand: 'De byggede huset. (Helhed & resultat - huset står færdigt.)',
                 storyForvandling: 'De byggede på huset. · Jeg venter på bussen og tænker på dig.',
                 tactileTitle: 'Griber du hele tingen – eller retter du fokus?',
                 tactilePrompt: 'Skift mellem direkte greb om hele objektet (uden præposition) og rettet fokus / proces (med på eller til):',
@@ -708,7 +708,7 @@ export const SANSNING_REALMS = {
                     {
                         id: 'prep_greb',
                         btnLabel: 'Direkte greb (Helhed)',
-                        badge: 'HELHED & RESULTAT — Verbet griber direkte om tingen',
+                        badge: 'HELHED & RESULTAT - Verbet griber direkte om tingen',
                         color: '#38bdf8',
                         slots: [
                             { label: 'Subjekt', text: 'De', role: 'subj' },
@@ -723,7 +723,7 @@ export const SANSNING_REALMS = {
                     {
                         id: 'prep_fokus',
                         btnLabel: '+ PÅ / TIL (Proces & fokus)',
-                        badge: 'KONTAKT & PROCES — Præpositionen retter din opmærksomhed',
+                        badge: 'KONTAKT & PROCES - Præpositionen retter din opmærksomhed',
                         color: '#fbbf24',
                         slots: [
                             { label: 'Subjekt + Verbum', text: 'De byggede', role: 'subj' },
@@ -773,7 +773,7 @@ export const SANSNING_REALMS = {
                             { label: 'Derovre-zone', text: 'derovre på hylden.', role: 'obj-warm' }
                         ],
                         sentence: 'Se på den kop derovre på hylden.',
-                        explain: '<strong>DEN / DET / DE (+ derovre):</strong> Tingen ligger uden for din rækkevidde — du må strække armen og pege gennem rummet.',
+                        explain: '<strong>DEN / DET / DE (+ derovre):</strong> Tingen ligger uden for din rækkevidde - du må strække armen og pege gennem rummet.',
                         svgType: 'deixis_far'
                     }
                 ]
@@ -825,7 +825,7 @@ export const SANSNING_REALMS = {
                 short: 'Nutid vs. datid',
                 title: 'Tempus og tidens rum: Nu-scenen vs. datids-kikkerten',
                 storyStep: 'Kapitel 5: Tidens kamera',
-                storyTilstand: 'Jeg drikker kaffe nu — og jeg har lige spist morgenmad.',
+                storyTilstand: 'Jeg drikker kaffe nu - og jeg har lige spist morgenmad.',
                 storyForvandling: 'I går drak jeg te klokken syv.',
                 tactileTitle: 'Tids-linsen: Scenelyset Her-og-Nu (-R / HAR) vs. Den lukkede Datids-kikkert (-EDE / -TE)',
                 tactilePrompt: 'Hold begivenheden inde på den levende nutidsscene, eller skub den bagud gennem datids-kikkerten til et lukket tidspunkt i går:',
@@ -882,7 +882,7 @@ export const SANSNING_REALMS = {
                             { label: 'Tilbud', text: 'en kop kaffe mere?', role: 'pred' }
                         ],
                         sentence: 'Vil du have en kop kaffe mere?',
-                        explain: '<strong>DIREKTE NUTID:</strong> Mellem familie og venner er vi allerede i samme intime rum — nutid (<em>Vil du..., Kan du...</em>) føles varmt og ligefremt.',
+                        explain: '<strong>DIREKTE NUTID:</strong> Mellem familie og venner er vi allerede i samme intime rum - nutid (<em>Vil du..., Kan du...</em>) føles varmt og ligefremt.',
                         svgType: 'social_close'
                     },
                     {
@@ -892,10 +892,10 @@ export const SANSNING_REALMS = {
                         color: '#fb923c',
                         slots: [
                             { label: 'Datids-buffer', text: 'Kunne du måske', role: 'verb-warm' },
-                            { label: 'Bøn / Service', text: 'hjælpe mig —', role: 'subj' },
+                            { label: 'Bøn / Service', text: 'hjælpe mig -', role: 'subj' },
                             { label: 'Ekspedient-datid', text: 'var der andet?', role: 'obj-warm' }
                         ],
-                        sentence: 'Kunne du måske hjælpe mig — var der andet?',
+                        sentence: 'Kunne du måske hjælpe mig - var der andet?',
                         explain: '<strong>DATID SOM HØFLIGHEDSBUFFER:</strong> Ved at træde et lille skridt bagud i tid (<em>Kunne du..., Ville det være muligt..., Var der andet?</em>) giver du modtageren plads til at trække vejret frit.',
                         svgType: 'social_buffer'
                     }
@@ -910,7 +910,7 @@ export const SANSNING_REALMS = {
                 storyTilstand: 'Realistisk plan: "Hvis jeg har tid i morgen, kommer jeg forbi."',
                 storyForvandling: 'Forestilling & ønske: "Hvis jeg havde tid, ville jeg rejse jorden rundt."',
                 tactileTitle: 'Virkelighedens afstand: Nutid (fast grund) · Datid (ønske/hypotese) · Førdatid (dobbelt afstand)',
-                tactilePrompt: 'Mærk hvordan dansk flytter verbet fra nutid til datid — og videre til førdatid ved dobbelt afstand (tid + virkelighed):',
+                tactilePrompt: 'Mærk hvordan dansk flytter verbet fra nutid til datid - og videre til førdatid ved dobbelt afstand (tid + virkelighed):',
                 modes: [
                     {
                         id: 'hypotese_virkelig',
@@ -951,7 +951,7 @@ export const SANSNING_REALMS = {
                             { label: 'Umulig følge', text: 'ville jeg have bestået.', role: 'obj-warm' }
                         ],
                         sentence: 'Hvis jeg havde læst mere, ville jeg have bestået.',
-                        explain: '<strong>FØRDATID = DOBBELT AFSTAND:</strong> Her er afstanden dobbelt — både i <em>tid</em> (prøven er allerede forbi) og til <em>virkeligheden</em> (du læste ikke mere).',
+                        explain: '<strong>FØRDATID = DOBBELT AFSTAND:</strong> Her er afstanden dobbelt - både i <em>tid</em> (prøven er allerede forbi) og til <em>virkeligheden</em> (du læste ikke mere).',
                         svgType: 'hypotese_dobbelt'
                     }
                 ]
@@ -969,9 +969,9 @@ export const SANSNING_REALMS = {
         accent: '#f59e0b',
         secondaryAccent: '#a78bfa',
         groundingRoute: 'modal_force',
-        groundingLabel: 'Grounding: Modalverbernes Kraftfelt & Adverbier',
+        groundingLabel: 'Grounding: Modalverbernes Kraftfelt & adverbier',
         hotspot: { x: 67, y: 60 },
-        zoneTitle: 'Zone 4: Klippegrunden vs. Den Tynde Is — Vished, Kilde & Modalkraft',
+        zoneTitle: 'Zone 4: Klippegrunden vs. Den Tynde Is - Vished, Kilde & modalkraft',
         zoneQuestion: 'Står mine fødder på granit (sikkert, jo, ved), mærker min tunge/mave det (synes, nok), eller står jeg på tynd is (måske, vist, tror)?',
         storyTitle: 'Den røde tråd i Flade 4: Mads vurderer vejret, toget og dagens pligter',
         storyDesc: 'Nu træder Mads udenfor og mærker verden: hvor sikker er han på toget, hvorfra ved han det, smager han selv eller gætter han, og hvilke kræfter skubber ham?',
@@ -985,11 +985,11 @@ export const SANSNING_REALMS = {
                 storyTilstand: 'Mads har drukket en tår: "Jeg synes, kaffen er virkelig god!"',
                 storyForvandling: 'Mads kigger på skyerne: "Jeg tror, det begynder at regne."',
                 tactileTitle: 'Krop- vs. Pande-scanneren: Direkte sansning i kroppen (SYNES) vs. Tanke-gæt i panden (TROR)',
-                tactilePrompt: 'Vælg hvor i kroppen oplevelsen sidder — har dine egne sanser (tunge, øjne, hud) mærket det, eller gætter hjernen?',
+                tactilePrompt: 'Vælg hvor i kroppen oplevelsen sidder - har dine egne sanser (tunge, øjne, hud) mærket det, eller gætter hjernen?',
                 modes: [
                     {
                         id: 'krop_synes',
-                        btnLabel: '🔵 Aktivér Tunge, Øjne & Mave: Direkte sanset (JEG SYNES)',
+                        btnLabel: '🔵 Aktivér Tunge, Øjne & mave: Direkte sanset (JEG SYNES)',
                         badge: '100% Egen sanseoplevelse • Kan ikke modbevises',
                         color: '#38bdf8',
                         slots: [
@@ -1030,8 +1030,8 @@ export const SANSNING_REALMS = {
                 modes: [
                     {
                         id: 'indre_vil_kan',
-                        btnLabel: '🔵 Tænd Indre Drivkraft & Muskel (VIL / KAN)',
-                        badge: 'Kilde: Indefra kroppen (Lyst & Kapacitet)',
+                        btnLabel: '🔵 Tænd Indre Drivkraft & muskel (VIL / KAN)',
+                        badge: 'Kilde: Indefra kroppen (Lyst & kapacitet)',
                         color: '#38bdf8',
                         slots: [
                             { label: 'Subjekt', text: 'Mads', role: 'subj' },
@@ -1039,7 +1039,7 @@ export const SANSNING_REALMS = {
                             { label: 'Infinitiv (mental projektion)', text: 'tale dansk.', role: 'pred' }
                         ],
                         sentence: 'Mads vil gerne tale dansk.',
-                        explain: '<strong>VIL (Indre hjerte-motor) & KAN (Indre kapacitet):</strong> Kraften udspringer indefra subjektet selv — intet ydre pres tvinger ham.',
+                        explain: '<strong>VIL (Indre hjerte-motor) & KAN (Indre kapacitet):</strong> Kraften udspringer indefra subjektet selv - intet ydre pres tvinger ham.',
                         svgType: 'modal_internal'
                     },
                     {
@@ -1080,7 +1080,7 @@ export const SANSNING_REALMS = {
                             { label: 'Resten', text: 'toget klokken otte.', role: 'pred' }
                         ],
                         sentence: 'Mads når helt sikkert toget klokken otte.',
-                        explain: '<strong>KLIPPEGRUND (helt sikkert, uden tvivl, tydeligvis):</strong> Begge fødder står på massiv granit — taleren garanterer påstanden 100%.',
+                        explain: '<strong>KLIPPEGRUND (helt sikkert, uden tvivl, tydeligvis):</strong> Begge fødder står på massiv granit - taleren garanterer påstanden 100%.',
                         svgType: 'ground_cliff'
                     },
                     {
@@ -1094,7 +1094,7 @@ export const SANSNING_REALMS = {
                             { label: 'Resten', text: 'toget klokken otte.', role: 'pred' }
                         ],
                         sentence: 'Mads når formentlig toget klokken otte.',
-                        explain: '<strong>GYNGENDE PLANKEBRO (sandsynligvis, formentlig, antagelig):</strong> Broen bærer nok, men fjedrer lidt — et kvalificeret skøn.',
+                        explain: '<strong>GYNGENDE PLANKEBRO (sandsynligvis, formentlig, antagelig):</strong> Broen bærer nok, men fjedrer lidt - et kvalificeret skøn.',
                         svgType: 'ground_plank'
                     },
                     {
@@ -1108,7 +1108,7 @@ export const SANSNING_REALMS = {
                             { label: 'Resten', text: 'toget i snestormen.', role: 'pred' }
                         ],
                         sentence: 'Mads når næppe toget i snestormen.',
-                        explain: '<strong>TYND IS (måske, muligvis, næppe):</strong> Underlaget sprækker under fødderne — ren spekulation eller tvivl.',
+                        explain: '<strong>TYND IS (måske, muligvis, næppe):</strong> Underlaget sprækker under fødderne - ren spekulation eller tvivl.',
                         svgType: 'ground_ice'
                     }
                 ]
@@ -1175,18 +1175,18 @@ export const SANSNING_REALMS = {
         id: 'flade5',
         num: 5,
         route: 'sansning_flade5',
-        shortTitle: '5. Tankens Vej & Flow',
+        shortTitle: '5. Tankens Vej & flow',
         fullTitle: 'Flade 5: Kraftoverførsel og tekstflow (Hængsler & V2-dans)',
         bodyAnchor: 'Hvordan kædes tankerne sammen langs vejen, og hvornår udløses V2-fjederen?',
         accent: '#f472b6',
         secondaryAccent: '#38bdf8',
         groundingRoute: 'conjunction_bridge',
-        groundingLabel: 'Grounding: Konjunktions-broen & Ordstilling',
+        groundingLabel: 'Grounding: Konjunktions-broen & ordstilling',
         hotspot: { x: 86, y: 46 },
-        zoneTitle: 'Zone 5: Landevejen, Regnmuren, Hængebroen & V2-Svinget — Tekstflow',
+        zoneTitle: 'Zone 5: Landevejen, Regnmuren, Hængebroen & V2-Svinget - Tekstflow',
         zoneQuestion: 'Ruller vi med strømmen (derfor), kigger vi i bakspejlet (fordi), bryder vi gennem en mur (selvom/alligevel), eller udløser vi V2-stålfjederen?',
         storyTitle: 'Den røde tråd i Flade 5: Mads cykler gennem regn, skilleveje og V2-sving',
-        storyDesc: 'Følg Mads ude på cykelstien: hvordan hængslerne mellem sætningerne styrer retningen — og hvordan ethvert ord i forfeltet spænder V2-stålfjederen:',
+        storyDesc: 'Følg Mads ude på cykelstien: hvordan hængslerne mellem sætningerne styrer retningen - og hvordan ethvert ord i forfeltet spænder V2-stålfjederen:',
         stations: [
             {
                 num: '5.1',
@@ -1205,7 +1205,7 @@ export const SANSNING_REALMS = {
                         options: ['Hver morgen cykler Mads i parken.', 'Hver morgen Mads cykler i parken.'],
                         correct: 0,
                         targetMode: 1,
-                        ok: 'Rigtigt — »Hver morgen« er plads 1, så verbet (cykler) står på plads 2.',
+                        ok: 'Rigtigt - »Hver morgen« er plads 1, så verbet (cykler) står på plads 2.',
                         no: 'Kig på det gule felt på plads 2: verbet (cykler) skal stå før Mads.'
                     },
                     {
@@ -1213,15 +1213,15 @@ export const SANSNING_REALMS = {
                         options: ['I parken Mads cykler hver morgen.', 'I parken cykler Mads hver morgen.'],
                         correct: 1,
                         targetMode: 1,
-                        ok: 'Rigtigt — når et sted står på plads 1, bliver verbet (cykler) på plads 2.',
-                        no: 'Verbet (cykler) flytter aldrig fra plads 2 — »Mads« rykker over på plads 3.'
+                        ok: 'Rigtigt - når et sted står på plads 1, bliver verbet (cykler) på plads 2.',
+                        no: 'Verbet (cykler) flytter aldrig fra plads 2 - »Mads« rykker over på plads 3.'
                     },
                     {
                         prompt: 'Start sætningen med personen »Mads«:',
                         options: ['Mads cykler i parken hver morgen.', 'Cykler Mads i parken hver morgen.'],
                         correct: 0,
                         targetMode: 0,
-                        ok: 'Rigtigt — når personen selv står på plads 1, er det normal ordstilling (Mads cykler).',
+                        ok: 'Rigtigt - når personen selv står på plads 1, er det normal ordstilling (Mads cykler).',
                         no: 'Når personen står først i en almindelig sætning, står verbet bagefter (Mads cykler).'
                     },
                     {
@@ -1229,7 +1229,7 @@ export const SANSNING_REALMS = {
                         options: ['I aften vi spiser varm suppe.', 'I aften spiser vi varm suppe.'],
                         correct: 1,
                         targetMode: 1,
-                        ok: 'Rigtigt — »I aften« fylder plads 1, så verbet (spiser) bliver på plads 2 før »vi«.',
+                        ok: 'Rigtigt - »I aften« fylder plads 1, så verbet (spiser) bliver på plads 2 før »vi«.',
                         no: 'Husk plads 2: når »I aften« står først, skal verbet (spiser) stå før »vi«.'
                     },
                     {
@@ -1237,7 +1237,7 @@ export const SANSNING_REALMS = {
                         options: ['Læser Sara en bog i sofaen.', 'Sara læser en bog i sofaen.'],
                         correct: 1,
                         targetMode: 0,
-                        ok: 'Rigtigt — når »Sara« selv står på plads 1, kommer verbet (læser) lige efter på plads 2.',
+                        ok: 'Rigtigt - når »Sara« selv står på plads 1, kommer verbet (læser) lige efter på plads 2.',
                         no: 'I en almindelig fortællende sætning med personen først står »Sara« på plads 1 og »læser« på plads 2.'
                     }
                 ],
@@ -1269,7 +1269,7 @@ export const SANSNING_REALMS = {
                         ],
                         sentenceHtml: '<strong style="color:#fdba74;">Hver morgen</strong> <strong style="color:#fde047;">cykler</strong> <strong style="color:#86efac;">Mads</strong> i parken.',
                         sentence: 'Hver morgen cykler Mads i parken.',
-                        explain: 'Når tid eller sted flytter frem på plads 1, bliver verbet (<em>cykler</em>) stående på plads 2 — og <em>Mads</em> rykker til plads 3.',
+                        explain: 'Når tid eller sted flytter frem på plads 1, bliver verbet (<em>cykler</em>) stående på plads 2 - og <em>Mads</em> rykker til plads 3.',
                         svgType: 'v2_spring_fired'
                     }
                 ]
@@ -1291,7 +1291,7 @@ export const SANSNING_REALMS = {
                         options: ['derfor', 'fordi'],
                         correct: 0,
                         targetMode: 0,
-                        ok: 'Rigtigt — grunden står først, og efter »derfor« kommer verbet (tager).',
+                        ok: 'Rigtigt - grunden står først, og efter »derfor« kommer verbet (tager).',
                         no: 'Kig på pilen ovenfor: grunden (Det er koldt) kommer først → brug »derfor«.'
                     },
                     {
@@ -1299,7 +1299,7 @@ export const SANSNING_REALMS = {
                         options: ['derfor', 'fordi'],
                         correct: 1,
                         targetMode: 1,
-                        ok: 'Rigtigt — her peger »fordi« tilbage på grunden (det regner).',
+                        ok: 'Rigtigt - her peger »fordi« tilbage på grunden (det regner).',
                         no: 'Kig på pilen ovenfor: handlingen står først, og grunden kommer bagefter → brug »fordi«.'
                     },
                     {
@@ -1307,7 +1307,7 @@ export const SANSNING_REALMS = {
                         options: ['Det regner, derfor tager Mads jakke på.', 'Det regner, derfor Mads tager jakke på.'],
                         correct: 0,
                         targetMode: 0,
-                        ok: 'Rigtigt — efter »derfor« står verbet (tager) altid før personen (Mads).',
+                        ok: 'Rigtigt - efter »derfor« står verbet (tager) altid før personen (Mads).',
                         no: 'Se det fremhævede felt i diagrammet: efter »derfor« kommer verbet (tager) før Mads.'
                     },
                     {
@@ -1315,15 +1315,15 @@ export const SANSNING_REALMS = {
                         options: ['derfor', 'fordi'],
                         correct: 1,
                         targetMode: 1,
-                        ok: 'Rigtigt — handlingen (jeg drikker kaffe) står først, og »fordi« peger tilbage på grunden (jeg er træt).',
-                        no: 'Her kommer grunden bagefter (jeg er træt) — så skal du bruge »fordi«.'
+                        ok: 'Rigtigt - handlingen (jeg drikker kaffe) står først, og »fordi« peger tilbage på grunden (jeg er træt).',
+                        no: 'Her kommer grunden bagefter (jeg er træt) - så skal du bruge »fordi«.'
                     },
                     {
                         prompt: 'Bussen er forsinket, ___.',
                         options: ['derfor hun går til stationen', 'derfor går hun til stationen'],
                         correct: 1,
                         targetMode: 0,
-                        ok: 'Rigtigt — efter »derfor« står verbet (går) lige efter på plads 2, før »hun«.',
+                        ok: 'Rigtigt - efter »derfor« står verbet (går) lige efter på plads 2, før »hun«.',
                         no: 'Efter »derfor« bytter verbet og personen plads: »derfor går hun«, ikke »derfor hun går«.'
                     }
                 ],
@@ -1377,7 +1377,7 @@ export const SANSNING_REALMS = {
                         options: ['men', 'selvom'],
                         correct: 0,
                         targetMode: 0,
-                        ok: 'Rigtigt — »men« sætter to modsætninger lige efter hinanden.',
+                        ok: 'Rigtigt - »men« sætter to modsætninger lige efter hinanden.',
                         no: 'Kig på diagrammet: to korte hovedsætninger med retningsskift → brug »men«.'
                     },
                     {
@@ -1385,7 +1385,7 @@ export const SANSNING_REALMS = {
                         options: ['Men', 'Selvom'],
                         correct: 1,
                         targetMode: 1,
-                        ok: 'Rigtigt — »Selvom« starter med forhindringen, og »alligevel« viser, at han gør det trods alt.',
+                        ok: 'Rigtigt - »Selvom« starter med forhindringen, og »alligevel« viser, at han gør det trods alt.',
                         no: 'Når forhindringen står først i sætningen, bruger dansk »Selvom«.'
                     },
                     {
@@ -1393,7 +1393,7 @@ export const SANSNING_REALMS = {
                         options: ['Selvom det regner, går vi alligevel.', 'Selvom det regner, vi går alligevel.'],
                         correct: 0,
                         targetMode: 1,
-                        ok: 'Rigtigt — hele »Selvom det regner« er plads 1, så verbet (går) kommer på plads 2.',
+                        ok: 'Rigtigt - hele »Selvom det regner« er plads 1, så verbet (går) kommer på plads 2.',
                         no: 'Se diagrammet ovenfor: lige efter kommaet kommer verbet (går) før personen (vi).'
                     },
                     {
@@ -1401,7 +1401,7 @@ export const SANSNING_REALMS = {
                         options: ['Kaffen er varm, men er teen kold.', 'Kaffen er varm, men teen er kold.'],
                         correct: 1,
                         targetMode: 0,
-                        ok: 'Rigtigt — »men« laver ikke omvendt ordstilling, så tingen (teen) står før verbet (er).',
+                        ok: 'Rigtigt - »men« laver ikke omvendt ordstilling, så tingen (teen) står før verbet (er).',
                         no: 'Efter »men« er ordstillingen helt normal: først »teen«, så »er«.'
                     },
                     {
@@ -1409,8 +1409,8 @@ export const SANSNING_REALMS = {
                         options: ['laver han aftensmad alligevel.', 'han laver aftensmad alligevel.'],
                         correct: 0,
                         targetMode: 1,
-                        ok: 'Rigtigt — hele »Selvom han er træt« tager plads 1, så verbet (laver) kommer på plads 2 før »han«.',
-                        no: 'Når »Selvom …« står først, kommer verbet (laver) lige efter kommaet — før »han«.'
+                        ok: 'Rigtigt - hele »Selvom han er træt« tager plads 1, så verbet (laver) kommer på plads 2 før »han«.',
+                        no: 'Når »Selvom …« står først, kommer verbet (laver) lige efter kommaet - før »han«.'
                     }
                 ],
                 modes: [
@@ -1441,7 +1441,7 @@ export const SANSNING_REALMS = {
                         ],
                         sentenceHtml: '<strong style="color:#fdba74;">Selvom</strong> det stormer, <strong style="color:#fde047;">cykler Mads</strong> alligevel!',
                         sentence: 'Selvom det stormer, cykler Mads alligevel!',
-                        explain: '<strong>Selvom</strong> viser en forhindring, og <strong>alligevel</strong> viser, at handlingen sker trods alt — med verbet først efter kommaet (<em>cykler Mads</em>).',
+                        explain: '<strong>Selvom</strong> viser en forhindring, og <strong>alligevel</strong> viser, at handlingen sker trods alt - med verbet først efter kommaet (<em>cykler Mads</em>).',
                         svgType: 'barrier_break'
                     }
                 ]
@@ -1454,7 +1454,7 @@ export const SANSNING_REALMS = {
                 title: 'Hvis, om eller enten … eller?',
                 storyStep: 'Kapitel 4: Hvis, om eller eller?',
                 storyTilstand: 'Hvis det regner, så tager Mads toget.',
-                storyForvandling: 'Mads ved ikke, om det regner — enten cykler han, eller også tager han bussen.',
+                storyForvandling: 'Mads ved ikke, om det regner - enten cykler han, eller også tager han bussen.',
                 tactileTitle: 'Hvis, om eller enten … eller?',
                 tactilePrompt: '',
                 quickTasks: [
@@ -1463,7 +1463,7 @@ export const SANSNING_REALMS = {
                         options: ['Hvis', 'Om'],
                         correct: 0,
                         targetMode: 0,
-                        ok: 'Rigtigt — »Hvis« sætter en betingelse (i tilfælde af at det regner).',
+                        ok: 'Rigtigt - »Hvis« sætter en betingelse (i tilfælde af at det regner).',
                         no: 'Kig på diagrammet: her er der en betingelse (bro) → brug »Hvis«.'
                     },
                     {
@@ -1471,7 +1471,7 @@ export const SANSNING_REALMS = {
                         options: ['hvis', 'om'],
                         correct: 1,
                         targetMode: 1,
-                        ok: 'Rigtigt — efter »ved ikke« står et skjult ja/nej-spørgsmål (om det regner eller ej) → brug altid »om«.',
+                        ok: 'Rigtigt - efter »ved ikke« står et skjult ja/nej-spørgsmål (om det regner eller ej) → brug altid »om«.',
                         no: 'Kig på »om«-diagrammet: efter »ved ikke« er det et ja/nej-spørgsmål (… eller ej) → brug »om«, ikke »hvis«.'
                     },
                     {
@@ -1479,7 +1479,7 @@ export const SANSNING_REALMS = {
                         options: ['hvis', 'om'],
                         correct: 1,
                         targetMode: 1,
-                        ok: 'Rigtigt — efter »spurgte« er det et indirekte ja/nej-spørgsmål → dansk bruger altid »om«.',
+                        ok: 'Rigtigt - efter »spurgte« er det et indirekte ja/nej-spørgsmål → dansk bruger altid »om«.',
                         no: 'Se »om«-diagrammet: når nogen spørger eller tjekker ja/nej, bruger man »om«.'
                     },
                     {
@@ -1487,7 +1487,7 @@ export const SANSNING_REALMS = {
                         options: ['hvis', 'eller'],
                         correct: 1,
                         targetMode: 2,
-                        ok: 'Rigtigt — »eller« viser et valg mellem to muligheder.',
+                        ok: 'Rigtigt - »eller« viser et valg mellem to muligheder.',
                         no: 'Kig på diagrammet: to mulige veje (valg) → brug »eller«.'
                     },
                     {
@@ -1495,8 +1495,8 @@ export const SANSNING_REALMS = {
                         options: ['vi kan se en film.', 'kan vi se en film.'],
                         correct: 1,
                         targetMode: 0,
-                        ok: 'Rigtigt — efter »Hvis du har tid i aften,« står verbet (kan) lige efter kommaet før »vi«.',
-                        no: 'Når »Hvis …« står først i sætningen, kommer verbet (kan) lige efter kommaet — før »vi«.'
+                        ok: 'Rigtigt - efter »Hvis du har tid i aften,« står verbet (kan) lige efter kommaet før »vi«.',
+                        no: 'Når »Hvis …« står først i sætningen, kommer verbet (kan) lige efter kommaet - før »vi«.'
                     }
                 ],
                 modes: [
@@ -1527,7 +1527,7 @@ export const SANSNING_REALMS = {
                         ],
                         sentenceHtml: 'Mads ved ikke, <strong style="color:#22d3ee;">om</strong> det regner i morgen.',
                         sentence: 'Mads ved ikke, om det regner i morgen.',
-                        explain: '<strong>Om</strong> bruges efter <em>ved ikke, spørger, tjekker, i tvivl</em>, når svaret er <strong>ja eller nej</strong> (»… eller ej«) — her må man aldrig bruge <em>hvis</em>.',
+                        explain: '<strong>Om</strong> bruges efter <em>ved ikke, spørger, tjekker, i tvivl</em>, når svaret er <strong>ja eller nej</strong> (»… eller ej«) - her må man aldrig bruge <em>hvis</em>.',
                         svgType: 'question_om'
                     },
                     {
@@ -1542,7 +1542,7 @@ export const SANSNING_REALMS = {
                         ],
                         sentenceHtml: '<strong style="color:#fdba74;">Enten</strong> cykler Mads, <strong style="color:#fdba74;">eller også</strong> tager han bussen.',
                         sentence: 'Enten cykler Mads, eller også tager han bussen.',
-                        explain: '<strong>Enten … eller</strong> viser et valg mellem to muligheder — man vælger den ene vej eller den anden.',
+                        explain: '<strong>Enten … eller</strong> viser et valg mellem to muligheder - man vælger den ene vej eller den anden.',
                         svgType: 'fork_eller'
                     }
                 ]
@@ -2258,11 +2258,11 @@ export function renderSansningGlobalNav(activeRealmId, navigateFn, activeStation
 
     const realmItems = [
         { id: 'overview', label: 'Oversigt', route: 'grammatik_sansning' },
-        { id: 'flade1', label: '1. Substans & Bestemthed', route: 'sansning_flade1' },
-        { id: 'flade2', label: '2. Tilstand & Bevægelse', route: 'sansning_flade2' },
-        { id: 'flade3', label: '3. Rum, Tid & Grænser', route: 'sansning_flade3' },
+        { id: 'flade1', label: '1. Substans & bestemthed', route: 'sansning_flade1' },
+        { id: 'flade2', label: '2. Tilstand & bevægelse', route: 'sansning_flade2' },
+        { id: 'flade3', label: '3. Rum, Tid & grænser', route: 'sansning_flade3' },
         { id: 'flade4', label: '4. Sindets Fundament', route: 'sansning_flade4' },
-        { id: 'flade5', label: '5. Tankens Vej & Flow', route: 'sansning_flade5' }
+        { id: 'flade5', label: '5. Tankens Vej & flow', route: 'sansning_flade5' }
     ];
 
     const currentFlade = SANSNING_REALMS[activeRealmId] || null;
@@ -2289,7 +2289,7 @@ export function renderSansningGlobalNav(activeRealmId, navigateFn, activeStation
             <div class="si-stations-subrow">
                 <span class="si-stations-label">Rød tråd i Hovedflade ${currentFlade.num}:</span>
                 <button type="button" class="si-station-pill ${!activeStationRoute ? 'active' : ''}" data-st-route="${currentFlade.route}">
-                    Oversigt & Taktilt Lab
+                    Oversigt & taktilt Lab
                 </button>
                 ${currentFlade.stations.map(st => `
                     <span class="si-station-arrow">➔</span>
@@ -2755,7 +2755,7 @@ function renderTactileSvgScene(svgType) {
             return `
                 <svg viewBox="0 0 380 120" width="100%" height="120" role="img" aria-label="Direkte træffer med præfiks: bearbejde teksten">
                     <rect width="380" height="120" rx="12" fill="#171219"/>
-                    <text x="18" y="22" fill="#fdba74" font-size="10.5" font-weight="800">DIREKTE PROJEKTØR (BE-): Ingen buffer — fuldt lys på målet</text>
+                    <text x="18" y="22" fill="#fdba74" font-size="10.5" font-weight="800">DIREKTE PROJEKTØR (BE-): Ingen buffer - fuldt lys på målet</text>
                     <polygon points="118,52 246,32 246,96 118,76" fill="rgba(251,191,36,0.16)"/>
                     <rect x="18" y="42" width="102" height="44" rx="10" fill="rgba(251,146,60,0.2)" stroke="#fb923c" stroke-width="2.2"/>
                     <text x="69" y="69" text-anchor="middle" fill="#fde68a" font-size="12.5" font-weight="900">be-arbejde</text>
@@ -2800,7 +2800,7 @@ function renderTactileSvgScene(svgType) {
                     <circle cx="248" cy="60" r="30" fill="rgba(56,189,248,0.12)" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 4"/>
                     <rect x="236" y="42" width="24" height="36" rx="3" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/>
                     <circle cx="255" cy="60" r="2.2" fill="#7dd3fc"/>
-                    <text x="248" y="109" text-anchor="middle" fill="#94a3b8" font-size="11" font-weight="700">Verbum alene — rolig ramme</text>
+                    <text x="248" y="109" text-anchor="middle" fill="#94a3b8" font-size="11" font-weight="700">Verbum alene - rolig ramme</text>
                 </svg>
             `;
         case 'particle_op':
@@ -2884,7 +2884,7 @@ function renderTactileSvgScene(svgType) {
                     <polygon points="180,26 144,52 216,52" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/>
                     <rect x="152" y="52" width="56" height="30" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/>
                     <rect x="173" y="62" width="14" height="20" fill="#38bdf8" opacity="0.5"/>
-                    <text x="180" y="110" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="800">HELHED & RESULTAT — direkte greb (byggede huset)</text>
+                    <text x="180" y="110" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="800">HELHED & RESULTAT - direkte greb (byggede huset)</text>
                 </svg>
             `;
         case 'prep_fokus':
@@ -2898,7 +2898,7 @@ function renderTactileSvgScene(svgType) {
                     <polyline points="190,51 200,58 190,65" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
                     <polyline points="214,52 250,28 286,52" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="5 4"/>
                     <rect x="222" y="52" width="56" height="30" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
-                    <text x="180" y="110" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="800">KONTAKT & PROCES — rettet fokus (byggede på huset)</text>
+                    <text x="180" y="110" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="800">KONTAKT & PROCES - rettet fokus (byggede på huset)</text>
                 </svg>
             `;
 
@@ -3389,7 +3389,7 @@ function renderTactileSvgScene(svgType) {
 }
 
 // ============================================================================
-// 5. DET TAKTILE GROUNDING-LABORATORIUM (Etape 2 — på alle 4 hovedflader & stationer)
+// 5. DET TAKTILE GROUNDING-LABORATORIUM (Etape 2 - på alle 4 hovedflader & stationer)
 // ============================================================================
 export function renderSansningTactileLab(fladeId, navigateFn, initialStationIdx = 0, compactForStation = false) {
     injectSansningIntegrationStyles();

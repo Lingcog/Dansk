@@ -124,7 +124,7 @@ export function renderSansningSocialDeiksisView(container, navigateFn, extraData
             prompt: 'Hvad gør datidsformerne "ville", "skulle" og "kunne" i sætningen "Kunne du lukke vinduet?"',
             options: ['De placerer handlingen i går.', 'De skaber en høflig social buffer lige nu.'],
             correct: 'De skaber en høflig social buffer lige nu.',
-            expl: 'Selvom ordene ligner datid, bruges de her til social distance i nutiden — præcis som at træde et halvt skridt tilbage.'
+            expl: 'Selvom ordene ligner datid, bruges de her til social distance i nutiden - præcis som at træde et halvt skridt tilbage.'
         },
         {
             prompt: 'Hvorfor siger man ofte "Kunne du ikke være så venlig at lukke vinduet?" i stedet for bare "Luk vinduet!" til en fremmed eller kollega?',

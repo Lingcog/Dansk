@@ -388,7 +388,7 @@ export function renderKonjunktionerSaaDuelView(container, navigateFn, extraData 
 
     // Tabs
     const tabs = [
-        { id: 'kognitiv', label: '1. Kognitiv Model & Røntgen', icon: 'compass' },
+        { id: 'kognitiv', label: '1. Kognitiv Model & røntgen', icon: 'compass' },
         { id: 'tester', label: '2. Erstatnings-Testen (Derfor vs. Derefter)', icon: 'compare' },
         { id: 'detektiv', label: '3. "Så"-Detektiven (8 gåder)', icon: 'search' },
         { id: 'builder', label: '4. Sætningsbyggeren', icon: 'bricks' }
@@ -509,7 +509,7 @@ export function renderKonjunktionerSaaDuelView(container, navigateFn, extraData 
             <div class="saa-dual-grid">
                 <div class="saa-role-card konsekvens">
                     <div class="saa-role-header">
-                        <span class="saa-role-tag konsekvens">1. Konjunktion • Konsekvens & Resultat</span>
+                        <span class="saa-role-tag konsekvens">1. Konjunktion • Konsekvens & resultat</span>
                         ${renderDsIcon('zap', '', { size: 20 })}
                     </div>
                     <h2 class="saa-role-title">", så" = Konsekvens (Ingen inversion)</h2>

@@ -15,7 +15,7 @@ import {
 } from '../utils/ordstillingColorCodes.js';
 
 // ============================================================================
-// MONOKROME SVG-IKONER (Kølig nordisk stil — nul emojis)
+// MONOKROME SVG-IKONER (Kølig nordisk stil - nul emojis)
 // ============================================================================
 const SVG_PEN = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>`;
 const SVG_HINT = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>`;
@@ -249,7 +249,7 @@ const BOLIG_SCENARIOS = {
 };
 
 // ============================================================================
-// GENNEMLÆSNINGS-SPØRGSMÅL (Tilpasset Min bolig — 5 lokale tjekspørgsmål)
+// GENNEMLÆSNINGS-SPØRGSMÅL (Tilpasset Min bolig - 5 lokale tjekspørgsmål)
 // ============================================================================
 const BOLIG_REVIEW_QUESTIONS = [
     { id: 'possessive', titleKey: 'rev_q1_title', questionKey: 'rev_q1_text' },
@@ -818,7 +818,7 @@ function ensureNordicWorkshopStyles() {
 }
 
 // ============================================================================
-// KOMPONENT: FANE 7 — SKRIVEHJÆLP TIL MIN BOLIG
+// KOMPONENT: FANE 7 - SKRIVEHJÆLP TIL MIN BOLIG
 // ============================================================================
 export function createMinBoligSkrivevaerksted({ userKeywords, navigateFn, switchTab }) {
     ensureNordicWorkshopStyles();

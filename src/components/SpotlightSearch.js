@@ -62,8 +62,8 @@ const GRAMMAR_TOPICS = [
     {
         id: 'gram_tekstflow',
         category: 'grammar',
-        title: 'Tekstflow & Argumenterende tekstopbygning',
-        subtitle: 'Model A: Klippeøvelse & Model B: 4-farvet logisk analyse',
+        title: 'Tekstflow & argumenterende tekstopbygning',
+        subtitle: 'Model A: Klippeøvelse & model B: 4-farvet logisk analyse',
         desc: 'Lær at opbygge sammenhængende tekster med indledende brobyggere, argumenter og konjunktioner som "for det første", "desuden", "derfor", "så" og "alligevel".',
         example: 'For det første... For det andet... Desuden... Alligevel...',
         viewTarget: 'konjunktioner_tekstflow',
@@ -75,7 +75,7 @@ const GRAMMAR_TOPICS = [
     {
         id: 'gram_talemaader',
         category: 'grammar',
-        title: 'Danske Talemåder & Idiomer',
+        title: 'Danske Talemåder & idiomer',
         subtitle: 'Billedsprog og faste metaforer i hverdagen',
         desc: 'Lær at forstå billedlige udtryk som "Ugler i mosen", "Mad er medicin", "Hjerterum og husrum" og "Få armene ned".',
         example: 'Der er ugler i mosen. = Noget er galt eller mistænkeligt.',
@@ -88,7 +88,7 @@ const GRAMMAR_TOPICS = [
     {
         id: 'gram_punktet_og_broen',
         category: 'grammar',
-        title: 'Punktet og Broen: Verbernes Tider',
+        title: 'Punktet og broen: Verbernes Tider',
         subtitle: 'Nutid, Datid, Førnutid (har/er) og Førdatid (havde/var)',
         desc: 'Forstå forskellen mellem et afsluttet tidspunkt i fortiden (datid) og en forbindelse til nutiden (førnutid).',
         example: 'Jeg spiste i går (punkt) vs. Jeg har spist (forbindelse).',
@@ -101,7 +101,7 @@ const GRAMMAR_TOPICS = [
     {
         id: 'gram_bestemthed',
         category: 'grammar',
-        title: 'Bestemthed & Artikler',
+        title: 'Bestemthed & artikler',
         subtitle: 'en/et, -en/-et, den/det og de',
         desc: 'Træn de danske substantivers køn (fælleskøn og intetkøn) samt forskellen mellem ubestemt og bestemt form i ental og flertal.',
         example: 'en bil ➔ bilen ➔ biler ➔ bilerne',
@@ -129,7 +129,7 @@ const GRAMMAR_TOPICS = [
         category: 'grammar',
         title: 'Små lyde der får en samtale til at fungere',
         subtitle: 'De 20 danske dialoglyde (Øhm, Mhm, Nå, Ej, Puha, Indåndings-"ja" m.fl.)',
-        desc: 'Udforsk de 20 vigtigste danske dialoglyde i vrimlebilledet fordelt på Taler, Lytter og Begge + video-træning.',
+        desc: 'Udforsk de 20 vigtigste danske dialoglyde i vrimlebilledet fordelt på Taler, Lytter og begge + video-træning.',
         example: 'Nå! / Nååå... / Ej, det passer jo ikke!',
         viewTarget: 'samtale_smaalyde',
         extraData: {},
@@ -142,8 +142,8 @@ const GRAMMAR_TOPICS = [
         category: 'grammar',
         title: 'Små ord der får en samtale til at fungere',
         subtitle: 'De 15 samtale-småord (Altså, Nå men, lige, jo, ikke/vel, Præcis m.fl.)',
-        desc: 'Træn turtagning mellem Taler og Lytter, Ja/Jo/Nej-spørgsmål og 100 % enighed i dansk samtale.',
-        example: 'Vi ses i morgen, ikke? — Jo, præcis!',
+        desc: 'Træn turtagning mellem Taler og lytter, Ja/Jo/Nej-spørgsmål og 100 % enighed i dansk samtale.',
+        example: 'Vi ses i morgen, ikke? - Jo, præcis!',
         viewTarget: 'samtale_smaaord',
         extraData: {},
         icon: '💬',
@@ -155,8 +155,8 @@ const GRAMMAR_TOPICS = [
         category: 'grammar',
         title: 'Høflighed på dansk',
         subtitle: 'De 20 vigtigste høflighedsudtryk i vrimlebilledet + 14 videoer & social kontekst',
-        desc: 'Lær at være høflig uden "please": Undskyld (til fremmede), må/vil/skulle, gerne/bede om/bare/lige, Tak for... ↔ Det var så lidt / Velbekomme / Tak for sidst & Ellers tak.',
-        example: 'Jeg vil gerne bede om to croissanter. — Tusind tak for hjælpen! — Det var så lidt!',
+        desc: 'Lær at være høflig uden "please": Undskyld (til fremmede), må/vil/skulle, gerne/bede om/bare/lige, Tak for... ↔ Det var så lidt / Velbekomme / Tak for sidst & ellers tak.',
+        example: 'Jeg vil gerne bede om to croissanter. - Tusind tak for hjælpen! - Det var så lidt!',
         viewTarget: 'samtale_hoeflighed',
         extraData: {},
         icon: '🎩',
@@ -179,14 +179,14 @@ const GRAMMAR_TOPICS = [
     {
         id: 'gram_stoed',
         category: 'grammar',
-        title: 'Det Danske Stød & Udtale',
+        title: 'Det Danske Stød & udtale',
         subtitle: 'Forstå stødets betydning for ordets mening',
         desc: 'Udforsk stødets magi på dansk: forskellen mellem f.eks. "hun" (uden stød) og "hund" (med stød), "bønder" og "bønner".',
         example: 'en hund [hɔnˀ] vs. hun [hɔn]',
         viewTarget: 'det_danske_stoed',
         extraData: {},
         icon: '🗣️',
-        badge: 'Udtale & Lyd',
+        badge: 'Udtale & lyd',
         color: '#8b5cf6'
     },
     {
@@ -250,10 +250,10 @@ function buildSearchIndex() {
             let viewTarget = 'byrummet_vrimmel';
             let sceneName = 'Byrummet';
             const img = noun.sceneImage || '';
-            if (img.includes('koekken')) { viewTarget = 'koekken_hjemmet'; sceneName = 'Køkkenet & Hjemmet'; }
-            else if (img.includes('klasse')) { viewTarget = 'klasse_kontor'; sceneName = 'Klassen & Kontoret'; }
-            else if (img.includes('natur')) { viewTarget = 'natur_fritid'; sceneName = 'Naturen & Fritiden'; }
-            else if (img.includes('station')) { viewTarget = 'station_indkoeb'; sceneName = 'Stationen & Indkøb'; }
+            if (img.includes('koekken')) { viewTarget = 'koekken_hjemmet'; sceneName = 'Køkkenet & hjemmet'; }
+            else if (img.includes('klasse')) { viewTarget = 'klasse_kontor'; sceneName = 'Klassen & kontoret'; }
+            else if (img.includes('natur')) { viewTarget = 'natur_fritid'; sceneName = 'Naturen & fritiden'; }
+            else if (img.includes('station')) { viewTarget = 'station_indkoeb'; sceneName = 'Stationen & indkøb'; }
 
             list.push({
                 id: `noun_${key}`,
@@ -285,10 +285,10 @@ function buildSearchIndex() {
             const scene = verbEntry.scene || 'byrum';
             let viewTarget = 'verber_byrum';
             let sceneName = 'Byen og gaden';
-            if (scene === 'hjem') { viewTarget = 'verber_hjem'; sceneName = 'Hjemmet & Køkkenet'; }
-            else if (scene === 'klasse') { viewTarget = 'verber_klasse'; sceneName = 'Klassen & Kontoret'; }
-            else if (scene === 'park') { viewTarget = 'verber_park'; sceneName = 'Naturen & Fritiden'; }
-            else if (scene === 'station') { viewTarget = 'verber_station'; sceneName = 'Stationen & Indkøb'; }
+            if (scene === 'hjem') { viewTarget = 'verber_hjem'; sceneName = 'Hjemmet & køkkenet'; }
+            else if (scene === 'klasse') { viewTarget = 'verber_klasse'; sceneName = 'Klassen & kontoret'; }
+            else if (scene === 'park') { viewTarget = 'verber_park'; sceneName = 'Naturen & fritiden'; }
+            else if (scene === 'station') { viewTarget = 'verber_station'; sceneName = 'Stationen & indkøb'; }
 
             // Extract translations
             const transMap = {};
@@ -454,7 +454,7 @@ function buildSearchIndex() {
             icon: topic.icon,
             badge: topic.badge,
             badgeColor: topic.color,
-            location: topic.badge === 'Danske sange' ? 'Danske sange' : 'Grammatik & Sætningsopbygning',
+            location: topic.badge === 'Danske sange' ? 'Danske sange' : 'Grammatik & sætningsopbygning',
             viewTarget: topic.viewTarget,
             extraData: topic.extraData,
             sentence: topic.example,
@@ -472,7 +472,7 @@ function buildSearchIndex() {
         { id: 'hjerter', word: 'julehjerter', display: 'flettede julehjerter (fingernem)', forms: 'et hjerte · hjerter · en saks · fingernem', sentence: 'Hjerterne er klippet og flettet med en saks af fingernemme hænder.' },
         { id: 'spind', word: 'edderkoppespind', display: 'edderkoppespind (glimrer)', forms: 'et edderkoppespind · at glimre · alle vegne', sentence: 'Alle vegne mellem grenene glimrer det fine edderkoppespind.' },
         { id: 'spurv', word: 'spurv', display: 'en spurv i kurven', forms: 'en spurv · en kurv → kurven · mon', sentence: 'Mon der bor en lille spurv her i denne flettede kurv?' },
-        { id: 'kraemmerhus', word: 'kræmmerhus', display: 'kræmmerhus · skavank · kogleri', forms: 'et kræmmerhus · en hank · en skavank · grangiv’lig kogleri', sentence: 'Kræmmerhuset med nødder ligner ægte kogler — rent kogleri!' },
+        { id: 'kraemmerhus', word: 'kræmmerhus', display: 'kræmmerhus · skavank · kogleri', forms: 'et kræmmerhus · en hank · en skavank · grangiv’lig kogleri', sentence: 'Kræmmerhuset med nødder ligner ægte kogler - rent kogleri!' },
         { id: 'flag_kugler', word: 'flag', display: 'kurve, kugler, fugle, flag', forms: 'en kurv · en kugle · en fugl · et flag', sentence: 'Der hænger kurve, kugler, fugle og flag op og ned på hele træet.' },
         { id: 'saks_bord', word: 'saks', display: 'en saks & glanspapir', forms: 'en saks · glanspapir · nødder · grankogler', sentence: 'På bordet ligger saksen, rødt papir og nødder til julepynten.' },
         { id: 'familie', word: 'juletræet', display: 'juletræet med sin pynt', forms: 'et juletræ · pynt · at vente på · kønt', sentence: 'Juletræet står klar og venter på, at familien får begyndt.' },

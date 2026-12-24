@@ -316,7 +316,7 @@ export function renderKonjunktionerDaNaarView(container, navigateFn, extraData =
             sceneDesc: 'Den unge mand står klar med mobilen foran opgangen for at ringe, når han kommer hjem.',
             sentence: 'Når jeg kommer hjem, ringer jeg til dig.',
             contextSentence: 'Jeg sender en besked og ringer til dig, når jeg kommer hjem fra skole i eftermiddag.',
-            ruleHint: 'INVERSION VED LEDSÆTNING I FRONT: Når sætningen starter med "Når jeg kommer hjem," fylder hele ledsætningen Plads 1 (Forfeltet) – derfor bytter Verbum og Subjekt plads efter kommaet: "... RINGER JEG til dig"!',
+            ruleHint: 'INVERSION VED LEDSÆTNING I FRONT: Når sætningen starter med "Når jeg kommer hjem," fylder hele ledsætningen Plads 1 (Forfeltet) – derfor bytter Verbum og subjekt plads efter kommaet: "... RINGER JEG til dig"!',
             translations: {
                 en: { word: 'when (later today / soon)', sentence: 'When I get home, I will call you.' },
                 de: { word: 'wenn (später heute / bald)', sentence: 'Wenn ich nach Hause komme, rufe ich dich an.' },
@@ -609,7 +609,7 @@ export function renderKonjunktionerDaNaarView(container, navigateFn, extraData =
             cursor: pointer;
         }
 
-        /* Cards & Quiz */
+        /* Cards & quiz */
         .vaerksted-card, .detektiv-container {
             background: #1e293b;
             border-radius: 20px;
@@ -794,7 +794,7 @@ export function renderKonjunktionerDaNaarView(container, navigateFn, extraData =
 
         const stage = document.createElement('div');
         stage.className = 'vrimmel-stage';
-        stage.innerHTML = `<img src="${baseUrl}assets/da_naar_vrimmel.jpg" alt="Da og Når Vrimlebillede" class="vrimmel-img" />`;
+        stage.innerHTML = `<img src="${baseUrl}assets/da_naar_vrimmel.jpg" alt="Da og når Vrimlebillede" class="vrimmel-img" />`;
 
         const visibleWords = DA_NAAR_DATA.filter(item => activeFilter === 'alle' || item.category === activeFilter);
 
@@ -852,7 +852,7 @@ export function renderKonjunktionerDaNaarView(container, navigateFn, extraData =
                         ${trans.sentence ? `<div style="color:#fde68a; font-size:0.92rem; margin-bottom:0.7rem;">"${trans.sentence}"</div>` : ''}
                     </div>
                     <div class="inspector-scene-box" style="border-left:3px solid #f59e0b;">
-                        <div style="font-size:0.8rem; font-weight:800; color:#fde68a;">Kognitiv & Grammatisk Regel</div>
+                        <div style="font-size:0.8rem; font-weight:800; color:#fde68a;">Kognitiv & grammatisk Regel</div>
                         <p style="color:#cbd5e1; margin:0.3rem 0 0;">${item.ruleHint}</p>
                     </div>
                     <div style="display:flex; gap:0.8rem;">
@@ -1086,7 +1086,7 @@ export function renderKonjunktionerDaNaarView(container, navigateFn, extraData =
     function renderTabDetektiv(parent) {
         const box = document.createElement('div');
         box.className = 'detektiv-container';
-        box.innerHTML = `<h2 style="text-align:center; color:#6ee7b7; margin-top:0;">Da/Når-Detektiven: Symboler & Ordstilling</h2><div id="det-list"></div>`;
+        box.innerHTML = `<h2 style="text-align:center; color:#6ee7b7; margin-top:0;">Da/Når-Detektiven: Symboler & ordstilling</h2><div id="det-list"></div>`;
         parent.appendChild(box);
         const list = box.querySelector('#det-list');
 
@@ -1229,7 +1229,7 @@ export function renderKonjunktionerDaNaarView(container, navigateFn, extraData =
     function renderTabBuilder(parent) {
         const box = document.createElement('div');
         box.className = 'detektiv-container';
-        box.innerHTML = `<h2 style="text-align:center; color:#6ee7b7; margin-top:0;">Sætningsbyggeren: Ordstilling med Da & Når</h2><div id="puz-list"></div>`;
+        box.innerHTML = `<h2 style="text-align:center; color:#6ee7b7; margin-top:0;">Sætningsbyggeren: Ordstilling med Da & når</h2><div id="puz-list"></div>`;
         parent.appendChild(box);
         const list = box.querySelector('#puz-list');
 

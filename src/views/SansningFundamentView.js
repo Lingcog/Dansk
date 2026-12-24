@@ -20,7 +20,7 @@ const FUNDAMENT_HOTSPOTS = [
         y: 30,
         badge: 'Klippegrund • 95%',
         word: 'tydeligvis',
-        title: 'Tydeligvis — synligt bevis lige foran dig',
+        title: 'Tydeligvis - synligt bevis lige foran dig',
         sentence: 'Fyret lyser stadig, så strømmen er tydeligvis ikke gået.',
         translation: {
             en: 'evidently / clearly (visible proof)',
@@ -39,7 +39,7 @@ const FUNDAMENT_HOTSPOTS = [
         y: 50,
         badge: 'Klippegrund • 85%',
         word: 'sikkert',
-        title: 'Sikkert — rolig og fast overbevisning',
+        title: 'Sikkert - rolig og fast overbevisning',
         sentence: 'Stien er bred og tør, så vi når sikkert frem før mørket.',
         translation: {
             en: 'surely / probably (very confident)',
@@ -58,7 +58,7 @@ const FUNDAMENT_HOTSPOTS = [
         y: 56,
         badge: 'Klippegrund • 100%',
         word: 'selvfølgelig',
-        title: 'Selvfølgelig — så indlysende at det giver sig selv',
+        title: 'Selvfølgelig - så indlysende at det giver sig selv',
         sentence: 'Der står et klart skilt her, så vi følger selvfølgelig pilen.',
         translation: {
             en: 'of course / naturally',
@@ -67,7 +67,7 @@ const FUNDAMENT_HOTSPOTS = [
             ar: 'بالطبع / من البديهي'
         },
         klippeDesc: 'Følger automatisk af logik, aftale eller almindelig høflighed. Svaret siger sig selv.',
-        isDesc: 'Hvis noget skal forklares eller forhandles først, er det ikke "selvfølgelig" — så er grunden mere usikker.',
+        isDesc: 'Hvis noget skal forklares eller forhandles først, er det ikke "selvfølgelig" - så er grunden mere usikker.',
         aha: '"Selvfølgelig!" som enstavelses-svar betyder et varmt og imødekommende "ja, det siger sig selv". Som adverbium kan det stå først med V2: "Selvfølgelig hjælper jeg dig."'
     },
     {
@@ -77,7 +77,7 @@ const FUNDAMENT_HOTSPOTS = [
         y: 58,
         badge: 'Klippegrund • 90%',
         word: 'helt sikkert',
-        title: 'Helt sikkert — fælles fast grund under fødderne',
+        title: 'Helt sikkert - fælles fast grund under fødderne',
         sentence: 'De to venner nikker; de husker helt sikkert aftalen fra i går.',
         translation: {
             en: 'definitely / for sure',
@@ -96,7 +96,7 @@ const FUNDAMENT_HOTSPOTS = [
         y: 38,
         badge: 'Gyngende grund • 65%',
         word: 'formentlig',
-        title: 'Formentlig — broen gynger, men bærer nok',
+        title: 'Formentlig - broen gynger, men bærer nok',
         sentence: 'Hængebroen knirker lidt, men den holder formentlig også i dag.',
         translation: {
             en: 'presumably / supposedly',
@@ -115,7 +115,7 @@ const FUNDAMENT_HOTSPOTS = [
         y: 36,
         badge: 'Gyngende grund • 75%',
         word: 'sandsynligvis / antagelig',
-        title: 'Sandsynligvis & antagelig — overvægt for ja',
+        title: 'Sandsynligvis & antagelig - overvægt for ja',
         sentence: 'Skyerne trækker sammen over kløften, så det regner sandsynligvis snart.',
         translation: {
             en: 'probably / most likely',
@@ -134,7 +134,7 @@ const FUNDAMENT_HOTSPOTS = [
         y: 72,
         badge: 'Tynd is • 40%',
         word: 'måske / muligvis',
-        title: 'Måske & muligvis — et forsigtigt skridt på revnet is',
+        title: 'Måske & muligvis - et forsigtigt skridt på revnet is',
         sentence: 'Isen knager under staven; måske kan vi gå over, eller muligvis må vi vende om.',
         translation: {
             en: 'maybe / possibly',
@@ -142,7 +142,7 @@ const FUNDAMENT_HOTSPOTS = [
             es: 'quizás / posiblemente',
             ar: 'ربما / من المحتمل'
         },
-        klippeDesc: 'Ingen garanti overhovedet — vægten er næsten 50/50.',
+        klippeDesc: 'Ingen garanti overhovedet - vægten er næsten 50/50.',
         isDesc: '"Måske" er det mest almindelige mundtlige ord for åben tvivl. "Muligvis" lyder lidt mere forsigtigt og formelt.',
         aha: 'Vigtig ordstillings-regel (DU2/DU3): "Måske" kan stå først uden at bytte subjekt og verbum ("Måske kommer hun"), men ofte bruger danskere alligevel V2 ("Måske er hun syg"). "Muligvis" kræver altid V2 efter forfelt!'
     },
@@ -153,7 +153,7 @@ const FUNDAMENT_HOTSPOTS = [
         y: 64,
         badge: 'Tynd is • 15%',
         word: 'næppe',
-        title: 'Næppe — isen er for tynd til at bære',
+        title: 'Næppe - isen er for tynd til at bære',
         sentence: 'Tågen er tæt og paraplyen lukket; han når næppe frem før solnedgang.',
         translation: {
             en: 'hardly / unlikely to',
@@ -163,7 +163,7 @@ const FUNDAMENT_HOTSPOTS = [
         },
         klippeDesc: 'Modpol til klippegrunden: "næppe" indeholder allerede et indbygget "nej" i sig.',
         isDesc: 'Betyder "sandsynligvis ikke" (kun ca. 10–15% chance). Man bruger IKKE "ikke" sammen med "næppe"!',
-        aha: 'Kæmpe aha-regel: Sig "Han kommer næppe" — aldrig *"Han kommer næppe ikke"! Ordet "næppe" gør allerede sætningen negativ.'
+        aha: 'Kæmpe aha-regel: Sig "Han kommer næppe" - aldrig *"Han kommer næppe ikke"! Ordet "næppe" gør allerede sætningen negativ.'
     }
 ];
 
@@ -176,7 +176,7 @@ const THERMOMETER_LEVELS = [
         zoneLabel: 'Klippegrund (fast vished)',
         groundIcon: '🪨',
         color: '#38bdf8',
-        nuance: '100% — Det siger sig selv. Helt naturligt, logisk eller allerede aftalt.',
+        nuance: '100% - Det siger sig selv. Helt naturligt, logisk eller allerede aftalt.',
         canFrontNoInversion: false,
         canFrontV2: true,
         translations: 'EN: of course • DE: selbstverständlich • ES: por supuesto'
@@ -189,7 +189,7 @@ const THERMOMETER_LEVELS = [
         zoneLabel: 'Klippegrund (synligt bevis)',
         groundIcon: '🗼',
         color: '#38bdf8',
-        nuance: '95% — Du slutter dig til det ud fra klare, synlige tegn lige foran dig.',
+        nuance: '95% - Du slutter dig til det ud fra klare, synlige tegn lige foran dig.',
         canFrontNoInversion: false,
         canFrontV2: true,
         translations: 'EN: evidently / clearly • DE: offensichtlich • ES: evidentemente'
@@ -202,7 +202,7 @@ const THERMOMETER_LEVELS = [
         zoneLabel: 'Klippegrund (tryg forventning)',
         groundIcon: '🥾',
         color: '#67e8f9',
-        nuance: '85% — Stærk indre ro og tillid til, at det holder ("det går nok").',
+        nuance: '85% - Stærk indre ro og tillid til, at det holder ("det går nok").',
         canFrontNoInversion: false,
         canFrontV2: false,
         frontNote: '"Sikkert" står næsten altid i midten af sætningen ("Jonas når sikkert toget"). Vil man starte med det, siger man hellere "Helt sikkert når...".',
@@ -216,7 +216,7 @@ const THERMOMETER_LEVELS = [
         zoneLabel: 'Gyngende grund (overvejende ja)',
         groundIcon: '🌉',
         color: '#fcd34d',
-        nuance: '75% — Det taler de fleste argumenter for, men der er stadig en lille risiko.',
+        nuance: '75% - Det taler de fleste argumenter for, men der er stadig en lille risiko.',
         canFrontNoInversion: false,
         canFrontV2: true,
         translations: 'EN: probably • DE: wahrscheinlich • ES: probablemente'
@@ -229,7 +229,7 @@ const THERMOMETER_LEVELS = [
         zoneLabel: 'Gyngende grund (kvalificeret skøn)',
         groundIcon: '🌫️',
         color: '#fbbf24',
-        nuance: '65% — Du formoder det ud fra din viden, men har ikke set beviset endnu.',
+        nuance: '65% - Du formoder det ud fra din viden, men har ikke set beviset endnu.',
         canFrontNoInversion: false,
         canFrontV2: true,
         translations: 'EN: presumably • DE: vermutlich • ES: presumiblemente'
@@ -242,7 +242,7 @@ const THERMOMETER_LEVELS = [
         zoneLabel: 'Gyngende grund (antagelse)',
         groundIcon: '🧭',
         color: '#f59e0b',
-        nuance: '60% — Man går ud fra det som et rimeligt skøn (lidt mere formelt end formentlig).',
+        nuance: '60% - Man går ud fra det som et rimeligt skøn (lidt mere formelt end formentlig).',
         canFrontNoInversion: false,
         canFrontV2: true,
         translations: 'EN: supposedly / most likely • DE: voraussichtlich • ES: supuestamente'
@@ -255,7 +255,7 @@ const THERMOMETER_LEVELS = [
         zoneLabel: 'Tynd is (åben tvivl)',
         groundIcon: '❄️',
         color: '#fb923c',
-        nuance: '45% — Vægten vipper frit mellem ja og nej. Alt er åbent.',
+        nuance: '45% - Vægten vipper frit mellem ja og nej. Alt er åbent.',
         canFrontNoInversion: true,
         canFrontV2: true,
         frontNote: 'Særregel for "måske": Når "måske" står først, må man både bruge V2 ("Måske når Jonas...") og ligefrem ordstilling ("Måske Jonas når...").',
@@ -269,7 +269,7 @@ const THERMOMETER_LEVELS = [
         zoneLabel: 'Tynd is (svag mulighed)',
         groundIcon: '🧊',
         color: '#f97316',
-        nuance: '35% — Det kan ikke udelukkes, men det føles lidt mere usikkert end "måske".',
+        nuance: '35% - Det kan ikke udelukkes, men det føles lidt mere usikkert end "måske".',
         canFrontNoInversion: false,
         canFrontV2: true,
         translations: 'EN: possibly • DE: möglicherweise • ES: posiblemente'
@@ -282,7 +282,7 @@ const THERMOMETER_LEVELS = [
         zoneLabel: 'Tynd is (tæt på nej)',
         groundIcon: '⚠️',
         color: '#f87171',
-        nuance: '15% — Meget lille chance ("sandsynligvis ikke"). Indeholder allerede en nægtelse!',
+        nuance: '15% - Meget lille chance ("sandsynligvis ikke"). Indeholder allerede en nægtelse!',
         canFrontNoInversion: false,
         canFrontV2: true,
         frontNote: 'Husk: Ingen "ikke" efter "næppe"! Hvis "næppe" står først med V2, lyder det dramatisk eller formelt ("Næppe når Jonas toget...").',
@@ -337,7 +337,7 @@ const QUIZ_QUESTIONS = [
         sentenceSuffix: 'bussen i dag.',
         options: ['næppe', 'selvfølgelig', 'tydeligvis', 'sikkert'],
         correct: 'næppe',
-        explanation: 'Chancen er næsten nul, så isen brister. "Næppe" betyder "sandsynligvis ikke" — uden brug af "ikke".'
+        explanation: 'Chancen er næsten nul, så isen brister. "Næppe" betyder "sandsynligvis ikke" - uden brug af "ikke".'
     },
     {
         prompt: 'Du skal berolige en ven, der er nervøs før sin køreprøve. Du tror stærkt på hende.',

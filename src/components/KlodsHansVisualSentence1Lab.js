@@ -38,8 +38,44 @@ const ICON_SEARCH = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none"
 const ICON_TROPHY = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v6a5 5 0 0 1-10 0V4Z"/></svg>`;
 
 // ============================================================================
-// VISUELLE KORT FOR SÆTNING 1
+// VISUELLE KORT FOR DEL 1 (A1 & A2) — @andersen 6 principper
+// 1-spalte, ingen vs.-kort, ingen parenteser, korte danske mærkater direkte på billede/diagram,
+// ingen bevægelsespile ved sted/ro, rødt kryds (✕) ved negation.
 // ============================================================================
+function khLabelBand(text, accent = '#7ec4ce', bg = 'rgba(43, 110, 120, 0.28)') {
+    return `
+        <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+            <rect x="0" y="106" width="240" height="44" fill="rgba(6, 15, 28, 0.86)"/>
+            <rect x="18" y="115" width="204" height="26" rx="7" fill="${bg}" stroke="${accent}" stroke-width="1.4"/>
+            <text x="120" y="132" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">${text}</text>
+        </svg>
+    `;
+}
+
+function khNegationImageOverlay(text) {
+    return `
+        <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+            <line x1="62" y1="16" x2="178" y2="96" stroke="#ef4444" stroke-width="8" stroke-linecap="round"/>
+            <line x1="178" y1="16" x2="62" y2="96" stroke="#ef4444" stroke-width="8" stroke-linecap="round"/>
+            <rect x="0" y="106" width="240" height="44" fill="rgba(6, 15, 28, 0.88)"/>
+            <rect x="22" y="115" width="196" height="26" rx="7" fill="rgba(239, 68, 68, 0.22)" stroke="#f87171" stroke-width="1.5"/>
+            <text x="120" y="132" text-anchor="middle" fill="#fecaca" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">${text}</text>
+        </svg>
+    `;
+}
+
+function khMotionOverlay(text, accent = '#7ec4ce') {
+    return `
+        <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+            <rect x="0" y="106" width="240" height="44" fill="rgba(6, 15, 28, 0.86)"/>
+            <line x1="16" y1="128" x2="46" y2="128" stroke="${accent}" stroke-width="3" stroke-linecap="round"/>
+            <polygon points="43,122 55,128 43,134" fill="${accent}"/>
+            <rect x="62" y="115" width="164" height="26" rx="7" fill="rgba(43, 110, 120, 0.26)" stroke="${accent}" stroke-width="1.4"/>
+            <text x="144" y="132" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">${text}</text>
+        </svg>
+    `;
+}
+
 export const SENTENCE_1_VISUAL_NODES = [
     {
         id: 'ude_paa_landet',
@@ -48,8 +84,15 @@ export const SENTENCE_1_VISUAL_NODES = [
         matchTokens: ['ude', 'på', 'landet', 'land'],
         leftTitle: 'Ude på landet',
         leftImg: 'assets/klods_hans_s1/ude_landet.jpg',
-        rightTitle: 'Inde i byen',
-        rightImg: 'assets/klods_hans_s1/inde_byen.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.86)"/>
+                <rect x="14" y="112" width="54" height="28" rx="5" fill="rgba(148,163,184,0.16)" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="4 3"/>
+                <text x="41" y="130" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">i byen</text>
+                <rect x="82" y="112" width="144" height="28" rx="6" fill="rgba(34, 197, 94, 0.22)" stroke="#4ade80" stroke-width="1.4"/>
+                <text x="154" y="130" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">ude på landet</text>
+            </svg>
+        `,
         vrimmelSpot: { x: 22, y: 26, radius: 14, label: 'Ude på landet' }
     },
     {
@@ -57,21 +100,39 @@ export const SENTENCE_1_VISUAL_NODES = [
         icon: ICON_CLOCK,
         chipLabel: 'var der',
         matchTokens: ['var', 'der', 'være'],
-        leftTitle: 'var der (dengang)',
+        leftTitle: 'var der',
         leftImg: 'assets/klods_hans_s1/var_der_dengang.jpg',
-        rightTitle: 'ingen (0)',
-        rightImg: 'assets/klods_hans_s1/var_der_tom.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.88)"/>
+                <text x="72" y="112" text-anchor="middle" fill="#fde047" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">var der · før</text>
+                <text x="206" y="112" text-anchor="middle" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="800">nu</text>
+                <line x1="206" y1="118" x2="206" y2="140" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 2"/>
+                <line x1="200" y1="129" x2="86" y2="129" stroke="#fde047" stroke-width="3" stroke-linecap="round"/>
+                <polygon points="90,123 76,129 90,135" fill="#fde047"/>
+                <circle cx="68" cy="129" r="6" fill="#fde047" stroke="#0b1326" stroke-width="1.5"/>
+            </svg>
+        `,
         vrimmelSpot: { x: 20, y: 32, radius: 14, label: 'var der' }
+    },
+    {
+        id: 'kh_a1_her_bor',
+        icon: ICON_HOME,
+        chipLabel: 'Her bor',
+        matchTokens: ['her', 'bor', 'bo'],
+        leftTitle: 'Her bor',
+        leftImg: 'assets/klods_hans_s1/en_gaard.jpg',
+        hybridOverlaySvg: khLabelBand('her bor · nu', '#4ade80', 'rgba(34, 197, 94, 0.22)'),
+        vrimmelSpot: { x: 20, y: 32, radius: 14, label: 'Her bor' }
     },
     {
         id: 'gammel_gaard',
         icon: ICON_HOME,
         chipLabel: 'en gammel gård',
         matchTokens: ['gammel_1'],
-        leftTitle: 'Gammel (gård)',
+        leftTitle: 'en gammel gård',
         leftImg: 'assets/klods_hans_s1/gammel_gaard.jpg',
-        rightTitle: 'Ny (bygning)',
-        rightImg: 'assets/klods_hans_s1/ny_gaard.jpg',
+        hybridOverlaySvg: khLabelBand('en gammel gård', '#fcd34d', 'rgba(245, 158, 11, 0.22)'),
         vrimmelSpot: { x: 20, y: 32, radius: 14, label: 'Gammel gård' }
     },
     {
@@ -79,21 +140,28 @@ export const SENTENCE_1_VISUAL_NODES = [
         icon: ICON_HOME,
         chipLabel: 'en gård',
         matchTokens: ['gård', 'en_1'],
-        leftTitle: 'En gård',
+        leftTitle: 'en gård',
         leftImg: 'assets/klods_hans_s1/en_gaard.jpg',
-        rightTitle: 'Et slot',
-        rightImg: 'assets/klods_hans_s1/et_slot.jpg',
+        hybridOverlaySvg: khLabelBand('en gård', '#4ade80', 'rgba(34, 197, 94, 0.22)'),
         vrimmelSpot: { x: 20, y: 32, radius: 14, label: 'En gård' }
     },
     {
         id: 'i_den',
         icon: ICON_REF_LOOP,
-        chipLabel: 'og i den',
-        matchTokens: ['og', 'i', 'den'],
-        leftTitle: 'i den (i gården)',
+        chipLabel: 'i den',
+        matchTokens: ['i', 'den'],
+        leftTitle: 'i den',
         leftImg: 'assets/klods_hans_s1/i_den.jpg',
-        rightTitle: 'uden for den',
-        rightImg: 'assets/klods_hans_s1/uden_for_den.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.86)"/>
+                <rect x="20" y="112" width="84" height="28" rx="6" fill="rgba(56, 189, 248, 0.2)" stroke="#38bdf8" stroke-width="1.6"/>
+                <text x="62" y="130" text-anchor="middle" fill="#e0f2fe" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">en gård</text>
+                <text x="120" y="131" text-anchor="middle" fill="#fde047" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="900">=</text>
+                <rect x="136" y="112" width="84" height="28" rx="6" fill="rgba(244, 114, 182, 0.22)" stroke="#f472b6" stroke-width="1.6"/>
+                <text x="178" y="130" text-anchor="middle" fill="#fce7f3" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">i den</text>
+            </svg>
+        `,
         vrimmelSpot: { x: 20, y: 32, radius: 15, label: 'den = gården' }
     },
     {
@@ -101,21 +169,30 @@ export const SENTENCE_1_VISUAL_NODES = [
         icon: ICON_PERSON,
         chipLabel: 'en gammel far',
         matchTokens: ['gammel_2'],
-        leftTitle: 'Gammel (person)',
+        leftTitle: 'en gammel far',
         leftImg: 'assets/klods_hans_s1/gammel_far.jpg',
-        rightTitle: 'Ung (person)',
-        rightImg: 'assets/klods_hans_s1/ung_mand.jpg',
+        hybridOverlaySvg: khLabelBand('faren · en gammel far', '#fcd34d', 'rgba(245, 158, 11, 0.22)'),
         vrimmelSpot: { x: 88, y: 58, radius: 13, label: 'Gammel far' }
     },
     {
         id: 'far_havde_soenner',
         icon: ICON_LINK,
-        chipLabel: 'far, som havde tre sønner',
+        chipLabel: 'far og tre sønner',
         matchTokens: ['far', 'som', 'havde', 'have', 'tre', 'sønner', 'søn'],
-        leftTitle: 'Havde 3 sønner',
+        leftTitle: 'far og tre sønner',
         leftImg: 'assets/klods_hans_s1/far_tre_soenner.jpg',
-        rightTitle: 'Alene (0)',
-        rightImg: 'assets/klods_hans_s1/far_alene.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.86)"/>
+                <rect x="14" y="113" width="54" height="26" rx="6" fill="rgba(56, 189, 248, 0.22)" stroke="#38bdf8" stroke-width="1.4"/>
+                <text x="41" y="130" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">en far</text>
+                <circle cx="88" cy="126" r="5" fill="#4ade80"/>
+                <circle cx="102" cy="126" r="5" fill="#4ade80"/>
+                <circle cx="116" cy="126" r="5" fill="#4ade80"/>
+                <rect x="130" y="113" width="96" height="26" rx="6" fill="rgba(34, 197, 94, 0.22)" stroke="#4ade80" stroke-width="1.4"/>
+                <text x="178" y="130" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">tre sønner</text>
+            </svg>
+        `,
         vrimmelSpot: {
             x: 88,
             y: 58,
@@ -131,12 +208,11 @@ export const SENTENCE_1_VISUAL_NODES = [
     {
         id: 'der_var_saa_kloge',
         icon: ICON_BARS,
-        chipLabel: 'der var så kloge',
+        chipLabel: 'så kloge',
         matchTokens: ['der_rel', 'så', 'kloge', 'klog'],
-        leftTitle: 'Så kloge',
+        leftTitle: 'så kloge',
         leftImg: 'assets/klods_hans_s1/saa_kloge.jpg',
-        rightTitle: 'Ikke klog',
-        rightImg: 'assets/klods_hans_s1/ikke_klog.jpg',
+        hybridOverlaySvg: khLabelBand('så kloge', '#fcd34d', 'rgba(245, 158, 11, 0.22)'),
         vrimmelSpot: {
             x: 38,
             y: 38,
@@ -149,14 +225,23 @@ export const SENTENCE_1_VISUAL_NODES = [
         }
     },
     {
+        id: 'kh_a1_ikke_klog',
+        icon: ICON_BARS,
+        chipLabel: 'ikke så klog',
+        matchTokens: ['ikke'],
+        leftTitle: 'ikke så klog',
+        leftImg: 'assets/klods_hans_s1/saa_kloge.jpg',
+        hybridOverlaySvg: khNegationImageOverlay('ikke så klog'),
+        vrimmelSpot: { x: 62, y: 52, radius: 13, label: 'Ikke så klog' }
+    },
+    {
         id: 'storebror',
         icon: ICON_LINK,
         chipLabel: 'storebror',
         matchTokens: ['storebror', 'storebroren'],
-        leftTitle: 'Storebror (ældst)',
+        leftTitle: 'storebror',
         leftDiagramType: 'family_top',
-        rightTitle: 'Yngre brødre',
-        rightDiagramType: 'family_not_top',
+        diagramLabel: 'storebror · ældst',
         vrimmelSpot: { x: 38, y: 46, radius: 13, label: 'Storebror' }
     },
     {
@@ -164,32 +249,39 @@ export const SENTENCE_1_VISUAL_NODES = [
         icon: ICON_LINK,
         chipLabel: 'mellembror',
         matchTokens: ['mellembror', 'mellembroren'],
-        leftTitle: 'Mellembror (i midten)',
+        leftTitle: 'mellembror',
         leftDiagramType: 'family_middle',
-        rightTitle: 'Ældst / yngst',
-        rightDiagramType: 'family_not_middle',
+        diagramLabel: 'mellembror · i midten',
         vrimmelSpot: { x: 52, y: 46, radius: 13, label: 'Mellembror' }
     },
-    // --- SÆTNING 2 (Del 1): En dag fortalte den gamle far dem: »Kongen har sagt, at hans datter skal finde en mand. Den, som taler bedst, vinder hende.« ---
     {
         id: 'en_dag',
         icon: ICON_CALENDAR,
         chipLabel: 'En dag',
-        matchTokens: ['dag', 'en'],
-        leftTitle: 'En dag (én bestemt dag)',
+        matchTokens: ['dag', 'en dag'],
+        leftTitle: 'En dag',
         leftDiagramType: 's2_one_day',
-        rightTitle: 'Alle dage',
-        rightDiagramType: 's2_all_days'
+        diagramLabel: 'én dag ud af mange'
     },
     {
         id: 'fortalte_dem',
         icon: ICON_SPEECH,
         chipLabel: 'fortalte dem',
-        matchTokens: ['fortalte', 'fortælle', 'dem', 'de'],
-        leftTitle: 'Fortalte dem',
+        matchTokens: ['fortalte', 'fortælle', 'siger', 'dem'],
+        leftTitle: 'fortalte dem',
         leftImg: 'assets/klods_hans_s1/far_tre_soenner.jpg',
-        rightTitle: 'Tavs / alene',
-        rightImg: 'assets/klods_hans_s1/far_alene.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="102" width="240" height="48" fill="rgba(6, 15, 28, 0.86)"/>
+                <text x="48" y="130" text-anchor="middle" fill="#fde047" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">siger</text>
+                <path d="M 80 118 Q 90 126 80 134" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round"/>
+                <path d="M 88 113 Q 102 126 88 139" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round"/>
+                <circle cx="122" cy="126" r="4" fill="#4ade80"/>
+                <circle cx="136" cy="126" r="4" fill="#4ade80"/>
+                <circle cx="150" cy="126" r="4" fill="#4ade80"/>
+                <text x="194" y="130" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">lytter</text>
+            </svg>
+        `,
         vrimmelSpot: { x: 88, y: 58, radius: 13, label: 'Far fortæller' }
     },
     {
@@ -199,155 +291,160 @@ export const SENTENCE_1_VISUAL_NODES = [
         matchTokens: ['kongen', 'konge'],
         leftTitle: 'Kongen',
         leftImg: 'assets/klods_hans_s1/kongen.jpg',
-        rightTitle: 'En bonde',
-        rightImg: 'assets/klods_hans_s1/gammel_far.jpg'
+        hybridOverlaySvg: khLabelBand('Kongen', '#fde047', 'rgba(234, 179, 8, 0.22)')
     },
     {
         id: 'har_sagt',
         icon: ICON_CLOCK,
-        chipLabel: 'har sagt, at ...',
-        matchTokens: ['har sagt', 'sige', 'sagt', 'har', 'at'],
-        leftTitle: 'Har sagt (gælder stadig nu)',
+        chipLabel: 'har sagt',
+        matchTokens: ['har sagt', 'sagt'],
+        leftTitle: 'har sagt',
         leftDiagramType: 's2_har_sagt',
-        rightTitle: 'Tavs / ingen besked',
-        rightDiagramType: 's2_ikke_sagt'
+        diagramLabel: 'har sagt · gælder nu'
     },
     {
         id: 'hans_datter',
         icon: ICON_REF_LOOP,
-        chipLabel: 'hans datter',
-        matchTokens: ['hans', 'datter'],
-        leftTitle: 'Hans datter (kongens)',
+        chipLabel: 'prinsessen',
+        matchTokens: ['hans', 'datter', 'prinsessen', 'prinsesse'],
+        leftTitle: 'Prinsessen',
         leftImg: 'assets/klods_hans_s1/prinsessen.jpg',
-        rightTitle: 'Sønner',
-        rightImg: 'assets/klods_hans_s1/far_tre_soenner.jpg'
+        hybridOverlaySvg: khLabelBand('Prinsessen · kongens datter', '#f472b6', 'rgba(244, 114, 182, 0.22)')
     },
     {
         id: 'skal_finde_mand',
         icon: ICON_SEARCH,
         chipLabel: 'skal finde en mand',
         matchTokens: ['skal', 'skulle', 'skal finde', 'finde', 'mand'],
-        leftTitle: 'Skal finde en mand',
+        leftTitle: 'skal finde en mand',
         leftDiagramType: 's2_finde_mand',
-        rightTitle: 'Blive alene',
-        rightDiagramType: 's2_blive_alene'
+        diagramLabel: 'finde en mand →'
     },
     {
         id: 'taler_bedst',
         icon: ICON_BARS,
-        chipLabel: 'Den, som taler bedst',
-        matchTokens: ['den', 'som', 'taler', 'tale', 'bedst', 'god'],
-        leftTitle: 'Taler bedst (nr. 1)',
+        chipLabel: 'taler bedst',
+        matchTokens: ['taler', 'bedst', 'godt'],
+        leftTitle: 'taler bedst',
         leftDiagramType: 's2_taler_bedst',
-        rightTitle: 'Taler dårligst',
-        rightDiagramType: 's2_taler_daarligst'
+        diagramLabel: 'godt → bedre → bedst'
     },
     {
         id: 'vinder_hende',
         icon: ICON_TROPHY,
         chipLabel: 'vinder hende',
         matchTokens: ['vinder', 'vinde', 'hende', 'hun'],
-        leftTitle: 'Vinder hende (datteren)',
+        leftTitle: 'vinder hende',
         leftImg: 'assets/klods_hans_s1/prinsessen.jpg',
-        rightTitle: 'Taber (0)',
-        rightDiagramType: 's2_taber'
+        hybridOverlaySvg: khLabelBand('vinder hende', '#fde047', 'rgba(234, 179, 8, 0.22)')
     },
-    // --- SÆTNING 3 (Del 1, linje 2): Jeg tager til slottet, sagde storebror stolt. Jeg kan tale om store og komplicerede ting. Jeg er meget klog! ---
     {
         id: 'tager_til_slottet',
         icon: ICON_CROWN,
         chipLabel: 'tager til slottet',
-        matchTokens: ['jeg', 'tager', 'tage', 'til', 'slottet', 'slot'],
-        leftTitle: 'Tager til slottet',
+        matchTokens: ['tager', 'tage', 'slottet', 'slot'],
+        leftTitle: 'tager til slottet',
         leftImg: 'assets/klods_hans_s1/et_slot.jpg',
+        hybridOverlaySvg: khMotionOverlay('tager til slottet', '#fde047'),
         vrimmelSpot: { x: 59, y: 28, radius: 13, label: 'Slottet' }
     },
     {
         id: 'sagde_stolt',
         icon: ICON_SPEECH,
-        chipLabel: 'sagde ... stolt',
-        matchTokens: ['sagde', 'sige', 'stolt'],
-        leftTitle: 'Sagde stolt',
+        chipLabel: 'sagde stolt',
+        matchTokens: ['sagde', 'stolt'],
+        leftTitle: 'sagde stolt',
         leftDiagramType: 's3_stolt',
-        rightTitle: 'Genert / stille',
-        rightDiagramType: 's3_genert',
+        diagramLabel: 'sagde stolt',
         vrimmelSpot: { x: 38, y: 46, radius: 13, label: 'Storebror' }
     },
     {
         id: 'kan_tale',
         icon: ICON_SPEECH,
-        chipLabel: 'kan tale om',
-        matchTokens: ['kan tale', 'tale', 'kan', 'om'],
-        leftTitle: 'Kan tale om (evne)',
+        chipLabel: 'kan tale',
+        matchTokens: ['kan tale', 'tale', 'kan', 'kunne'],
+        leftTitle: 'kan tale',
         leftDiagramType: 's3_kan_tale',
-        rightTitle: 'Tavs / kan ikke',
-        rightDiagramType: 's2_ikke_sagt',
+        diagramLabel: 'kan tale godt',
         vrimmelSpot: { x: 38, y: 46, radius: 13, label: 'Storebror taler' }
+    },
+    {
+        id: 'kh_a1_kan_ikke_tale',
+        icon: ICON_SPEECH,
+        chipLabel: 'kan ikke tale',
+        matchTokens: ['kan ikke tale'],
+        leftTitle: 'kan ikke tale',
+        leftDiagramType: 's3_kan_tale',
+        diagramLabel: 'kan ikke tale',
+        diagramNegated: true,
+        vrimmelSpot: { x: 88, y: 58, radius: 13, label: 'Kan ikke tale' }
+    },
+    {
+        id: 'kh_a1_mange_flere',
+        icon: ICON_BARS,
+        chipLabel: 'mange · flere · flest',
+        matchTokens: ['mange', 'flere', 'flest', 'ord'],
+        leftTitle: 'mange · flere · flest',
+        leftDiagramType: 's3_kompliceret',
+        diagramLabel: 'mange → flere → flest'
     },
     {
         id: 'store_komplicerede',
         icon: ICON_BARS,
         chipLabel: 'store og komplicerede',
-        matchTokens: ['store', 'stor', 'og', 'komplicerede', 'kompliceret', 'ting'],
-        leftTitle: 'Store & komplicerede',
+        matchTokens: ['store', 'komplicerede', 'kompliceret', 'ting'],
+        leftTitle: 'store og komplicerede',
         leftDiagramType: 's3_kompliceret',
-        rightTitle: 'Lille & enkelt',
-        rightDiagramType: 's3_enkelt'
+        diagramLabel: 'store og komplicerede ting'
     },
     {
         id: 'meget_klog',
         icon: ICON_BARS,
         chipLabel: 'meget klog',
-        matchTokens: ['er', 'være', 'meget', 'klog'],
-        leftTitle: 'Meget klog',
+        matchTokens: ['meget', 'klog'],
+        leftTitle: 'meget klog',
         leftImg: 'assets/klods_hans_s1/saa_kloge.jpg',
-        rightTitle: 'Ikke klog',
-        rightImg: 'assets/klods_hans_s1/ikke_klog.jpg',
+        hybridOverlaySvg: khLabelBand('meget klog', '#fcd34d', 'rgba(245, 158, 11, 0.22)'),
         vrimmelSpot: { x: 38, y: 38, radius: 13, label: 'Meget klog' }
     },
-    // --- SÆTNING 4 (Del 1, linje 3): Da trådte mellembror frem og smilede: Og jeg vil også gå! Jeg kender mange sange. Ja, jeg er altid glad og god til at synge! ---
     {
         id: 'traadte_frem',
         icon: ICON_PERSON,
         chipLabel: 'trådte frem',
-        matchTokens: ['da', 'trådte', 'træde', 'frem'],
-        leftTitle: 'Trådte frem',
+        matchTokens: ['trådte', 'træde', 'frem'],
+        leftTitle: 'trådte frem',
         leftDiagramType: 's4_frem',
-        rightTitle: 'Trådte tilbage',
-        rightDiagramType: 's4_tilbage',
+        diagramLabel: 'trådte frem →',
         vrimmelSpot: { x: 46, y: 44, radius: 13, label: 'Mellembror' }
     },
     {
         id: 'glad_smilede',
         icon: ICON_PERSON,
-        chipLabel: 'smilede / glad',
+        chipLabel: 'glad',
         matchTokens: ['smilede', 'smile', 'glad'],
-        leftTitle: 'Glad & smilende',
+        leftTitle: 'glad',
         leftDiagramType: 's4_glad',
-        rightTitle: 'Ked af det',
-        rightDiagramType: 's4_ked',
-        vrimmelSpot: { x: 46, y: 44, radius: 13, label: 'Smiler' }
+        diagramLabel: 'glad · smiler',
+        vrimmelSpot: { x: 46, y: 44, radius: 13, label: 'Glad' }
     },
     {
         id: 'vil_ogsaa_gaa',
         icon: ICON_LINK,
-        chipLabel: 'vil også gå',
-        matchTokens: ['og', 'jeg', 'vil', 'ville', 'også', 'ogsaa', 'gå'],
-        leftTitle: 'Vil også gå (+1)',
+        chipLabel: 'vil også med',
+        matchTokens: ['vil', 'ville', 'også', 'ogsaa', 'gå'],
+        leftTitle: 'vil også med',
         leftDiagramType: 's4_ogsaa',
-        rightTitle: 'Kun én går',
-        rightDiagramType: 's4_kun_en',
-        vrimmelSpot: { x: 46, y: 44, radius: 13, label: 'Mellembror vil også' }
+        diagramLabel: 'vil også med · +1',
+        vrimmelSpot: { x: 46, y: 44, radius: 13, label: 'Vil også med' }
     },
     {
         id: 'mange_sange',
         icon: ICON_BARS,
-        chipLabel: 'sange / at synge',
-        matchTokens: ['kender', 'kende', 'mange', 'sange', 'sang', 'synge'],
-        leftTitle: 'Synger sange',
+        chipLabel: 'sange · synger',
+        matchTokens: ['kender', 'kende', 'sange', 'sang', 'synge', 'synger'],
+        leftTitle: 'synger sange',
         leftImg: 'assets/klods_hans_s1/synger_sange.jpg',
-        rightTitle: 'Ingen sange (0)',
-        rightDiagramType: 's4_ingen_sange',
+        hybridOverlaySvg: khLabelBand('sange · synger', '#38bdf8', 'rgba(56, 189, 248, 0.22)'),
         vrimmelSpot: { x: 46, y: 44, radius: 13, label: 'Synger' }
     },
     {
@@ -355,204 +452,196 @@ export const SENTENCE_1_VISUAL_NODES = [
         icon: ICON_CALENDAR,
         chipLabel: 'altid',
         matchTokens: ['altid'],
-        leftTitle: 'Altid (100 %)',
+        leftTitle: 'altid',
         leftDiagramType: 's2_all_days',
-        rightTitle: 'Aldrig (0 %)',
-        rightDiagramType: 's4_aldrig'
+        diagramLabel: 'altid · hver dag'
     },
     {
         id: 'god_til',
         icon: ICON_TROPHY,
         chipLabel: 'god til at synge',
-        matchTokens: ['er', 'være', 'god', 'til', 'at', 'synge'],
-        leftTitle: 'God til (rammer plet)',
+        matchTokens: ['god'],
+        leftTitle: 'god til at synge',
         leftDiagramType: 's4_god_til',
-        rightTitle: 'Ikke god til',
-        rightDiagramType: 's4_svaer'
+        diagramLabel: 'god til at synge'
     },
-    // --- SÆTNING 5–6 (Del 1) ---
     {
         id: 'raabte',
         icon: ICON_SPEECH,
-        chipLabel: 'råbte',
-        matchTokens: ['råbte', 'råbe'],
-        leftTitle: 'Råbte (højt!)',
+        chipLabel: 'råber',
+        matchTokens: ['råbte', 'råber', 'råbe'],
+        leftTitle: 'råber',
         leftDiagramType: 's5_raabte',
-        rightTitle: 'Hviskede (stille)',
-        rightDiagramType: 's5_hviskede',
+        diagramLabel: 'råber højt',
         vrimmelSpot: { x: 68, y: 48, radius: 13, label: 'Klods-Hans råber' }
     },
     {
         id: 'klods_hans_yngst',
         icon: ICON_PERSON,
-        chipLabel: 'Klods-Hans (klodset)',
+        chipLabel: 'Klods-Hans',
         matchTokens: ['klods-hans'],
-        leftTitle: 'Klods-Hans (klodset)',
+        leftTitle: 'Klods-Hans',
         leftImg: 'assets/klods_hans_s1/klodset.jpg',
+        hybridOverlaySvg: khLabelBand('Klods-Hans', '#7ec4ce', 'rgba(43, 110, 120, 0.28)'),
         vrimmelSpot: { x: 62, y: 52, radius: 13, label: 'Klods-Hans' }
     },
     {
         id: 'hest_vs_ged',
         icon: ICON_REF_LOOP,
-        chipLabel: 'ingen hest, men min ged',
-        matchTokens: ['jeg', 'har', 'have', 'ingen', 'hest', 'men', 'tager', 'tage', 'min', 'ged'],
-        leftTitle: 'Min ged (har)',
-        leftImg: 'assets/klods_hans_s1/ged.jpg',
-        rightTitle: 'Ingen hest (0)',
-        rightImg: 'assets/klods_hans_s1/hest.jpg',
-        vrimmelSpot: { x: 72, y: 66, radius: 14, label: 'Geden' }
+        chipLabel: 'ingen hest',
+        matchTokens: ['ingen', 'hest', 'får'],
+        leftTitle: 'ingen hest',
+        leftImg: 'assets/klods_hans_s1/hest.jpg',
+        hybridOverlaySvg: khNegationImageOverlay('ingen hest'),
+        vrimmelSpot: { x: 24, y: 58, radius: 14, label: 'Ingen hest' }
     },
-    // --- SÆTNING 6 (Del 1, linje 5): Faren rystede på hovedet og svarede: Tag du bare geden, Klods-Hans. ---
+    {
+        id: 'kh_a1_maa_faa',
+        icon: ICON_SPEECH,
+        chipLabel: 'må jeg få',
+        matchTokens: ['må', 'få', 'spørger', 'spørge'],
+        leftTitle: 'må jeg få',
+        leftDiagramType: 's6_tilladelse',
+        diagramLabel: 'spørger: må jeg få?',
+        vrimmelSpot: { x: 62, y: 52, radius: 13, label: 'Må jeg få?' }
+    },
     {
         id: 'rystede_paa_hovedet',
         icon: ICON_PERSON,
         chipLabel: 'rystede på hovedet',
-        matchTokens: ['rystede', 'ryste', 'på', 'hovedet', 'hoved'],
-        leftTitle: 'Rystede på hovedet (nej / tvivl)',
+        matchTokens: ['rystede', 'ryste', 'hovedet', 'hoved', 'nej'],
+        leftTitle: 'nej',
         leftDiagramType: 's6_ryste_hoved',
-        rightTitle: 'Nikkede (ja / enig)',
-        rightDiagramType: 's6_nikke',
-        vrimmelSpot: { x: 88, y: 58, radius: 13, label: 'Faren' }
+        diagramLabel: 'nej · rystede på hovedet',
+        vrimmelSpot: { x: 88, y: 58, radius: 13, label: 'Faren siger nej' }
     },
     {
         id: 'svarede',
         icon: ICON_SPEECH,
-        chipLabel: 'svarede',
-        matchTokens: ['svarede', 'svare', 'og'],
-        leftTitle: 'Svarede (retur)',
+        chipLabel: 'svarer',
+        matchTokens: ['svarede', 'svarer', 'svare'],
+        leftTitle: 'svarer',
         leftDiagramType: 's6_svarede',
-        rightTitle: 'Tavs (intet svar)',
-        rightDiagramType: 's2_ikke_sagt',
+        diagramLabel: 'svarer retur',
         vrimmelSpot: { x: 88, y: 58, radius: 13, label: 'Faren svarer' }
     },
-    // --- NYE HUMOR-SÆTNINGER I DEL 1 (Linje 4–8) ---
     {
         id: 'tredje_bror',
         icon: ICON_LINK,
         chipLabel: 'den tredje bror',
-        matchTokens: ['kom', 'komme', 'tredje', 'bror', 'brødre'],
-        leftTitle: 'Den tredje bror (yngst)',
+        matchTokens: ['tredje', 'bror', 'brødre', 'brødrene'],
+        leftTitle: 'den tredje bror',
         leftDiagramType: 'family_bottom',
-        rightTitle: 'De to ældste',
-        rightDiagramType: 'family_not_bottom',
+        diagramLabel: 'den tredje bror · yngst',
         vrimmelSpot: { x: 68, y: 48, radius: 13, label: 'Tredje bror' }
     },
     {
         id: 'ingen_regnede_med',
         icon: ICON_PERSON,
         chipLabel: 'ingen regnede ham med',
-        matchTokens: ['ingen', 'regnede', 'regne'],
-        leftTitle: 'Udenfor (ikke regnet med)',
+        matchTokens: ['regnede', 'regne'],
+        leftTitle: 'ingen regnede ham med',
         leftDiagramType: 's7_udenfor',
-        rightTitle: 'Alle 3 med sammen',
-        rightDiagramType: 's7_alle_med',
+        diagramLabel: 'ikke regnet med',
         vrimmelSpot: { x: 68, y: 48, radius: 13, label: 'Ikke regnet med' }
     },
     {
         id: 'lo_hoejt',
         icon: ICON_SPEECH,
-        chipLabel: 'lo højt af ham',
-        matchTokens: ['lo', 'le', 'højt', 'høj'],
-        leftTitle: 'Lo højt (grinede)',
+        chipLabel: 'griner af ham',
+        matchTokens: ['lo', 'le', 'højt', 'griner', 'grine'],
+        leftTitle: 'griner højt',
         leftDiagramType: 's7_lo',
-        rightTitle: 'Alvorlig / tavs',
-        rightDiagramType: 's3_genert',
-        vrimmelSpot: { x: 42, y: 45, radius: 14, label: 'Brødrene ler' }
+        diagramLabel: 'griner højt',
+        vrimmelSpot: { x: 42, y: 45, radius: 14, label: 'Brødrene griner' }
     },
     {
         id: 'red_af_sted',
         icon: ICON_LANDSCAPE,
-        chipLabel: 'red af sted på fine heste',
-        matchTokens: ['red', 'ride', 'af sted', 'fine', 'fin', 'heste', 'hest', 'giv', 'give'],
-        leftTitle: 'Red af sted på heste',
+        chipLabel: 'rider på fine heste',
+        matchTokens: ['red', 'rider', 'ride', 'af sted', 'fine', 'fin', 'heste', 'væk', 'giv', 'give'],
+        leftTitle: 'rider på fine heste',
         leftImg: 'assets/klods_hans_s1/hest.jpg',
-        rightTitle: 'Blev stående (0)',
-        rightDiagramType: 's5_giver_op',
+        hybridOverlaySvg: khMotionOverlay('rider på fine heste', '#4ade80'),
         vrimmelSpot: { x: 44, y: 52, radius: 14, label: 'Fine heste' }
     },
     {
         id: 'blive_gift',
         icon: ICON_TROPHY,
-        chipLabel: 'lyst til at blive gift',
-        matchTokens: ['lyst', 'blive gift', 'gift', 'vil have'],
-        leftTitle: 'Blive gift (par)',
+        chipLabel: 'giftes',
+        matchTokens: ['lyst', 'blive gift', 'gift', 'giftes'],
+        leftTitle: 'blive gift',
         leftDiagramType: 's2_finde_mand',
-        rightTitle: 'Blive alene',
-        rightDiagramType: 's2_blive_alene'
+        diagramLabel: 'blive gift · et par'
     },
     {
         id: 'tager_alligevel',
         icon: ICON_BARS,
-        chipLabel: 'hvis ... alligevel!',
+        chipLabel: 'alligevel',
         matchTokens: ['hvis', 'alligevel'],
-        leftTitle: 'Alligevel (trods nej!)',
+        leftTitle: 'alligevel',
         leftDiagramType: 's5_proever',
-        rightTitle: 'Stopper ved nej',
-        rightDiagramType: 's6_forbud',
+        diagramLabel: 'alligevel · trods nej',
         vrimmelSpot: { x: 62, y: 52, radius: 13, label: 'Klods-Hans' }
     },
     {
         id: 'kan_baere',
         icon: ICON_PERSON,
-        chipLabel: 'ged / geden',
-        matchTokens: ['tager', 'tage', 'ged', 'geden'],
-        leftTitle: 'En ged',
+        chipLabel: 'en ged',
+        matchTokens: ['ged', 'geden', 'den her'],
+        leftTitle: 'en ged',
         leftImg: 'assets/klods_hans_s1/ged.jpg',
+        hybridOverlaySvg: khLabelBand('en ged · min ged', '#4ade80', 'rgba(34, 197, 94, 0.22)'),
         vrimmelSpot: { x: 72, y: 66, radius: 14, label: 'Geden' }
     },
     {
         id: 'min_egen',
         icon: ICON_LINK,
         chipLabel: 'min egen',
-        matchTokens: ['egen'],
-        leftTitle: 'Min egen (ejer selv)',
+        matchTokens: ['egen', 'min'],
+        leftTitle: 'min egen',
         leftDiagramType: 's8_egen',
-        rightTitle: 'En andens',
-        rightDiagramType: 's8_andens',
+        diagramLabel: 'min egen',
         vrimmelSpot: { x: 72, y: 66, radius: 14, label: 'Min egen ged' }
     },
     {
         id: 'baere_mig',
         icon: ICON_BARS,
-        chipLabel: 'kan godt bære mig',
+        chipLabel: 'kan bære mig',
         matchTokens: ['bære'],
-        leftTitle: 'Kan bære (stærk nok)',
+        leftTitle: 'kan bære mig',
         leftDiagramType: 's8_baere',
-        rightTitle: 'Kan ikke bære (for tung)',
-        rightDiagramType: 's8_for_tung',
+        diagramLabel: 'kan bære mig',
         vrimmelSpot: { x: 72, y: 64, radius: 14, label: 'Bærer ham' }
     },
     {
         id: 'sprang_op',
         icon: ICON_TROPHY,
-        chipLabel: 'sprang op på geden',
-        matchTokens: ['sprang', 'springe'],
-        leftTitle: 'Sprang op (hurtigt hop)',
+        chipLabel: 'hopper op på geden',
+        matchTokens: ['sprang', 'springe', 'hopper', 'hoppe', 'op'],
+        leftTitle: 'hopper op på geden',
         leftDiagramType: 's8_sprang',
-        rightTitle: 'Blev nede på jorden',
-        rightDiagramType: 's8_blev_nede',
-        vrimmelSpot: { x: 68, y: 50, radius: 14, label: 'Sprang op!' }
+        diagramLabel: 'hopper op på geden →',
+        vrimmelSpot: { x: 68, y: 50, radius: 14, label: 'Hopper op!' }
     },
     {
         id: 'her_kommer_jeg',
         icon: ICON_LANDSCAPE,
         chipLabel: 'Her kommer jeg!',
         matchTokens: ['kommer', 'komme'],
-        leftTitle: 'Her kommer jeg! (frem)',
+        leftTitle: 'Her kommer jeg!',
         leftDiagramType: 's8_kommer',
-        rightTitle: 'Går væk / gemmer sig',
-        rightDiagramType: 's8_gaar_vaek',
+        diagramLabel: 'Her kommer jeg! →',
         vrimmelSpot: { x: 68, y: 48, radius: 14, label: 'Her kommer jeg!' }
     },
     {
         id: 'red_ud_ad_vejen',
         icon: ICON_LANDSCAPE,
-        chipLabel: 'red ud ad vejen',
-        matchTokens: ['red', 'ride', 'vejen', 'vej'],
-        leftTitle: 'Red ud ad vejen',
+        chipLabel: 'ud ad vejen',
+        matchTokens: ['vejen', 'vej'],
+        leftTitle: 'red ud ad vejen',
         leftImg: 'assets/klods_hans_s1/klods_hans.jpg',
-        rightTitle: 'Stod stille',
-        rightDiagramType: 's5_giver_op',
+        hybridOverlaySvg: khMotionOverlay('ud ad vejen', '#fde047'),
         vrimmelSpot: { x: 70, y: 58, radius: 15, label: 'Ud ad vejen' }
     }
 ];
@@ -562,7 +651,7 @@ export function findSentence2NodeByToken(token) {
     const rawText = (token.text || '').toLowerCase().trim();
     const rawKey = (token.key || '').toLowerCase().trim();
 
-    if (rawText === 'gamle' || rawText === 'far' || rawKey === 'gammel' || rawKey === 'far') {
+    if (rawText === 'gamle' || rawText === 'far' || rawText === 'faren' || rawKey === 'gammel' || rawKey === 'far') {
         return SENTENCE_1_VISUAL_NODES.find(n => n.id === 'gammel_far') || null;
     }
 
@@ -576,19 +665,63 @@ export function findSentence2NodeByToken(token) {
     return null;
 }
 
-export function findDel1VisualNodeByToken(lineIndex, token) {
+export function findDel1VisualNodeByToken(lineIndex, token, level = 'a2') {
     if (!token) return null;
-    if (lineIndex === 1) return findSentence2NodeByToken(token);
     const rawText = (token.text || '').toLowerCase().trim();
     const rawKey = (token.key || '').toLowerCase().trim();
+
+    // A1 Del 1 (9 prosa-linjer: 0..8) — 100 % synk med den faktiske A1-tekst, ingen støj-enkeltord
+    if (level === 'a1') {
+        const a1LineMap = {
+            0: ['gammel_gaard', 'ude_paa_landet', 'kh_a1_her_bor', 'far_havde_soenner'],
+            1: ['en_dag', 'fortalte_dem', 'gammel_far', 'hans_datter', 'skal_finde_mand', 'taler_bedst'],
+            2: ['tager_til_slottet', 'storebror', 'kh_a1_mange_flere', 'kan_tale', 'meget_klog'],
+            3: ['mellembror', 'vil_ogsaa_gaa', 'tager_til_slottet', 'mange_sange', 'taler_bedst'],
+            4: ['tredje_bror', 'kh_a1_ikke_klog', 'glad_smilede', 'klods_hans_yngst'],
+            5: ['vil_ogsaa_gaa', 'raabte', 'klods_hans_yngst', 'lo_hoejt', 'red_af_sted'],
+            6: ['klods_hans_yngst', 'kan_baere', 'glad_smilede', 'kh_a1_maa_faa', 'gammel_far', 'blive_gift'],
+            7: ['rystede_paa_hovedet', 'svarede', 'gammel_far', 'hest_vs_ged', 'kh_a1_kan_ikke_tale'],
+            8: ['kan_baere', 'klods_hans_yngst', 'baere_mig', 'sprang_op', 'mange_sange', 'her_kommer_jeg', 'raabte']
+        };
+        if (lineIndex === 0 && (rawText === 'gammel' || rawText === 'gård' || rawKey === 'gård' || rawKey === 'gammel')) {
+            return SENTENCE_1_VISUAL_NODES.find(n => n.id === 'gammel_gaard') || null;
+        }
+        if (lineIndex === 4 && (rawText === 'ikke' || rawText === 'klog' || rawKey === 'klog')) {
+            return SENTENCE_1_VISUAL_NODES.find(n => n.id === 'kh_a1_ikke_klog') || null;
+        }
+        if (lineIndex === 6 && (rawText === 'gamle' || rawText === 'ged' || rawKey === 'ged' || rawKey === 'gammel')) {
+            return SENTENCE_1_VISUAL_NODES.find(n => n.id === 'kan_baere') || null;
+        }
+        if (lineIndex === 6 && (rawText === 'hest' || rawKey === 'hest')) {
+            return SENTENCE_1_VISUAL_NODES.find(n => n.id === 'red_af_sted') || null;
+        }
+        if (lineIndex === 7 && (rawText === 'kan' || rawText === 'ikke' || rawText === 'tale' || rawKey === 'tale')) {
+            return SENTENCE_1_VISUAL_NODES.find(n => n.id === 'kh_a1_kan_ikke_tale') || null;
+        }
+        if (lineIndex === 7 && (rawText === 'får' || rawText === 'ingen' || rawText === 'hest' || rawKey === 'hest')) {
+            return SENTENCE_1_VISUAL_NODES.find(n => n.id === 'hest_vs_ged') || null;
+        }
+        const a1Ids = a1LineMap[lineIndex];
+        if (!a1Ids) return null;
+        for (const id of a1Ids) {
+            const node = SENTENCE_1_VISUAL_NODES.find(n => n.id === id);
+            if (node && (node.matchTokens.includes(rawText) || node.matchTokens.includes(rawKey))) {
+                return node;
+            }
+        }
+        return null;
+    }
+
+    // A2 Del 1 (linjer 1..8; linje 0 bruger findSentence1NodeByToken)
+    if (lineIndex === 1) return findSentence2NodeByToken(token);
 
     const lineNodeMap = {
         2: ['storebror', 'tager_til_slottet', 'sagde_stolt', 'kan_tale', 'store_komplicerede', 'meget_klog'],
         3: ['mellembror', 'traadte_frem', 'glad_smilede', 'vil_ogsaa_gaa', 'mange_sange', 'altid', 'god_til'],
-        4: ['tredje_bror', 'ingen_regnede_med', 'der_var_saa_kloge', 'klods_hans_yngst'],
+        4: ['tredje_bror', 'ingen_regnede_med', 'kh_a1_ikke_klog', 'klods_hans_yngst'],
         5: ['storebror', 'mellembror', 'klods_hans_yngst', 'vil_ogsaa_gaa', 'raabte', 'lo_hoejt', 'red_af_sted'],
         6: ['gammel_far', 'red_af_sted', 'raabte', 'blive_gift', 'tager_alligevel'],
-        7: ['gammel_far', 'rystede_paa_hovedet', 'svarede', 'hest_vs_ged', 'kan_tale', 'der_var_saa_kloge', 'tredje_bror'],
+        7: ['gammel_far', 'rystede_paa_hovedet', 'svarede', 'hest_vs_ged', 'kh_a1_kan_ikke_tale', 'der_var_saa_kloge', 'tredje_bror'],
         8: ['min_egen', 'baere_mig', 'sprang_op', 'raabte', 'her_kommer_jeg', 'red_ud_ad_vejen', 'mange_sange', 'kan_baere']
     };
     const ids = lineNodeMap[lineIndex];
@@ -598,7 +731,7 @@ export function findDel1VisualNodeByToken(lineIndex, token) {
         return SENTENCE_1_VISUAL_NODES.find(n => n.id === 'gammel_far') || null;
     }
     if (lineIndex === 4 && (rawText === 'ikke' || rawText === 'klog' || rawKey === 'klog')) {
-        return SENTENCE_1_VISUAL_NODES.find(n => n.id === 'der_var_saa_kloge') || null;
+        return SENTENCE_1_VISUAL_NODES.find(n => n.id === 'kh_a1_ikke_klog') || null;
     }
     if (lineIndex === 4 && (rawText === 'kaldte' || rawKey === 'kalde')) {
         return SENTENCE_1_VISUAL_NODES.find(n => n.id === 'klods_hans_yngst') || null;
@@ -607,7 +740,7 @@ export function findDel1VisualNodeByToken(lineIndex, token) {
         return SENTENCE_1_VISUAL_NODES.find(n => n.id === 'hest_vs_ged') || null;
     }
     if (lineIndex === 7 && (rawText === 'kan' || rawText === 'ikke' || rawText === 'tale' || rawKey === 'tale')) {
-        return SENTENCE_1_VISUAL_NODES.find(n => n.id === 'kan_tale') || null;
+        return SENTENCE_1_VISUAL_NODES.find(n => n.id === 'kh_a1_kan_ikke_tale') || null;
     }
     if (lineIndex === 8 && (rawText === 'sang' || rawKey === 'synge')) {
         return SENTENCE_1_VISUAL_NODES.find(n => n.id === 'mange_sange') || null;
@@ -644,8 +777,20 @@ export const SCENE_2_VISUAL_NODES = [
         icon: ICON_SEARCH,
         chipLabel: 'en død krage',
         matchTokens: ['død', 'krage'],
-        leftTitle: 'En død krage (fund 1)',
+        leftTitle: 'En død krage',
         leftImg: 'assets/klods_hans_s2/krage.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="100" width="240" height="50" fill="rgba(6, 15, 28, 0.88)"/>
+                <circle cx="30" cy="125" r="11" fill="rgba(239, 68, 68, 0.2)" stroke="#ef4444" stroke-width="1.8"/>
+                <line x1="25" y1="120" x2="35" y2="130" stroke="#f87171" stroke-width="2.6" stroke-linecap="round"/>
+                <line x1="35" y1="120" x2="25" y2="130" stroke="#f87171" stroke-width="2.6" stroke-linecap="round"/>
+                <text x="50" y="129" text-anchor="start" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">død</text>
+                <circle cx="96" cy="125" r="2.2" fill="#64748b"/>
+                <path d="M 114 128 Q 124 114 138 122 Q 128 126 134 132 Q 122 132 114 128 Z" fill="#94a3b8"/>
+                <text x="148" y="129" text-anchor="start" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">en krage</text>
+            </svg>
+        `,
         rightTitle: 'Fin gave fra slottet',
         rightImg: 'assets/klods_hans_s1/et_slot.jpg',
         vrimmelSpot: { x: 81, y: 20, radius: 13, label: 'En død krage' }
@@ -655,8 +800,17 @@ export const SCENE_2_VISUAL_NODES = [
         icon: ICON_SEARCH,
         chipLabel: 'en gammel træsko',
         matchTokens: ['træsko', 'gammel'],
-        leftTitle: 'En gammel træsko (fund 2)',
+        leftTitle: 'En gammel træsko',
         leftImg: 'assets/klods_hans_s2/traesko.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="100" width="240" height="50" fill="rgba(6, 15, 28, 0.88)"/>
+                <polyline points="20,113 28,121 22,128 31,137" fill="none" stroke="#fcd34d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                <text x="40" y="129" text-anchor="start" fill="#fcd34d" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">gammel</text>
+                <path d="M 106 132 L 134 132 Q 140 132 138 125 L 128 119 L 116 119 Q 108 119 106 127 Z" fill="#d97706" stroke="#fde68a" stroke-width="1.5"/>
+                <text x="148" y="129" text-anchor="start" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">en træsko</text>
+            </svg>
+        `,
         rightTitle: 'Nyt og fint',
         rightImg: 'assets/klods_hans_s1/et_slot.jpg',
         vrimmelSpot: { x: 19, y: 88, radius: 13, label: 'En gammel træsko' }
@@ -666,8 +820,19 @@ export const SCENE_2_VISUAL_NODES = [
         icon: ICON_SEARCH,
         chipLabel: 'mudder fra grøften',
         matchTokens: ['mudder', 'grøften', 'grøft'],
-        leftTitle: 'Mudder fra grøften (fund 3)',
+        leftTitle: 'Mudder fra grøften',
         leftImg: 'assets/klods_hans_s2/mudder.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.88)"/>
+                <path d="M 16 124 L 38 124 L 48 140 L 84 140 L 94 124 L 114 124" fill="none" stroke="#94a3b8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M 52 138 Q 66 127 80 138 Z" fill="#b45309"/>
+                <line x1="66" y1="131" x2="66" y2="110" stroke="#fcd34d" stroke-width="3" stroke-linecap="round"/>
+                <polygon points="60,113 66,102 72,113" fill="#fcd34d"/>
+                <text x="172" y="119" text-anchor="middle" fill="#fcd34d" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">mudder</text>
+                <text x="172" y="137" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700">fra grøften</text>
+            </svg>
+        `,
         rightTitle: 'Et fint slot',
         rightImg: 'assets/klods_hans_s1/et_slot.jpg',
         vrimmelSpot: { x: 23, y: 82, radius: 14, label: 'Mudder fra grøften' }
@@ -677,8 +842,24 @@ export const SCENE_2_VISUAL_NODES = [
         icon: ICON_CROWN,
         chipLabel: 'den fineste slags',
         matchTokens: ['fineste', 'fin', 'slags'],
-        leftTitle: 'Den fineste slags (stolt!)',
+        leftTitle: 'Den fineste slags',
         leftImg: 'assets/klods_hans_s2/fineste_slags.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="94" width="240" height="56" fill="rgba(6, 15, 28, 0.88)"/>
+                <rect x="24" y="119" width="26" height="12" rx="3" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1.6"/>
+                <text x="37" y="144" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700">fin</text>
+                <line x1="56" y1="125" x2="68" y2="125" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+                <polygon points="66,121 74,125 66,129" fill="#64748b"/>
+                <rect x="80" y="111" width="28" height="20" rx="3" fill="#0369a1" stroke="#7ec4ce" stroke-width="1.6"/>
+                <text x="94" y="144" text-anchor="middle" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700">finere</text>
+                <line x1="115" y1="121" x2="129" y2="121" stroke="#fde047" stroke-width="2.2" stroke-linecap="round"/>
+                <polygon points="127,117 136,121 127,125" fill="#fde047"/>
+                <rect x="144" y="101" width="64" height="30" rx="4" fill="#ca8a04" stroke="#fde047" stroke-width="2"/>
+                <polygon points="168,108 172,115 179,115 173,119 175,126 168,122 161,126 163,119 157,115 164,115" fill="#fef08a"/>
+                <text x="176" y="144" text-anchor="middle" fill="#fde047" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">den fineste</text>
+            </svg>
+        `,
         rightTitle: 'Almindeligt mudder i grøften',
         rightImg: 'assets/klods_hans_s2/mudder.jpg',
         vrimmelSpot: { x: 23, y: 82, radius: 14, label: 'Den fineste slags!' }
@@ -687,10 +868,21 @@ export const SCENE_2_VISUAL_NODES = [
         id: 's2_fyldte_lommen',
         icon: ICON_SEARCH,
         chipLabel: 'fyldte han lommen',
-        matchTokens: ['fyldte', 'fylde', 'lommen', 'lomme'],
-        leftTitle: 'Fyldte lommen (helt fuld)',
+        matchTokens: ['fyldte', 'fylder', 'fylde', 'lommen', 'lomme', 'tager', 'tage'],
+        leftTitle: 'Fyldte lommen',
         leftImg: 'assets/klods_hans_s2/fyldt_lomme.jpg',
-        rightTitle: 'Tom lomme (intet i)',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.88)"/>
+                <path d="M 32 115 L 32 134 Q 32 142 40 142 L 66 142 Q 74 142 74 134 L 74 115" fill="rgba(245, 158, 11, 0.34)" stroke="#fcd34d" stroke-width="2.4" stroke-linecap="round"/>
+                <line x1="36" y1="126" x2="70" y2="126" stroke="#fde68a" stroke-width="2" stroke-dasharray="3 2"/>
+                <line x1="53" y1="100" x2="53" y2="117" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+                <polygon points="47,114 53,124 59,114" fill="#4ade80"/>
+                <text x="154" y="119" text-anchor="middle" fill="#4ade80" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">fyldte</text>
+                <text x="154" y="137" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">lommen</text>
+            </svg>
+        `,
+        rightTitle: 'Tom lomme',
         rightImg: 'assets/klods_hans_s2/tom_lomme.jpg',
         vrimmelSpot: { x: 74, y: 54, radius: 14, label: 'Fyldte lommen' }
     },
@@ -699,9 +891,19 @@ export const SCENE_2_VISUAL_NODES = [
         icon: ICON_PERSON,
         chipLabel: 'De to brødre',
         matchTokens: ['de', 'to', 'brødre', 'brødrene', 'bror', 'deres'],
-        leftTitle: 'De to brødre (foran)',
+        leftTitle: 'De to brødre',
         leftImg: 'assets/klods_hans_s2/broedre_foran.jpg',
-        rightTitle: 'Klods-Hans alene (bagefter)',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="100" width="240" height="50" fill="rgba(6, 15, 28, 0.88)"/>
+                <circle cx="34" cy="125" r="11" fill="rgba(56, 189, 248, 0.28)" stroke="#38bdf8" stroke-width="2"/>
+                <text x="34" y="129" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">1</text>
+                <circle cx="64" cy="125" r="11" fill="rgba(56, 189, 248, 0.28)" stroke="#38bdf8" stroke-width="2"/>
+                <text x="64" y="129" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">2</text>
+                <text x="154" y="129" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">de to brødre</text>
+            </svg>
+        `,
+        rightTitle: 'Klods-Hans alene',
         rightImg: 'assets/klods_hans_s2/klods_hans_ged.jpg',
         vrimmelSpot: { x: 38, y: 50, radius: 15, label: 'De to brødre' }
     },
@@ -709,9 +911,22 @@ export const SCENE_2_VISUAL_NODES = [
         id: 's2_foran_heste',
         icon: ICON_LANDSCAPE,
         chipLabel: 'red foran på heste',
-        matchTokens: ['red', 'ride', 'foran', 'på', 'heste', 'hest'],
+        matchTokens: ['red', 'rider', 'ride', 'foran', 'bagved', 'på', 'heste', 'hest'],
         leftTitle: 'Foran på heste',
         leftImg: 'assets/klods_hans_s2/broedre_foran.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.88)"/>
+                <line x1="18" y1="120" x2="206" y2="120" stroke="#475569" stroke-width="2" stroke-dasharray="4 3"/>
+                <circle cx="38" cy="120" r="5" fill="#94a3b8"/>
+                <text x="38" y="141" text-anchor="middle" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700">bagved</text>
+                <circle cx="130" cy="120" r="7" fill="#38bdf8" stroke="#0b1326" stroke-width="1.5"/>
+                <circle cx="149" cy="120" r="7" fill="#fde047" stroke="#0b1326" stroke-width="1.5"/>
+                <line x1="162" y1="120" x2="204" y2="120" stroke="#fde047" stroke-width="3" stroke-linecap="round"/>
+                <polygon points="201,114 214,120 201,126" fill="#fde047"/>
+                <text x="156" y="141" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">foran · på heste</text>
+            </svg>
+        `,
         rightTitle: 'Bagefter på ged',
         rightImg: 'assets/klods_hans_s2/klods_hans_ged.jpg',
         vrimmelSpot: { x: 38, y: 55, radius: 15, label: 'Foran på heste' }
@@ -720,9 +935,10 @@ export const SCENE_2_VISUAL_NODES = [
         id: 's2_talte_ikke',
         icon: ICON_SPEECH,
         chipLabel: 'talte ikke',
-        matchTokens: ['talte', 'tale', 'ikke'],
-        leftTitle: 'Talte ikke (helt stille)',
+        matchTokens: ['talte', 'taler', 'tale', 'ikke'],
+        leftTitle: 'Talte ikke',
         leftDiagramType: 's2_ikke_sagt',
+        diagramLabel: 'talte ikke · helt stille',
         rightTitle: 'Taler højt',
         rightDiagramType: 's3_kan_tale',
         vrimmelSpot: { x: 42, y: 48, radius: 14, label: 'Stille på vejen' }
@@ -730,10 +946,11 @@ export const SCENE_2_VISUAL_NODES = [
     {
         id: 's2_for_aarsag',
         icon: ICON_LINK,
-        chipLabel: 'for / og / så (sammenhæng)',
+        chipLabel: 'for / og / så',
         matchTokens: ['for', 'og', 'så'],
-        leftTitle: 'Årsag & sammenhæng (A → B)',
+        leftTitle: 'Årsag & sammenhæng',
         leftDiagramType: 's2_cause_for',
+        diagramLabel: 'for · og · så',
         rightTitle: 'Uden sammenhæng',
         rightDiagramType: 's2_no_link',
         vrimmelSpot: { x: 42, y: 48, radius: 14, label: 'Sammenhæng' }
@@ -742,9 +959,19 @@ export const SCENE_2_VISUAL_NODES = [
         id: 's2_taenkte_kloge',
         icon: ICON_BARS,
         chipLabel: 'tænkte over alt det kloge',
-        matchTokens: ['tænkte', 'tænke', 'over', 'kloge', 'klog', 'sige'],
+        matchTokens: ['tænkte', 'tænker', 'tænke', 'over', 'kloge', 'klog', 'ord', 'sige'],
         leftTitle: 'Tænker over kloge ord',
         leftImg: 'assets/klods_hans_s1/saa_kloge.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.88)"/>
+                <circle cx="22" cy="136" r="3" fill="#94a3b8"/>
+                <circle cx="33" cy="129" r="4.5" fill="#cbd5e1"/>
+                <ellipse cx="96" cy="121" rx="48" ry="16" fill="rgba(253, 224, 71, 0.2)" stroke="#fde047" stroke-width="1.8"/>
+                <text x="96" y="125" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">kloge ord</text>
+                <text x="192" y="125" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">tænkte</text>
+            </svg>
+        `,
         rightTitle: 'Tænker ikke over fine ord',
         rightImg: 'assets/klods_hans_s1/ikke_klog.jpg',
         vrimmelSpot: { x: 42, y: 48, radius: 14, label: 'Tænker over kloge ord' }
@@ -752,10 +979,11 @@ export const SCENE_2_VISUAL_NODES = [
     {
         id: 's2_vil_skal',
         icon: ICON_CLOCK,
-        chipLabel: 'vil / skal (plan fremad)',
+        chipLabel: 'vil / skal',
         matchTokens: ['vil', 'ville', 'skal', 'skulle', 'have', 'blive', 'gør', 'gøre'],
-        leftTitle: 'Vil / skal (plan fremad)',
+        leftTitle: 'Vil / skal',
         leftDiagramType: 's6_tilladelse',
+        diagramLabel: 'vil · skal →',
         rightTitle: 'Vil ikke / stop',
         rightDiagramType: 's6_forbud',
         vrimmelSpot: { x: 50, y: 24, radius: 14, label: 'Plan mod slottet' }
@@ -765,8 +993,9 @@ export const SCENE_2_VISUAL_NODES = [
         icon: ICON_LANDSCAPE,
         chipLabel: 'Her kommer jeg!',
         matchTokens: ['her', 'kommer', 'komme', 'jeg', 'er', 'være'],
-        leftTitle: 'Her kommer jeg! (hen imod)',
+        leftTitle: 'Her kommer jeg!',
         leftDiagramType: 's8_kommer',
+        diagramLabel: 'her kommer jeg →',
         rightTitle: 'Går væk',
         rightDiagramType: 's8_gaar_vaek',
         vrimmelSpot: { x: 74, y: 44, radius: 14, label: 'Her kommer jeg!' }
@@ -775,9 +1004,10 @@ export const SCENE_2_VISUAL_NODES = [
         id: 's2_raabte',
         icon: ICON_SPEECH,
         chipLabel: 'råbte / sagde / spurgte',
-        matchTokens: ['råbte', 'råbe', 'spurgte', 'spørge', 'sagde', 'svarede', 'svare'],
+        matchTokens: ['råbte', 'råber', 'råbe', 'spurgte', 'spørger', 'spørge', 'sagde', 'siger', 'svarede', 'svarer', 'svare'],
         leftTitle: 'Råbte højt',
         leftDiagramType: 's5_raabte',
+        diagramLabel: 'råbte · sagde · spurgte',
         rightTitle: 'Hviskede stille',
         rightDiagramType: 's5_hviskede',
         vrimmelSpot: { x: 74, y: 44, radius: 14, label: 'Råber på vejen' }
@@ -786,20 +1016,42 @@ export const SCENE_2_VISUAL_NODES = [
         id: 's2_se_fundet',
         icon: ICON_SEARCH,
         chipLabel: 'har fundet / viste',
-        matchTokens: ['se', 'har', 'havde', 'fundet', 'finde', 'viste', 'vise'],
+        matchTokens: ['se', 'har', 'havde', 'fundet', 'finder', 'finde', 'viste', 'viser', 'vise', 'kigger', 'kigge'],
         leftTitle: 'Har fundet og viser frem',
         leftImg: 'assets/klods_hans_s2/krage.jpg',
-        rightTitle: 'Tom hånd (intet fundet)',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.88)"/>
+                <polygon points="54,104 57,112 65,115 57,118 54,126 51,118 43,115 51,112" fill="#fde047"/>
+                <text x="54" y="141" text-anchor="middle" fill="#fde047" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">har fundet</text>
+                <line x1="86" y1="116" x2="142" y2="116" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+                <polygon points="139,110 152,116 139,122" fill="#38bdf8"/>
+                <circle cx="176" cy="116" r="7" fill="#38bdf8"/>
+                <path d="M 190 107 Q 198 116 190 125" fill="none" stroke="#7ec4ce" stroke-width="2.2" stroke-linecap="round"/>
+                <text x="182" y="141" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">viste</text>
+            </svg>
+        `,
+        rightTitle: 'Tom hånd',
         rightImg: 'assets/klods_hans_s1/var_der_tom.jpg',
         vrimmelSpot: { x: 81, y: 20, radius: 14, label: 'Se, hvad jeg har fundet!' }
     },
     {
         id: 's2_landevejen',
         icon: ICON_LANDSCAPE,
-        chipLabel: 'på landevejen (videre frem)',
-        matchTokens: ['landevejen', 'landevej', 'vej', 'videre', 'fremme', 'længere', 'lidt'],
+        chipLabel: 'på landevejen',
+        matchTokens: ['landevejen', 'landevej', 'vejen', 'vej', 'videre', 'græsset', 'græs', 'slottet', 'slot', 'senere', 'fremme', 'længere', 'lidt'],
         leftTitle: 'Videre frem ad landevejen',
         leftImg: 'assets/klods_hans_s2/landevej.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.88)"/>
+                <line x1="20" y1="115" x2="196" y2="115" stroke="#7ec4ce" stroke-width="3" stroke-linecap="round"/>
+                <polygon points="193,109 208,115 193,121" fill="#7ec4ce"/>
+                <line x1="20" y1="124" x2="192" y2="124" stroke="#475569" stroke-width="1.8" stroke-dasharray="6 4"/>
+                <text x="72" y="142" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">på landevejen</text>
+                <text x="184" y="142" text-anchor="middle" fill="#7ec4ce" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">videre frem</text>
+            </svg>
+        `,
         rightTitle: 'Inde i byen',
         rightImg: 'assets/klods_hans_s1/inde_byen.jpg',
         vrimmelSpot: { x: 50, y: 50, radius: 16, label: 'Landevejen' }
@@ -811,6 +1063,17 @@ export const SCENE_2_VISUAL_NODES = [
         matchTokens: ['give', 'kongedatteren', 'kongedatter', 'prinsessen', 'prinsesse'],
         leftTitle: 'Give til prinsessen',
         leftImg: 'assets/klods_hans_s1/prinsessen.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="94" width="240" height="56" fill="rgba(6, 15, 28, 0.88)"/>
+                <circle cx="34" cy="124" r="7" fill="#38bdf8"/>
+                <path d="M 46 116 Q 94 96 142 114" fill="none" stroke="#fde047" stroke-width="2.8" stroke-linecap="round"/>
+                <polygon points="136,118 149,116 141,106" fill="#fde047"/>
+                <text x="94" y="134" text-anchor="middle" fill="#fde047" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">give</text>
+                <polygon points="164,126 168,110 177,120 186,110 190,126" fill="#f472b6" stroke="#fbcfe8" stroke-width="1.2"/>
+                <text x="177" y="143" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">til prinsessen</text>
+            </svg>
+        `,
         rightTitle: 'Klods-Hans på landevejen',
         rightImg: 'assets/klods_hans_s1/klods_hans.jpg',
         vrimmelSpot: { x: 50, y: 22, radius: 14, label: 'Slottet & prinsessen' }
@@ -820,8 +1083,9 @@ export const SCENE_2_VISUAL_NODES = [
         icon: ICON_PERSON,
         chipLabel: 'han / hun / du / dem',
         matchTokens: ['han', 'dem', 'du', 'hun', 'sig', 'hvad', 'hvor'],
-        leftTitle: 'Taler sammen (han → dem)',
+        leftTitle: 'Taler sammen',
         leftDiagramType: 's6_svarede',
+        diagramLabel: 'han → dem · du',
         rightTitle: 'Helt alene',
         rightDiagramType: 's7_udenfor',
         vrimmelSpot: { x: 55, y: 48, radius: 15, label: 'Samtale på vejen' }
@@ -831,8 +1095,9 @@ export const SCENE_2_VISUAL_NODES = [
         icon: ICON_REF_LOOP,
         chipLabel: 'den / det / til / fra / med',
         matchTokens: ['den', 'det', 'med', 'fra', 'til'],
-        leftTitle: 'Peger på tingen (A → B)',
+        leftTitle: 'Peger på tingen',
         leftDiagramType: 's2_give_to',
+        diagramLabel: 'den · det · til · fra',
         rightTitle: 'Væk fra målet',
         rightDiagramType: 's8_gaar_vaek',
         vrimmelSpot: { x: 81, y: 20, radius: 14, label: 'Peger på fundet' }
@@ -841,9 +1106,10 @@ export const SCENE_2_VISUAL_NODES = [
         id: 's2_lo_hoejt',
         icon: ICON_SPEECH,
         chipLabel: 'lo højt',
-        matchTokens: ['lo', 'le', 'højt', 'bare', 'jo'],
+        matchTokens: ['lo', 'ler', 'le', 'griner', 'grine', 'højt', 'smiler', 'smile', 'bare', 'jo'],
         leftTitle: 'Lo højt',
         leftDiagramType: 's7_lo',
+        diagramLabel: 'lo højt',
         rightTitle: 'Alvorlig / ked af det',
         rightDiagramType: 's4_ked',
         vrimmelSpot: { x: 38, y: 50, radius: 14, label: 'Brødrene ler højt' }
@@ -852,9 +1118,10 @@ export const SCENE_2_VISUAL_NODES = [
         id: 's2_glad_fantastisk',
         icon: ICON_BARS,
         chipLabel: 'glad / helt fantastisk',
-        matchTokens: ['glad', 'fantastisk', 'helt'],
+        matchTokens: ['glad', 'fantastisk', 'pludselig', 'helt'],
         leftTitle: 'Glad & begejstret',
         leftDiagramType: 's4_glad',
+        diagramLabel: 'glad · helt fantastisk',
         rightTitle: 'Ked af det',
         rightDiagramType: 's4_ked',
         vrimmelSpot: { x: 74, y: 44, radius: 14, label: 'Glad & munter' }
@@ -864,8 +1131,9 @@ export const SCENE_2_VISUAL_NODES = [
         icon: ICON_CLOCK,
         chipLabel: 'nu / igen / også',
         matchTokens: ['igen', 'nu', 'også'],
-        leftTitle: 'Igen / også (+1 mere)',
+        leftTitle: 'Igen / også',
         leftDiagramType: 's4_ogsaa',
+        diagramLabel: 'nu · igen · også',
         rightTitle: 'Kun én gang',
         rightDiagramType: 's4_kun_en',
         vrimmelSpot: { x: 74, y: 44, radius: 14, label: 'Igen!' }
@@ -874,9 +1142,10 @@ export const SCENE_2_VISUAL_NODES = [
         id: 's2_vendte_om',
         icon: ICON_REF_LOOP,
         chipLabel: 'vendte sig om',
-        matchTokens: ['vendte', 'vende', 'om'],
-        leftTitle: 'Vendte sig om (kigger tilbage)',
+        matchTokens: ['vendte', 'vender', 'vende', 'om', 'ryster', 'ryste', 'hovedet', 'hoved'],
+        leftTitle: 'Vendte sig om',
         leftDiagramType: 's2_turn_around',
+        diagramLabel: 'vendte sig om',
         rightTitle: 'Kigger lige frem',
         rightDiagramType: 's4_frem',
         vrimmelSpot: { x: 38, y: 50, radius: 14, label: 'Vendte sig om' }
@@ -891,6 +1160,322 @@ export function findDel2VisualNodeByToken(token) {
     return SCENE_2_VISUAL_NODES.find(node =>
         node.matchTokens.includes(rawText) || (rawKey && node.matchTokens.includes(rawKey))
     ) || null;
+}
+
+// ============================================================================
+// VISUELLE KORT FOR SCENE 3 (I riddersalen ved slottet — Integreret 1:1-grafik)
+// ============================================================================
+export const SCENE_3_VISUAL_NODES = [
+    {
+        id: 's3_riddersalen',
+        icon: ICON_HOME,
+        chipLabel: 'inde i riddersalen',
+        matchTokens: ['inde', 'riddersalen', 'salen', 'slottet'],
+        leftTitle: 'Inde i riddersalen',
+        leftImg: 'assets/klods_hans_s3/riddersalen.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="98" width="240" height="52" fill="rgba(6, 15, 28, 0.88)"/>
+                <rect x="18" y="109" width="44" height="30" rx="5" fill="rgba(56, 189, 248, 0.14)" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 3"/>
+                <circle cx="40" cy="124" r="6" fill="#fcd34d"/>
+                <text x="74" y="128" text-anchor="start" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">inde i riddersalen</text>
+            </svg>
+        `,
+        vrimmelSpot: { x: 50, y: 24, radius: 14, label: 'Riddersalen' }
+    },
+    {
+        id: 's3_kongen_trone',
+        icon: ICON_CROWN,
+        chipLabel: 'kongen på sin trone',
+        matchTokens: ['kongen', 'sad', 'sidder', 'siger', 'trone', 'tronen', 'vis', 'kan'],
+        leftTitle: 'Kongen på sin trone',
+        leftImg: 'assets/klods_hans_s3/kongen_trone.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="98" width="240" height="52" fill="rgba(6, 15, 28, 0.88)"/>
+                <polygon points="20,120 23,110 29,115 34,108 39,115 45,110 48,120" fill="#fcd34d"/>
+                <path d="M 22 124 L 22 138 M 46 124 L 46 138 M 20 132 L 48 132" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round"/>
+                <text x="60" y="128" text-anchor="start" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">kongen · sad på sin trone</text>
+            </svg>
+        `,
+        vrimmelSpot: { x: 86, y: 53, radius: 13, label: 'Kongen på tronen' }
+    },
+    {
+        id: 's3_svedte_varmt',
+        icon: ICON_PERSON,
+        chipLabel: 'så varmt og svedte',
+        matchTokens: ['svedte', 'sveder', 'stammede', 'stammer', 'varmt', 'stønnede', 'stønner', 'storebror', 'mellembror'],
+        leftTitle: 'Så varmt og svedte',
+        leftImg: 'assets/klods_hans_s3/broedre_sveder.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="98" width="240" height="52" fill="rgba(6, 15, 28, 0.88)"/>
+                <path d="M 20 137 Q 24 130 20 124 Q 16 118 20 111" fill="none" stroke="#f97316" stroke-width="2.2" stroke-linecap="round"/>
+                <path d="M 30 137 Q 34 130 30 124 Q 26 118 30 111" fill="none" stroke="#fb923c" stroke-width="2.2" stroke-linecap="round"/>
+                <path d="M 46 112 Q 54 125 54 130 A 8 8 0 0 1 38 130 Q 38 125 46 112 Z" fill="#38bdf8"/>
+                <text x="66" y="128" text-anchor="start" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">så varmt · svedte</text>
+            </svg>
+        `,
+        vrimmelSpot: { x: 18, y: 54, radius: 14, label: 'Det er så varmt' }
+    },
+    {
+        id: 's3_huske_glemt',
+        icon: ICON_SPEECH,
+        chipLabel: 'kan ikke huske',
+        matchTokens: ['huske', 'husker', 'glemt', 'glemmer', 'ikke', 'sige', 'alt'],
+        leftTitle: 'Kan ikke huske',
+        leftImg: 'assets/klods_hans_s3/broedre_sveder.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="98" width="240" height="52" fill="rgba(6, 15, 28, 0.88)"/>
+                <rect x="16" y="109" width="38" height="24" rx="10" fill="rgba(239, 68, 68, 0.16)" stroke="#94a3b8" stroke-width="1.8"/>
+                <circle cx="24" cy="138" r="2.5" fill="#94a3b8"/>
+                <line x1="29" y1="115" x2="41" y2="127" stroke="#ef4444" stroke-width="2.8" stroke-linecap="round"/>
+                <line x1="41" y1="115" x2="29" y2="127" stroke="#ef4444" stroke-width="2.8" stroke-linecap="round"/>
+                <text x="64" y="128" text-anchor="start" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">kan ikke huske · glemt</text>
+            </svg>
+        `,
+        vrimmelSpot: { x: 23, y: 56, radius: 13, label: 'Kan ikke huske / glemt' }
+    },
+    {
+        id: 's3_varm_ovn',
+        icon: ICON_BARS,
+        chipLabel: 'varm ovn',
+        matchTokens: ['ovn', 'ovnen', 'varme', 'ild', 'stege', 'mad', 'bruge', 'god'],
+        leftTitle: 'Varm ovn og stege mad',
+        leftImg: 'assets/klods_hans_s3/varm_ovn.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="98" width="240" height="52" fill="rgba(6, 15, 28, 0.88)"/>
+                <path d="M 32 138 C 21 138 19 125 27 117 C 28 122 31 122 32 110 C 41 117 44 128 39 135 C 37 137 35 138 32 138 Z" fill="#f97316"/>
+                <path d="M 32 136 C 28 136 27 130 31 126 C 35 129 36 136 32 136 Z" fill="#fde047"/>
+                <path d="M 50 135 Q 53 128 50 121 Q 47 115 50 109" fill="none" stroke="#fb923c" stroke-width="2" stroke-linecap="round"/>
+                <path d="M 58 135 Q 61 128 58 121 Q 55 115 58 109" fill="none" stroke="#fb923c" stroke-width="2" stroke-linecap="round"/>
+                <text x="72" y="128" text-anchor="start" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">varm ovn · stege mad</text>
+            </svg>
+        `,
+        vrimmelSpot: { x: 74, y: 55, radius: 12, label: 'Varm ovn / stege mad' }
+    },
+    {
+        id: 's3_red_ind_ged',
+        icon: ICON_LANDSCAPE,
+        chipLabel: 'red lige ind på sin ged',
+        matchTokens: ['red', 'rider', 'ind', 'ged', 'hilste', 'hej', 'kom', 'kommer', 'med', 'klods-hans'],
+        leftTitle: 'Red lige ind på sin ged',
+        leftImg: 'assets/klods_hans_s3/klods_hans_ged_sal.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="98" width="240" height="52" fill="rgba(6, 15, 28, 0.88)"/>
+                <path d="M 38 140 L 38 110 L 56 110 L 56 140" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <line x1="14" y1="125" x2="44" y2="125" stroke="#fcd34d" stroke-width="3" stroke-linecap="round"/>
+                <polygon points="41,119 52,125 41,131" fill="#fcd34d"/>
+                <text x="66" y="128" text-anchor="start" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">red lige ind · på sin ged</text>
+            </svg>
+        `,
+        vrimmelSpot: { x: 61, y: 71, radius: 14, label: 'Red lige ind på sin ged' }
+    },
+    {
+        id: 's3_prinsessen_lyste',
+        icon: ICON_CROWN,
+        chipLabel: 'prinsessen lyste op',
+        matchTokens: ['prinsessen', 'lyste', 'lyser', 'smiler', 'op', 'spurgte', 'spørger', 'fortæl', 'mere', 'vide', 'se'],
+        leftTitle: 'Prinsessen lyste op',
+        leftImg: 'assets/klods_hans_s3/prinsessen_ler.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="98" width="240" height="52" fill="rgba(6, 15, 28, 0.88)"/>
+                <circle cx="30" cy="124" r="6" fill="#fcd34d"/>
+                <line x1="30" y1="110" x2="30" y2="114" stroke="#fcd34d" stroke-width="2" stroke-linecap="round"/>
+                <line x1="30" y1="134" x2="30" y2="138" stroke="#fcd34d" stroke-width="2" stroke-linecap="round"/>
+                <line x1="16" y1="124" x2="20" y2="124" stroke="#fcd34d" stroke-width="2" stroke-linecap="round"/>
+                <line x1="40" y1="124" x2="44" y2="124" stroke="#fcd34d" stroke-width="2" stroke-linecap="round"/>
+                <line x1="20" y1="114" x2="23" y2="117" stroke="#fcd34d" stroke-width="2" stroke-linecap="round"/>
+                <line x1="37" y1="131" x2="40" y2="134" stroke="#fcd34d" stroke-width="2" stroke-linecap="round"/>
+                <path d="M 52 117 Q 58 124 52 131" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round"/>
+                <path d="M 57 113 Q 65 124 57 135" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+                <text x="72" y="128" text-anchor="start" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">lyste op · fortæl mere</text>
+            </svg>
+        `,
+        vrimmelSpot: { x: 78, y: 52, radius: 13, label: 'Prinsessen lyste op' }
+    },
+    {
+        id: 's3_krage_traesko',
+        icon: ICON_SEARCH,
+        chipLabel: 'kragen i træskoen',
+        matchTokens: ['krage', 'kragen', 'død', 'træsko', 'træskoen', 'den', 'tænkte', 'lave'],
+        leftTitle: 'Kragen i træskoen',
+        leftImg: 'assets/klods_hans_s3/krage_traesko.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="98" width="240" height="52" fill="rgba(6, 15, 28, 0.88)"/>
+                <path d="M 18 136 L 56 136 Q 63 136 60 128 L 49 121 L 28 121 Q 19 121 18 131 Z" fill="rgba(217, 119, 6, 0.35)" stroke="#fde68a" stroke-width="1.8"/>
+                <path d="M 27 121 Q 36 108 48 115 Q 41 119 44 123 Q 34 124 27 121 Z" fill="#cbd5e1"/>
+                <text x="74" y="128" text-anchor="start" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">kragen · i træskoen</text>
+            </svg>
+        `,
+        vrimmelSpot: { x: 43, y: 51, radius: 12, label: 'Kragen i træskoen' }
+    },
+    {
+        id: 's3_selvfoelgelig_toeve',
+        icon: ICON_SPEECH,
+        chipLabel: 'selvfølgelig uden at tøve',
+        matchTokens: ['selvfølgelig', 'uden', 'tøve', 'svarede', 'svarer', 'sagde', 'hurtigt'],
+        leftTitle: 'Uden at tøve',
+        leftImg: 'assets/klods_hans_s3/klods_hans_ged_sal.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="98" width="240" height="52" fill="rgba(6, 15, 28, 0.88)"/>
+                <line x1="14" y1="124" x2="36" y2="124" stroke="#38bdf8" stroke-width="2.8" stroke-linecap="round"/>
+                <polygon points="33,118 43,124 33,130" fill="#38bdf8"/>
+                <polyline points="48,124 53,129 63,117" fill="none" stroke="#34d399" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <text x="72" y="128" text-anchor="start" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">selvfølgelig · uden at tøve</text>
+            </svg>
+        `,
+        vrimmelSpot: { x: 49, y: 58, radius: 13, label: 'Uden at tøve' }
+    },
+    {
+        id: 's3_sovs_mudder',
+        icon: ICON_SEARCH,
+        chipLabel: 'sovsen og mudderet',
+        matchTokens: ['sovs', 'sovsen', 'mudder', 'mudderet', 'rakte', 'viser', 'frem', 'her', 'råbte', 'råber'],
+        leftTitle: 'Sovsen og mudderet',
+        leftImg: 'assets/klods_hans_s3/sovs_mudder.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="98" width="240" height="52" fill="rgba(6, 15, 28, 0.88)"/>
+                <path d="M 24 111 Q 32 124 32 129 A 8 8 0 0 1 16 129 Q 16 124 24 111 Z" fill="#b45309" stroke="#fcd34d" stroke-width="1.4"/>
+                <line x1="38" y1="124" x2="54" y2="124" stroke="#fcd34d" stroke-width="2.8" stroke-linecap="round"/>
+                <polygon points="51,118 61,124 51,130" fill="#fcd34d"/>
+                <text x="68" y="128" text-anchor="start" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="800">sovsen · rakte mudderet frem</text>
+            </svg>
+        `,
+        vrimmelSpot: { x: 55, y: 58, radius: 11, label: 'Sovsen og mudderet' }
+    },
+    {
+        id: 's3_lo_klappede',
+        icon: ICON_SPEECH,
+        chipLabel: 'lo og klappede',
+        matchTokens: ['lo', 'griner', 'klappede', 'klapper', 'hænderne', 'igen', 'hun'],
+        leftTitle: 'Lo og klappede',
+        leftImg: 'assets/klods_hans_s3/prinsessen_ler.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="98" width="240" height="52" fill="rgba(6, 15, 28, 0.88)"/>
+                <line x1="22" y1="133" x2="31" y2="117" stroke="#fcd34d" stroke-width="3" stroke-linecap="round"/>
+                <line x1="42" y1="133" x2="33" y2="117" stroke="#fcd34d" stroke-width="3" stroke-linecap="round"/>
+                <line x1="32" y1="106" x2="32" y2="111" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+                <line x1="22" y1="109" x2="26" y2="113" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+                <line x1="42" y1="109" x2="38" y2="113" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+                <path d="M 48 122 Q 55 131 62 122" fill="none" stroke="#34d399" stroke-width="2.4" stroke-linecap="round"/>
+                <text x="70" y="128" text-anchor="start" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">lo · klappede i hænderne</text>
+            </svg>
+        `,
+        vrimmelSpot: { x: 78, y: 52, radius: 13, label: 'Lo og klappede' }
+    },
+    {
+        id: 's3_anderledes',
+        icon: ICON_EYE,
+        chipLabel: 'virkelig anderledes',
+        matchTokens: ['virkelig', 'anderledes', 'dig', 'vil', 'have', 'jeg'],
+        leftTitle: 'Virkelig anderledes',
+        leftImg: 'assets/klods_hans_s3/klods_hans_ged_sal.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.88)"/>
+                <circle cx="34" cy="117" r="7" fill="#64748b"/>
+                <circle cx="56" cy="117" r="7" fill="#64748b"/>
+                <text x="45" y="140" text-anchor="middle" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">ens</text>
+                <line x1="94" y1="107" x2="94" y2="142" stroke="#334155" stroke-width="1.5"/>
+                <circle cx="132" cy="117" r="10" fill="rgba(251, 191, 36, 0.25)"/>
+                <polygon points="132,108 135,114 141,115 136,119 138,125 132,122 126,125 128,119 123,115 129,114" fill="#fbbf24"/>
+                <text x="150" y="121" text-anchor="start" fill="#fcd34d" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">anderledes</text>
+            </svg>
+        `,
+        vrimmelSpot: { x: 49, y: 58, radius: 14, label: 'Virkelig anderledes' }
+    },
+    {
+        id: 's3_rejste_sig_valgt',
+        icon: ICON_CROWN,
+        chipLabel: 'rejste sig og har valgt',
+        matchTokens: ['rejste', 'rejser', 'sig', 'erklærede', 'ser', 'ud', 'valgt', 'vælger', 'mand', 'sin'],
+        leftTitle: 'Rejste sig og har valgt',
+        leftImg: 'assets/klods_hans_s3/kongen_trone.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="98" width="240" height="52" fill="rgba(6, 15, 28, 0.88)"/>
+                <line x1="26" y1="138" x2="26" y2="117" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+                <polygon points="20,120 26,109 32,120" fill="#38bdf8"/>
+                <polyline points="42,125 48,131 59,117" fill="none" stroke="#fcd34d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <text x="70" y="128" text-anchor="start" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800">rejste sig · har valgt</text>
+            </svg>
+        `,
+        vrimmelSpot: { x: 86, y: 53, radius: 13, label: 'Rejste sig og erklærede' }
+    },
+    {
+        id: 's3_hele_salen_jublede',
+        icon: ICON_TROPHY,
+        chipLabel: 'hele salen jublede',
+        matchTokens: ['hele', 'jublede', 'jubler', 'kor', 'hurra', 'alle'],
+        leftTitle: 'Hele salen jublede',
+        leftImg: 'assets/klods_hans_s3/hele_salen_jubler.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="98" width="240" height="52" fill="rgba(6, 15, 28, 0.88)"/>
+                <circle cx="20" cy="123" r="4" fill="#94a3b8"/>
+                <path d="M 14 136 L 20 128 L 26 136 M 13 118 L 20 126 L 27 118" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+                <circle cx="38" cy="120" r="4.5" fill="#fcd34d"/>
+                <path d="M 32 136 L 38 126 L 44 136 M 30 114 L 38 124 L 46 114" fill="none" stroke="#fcd34d" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="56" cy="123" r="4" fill="#94a3b8"/>
+                <path d="M 50 136 L 56 128 L 62 136 M 49 118 L 56 126 L 63 118" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+                <line x1="38" y1="104" x2="38" y2="110" stroke="#fcd34d" stroke-width="2" stroke-linecap="round"/>
+                <line x1="27" y1="106" x2="31" y2="111" stroke="#fcd34d" stroke-width="2" stroke-linecap="round"/>
+                <line x1="49" y1="106" x2="45" y2="111" stroke="#fcd34d" stroke-width="2" stroke-linecap="round"/>
+                <text x="72" y="128" text-anchor="start" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">hele salen · jublede i kor</text>
+            </svg>
+        `,
+        vrimmelSpot: { x: 44, y: 55, radius: 15, label: 'Hele salen jublede' }
+    },
+    {
+        id: 's3_vundet_hjerte',
+        icon: ICON_TROPHY,
+        chipLabel: 'vundet hendes hjerte',
+        matchTokens: ['vundet', 'vinder', 'vinde', 'hjerte', 'hendes'],
+        leftTitle: 'vundet hendes hjerte',
+        leftImg: 'assets/klods_hans_s3/prinsessen_ler.jpg',
+        hybridOverlaySvg: `
+            <svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.88)"/>
+                <path d="M 48 118 C 48 110 36 108 36 117 C 36 125 48 134 48 134 C 48 134 60 125 60 117 C 60 108 48 110 48 118 Z" fill="rgba(244,114,182,0.34)" stroke="#f472b6" stroke-width="1.8"/>
+                <text x="48" y="144" text-anchor="middle" fill="#f9a8d4" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="800">hjerte</text>
+                <line x1="70" y1="123" x2="100" y2="123" stroke="#fde047" stroke-width="2.4" stroke-linecap="round"/>
+                <polygon points="98,118 108,123 98,128" fill="#fde047"/>
+                <rect x="114" y="109" width="114" height="28" rx="7" fill="rgba(234, 179, 8, 0.22)" stroke="#fde047" stroke-width="1.4"/>
+                <text x="171" y="127" text-anchor="middle" fill="#fef08a" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800">vundet hendes hjerte</text>
+            </svg>
+        `,
+        vrimmelSpot: { x: 78, y: 52, radius: 13, label: 'Vundet hendes hjerte' }
+    }
+];
+
+export function findDel3VisualNodeByToken(token) {
+    if (!token) return null;
+    const rawText = (token.text || '').toLowerCase().trim();
+    const rawKey = (token.key || '').toLowerCase().trim();
+    if (!rawText && !rawKey) return null;
+    if (rawText) {
+        const byExactText = SCENE_3_VISUAL_NODES.find(node => node.matchTokens.includes(rawText));
+        if (byExactText) return byExactText;
+    }
+    if (rawKey) {
+        const byExactKey = SCENE_3_VISUAL_NODES.find(node => node.matchTokens.includes(rawKey));
+        if (byExactKey) return byExactKey;
+    }
+    const parts = rawText.replace(/[^a-zæøå0-9-]+/gi, ' ').trim().split(/\s+/).filter(Boolean);
+    for (const p of parts) {
+        const byPart = SCENE_3_VISUAL_NODES.find(node => node.matchTokens.includes(p));
+        if (byPart) return byPart;
+    }
+    return null;
 }
 
 function renderCustomDiagram(variant) {
@@ -1815,11 +2400,11 @@ function renderCustomDiagram(variant) {
             return `
                 <svg viewBox="0 0 240 150" width="100%" style="display:block; aspect-ratio:16/10; border-radius:9px;" aria-hidden="true">
                     <rect width="240" height="150" rx="9" fill="#0b1326"/>
-                    <!-- Prinsesse-node til venstre + fremtidspil mod mål (par) -->
+                    <!-- Prinsesse-node til venstre + fremtidspil mod mål -->
                     <circle cx="52" cy="75" r="18" fill="rgba(244,114,182,0.25)" stroke="#f472b6" stroke-width="3"/>
                     <line x1="76" y1="75" x2="142" y2="75" stroke="#fde047" stroke-width="3.5" stroke-dasharray="6,4"/>
                     <polygon points="140,68 154,75 140,82" fill="#fde047"/>
-                    <!-- Mål: Par (to sammenkoblede cirkler) -->
+                    <!-- Mål: Par med to sammenkoblede cirkler -->
                     <circle cx="176" cy="75" r="16" fill="rgba(56,189,248,0.25)" stroke="#38bdf8" stroke-width="3"/>
                     <circle cx="198" cy="75" r="16" fill="rgba(253,224,71,0.25)" stroke="#fde047" stroke-width="3"/>
                 </svg>
@@ -1837,7 +2422,7 @@ function renderCustomDiagram(variant) {
             return `
                 <svg viewBox="0 0 240 150" width="100%" style="display:block; aspect-ratio:16/10; border-radius:9px;" aria-hidden="true">
                     <rect width="240" height="150" rx="9" fill="#0b1326"/>
-                    <!-- 3 stigende søjler (god → bedre → BEDST) -->
+                    <!-- 3 stigende søjler: god → bedre → BEDST -->
                     <rect x="36" y="96" width="32" height="34" rx="4" fill="#1e3a5f" stroke="#38bdf8" stroke-width="2"/>
                     <rect x="82" y="72" width="32" height="58" rx="4" fill="#0369a1" stroke="#38bdf8" stroke-width="2"/>
                     <rect x="128" y="42" width="36" height="88" rx="5" fill="#ca8a04" stroke="#fde047" stroke-width="3"/>
@@ -2221,7 +2806,7 @@ function renderCustomDiagram(variant) {
                     <path d="M 164 40 Q 186 75 164 110" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
                 </svg>
             `;
-        // --- SÆTNING 9 (Linje 8): egen, bære, sprang, kommer ---
+        // --- SÆTNING 9 · Linje 8: egen, bære, sprang, kommer ---
         case 's8_egen':
             return `
                 <svg viewBox="0 0 240 150" width="100%" style="display:block; aspect-ratio:16/10; border-radius:9px;" aria-hidden="true">
@@ -2272,7 +2857,7 @@ function renderCustomDiagram(variant) {
                     <!-- Jordlinje til venstre + høj ryg/sadel til højre -->
                     <line x1="22" y1="122" x2="108" y2="122" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
                     <rect x="132" y="84" width="84" height="22" rx="11" fill="#2b6e78" stroke="#7ec4ce" stroke-width="2.5"/>
-                    <!-- Start-position (stiplet) -->
+                    <!-- Start-position stiplet -->
                     <circle cx="48" cy="104" r="12" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="4,3"/>
                     <!-- Høj dynamisk spring-bue op på ryggen -->
                     <path d="M 54 92 Q 96 14 162 56" fill="none" stroke="#fde047" stroke-width="4.5" stroke-linecap="round"/>
@@ -3801,6 +4386,7 @@ export function createSentence1VisualLab(vrimmelStageEl) {
 
         const node = SENTENCE_1_VISUAL_NODES.find(n => n.id === activeNodeId)
             || SCENE_2_VISUAL_NODES.find(n => n.id === activeNodeId)
+            || SCENE_3_VISUAL_NODES.find(n => n.id === activeNodeId)
             || GRANTRAEET_VISUAL_NODES.find(n => n.id === activeNodeId)
             || SMOK_WAWELSKI_VISUAL_NODES.find(n => n.id === activeNodeId)
             || BAZYLISZEK_VISUAL_NODES.find(n => n.id === activeNodeId)
@@ -3809,7 +4395,14 @@ export function createSentence1VisualLab(vrimmelStageEl) {
         updateVrimmelOverlay(node);
 
         const leftMedia = node.leftDiagramType
-            ? renderCustomDiagram(node.leftDiagramType)
+            ? (node.diagramLabel
+                ? `
+                    <div class="kh-s1-hybrid-stage">
+                        ${renderCustomDiagram(node.leftDiagramType)}
+                        ${node.diagramNegated ? khNegationImageOverlay(node.diagramLabel) : khLabelBand(node.diagramLabel)}
+                    </div>
+                `
+                : renderCustomDiagram(node.leftDiagramType))
             : `
                 <div class="kh-s1-hybrid-stage">
                     <img src="${node.leftImg}" alt="${node.leftTitle}" class="kh-s1-illus-img" />
@@ -3818,7 +4411,16 @@ export function createSentence1VisualLab(vrimmelStageEl) {
                 ${node.leftBelowDiagramType ? renderCustomDiagram(node.leftBelowDiagramType) : ''}
             `;
 
-        const hasRight = Boolean(node.rightDiagramType || node.rightImg);
+        const isGrantraeetCleanBox = Boolean(node && typeof node.id === 'string' && (node.id.startsWith('gr_s1_') || node.id.startsWith('gr_s2_') || node.id.startsWith('gr_s3_')));
+        const isKlodsHansDel1CleanBox = Boolean(node && SENTENCE_1_VISUAL_NODES.some(n => n.id === node.id));
+        const isKlodsHansDel2CleanBox = Boolean(node && SCENE_2_VISUAL_NODES.some(n => n.id === node.id));
+        const isKlodsHansDel3CleanBox = Boolean(node && SCENE_3_VISUAL_NODES.some(n => n.id === node.id));
+        const isSmokWawelskiCleanBox = Boolean(node && typeof node.id === 'string' && node.id.startsWith('sw_s'));
+        const isBazyliszekCleanBox = Boolean(node && typeof node.id === 'string' && node.id.startsWith('bz_s'));
+        const isLechCleanBox = Boolean(node && typeof node.id === 'string' && node.id.startsWith('lcr_s'));
+        const isCleanAndersenBox = isGrantraeetCleanBox || isKlodsHansDel1CleanBox || isKlodsHansDel2CleanBox || isKlodsHansDel3CleanBox || isSmokWawelskiCleanBox || isBazyliszekCleanBox || isLechCleanBox;
+
+        const hasRight = !isCleanAndersenBox && Boolean(node.rightDiagramType || node.rightImg);
         const rightMedia = !hasRight ? '' : (node.rightDiagramType
             ? renderCustomDiagram(node.rightDiagramType)
             : `
@@ -3828,12 +4430,10 @@ export function createSentence1VisualLab(vrimmelStageEl) {
                 </div>
             `);
 
-        const isGrantraeetCleanBox = Boolean(node && typeof node.id === 'string' && (node.id.startsWith('gr_s1_') || node.id.startsWith('gr_s2_') || node.id.startsWith('gr_s3_')));
-
         host.innerHTML = `
             <div class="kh-s1-lab-wrap mode-hybrid">
-                <div class="kh-s1-top-bar" ${isGrantraeetCleanBox ? 'style="justify-content: flex-end;"' : ''}>
-                    ${isGrantraeetCleanBox ? '' : `
+                <div class="kh-s1-top-bar" ${isCleanAndersenBox ? 'style="justify-content: flex-end;"' : ''}>
+                    ${isCleanAndersenBox ? '' : `
                         <span class="kh-s1-active-pill">
                             ${node.icon}
                             <span>${node.chipLabel}</span>
@@ -3847,7 +4447,7 @@ export function createSentence1VisualLab(vrimmelStageEl) {
 
                 <div class="kh-s1-dichotomy-grid" ${!hasRight ? 'style="grid-template-columns: minmax(0, 340px); justify-content: center;"' : ''}>
                     <div class="kh-s1-pic-card" id="kh-s1-left-pic">
-                        ${(node.hideLeftTitle || isGrantraeetCleanBox) ? '' : `<div class="kh-s1-card-title">${ICON_DOT_SOLID}<span>${node.leftTitle}</span></div>`}
+                        ${(node.hideLeftTitle || isCleanAndersenBox) ? '' : `<div class="kh-s1-card-title">${ICON_DOT_SOLID}<span>${node.leftTitle}</span></div>`}
                         ${leftMedia}
                     </div>
                     ${hasRight ? `

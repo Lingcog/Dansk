@@ -65,24 +65,42 @@ export function renderDagensOpgaveView(container, navigateFn) {
             icon: '🧭',
             svgIcon: dsSvgIcons.activity(22),
             titleKey: 'grammatikSansningTitle',
-            descKey: 'grammatikSansningDesc',
             fallbackTitle: 'Grammatik og min sansning af verden',
-            fallbackDesc: 'Mærk hvorfor dansk grammatik giver mening i kroppen — se forskellen på i og på, sin og hans, være og blive, så reglerne sætter sig uden udenadslære.',
             comingSoon: true,
-            comingSoonLabel: 'Under udvikling',
+            comingSoonLabel: 'Prøveversion (Beta)',
             action: () => navigateFn('grammatik_sansning')
         },
+        ...(typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') ? [{
+            icon: 'PL',
+            svgIcon: dsSvgIcons.activity(22),
+            titleKey: 'polskGrammatikSansningTitle',
+            descKey: 'polskGrammatikSansningDesc',
+            fallbackTitle: 'Grammatik og min sansning af verden - Polsk',
+            fallbackDesc: '6 kognitive polske hovedflader & 32 træningsbaner: køn, mængde & tælling, kasus, aspekt, się, passiv, lokativ, Pan/Pani og nuancer - med dansk støtte og feedback.',
+            comingSoon: true,
+            comingSoonLabel: 'Polsk · Lokal',
+            action: () => navigateFn('polsk_grammatik_sansning')
+        }] : []),
         {
             icon: '🧭',
             svgIcon: dsSvgIcons.bookOpen(22),
             titleKey: 'ordSansningTitle',
-            descKey: 'ordSansningDesc',
             fallbackTitle: 'Ord og min sansning af verden',
-            fallbackDesc: 'Hvorfor kan man både »holde en kop«, »holde fest« og »holde avis«? Mærk den fysiske kraft i 60 danske kerneverber — fra kropssprog til faste udtryk og ordbog.',
             comingSoon: true,
-            comingSoonLabel: 'Under udvikling',
+            comingSoonLabel: 'Prøveversion (Beta)',
             action: () => navigateFn('ord_sansning')
         },
+        ...(typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') ? [{
+            icon: 'PL',
+            svgIcon: dsSvgIcons.bookOpen(22),
+            titleKey: 'polskOrdSansningTitle',
+            descKey: 'polskOrdSansningDesc',
+            fallbackTitle: 'Ord og min sansning af verden - Polsk',
+            fallbackDesc: '12 polske sansefelter (60 kerneverber med aspekt-par & 60 sporjagtsopgaver) + Præfiks-værkstedet (w-, wy-, przy-, od-, prze-, do-) - med dansk støtte og feedback.',
+            comingSoon: true,
+            comingSoonLabel: 'Polsk · Lokal',
+            action: () => navigateFn('polsk_ord_sansning')
+        }] : []),
         {
             icon: '⚡',
             svgIcon: dsSvgIcons.activity(22),

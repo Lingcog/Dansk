@@ -1,5 +1,5 @@
 /**
- * Bazyliszek — Polsk B1-eventyr (lokal læseoplevelse på localhost)
+ * Bazyliszek - Polsk B1-eventyr (lokal læseoplevelse på localhost)
  * Bygget efter @andersen-principperne: 100 % polsk læsning + dansk støtte i Lag B & Lag C opgaverne.
  */
 
@@ -14,16 +14,16 @@ export const bazyliszekStory = {
     "isPolishExperiment": true,
     "proseFlow": true,
     "hasWimmelbilder": true,
-    "quote": "»Bazyliszek zamienia w kamień wszystko, na co patrzy — więc gdyby zobaczył samego siebie, pokonałby się własnym spojrzeniem!«",
-    "quoteEn": "»Bazyliszek zamienia w kamień wszystko, na co patrzy — więc gdyby zobaczył samego siebie, pokonałby się własnym spojrzeniem!«",
-    "teaser": "Læs Warszawas berømte eventyr om Basilisken på polsk (B1) uden oversættelse — med 3 vrimlebilleder, billedforklaringer, polske grammatikopgaver fra A2 til B2/C1, forståelsesspørgsmål og refleksion efter 3. del.",
-    "teaserEn": "Read Warsaw’s famous legend of the Basilisk in Polish (B1) without translation — with 3 Wimmelbilder, visual chunk explanations, Polish grammar tasks progressing from A2 to B2/C1, comprehension questions, and reflection after Part 3.",
+    "quote": "»Bazyliszek zamienia w kamień wszystko, na co patrzy - więc gdyby zobaczył samego siebie, pokonałby się własnym spojrzeniem!«",
+    "quoteEn": "»Bazyliszek zamienia w kamień wszystko, na co patrzy - więc gdyby zobaczył samego siebie, pokonałby się własnym spojrzeniem!«",
+    "teaser": "Læs Warszawas berømte eventyr om Basilisken på polsk (B1) uden oversættelse - med 3 vrimlebilleder, billedforklaringer, polske grammatikopgaver fra A2 til B2/C1, forståelsesspørgsmål og refleksion efter 3. del.",
+    "teaserEn": "Read Warsaw’s famous legend of the Basilisk in Polish (B1) without translation - with 3 Wimmelbilder, visual chunk explanations, Polish grammar tasks progressing from A2 to B2/C1, comprehension questions, and reflection after Part 3.",
     "sections": [
         {
             "chapter": "Del 1: Mroczna piwnica na Starym Mieście",
             "chapterEn": "Del 1: Mroczna piwnica na Starym Mieście",
             "vrimmelImage": "assets/bazyliszek_scene1.jpg",
-            "audioText": "Dawno temu na Starym Mieście w Warszawie ciągnęła się wąska ulica Krzywe Koło, przy której stały kolorowe kamienice. Pod jedną ze starych kamienic kryła się głęboka, mroczna piwnica, do której nikt nie odważył się wchodzić, ponieważ krążyły o niej przerażające opowieści. W tej zimnej piwnicy mieszkał bowiem straszny bazyliszek — legendarny potwór z głową koguta i długim ogonem węża. Jego żółte, błyszczące oczy były znacznie bardziej niebezpieczne niż najostrzejszy miecz, gdyż niosły ze sobą śmiertelną magię. Zanim ktokolwiek zdążył uciec, jedno spojrzenie potwora natychmiast zamieniało go w zimny, szary kamień. Chociaż wielu odważnych śmiałków zeszło po kamiennych schodach na dół, żaden z nich nigdy nie wrócił do domu. Dzieci bały się nawet przechodzić obok starej kamienicy, dlatego ulica stała się zupełnie cicha i opustoszała. Dopóki ten potwór tam siedzi, nie zaznamy spokoju — jak możemy go pokonać bez walki? pytali bezradni mieszkańcy Warszawy. W małym warsztacie mieszkał jednak bystry chłopiec o imieniu Maciek, który zamiast szukać broni, długo zastanawiał się nad mądrym rozwiązaniem.",
+            "audioText": "Dawno temu na Starym Mieście w Warszawie ciągnęła się wąska ulica Krzywe Koło, przy której stały kolorowe kamienice. Pod jedną ze starych kamienic kryła się głęboka, mroczna piwnica, do której nikt nie odważył się wchodzić, ponieważ krążyły o niej przerażające opowieści. W tej zimnej piwnicy mieszkał bowiem straszny bazyliszek - legendarny potwór z głową koguta i długim ogonem węża. Jego żółte, błyszczące oczy były znacznie bardziej niebezpieczne niż najostrzejszy miecz, gdyż niosły ze sobą śmiertelną magię. Zanim ktokolwiek zdążył uciec, jedno spojrzenie potwora natychmiast zamieniało go w zimny, szary kamień. Chociaż wielu odważnych śmiałków zeszło po kamiennych schodach na dół, żaden z nich nigdy nie wrócił do domu. Dzieci bały się nawet przechodzić obok starej kamienicy, dlatego ulica stała się zupełnie cicha i opustoszała. Dopóki ten potwór tam siedzi, nie zaznamy spokoju - jak możemy go pokonać bez walki? pytali bezradni mieszkańcy Warszawy. W małym warsztacie mieszkał jednak bystry chłopiec o imieniu Maciek, który zamiast szukać broni, długo zastanawiał się nad mądrym rozwiązaniem.",
             "hotspots": [
                 {
                     "x": 18,
@@ -478,7 +478,7 @@ export const bazyliszekStory = {
                 },
                 {
                     "speaker": "Fortæller",
-                    "audioText": "W tej zimnej piwnicy mieszkał bowiem straszny bazyliszek — legendarny potwór z głową koguta i długim ogonem węża.",
+                    "audioText": "W tej zimnej piwnicy mieszkał bowiem straszny bazyliszek - legendarny potwór z głową koguta i długim ogonem węża.",
                     "tokens": [
                         {
                             "text": "W",
@@ -547,7 +547,7 @@ export const bazyliszekStory = {
                             "plNoun": "mask"
                         },
                         {
-                            "text": " — ",
+                            "text": " - ",
                             "type": "plain"
                         },
                         {
@@ -1227,7 +1227,7 @@ export const bazyliszekStory = {
                 },
                 {
                     "speaker": "Mieszkańcy",
-                    "audioText": "Dopóki ten potwór tam siedzi, nie zaznamy spokoju — jak możemy go pokonać bez walki? pytali bezradni mieszkańcy Warszawy.",
+                    "audioText": "Dopóki ten potwór tam siedzi, nie zaznamy spokoju - jak możemy go pokonać bez walki? pytali bezradni mieszkańcy Warszawy.",
                     "tokens": [
                         {
                             "text": "»",
@@ -1301,7 +1301,7 @@ export const bazyliszekStory = {
                             "plNoun": "kasus"
                         },
                         {
-                            "text": " — ",
+                            "text": " - ",
                             "type": "plain"
                         },
                         {
@@ -1694,10 +1694,10 @@ export const bazyliszekStory = {
                             "prompt": "Jakie były oczy bazyliszka i z czym je porównano?",
                             "promptEn": "Hvordan var basiliskens **oczy**, og hvad blev de sammenlignet med?",
                             "options": [
-                                "Żółte i błyszczące — znacznie bardziej niebezpieczne niż najostrzejszy miecz",
-                                "Czerwone i matowe — ciemniejsze niż głęboka piwnica",
-                                "Zielone i zimne — twardsze niż szary kamień",
-                                "Niebieskie i spokojne — jaśniejsze niż światło w warsztacie"
+                                "Żółte i błyszczące - znacznie bardziej niebezpieczne niż najostrzejszy miecz",
+                                "Czerwone i matowe - ciemniejsze niż głęboka piwnica",
+                                "Zielone i zimne - twardsze niż szary kamień",
+                                "Niebieskie i spokojne - jaśniejsze niż światło w warsztacie"
                             ],
                             "correct": 0,
                             "explanation": "Jego **żółte, błyszczące oczy** były znacznie bardziej niebezpieczne niż **najostrzejszy miecz**, gdyż niosły ze sobą śmiertelną magię.",
@@ -1730,7 +1730,7 @@ export const bazyliszekStory = {
                                 "Kiedy kolorowe kamienice zostaną naprawione"
                             ],
                             "correct": 0,
-                            "explanation": "Mieszkańcy pytali: »Dopóki ten potwór tam siedzi, nie zaznamy spokoju — **jak możemy go pokonać bez walki?**«",
+                            "explanation": "Mieszkańcy pytali: »Dopóki ten potwór tam siedzi, nie zaznamy spokoju - **jak możemy go pokonać bez walki?**«",
                             "explanationEn": "De spurgte, hvordan de kunne besejre uhyret uden kamp (**pokonać bez walki**) for at få ro (**zaznać spokoju**)."
                         }
                     ]
@@ -1994,8 +1994,8 @@ export const bazyliszekStory = {
                                 "zdążyliśmy / spóźniliśmy"
                             ],
                             "correct": 0,
-                            "explanation": "Czasowniki dokonane **zdążyć** i **spóźnić się** tworzą czas przyszły bezpośrednio przez odmianę osobową (**zdążymy**, **nie spóźnimy się**) — nigdy z »będziemy«.",
-                            "explanationEn": "Perfektive verber danner fremtid direkte gennem personbøjning (**zdążymy** = vi når, **nie spóźnimy się** = vi kommer ikke for sent) — aldrig med »będziemy«."
+                            "explanation": "Czasowniki dokonane **zdążyć** i **spóźnić się** tworzą czas przyszły bezpośrednio przez odmianę osobową (**zdążymy**, **nie spóźnimy się**) - nigdy z »będziemy«.",
+                            "explanationEn": "Perfektive verber danner fremtid direkte gennem personbøjning (**zdążymy** = vi når, **nie spóźnimy się** = vi kommer ikke for sent) - aldrig med »będziemy«."
                         },
                         {
                             "id": "bz_s1_v7",
@@ -2074,13 +2074,13 @@ export const bazyliszekStory = {
                             "prompt": "W części 1 mamy **wielu śmiałków zeszło** (forma neutralna na **-ło**). Porównaj: »**Wielu studentów przyszło** na wykład« vs. »**Studenci przyszli** na wykład«. Co gramatycznie i znaczeniowo sygnalizuje konstrukcja **wielu + przyszło**?",
                             "promptEn": "I Del 1 står der **wielu śmiałków zeszło** (neutral form på **-ło**). Sammenlign: »**Wielu studentów przyszło** na wykład« vs. »**Studenci przyszli** na wykład«. Hvad signalerer konstruktionen **wielu + przyszło**?",
                             "options": [
-                                "Podkreśla dużą, nieokreśloną liczbę osób jako ilość — dlatego orzeczenie przyjmuje neutralną formę 3. os. l.poj. »przyszło«.",
+                                "Podkreśla dużą, nieokreśloną liczbę osób jako ilość - dlatego orzeczenie przyjmuje neutralną formę 3. os. l.poj. »przyszło«.",
                                 "Oznacza, że na wykład przyszły wyłącznie kobiety, bez żadnego mężczyzny.",
                                 "Sygnalizuje, że studenci dopiero zamierzają przyjść na wykład.",
                                 "Jest to forma potoczna, której należy unikać w języku pisanym."
                             ],
                             "optionsEn": [
-                                "Den fremhæver et stort, ubestemt antal personer som en mængde — derfor får verbet neutral 3. person ental »przyszło«.",
+                                "Den fremhæver et stort, ubestemt antal personer som en mængde - derfor får verbet neutral 3. person ental »przyszło«.",
                                 "Den betyder, at der kun kom kvinder til forelæsningen og ingen mænd.",
                                 "Den signalerer, at de studerende først har tænkt sig at komme senere.",
                                 "Det er en uformel form, som man bør undgå i skriftsprog."
@@ -2103,7 +2103,7 @@ export const bazyliszekStory = {
                             ],
                             "correct": 0,
                             "explanation": "Bezokolicznik niedokonany **wsiadać** razem z **od lat** opisuje ogólny, powtarzający się lęk; **wsiąść**, **wejść** i **przejść** są dokonane i dotyczą pojedynczych zdarzeń.",
-                            "explanationEn": "Imperfektiv infinitiv **wsiadać** (stige på — generelt) sammen med **od lat** (i årevis) udtrykker en vedvarende frygt, mens **wsiąść**, **wejść** og **przejść** er enkeltstående handlinger."
+                            "explanationEn": "Imperfektiv infinitiv **wsiadać** (stige på - generelt) sammen med **od lat** (i årevis) udtrykker en vedvarende frygt, mens **wsiąść**, **wejść** og **przejść** er enkeltstående handlinger."
                         },
                         {
                             "id": "bz_s1_v10",
@@ -2187,7 +2187,7 @@ export const bazyliszekStory = {
                             ],
                             "correct": 0,
                             "explanation": "Mimo końcówki **-a** rzeczownik **kolega** ma rodzaj męski, dlatego przymiotniki przyjmują formę męską **-y** (**pomocny i spokojny kolega**).",
-                            "explanationEn": "Selv om **kolega** (mandlig kollega) ender på **-a**, er ordet hankøn — derfor bøjes adjektiverne i hankøn: **pomocny i spokojny kolega** (en hjælpsom og rolig kollega)."
+                            "explanationEn": "Selv om **kolega** (mandlig kollega) ender på **-a**, er ordet hankøn - derfor bøjes adjektiverne i hankøn: **pomocny i spokojny kolega** (en hjælpsom og rolig kollega)."
                         },
                         {
                             "id": "bz_s1_adj3",
@@ -2307,7 +2307,7 @@ export const bazyliszekStory = {
                                 "Przymiotnik »cicha« opisuje stan samej kawiarni (cechę podmiotu), a przysłówek »cicho« opisuje sposób wykonywania czynności (jak rozmawiali).",
                                 "Przymiotnik »cicha« sygnalizuje czas przeszły, a przysłówek »cicho« czas teraźniejszy.",
                                 "»cicha« oznacza brak ludzi w lokalu, a »cicho« głośną muzykę w tle.",
-                                "Obie formy pełnią tę samą funkcję — różnią się jedynie końcówką fonetyczną."
+                                "Obie formy pełnią tę samą funkcję - różnią się jedynie końcówką fonetyczną."
                             ],
                             "optionsEn": [
                                 "Adjektivet »cicha« beskriver selve caféens tilstand (subjektets egenskab), mens adverbiet »cicho« beskriver måden handlingen udføres på (hvordan de talte).",
@@ -2354,8 +2354,8 @@ export const bazyliszekStory = {
                                 "Nowy kurs jest bardziej prosty niż wczoraj, a zadanie było najbardziej łatwiejsze."
                             ],
                             "correct": 0,
-                            "explanation": "Imiesłowy i długie przymiotniki stopniujemy opisowo (**bardziej interesujący**), a krótkie przymiotniki prosto (**prostszy** — nigdy podwójnie *bardziej prostszy*).",
-                            "explanationEn": "Participier og lange adjektiver gradbøjes med **bardziej** (**bardziej interesujący** = mere spændende), mens korte adjektiver bøjes med endelse (**prostszy** = enklere) — aldrig dobbelt."
+                            "explanation": "Imiesłowy i długie przymiotniki stopniujemy opisowo (**bardziej interesujący**), a krótkie przymiotniki prosto (**prostszy** - nigdy podwójnie *bardziej prostszy*).",
+                            "explanationEn": "Participier og lange adjektiver gradbøjes med **bardziej** (**bardziej interesujący** = mere spændende), mens korte adjektiver bøjes med endelse (**prostszy** = enklere) - aldrig dobbelt."
                         }
                     ]
                 },
@@ -2379,7 +2379,7 @@ export const bazyliszekStory = {
                             ],
                             "correct": 0,
                             "explanation": "Wyrażenie **... temu** (**trzy lata temu**, jak **dawno temu**) cofa zdarzenie w przeszłość, natomiast **za trzy lata** wskazuje przyszłość.",
-                            "explanationEn": "**trzy lata temu** (for tre år siden — ligesom **dawno temu** = for længe siden) placerer hændelsen i datid, mens **za trzy lata** (om tre år) peger fremad."
+                            "explanationEn": "**trzy lata temu** (for tre år siden - ligesom **dawno temu** = for længe siden) placerer hændelsen i datid, mens **za trzy lata** (om tre år) peger fremad."
                         },
                         {
                             "id": "bz_s1_adv2",
@@ -2411,7 +2411,7 @@ export const bazyliszekStory = {
                             ],
                             "correct": 0,
                             "explanation": "Ze stopniem wyższym (**szybszy**, **bardziej niebezpieczne**) łączy się przysłówek **znacznie** (nie »bardzo szybszy« ani »zupełnie szybszy«).",
-                            "explanationEn": "Ved komparativ (**szybszy** = hurtigere) bruges **znacznie** (betydeligt/langt) — man siger ikke »bardzo szybszy« eller »zupełnie szybszy«."
+                            "explanationEn": "Ved komparativ (**szybszy** = hurtigere) bruges **znacznie** (betydeligt/langt) - man siger ikke »bardzo szybszy« eller »zupełnie szybszy«."
                         },
                         {
                             "id": "bz_s1_adv7",
@@ -2468,13 +2468,13 @@ export const bazyliszekStory = {
                             "prompt": "W części 1 partykuła **nawet** wzmacnia zdanie 7 (**bały się nawet przechodzić**). Porównaj: »Zosia nie wypiła **nawet** łyka kawy« vs. »Zosia wypiła **tylko** łyk kawy«. Co **nawet** wnosi do perspektywy mówiącego?",
                             "promptEn": "I Del 1 forstærker partiklen **nawet** sætning 7 (**bały się nawet przechodzić**). Sammenlign: »Zosia nie wypiła **nawet** łyka kawy« vs. »Zosia wypiła **tylko** łyk kawy«. Hvad tilføjer **nawet** til talerens perspektiv?",
                             "options": [
-                                "Podkreśla skrajne minimum i zdziwienie — Zosia nie zrobiła ani trochę tego, czego można było się spodziewać.",
+                                "Podkreśla skrajne minimum i zdziwienie - Zosia nie zrobiła ani trochę tego, czego można było się spodziewać.",
                                 "Oznacza, że Zosia wypiła bardzo dużo kawy przed wyjściem z domu.",
                                 "Wskazuje wyłącznie godzinę, o której Zosia piła kawę.",
                                 "Łagodzi wypowiedź, sugerując, że Zosia regularnie pije kawę."
                             ],
                             "optionsEn": [
-                                "Den fremhæver et yderligt minimum og overraskelse — Zosia gjorde ikke engang det mindste af det forventede.",
+                                "Den fremhæver et yderligt minimum og overraskelse - Zosia gjorde ikke engang det mindste af det forventede.",
                                 "Den betyder, at Zosia drak rigtig meget kaffe, før hun gik hjemmefra.",
                                 "Den angiver kun det tidspunkt, hvor Zosia drak kaffe.",
                                 "Den dæmper udsagnet og antyder, at Zosia drikker kaffe hver morgen."
@@ -2596,8 +2596,8 @@ export const bazyliszekStory = {
                                 "gdyż"
                             ],
                             "correct": 0,
-                            "explanation": "Korek jest przyczyną, a spóźnienie Kamila skutkiem — w tej relacji stawiamy spójnik skutkowy **dlatego**.",
-                            "explanationEn": "Trafikproppen er årsagen og Kamils forsinkelse er følgen — derfor bruges følgekonjunktionen **dlatego** (derfor)."
+                            "explanation": "Korek jest przyczyną, a spóźnienie Kamila skutkiem - w tej relacji stawiamy spójnik skutkowy **dlatego**.",
+                            "explanationEn": "Trafikproppen er årsagen og Kamils forsinkelse er følgen - derfor bruges følgekonjunktionen **dlatego** (derfor)."
                         },
                         {
                             "id": "bz_s1_c3",
@@ -2682,17 +2682,17 @@ export const bazyliszekStory = {
                                 "Den udtrykker en betingelse, der først skal opfyldes i fremtiden."
                             ],
                             "correct": 0,
-                            "explanation": "**chociaż** to spójnik przyzwolenia — buduje napięcie między przeszkodą (deszcz) a niespodziewanym działaniem (spacer).",
+                            "explanation": "**chociaż** to spójnik przyzwolenia - buduje napięcie między przeszkodą (deszcz) a niespodziewanym działaniem (spacer).",
                             "explanationEn": "**chociaż** (selvom) er en indrømmelseskonjunktion, der skaber kontrast mellem en forhindring (regn) og en uventet handling (gåtur)."
                         },
                         {
                             "id": "bz_s1_c5",
                             "line": 3,
                             "diagramFocus": "aarsag",
-                            "prompt": "W części 1 spójnik wyjaśniający **bowiem** stoi w środku zdania (**W tej zimnej piwnicy mieszkał bowiem straszny bazyliszek**) — nigdy na pierwszym miejscu. Które nowe zdanie używa **bowiem** poprawnie zarówno pod względem znaczenia (przyczyna), jak i szyku?",
-                            "promptEn": "I Del 1 står den forklarende konjunktion **bowiem** inde i sætningen (**W tej zimnej piwnicy mieszkał bowiem straszny bazyliszek**) — aldrig først. Hvilken ny sætning bruger **bowiem** korrekt i både betydning (årsag) og ordstilling?",
+                            "prompt": "W części 1 spójnik wyjaśniający **bowiem** stoi w środku zdania (**W tej zimnej piwnicy mieszkał bowiem straszny bazyliszek**) - nigdy na pierwszym miejscu. Które nowe zdanie używa **bowiem** poprawnie zarówno pod względem znaczenia (przyczyna), jak i szyku?",
+                            "promptEn": "I Del 1 står den forklarende konjunktion **bowiem** inde i sætningen (**W tej zimnej piwnicy mieszkał bowiem straszny bazyliszek**) - aldrig først. Hvilken ny sætning bruger **bowiem** korrekt i både betydning (årsag) og ordstilling?",
                             "options": [
-                                "Kasia zamknęła okno — na ulicy trwał bowiem głośny remont.",
+                                "Kasia zamknęła okno - na ulicy trwał bowiem głośny remont.",
                                 "Bowiem na ulicy trwał głośny remont, Kasia zamknęła okno.",
                                 "Na ulicy trwał głośny remont, bowiem Kasia zamknęła okno.",
                                 "Kasia zamknęła okno, ponieważ bowiem na ulicy było głośno."
@@ -2708,13 +2708,13 @@ export const bazyliszekStory = {
                             "prompt": "W części 1 Maciek działa inaczej niż inni (**zamiast szukać broni, długo zastanawiał się...**). Porównaj: »**Zamiast** narzekać na korek, Ania przesiadła się na rower« vs. »**Mimo że** narzekała na korek, Ania pojechała samochodem«. Co sygnalizuje konstrukcja **zamiast + bezokolicznik**?",
                             "promptEn": "I Del 1 handler Maciek anderledes end de andre (**zamiast szukać broni, długo zastanawiał się...**). Sammenlign: »**Zamiast** narzekać na korek, Ania przesiadła się na rower« vs. »**Mimo że** narzekała na korek, Ania pojechała samochodem«. Hvad signalerer **zamiast** + infinitiv?",
                             "options": [
-                                "Odrzucenie jednej czynności na rzecz świadomie wybranej alternatywy — pierwsza czynność w ogóle nie zachodzi.",
+                                "Odrzucenie jednej czynności na rzecz świadomie wybranej alternatywy - pierwsza czynność w ogóle nie zachodzi.",
                                 "Że obie czynności zachodzą równocześnie i wzajemnie się uzupełniają.",
                                 "Że druga czynność jest niechcianym, przypadkowym skutkiem pierwszej.",
                                 "Że mówiący nie ma pewności, którą z dwóch czynności Ania wybrała."
                             ],
                             "optionsEn": [
-                                "Fravalg af én handling til fordel for et bevidst valgt alternativ — den første handling finder slet ikke sted.",
+                                "Fravalg af én handling til fordel for et bevidst valgt alternativ - den første handling finder slet ikke sted.",
                                 "At begge handlinger foregår samtidig og supplerer hinanden.",
                                 "At den anden handling er en uønsket, tilfældig følge af den første.",
                                 "At taleren ikke ved, hvilken af de to handlinger Ania valgte."
@@ -2775,66 +2775,66 @@ export const bazyliszekStory = {
             "chapter": "Del 2: Wielkie lustro Maćka",
             "chapterEn": "Del 2: Wielkie lustro Maćka",
             "vrimmelImage": "assets/bazyliszek_scene2.jpg",
-            "audioText": "Pewnego ranka Maciek spojrzał na swoje małe lusterko i nagle wpadł na genialny pomysł, który mógł uratować całe miasto. Bazyliszek zamienia w kamień wszystko, na co patrzy — więc gdyby zobaczył samego siebie, pokonałby się własnym spojrzeniem! zawołał głośno. Chłopiec natychmiast pobiegł do mistrza szklarza i poprosił o wielkie, doskonale wypolerowane lustro w solidnej, drewnianej ramie. Wdzięczni mieszkańcy pomogli Maćkowi, a dodatkowo dali mu jasną pochodnię, ponieważ w głębokiej piwnicy panowały nieprzeniknione ciemności. Zanim Maciek wszedł do środka, mocno ustawił lustro przed swoją twarzą, aby skutecznie chronić własne oczy przed zdradliwym wzrokiem. Powoli i niezwykle ostrożnie zszedł po starych, śliskich schodach prosto w mrok zimnej piwnicy. Na dole panowała złowroga cisza, a wśród kamiennych posągów zamienionych wcześniej ludzi nagle zabłysły dwa żółte oczy. Rozwścieczony, głodny bazyliszek wyszedł z ciemnego kąta i z wściekłością spojrzał prosto w stronę odważnego chłopca. Ale zamiast Maćka potwór zobaczył w gładkim lustrze swoje własne, przerażające odbicie!",
+            "audioText": "Pewnego ranka Maciek spojrzał na swoje małe lusterko i nagle wpadł na genialny pomysł, który mógł uratować całe miasto. Bazyliszek zamienia w kamień wszystko, na co patrzy - więc gdyby zobaczył samego siebie, pokonałby się własnym spojrzeniem! zawołał głośno. Chłopiec natychmiast pobiegł do mistrza szklarza i poprosił o wielkie, doskonale wypolerowane lustro w solidnej, drewnianej ramie. Wdzięczni mieszkańcy pomogli Maćkowi, a dodatkowo dali mu jasną pochodnię, ponieważ w głębokiej piwnicy panowały nieprzeniknione ciemności. Zanim Maciek wszedł do środka, mocno ustawił lustro przed swoją twarzą, aby skutecznie chronić własne oczy przed zdradliwym wzrokiem. Powoli i niezwykle ostrożnie zszedł po starych, śliskich schodach prosto w mrok zimnej piwnicy. Na dole panowała złowroga cisza, a wśród kamiennych posągów zamienionych wcześniej ludzi nagle zabłysły dwa żółte oczy. Rozwścieczony, głodny bazyliszek wyszedł z ciemnego kąta i z wściekłością spojrzał prosto w stronę odważnego chłopca. Ale zamiast Maćka potwór zobaczył w gładkim lustrze swoje własne, przerażające odbicie!",
             "hotspots": [
                 {
-                    "x": 17,
-                    "y": 56,
+                    "x": 13,
+                    "y": 27,
                     "type": "sub",
                     "word": "szklarz",
                     "label": "szklarz",
                     "info": "mistrz szklarz"
                 },
                 {
-                    "x": 22,
-                    "y": 60,
+                    "x": 17,
+                    "y": 31,
                     "type": "sub",
                     "word": "lustro",
                     "label": "lustro",
                     "info": "wielkie, wypolerowane lustro w drewnianej ramie"
                 },
                 {
-                    "x": 29,
-                    "y": 53,
+                    "x": 51,
+                    "y": 40,
                     "type": "sub",
                     "word": "pochodnia",
                     "label": "pochodnia",
                     "info": "jasna pochodnia"
                 },
                 {
-                    "x": 55,
-                    "y": 58,
+                    "x": 36,
+                    "y": 66,
                     "type": "sub",
                     "word": "Maciek",
                     "label": "Maciek",
                     "info": "odważny chłopiec Maciek"
                 },
                 {
-                    "x": 49,
-                    "y": 77,
+                    "x": 16,
+                    "y": 66,
                     "type": "sub",
                     "word": "schody",
                     "label": "schody",
                     "info": "stare, śliskie schody"
                 },
                 {
-                    "x": 78,
-                    "y": 34,
+                    "x": 56,
+                    "y": 24,
                     "type": "sub",
                     "word": "piwnica",
                     "label": "piwnica",
                     "info": "głęboka, zimna piwnica"
                 },
                 {
-                    "x": 73,
-                    "y": 52,
+                    "x": 86,
+                    "y": 46,
                     "type": "sub",
                     "word": "posągi",
                     "label": "posągi",
                     "info": "kamienne posągi zamienionych ludzi"
                 },
                 {
-                    "x": 90,
+                    "x": 72,
                     "y": 65,
                     "type": "sub",
                     "word": "bazyliszek",
@@ -2842,16 +2842,16 @@ export const bazyliszekStory = {
                     "info": "rozwścieczony, głodny bazyliszek"
                 },
                 {
-                    "x": 84,
-                    "y": 59,
+                    "x": 63,
+                    "y": 49,
                     "type": "sub",
                     "word": "oczy",
                     "label": "oczy",
                     "info": "dwa żółte oczy"
                 },
                 {
-                    "x": 78,
-                    "y": 67,
+                    "x": 42,
+                    "y": 60,
                     "type": "sub",
                     "word": "odbicie",
                     "label": "odbicie",
@@ -3035,7 +3035,7 @@ export const bazyliszekStory = {
                 },
                 {
                     "speaker": "Maciek",
-                    "audioText": "Bazyliszek zamienia w kamień wszystko, na co patrzy — więc gdyby zobaczył samego siebie, pokonałby się własnym spojrzeniem! zawołał głośno.",
+                    "audioText": "Bazyliszek zamienia w kamień wszystko, na co patrzy - więc gdyby zobaczył samego siebie, pokonałby się własnym spojrzeniem! zawołał głośno.",
                     "tokens": [
                         {
                             "text": "»",
@@ -3106,7 +3106,7 @@ export const bazyliszekStory = {
                             "plVerb": "nutid"
                         },
                         {
-                            "text": " — ",
+                            "text": " - ",
                             "type": "plain"
                         },
                         {
@@ -4417,7 +4417,7 @@ export const bazyliszekStory = {
                                 "biurku"
                             ],
                             "correct": 0,
-                            "explanation": "Rzeczownik rodzaju nijakiego **biurko** nie zmienia końcówki w bierniku (kogo? co?): **zamówił nowe biurko** — tak samo jak **wielkie lustro** i **swoje odbicie** w Del 2.",
+                            "explanation": "Rzeczownik rodzaju nijakiego **biurko** nie zmienia końcówki w bierniku (kogo? co?): **zamówił nowe biurko** - tak samo jak **wielkie lustro** i **swoje odbicie** w Del 2.",
                             "explanationEn": "Intetkønsordet **biurko** (skrivebord) ændrer ikke endelse i akkusativ (hvad?): **zamówił nowe biurko** (bestilte et nyt skrivebord), ligesom **wielkie lustro** (et stort spejl) og **swoje odbicie** (sit spejlbillede)."
                         },
                         {
@@ -4573,13 +4573,13 @@ export const bazyliszekStory = {
                             "prompt": "W Del 2 przyimek **po** łączy się z miejscownikiem (»zszedł **po schodach**«). Porównaj dwa codzienne zdania o Tomku: (A) »Tomek chodził **po sklepie** pół godziny.« vs. (B) »Tomek poszedł **po chleb** do piekarni.« Jaką różnicę znaczeniową wprowadza przypadek po **po**?",
                             "promptEn": "I Del 2 styrer **po** lokativ (»zszedł **po schodach**«). Sammenlign to hverdagssætninger om Tomek: (A) »Tomek chodził **po sklepie** pół godziny.« vs. (B) »Tomek poszedł **po chleb** do piekarni.« Hvilken betydningsforskel giver kasus efter **po**?",
                             "options": [
-                                "Miejscownik (**po sklepie**) oznacza poruszanie się wewnątrz lub wzdłuż przestrzeni, a biernik (**po chleb**) cel wyprawy — pójście, aby coś przynieść lub kupić.",
+                                "Miejscownik (**po sklepie**) oznacza poruszanie się wewnątrz lub wzdłuż przestrzeni, a biernik (**po chleb**) cel wyprawy - pójście, aby coś przynieść lub kupić.",
                                 "Miejscownik (**po sklepie**) oznacza czas po zamknięciu sklepu, a biernik (**po chleb**) kierunek powrotu do domu.",
                                 "Miejscownik (**po sklepie**) używamy tylko w liczbie mnogiej, a biernik (**po chleb**) tylko w liczbie pojedynczej.",
                                 "Oba przypadki po przyimku **po** wyrażają dokładnie ten sam cel podróży."
                             ],
                             "optionsEn": [
-                                "Lokativ (**po sklepie**) udtrykker bevægelse rundt i eller langs et rum, mens akkusativ (**po chleb**) udtrykker formålet — at hente eller købe noget.",
+                                "Lokativ (**po sklepie**) udtrykker bevægelse rundt i eller langs et rum, mens akkusativ (**po chleb**) udtrykker formålet - at hente eller købe noget.",
                                 "Lokativ (**po sklepie**) betyder efter lukketid, mens akkusativ (**po chleb**) angiver retningen hjem.",
                                 "Lokativ (**po sklepie**) bruges kun i flertal, mens akkusativ (**po chleb**) kun bruges i ental.",
                                 "Begge kasus efter **po** udtrykker præcis det samme rejseformål."
@@ -4724,13 +4724,13 @@ export const bazyliszekStory = {
                                 "**Patrzyła** pokazuje trwającą czynność w czasie, a **spojrzała** pojedynczy, krótki i zakończony rzut oka.",
                                 "**Patrzyła** oznacza pojedynczy moment, a **spojrzała** długie i ciągłe obserwowanie.",
                                 "**Patrzyła** odnosi się do przyszłości, a **spojrzała** wyłącznie do teraźniejszości.",
-                                "Różnica dotyczy tylko grzeczności — **spojrzała** jest bardziej formalne w biurze."
+                                "Różnica dotyczy tylko grzeczności - **spojrzała** jest bardziej formalne w biurze."
                             ],
                             "optionsEn": [
                                 "**Patrzyła** viser en vedvarende handling over tid, mens **spojrzała** viser et enkelt, kort og afsluttet blik.",
                                 "**Patrzyła** betegner et enkelt øjeblik, mens **spojrzała** betegner lang og vedvarende observation.",
                                 "**Patrzyła** peger mod fremtiden, mens **spojrzała** kun bruges om nutiden.",
-                                "Forskellen handler kun om høflighed — **spojrzała** er mere formelt på kontoret."
+                                "Forskellen handler kun om høflighed - **spojrzała** er mere formelt på kontoret."
                             ],
                             "correct": 0,
                             "explanation": "Aspekt niedokonany (**patrzyła**) opisuje proces trwający w czasie, natomiast aspekt dokonany (**spojrzała**) ujmuje czynność jako jednorazowy, zamknięty akt.",
@@ -4746,13 +4746,13 @@ export const bazyliszekStory = {
                                 "W (A) telefon zadzwonił w trakcie wchodzenia (tło i przerwanie), a w (B) dopiero po tym, jak Tomek już znalazł się w sali (kolejność).",
                                 "W (A) Tomek był już w sali przed dzwonkiem, a w (B) dopiero zbliżał się do drzwi.",
                                 "W (A) Tomek wchodził do sali wiele razy, a w (B) w ogóle nie wszedł.",
-                                "Aspekt nie wpływa tu na kolejność zdarzeń — oba zdania opisują tę samą sekundę."
+                                "Aspekt nie wpływa tu na kolejność zdarzeń - oba zdania opisują tę samą sekundę."
                             ],
                             "optionsEn": [
                                 "I (A) ringede telefonen midt under indgangen (baggrund + afbrydelse), mens den i (B) først ringede, efter at Tomek var kommet ind i salen (rækkefølge).",
                                 "I (A) var Tomek allerede inde i salen før opkaldet, mens han i (B) først var på vej mod døren.",
                                 "I (A) gik Tomek ind mange gange, mens han i (B) slet ikke gik ind.",
-                                "Aspektet påvirker ikke rækkefølgen her — begge sætninger beskriver præcis samme øjeblik."
+                                "Aspektet påvirker ikke rækkefølgen her - begge sætninger beskriver præcis samme øjeblik."
                             ],
                             "correct": 0,
                             "explanation": "Czasownik niedokonany (**wchodził**) tworzy tło, w którym zachodzi nagłe zdarzenie (**zadzwonił**). Czasownik dokonany (**wszedł**) zamyka pierwszą czynność przed rozpoczęciem drugiej.",
@@ -4778,7 +4778,7 @@ export const bazyliszekStory = {
                             ],
                             "correct": 0,
                             "explanation": "Konstrukcja **jeśli + czas przyszły** (**przygotuje / dostanie**) wyraża warunek realny. Konstrukcja **gdyby + tryb przypuszczający** (**przygotowała / dostałaby**) przenosi sytuację w sferę hipotezy lub żalu za tym, co się nie stało.",
-                            "explanationEn": "**Jeśli** + fremtid (**przygotuje / dostanie**) udtrykker en reel betingelse, mens **gdyby** + konditionalis (**przygotowała / dostałaby** — hvis hun havde forberedt / ville hun få) gør scenen hypotetisk eller kontrafaktisk."
+                            "explanationEn": "**Jeśli** + fremtid (**przygotuje / dostanie**) udtrykker en reel betingelse, mens **gdyby** + konditionalis (**przygotowała / dostałaby** - hvis hun havde forberedt / ville hun få) gør scenen hypotetisk eller kontrafaktisk."
                         },
                         {
                             "id": "bz_s2_v10",
@@ -4809,20 +4809,20 @@ export const bazyliszekStory = {
                             "prompt": "W Del 2 mamy obok siebie krótkie **się** (»pokonałby **się**«) oraz akcentowane **samego siebie** (»gdyby zobaczył **samego siebie**«). Porównaj dwa zdania o Kamilu: (A) »Kamil przygotował **się** do rozmowy.« vs. (B) »Kamil zaskoczył **samego siebie** spokojem na rozmowie.« Dlaczego w zdaniu (B) używamy formy **samego siebie**?",
                             "promptEn": "I Del 2 ser vi både det korte **się** (»pokonałby **się**«) og det betonede **samego siebie** (»gdyby zobaczył **samego siebie**«). Sammenlign to sætninger om Kamil: (A) »Kamil przygotował **się** do rozmowy.« vs. (B) »Kamil zaskoczył **samego siebie** spokojem na rozmowie.« Hvorfor bruges **samego siebie** i sætning (B)?",
                             "options": [
-                                "Forma **samego siebie** jest akcentowana i podkreśla wyraźny kontrast — Kamil zaskoczył właśnie własną osobę, a nie kogoś innego.",
+                                "Forma **samego siebie** jest akcentowana i podkreśla wyraźny kontrast - Kamil zaskoczył właśnie własną osobę, a nie kogoś innego.",
                                 "Forma **się** nie może nigdy występować z czasownikami w czasie przeszłym.",
                                 "Forma **samego siebie** oznacza, że Kamil był na rozmowie zupełnie sam bez rekrutera.",
                                 "Oba zaimki można dowolnie zamieniać, ponieważ **się** zawsze niesie silny akcent zdaniowy."
                             ],
                             "optionsEn": [
-                                "Formen **samego siebie** er betonet og fremhæver en tydelig kontrast — Kamil overraskede netop sig selv og ikke en anden.",
+                                "Formen **samego siebie** er betonet og fremhæver en tydelig kontrast - Kamil overraskede netop sig selv og ikke en anden.",
                                 "Formen **się** kan aldrig bruges sammen med verber i datid.",
                                 "Formen **samego siebie** betyder, at Kamil sad helt alene til samtalen uden en interviewer.",
                                 "De to pronominer kan byttes frit, fordi **się** altid bærer stærkt sætningstryk."
                             ],
                             "correct": 0,
                             "explanation": "Krótkie **się** jest nieakcentowane i neutralne (**przygotował się**). Pełna forma **samego siebie** przyciąga akcent logiczny i wydobywa emfazę oraz kontrast (zaskoczył nawet własną osobę).",
-                            "explanationEn": "Det korte **się** er tryksvagt og neutralt (**przygotował się** — forberedte sig), mens **samego siebie** (selve sig selv) bærer stærkt tryk og kontrast."
+                            "explanationEn": "Det korte **się** er tryksvagt og neutralt (**przygotował się** - forberedte sig), mens **samego siebie** (selve sig selv) bærer stærkt tryk og kontrast."
                         }
                     ]
                 },
@@ -4862,7 +4862,7 @@ export const bazyliszekStory = {
                             ],
                             "correct": 0,
                             "explanation": "Po przyimku **w** (gdzie?) rzeczowniki żeńskie **rama** i **kuchnia** wymagają miejscownika, więc przymiotniki dostają końcówkę **-ej**: **w złotej ramie**, **w jasnej kuchni**.",
-                            "explanationEn": "Efter **w** (i — om sted) kræver hunkønsordene **rama** (ramme) og **kuchnia** (køkken) lokativ-endelsen **-ej**: **w złotej ramie** (i en gylden ramme) og **w jasnej kuchni** (i det lyse køkken)."
+                            "explanationEn": "Efter **w** (i - om sted) kræver hunkønsordene **rama** (ramme) og **kuchnia** (køkken) lokativ-endelsen **-ej**: **w złotej ramie** (i en gylden ramme) og **w jasnej kuchni** (i det lyse køkken)."
                         },
                         {
                             "id": "bz_s2_adj3",
@@ -4878,7 +4878,7 @@ export const bazyliszekStory = {
                             ],
                             "correct": 0,
                             "explanation": "**Mieszkanie** stoi w bierniku (co? → **duże mieszkanie** z **-e**), a **przy oknie** w miejscowniku (gdzie? → **przy szerokim oknie** z **-im** po **k**).",
-                            "explanationEn": "**Mieszkanie** (lejlighed) står i akkusativ (**duże mieszkanie** — en stor lejlighed), mens **przy oknie** (ved vinduet) står i lokativ (**przy szerokim oknie** — ved det brede vindue)."
+                            "explanationEn": "**Mieszkanie** (lejlighed) står i akkusativ (**duże mieszkanie** - en stor lejlighed), mens **przy oknie** (ved vinduet) står i lokativ (**przy szerokim oknie** - ved det brede vindue)."
                         },
                         {
                             "id": "bz_s2_adj7",
@@ -4909,8 +4909,8 @@ export const bazyliszekStory = {
                                 "stare / dobre"
                             ],
                             "correct": 0,
-                            "explanation": "Po przyimku **ze** (**ze starego budynku** — dopełniacz) oraz przy rzeczowniku męskim żywotnym w bierniku (**dobrego znajomego**) przymiotnik ma końcówkę **-ego**.",
-                            "explanationEn": "Både i genitiv efter **ze** (**ze starego budynku** — ud fra den gamle bygning) og i levende hankøn akkusativ (**dobrego znajomego** — en god bekendt) bruges endelsen **-ego**."
+                            "explanation": "Po przyimku **ze** (**ze starego budynku** - dopełniacz) oraz przy rzeczowniku męskim żywotnym w bierniku (**dobrego znajomego**) przymiotnik ma końcówkę **-ego**.",
+                            "explanationEn": "Både i genitiv efter **ze** (**ze starego budynku** - ud fra den gamle bygning) og i levende hankøn akkusativ (**dobrego znajomego** - en god bekendt) bruges endelsen **-ego**."
                         },
                         {
                             "id": "bz_s2_adj9",
@@ -5014,13 +5014,13 @@ export const bazyliszekStory = {
                                 "**Własną** mocno akcentuje niezależność i osobistą własność (nie cudzą, lecz całkiem jej), podczas gdy **swoją** neutralnie odsyła do podmiotu.",
                                 "**Własną** oznacza, że Ania jest tylko pracownicą w firmie koleżanki, a **swoją**, że jest właścicielką.",
                                 "**Własną** można łączyć wyłącznie z nazwami części ciała, dlatego w zdaniu (B) jest niepoprawne.",
-                                "Różnica jest tylko gramatyczna — **własną** to forma liczby mnogiej od **swoją**."
+                                "Różnica jest tylko gramatyczna - **własną** to forma liczby mnogiej od **swoją**."
                             ],
                             "optionsEn": [
                                 "**Własną** fremhæver stærkt uafhængighed og personligt ejerskab (hendes helt egen), mens **swoją** neutralt viser tilbage til subjektet.",
                                 "**Własną** betyder, at Ania kun er ansat i en venindes firma, mens **swoją** betyder, at hun ejer det.",
                                 "**Własną** kan kun bruges med kropsdele og er derfor forkert i sætning (B).",
-                                "Forskellen er kun grammatisk — **własną** er flertalsformen af **swoją**."
+                                "Forskellen er kun grammatisk - **własną** er flertalsformen af **swoją**."
                             ],
                             "correct": 0,
                             "explanation": "Zaimek **swój** neutralnie wskazuje związek z podmiotem. Przymiotnik **własny** dodaje wyraźny nacisk na samodzielność i wyłączność (własna firma, na własny rachunek).",
@@ -5054,8 +5054,8 @@ export const bazyliszekStory = {
                             "id": "bz_s2_adv2",
                             "line": 7,
                             "diagramFocus": "sted",
-                            "prompt": "W Del 2 wyrażenie **na dole** wskazuje statyczne miejsce (gdzie? — »**Na dole** panowała cisza«), a kierunek w dół wyraża **na dół** (dokąd?). Uzupełnij codzienne zdanie: »Marek mieszka na piętrze, ale ___ jest małe biuro, więc rano często schodzi ___ po dokumenty.«",
-                            "promptEn": "I Del 2 angiver **na dole** statisk placering (hvor? — »**Na dole** panowała cisza«), mens retning nedad udtrykkes med **na dół** (hen hvor?). Fuldfør hverdagssætningen: »Marek mieszka na piętrze, ale ___ jest małe biuro, więc rano często schodzi ___ po dokumenty.«",
+                            "prompt": "W Del 2 wyrażenie **na dole** wskazuje statyczne miejsce (gdzie? - »**Na dole** panowała cisza«), a kierunek w dół wyraża **na dół** (dokąd?). Uzupełnij codzienne zdanie: »Marek mieszka na piętrze, ale ___ jest małe biuro, więc rano często schodzi ___ po dokumenty.«",
+                            "promptEn": "I Del 2 angiver **na dole** statisk placering (hvor? - »**Na dole** panowała cisza«), mens retning nedad udtrykkes med **na dół** (hen hvor?). Fuldfør hverdagssætningen: »Marek mieszka na piętrze, ale ___ jest małe biuro, więc rano często schodzi ___ po dokumenty.«",
                             "options": [
                                 "na dole / na dół",
                                 "na dół / na dole",
@@ -5128,7 +5128,7 @@ export const bazyliszekStory = {
                             ],
                             "correct": 0,
                             "explanation": "Oba słowa określają czasowniki (**zna**, **pracowała**), więc potrzebujemy przysłówków: **doskonale zna** i **pracowała bardzo ostrożnie**.",
-                            "explanationEn": "Begge ord modificerer verber (**zna** — kender, **pracowała** — arbejdede), så der bruges adverbier: **doskonale** (perfekt) og **ostrożnie** (forsigtigt)."
+                            "explanationEn": "Begge ord modificerer verber (**zna** - kender, **pracowała** - arbejdede), så der bruges adverbier: **doskonale** (perfekt) og **ostrożnie** (forsigtigt)."
                         },
                         {
                             "id": "bz_s2_adv4",
@@ -5232,7 +5232,7 @@ export const bazyliszekStory = {
                             ],
                             "correct": 0,
                             "explanation": "Przysłówek **prosto** ma dwa ważne znaczenia w zależności od czasownika: przy ruchu i wzroku oznacza bezpośredniość (**prosto do biura**), a przy opisie sposobu działania oznacza prostotę i jasność (**wytłumaczył prosto**).",
-                            "explanationEn": "**Prosto** betyder *direkte* ved bevægelse og blik (**prosto do biura** — direkte til kontoret), men *enkelt/klart* ved forklaring (**wytłumaczył prosto** — forklarede enkelt)."
+                            "explanationEn": "**Prosto** betyder *direkte* ved bevægelse og blik (**prosto do biura** - direkte til kontoret), men *enkelt/klart* ved forklaring (**wytłumaczył prosto** - forklarede enkelt)."
                         }
                     ]
                 },
@@ -5294,8 +5294,8 @@ export const bazyliszekStory = {
                             "id": "bz_s2_c7",
                             "line": 2,
                             "diagramFocus": "aarsag",
-                            "prompt": "W Del 2 spójnik **więc** wprowadza logiczny wniosek lub skutek (»zamienia w kamień — **więc** gdyby zobaczył...«). Uzupełnij codzienne zdanie: »Maja spóźniła się na poranny autobus, ___ musiała zamówić taksówkę do biura.«",
-                            "promptEn": "I Del 2 indleder **więc** en logisk følge eller konklusion (»zamienia w kamień — **więc** gdyby zobaczył...«). Fuldfør hverdagssætningen: »Maja spóźniła się na poranny autobus, ___ musiała zamówić taksówkę do biura.«",
+                            "prompt": "W Del 2 spójnik **więc** wprowadza logiczny wniosek lub skutek (»zamienia w kamień - **więc** gdyby zobaczył...«). Uzupełnij codzienne zdanie: »Maja spóźniła się na poranny autobus, ___ musiała zamówić taksówkę do biura.«",
+                            "promptEn": "I Del 2 indleder **więc** en logisk følge eller konklusion (»zamienia w kamień - **więc** gdyby zobaczył...«). Fuldfør hverdagssætningen: »Maja spóźniła się na poranny autobus, ___ musiała zamówić taksówkę do biura.«",
                             "options": [
                                 "więc",
                                 "ponieważ",
@@ -5304,7 +5304,7 @@ export const bazyliszekStory = {
                             ],
                             "correct": 0,
                             "explanation": "Druga część zdania (**musiała zamówić taksówkę**) jest skutkiem pierwszej (**spóźniła się na autobus**), dlatego łączymy je spójnikiem **więc**.",
-                            "explanationEn": "Andet led (**musiała zamówić taksówkę** — måtte bestille en taxa) er følgen af første led, så man bruger **więc** (så / derfor)."
+                            "explanationEn": "Andet led (**musiała zamówić taksówkę** - måtte bestille en taxa) er følgen af første led, så man bruger **więc** (så / derfor)."
                         },
                         {
                             "id": "bz_s2_c8",
@@ -5320,7 +5320,7 @@ export const bazyliszekStory = {
                             ],
                             "correct": 0,
                             "explanation": "W pierwszej części **książkę** jest rodzaju żeńskiego w bierniku (*czyta się kogo? co?* → **którą**), a w drugiej **artykuł** jest podmiotem rodzaju męskiego (*kto? co wyjaśnia?* → **który**).",
-                            "explanationEn": "Ved **książkę** (bog — hunkøn akkusativ) bruges **którą** (som), og ved **artykuł** (artikel — hankøn nominativ) bruges **który** (som)."
+                            "explanationEn": "Ved **książkę** (bog - hunkøn akkusativ) bruges **którą** (som), og ved **artykuł** (artikel - hankøn nominativ) bruges **który** (som)."
                         },
                         {
                             "id": "bz_s2_c9",
@@ -5336,7 +5336,7 @@ export const bazyliszekStory = {
                             ],
                             "correct": 0,
                             "explanation": "**Ale** sygnalizuje zmianę wcześniejszego planu, a **zamiast** (z dopełniaczem **serialu**) wskazuje, z czego Ola zrezygnowała na rzecz spaceru.",
-                            "explanationEn": "**Ale** (men) markerer bruddet med planen, og **zamiast** + genitiv (**zamiast serialu** — i stedet for serien) viser, hvad hun valgte fra."
+                            "explanationEn": "**Ale** (men) markerer bruddet med planen, og **zamiast** + genitiv (**zamiast serialu** - i stedet for serien) viser, hvad hun valgte fra."
                         },
                         {
                             "id": "bz_s2_c4",
@@ -5396,7 +5396,7 @@ export const bazyliszekStory = {
                             ],
                             "correct": 0,
                             "explanation": "W pierwszej części podmiot jest ten sam (Tomek → **aby poprowadzić** z bezokolicznikiem), a w drugiej podmiot się zmienia (Tomek wysłał → Ania → **aby mogła** z formą czasu przeszłego).",
-                            "explanationEn": "Ved samme subjekt (**Tomek**) bruges **aby** + infinitiv (**aby poprowadzić** — for at lede), men ved subjektskifte til **Ania** bruges **aby** + datidsform (**aby mogła** — så hun kunne)."
+                            "explanationEn": "Ved samme subjekt (**Tomek**) bruges **aby** + infinitiv (**aby poprowadzić** - for at lede), men ved subjektskifte til **Ania** bruges **aby** + datidsform (**aby mogła** - så hun kunne)."
                         },
                         {
                             "id": "bz_s2_c10",
@@ -5434,7 +5434,7 @@ export const bazyliszekStory = {
                             ],
                             "correct": 0,
                             "explanation": "Przed rzeczownikiem **zamiast** wymaga dopełniacza (**zamiast kolejnej kawy**), a przed czasownikiem bezokolicznika (**zamiast narzekać**).",
-                            "explanationEn": "Foran et substantiv kræver **zamiast** genitiv (**zamiast kolejnej kawy** — i stedet for endnu en kaffe), og foran et verbum kræver det infinitiv (**zamiast narzekać** — i stedet for at klage)."
+                            "explanationEn": "Foran et substantiv kræver **zamiast** genitiv (**zamiast kolejnej kawy** - i stedet for endnu en kaffe), og foran et verbum kræver det infinitiv (**zamiast narzekać** - i stedet for at klage)."
                         }
                     ]
                 }
@@ -5444,82 +5444,82 @@ export const bazyliszekStory = {
             "chapter": "Del 3: Kamienny potwór i radość w mieście",
             "chapterEn": "Del 3: Kamienny potwór i radość w mieście",
             "vrimmelImage": "assets/bazyliszek_scene3.jpg",
-            "audioText": "W ułamku sekundy śmiertelne spojrzenie odbiło się od lustra i wróciło prosto w oczy zdumionego bazyliszka. Straszny potwór głośno syknął i na oczach Maćka zamienił się w ciężki, szary kamień, nie mogąc zrobić ani jednego kroku. Natychmiast prysł zły urok, dzięki czemu wszystkie kamienne posągi w piwnicy znowu stały się żywymi, oddychającymi ludźmi! Uratowani mieszkańcy ze łzami wzruszenia podziękowali Maćkowi i razem z nim szybko wyszli z piwnicy na słoneczną ulicę. Cała Warszawa świętowała odwagę i spryt mądrego chłopca — wszyscy śpiewali, tańczyli i radośnie klaskali na rynku. Ludzie zrozumieli wówczas, że nawet największy strach można pokonać rozumem, a nie tylko fizyczną siłą i ostrym mieczem. Od tego pamiętnego dnia ulica Krzywe Koło znów była wesoła, gwarliwa i pełna bawiących się, roześmianych dzieci. A wielkie lustro Maćka stało się w całym mieście trwałym symbolem mądrości, spokoju oraz odwagi. Do dziś w starej Warszawie można zobaczyć znak bazyliszka, który przypomina mieszkańcom i podróżnym tę niezwykłą legendę.",
+            "audioText": "W ułamku sekundy śmiertelne spojrzenie odbiło się od lustra i wróciło prosto w oczy zdumionego bazyliszka. Straszny potwór głośno syknął i na oczach Maćka zamienił się w ciężki, szary kamień, nie mogąc zrobić ani jednego kroku. Natychmiast prysł zły urok, dzięki czemu wszystkie kamienne posągi w piwnicy znowu stały się żywymi, oddychającymi ludźmi! Uratowani mieszkańcy ze łzami wzruszenia podziękowali Maćkowi i razem z nim szybko wyszli z piwnicy na słoneczną ulicę. Cała Warszawa świętowała odwagę i spryt mądrego chłopca - wszyscy śpiewali, tańczyli i radośnie klaskali na rynku. Ludzie zrozumieli wówczas, że nawet największy strach można pokonać rozumem, a nie tylko fizyczną siłą i ostrym mieczem. Od tego pamiętnego dnia ulica Krzywe Koło znów była wesoła, gwarliwa i pełna bawiących się, roześmianych dzieci. A wielkie lustro Maćka stało się w całym mieście trwałym symbolem mądrości, spokoju oraz odwagi. Do dziś w starej Warszawie można zobaczyć znak bazyliszka, który przypomina mieszkańcom i podróżnym tę niezwykłą legendę.",
             "hotspots": [
                 {
-                    "x": 8,
-                    "y": 75,
+                    "x": 46,
+                    "y": 74,
                     "type": "sub",
                     "word": "lustro",
                     "label": "lustro",
                     "info": "wielkie lustro Maćka"
                 },
                 {
-                    "x": 19,
-                    "y": 76,
+                    "x": 16,
+                    "y": 25,
                     "type": "sub",
                     "word": "kamień",
                     "label": "kamień",
                     "info": "ciężki, szary kamień"
                 },
                 {
-                    "x": 30,
-                    "y": 76,
+                    "x": 25,
+                    "y": 28,
                     "type": "sub",
                     "word": "posągi",
                     "label": "posągi",
                     "info": "posągi znowu żywymi ludźmi"
                 },
                 {
-                    "x": 45,
-                    "y": 65,
+                    "x": 61,
+                    "y": 74,
                     "type": "sub",
                     "word": "mieszkańcy",
                     "label": "mieszkańcy",
                     "info": "uratowani mieszkańcy"
                 },
                 {
-                    "x": 39,
-                    "y": 39,
+                    "x": 53,
+                    "y": 76,
                     "type": "sub",
                     "word": "Maciek",
                     "label": "Maciek",
                     "info": "odwaga i spryt mądrego chłopca"
                 },
                 {
-                    "x": 67,
-                    "y": 54,
+                    "x": 25,
+                    "y": 65,
                     "type": "sub",
                     "word": "rynek",
                     "label": "rynek",
                     "info": "świętowanie na rynku"
                 },
                 {
-                    "x": 73,
-                    "y": 72,
+                    "x": 17,
+                    "y": 80,
                     "type": "sub",
                     "word": "dzieci",
                     "label": "dzieci",
                     "info": "bawiące się, roześmiane dzieci"
                 },
                 {
-                    "x": 52,
-                    "y": 24,
+                    "x": 69,
+                    "y": 31,
                     "type": "sub",
                     "word": "Warszawa",
                     "label": "Warszawa",
                     "info": "cała Warszawa świętuje"
                 },
                 {
-                    "x": 84,
-                    "y": 72,
+                    "x": 82,
+                    "y": 71,
                     "type": "sub",
                     "word": "znak",
                     "label": "znak",
                     "info": "znak bazyliszka"
                 },
                 {
-                    "x": 84,
+                    "x": 88,
                     "y": 83,
                     "type": "sub",
                     "word": "bazyliszek",
@@ -6178,7 +6178,7 @@ export const bazyliszekStory = {
                 },
                 {
                     "speaker": "Fortæller",
-                    "audioText": "Cała Warszawa świętowała odwagę i spryt mądrego chłopca — wszyscy śpiewali, tańczyli i radośnie klaskali na rynku.",
+                    "audioText": "Cała Warszawa świętowała odwagę i spryt mądrego chłopca - wszyscy śpiewali, tańczyli i radośnie klaskali na rynku.",
                     "tokens": [
                         {
                             "text": "Cała",
@@ -6249,7 +6249,7 @@ export const bazyliszekStory = {
                             "plNoun": "kasus"
                         },
                         {
-                            "text": " — ",
+                            "text": " - ",
                             "type": "plain"
                         },
                         {
@@ -7259,17 +7259,17 @@ export const bazyliszekStory = {
                                 "W (1) narzędnik określa nową rolę lub tożsamość podmiotu (orzecznik), a w (2) wskazuje środek transportu lub narzędzie czynności.",
                                 "W (1) narzędnik oznacza przyczynę zmiany, a w (2) odbiorcę czynności.",
                                 "W (1) narzędnik jest błędny i powinien zostać zastąpiony mianownikiem, a w (2) jest poprawny.",
-                                "W obu zdaniach narzędnik pełni dokładnie tę samą funkcję — wskazuje miejsce zdarzenia."
+                                "W obu zdaniach narzędnik pełni dokładnie tę samą funkcję - wskazuje miejsce zdarzenia."
                             ],
                             "optionsEn": [
                                 "I (1) udtrykker instrumentalis subjektets nye rolle eller identitet (prædikativ), mens den i (2) angiver transportmiddel eller redskab.",
                                 "I (1) angiver instrumentalis årsagen til forandringen, mens den i (2) angiver modtageren.",
                                 "I (1) er instrumentalis forkert og bør erstattes af nominativ, mens den i (2) er korrekt.",
-                                "I begge sætninger har instrumentalis nøjagtig samme funktion — den angiver stedet for handlingen."
+                                "I begge sætninger har instrumentalis nøjagtig samme funktion - den angiver stedet for handlingen."
                             ],
                             "correct": 0,
                             "explanation": "Narzędnik orzecznikowy po **zostać / stać się** (**architektem**, **hitem**) definiuje tożsamość lub stan, natomiast narzędnik narzędzia (**rowerem**, **kluczem**) odpowiada na pytanie „czym?”.",
-                            "explanationEn": "Prædikativ instrumentalis (**architektem** — arkitekt, **hitem** — et hit) angiver identitet/rolle, mens redskabsinstrumentalis (**rowerem** — på cykel, **kluczem** — med nøglen) angiver midlet."
+                            "explanationEn": "Prædikativ instrumentalis (**architektem** - arkitekt, **hitem** - et hit) angiver identitet/rolle, mens redskabsinstrumentalis (**rowerem** - på cykel, **kluczem** - med nøglen) angiver midlet."
                         },
                         {
                             "id": "bz_s3_s10",
@@ -7489,13 +7489,13 @@ export const bazyliszekStory = {
                                 "Czas teraźniejszy (**przypomina**) pokazuje, że mural nadal istnieje i wciąż pełni swoją funkcję w teraźniejszości, a przeszły (**przypominał**) sugeruje, że to już przeszłość.",
                                 "Czas teraźniejszy (**przypomina**) oznacza, że mural dopiero zostanie namalowany w przyszłości.",
                                 "Czas przeszły (**przypominał**) jest bardziej grzeczny i oficjalny niż czas teraźniejszy.",
-                                "Oba zdania oznaczają dokładnie to samo — że mural już dawno zniknął ze ściany."
+                                "Oba zdania oznaczają dokładnie to samo - że mural już dawno zniknął ze ściany."
                             ],
                             "optionsEn": [
                                 "Nutid (**przypomina**) viser, at vægmaleriet stadig findes og virker i dag, mens datid (**przypominał**) antyder, at det hører fortiden til.",
                                 "Nutid (**przypomina**) betyder, at vægmaleriet først skal males i fremtiden.",
                                 "Datid (**przypominał**) er en høfligere og mere formel udgave af nutid.",
-                                "Begge sætninger betyder nøjagtig det samme — at vægmaleriet for længst er forsvundet."
+                                "Begge sætninger betyder nøjagtig det samme - at vægmaleriet for længst er forsvundet."
                             ],
                             "correct": 0,
                             "explanation": "Przejście z czasu przeszłego (**przypominał**) na teraźniejszy (**przypomina**) zakotwicza dawne wydarzenie w realnej teraźniejszości odbiorcy.",
@@ -7669,7 +7669,7 @@ export const bazyliszekStory = {
                             ],
                             "correct": 0,
                             "explanation": "W liczbie mnogiej polszczyzna dzieli rzeczowniki na męskoosobowe (**zadowoleni koledzy**, **uratowani mieszkańcy**) i niemęskoosobowe (**zadowolone koleżanki**, **kamienne posągi**).",
-                            "explanationEn": "Polsk skelner i flertal mellem maskulin-personlig (**zadowoleni koledzy** — tilfredse mandlige kolleger) og ikke-maskulin-personlig (**zadowolone koleżanki** — tilfredse kvindelige kolleger)."
+                            "explanationEn": "Polsk skelner i flertal mellem maskulin-personlig (**zadowoleni koledzy** - tilfredse mandlige kolleger) og ikke-maskulin-personlig (**zadowolone koleżanki** - tilfredse kvindelige kolleger)."
                         },
                         {
                             "id": "bz_s3_adj6",
@@ -7729,7 +7729,7 @@ export const bazyliszekStory = {
                             ],
                             "correct": 0,
                             "explanation": "Samodzielny przymiotnik po **być** stoi w mianowniku (**jest dobry**), natomiast gdy tworzy frazę z rzeczownikiem po **być / stać się / zostać**, cała fraza przechodzi w narzędnik (**dobrym specjalistą**).",
-                            "explanationEn": "Et selvstændigt adjektiv efter **być** (være) står i nominativ (**jest dobry** — er god), men sammen med et substantiv efter **stał się** (blev) står hele leddet i instrumentalis (**dobrym specjalistą** — en god specialist)."
+                            "explanationEn": "Et selvstændigt adjektiv efter **być** (være) står i nominativ (**jest dobry** - er god), men sammen med et substantiv efter **stał się** (blev) står hele leddet i instrumentalis (**dobrym specjalistą** - en god specialist)."
                         }
                     ]
                 },
@@ -7920,7 +7920,7 @@ export const bazyliszekStory = {
                                 "Begge ord er adverbier, men **piękną** er en mere følelsesladet form."
                             ],
                             "correct": 0,
-                            "explanation": "Przysłówek (**pięknie**) jest nieodmienny i odnosi się do czynności (**zaśpiewała**), natomiast przymiotnik (**piękną**) dopasowuje się do rzeczownika (**piosenkę** — biernik rodzaju żeńskiego).",
+                            "explanation": "Przysłówek (**pięknie**) jest nieodmienny i odnosi się do czynności (**zaśpiewała**), natomiast przymiotnik (**piękną**) dopasowuje się do rzeczownika (**piosenkę** - biernik rodzaju żeńskiego).",
                             "explanationEn": "Adverbiet **pięknie** (smukt) er ubøjeligt og knytter sig til verbet **zaśpiewała** (sang), mens adjektivet **piękną** (smuk) bøjes efter substantivet **piosenkę** (sang)."
                         },
                         {
@@ -8091,7 +8091,7 @@ export const bazyliszekStory = {
                             ],
                             "correct": 0,
                             "explanation": "**ani jednego** + dopełniacz (**błędu**, **kroku**) maksymalnie wzmacnia przeczenie, podkreślając całkowity brak nawet pojedynczego elementu.",
-                            "explanationEn": "**ani jednego** (ikke en eneste) + genitiv (**błędu** — fejl) forstærker nægtelsen til absolut nul."
+                            "explanationEn": "**ani jednego** (ikke en eneste) + genitiv (**błędu** - fejl) forstærker nægtelsen til absolut nul."
                         },
                         {
                             "id": "bz_s3_c6",
@@ -8135,7 +8135,7 @@ export const bazyliszekStory = {
                             ],
                             "correct": 0,
                             "explanation": "Zaimek **który** nawiązuje do konkretnego rzeczownika rodzaju męskiego (**rower**), natomiast **dzięki czemu** zbiera sens całej poprzedniej klauzuli jako przyczynę korzystnego rezultatu.",
-                            "explanationEn": "Relativpronomenet **który** (som) peger på ét ord (**rower** — cykel), mens **dzięki czemu** (hvorved) peger på hele den foregående begivenhed."
+                            "explanationEn": "Relativpronomenet **który** (som) peger på ét ord (**rower** - cykel), mens **dzięki czemu** (hvorved) peger på hele den foregående begivenhed."
                         },
                         {
                             "id": "bz_s3_c11",

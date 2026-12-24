@@ -959,6 +959,24 @@ export function renderSansningFlade1DynamikView(container, navigateFn, extraData
             rightImg: 'assets/sansning_har_er_hoejre.jpg',
             leftCaption: 'Malerne har malet facaden (processen)',
             rightCaption: 'Huset er nymalet nu (det færdige resultat)'
+        },
+        {
+            id: 'praefikser',
+            route: 'sansning_praefikser',
+            num: '2.7',
+            tag: 'Præfikser',
+            title: 'Præfikser & projektøren (arbejde på vs. bearbejde)',
+            sub: 'Små forstavelser som be-, på-, mis- og gen- fjerner bufferen og retter projektøren direkte ind på målet.',
+            accent: '#fb923c',
+            tilstandLabel: 'Afstand (buffer)',
+            tilstandSent: 'Hun arbejder på teksten.',
+            forvandlingLabel: 'Direkte træffer (be-)',
+            forvandlingSent: 'Hun bearbejder teksten.',
+            vrimmel: 'Projektøren & præfikserne',
+            leftImg: 'assets/sansning_har_er_venstre.jpg',
+            rightImg: 'assets/sansning_har_er_hoejre.jpg',
+            leftCaption: 'Afstand med småord: arbejde på · røve fra',
+            rightCaption: 'Direkte træffer med præfiks: bearbejde · berøve'
         }
     ];
 

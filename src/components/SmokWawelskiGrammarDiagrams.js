@@ -101,12 +101,12 @@ const PL_CONN_INFO = {
     modsaetning: {
         label: 'Modsætning',
         descPl: 'Kontrast: ale (wyraźny kontrast), a (łagodny kontrast / zmiana tematu).',
-        descDa: 'Modsætning: ale (men — stærk kontrast) og a (mens/og — let kontrast eller skift i fokus).'
+        descDa: 'Modsætning: ale (men - stærk kontrast) og a (mens/og - let kontrast eller skift i fokus).'
     },
     aarsag: {
         label: 'Årsag & følge',
         descPl: 'Przyczyna i skutek: bo (przyczyna), więc (skutek / rezultat).',
-        descDa: 'Årsag og følge: bo (for/fordi — årsag) og więc (så/derfor — følge/resultat).'
+        descDa: 'Årsag og følge: bo (for/fordi - årsag) og więc (så/derfor - følge/resultat).'
     },
     tilfoejelse: {
         label: 'Tilføjelse',
@@ -137,8 +137,8 @@ const LECH_NOUN_INFO = {
     },
     fem: {
         label: 'Hunkøn i kasus',
-        descPl: 'Rzeczowniki żeńskie zmieniają końcówkę w zależności od roli: przez puszczę (ruch — biernik), w puszczy (miejsce — miejscownik), z puszczy (źródło — dopełniacz).',
-        descDa: 'Hunkønsord skifter endelse efter funktion: przez puszczę (bevægelse gennem — akkusativ), w puszczy (fast sted — lokativ), z puszczy (ud af — genitiv).'
+        descPl: 'Rzeczowniki żeńskie zmieniają końcówkę w zależności od roli: przez puszczę (ruch - biernik), w puszczy (miejsce - miejscownik), z puszczy (źródło - dopełniacz).',
+        descDa: 'Hunkønsord skifter endelse efter funktion: przez puszczę (bevægelse gennem - akkusativ), w puszczy (fast sted - lokativ), z puszczy (ud af - genitiv).'
     },
     neut: {
         label: 'Intetkøn & rolleskift (narzędnik)',
@@ -165,7 +165,7 @@ const LECH_VERB_INFO = {
     },
     fremtid: {
         label: 'Fremtid & irrealis (gdyby)',
-        descPl: 'Czas przyszły prosty (dokonany: dotrze) zapowiada konkretny rezultat, a złożony (będzie pracował) — proces. Tryb przypuszczający (gdyby została, rozwinęłaby) buduje sytuację kontrafaktyczną (irrealis).',
+        descPl: 'Czas przyszły prosty (dokonany: dotrze) zapowiada konkretny rezultat, a złożony (będzie pracował) - proces. Tryb przypuszczający (gdyby została, rozwinęłaby) buduje sytuację kontrafaktyczną (irrealis).',
         descDa: 'Perfektiv fremtid (dotrze) lover et afsluttet resultat, mens sammensat fremtid (będzie pracował) fokuserer på forløbet. Konditionalis (gdyby została, rozwinęłaby) skaber en uvirkelig/kontrafaktisk betingelse (irrealis).'
     }
 };
@@ -188,8 +188,8 @@ const LECH_ADJ_INFO = {
     },
     grad: {
         label: 'Grad, grænse & superlativ',
-        descPl: '»Bardzo« oznacza wysoki stopień (akceptowalny), natomiast »zbyt« przekracza granicę (za bardzo — prowadzi do skutku). Stopień wyższy (-szy / bardziej) i najwyższy (naj-).',
-        descDa: '»Bardzo« angiver en høj grad (neutral/positiv), mens »zbyt« overskrider en grænse (for meget — udløser ofte en konsekvens). Komparativ (-szy / bardziej) og superlativ (naj-).'
+        descPl: '»Bardzo« oznacza wysoki stopień (akceptowalny), natomiast »zbyt« przekracza granicę (za bardzo - prowadzi do skutku). Stopień wyższy (-szy / bardziej) i najwyższy (naj-).',
+        descDa: '»Bardzo« angiver en høj grad (neutral/positiv), mens »zbyt« overskrider en grænse (for meget - udløser ofte en konsekvens). Komparativ (-szy / bardziej) og superlativ (naj-).'
     }
 };
 
@@ -212,7 +212,7 @@ const LECH_ADV_INFO = {
     smaaord: {
         label: 'Fase-skift & partikler',
         descPl: '»Już« (zmiana już zaszła), »jeszcze nie« (oczekiwanie), »wciąż« (stan trwa mimo upływu czasu), »dopiero« (później niż oczekiwano lub dopiero początek). »Jednak« i »nawet« zmieniają nastawienie.',
-        descDa: '»Już« (allerede / ikke længere — skiftet er sket), »jeszcze nie« (endnu ikke — forventet), »wciąż« (stadig — varer ved), »dopiero« (først — senere end ventet). »Jednak« og »nawet« skifter fokus/forventning.'
+        descDa: '»Już« (allerede / ikke længere - skiftet er sket), »jeszcze nie« (endnu ikke - forventet), »wciąż« (stadig - varer ved), »dopiero« (først - senere end ventet). »Jednak« og »nawet« skifter fokus/forventning.'
     }
 };
 
@@ -229,7 +229,7 @@ const LECH_CONN_INFO = {
     },
     aarsag: {
         label: 'Præmis, årsag & hensigt',
-        descPl: '»Skoro« opiera wniosek na fakcie już znanym obu stronom; »ponieważ« wprowadza nową przyczynę. »Dlatego« wskazuje skutek, a »aby / żeby« — cel działania.',
+        descPl: '»Skoro« opiera wniosek na fakcie już znanym obu stronom; »ponieważ« wprowadza nową przyczynę. »Dlatego« wskazuje skutek, a »aby / żeby« - cel działania.',
         descDa: '»Skoro« (nu hvor / eftersom) bygger en konklusion på et allerede kendt faktum, mens »ponieważ« introducerer en ny årsag. »Dlatego« peger på følgen, og »aby / żeby« på hensigten.'
     },
     tilfoejelse: {
@@ -485,7 +485,7 @@ const BAZ_NOUN_INFO = {
     },
     kasus: {
         label: 'Sted, retning & nægtelse',
-        descPl: 'Miejsce wymaga miejscownika (w piwnicy, w biurze), kierunek ruchu — dopełniacza z »do« (do piwnicy, do biura), a zdanie przeczące zmienia biernik w dopełniacz (nie zaznamy spokoju).',
+        descPl: 'Miejsce wymaga miejscownika (w piwnicy, w biurze), kierunek ruchu - dopełniacza z »do« (do piwnicy, do biura), a zdanie przeczące zmienia biernik w dopełniacz (nie zaznamy spokoju).',
         descDa: 'Fast sted bruger lokativ (w piwnicy, w biurze), bevægelse mod et sted bruger »do« + genitiv (do piwnicy, do biura), og nægtelse skifter objektet til genitiv (nie zaznamy spokoju).'
     }
 };
@@ -493,7 +493,7 @@ const BAZ_NOUN_INFO = {
 const BAZ_VERB_INFO = {
     datid: {
         label: 'Datid · Aspekt & køn',
-        descPl: 'Aspekt niedokonany opisuje proces lub powtarzalność (spojrzenie zamieniało, chodziła), a dokonany — pojedynczy fakt lub zwrot (zszedł, pokonał). Końcówki pokazują køn i tal: -ł/-ła/-ło, -li (męskoos.) / -ły.',
+        descPl: 'Aspekt niedokonany opisuje proces lub powtarzalność (spojrzenie zamieniało, chodziła), a dokonany - pojedynczy fakt lub zwrot (zszedł, pokonał). Końcówki pokazują køn i tal: -ł/-ła/-ło, -li (męskoos.) / -ły.',
         descDa: 'Imperfektiv (NDK) beskriver forløb eller gentagelse (zamieniało, chodziła), mens perfektiv (DK) markerer en afsluttet hændelse (zszedł, pokonał). Flertal skelner mellem -li (med mænd) og -ły (uden mænd).'
     },
     nutid: {
@@ -516,7 +516,7 @@ const BAZ_ADJ_INFO = {
     },
     fem: {
         label: 'Hunkøn (-a → -ej)',
-        descPl: 'W mianowniku przymiotnik żeński ma -a (głęboka, mroczna piwnica), a w miejscowniku i dopełniaczu — -ej (w zimnej piwnicy).',
+        descPl: 'W mianowniku przymiotnik żeński ma -a (głęboka, mroczna piwnica), a w miejscowniku i dopełniaczu - -ej (w zimnej piwnicy).',
         descDa: 'I grundformen har hunkønsadjektiver -a (głęboka, mroczna piwnica), men i lokativ og genitiv får de -ej (w zimnej piwnicy).'
     },
     neut_pl: {
@@ -526,7 +526,7 @@ const BAZ_ADJ_INFO = {
     },
     grad: {
         label: 'Simpel vs. sammensat gradbøjning',
-        descPl: 'Krótkie przymiotniki stopniują się końcówką -szy / naj- (najostrzejszy), a długie lub wielosylabowe — opisowo przez bardziej / najbardziej (bardziej niebezpieczne).',
+        descPl: 'Krótkie przymiotniki stopniują się końcówką -szy / naj- (najostrzejszy), a długie lub wielosylabowe - opisowo przez bardziej / najbardziej (bardziej niebezpieczne).',
         descDa: 'Korte adjektiver gradbøjes med endelse -szy / naj- (najostrzejszy), mens lange/flerstavede adjektiver gradbøjes med bardziej / najbardziej (bardziej niebezpieczne).'
     }
 };
@@ -557,17 +557,17 @@ const BAZ_ADV_INFO = {
 const BAZ_CONN_INFO = {
     tid: {
         label: 'Tid & varighed (dopóki)',
-        descPl: '»Dopóki« bez przeczenia znaczy »så længe« (dopóki pada deszcz), a z przeczeniem »dopóki nie« — »indtil«. »Kiedy« i »zanim« porządkują zdarzenia.',
+        descPl: '»Dopóki« bez przeczenia znaczy »så længe« (dopóki pada deszcz), a z przeczeniem »dopóki nie« - »indtil«. »Kiedy« i »zanim« porządkują zdarzenia.',
         descDa: '»Dopóki« uden nægtelse betyder »så længe« (dopóki pada deszcz), mens »dopóki nie« betyder »indtil«. »Kiedy« og »zanim« placerer handlinger i tid.'
     },
     modsaetning: {
         label: 'Indrømmelse & kontrast',
-        descPl: '»Chociaż« i »mimo że« wprowadzają przyzwolenie (handlingen sker på trods af forhindringen), a »ale« — zwykły kontrast.',
-        descDa: '»Chociaż« og »mimo że« udtrykker indrømmelse (selvom — resultatet sker trods modstand), mens »ale« er almindelig kontrast.'
+        descPl: '»Chociaż« i »mimo że« wprowadzają przyzwolenie (handlingen sker på trods af forhindringen), a »ale« - zwykły kontrast.',
+        descDa: '»Chociaż« og »mimo że« udtrykker indrømmelse (selvom - resultatet sker trods modstand), mens »ale« er almindelig kontrast.'
     },
     aarsag: {
         label: 'Årsag, følge & formål',
-        descPl: '»Ponieważ / bo« wskazują przyczynę (← hvorfor?), »więc / dlatego« — skutek (→ følge), a »żeby / aby« — cel działania (for at).',
+        descPl: '»Ponieważ / bo« wskazują przyczynę (← hvorfor?), »więc / dlatego« - skutek (→ følge), a »żeby / aby« - cel działania (for at).',
         descDa: '»Ponieważ / bo« angiver årsag (← hvorfor?), »więc / dlatego« angiver følge (→ resultat), og »żeby / aby« angiver formål (for at).'
     },
     tilfoejelse: {

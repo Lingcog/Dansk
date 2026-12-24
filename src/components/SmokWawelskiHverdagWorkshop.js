@@ -96,7 +96,7 @@ const HVERDAG_TRACKS = [
             options: ['mieszkaniu', 'smoku', 'jaskini', 'ogon'],
             correct: 0,
             feedbackPl: 'Tak! »W małym **mieszkaniu** mieszkał mój sąsiad, więc rano było tam bardzo spokojnie.«',
-            feedbackDa: 'Rigtigt! **mieszkaniu** (lejlighed, lokativ) erstatter slottet — resten kender du allerede: **mieszkał** (boede), **więc** (så/derfor), **spokojnie** (roligt).'
+            feedbackDa: 'Rigtigt! **mieszkaniu** (lejlighed, lokativ) erstatter slottet - resten kender du allerede: **mieszkał** (boede), **więc** (så/derfor), **spokojnie** (roligt).'
         },
         // Trin 2: Byg hverdagssætningen (Klodser i 4 chunks med roller)
         builder: {
@@ -243,7 +243,7 @@ const HVERDAG_TRACKS = [
             options: ['domu', 'smoka', 'wzgórza', 'pola'],
             correct: 0,
             feedbackPl: 'Dobrze! »Codziennie rano Anna wychodziła z **domu** o siódmej.«',
-            feedbackDa: 'Rigtigt! **z domu** (hjemmefra) erstatter hulen. Læg mærke til: **codziennie rano** (hver morgen) og **wychodziła** (gik ud — hunkøn `-ła` fordi Anna er kvinde!).'
+            feedbackDa: 'Rigtigt! **z domu** (hjemmefra) erstatter hulen. Læg mærke til: **codziennie rano** (hver morgen) og **wychodziła** (gik ud - hunkøn `-ła` fordi Anna er kvinde!).'
         },
         builder: {
             instructionDa: 'Byg en hverdagssætning om Annas morgen (alle ord står i teksten ovenfor):',
@@ -312,7 +312,7 @@ const HVERDAG_TRACKS = [
                 contextDa: 'En kollega ved kaffemaskinen spørger Anna:',
                 contextPl: 'Koleżanka przy ekspresie pyta Annę:',
                 questionDa: 'Drikker du kold eller varm kaffe om morgenen?',
-                keyHintDa: 'Vælg **adjektivet** for varm (hunkøn, matcher *kawę* — se Annas intro).',
+                keyHintDa: 'Vælg **adjektivet** for varm (hunkøn, matcher *kawę* - se Annas intro).',
                 lines: [
                     { speaker: 'Koleżanka', text: '»Czy pijesz zimną czy ciepłą kawę rano?«' },
                     { speaker: 'Anna', text: '»Zawsze piję ___ kawę przed pracą.«' }
@@ -322,7 +322,7 @@ const HVERDAG_TRACKS = [
                 options: ['gorącą', 'ciemną', 'ciężką', 'smutną'],
                 correct: 0,
                 feedbackPl: 'Dobrze! »Zawsze piję **gorącą** kawę przed pracą.«',
-                feedbackDa: 'Rigtigt! **gorącą kawę** (varm kaffe) — samme ord som *gorący ogień* (varm ild) i eventyret!'
+                feedbackDa: 'Rigtigt! **gorącą kawę** (varm kaffe) - samme ord som *gorący ogień* (varm ild) i eventyret!'
             },
             {
                 contextDa: 'En kollega spørger om stemningen på kontoret:',
@@ -384,7 +384,7 @@ const HVERDAG_TRACKS = [
             options: ['dworzec', 'jaskinia', 'owce', 'miasto'],
             correct: 0,
             feedbackPl: 'Tak! »Przy szerokiej ulicy stał wysoki **dworzec** w centrum.«',
-            feedbackDa: 'Rigtigt! **dworzec** (banegård, hankøn) matcher **wysoki** (høj) og **stał** (stod) — nøjagtig samme grammatik som *wysoki zamek stał*!'
+            feedbackDa: 'Rigtigt! **dworzec** (banegård, hankøn) matcher **wysoki** (høj) og **stał** (stod) - nøjagtig samme grammatik som *wysoki zamek stał*!'
         },
         builder: {
             instructionDa: 'Byg en sætning om Piotr med **ale**:',
@@ -431,7 +431,7 @@ const HVERDAG_TRACKS = [
                 options: ['wysoki', 'głodny', 'smutny', 'ciemny'],
                 correct: 0,
                 feedbackPl: 'Dobrze! »Jest bardzo **wysoki** i stoi przy szerokiej ulicy.«',
-                feedbackDa: 'Rigtigt! **wysoki** (høj — hankøn, ligesom *wysoki zamek*) og **szerokiej ulicy** (bred gade).'
+                feedbackDa: 'Rigtigt! **wysoki** (høj - hankøn, ligesom *wysoki zamek*) og **szerokiej ulicy** (bred gade).'
             },
             {
                 contextDa: 'En kollega spørger, hvorfor Piotr stadig står på perronen:',
@@ -524,7 +524,7 @@ const HVERDAG_TRACKS = [
             options: ['chleb', 'ogień', 'zamek', 'ogon'],
             correct: 0,
             feedbackPl: 'Tak! »Kasia była zawsze głodna, więc kupowała świeży **chleb** i zielone jabłka.«',
-            feedbackDa: 'Rigtigt! **chleb** (brød) og **zielone jabłka** (grønne æbler) — mens **była** (var), **zawsze** (altid), **głodna** (sulten) og **więc** (så/derfor) er direkte fra eventyret.'
+            feedbackDa: 'Rigtigt! **chleb** (brød) og **zielone jabłka** (grønne æbler) - mens **była** (var), **zawsze** (altid), **głodna** (sulten) og **więc** (så/derfor) er direkte fra eventyret.'
         },
         builder: {
             instructionDa: 'Byg en indkøbssætning om Kasia med **zawsze** og **i**:',
@@ -580,14 +580,14 @@ const HVERDAG_TRACKS = [
                 keyHintDa: 'Vælg **farve-adjektivet** i flertal fra Kasias intro-tekst.',
                 lines: [
                     { speaker: 'Sprzedawca', text: '»Jakie jabłka pani wybiera?«' },
-                    { speaker: 'Kasia', text: '»Poproszę te ___ jabłka — są bardzo świeże!«' }
+                    { speaker: 'Kasia', text: '»Poproszę te ___ jabłka - są bardzo świeże!«' }
                 ],
                 promptDa: 'Vælg det rigtige adjektiv:',
                 promptPl: 'Wybierz odpowiedni przymiotnik:',
                 options: ['zielone', 'ciężkie', 'smutne', 'ciemne'],
                 correct: 0,
-                feedbackPl: 'Świetnie! »Poproszę te **zielone** jabłka — są bardzo świeże!«',
-                feedbackDa: 'Rigtigt! **zielone** (grønne — flertal på `-e`) og **bardzo świeże** (meget friske).'
+                feedbackPl: 'Świetnie! »Poproszę te **zielone** jabłka - są bardzo świeże!«',
+                feedbackDa: 'Rigtigt! **zielone** (grønne - flertal på `-e`) og **bardzo świeże** (meget friske).'
             },
             {
                 contextDa: 'En ven spørger om Kasias lokale butik:',
@@ -619,7 +619,7 @@ const HVERDAG_TRACKS = [
                 options: ['bo', 'ale', 'kiedy', 'więc'],
                 correct: 0,
                 feedbackPl: 'Dobrze! »Kupiłam chleb i ser, **bo** w domu nic nie było.«',
-                feedbackDa: 'Rigtigt! **bo** (fordi) forklarer grunden — og bemærk polsk dobbelt nægtelse: **nic nie było** (der var intet).'
+                feedbackDa: 'Rigtigt! **bo** (fordi) forklarer grunden - og bemærk polsk dobbelt nægtelse: **nic nie było** (der var intet).'
             }
         ],
         personal: {
@@ -695,7 +695,7 @@ const HVERDAG_TRACKS = [
                 options: ['a', 'bo', 'więc', 'kiedy'],
                 correct: 0,
                 feedbackPl: 'Idealnie! »Dzieci rozmawiają głośno w kuchni, **a** ja gotuję ciepły obiad.«',
-                feedbackDa: 'Rigtigt! **a** (og/mens) skifter roligt fokus fra **dzieci** (børnene) til **ja** (jeg) — præcis som i sætning 1 af eventyret.'
+                feedbackDa: 'Rigtigt! **a** (og/mens) skifter roligt fokus fra **dzieci** (børnene) til **ja** (jeg) - præcis som i sætning 1 af eventyret.'
             },
             {
                 contextDa: 'Tomasz’ kone spørger, hvornår børnene løber hjem:',
@@ -717,7 +717,7 @@ const HVERDAG_TRACKS = [
                 contextDa: 'Naboen spørger til lydniveauet hjemme hos Tomasz:',
                 contextPl: 'Sąsiad pyta o ciszę w domu Tomasza:',
                 questionDa: 'Er der stille i dit køkken om eftermiddagen?',
-                keyHintDa: 'Tomasz svarer *nej* — børnene taler det modsatte af stille → vælg **mådesadverbiet**.',
+                keyHintDa: 'Tomasz svarer *nej* - børnene taler det modsatte af stille → vælg **mådesadverbiet**.',
                 lines: [
                     { speaker: 'Sąsiad', text: '»Czy w twojej kuchni jest cicho po południu?«' },
                     { speaker: 'Tomasz', text: '»Nie! Dzieci rozmawiają bardzo ___ przy stole.«' }
@@ -743,7 +743,7 @@ const HVERDAG_TRACKS = [
                 options: ['głodne', 'ciemne', 'ciężkie', 'smutne'],
                 correct: 0,
                 feedbackPl: 'Dobrze! »Tak, po szkole wszystkie dzieci są bardzo **głodne**!«',
-                feedbackDa: 'Rigtigt! **głodne** (sultne — flertal på `-e` af **głodny**) og **wszystkie dzieci** (alle børnene).'
+                feedbackDa: 'Rigtigt! **głodne** (sultne - flertal på `-e` af **głodny**) og **wszystkie dzieci** (alle børnene).'
             },
             {
                 contextDa: 'Naboen spørger, hvad Tomasz laver om eftermiddagen:',
@@ -805,7 +805,7 @@ const HVERDAG_TRACKS = [
             options: ['śpi', 'stał', 'ryczał', 'zjadał'],
             correct: 0,
             feedbackPl: 'Tak! »Kiedy na ulicy jest głośno, nikt nie **śpi** spokojnie.«',
-            feedbackDa: 'Rigtigt! **nikt nie śpi spokojnie** (ingen sover roligt) — med polsk dobbelt nægtelse **nikt nie**.'
+            feedbackDa: 'Rigtigt! **nikt nie śpi spokojnie** (ingen sover roligt) - med polsk dobbelt nægtelse **nikt nie**.'
         },
         builder: {
             instructionDa: 'Byg en aften-sætning om Ewa med **bo** og **ale**:',
@@ -819,7 +819,7 @@ const HVERDAG_TRACKS = [
             ],
             shuffleOrder: [3, 0, 2, 1],
             feedbackPl: 'Świetnie! »Czasem Ewa jest smutna, bo nikt nie dzwoni, ale potem śpi spokojnie.«',
-            feedbackDa: 'Flot! **jest smutna** (er trist), **bo nikt nie dzwoni** (fordi ingen ringer — dobbelt nægtelse!), **ale** (men) **śpi spokojnie** (sover roligt).'
+            feedbackDa: 'Flot! **jest smutna** (er trist), **bo nikt nie dzwoni** (fordi ingen ringer - dobbelt nægtelse!), **ale** (men) **śpi spokojnie** (sover roligt).'
         },
         dialogs: [
             {
@@ -836,7 +836,7 @@ const HVERDAG_TRACKS = [
                 options: ['ale', 'bo', 'kiedy', 'więc'],
                 correct: 0,
                 feedbackPl: 'Dobrze! »Nikt nie dzwoni, **ale** dobra książka zawsze ratuje mój wieczór!«',
-                feedbackDa: 'Rigtigt! **Nikt nie dzwoni** (ingen ringer), **ale** (men) **zawsze ratuje** (redder altid) — direkte fra eventyret!'
+                feedbackDa: 'Rigtigt! **Nikt nie dzwoni** (ingen ringer), **ale** (men) **zawsze ratuje** (redder altid) - direkte fra eventyret!'
             },
             {
                 contextDa: 'En ven spørger om gaden udenfor Ewas vindue:',
@@ -852,7 +852,7 @@ const HVERDAG_TRACKS = [
                 options: ['ciemna', 'głodna', 'wysoka', 'szybka'],
                 correct: 0,
                 feedbackPl: 'Tak! »Wieczorem ulica jest **ciemna** i bardzo cicha.«',
-                feedbackDa: 'Rigtigt! **ciemna** (mørk — hunkøn, ligesom *ciemna jaskinia*) og **cicha** (stille).'
+                feedbackDa: 'Rigtigt! **ciemna** (mørk - hunkøn, ligesom *ciemna jaskinia*) og **cicha** (stille).'
             },
             {
                 contextDa: 'En veninde spørger, om telefonen forstyrrer Ewa om natten:',
@@ -884,7 +884,7 @@ const HVERDAG_TRACKS = [
                 options: ['spokojnie', 'głośno', 'szybko', 'blisko'],
                 correct: 0,
                 feedbackPl: 'Dobrze! »Potem śpię bardzo **spokojnie** aż do rana.«',
-                feedbackDa: 'Rigtigt! **bardzo spokojnie** (meget roligt) — samme udtryk som i eventyret.'
+                feedbackDa: 'Rigtigt! **bardzo spokojnie** (meget roligt) - samme udtryk som i eventyret.'
             },
             {
                 contextDa: 'En veninde spørger om bogen ved Ewas seng:',
@@ -900,7 +900,7 @@ const HVERDAG_TRACKS = [
                 options: ['bo', 'ale', 'kiedy', 'więc'],
                 correct: 0,
                 feedbackPl: 'Idealnie! »Czytam wieczorem, **bo** książka zawsze ratuje mój wieczór.«',
-                feedbackDa: 'Perfekt! **bo** (fordi), **zawsze** (altid), **ratuje** (redder — samme verbum som *uratuje* i Del 1!).'
+                feedbackDa: 'Perfekt! **bo** (fordi), **zawsze** (altid), **ratuje** (redder - samme verbum som *uratuje* i Del 1!).'
             }
         ],
         personal: {
@@ -1678,7 +1678,7 @@ export function renderSmokWawelskiHverdagWorkshop(container) {
                     <div class="sw-hw-badge">${ICONS.swap}<span>Fra eventyr til nutiden · 6 personer</span></div>
                     <h2 class="sw-hw-title">Brug eventyrets polske ord i hverdagen</h2>
                     <p class="sw-hw-sub">
-                        Drager og slotte er skiftet ud med bolig, arbejde, tog og indkøb — men verberne, adjektiverne, adverbierne og sammenhængsordene fra <em>Smok Wawelski</em> er præcis de samme.
+                        Drager og slotte er skiftet ud med bolig, arbejde, tog og indkøb - men verberne, adjektiverne, adverbierne og sammenhængsordene fra <em>Smok Wawelski</em> er præcis de samme.
                     </p>
                 </div>
                 ${renderSupportToggleHtml()}
@@ -1732,7 +1732,7 @@ export function renderSmokWawelskiHverdagWorkshop(container) {
                     <div class="sw-hw-card-title">${track.titlePl}</div>
                     ${showSupportDa ? `<div class="sw-hw-card-sub">${track.titleDa}</div>` : ''}
                 </div>
-                ${track.introImage ? `<div class="sw-hw-card-thumb"><img src="${track.introImage}" alt="${track.person} — ${track.titlePl}" loading="lazy" /></div>` : ''}
+                ${track.introImage ? `<div class="sw-hw-card-thumb"><img src="${track.introImage}" alt="${track.person} - ${track.titlePl}" loading="lazy" /></div>` : ''}
                 <div class="sw-hw-card-words">
                     ${track.transferWords.map(w => `<span class="sw-hw-word-pill">${w}</span>`).join('')}
                 </div>
@@ -1773,7 +1773,7 @@ export function renderSmokWawelskiHverdagWorkshop(container) {
                 </div>
                 ${track.introImage ? `
                     <div class="sw-hw-intro-img-wrap">
-                        <img src="${track.introImage}" alt="${track.person} — ${track.titlePl}" class="sw-hw-intro-img" />
+                        <img src="${track.introImage}" alt="${track.person} - ${track.titlePl}" class="sw-hw-intro-img" />
                     </div>
                 ` : ''}
             </div>
@@ -1974,7 +1974,7 @@ export function renderSmokWawelskiHverdagWorkshop(container) {
 
             stage.querySelector('#sw-hw-check-builder').onclick = () => {
                 if (placed.includes(null)) {
-                    fbEl.innerHTML = `<div class="sw-hw-feedback err">Udfyld alle 4 pladser først — klik på klodserne nedenfor.</div>`;
+                    fbEl.innerHTML = `<div class="sw-hw-feedback err">Udfyld alle 4 pladser først - klik på klodserne nedenfor.</div>`;
                     return;
                 }
                 checkedState = placed.map((cIdx, sIdx) => cIdx === sIdx);
@@ -2002,7 +2002,7 @@ export function renderSmokWawelskiHverdagWorkshop(container) {
                         <div class="sw-hw-feedback err">
                             <div>
                                 ${okCount > 0 ? `<strong>${okCount} af ${chunks.length}</strong> pladser er allerede rigtige (låst i grønt). ` : ''}
-                                Kig på <strong>${errSlotLabel}</strong> — klik på en rød brik for at flytte den (bemærk farvekanten).
+                                Kig på <strong>${errSlotLabel}</strong> - klik på en rød brik for at flytte den (bemærk farvekanten).
                             </div>
                         </div>
                     `;

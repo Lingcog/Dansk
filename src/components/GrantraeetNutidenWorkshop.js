@@ -46,17 +46,17 @@ const ICONS = {
     swap: `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>`
 };
 
-function loadProgress() {
+function loadProgress(storageKey = STORAGE_KEY) {
     try {
-        return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+        return JSON.parse(localStorage.getItem(storageKey) || '{}');
     } catch {
         return {};
     }
 }
 
-function saveProgress(data) {
+function saveProgress(data, storageKey = STORAGE_KEY) {
     try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+        localStorage.setItem(storageKey, JSON.stringify(data));
     } catch {
         // Ignore storage errors
     }
@@ -68,12 +68,13 @@ function fmtMd(str) {
         .replace(/\*(.*?)\*/g, '<em>$1</em>');
 }
 
-function getSupportBundle(appLang) {
+function getSupportBundle(appLang, uiEnOverride = null, useGrantraeetBundles = true) {
     const code = String(appLang || 'da').toLowerCase();
     const supportCode = (code !== 'da' && I18N_BUNDLES[code]) ? code : 'en';
-    const b = I18N_BUNDLES[supportCode] || null;
-    const isRtl = RTL_LANGS.has(supportCode);
-    const ui = b?.ui ? { ...GRANTRAEET_NUTIDEN_UI_EN, ...b.ui } : GRANTRAEET_NUTIDEN_UI_EN;
+    const b = (useGrantraeetBundles && I18N_BUNDLES[supportCode]) ? I18N_BUNDLES[supportCode] : null;
+    const isRtl = RTL_LANGS.has(code) || RTL_LANGS.has(supportCode);
+    const baseUiEn = uiEnOverride || GRANTRAEET_NUTIDEN_UI_EN;
+    const ui = b?.ui ? { ...baseUiEn, ...b.ui } : baseUiEn;
     return { code: supportCode, isRtl, dir: isRtl ? 'rtl' : 'ltr', ui, bundle: b };
 }
 
@@ -765,11 +766,31 @@ function injectNutidenStyles() {
 }
 
 export function renderGrantraeetNutidenWorkshop(container) {
+    return renderNutidenWorkshop(container, {
+        storageKey: STORAGE_KEY,
+        uiDa: GRANTRAEET_NUTIDEN_UI_DA,
+        uiEn: GRANTRAEET_NUTIDEN_UI_EN,
+        backpack: GRANTRAEET_NUTIDEN_BACKPACK,
+        tracks: GRANTRAEET_NUTIDEN_TRACKS,
+        useGrantraeetBundles: true,
+        showPartFilter: true
+    });
+}
+
+export function renderNutidenWorkshop(container, config = {}) {
     injectNutidenStyles();
 
+    const activeStorageKey = config.storageKey || STORAGE_KEY;
+    const UI_DA = config.uiDa || GRANTRAEET_NUTIDEN_UI_DA;
+    const UI_EN = config.uiEn || GRANTRAEET_NUTIDEN_UI_EN;
+    const BACKPACK = config.backpack || GRANTRAEET_NUTIDEN_BACKPACK;
+    const TRACKS = config.tracks || GRANTRAEET_NUTIDEN_TRACKS;
+    const useGrantraeetBundles = config.useGrantraeetBundles !== false;
+    const showPartFilter = config.showPartFilter !== false;
+
     const appLang = getLang() || 'da';
-    const sup = getSupportBundle(appLang);
-    let progress = loadProgress();
+    const sup = getSupportBundle(appLang, UI_EN, useGrantraeetBundles);
+    let progress = loadProgress(activeStorageKey);
     let activeTrackId = null;
     let activeStepIdx = 0;
     let activeDelFilter = 0; // 0 = all, 1 = Del 1, 2 = Del 2, 3 = Del 3
@@ -779,7 +800,7 @@ export function renderGrantraeetNutidenWorkshop(container) {
     wrap.className = 'gr-nt-wrap';
     container.appendChild(wrap);
 
-    const ui = () => (showSupport ? sup.ui : GRANTRAEET_NUTIDEN_UI_DA);
+    const ui = () => (showSupport ? sup.ui : UI_DA);
     const dir = () => (showSupport ? sup.dir : 'ltr');
 
     function getTrackL1(track) {
@@ -835,7 +856,7 @@ export function renderGrantraeetNutidenWorkshop(container) {
     function markStepDone(trackId, stepKey, val = true) {
         if (!progress[trackId]) progress[trackId] = {};
         progress[trackId][stepKey] = val;
-        saveProgress(progress);
+        saveProgress(progress, activeStorageKey);
     }
 
     function renderSupportToggleHtml() {
@@ -843,7 +864,7 @@ export function renderGrantraeetNutidenWorkshop(container) {
         return `
             <button type="button" class="gr-nt-support-btn ${showSupport ? 'active' : ''}" id="gr-nt-support-toggle" dir="${sup.dir}">
                 <span class="gr-nt-tag">${sup.ui.tag}</span>
-                <span>${showSupport ? u.supportOn : GRANTRAEET_NUTIDEN_UI_DA.daOnly}</span>
+                <span>${showSupport ? u.supportOn : UI_DA.daOnly}</span>
             </button>
         `;
     }
@@ -861,10 +882,10 @@ export function renderGrantraeetNutidenWorkshop(container) {
 
     function renderOverview() {
         const u = ui();
-        const totalMastered = GRANTRAEET_NUTIDEN_BACKPACK.reduce((sum, g) => (
+        const totalMastered = BACKPACK.reduce((sum, g) => (
             sum + g.words.filter(w => getTrackDoneSteps(w.trackId) >= 2).length
         ), 0);
-        const totalWords = GRANTRAEET_NUTIDEN_BACKPACK.reduce((sum, g) => sum + g.words.length, 0);
+        const totalWords = BACKPACK.reduce((sum, g) => sum + g.words.length, 0);
 
         wrap.innerHTML = `
             <div class="gr-nt-hero">
@@ -882,7 +903,7 @@ export function renderGrantraeetNutidenWorkshop(container) {
                     <span class="gr-nt-backpack-count">${totalMastered} / ${totalWords} ${u.backpackSuffix}</span>
                 </div>
                 <div class="gr-nt-backpack-groups">
-                    ${GRANTRAEET_NUTIDEN_BACKPACK.map(g => `
+                    ${BACKPACK.map(g => `
                         <div class="gr-nt-bp-group">
                             <div class="gr-nt-bp-label" style="color:${g.color};" dir="${dir()}">${u.groups[g.key] || g.key}</div>
                             <div class="gr-nt-bp-chips">
@@ -902,12 +923,14 @@ export function renderGrantraeetNutidenWorkshop(container) {
                 </div>
             </div>
 
+            ${showPartFilter ? `
             <div class="gr-nt-filter-bar" id="gr-nt-filter-bar" dir="${dir()}">
                 <button type="button" class="gr-nt-filter-pill ${activeDelFilter === 0 ? 'active' : ''}" data-del="0">${u.filterAll || 'Alle (9)'}</button>
                 <button type="button" class="gr-nt-filter-pill ${activeDelFilter === 1 ? 'active' : ''}" data-del="1">${u.fromDelPrefix || 'Fra Del'} 1 (3)</button>
                 <button type="button" class="gr-nt-filter-pill ${activeDelFilter === 2 ? 'active' : ''}" data-del="2">${u.fromDelPrefix || 'Fra Del'} 2 (3)</button>
                 <button type="button" class="gr-nt-filter-pill ${activeDelFilter === 3 ? 'active' : ''}" data-del="3">${u.fromDelPrefix || 'Fra Del'} 3 (3)</button>
             </div>
+            ` : ''}
 
             <div class="gr-nt-grid" id="gr-nt-grid"></div>
         `;
@@ -921,9 +944,9 @@ export function renderGrantraeetNutidenWorkshop(container) {
         });
         const grid = wrap.querySelector('#gr-nt-grid');
 
-        const visibleTracks = activeDelFilter === 0
-            ? GRANTRAEET_NUTIDEN_TRACKS
-            : GRANTRAEET_NUTIDEN_TRACKS.filter(t => t.sourceDel === activeDelFilter);
+        const visibleTracks = (!showPartFilter || activeDelFilter === 0)
+            ? TRACKS
+            : TRACKS.filter(t => t.sourceDel === activeDelFilter);
 
         visibleTracks.forEach(track => {
             const l1 = getTrackL1(track);
@@ -1454,7 +1477,7 @@ export function renderGrantraeetNutidenWorkshop(container) {
         if (!activeTrackId) {
             renderOverview();
         } else {
-            const track = GRANTRAEET_NUTIDEN_TRACKS.find(t => t.id === activeTrackId);
+            const track = TRACKS.find(t => t.id === activeTrackId);
             if (track) renderTrackDetail(track);
             else renderOverview();
         }

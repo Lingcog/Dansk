@@ -1,9 +1,9 @@
 /**
  * BazyliszekVisualLab.js
  *
- * Visuelle forklaringskort (eventyr-illustration + ordløst SVG-diagram-overlay) til
- * "Bazyliszek" (Del 1, Del 2 og Del 3) — 100 % polsk i selve forklaringsboksen, ingen oversættelse.
- * 2 fokuserede hybrid-chunks pr. sætning (54 noder i alt) med vrimlebillede-hotspots og ordløse overlays.
+ * Visuelle forklaringskort (eventyr-illustration + polsk-mærket SVG-diagram-overlay (@andersen 6 principper)) til
+ * "Bazyliszek" (Del 1, Del 2 og Del 3) - 100 % polsk i selve forklaringsboksen, ingen oversættelse.
+ * 2 fokuserede hybrid-chunks pr. sætning (54 noder i alt) med vrimlebillede-hotspots og korte polske mærkater direkte på billederne.
  */
 
 const ICON_CLOCK = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 8.5 14"/></svg>`;
@@ -20,652 +20,720 @@ const ICON_MUSIC = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" 
 const ICON_BOOK = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>`;
 
 // ============================================================================
-// ORDLØSE SVG-DIAGRAM-OVERLAYS — DEL 1 (Warszawa, piwnica og Bazyliszek)
+// @andersen INTEGREREDE 1:1-DIAGRAMMER - DEL 1, DEL 2 & DEL 3 (100 % polsk)
+// - Hvert nøgleord sidder 1:1 direkte på sit eget grafiske element (ingen separat tekstboks)
+// - Kun pil ved ægte bevægelse/retning; datid altid ← (← teraz)
+// - Stort rødt kryds (✕) hen over billedet ved negation
 // ============================================================================
 
-// S1-0A. Datid langt tilbage i det gamle Warszawa (←)
+// DEL 1 - 18 integrerede 1:1-diagrammer
 const OVERLAY_S1_PAST_WARSAW = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.80)"/>
-    <line x1="20" y1="128" x2="214" y2="128" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
-    <polygon points="212,122 224,128 212,134" fill="#94a3b8"/>
-    <line x1="180" y1="114" x2="180" y2="142" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="3,3"/>
-    <path d="M 174 120 Q 124 96 76 120" fill="none" stroke="#fde047" stroke-width="3"/>
-    <polygon points="80,113 69,122 83,123" fill="#fde047"/>
-    <circle cx="66" cy="128" r="7.5" fill="#fde047" stroke="#0b1326" stroke-width="2"/>
-    <circle cx="66" cy="128" r="13" fill="none" stroke="#38bdf8" stroke-width="2"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <path d="M 16 130 V 117 L 26 109 L 36 117 V 130 Z" fill="rgba(251,191,36,0.20)" stroke="#fbbf24" stroke-width="1.6"/>
+    <path d="M 40 130 V 114 L 52 106 L 64 114 V 130 Z" fill="rgba(126,196,206,0.22)" stroke="#7ec4ce" stroke-width="1.6"/>
+    <path d="M 68 130 V 118 L 78 111 L 88 118 V 130 Z" fill="rgba(248,113,113,0.20)" stroke="#f87171" stroke-width="1.6"/>
+    <text x="52" y="144" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="9.6" font-weight="800">stara Warszawa</text>
+    <text x="150" y="112" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="9.6" font-weight="800">dawno temu</text>
+    <text x="216" y="112" text-anchor="middle" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="9" font-weight="800">teraz</text>
+    <line x1="216" y1="118" x2="216" y2="140" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="3 2"/>
+    <line x1="210" y1="129" x2="128" y2="129" stroke="#fde047" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="132,124 120,129 132,134" fill="#fde047"/>
+    <circle cx="115" cy="129" r="5" fill="#fde047" stroke="#0b1326" stroke-width="1.4"/>
 </svg>`;
 
-// S1-0B. Smal gade med farverige huse (↔ smal + farvede huse)
 const OVERLAY_S1_NARROW_COLORFUL_STREET = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.82)"/>
-    <rect x="34" y="122" width="22" height="20" fill="#f97316" fill-opacity="0.35" stroke="#fb923c" stroke-width="2"/>
-    <polygon points="32,122 45,112 58,122" fill="#fb923c"/>
-    <rect x="62" y="120" width="22" height="22" fill="#fde047" fill-opacity="0.30" stroke="#fde047" stroke-width="2"/>
-    <polygon points="60,120 73,110 86,120" fill="#fde047"/>
-    <path d="M 102 144 L 114 114 L 126 114 L 138 144" fill="none" stroke="#cbd5e1" stroke-width="2.4"/>
-    <line x1="94" y1="128" x2="106" y2="128" stroke="#38bdf8" stroke-width="2.4"/>
-    <line x1="134" y1="128" x2="146" y2="128" stroke="#38bdf8" stroke-width="2.4"/>
-    <rect x="156" y="120" width="22" height="22" fill="#38bdf8" fill-opacity="0.30" stroke="#38bdf8" stroke-width="2"/>
-    <polygon points="154,120 167,110 180,120" fill="#38bdf8"/>
-    <rect x="184" y="122" width="22" height="20" fill="#4ade80" fill-opacity="0.30" stroke="#4ade80" stroke-width="2"/>
-    <polygon points="182,122 195,112 208,122" fill="#4ade80"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <line x1="20" y1="131" x2="46" y2="105" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+    <line x1="90" y1="131" x2="64" y2="105" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+    <line x1="26" y1="118" x2="42" y2="118" stroke="#fde047" stroke-width="2"/>
+    <polygon points="40,114 48,118 40,122" fill="#fde047"/>
+    <line x1="84" y1="118" x2="68" y2="118" stroke="#fde047" stroke-width="2"/>
+    <polygon points="70,114 62,118 70,122" fill="#fde047"/>
+    <text x="55" y="144" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">wąska ulica</text>
+    <path d="M 128 131 V 115 L 140 106 L 152 115 V 131 Z" fill="rgba(251,191,36,0.26)" stroke="#fbbf24" stroke-width="1.8"/>
+    <path d="M 158 131 V 112 L 170 104 L 182 112 V 131 Z" fill="rgba(56,189,248,0.24)" stroke="#38bdf8" stroke-width="1.8"/>
+    <path d="M 188 131 V 116 L 200 108 L 212 116 V 131 Z" fill="rgba(248,113,113,0.26)" stroke="#f87171" stroke-width="1.8"/>
+    <text x="170" y="144" text-anchor="middle" fill="#fef3c7" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">kolorowe domy</text>
 </svg>`;
 
-// S1-1A. Under et gammelt hus var en dyb, mørk kælder (hus over ↓ mørk bue)
 const OVERLAY_S1_DEEP_DARK_CELLAR = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <polygon points="56,120 74,110 92,120" fill="none" stroke="#e2e8f0" stroke-width="2.2"/>
-    <rect x="60" y="120" width="28" height="18" fill="rgba(226,232,240,0.16)" stroke="#e2e8f0" stroke-width="2"/>
-    <line x1="112" y1="114" x2="112" y2="136" stroke="#fde047" stroke-width="3" stroke-linecap="round"/>
-    <polygon points="106,133 112,143 118,133" fill="#fde047"/>
-    <path d="M 144 144 C 146 114 198 114 200 144 Z" fill="#090d14" stroke="#94a3b8" stroke-width="2.6"/>
-    <path d="M 156 144 C 158 124 186 124 188 144 Z" fill="#020408" stroke="#475569" stroke-width="1.6"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <path d="M 32 121 V 110 L 54 101 L 76 110 V 121 Z" fill="rgba(148,163,184,0.18)" stroke="#cbd5e1" stroke-width="1.8"/>
+    <line x1="22" y1="122" x2="86" y2="122" stroke="#94a3b8" stroke-width="1.8"/>
+    <line x1="54" y1="124" x2="54" y2="132" stroke="#fde047" stroke-width="2.2" stroke-linecap="round"/>
+    <polygon points="50,129 54,135 58,129" fill="#fde047"/>
+    <text x="54" y="145" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">pod domem</text>
+    <path d="M 136 132 C 138 104 202 104 204 132 Z" fill="#090d14" stroke="#94a3b8" stroke-width="2.2"/>
+    <path d="M 152 132 C 154 114 186 114 188 132 Z" fill="#020408"/>
+    <text x="170" y="145" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">ciemna piwnica</text>
 </svg>`;
 
-// S1-1B. Som ingen ønskede at gå ind i (pil ind i kælder + rødt kryds ✕)
 const OVERLAY_S1_NOBODY_ENTER = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <circle cx="48" cy="122" r="5" fill="#e2e8f0"/>
-    <path d="M 40 138 Q 48 128 56 138" fill="none" stroke="#e2e8f0" stroke-width="2.4"/>
-    <line x1="68" y1="128" x2="124" y2="128" stroke="#94a3b8" stroke-width="2.8" stroke-dasharray="4,3"/>
-    <polygon points="122,122 134,128 122,134" fill="#94a3b8"/>
-    <circle cx="102" cy="128" r="14" fill="rgba(239,68,68,0.20)" stroke="#ef4444" stroke-width="2.6"/>
-    <line x1="93" y1="119" x2="111" y2="137" stroke="#ef4444" stroke-width="2.8" stroke-linecap="round"/>
-    <line x1="111" y1="119" x2="93" y2="137" stroke="#ef4444" stroke-width="2.8" stroke-linecap="round"/>
-    <path d="M 154 144 C 156 115 202 115 204 144 Z" fill="#090d14" stroke="#94a3b8" stroke-width="2.4"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <line x1="68" y1="14" x2="172" y2="88" stroke="#ef4444" stroke-width="7.5" stroke-linecap="round"/>
+    <line x1="172" y1="14" x2="68" y2="88" stroke="#ef4444" stroke-width="7.5" stroke-linecap="round"/>
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.90)"/>
+    <circle cx="48" cy="111" r="4.5" fill="#e2e8f0"/>
+    <path d="M 40 127 Q 48 118 56 127" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+    <circle cx="48" cy="117" r="13" fill="none" stroke="#ef4444" stroke-width="2.2"/>
+    <line x1="39" y1="108" x2="57" y2="126" stroke="#ef4444" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="48" y="144" text-anchor="middle" fill="#fecaca" font-family="system-ui,sans-serif" font-size="10" font-weight="800">nikt</text>
+    <path d="M 134 131 C 136 105 186 105 188 131 Z" fill="#090d14" stroke="#94a3b8" stroke-width="2"/>
+    <line x1="146" y1="108" x2="176" y2="130" stroke="#ef4444" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="176" y1="108" x2="146" y2="130" stroke="#ef4444" stroke-width="2.6" stroke-linecap="round"/>
+    <text x="161" y="144" text-anchor="middle" fill="#fecaca" font-family="system-ui,sans-serif" font-size="9.6" font-weight="800">nie chciał wchodzić</text>
 </svg>`;
 
-// S1-2A. I den kolde kælder boede den skræmmende basilisk (kold bue + øjne indeni)
 const OVERLAY_S1_MONSTER_IN_CELLAR = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <path d="M 38 128 L 58 128 M 48 118 L 48 138 M 41 121 L 55 135 M 55 121 L 41 135" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round"/>
-    <path d="M 92 144 C 94 112 166 112 168 144 Z" fill="#090d14" stroke="#7ec4ce" stroke-width="2.6"/>
-    <circle cx="122" cy="129" r="4" fill="#fde047"/>
-    <circle cx="138" cy="129" r="4" fill="#fde047"/>
-    <circle cx="194" cy="128" r="12" fill="rgba(239,68,68,0.20)" stroke="#ef4444" stroke-width="2.4"/>
-    <line x1="194" y1="121" x2="194" y2="129" stroke="#fde047" stroke-width="2.6" stroke-linecap="round"/>
-    <circle cx="194" cy="134" r="1.8" fill="#fde047"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <path d="M 26 131 C 28 105 88 105 90 131 Z" fill="#090d14" stroke="#38bdf8" stroke-width="2"/>
+    <line x1="58" y1="112" x2="58" y2="126" stroke="#7dd3fc" stroke-width="1.6"/>
+    <line x1="51" y1="119" x2="65" y2="119" stroke="#7dd3fc" stroke-width="1.6"/>
+    <text x="58" y="144" text-anchor="middle" fill="#bae6fd" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">zimna piwnica</text>
+    <circle cx="176" cy="117" r="13" fill="rgba(74,222,128,0.20)" stroke="#4ade80" stroke-width="2"/>
+    <circle cx="170" cy="115" r="3" fill="#fde047"/>
+    <circle cx="182" cy="115" r="3" fill="#fde047"/>
+    <text x="176" y="144" text-anchor="middle" fill="#86efac" font-family="system-ui,sans-serif" font-size="10" font-weight="800">bazyliszek</text>
 </svg>`;
 
-// S1-2B. Uhyre med hanehoved og slangehale (hanekam + slangebølge)
 const OVERLAY_S1_ROOSTER_AND_SNAKE = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <circle cx="64" cy="131" r="10" fill="rgba(251,146,60,0.25)" stroke="#fb923c" stroke-width="2.4"/>
-    <path d="M 56 122 L 59 114 L 64 119 L 68 113 L 72 121" fill="none" stroke="#ef4444" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <polygon points="74,129 85,131 74,134" fill="#fde047"/>
-    <line x1="104" y1="128" x2="122" y2="128" stroke="#cbd5e1" stroke-width="2.4"/>
-    <line x1="113" y1="119" x2="113" y2="137" stroke="#cbd5e1" stroke-width="2.4"/>
-    <path d="M 140 132 Q 156 116 172 132 T 204 128" fill="none" stroke="#4ade80" stroke-width="3.2" stroke-linecap="round"/>
-    <polygon points="202,123 214,128 202,133" fill="#4ade80"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <path d="M 44 113 L 49 103 L 55 110 L 61 103 L 66 113" fill="none" stroke="#f87171" stroke-width="2.4" stroke-linejoin="round"/>
+    <circle cx="55" cy="122" r="9" fill="rgba(251,146,60,0.24)" stroke="#fb923c" stroke-width="2"/>
+    <polygon points="64,120 72,123 64,126" fill="#fde047"/>
+    <text x="56" y="144" text-anchor="middle" fill="#fed7aa" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">głowa koguta</text>
+    <text x="118" y="124" text-anchor="middle" fill="#64748b" font-family="system-ui,sans-serif" font-size="13" font-weight="800">+</text>
+    <path d="M 142 126 Q 158 106 174 124 Q 190 136 208 114" fill="none" stroke="#4ade80" stroke-width="3" stroke-linecap="round"/>
+    <text x="176" y="144" text-anchor="middle" fill="#86efac" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">ogon węża</text>
 </svg>`;
 
-// S1-3A. Gule, skinnende øjne (to lysende gule øjne med stråler)
 const OVERLAY_S1_YELLOW_GLOWING_EYES = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <path d="M 46 128 Q 74 113 102 128 Q 74 143 46 128 Z" fill="rgba(253,224,71,0.22)" stroke="#fde047" stroke-width="2.4"/>
-    <circle cx="74" cy="128" r="6" fill="#fde047"/>
-    <circle cx="74" cy="128" r="2.2" fill="#0b1326"/>
-    <path d="M 138 128 Q 166 113 194 128 Q 166 143 138 128 Z" fill="rgba(253,224,71,0.22)" stroke="#fde047" stroke-width="2.4"/>
-    <circle cx="166" cy="128" r="6" fill="#fde047"/>
-    <circle cx="166" cy="128" r="2.2" fill="#0b1326"/>
-    <line x1="120" y1="112" x2="120" y2="118" stroke="#fde047" stroke-width="2.2" stroke-linecap="round"/>
-    <line x1="120" y1="138" x2="120" y2="144" stroke="#fde047" stroke-width="2.2" stroke-linecap="round"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <text x="120" y="109" text-anchor="middle" fill="#fef08a" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">błyszczące</text>
+    <path d="M 52 124 Q 76 111 100 124 Q 76 137 52 124 Z" fill="rgba(253,224,71,0.26)" stroke="#fde047" stroke-width="2.2"/>
+    <circle cx="76" cy="124" r="4.5" fill="#fde047"/>
+    <path d="M 140 124 Q 164 111 188 124 Q 164 137 140 124 Z" fill="rgba(253,224,71,0.26)" stroke="#fde047" stroke-width="2.2"/>
+    <circle cx="164" cy="124" r="4.5" fill="#fde047"/>
+    <line x1="76" y1="106" x2="76" y2="111" stroke="#fde047" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="164" y1="106" x2="164" y2="111" stroke="#fde047" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="120" y="146" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="10.2" font-weight="800">żółte oczy</text>
 </svg>`;
 
-// S1-3B. Mere farlige end et skarpt sværd (øje > sværd)
 const OVERLAY_S1_MORE_DANGEROUS_SWORD = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <path d="M 30 128 Q 56 114 82 128 Q 56 142 30 128 Z" fill="rgba(253,224,71,0.26)" stroke="#fde047" stroke-width="2.6"/>
-    <circle cx="56" cy="128" r="6" fill="#ef4444"/>
-    <polyline points="108,118 126,128 108,138" fill="none" stroke="#fde047" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-    <line x1="154" y1="138" x2="196" y2="114" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
-    <line x1="158" y1="128" x2="168" y2="140" stroke="#94a3b8" stroke-width="2.8" stroke-linecap="round"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <circle cx="42" cy="118" r="6" fill="rgba(253,224,71,0.26)" stroke="#fde047" stroke-width="2"/>
+    <circle cx="62" cy="118" r="6" fill="rgba(253,224,71,0.26)" stroke="#fde047" stroke-width="2"/>
+    <text x="52" y="144" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">oczy</text>
+    <text x="116" y="112" text-anchor="middle" fill="#fb923c" font-family="system-ui,sans-serif" font-size="9.6" font-weight="800">groźniejsze</text>
+    <text x="116" y="132" text-anchor="middle" fill="#ef4444" font-family="system-ui,sans-serif" font-size="16" font-weight="900">&gt;</text>
+    <line x1="168" y1="129" x2="196" y2="105" stroke="#cbd5e1" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="170" y1="119" x2="180" y2="129" stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="184" y="144" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">ostry miecz</text>
 </svg>`;
 
-// S1-4A. Når nogen så ind i hans øjne (blikkontakt-linje)
 const OVERLAY_S1_LOOKED_IN_EYES = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <circle cx="48" cy="122" r="5.5" fill="#e2e8f0"/>
-    <path d="M 38 139 Q 48 128 58 139" fill="none" stroke="#e2e8f0" stroke-width="2.4"/>
-    <line x1="68" y1="128" x2="148" y2="128" stroke="#fde047" stroke-width="2.8" stroke-dasharray="5,3"/>
-    <polygon points="146,122 158,128 146,134" fill="#fde047"/>
-    <path d="M 164 128 Q 186 115 208 128 Q 186 141 164 128 Z" fill="rgba(253,224,71,0.25)" stroke="#fde047" stroke-width="2.4"/>
-    <circle cx="186" cy="128" r="5" fill="#fde047"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <path d="M 22 118 Q 42 106 62 118 Q 42 130 22 118 Z" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+    <circle cx="42" cy="118" r="3.5" fill="#e2e8f0"/>
+    <text x="42" y="144" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">spojrzał</text>
+    <line x1="74" y1="118" x2="138" y2="118" stroke="#fde047" stroke-width="2.2" stroke-dasharray="4 3"/>
+    <polygon points="135,113 146,118 135,123" fill="#fde047"/>
+    <circle cx="172" cy="118" r="7" fill="rgba(253,224,71,0.26)" stroke="#fde047" stroke-width="2"/>
+    <circle cx="196" cy="118" r="7" fill="rgba(253,224,71,0.26)" stroke="#fde047" stroke-width="2"/>
+    <text x="184" y="144" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">w jego oczy</text>
 </svg>`;
 
-// S1-4B. Blev straks til kold, grå sten (person → grå stenblok)
 const OVERLAY_S1_TURNED_TO_STONE = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <circle cx="52" cy="121" r="5.5" fill="#fde047"/>
-    <path d="M 42 139 Q 52 128 62 139" fill="none" stroke="#fde047" stroke-width="2.4"/>
-    <line x1="76" y1="128" x2="136" y2="128" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
-    <polygon points="134,122 146,128 134,134" fill="#38bdf8"/>
-    <polygon points="164,142 160,126 174,114 194,116 202,130 194,142" fill="#64748b" stroke="#cbd5e1" stroke-width="2.2" stroke-linejoin="round"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <circle cx="42" cy="111" r="5" fill="#7ec4ce"/>
+    <path d="M 32 130 Q 42 119 52 130" fill="none" stroke="#7ec4ce" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="42" y="144" text-anchor="middle" fill="#bae6fd" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">ktoś</text>
+    <text x="112" y="112" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="9.6" font-weight="800">zamieniał się</text>
+    <line x1="74" y1="122" x2="142" y2="122" stroke="#94a3b8" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="139,117 150,122 139,127" fill="#94a3b8"/>
+    <polygon points="172,131 167,118 178,106 196,109 202,124 190,131" fill="rgba(148,163,184,0.32)" stroke="#94a3b8" stroke-width="2"/>
+    <text x="184" y="144" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">w kamień</text>
 </svg>`;
 
-// S1-5A. Mange modige mennesker gik ned ad trapperne (trappe ↘)
 const OVERLAY_S1_WALKED_DOWN_STAIRS = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <polyline points="42,114 78,114 78,124 114,124 114,134 150,134 150,144 196,144" fill="none" stroke="#94a3b8" stroke-width="2.8" stroke-linejoin="round"/>
-    <line x1="56" y1="109" x2="164" y2="136" stroke="#fde047" stroke-width="3" stroke-linecap="round"/>
-    <polygon points="160,129 174,138 157,140" fill="#fde047"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <path d="M 28 112 H 54 V 120 H 80 V 128 H 106 V 136 H 134" fill="none" stroke="#94a3b8" stroke-width="2.4" stroke-linejoin="round"/>
+    <text x="116" y="110" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="10" font-weight="800">zeszło</text>
+    <line x1="68" y1="106" x2="136" y2="129" stroke="#fbbf24" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="135,123 144,132 131,133" fill="#fbbf24"/>
+    <text x="58" y="145" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="9.5" font-weight="800">po schodach</text>
+    <text x="188" y="138" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="10.2" font-weight="800">na dół</text>
 </svg>`;
 
-// S1-5B. Men ingen vendte hjem igen (pil hjemad ✕)
 const OVERLAY_S1_NONE_RETURNED_HOME = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <path d="M 42 124 L 58 112 L 74 124 L 74 142 L 42 142 Z" fill="rgba(126,196,206,0.18)" stroke="#e2e8f0" stroke-width="2.2"/>
-    <path d="M 184 134 Q 134 112 92 128" fill="none" stroke="#94a3b8" stroke-width="2.8" stroke-dasharray="4,3"/>
-    <polygon points="96,121 84,130 98,133" fill="#94a3b8"/>
-    <circle cx="136" cy="126" r="14" fill="rgba(239,68,68,0.20)" stroke="#ef4444" stroke-width="2.6"/>
-    <line x1="127" y1="117" x2="145" y2="135" stroke="#ef4444" stroke-width="2.8" stroke-linecap="round"/>
-    <line x1="145" y1="117" x2="127" y2="135" stroke="#ef4444" stroke-width="2.8" stroke-linecap="round"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <line x1="68" y1="14" x2="172" y2="88" stroke="#ef4444" stroke-width="7.5" stroke-linecap="round"/>
+    <line x1="172" y1="14" x2="68" y2="88" stroke="#ef4444" stroke-width="7.5" stroke-linecap="round"/>
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.90)"/>
+    <line x1="36" y1="120" x2="108" y2="120" stroke="#94a3b8" stroke-width="2.4" stroke-dasharray="4 3"/>
+    <polygon points="105,115 115,120 105,125" fill="#94a3b8"/>
+    <line x1="62" y1="108" x2="86" y2="131" stroke="#ef4444" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="86" y1="108" x2="62" y2="131" stroke="#ef4444" stroke-width="2.8" stroke-linecap="round"/>
+    <text x="74" y="144" text-anchor="middle" fill="#fecaca" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">żaden nie wrócił</text>
+    <path d="M 164 131 V 115 L 184 103 L 204 115 V 131 Z" fill="rgba(148,163,184,0.16)" stroke="#cbd5e1" stroke-width="2"/>
+    <text x="184" y="144" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">do domu</text>
 </svg>`;
 
-// S1-6A. Børnene var bange for at gå forbi det gamle hus
 const OVERLAY_S1_CHILDREN_AFRAID_HOUSE = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <path d="M 38 124 L 56 112 L 74 124 L 74 142 L 38 142 Z" fill="rgba(239,68,68,0.18)" stroke="#ef4444" stroke-width="2.2"/>
-    <line x1="88" y1="128" x2="128" y2="128" stroke="#fb923c" stroke-width="2.8" stroke-linecap="round"/>
-    <polygon points="126,122 138,128 126,134" fill="#fb923c"/>
-    <circle cx="162" cy="121" r="5" fill="#e2e8f0"/><path d="M 154 138 Q 162 128 170 138" fill="none" stroke="#e2e8f0" stroke-width="2.4"/>
-    <circle cx="192" cy="121" r="5" fill="#e2e8f0"/><path d="M 184 138 Q 192 128 200 138" fill="none" stroke="#e2e8f0" stroke-width="2.4"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <circle cx="44" cy="112" r="4.5" fill="#f87171"/>
+    <path d="M 36 129 Q 44 120 52 129" fill="none" stroke="#f87171" stroke-width="2"/>
+    <circle cx="72" cy="112" r="4.5" fill="#f87171"/>
+    <path d="M 64 129 Q 72 120 80 129" fill="none" stroke="#f87171" stroke-width="2"/>
+    <line x1="58" y1="104" x2="58" y2="112" stroke="#fde047" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="58" cy="116" r="1.4" fill="#fde047"/>
+    <text x="58" y="144" text-anchor="middle" fill="#fca5a5" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">dzieci bały się</text>
+    <path d="M 156 131 V 115 L 178 103 L 200 115 V 131 Z" fill="rgba(15,23,42,0.7)" stroke="#94a3b8" stroke-width="2"/>
+    <rect x="172" y="119" width="12" height="12" fill="#020408" stroke="#64748b" stroke-width="1.4"/>
+    <text x="178" y="144" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">starego domu</text>
 </svg>`;
 
-// S1-6B. Derfor var gaden stille og tom (tom gade + slukket lyd)
 const OVERLAY_S1_QUIET_EMPTY_STREET = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <path d="M 34 142 L 66 116 L 106 116 L 138 142" fill="none" stroke="#94a3b8" stroke-width="2.4"/>
-    <line x1="86" y1="122" x2="86" y2="138" stroke="#64748b" stroke-width="2" stroke-dasharray="3,3"/>
-    <circle cx="178" cy="128" r="14" fill="rgba(148,163,184,0.14)" stroke="#94a3b8" stroke-width="2.2"/>
-    <line x1="168" y1="118" x2="188" y2="138" stroke="#94a3b8" stroke-width="2.6" stroke-linecap="round"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <line x1="24" y1="119" x2="92" y2="119" stroke="#64748b" stroke-width="2.2" stroke-dasharray="5 4"/>
+    <circle cx="58" cy="119" r="3.5" fill="#94a3b8"/>
+    <text x="58" y="144" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="10" font-weight="800">cicha</text>
+    <text x="118" y="124" text-anchor="middle" fill="#64748b" font-family="system-ui,sans-serif" font-size="13" font-weight="800">+</text>
+    <path d="M 146 130 V 116 L 158 108 L 170 116 V 130" fill="none" stroke="#64748b" stroke-width="1.8"/>
+    <path d="M 186 130 V 116 L 198 108 L 210 116 V 130" fill="none" stroke="#64748b" stroke-width="1.8"/>
+    <line x1="138" y1="130" x2="218" y2="130" stroke="#94a3b8" stroke-width="2"/>
+    <text x="178" y="144" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">pusta ulica</text>
 </svg>`;
 
-// S1-7A. Hvordan kan vi besejre uhyret uden kamp? (? + krydset sværd)
 const OVERLAY_S1_DEFEAT_WITHOUT_FIGHT = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <circle cx="52" cy="128" r="14" fill="rgba(253,224,71,0.2)" stroke="#fde047" stroke-width="2.5"/>
-    <path d="M 47 124 C 47 119 57 119 57 124 C 57 127 52 128 52 131" fill="none" stroke="#fde047" stroke-width="2.5" stroke-linecap="round"/>
-    <circle cx="52" cy="136" r="1.8" fill="#fde047"/>
-    <line x1="82" y1="128" x2="128" y2="128" stroke="#7ec4ce" stroke-width="2.8" stroke-linecap="round"/>
-    <polygon points="126,122 138,128 126,134" fill="#7ec4ce"/>
-    <line x1="164" y1="138" x2="196" y2="116" stroke="#cbd5e1" stroke-width="2.8" stroke-linecap="round"/>
-    <circle cx="180" cy="128" r="15" fill="none" stroke="#ef4444" stroke-width="2.6"/>
-    <line x1="169" y1="117" x2="191" y2="139" stroke="#ef4444" stroke-width="2.6" stroke-linecap="round"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <circle cx="58" cy="117" r="12" fill="rgba(126,196,206,0.20)" stroke="#7ec4ce" stroke-width="2"/>
+    <text x="58" y="122" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="13" font-weight="900">?</text>
+    <text x="58" y="144" text-anchor="middle" fill="#bae6fd" font-family="system-ui,sans-serif" font-size="10" font-weight="800">pokonać?</text>
+    <line x1="162" y1="128" x2="190" y2="106" stroke="#94a3b8" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="176" cy="117" r="13" fill="none" stroke="#ef4444" stroke-width="2.2"/>
+    <line x1="167" y1="108" x2="185" y2="126" stroke="#ef4444" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="176" y="144" text-anchor="middle" fill="#fca5a5" font-family="system-ui,sans-serif" font-size="10" font-weight="800">bez walki</text>
 </svg>`;
 
-// S1-7B. Spurgte de triste indbyggere i Warszawa
 const OVERLAY_S1_SAD_CITIZENS_ASKED = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <circle cx="62" cy="128" r="13" fill="rgba(148,163,184,0.18)" stroke="#7ec4ce" stroke-width="2.4"/>
-    <circle cx="57" cy="125" r="1.8" fill="#e2e8f0"/>
-    <circle cx="67" cy="125" r="1.8" fill="#e2e8f0"/>
-    <path d="M 56 135 Q 62 130 68 135" fill="none" stroke="#f87171" stroke-width="2.3" stroke-linecap="round"/>
-    <circle cx="102" cy="128" r="13" fill="rgba(148,163,184,0.18)" stroke="#7ec4ce" stroke-width="2.4"/>
-    <circle cx="97" cy="125" r="1.8" fill="#e2e8f0"/>
-    <circle cx="107" cy="125" r="1.8" fill="#e2e8f0"/>
-    <path d="M 96 135 Q 102 130 108 135" fill="none" stroke="#f87171" stroke-width="2.3" stroke-linecap="round"/>
-    <path d="M 136 118 L 194 118 L 194 136 L 152 136 L 136 142 Z" fill="rgba(253,224,71,0.16)" stroke="#fde047" stroke-width="2.2"/>
-    <circle cx="165" cy="127" r="2.2" fill="#fde047"/>
-    <circle cx="155" cy="127" r="2.2" fill="#fde047"/>
-    <circle cx="175" cy="127" r="2.2" fill="#fde047"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <circle cx="56" cy="118" r="11" fill="rgba(148,163,184,0.16)" stroke="#7ec4ce" stroke-width="2"/>
+    <circle cx="52" cy="115" r="1.4" fill="#e2e8f0"/>
+    <circle cx="60" cy="115" r="1.4" fill="#e2e8f0"/>
+    <path d="M 51 123 Q 56 118 61 123" fill="none" stroke="#f87171" stroke-width="2" stroke-linecap="round"/>
+    <text x="56" y="144" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="9.4" font-weight="800">smutni mieszkańcy</text>
+    <text x="156" y="112" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="10" font-weight="800">pytali</text>
+    <text x="216" y="112" text-anchor="middle" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="9" font-weight="800">teraz</text>
+    <line x1="216" y1="118" x2="216" y2="140" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="3 2"/>
+    <line x1="210" y1="129" x2="128" y2="129" stroke="#fde047" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="132,124 120,129 132,134" fill="#fde047"/>
+    <circle cx="115" cy="129" r="5" fill="#fde047" stroke="#0b1326" stroke-width="1.4"/>
 </svg>`;
 
-// S1-8A. I et lille værksted boede en klog dreng ved navn Maciek
 const OVERLAY_S1_WORKSHOP_MACIEK = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <path d="M 46 123 L 70 111 L 94 123 L 94 142 L 46 142 Z" fill="rgba(253,224,71,0.14)" stroke="#fde047" stroke-width="2.2"/>
-    <circle cx="70" cy="127" r="4.5" fill="#fde047"/>
-    <path d="M 62 140 Q 70 132 78 140" fill="none" stroke="#fde047" stroke-width="2.2"/>
-    <line x1="110" y1="128" x2="148" y2="128" stroke="#7ec4ce" stroke-width="2.8" stroke-linecap="round"/>
-    <polygon points="146,122 158,128 146,134" fill="#7ec4ce"/>
-    <circle cx="182" cy="128" r="13" fill="rgba(134,239,172,0.20)" stroke="#86efac" stroke-width="2.4"/>
-    <polygon points="182,119 185,125 191,126 186,130 188,136 182,133 176,136 178,130 173,126 179,125" fill="#fde047"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <path d="M 38 131 V 115 L 58 103 L 78 115 V 131 Z" fill="rgba(251,191,36,0.20)" stroke="#fbbf24" stroke-width="2"/>
+    <rect x="52" y="119" width="12" height="12" fill="rgba(253,224,71,0.25)" stroke="#fde047" stroke-width="1.4"/>
+    <text x="58" y="144" text-anchor="middle" fill="#fef3c7" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">mały warsztat</text>
+    <circle cx="176" cy="112" r="6" fill="none" stroke="#fde047" stroke-width="2"/>
+    <path d="M 164 130 Q 176 119 188 130" fill="none" stroke="#fde047" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="176" y="144" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">mądry Maciek</text>
 </svg>`;
 
-// S1-8B. Som tænkte længe over en løsning (tankebobler + lysende gnist)
 const OVERLAY_S1_THINKING_SOLUTION = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <circle cx="52" cy="128" r="10" fill="rgba(126,196,206,0.22)" stroke="#7ec4ce" stroke-width="2.4"/>
-    <circle cx="78" cy="132" r="3" fill="#cbd5e1"/>
-    <circle cx="94" cy="128" r="4.5" fill="#cbd5e1"/>
-    <ellipse cx="152" cy="128" rx="34" ry="15" fill="rgba(253,224,71,0.16)" stroke="#fde047" stroke-width="2.2"/>
-    <circle cx="152" cy="128" r="6" fill="#fde047"/>
-    <line x1="152" y1="116" x2="152" y2="119" stroke="#fde047" stroke-width="2"/>
-    <line x1="152" y1="137" x2="152" y2="140" stroke="#fde047" stroke-width="2"/>
-    <line x1="138" y1="128" x2="142" y2="128" stroke="#fde047" stroke-width="2"/>
-    <line x1="162" y1="128" x2="166" y2="128" stroke="#fde047" stroke-width="2"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <circle cx="38" cy="127" r="2.4" fill="#7ec4ce"/>
+    <circle cx="46" cy="122" r="3.4" fill="#7ec4ce"/>
+    <circle cx="64" cy="115" r="11" fill="rgba(126,196,206,0.20)" stroke="#7ec4ce" stroke-width="2"/>
+    <text x="64" y="120" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="12" font-weight="900">?</text>
+    <text x="58" y="144" text-anchor="middle" fill="#bae6fd" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">długo myślał</text>
+    <circle cx="176" cy="117" r="10" fill="rgba(253,224,71,0.24)" stroke="#fde047" stroke-width="2"/>
+    <line x1="176" y1="101" x2="176" y2="105" stroke="#fde047" stroke-width="2"/>
+    <line x1="160" y1="117" x2="164" y2="117" stroke="#fde047" stroke-width="2"/>
+    <line x1="188" y1="117" x2="192" y2="117" stroke="#fde047" stroke-width="2"/>
+    <text x="176" y="144" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">rozwiązanie</text>
 </svg>`;
 
-// ============================================================================
-// ORDLØSE SVG-DIAGRAM-OVERLAYS — DEL 2 (Spejl-ideen og mødet i kælderen)
-// ============================================================================
-
-// S2-0A. En morgen kiggede Maciek på sit lille spejl
+// DEL 2 - 18 integrerede 1:1-diagrammer
 const OVERLAY_S2_LOOK_SMALL_MIRROR = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <circle cx="42" cy="128" r="8" fill="#fde047"/>
-    <line x1="62" y1="128" x2="126" y2="128" stroke="#7ec4ce" stroke-width="2.8" stroke-dasharray="5,3"/>
-    <polygon points="124,122 136,128 124,134" fill="#7ec4ce"/>
-    <ellipse cx="174" cy="128" rx="14" ry="16" fill="rgba(56,189,248,0.24)" stroke="#38bdf8" stroke-width="2.6"/>
-    <line x1="168" y1="122" x2="178" y2="132" stroke="#e0f2fe" stroke-width="2" stroke-linecap="round"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <path d="M 24 118 Q 44 106 64 118 Q 44 130 24 118 Z" fill="none" stroke="#7ec4ce" stroke-width="2.2"/>
+    <circle cx="44" cy="118" r="3.6" fill="#7ec4ce"/>
+    <text x="44" y="144" text-anchor="middle" fill="#bae6fd" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">spojrzał</text>
+    <line x1="76" y1="118" x2="142" y2="118" stroke="#7dd3fc" stroke-width="2" stroke-dasharray="4 3"/>
+    <polygon points="139,114 148,118 139,122" fill="#7dd3fc"/>
+    <rect x="166" y="105" width="24" height="26" rx="4" fill="rgba(125,211,252,0.22)" stroke="#7dd3fc" stroke-width="2"/>
+    <line x1="172" y1="111" x2="183" y2="122" stroke="#e0f2fe" stroke-width="1.6"/>
+    <text x="178" y="144" text-anchor="middle" fill="#bae6fd" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">małe lusterko</text>
 </svg>`;
 
-// S2-0B. Og fik pludselig en genial idé (lysende pære)
 const OVERLAY_S2_BRILLIANT_IDEA = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <circle cx="120" cy="126" r="11" fill="rgba(253,224,71,0.32)" stroke="#fde047" stroke-width="2.6"/>
-    <line x1="115" y1="141" x2="125" y2="141" stroke="#cbd5e1" stroke-width="2.6" stroke-linecap="round"/>
-    <line x1="120" y1="109" x2="120" y2="112" stroke="#fde047" stroke-width="2.4" stroke-linecap="round"/>
-    <line x1="94" y1="126" x2="102" y2="126" stroke="#fde047" stroke-width="2.4" stroke-linecap="round"/>
-    <line x1="138" y1="126" x2="146" y2="126" stroke="#fde047" stroke-width="2.4" stroke-linecap="round"/>
-    <line x1="100" y1="114" x2="106" y2="118" stroke="#fde047" stroke-width="2.2" stroke-linecap="round"/>
-    <line x1="140" y1="114" x2="134" y2="118" stroke="#fde047" stroke-width="2.2" stroke-linecap="round"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <circle cx="110" cy="118" r="11" fill="rgba(253,224,71,0.24)" stroke="#fde047" stroke-width="2.2"/>
+    <line x1="105" y1="133" x2="115" y2="133" stroke="#fde047" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="110" y1="101" x2="110" y2="105" stroke="#fde047" stroke-width="2"/>
+    <line x1="91" y1="118" x2="96" y2="118" stroke="#fde047" stroke-width="2"/>
+    <line x1="124" y1="118" x2="129" y2="118" stroke="#fde047" stroke-width="2"/>
+    <text x="46" y="123" text-anchor="middle" fill="#fef3c7" font-family="system-ui,sans-serif" font-size="10.2" font-weight="800">nagle</text>
+    <text x="184" y="123" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="10" font-weight="800">genialny pomysł!</text>
 </svg>`;
 
-// S2-1A. Basilisken forvandler alt den ser på til sten (blik → sten)
 const OVERLAY_S2_GAZE_TO_STONE = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <path d="M 32 128 Q 54 115 76 128 Q 54 141 32 128 Z" fill="rgba(253,224,71,0.25)" stroke="#fde047" stroke-width="2.4"/>
-    <circle cx="54" cy="128" r="5" fill="#fde047"/>
-    <line x1="86" y1="128" x2="146" y2="128" stroke="#fde047" stroke-width="3" stroke-linecap="round"/>
-    <polygon points="144,122 156,128 144,134" fill="#fde047"/>
-    <polygon points="168,142 164,126 178,114 198,116 206,130 198,142" fill="#64748b" stroke="#cbd5e1" stroke-width="2.2"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <circle cx="38" cy="118" r="6" fill="rgba(253,224,71,0.26)" stroke="#fde047" stroke-width="2"/>
+    <circle cx="56" cy="118" r="6" fill="rgba(253,224,71,0.26)" stroke="#fde047" stroke-width="2"/>
+    <text x="47" y="144" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">patrzy</text>
+    <text x="114" y="112" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">zamienia</text>
+    <line x1="78" y1="122" x2="144" y2="122" stroke="#94a3b8" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="141,117 152,122 141,127" fill="#94a3b8"/>
+    <polygon points="172,131 167,118 178,106 196,109 202,124 190,131" fill="rgba(148,163,184,0.32)" stroke="#94a3b8" stroke-width="2"/>
+    <text x="184" y="144" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">w kamień</text>
 </svg>`;
 
-// S2-1B. Så den må se sig selv! (stråle rammer spejl og vender tilbage)
 const OVERLAY_S2_MUST_SEE_SELF = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <circle cx="52" cy="128" r="10" fill="rgba(253,224,71,0.22)" stroke="#fde047" stroke-width="2.4"/>
-    <line x1="68" y1="122" x2="162" y2="122" stroke="#fde047" stroke-width="2.6"/>
-    <polygon points="160,117 170,122 160,127" fill="#fde047"/>
-    <line x1="168" y1="134" x2="74" y2="134" stroke="#38bdf8" stroke-width="2.8"/>
-    <polygon points="76,129 66,134 76,139" fill="#38bdf8"/>
-    <rect x="176" y="112" width="12" height="32" rx="2" fill="#38bdf8" fill-opacity="0.35" stroke="#e0f2fe" stroke-width="2.4"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <circle cx="52" cy="118" r="11" fill="rgba(74,222,128,0.22)" stroke="#4ade80" stroke-width="2"/>
+    <circle cx="48" cy="116" r="2.4" fill="#fde047"/>
+    <circle cx="56" cy="116" r="2.4" fill="#fde047"/>
+    <text x="58" y="144" text-anchor="middle" fill="#86efac" font-family="system-ui,sans-serif" font-size="9.6" font-weight="800">samego siebie!</text>
+    <text x="118" y="109" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="9.6" font-weight="800">zobaczyć</text>
+    <line x1="76" y1="116" x2="152" y2="116" stroke="#fde047" stroke-width="2.2"/>
+    <polygon points="149,112 158,116 149,120" fill="#fde047"/>
+    <line x1="154" y1="125" x2="78" y2="125" stroke="#7dd3fc" stroke-width="2.2"/>
+    <polygon points="81,121 72,125 81,129" fill="#7dd3fc"/>
+    <rect x="168" y="104" width="24" height="28" rx="4" fill="rgba(125,211,252,0.24)" stroke="#7dd3fc" stroke-width="2"/>
+    <text x="180" y="144" text-anchor="middle" fill="#bae6fd" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">w lustrze</text>
 </svg>`;
 
-// S2-2A. Drengen gik hen til glarmesteren og bad om
 const OVERLAY_S2_WENT_TO_GLAZIER = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <circle cx="48" cy="122" r="5" fill="#fde047"/>
-    <path d="M 40 138 Q 48 128 56 138" fill="none" stroke="#fde047" stroke-width="2.4"/>
-    <line x1="68" y1="128" x2="140" y2="128" stroke="#7ec4ce" stroke-width="3" stroke-linecap="round"/>
-    <polygon points="138,122 150,128 138,134" fill="#7ec4ce"/>
-    <rect x="164" y="114" width="38" height="28" rx="3" fill="rgba(56,189,248,0.20)" stroke="#38bdf8" stroke-width="2.4"/>
-    <line x1="173" y1="120" x2="185" y2="132" stroke="#e0f2fe" stroke-width="2" stroke-linecap="round"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <circle cx="38" cy="111" r="5" fill="#7ec4ce"/>
+    <path d="M 28 130 Q 38 119 48 130" fill="none" stroke="#7ec4ce" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="38" y="144" text-anchor="middle" fill="#bae6fd" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">chłopiec</text>
+    <text x="108" y="112" text-anchor="middle" fill="#7ec4ce" font-family="system-ui,sans-serif" font-size="10" font-weight="800">poszedł</text>
+    <line x1="66" y1="122" x2="144" y2="122" stroke="#7ec4ce" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="141,117 152,122 141,127" fill="#7ec4ce"/>
+    <rect x="168" y="105" width="32" height="26" rx="3" fill="rgba(125,211,252,0.22)" stroke="#7dd3fc" stroke-width="2"/>
+    <line x1="175" y1="111" x2="188" y2="124" stroke="#e0f2fe" stroke-width="1.6"/>
+    <text x="184" y="144" text-anchor="middle" fill="#bae6fd" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">do szklarza</text>
 </svg>`;
 
-// S2-2B. Et stort, rent spejl i træramme
 const OVERLAY_S2_BIG_CLEAN_MIRROR = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <rect x="78" y="112" width="84" height="32" rx="4" fill="rgba(56,189,248,0.26)" stroke="#d97706" stroke-width="3.6"/>
-    <line x1="96" y1="118" x2="112" y2="134" stroke="#e0f2fe" stroke-width="2.4" stroke-linecap="round"/>
-    <line x1="114" y1="118" x2="124" y2="128" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
-    <circle cx="146" cy="122" r="3" fill="#fde047"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <text x="26" y="123" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="9.6" font-weight="800">wielkie</text>
+    <line x1="56" y1="105" x2="56" y2="130" stroke="#fde047" stroke-width="2"/>
+    <polygon points="53,108 56,101 59,108" fill="#fde047"/>
+    <polygon points="53,127 56,134 59,127" fill="#fde047"/>
+    <rect x="74" y="102" width="46" height="31" rx="4" fill="rgba(125,211,252,0.22)" stroke="#b45309" stroke-width="3"/>
+    <rect x="79" y="107" width="36" height="21" rx="2" fill="rgba(125,211,252,0.22)" stroke="#7dd3fc" stroke-width="1.5"/>
+    <line x1="85" y1="112" x2="97" y2="123" stroke="#e0f2fe" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="97" y="145" text-anchor="middle" fill="#bae6fd" font-family="system-ui,sans-serif" font-size="9.6" font-weight="800">czyste lustro</text>
+    <rect x="166" y="106" width="38" height="24" rx="3" fill="rgba(180,83,9,0.28)" stroke="#d97706" stroke-width="2.4"/>
+    <text x="185" y="145" text-anchor="middle" fill="#fed7aa" font-family="system-ui,sans-serif" font-size="9.6" font-weight="800">drewniana rama</text>
 </svg>`;
 
-// S2-3A. Indbyggerne hjalp Maciek og gav ham en lys fakkel
 const OVERLAY_S2_BRIGHT_TORCH = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <circle cx="48" cy="122" r="5" fill="#e2e8f0"/><path d="M 40 138 Q 48 128 56 138" fill="none" stroke="#e2e8f0" stroke-width="2.2"/>
-    <line x1="68" y1="128" x2="124" y2="128" stroke="#fde047" stroke-width="3" stroke-linecap="round"/>
-    <polygon points="122,122 134,128 122,134" fill="#fde047"/>
-    <line x1="168" y1="142" x2="168" y2="126" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
-    <path d="M 168 110 C 174 116 177 120 177 125 A 9 9 0 1 1 159 125 C 159 120 163 116 168 110 Z" fill="#fb923c" stroke="#fde047" stroke-width="2"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <text x="58" y="113" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="10" font-weight="800">dali</text>
+    <line x1="28" y1="123" x2="96" y2="123" stroke="#fde047" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="93,118 104,123 93,128" fill="#fde047"/>
+    <line x1="168" y1="120" x2="168" y2="133" stroke="#b45309" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 168 101 C 174 108 178 112 178 117 A 10 10 0 1 1 158 117 C 158 112 162 108 168 101 Z" fill="#fb923c" stroke="#fde047" stroke-width="1.8"/>
+    <text x="168" y="145" text-anchor="middle" fill="#ffedd5" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">jasna pochodnia</text>
 </svg>`;
 
-// S2-3B. For i kælderen var det helt mørkt (mørk bue + lyskegle)
 const OVERLAY_S2_COMPLETELY_DARK_CELLAR = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.86)"/>
-    <path d="M 88 144 C 90 112 152 112 154 144 Z" fill="#020408" stroke="#475569" stroke-width="2.4"/>
-    <polygon points="48,128 116,116 116,140" fill="rgba(253,224,71,0.22)"/>
-    <circle cx="46" cy="128" r="5" fill="#fde047"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <path d="M 30 131 C 32 105 90 105 92 131 Z" fill="#090d14" stroke="#94a3b8" stroke-width="2"/>
+    <text x="61" y="144" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">w piwnicy</text>
+    <rect x="142" y="105" width="68" height="26" rx="5" fill="#020408" stroke="#475569" stroke-width="1.8"/>
+    <path d="M 178 110 A 8 8 0 1 0 184 124 A 6 6 0 1 1 178 110 Z" fill="#64748b"/>
+    <text x="176" y="144" text-anchor="middle" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">zupełnie ciemno</text>
 </svg>`;
 
-// S2-4A. Maciek holdt spejlet fast foran sit ansigt
 const OVERLAY_S2_HELD_MIRROR_IN_FRONT = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <circle cx="76" cy="128" r="11" fill="rgba(253,224,71,0.22)" stroke="#fde047" stroke-width="2.4"/>
-    <line x1="94" y1="128" x2="122" y2="128" stroke="#7ec4ce" stroke-width="2.8" stroke-linecap="round"/>
-    <rect x="130" y="112" width="14" height="32" rx="2" fill="rgba(56,189,248,0.35)" stroke="#38bdf8" stroke-width="2.6"/>
-    <line x1="154" y1="120" x2="184" y2="120" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3,3"/>
-    <line x1="154" y1="136" x2="184" y2="136" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3,3"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <circle cx="58" cy="117" r="10" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+    <circle cx="62" cy="115" r="1.6" fill="#e2e8f0"/>
+    <text x="58" y="144" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">przed twarzą</text>
+    <rect x="160" y="103" width="22" height="29" rx="3" fill="rgba(125,211,252,0.24)" stroke="#7dd3fc" stroke-width="2.2"/>
+    <line x1="166" y1="109" x2="176" y2="119" stroke="#e0f2fe" stroke-width="1.6"/>
+    <text x="171" y="144" text-anchor="middle" fill="#bae6fd" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">trzymał lustro</text>
 </svg>`;
 
-// S2-4B. For at beskytte sine egne øjne (skjold + øjne)
 const OVERLAY_S2_PROTECT_OWN_EYES = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <path d="M 120 111 L 146 118 L 146 130 C 146 138 133 142 120 144 C 107 142 94 138 94 130 L 94 118 Z" fill="rgba(134,239,172,0.22)" stroke="#86efac" stroke-width="2.4"/>
-    <circle cx="111" cy="127" r="4" fill="#e2e8f0"/>
-    <circle cx="129" cy="127" r="4" fill="#e2e8f0"/>
-    <circle cx="111" cy="127" r="1.6" fill="#0b1326"/>
-    <circle cx="129" cy="127" r="1.6" fill="#0b1326"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <path d="M 60 103 L 74 108 L 74 118 C 74 124 67 128 60 131 C 53 128 46 124 46 118 L 46 108 Z" fill="rgba(74,222,128,0.22)" stroke="#4ade80" stroke-width="2"/>
+    <polyline points="54,117 58.5,121.5 67,113" fill="none" stroke="#86efac" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="60" y="144" text-anchor="middle" fill="#86efac" font-family="system-ui,sans-serif" font-size="10" font-weight="800">chronić</text>
+    <path d="M 148 118 Q 162 110 176 118 Q 162 126 148 118 Z" fill="none" stroke="#7ec4ce" stroke-width="2"/>
+    <circle cx="162" cy="118" r="2.8" fill="#7ec4ce"/>
+    <path d="M 182 118 Q 196 110 210 118 Q 196 126 182 118 Z" fill="none" stroke="#7ec4ce" stroke-width="2"/>
+    <circle cx="196" cy="118" r="2.8" fill="#7ec4ce"/>
+    <text x="179" y="144" text-anchor="middle" fill="#bae6fd" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">własne oczy</text>
 </svg>`;
 
-// S2-5A. Langsomt og forsigtigt gik han ned ad de gamle stentrapper
 const OVERLAY_S2_SLOWLY_DOWN_STAIRS = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <polyline points="44,114 82,114 82,124 120,124 120,134 158,134 158,144 196,144" fill="none" stroke="#94a3b8" stroke-width="2.6" stroke-linejoin="round"/>
-    <circle cx="64" cy="110" r="3" fill="#fde047"/>
-    <circle cx="102" cy="120" r="3" fill="#fde047"/>
-    <circle cx="140" cy="130" r="3" fill="#fde047"/>
-    <circle cx="176" cy="140" r="3.5" fill="#38bdf8"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <path d="M 38 112 H 70 V 120 H 102 V 128 H 134 V 136 H 170" fill="none" stroke="#94a3b8" stroke-width="2.4" stroke-linejoin="round"/>
+    <text x="148" y="110" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">powoli zszedł</text>
+    <line x1="78" y1="105" x2="152" y2="128" stroke="#fbbf24" stroke-width="2.4" stroke-dasharray="4 3" stroke-linecap="round"/>
+    <polygon points="150,122 160,131 147,132" fill="#fbbf24"/>
+    <text x="104" y="146" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">po kamiennych schodach</text>
 </svg>`;
 
-// S2-5B. Lige ind i den mørke kælder (lige pil → mørk bue)
 const OVERLAY_S2_STRAIGHT_INTO_CELLAR = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <line x1="34" y1="128" x2="122" y2="128" stroke="#fde047" stroke-width="3.2" stroke-linecap="round"/>
-    <polygon points="120,121 134,128 120,135" fill="#fde047"/>
-    <path d="M 144 144 C 146 114 202 114 204 144 Z" fill="#090d14" stroke="#94a3b8" stroke-width="2.6"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <text x="68" y="112" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="10" font-weight="800">prosto</text>
+    <line x1="22" y1="122" x2="114" y2="122" stroke="#fde047" stroke-width="2.8" stroke-linecap="round"/>
+    <polygon points="111,116 123,122 111,128" fill="#fde047"/>
+    <path d="M 142 131 C 144 105 206 105 208 131 Z" fill="#090d14" stroke="#94a3b8" stroke-width="2.2"/>
+    <text x="175" y="144" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="9.6" font-weight="800">do ciemnej piwnicy</text>
 </svg>`;
 
-// S2-6A. Nede herskede en dyb stilhed (↓ + dæmpet bølge)
 const OVERLAY_S2_DEEP_SILENCE_BELOW = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <line x1="56" y1="114" x2="56" y2="136" stroke="#7ec4ce" stroke-width="3" stroke-linecap="round"/>
-    <polygon points="50,133 56,143 62,133" fill="#7ec4ce"/>
-    <line x1="96" y1="128" x2="196" y2="128" stroke="#64748b" stroke-width="2.4" stroke-dasharray="6,4"/>
-    <circle cx="146" cy="128" r="12" fill="none" stroke="#94a3b8" stroke-width="2"/>
-    <line x1="138" y1="120" x2="154" y2="136" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <line x1="52" y1="104" x2="52" y2="124" stroke="#7ec4ce" stroke-width="2.4" stroke-linecap="round"/>
+    <polygon points="47,121 52,130 57,121" fill="#7ec4ce"/>
+    <text x="52" y="144" text-anchor="middle" fill="#bae6fd" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">na dole</text>
+    <line x1="126" y1="119" x2="214" y2="119" stroke="#64748b" stroke-width="2.2" stroke-dasharray="5 4"/>
+    <circle cx="170" cy="119" r="3.5" fill="#94a3b8"/>
+    <text x="170" y="144" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">głęboka cisza</text>
 </svg>`;
 
-// S2-6B. Blandt stenstatuer lyste to gule øjne
 const OVERLAY_S2_STATUES_AND_EYES = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.86)"/>
-    <rect x="38" y="120" width="16" height="22" rx="3" fill="#475569" stroke="#94a3b8" stroke-width="1.8"/>
-    <rect x="64" y="118" width="16" height="24" rx="3" fill="#475569" stroke="#94a3b8" stroke-width="1.8"/>
-    <rect x="160" y="118" width="16" height="24" rx="3" fill="#475569" stroke="#94a3b8" stroke-width="1.8"/>
-    <rect x="186" y="120" width="16" height="22" rx="3" fill="#475569" stroke="#94a3b8" stroke-width="1.8"/>
-    <circle cx="109" cy="128" r="6" fill="#fde047"/>
-    <circle cx="131" cy="128" r="6" fill="#fde047"/>
-    <circle cx="109" cy="128" r="2.2" fill="#0b1326"/>
-    <circle cx="131" cy="128" r="2.2" fill="#0b1326"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <circle cx="44" cy="109" r="4" fill="#94a3b8"/>
+    <rect x="37" y="114" width="14" height="17" rx="2" fill="rgba(148,163,184,0.28)" stroke="#94a3b8" stroke-width="1.6"/>
+    <circle cx="72" cy="109" r="4" fill="#94a3b8"/>
+    <rect x="65" y="114" width="14" height="17" rx="2" fill="rgba(148,163,184,0.28)" stroke="#94a3b8" stroke-width="1.6"/>
+    <text x="58" y="144" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="9.6" font-weight="800">kamienne posągi</text>
+    <circle cx="164" cy="118" r="6" fill="rgba(253,224,71,0.28)" stroke="#fde047" stroke-width="2"/>
+    <circle cx="188" cy="118" r="6" fill="rgba(253,224,71,0.28)" stroke="#fde047" stroke-width="2"/>
+    <text x="176" y="144" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">dwa żółte oczy</text>
 </svg>`;
 
-// S2-7A. Den sultne basilisk kom ud af det mørke hjørne
 const OVERLAY_S2_MONSTER_FROM_CORNER = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <polygon points="24,144 24,112 88,144" fill="#020408" stroke="#64748b" stroke-width="2"/>
-    <circle cx="64" cy="130" r="9" fill="rgba(251,146,60,0.3)" stroke="#fb923c" stroke-width="2.4"/>
-    <line x1="82" y1="128" x2="178" y2="128" stroke="#ef4444" stroke-width="3.2" stroke-linecap="round"/>
-    <polygon points="176,121 190,128 176,135" fill="#ef4444"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <rect x="24" y="105" width="46" height="26" rx="3" fill="#090d14" stroke="#475569" stroke-width="2"/>
+    <text x="48" y="144" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="9.4" font-weight="800">z ciemnego kąta</text>
+    <text x="116" y="112" text-anchor="middle" fill="#86efac" font-family="system-ui,sans-serif" font-size="10" font-weight="800">wyszedł</text>
+    <line x1="78" y1="122" x2="148" y2="122" stroke="#4ade80" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="145,117 156,122 145,127" fill="#4ade80"/>
+    <circle cx="190" cy="118" r="11" fill="rgba(74,222,128,0.22)" stroke="#4ade80" stroke-width="2"/>
+    <circle cx="186" cy="116" r="2.5" fill="#fde047"/>
+    <circle cx="194" cy="116" r="2.5" fill="#fde047"/>
+    <text x="190" y="144" text-anchor="middle" fill="#86efac" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">bazyliszek</text>
 </svg>`;
 
-// S2-7B. Og kiggede vredt direkte på drengen (rød-gul stråle →)
 const OVERLAY_S2_ANGRY_GAZE_AT_BOY = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <path d="M 32 128 Q 52 115 72 128 Q 52 141 32 128 Z" fill="rgba(239,68,68,0.28)" stroke="#ef4444" stroke-width="2.4"/>
-    <circle cx="52" cy="128" r="5" fill="#fde047"/>
-    <line x1="82" y1="128" x2="156" y2="128" stroke="#ef4444" stroke-width="3.2" stroke-linecap="round"/>
-    <polygon points="154,121 168,128 154,135" fill="#ef4444"/>
-    <circle cx="192" cy="122" r="5.5" fill="#7ec4ce"/>
-    <path d="M 182 139 Q 192 128 202 139" fill="none" stroke="#7ec4ce" stroke-width="2.4"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <circle cx="38" cy="118" r="5" fill="#ef4444"/>
+    <circle cx="54" cy="118" r="5" fill="#ef4444"/>
+    <line x1="33" y1="109" x2="43" y2="113" stroke="#fca5a5" stroke-width="2"/>
+    <line x1="59" y1="109" x2="49" y2="113" stroke="#fca5a5" stroke-width="2"/>
+    <text x="46" y="144" text-anchor="middle" fill="#fca5a5" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">ze złością</text>
+    <text x="114" y="112" text-anchor="middle" fill="#f87171" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">spojrzał</text>
+    <line x1="74" y1="122" x2="146" y2="122" stroke="#ef4444" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="143,117 154,122 143,127" fill="#ef4444"/>
+    <circle cx="190" cy="111" r="5" fill="#e2e8f0"/>
+    <path d="M 180 130 Q 190 119 200 130" fill="none" stroke="#e2e8f0" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="190" y="144" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">na chłopca</text>
 </svg>`;
 
-// S2-8A. Men i stedet for Maciek så uhyret i det store spejl (Maciek ≠ spejl)
 const OVERLAY_S2_INSTEAD_OF_MACIEK = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <circle cx="52" cy="128" r="11" fill="rgba(126,196,206,0.2)" stroke="#7ec4ce" stroke-width="2.2"/>
-    <line x1="42" y1="118" x2="62" y2="138" stroke="#ef4444" stroke-width="2.6" stroke-linecap="round"/>
-    <line x1="92" y1="123" x2="116" y2="123" stroke="#94a3b8" stroke-width="2.4"/>
-    <line x1="92" y1="133" x2="116" y2="133" stroke="#94a3b8" stroke-width="2.4"/>
-    <line x1="110" y1="117" x2="98" y2="139" stroke="#fde047" stroke-width="2.4"/>
-    <rect x="148" y="112" width="52" height="32" rx="3" fill="rgba(56,189,248,0.28)" stroke="#d97706" stroke-width="3"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <circle cx="52" cy="112" r="5" fill="#94a3b8"/>
+    <path d="M 42 130 Q 52 120 62 130" fill="none" stroke="#94a3b8" stroke-width="2"/>
+    <text x="52" y="144" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="9.6" font-weight="800">zamiast Maćka</text>
+    <text x="116" y="124" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="14" font-weight="900">≠</text>
+    <rect x="160" y="103" width="38" height="29" rx="4" fill="rgba(125,211,252,0.20)" stroke="#7dd3fc" stroke-width="2"/>
+    <circle cx="173" cy="116" r="3" fill="#fde047"/>
+    <circle cx="185" cy="116" r="3" fill="#fde047"/>
+    <text x="179" y="144" text-anchor="middle" fill="#bae6fd" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">w lustrze</text>
 </svg>`;
 
-// S2-8B. Sit eget, skræmmende ansigt! (spejlede øjne i rammen)
 const OVERLAY_S2_OWN_SCARY_FACE = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.86)"/>
-    <rect x="78" y="111" width="84" height="34" rx="4" fill="rgba(56,189,248,0.24)" stroke="#d97706" stroke-width="3"/>
-    <circle cx="106" cy="127" r="6" fill="#fde047" stroke="#ef4444" stroke-width="2"/>
-    <circle cx="134" cy="127" r="6" fill="#fde047" stroke="#ef4444" stroke-width="2"/>
-    <line x1="100" y1="118" x2="112" y2="122" stroke="#ef4444" stroke-width="2.4" stroke-linecap="round"/>
-    <line x1="140" y1="118" x2="128" y2="122" stroke="#ef4444" stroke-width="2.4" stroke-linecap="round"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <text x="44" y="124" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="10" font-weight="800">własna</text>
+    <circle cx="110" cy="121" r="16" fill="rgba(239,68,68,0.22)" stroke="#f87171" stroke-width="2.2"/>
+    <circle cx="104" cy="117" r="3" fill="#fde047"/>
+    <circle cx="116" cy="117" r="3" fill="#fde047"/>
+    <polyline points="101,129 105.5,124 110,129 114.5,124 119,129" fill="none" stroke="#f8fafc" stroke-width="1.8"/>
+    <text x="184" y="124" text-anchor="middle" fill="#fca5a5" font-family="system-ui,sans-serif" font-size="10" font-weight="800">straszna twarz!</text>
 </svg>`;
 
-// ============================================================================
-// ORDLØSE SVG-DIAGRAM-OVERLAYS — DEL 3 (Forstening, redning og fest)
-// ============================================================================
-
-// S3-0A. På et sekund vendte det magiske blik tilbage fra spejlet (←)
+// DEL 3 - 18 integrerede 1:1-diagrammer
 const OVERLAY_S3_INSTANT_REFLECTION = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <rect x="176" y="112" width="14" height="32" rx="2" fill="rgba(56,189,248,0.35)" stroke="#38bdf8" stroke-width="2.6"/>
-    <line x1="168" y1="128" x2="64" y2="128" stroke="#fde047" stroke-width="3.4" stroke-linecap="round"/>
-    <polygon points="66,121 52,128 66,135" fill="#fde047"/>
-    <polygon points="120,114 126,124 136,128 126,132 120,142 114,132 104,128 114,124" fill="#38bdf8" opacity="0.85"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <text x="90" y="111" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">spojrzenie</text>
+    <line x1="150" y1="122" x2="40" y2="122" stroke="#fde047" stroke-width="3" stroke-linecap="round"/>
+    <polygon points="44,116 30,122 44,128" fill="#fde047"/>
+    <text x="90" y="144" text-anchor="middle" fill="#fef08a" font-family="system-ui,sans-serif" font-size="10" font-weight="800">wróciło</text>
+    <rect x="172" y="103" width="26" height="29" rx="4" fill="rgba(125,211,252,0.25)" stroke="#7dd3fc" stroke-width="2.2"/>
+    <line x1="178" y1="109" x2="189" y2="120" stroke="#e0f2fe" stroke-width="1.6"/>
+    <text x="185" y="144" text-anchor="middle" fill="#bae6fd" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">z lustra</text>
 </svg>`;
 
-// S3-0B. Lige ind i basiliskens øjne (stråle rammer to øjne)
 const OVERLAY_S3_STRAIGHT_TO_MONSTER_EYES = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <line x1="34" y1="128" x2="126" y2="128" stroke="#fde047" stroke-width="3.2" stroke-linecap="round"/>
-    <polygon points="124,121 138,128 124,135" fill="#fde047"/>
-    <circle cx="160" cy="128" r="7" fill="#fde047" stroke="#ef4444" stroke-width="2.2"/>
-    <circle cx="186" cy="128" r="7" fill="#fde047" stroke="#ef4444" stroke-width="2.2"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <text x="68" y="112" text-anchor="middle" fill="#fb923c" font-family="system-ui,sans-serif" font-size="10" font-weight="800">prosto</text>
+    <line x1="22" y1="122" x2="114" y2="122" stroke="#fb923c" stroke-width="2.8" stroke-linecap="round"/>
+    <polygon points="111,116 123,122 111,128" fill="#fb923c"/>
+    <circle cx="162" cy="118" r="7" fill="rgba(253,224,71,0.26)" stroke="#fde047" stroke-width="2"/>
+    <circle cx="188" cy="118" r="7" fill="rgba(253,224,71,0.26)" stroke="#fde047" stroke-width="2"/>
+    <text x="175" y="144" text-anchor="middle" fill="#fed7aa" font-family="system-ui,sans-serif" font-size="9.6" font-weight="800">w oczy bazyliszka</text>
 </svg>`;
 
-// S3-1A. Det skræmmende uhyre hvæsede højt (lydbølger)
 const OVERLAY_S3_MONSTER_HISSED = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <circle cx="62" cy="128" r="10" fill="rgba(239,68,68,0.28)" stroke="#ef4444" stroke-width="2.4"/>
-    <path d="M 86 118 A 14 14 0 0 1 86 138" fill="none" stroke="#fde047" stroke-width="2.8" stroke-linecap="round"/>
-    <path d="M 106 113 A 22 22 0 0 1 106 143" fill="none" stroke="#fb923c" stroke-width="2.8" stroke-linecap="round"/>
-    <path d="M 128 109 A 30 30 0 0 1 128 147" fill="none" stroke="#ef4444" stroke-width="3" stroke-linecap="round"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <circle cx="52" cy="118" r="11" fill="rgba(74,222,128,0.22)" stroke="#4ade80" stroke-width="2"/>
+    <circle cx="48" cy="115" r="2.4" fill="#fde047"/>
+    <circle cx="56" cy="115" r="2.4" fill="#fde047"/>
+    <text x="52" y="144" text-anchor="middle" fill="#86efac" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">potwór</text>
+    <path d="M 140 110 A 11 11 0 0 1 140 126" fill="none" stroke="#fde047" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M 155 105 A 17 17 0 0 1 155 131" fill="none" stroke="#fb923c" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M 172 101 A 23 23 0 0 1 172 135" fill="none" stroke="#ef4444" stroke-width="2.8" stroke-linecap="round"/>
+    <text x="166" y="145" text-anchor="middle" fill="#fed7aa" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">głośno syknął</text>
 </svg>`;
 
-// S3-1B. Og forvandledes til en tung, grå sten (uhyre → tung grå sten)
 const OVERLAY_S3_MONSTER_TO_HEAVY_STONE = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <circle cx="52" cy="128" r="11" fill="rgba(251,146,60,0.28)" stroke="#fb923c" stroke-width="2.4"/>
-    <line x1="76" y1="128" x2="134" y2="128" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
-    <polygon points="132,122 144,128 132,134" fill="#94a3b8"/>
-    <polygon points="158,142 154,124 172,113 196,115 206,130 198,142" fill="#64748b" stroke="#e2e8f0" stroke-width="2.4"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <circle cx="44" cy="118" r="11" fill="rgba(74,222,128,0.22)" stroke="#4ade80" stroke-width="2"/>
+    <circle cx="40" cy="116" r="2.4" fill="#fde047"/>
+    <circle cx="48" cy="116" r="2.4" fill="#fde047"/>
+    <text x="44" y="144" text-anchor="middle" fill="#86efac" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">potwór</text>
+    <text x="112" y="112" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="9.6" font-weight="800">zamienił się</text>
+    <line x1="76" y1="122" x2="144" y2="122" stroke="#94a3b8" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="141,117 152,122 141,127" fill="#94a3b8"/>
+    <polygon points="172,131 167,118 178,106 196,109 202,124 190,131" fill="rgba(148,163,184,0.34)" stroke="#94a3b8" stroke-width="2"/>
+    <text x="184" y="144" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">szary kamień</text>
 </svg>`;
 
-// S3-2A. Straks forsvandt den onde magi (ond magi krydset ud + klare gnister)
 const OVERLAY_S3_EVIL_MAGIC_VANISHED = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <polygon points="62,114 52,128 64,128 56,142 78,125 66,125" fill="#a855f7" opacity="0.65"/>
-    <circle cx="64" cy="128" r="15" fill="none" stroke="#ef4444" stroke-width="2.6"/>
-    <line x1="53" y1="117" x2="75" y2="139" stroke="#ef4444" stroke-width="2.6" stroke-linecap="round"/>
-    <line x1="94" y1="128" x2="144" y2="128" stroke="#fde047" stroke-width="2.8" stroke-linecap="round"/>
-    <polygon points="142,122 154,128 142,134" fill="#fde047"/>
-    <circle cx="180" cy="128" r="11" fill="rgba(253,224,71,0.25)" stroke="#fde047" stroke-width="2.2"/>
-    <circle cx="180" cy="128" r="4" fill="#fde047"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <line x1="68" y1="14" x2="172" y2="88" stroke="#ef4444" stroke-width="7.5" stroke-linecap="round"/>
+    <line x1="172" y1="14" x2="68" y2="88" stroke="#ef4444" stroke-width="7.5" stroke-linecap="round"/>
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.90)"/>
+    <text x="52" y="125" text-anchor="middle" fill="#fecaca" font-family="system-ui,sans-serif" font-size="10.2" font-weight="800">zniknęła</text>
+    <polygon points="118,104 121,114 131,114 123,120 126,130 118,124 110,130 113,120 105,114 115,114" fill="rgba(192,132,252,0.24)" stroke="#c084fc" stroke-width="1.8"/>
+    <line x1="103" y1="106" x2="133" y2="130" stroke="#ef4444" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="133" y1="106" x2="103" y2="130" stroke="#ef4444" stroke-width="2.8" stroke-linecap="round"/>
+    <text x="186" y="125" text-anchor="middle" fill="#e9d5ff" font-family="system-ui,sans-serif" font-size="10.2" font-weight="800">zła magia</text>
 </svg>`;
 
-// S3-2B. Alle stenstatuer blev igen levende mennesker! (grå blokke → varme figurer)
 const OVERLAY_S3_STATUES_ALIVE_AGAIN = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <rect x="36" y="118" width="16" height="24" rx="3" fill="#64748b" stroke="#94a3b8" stroke-width="2"/>
-    <rect x="60" y="118" width="16" height="24" rx="3" fill="#64748b" stroke="#94a3b8" stroke-width="2"/>
-    <line x1="90" y1="128" x2="134" y2="128" stroke="#86efac" stroke-width="3" stroke-linecap="round"/>
-    <polygon points="132,122 144,128 132,134" fill="#86efac"/>
-    <circle cx="168" cy="121" r="5" fill="#fde047"/><path d="M 160 138 Q 168 128 176 138" fill="none" stroke="#fde047" stroke-width="2.4"/>
-    <circle cx="196" cy="121" r="5" fill="#86efac"/><path d="M 188 138 Q 196 128 204 138" fill="none" stroke="#86efac" stroke-width="2.4"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <circle cx="44" cy="109" r="4.5" fill="#94a3b8"/>
+    <rect x="37" y="114" width="14" height="17" rx="2" fill="rgba(148,163,184,0.30)" stroke="#94a3b8" stroke-width="1.8"/>
+    <text x="44" y="144" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">posągi</text>
+    <text x="114" y="112" text-anchor="middle" fill="#86efac" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">znowu</text>
+    <line x1="74" y1="122" x2="146" y2="122" stroke="#4ade80" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="143,117 154,122 143,127" fill="#4ade80"/>
+    <circle cx="186" cy="110" r="5" fill="#4ade80"/>
+    <path d="M 176 121 L 186 117 L 196 121" fill="none" stroke="#4ade80" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="186" y1="117" x2="186" y2="131" stroke="#4ade80" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="186" y="144" text-anchor="middle" fill="#86efac" font-family="system-ui,sans-serif" font-size="10.2" font-weight="800">żywe!</text>
 </svg>`;
 
-// S3-3A. De reddede indbyggere takkede Maciek
 const OVERLAY_S3_THANKED_MACIEK = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <circle cx="48" cy="122" r="5" fill="#e2e8f0"/><path d="M 40 138 Q 48 128 56 138" fill="none" stroke="#e2e8f0" stroke-width="2.2"/>
-    <circle cx="72" cy="122" r="5" fill="#e2e8f0"/><path d="M 64 138 Q 72 128 80 138" fill="none" stroke="#e2e8f0" stroke-width="2.2"/>
-    <line x1="92" y1="128" x2="144" y2="128" stroke="#86efac" stroke-width="3" stroke-linecap="round"/>
-    <polygon points="142,122 154,128 142,134" fill="#86efac"/>
-    <circle cx="182" cy="128" r="13" fill="rgba(134,239,172,0.22)" stroke="#86efac" stroke-width="2.4"/>
-    <polyline points="175,128 180,133 190,122" fill="none" stroke="#fde047" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <circle cx="36" cy="112" r="4.5" fill="#e2e8f0"/>
+    <path d="M 28 129 Q 36 120 44 129" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+    <circle cx="56" cy="112" r="4.5" fill="#e2e8f0"/>
+    <path d="M 48 129 Q 56 120 64 129" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="46" y="144" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="9.5" font-weight="800">mieszkańcy</text>
+    <path d="M 110 113 C 110 107 118 107 120 113 C 122 107 130 107 130 113 C 130 121 120 128 120 128 C 120 128 110 121 110 113 Z" fill="rgba(251,191,36,0.28)" stroke="#fbbf24" stroke-width="2"/>
+    <text x="120" y="144" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="9.6" font-weight="800">podziękowali</text>
+    <circle cx="194" cy="112" r="5" fill="#7ec4ce"/>
+    <path d="M 184 129 Q 194 119 204 129" fill="none" stroke="#7ec4ce" stroke-width="2.2"/>
+    <text x="194" y="144" text-anchor="middle" fill="#bae6fd" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">Maćkowi</text>
 </svg>`;
 
-// S3-3B. Og gik hurtigt sammen med ham ud på den lyse gade (↗ sol)
 const OVERLAY_S3_OUT_TO_BRIGHT_STREET = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <polyline points="34,142 64,142 64,132 94,132 94,122 124,122" fill="none" stroke="#94a3b8" stroke-width="2.4"/>
-    <line x1="56" y1="138" x2="146" y2="116" stroke="#fde047" stroke-width="3" stroke-linecap="round"/>
-    <polygon points="141,111 156,114 145,123" fill="#fde047"/>
-    <circle cx="186" cy="126" r="10" fill="#fde047"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <path d="M 24 134 H 44 V 126 H 64 V 118 H 84" fill="none" stroke="#94a3b8" stroke-width="2.2" stroke-linejoin="round"/>
+    <text x="96" y="110" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="10" font-weight="800">wyszli</text>
+    <line x1="46" y1="130" x2="128" y2="112" stroke="#fde047" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="122,108 135,110 125,118" fill="#fde047"/>
+    <circle cx="182" cy="117" r="10" fill="rgba(253,224,71,0.34)" stroke="#fde047" stroke-width="2"/>
+    <text x="182" y="144" text-anchor="middle" fill="#fef08a" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">na jasną ulicę</text>
 </svg>`;
 
-// S3-4A. Hele Warszawa fejrede den kloge drengs mod (vimpler + stjerneskjold)
 const OVERLAY_S3_CELEBRATED_COURAGE = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <path d="M 24 115 Q 120 130 216 115" fill="none" stroke="#e2e8f0" stroke-width="2"/>
-    <polygon points="54,120 66,121 60,133" fill="#fde047"/>
-    <polygon points="94,123 106,124 100,136" fill="#38bdf8"/>
-    <polygon points="134,124 146,123 140,136" fill="#f472b6"/>
-    <polygon points="174,121 186,120 180,133" fill="#86efac"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <line x1="20" y1="108" x2="108" y2="108" stroke="#cbd5e1" stroke-width="1.8"/>
+    <polygon points="24,108 42,108 33,124" fill="#fde047"/>
+    <polygon points="54,108 72,108 63,124" fill="#4ade80"/>
+    <polygon points="84,108 102,108 93,124" fill="#38bdf8"/>
+    <text x="64" y="144" text-anchor="middle" fill="#86efac" font-family="system-ui,sans-serif" font-size="9.4" font-weight="800">Warszawa świętowała</text>
+    <path d="M 182 103 L 196 108 L 196 118 C 196 124 189 128 182 131 C 175 128 168 124 168 118 L 168 108 Z" fill="rgba(251,191,36,0.24)" stroke="#fbbf24" stroke-width="2"/>
+    <text x="182" y="144" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="10" font-weight="800">odwagę</text>
 </svg>`;
 
-// S3-4B. Alle sang og klappede på torvet (noder + jubel)
 const OVERLAY_S3_SANG_AND_CLAPPED = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <circle cx="54" cy="136" r="5" fill="#fde047"/><line x1="59" y1="136" x2="59" y2="116" stroke="#fde047" stroke-width="2.4"/>
-    <circle cx="78" cy="133" r="5" fill="#fde047"/><line x1="83" y1="133" x2="83" y2="113" stroke="#fde047" stroke-width="2.4"/>
-    <line x1="59" y1="116" x2="83" y2="113" stroke="#fde047" stroke-width="3"/>
-    <circle cx="136" cy="124" r="5" fill="#86efac"/><path d="M 124 116 L 136 130 L 148 116" fill="none" stroke="#86efac" stroke-width="2.4" stroke-linecap="round"/>
-    <circle cx="178" cy="124" r="5" fill="#7ec4ce"/><path d="M 166 116 L 178 130 L 190 116" fill="none" stroke="#7ec4ce" stroke-width="2.4" stroke-linecap="round"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <path d="M 48 126 V 107 L 70 104 V 123" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="44" cy="126" r="4.5" fill="#fbbf24"/>
+    <circle cx="66" cy="123" r="4.5" fill="#fbbf24"/>
+    <text x="56" y="144" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="10" font-weight="800">śpiewali</text>
+    <text x="118" y="124" text-anchor="middle" fill="#64748b" font-family="system-ui,sans-serif" font-size="13" font-weight="800">+</text>
+    <path d="M 164 126 L 176 111 L 188 126" fill="none" stroke="#4ade80" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="176" y1="102" x2="176" y2="107" stroke="#fde047" stroke-width="2"/>
+    <line x1="164" y1="106" x2="168" y2="110" stroke="#fde047" stroke-width="2"/>
+    <line x1="188" y1="106" x2="184" y2="110" stroke="#fde047" stroke-width="2"/>
+    <text x="176" y="144" text-anchor="middle" fill="#86efac" font-family="system-ui,sans-serif" font-size="10" font-weight="800">klaskali</text>
 </svg>`;
 
-// S3-5A. Folk forstod, at frygt kan besejres med fornuft (lys pære →)
 const OVERLAY_S3_DEFEAT_FEAR_WITH_MIND = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <circle cx="62" cy="126" r="11" fill="rgba(253,224,71,0.3)" stroke="#fde047" stroke-width="2.4"/>
-    <line x1="57" y1="141" x2="67" y2="141" stroke="#cbd5e1" stroke-width="2.4" stroke-linecap="round"/>
-    <line x1="88" y1="128" x2="144" y2="128" stroke="#86efac" stroke-width="3" stroke-linecap="round"/>
-    <polygon points="142,122 154,128 142,134" fill="#86efac"/>
-    <circle cx="182" cy="128" r="13" fill="rgba(239,68,68,0.18)" stroke="#ef4444" stroke-width="2.2"/>
-    <line x1="173" y1="119" x2="191" y2="137" stroke="#86efac" stroke-width="2.8" stroke-linecap="round"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <circle cx="48" cy="117" r="11" fill="rgba(253,224,71,0.24)" stroke="#fde047" stroke-width="2"/>
+    <line x1="48" y1="101" x2="48" y2="104" stroke="#fde047" stroke-width="2"/>
+    <line x1="32" y1="117" x2="35" y2="117" stroke="#fde047" stroke-width="2"/>
+    <line x1="61" y1="117" x2="64" y2="117" stroke="#fde047" stroke-width="2"/>
+    <text x="48" y="144" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">rozumem</text>
+    <text x="116" y="112" text-anchor="middle" fill="#7ec4ce" font-family="system-ui,sans-serif" font-size="10" font-weight="800">pokonać</text>
+    <line x1="76" y1="122" x2="148" y2="122" stroke="#7ec4ce" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="145,117 156,122 145,127" fill="#7ec4ce"/>
+    <circle cx="190" cy="117" r="11" fill="rgba(239,68,68,0.20)" stroke="#ef4444" stroke-width="2"/>
+    <line x1="183" y1="110" x2="197" y2="124" stroke="#f87171" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="197" y1="110" x2="183" y2="124" stroke="#f87171" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="190" y="144" text-anchor="middle" fill="#fca5a5" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">strach</text>
 </svg>`;
 
-// S3-5B. Og ikke kun med styrke og sværd (sværd ≠ fornuft)
 const OVERLAY_S3_NOT_ONLY_SWORD = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <line x1="54" y1="138" x2="94" y2="114" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
-    <line x1="58" y1="128" x2="68" y2="140" stroke="#94a3b8" stroke-width="2.6" stroke-linecap="round"/>
-    <line x1="112" y1="123" x2="134" y2="123" stroke="#94a3b8" stroke-width="2.4"/>
-    <line x1="112" y1="133" x2="134" y2="133" stroke="#94a3b8" stroke-width="2.4"/>
-    <line x1="129" y1="117" x2="117" y2="139" stroke="#fde047" stroke-width="2.4"/>
-    <circle cx="176" cy="126" r="11" fill="rgba(253,224,71,0.28)" stroke="#fde047" stroke-width="2.4"/>
-    <line x1="171" y1="141" x2="181" y2="141" stroke="#cbd5e1" stroke-width="2.4" stroke-linecap="round"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <line x1="68" y1="14" x2="172" y2="88" stroke="#ef4444" stroke-width="7.5" stroke-linecap="round"/>
+    <line x1="172" y1="14" x2="68" y2="88" stroke="#ef4444" stroke-width="7.5" stroke-linecap="round"/>
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.90)"/>
+    <text x="50" y="125" text-anchor="middle" fill="#fecaca" font-family="system-ui,sans-serif" font-size="10.2" font-weight="800">nie tylko</text>
+    <line x1="102" y1="131" x2="132" y2="105" stroke="#cbd5e1" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="104" y1="106" x2="130" y2="130" stroke="#ef4444" stroke-width="2.8" stroke-linecap="round"/>
+    <text x="186" y="125" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">siłą i mieczem</text>
 </svg>`;
 
-// S3-6A. Fra den dag var gaden Krzywe Koło igen glad (→ glad gade)
 const OVERLAY_S3_FROM_THAT_DAY_HAPPY = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <circle cx="48" cy="128" r="6" fill="#fde047"/>
-    <line x1="58" y1="128" x2="136" y2="128" stroke="#86efac" stroke-width="3" stroke-linecap="round"/>
-    <polygon points="134,122 146,128 134,134" fill="#86efac"/>
-    <circle cx="180" cy="128" r="13" fill="rgba(253,224,71,0.22)" stroke="#fde047" stroke-width="2.4"/>
-    <circle cx="175" cy="125" r="1.8" fill="#fde047"/>
-    <circle cx="185" cy="125" r="1.8" fill="#fde047"/>
-    <path d="M 174 132 Q 180 137 186 132" fill="none" stroke="#86efac" stroke-width="2.4" stroke-linecap="round"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <circle cx="56" cy="117" r="10" fill="rgba(253,224,71,0.30)" stroke="#fde047" stroke-width="2"/>
+    <text x="56" y="144" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">od tego dnia</text>
+    <path d="M 142 131 V 116 L 156 106 L 170 116 V 131 Z" fill="rgba(74,222,128,0.22)" stroke="#4ade80" stroke-width="1.8"/>
+    <path d="M 176 131 V 114 L 190 105 L 204 114 V 131 Z" fill="rgba(251,191,36,0.22)" stroke="#fbbf24" stroke-width="1.8"/>
+    <text x="173" y="144" text-anchor="middle" fill="#86efac" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">ulica wesoła</text>
 </svg>`;
 
-// S3-6B. Højlydt og fuld af legende børn
 const OVERLAY_S3_PLAYING_CHILDREN = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <circle cx="64" cy="122" r="5" fill="#fde047"/><path d="M 54 136 Q 64 126 74 136" fill="none" stroke="#fde047" stroke-width="2.4"/>
-    <circle cx="120" cy="120" r="5" fill="#86efac"/><path d="M 110 134 Q 120 124 130 134" fill="none" stroke="#86efac" stroke-width="2.4"/>
-    <circle cx="176" cy="122" r="5" fill="#38bdf8"/><path d="M 166 136 Q 176 126 186 136" fill="none" stroke="#38bdf8" stroke-width="2.4"/>
-    <line x1="36" y1="142" x2="204" y2="142" stroke="#94a3b8" stroke-width="2"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <path d="M 46 110 A 10 10 0 0 1 46 126" fill="none" stroke="#fde047" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M 60 105 A 16 16 0 0 1 60 131" fill="none" stroke="#4ade80" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="54" y="144" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="10" font-weight="800">głośna</text>
+    <circle cx="156" cy="110" r="4.5" fill="#fde047"/>
+    <path d="M 148 118 L 156 115 L 164 118" fill="none" stroke="#fde047" stroke-width="2"/>
+    <line x1="156" y1="115" x2="156" y2="129" stroke="#fde047" stroke-width="2"/>
+    <circle cx="192" cy="110" r="4.5" fill="#7ec4ce"/>
+    <path d="M 184 118 L 192 115 L 200 118" fill="none" stroke="#7ec4ce" stroke-width="2"/>
+    <line x1="192" y1="115" x2="192" y2="129" stroke="#7ec4ce" stroke-width="2"/>
+    <text x="174" y="144" text-anchor="middle" fill="#fef3c7" font-family="system-ui,sans-serif" font-size="9.6" font-weight="800">bawiące się dzieci</text>
 </svg>`;
 
-// S3-7A. Og det store spejl blev et symbol i byen
 const OVERLAY_S3_MIRROR_SYMBOL = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <rect x="54" y="113" width="44" height="30" rx="3" fill="rgba(56,189,248,0.28)" stroke="#d97706" stroke-width="3"/>
-    <line x1="110" y1="128" x2="146" y2="128" stroke="#fde047" stroke-width="2.8" stroke-linecap="round"/>
-    <polygon points="144,122 156,128 144,134" fill="#fde047"/>
-    <polygon points="182,113 186,123 197,124 189,131 191,142 182,136 173,142 175,131 167,124 178,123" fill="#fde047"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <rect x="44" y="103" width="28" height="29" rx="4" fill="rgba(125,211,252,0.22)" stroke="#7dd3fc" stroke-width="2"/>
+    <line x1="50" y1="109" x2="62" y2="121" stroke="#e0f2fe" stroke-width="1.6"/>
+    <text x="58" y="144" text-anchor="middle" fill="#bae6fd" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">wielkie lustro</text>
+    <text x="118" y="124" text-anchor="middle" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="14" font-weight="800">=</text>
+    <polygon points="178,103 182,113 192,113 184,119 187,129 178,123 169,129 172,119 164,113 174,113" fill="rgba(253,224,71,0.28)" stroke="#fde047" stroke-width="1.8"/>
+    <text x="178" y="144" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="10" font-weight="800">symbol</text>
 </svg>`;
 
-// S3-7B. På visdom, fred og mod (pære + skjold + stjerne)
 const OVERLAY_S3_WISDOM_PEACE_COURAGE = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <circle cx="56" cy="126" r="10" fill="rgba(253,224,71,0.28)" stroke="#fde047" stroke-width="2.2"/>
-    <line x1="52" y1="140" x2="60" y2="140" stroke="#cbd5e1" stroke-width="2.2" stroke-linecap="round"/>
-    <path d="M 120 113 L 136 119 L 136 129 C 136 136 128 140 120 142 C 112 140 104 136 104 129 L 104 119 Z" fill="rgba(134,239,172,0.22)" stroke="#86efac" stroke-width="2.2"/>
-    <polygon points="184,114 188,123 198,124 190,130 192,140 184,135 176,140 178,130 170,124 180,123" fill="#38bdf8"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <circle cx="42" cy="116" r="10" fill="rgba(253,224,71,0.24)" stroke="#fde047" stroke-width="2"/>
+    <line x1="38" y1="130" x2="46" y2="130" stroke="#fde047" stroke-width="2" stroke-linecap="round"/>
+    <text x="42" y="145" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="9.6" font-weight="800">mądrość</text>
+    <circle cx="120" cy="116" r="10" fill="rgba(126,196,206,0.20)" stroke="#7ec4ce" stroke-width="2"/>
+    <path d="M 115 118 Q 120 123 125 118" fill="none" stroke="#86efac" stroke-width="2" stroke-linecap="round"/>
+    <text x="120" y="145" text-anchor="middle" fill="#bae6fd" font-family="system-ui,sans-serif" font-size="9.6" font-weight="800">spokój</text>
+    <path d="M 198 104 L 210 109 L 210 118 C 210 124 204 128 198 130 C 192 128 186 124 186 118 L 186 109 Z" fill="rgba(74,222,128,0.22)" stroke="#4ade80" stroke-width="2"/>
+    <text x="198" y="145" text-anchor="middle" fill="#86efac" font-family="system-ui,sans-serif" font-size="9.6" font-weight="800">odwaga</text>
 </svg>`;
 
-// S3-8A. Den dag i dag kan man i det gamle Warszawa se basiliskens skilt (→ •)
 const OVERLAY_S3_SIGN_TODAY = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <line x1="28" y1="128" x2="118" y2="128" stroke="#94a3b8" stroke-width="2.6"/>
-    <circle cx="42" cy="128" r="5" fill="#94a3b8"/>
-    <circle cx="118" cy="128" r="7.5" fill="#fde047" stroke="#0b1326" stroke-width="2"/>
-    <circle cx="118" cy="128" r="12" fill="none" stroke="#38bdf8" stroke-width="2"/>
-    <line x1="158" y1="114" x2="206" y2="114" stroke="#cbd5e1" stroke-width="2.4"/>
-    <rect x="166" y="118" width="32" height="22" rx="3" fill="rgba(217,119,6,0.32)" stroke="#fbbf24" stroke-width="2.2"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <rect x="34" y="105" width="52" height="26" rx="4" fill="rgba(251,191,36,0.20)" stroke="#fbbf24" stroke-width="2"/>
+    <circle cx="52" cy="118" r="3.2" fill="#fde047"/>
+    <circle cx="68" cy="118" r="3.2" fill="#fde047"/>
+    <text x="60" y="144" text-anchor="middle" fill="#fef3c7" font-family="system-ui,sans-serif" font-size="9.6" font-weight="800">znak bazyliszka</text>
+    <circle cx="178" cy="117" r="11" fill="none" stroke="#7ec4ce" stroke-width="2"/>
+    <polyline points="178,110 178,117 183,120" fill="none" stroke="#fde047" stroke-width="2" stroke-linecap="round"/>
+    <text x="178" y="144" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="10" font-weight="800">do dziś</text>
 </svg>`;
 
-// S3-8B. Som minder om denne gamle legende (åben bog + erindringsbue ←)
 const OVERLAY_S3_REMINDS_OLD_LEGEND = `
-<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="none" aria-hidden="true">
-    <rect x="0" y="106" width="240" height="44" fill="rgba(6, 11, 25, 0.84)"/>
-    <path d="M 62 118 Q 92 114 102 120 L 102 140 Q 92 135 62 138 Z" fill="rgba(253,224,71,0.18)" stroke="#fde047" stroke-width="2"/>
-    <path d="M 142 118 Q 112 114 102 120 L 102 140 Q 112 135 142 138 Z" fill="rgba(253,224,71,0.18)" stroke="#fde047" stroke-width="2"/>
-    <path d="M 196 130 Q 178 112 158 126" fill="none" stroke="#7ec4ce" stroke-width="2.6"/>
-    <polygon points="162,120 152,129 166,130" fill="#7ec4ce"/>
+<svg class="kh-s1-hybrid-overlay" viewBox="0 0 240 150" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="96" width="240" height="54" fill="rgba(6, 15, 28, 0.89)"/>
+    <path d="M 28 107 H 52 V 130 H 28 Z M 52 107 H 76 V 130 H 52 Z" fill="rgba(251,191,36,0.18)" stroke="#fbbf24" stroke-width="1.8"/>
+    <text x="52" y="144" text-anchor="middle" fill="#fef3c7" font-family="system-ui,sans-serif" font-size="9.6" font-weight="800">stara legenda</text>
+    <text x="156" y="112" text-anchor="middle" fill="#fde047" font-family="system-ui,sans-serif" font-size="9.8" font-weight="800">przypomina</text>
+    <text x="216" y="112" text-anchor="middle" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="9" font-weight="800">teraz</text>
+    <line x1="216" y1="118" x2="216" y2="140" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="3 2"/>
+    <line x1="210" y1="129" x2="128" y2="129" stroke="#fde047" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="132,124 120,129 132,134" fill="#fde047"/>
+    <circle cx="115" cy="129" r="5" fill="#fde047" stroke="#0b1326" stroke-width="1.4"/>
 </svg>`;
 
 export const BAZYLISZEK_VISUAL_NODES = [
     // ========================================================================
-    // DEL 1 (scene: 0) — 9 sætninger × 2 chunks = 18 noder
+    // DEL 1 (scene: 0) - 9 sætninger × 2 chunks = 18 noder
     // ========================================================================
 
     // --- SÆTNING 1 (Line 0) ---
@@ -675,7 +743,7 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_CLOCK,
         chipLabel: 'Dawno temu w starej Warszawie',
         matchTokens: ['dawno', 'temu', 'starej', 'warszawie'],
-        leftTitle: 'Dawno temu w starej Warszawie (←)',
+        leftTitle: 'Dawno temu w starej Warszawie',
         leftImg: 'assets/bazyliszek_s1/ulica_warszawa.jpg',
         hybridOverlaySvg: OVERLAY_S1_PAST_WARSAW,
         vrimmelSpot: { x: 24, y: 28, radius: 15, label: 'Stara Warszawa dawno temu' }
@@ -699,7 +767,7 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_STAIRS,
         chipLabel: 'Pod jednym starym domem była głęboka, ciemna piwnica',
         matchTokens: ['pod', 'jednym', 'starym', 'domem', 'głęboka', 'ciemna', 'piwnica'],
-        leftTitle: 'Pod starym domem głęboka, ciemna piwnica (↓)',
+        leftTitle: 'Pod starym domem głęboka, ciemna piwnica',
         leftImg: 'assets/bazyliszek_s1/piwnica_schody.jpg',
         hybridOverlaySvg: OVERLAY_S1_DEEP_DARK_CELLAR,
         vrimmelSpot: { x: 54, y: 58, radius: 15, label: 'Głęboka, ciemna piwnica' }
@@ -710,7 +778,7 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_SHIELD,
         chipLabel: 'do której nikt nie chciał wchodzić',
         matchTokens: ['której', 'nikt', 'nie', 'chciał', 'wchodzić'],
-        leftTitle: 'Nikt nie chciał wchodzić do piwnicy (✕)',
+        leftTitle: 'Nikt nie chciał wchodzić do piwnicy',
         leftImg: 'assets/bazyliszek_s1/piwnica_schody.jpg',
         hybridOverlaySvg: OVERLAY_S1_NOBODY_ENTER,
         vrimmelSpot: { x: 50, y: 42, radius: 14, label: 'Nikt nie chciał wchodzić' }
@@ -758,7 +826,7 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_SHIELD,
         chipLabel: 'które były bardziej niebezpieczne niż ostry miecz',
         matchTokens: ['które', 'były', 'bardziej', 'niebezpieczne', 'niż', 'ostry', 'miecz'],
-        leftTitle: 'Bardziej niebezpieczne niż ostry miecz (>)',
+        leftTitle: 'Bardziej niebezpieczne niż ostry miecz',
         leftImg: 'assets/bazyliszek_s1/bazyliszek_potwor.jpg',
         hybridOverlaySvg: OVERLAY_S1_MORE_DANGEROUS_SWORD,
         vrimmelSpot: { x: 68, y: 48, radius: 15, label: 'Niebezpieczne oczy' }
@@ -771,7 +839,7 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_EYE,
         chipLabel: 'Kiedy ktoś spojrzał w jego oczy',
         matchTokens: ['kiedy', 'ktoś', 'spojrzał', 'jego'],
-        leftTitle: 'Kiedy ktoś spojrzał w jego oczy (→)',
+        leftTitle: 'Kiedy ktoś spojrzał w jego oczy',
         leftImg: 'assets/bazyliszek_s1/kamien_posagi.jpg',
         hybridOverlaySvg: OVERLAY_S1_LOOKED_IN_EYES,
         vrimmelSpot: { x: 76, y: 66, radius: 15, label: 'Spojrzał w jego oczy' }
@@ -782,7 +850,7 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_STONE,
         chipLabel: 'od razu zamieniał się w zimny, szary kamień',
         matchTokens: ['od', 'razu', 'zamieniał', 'się', 'zimny', 'szary', 'kamień'],
-        leftTitle: 'Od razu zamieniał się w szary kamień (→)',
+        leftTitle: 'Od razu zamieniał się w szary kamień',
         leftImg: 'assets/bazyliszek_s1/kamien_posagi.jpg',
         hybridOverlaySvg: OVERLAY_S1_TURNED_TO_STONE,
         vrimmelSpot: { x: 82, y: 72, radius: 15, label: 'Zimny, szary kamień' }
@@ -795,7 +863,7 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_STAIRS,
         chipLabel: 'Wielu odważnych ludzi zeszło po schodach na dół',
         matchTokens: ['wielu', 'odważnych', 'ludzi', 'zeszło', 'po', 'schodach', 'dół'],
-        leftTitle: 'Wielu ludzi zeszło po schodach na dół (↘)',
+        leftTitle: 'Wielu ludzi zeszło po schodach na dół',
         leftImg: 'assets/bazyliszek_s1/piwnica_schody.jpg',
         hybridOverlaySvg: OVERLAY_S1_WALKED_DOWN_STAIRS,
         vrimmelSpot: { x: 52, y: 52, radius: 15, label: 'Zeszli po schodach na dół' }
@@ -806,7 +874,7 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_HOME,
         chipLabel: 'ale żaden z nich nie wrócił do domu',
         matchTokens: ['ale', 'żaden', 'nich', 'wrócił', 'domu'],
-        leftTitle: 'Żaden z nich nie wrócił do domu (✕)',
+        leftTitle: 'Żaden z nich nie wrócił do domu',
         leftImg: 'assets/bazyliszek_s1/kamien_posagi.jpg',
         hybridOverlaySvg: OVERLAY_S1_NONE_RETURNED_HOME,
         vrimmelSpot: { x: 80, y: 74, radius: 15, label: 'Nikt nie wrócił do domu' }
@@ -843,7 +911,7 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_SHIELD,
         chipLabel: 'Jak możemy pokonać tego strasznego potwora bez walki?',
         matchTokens: ['jak', 'możemy', 'pokonać', 'tego', 'strasznego', 'potwora', 'bez', 'walki'],
-        leftTitle: 'Jak pokonać potwora bez walki? (?)',
+        leftTitle: 'Jak pokonać potwora bez walki?',
         leftImg: 'assets/bazyliszek_s1/ulica_warszawa.jpg',
         hybridOverlaySvg: OVERLAY_S1_DEFEAT_WITHOUT_FIGHT,
         vrimmelSpot: { x: 40, y: 72, radius: 15, label: 'Pokonać potwora bez walki' }
@@ -885,7 +953,7 @@ export const BAZYLISZEK_VISUAL_NODES = [
     },
 
     // ========================================================================
-    // DEL 2 (scene: 1) — 9 sætninger × 2 chunks = 18 noder
+    // DEL 2 (scene: 1) - 9 sætninger × 2 chunks = 18 noder
     // ========================================================================
 
     // --- SÆTNING 1 (Line 0) ---
@@ -895,10 +963,10 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_MIRROR,
         chipLabel: 'Pewnego ranka Maciek spojrzał na swoje małe lusterko',
         matchTokens: ['pewnego', 'ranka', 'maciek', 'spojrzał', 'swoje', 'małe', 'lusterko'],
-        leftTitle: 'Maciek spojrzał na małe lusterko (→)',
+        leftTitle: 'Maciek spojrzał na małe lusterko',
         leftImg: 'assets/bazyliszek_s2/maciek_pomysl.jpg',
         hybridOverlaySvg: OVERLAY_S2_LOOK_SMALL_MIRROR,
-        vrimmelSpot: { x: 18, y: 66, radius: 15, label: 'Maciek i małe lusterko' }
+        vrimmelSpot: { x: 22, y: 33, radius: 14, label: 'Maciek i małe lusterko' }
     },
     {
         id: 'bz_s2_genialny_pomysl',
@@ -906,10 +974,10 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_SPARK,
         chipLabel: 'i nagle wpadł na genialny pomysł',
         matchTokens: ['nagle', 'wpadł', 'genialny', 'pomysł'],
-        leftTitle: 'Nagle wpadł na genialny pomysł! (!)',
+        leftTitle: 'Nagle wpadł na genialny pomysł!',
         leftImg: 'assets/bazyliszek_s2/maciek_pomysl.jpg',
         hybridOverlaySvg: OVERLAY_S2_BRILLIANT_IDEA,
-        vrimmelSpot: { x: 22, y: 54, radius: 14, label: 'Genialny pomysł Maćka' }
+        vrimmelSpot: { x: 22, y: 28, radius: 14, label: 'Genialny pomysł Maćka' }
     },
 
     // --- SÆTNING 2 (Line 1) ---
@@ -919,10 +987,10 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_STONE,
         chipLabel: 'Bazyliszek zamienia w kamień wszystko, na co patrzy',
         matchTokens: ['bazyliszek', 'zamienia', 'kamień', 'wszystko', 'co', 'patrzy'],
-        leftTitle: 'Zamienia w kamień wszystko, na co patrzy (→)',
+        leftTitle: 'Zamienia w kamień wszystko, na co patrzy',
         leftImg: 'assets/bazyliszek_s2/maciek_pomysl.jpg',
         hybridOverlaySvg: OVERLAY_S2_GAZE_TO_STONE,
-        vrimmelSpot: { x: 20, y: 60, radius: 14, label: 'Zamienia w kamień wszystko' }
+        vrimmelSpot: { x: 63, y: 49, radius: 14, label: 'Zamienia w kamień wszystko' }
     },
     {
         id: 'bz_s2_zobaczyc_samego_siebie',
@@ -930,10 +998,10 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_MIRROR,
         chipLabel: 'więc musi zobaczyć samego siebie! powiedział głośno',
         matchTokens: ['więc', 'musi', 'zobaczyć', 'samego', 'siebie', 'powiedział', 'głośno'],
-        leftTitle: 'Musi zobaczyć samego siebie! (⇄)',
+        leftTitle: 'Musi zobaczyć samego siebie!',
         leftImg: 'assets/bazyliszek_s2/maciek_pomysl.jpg',
         hybridOverlaySvg: OVERLAY_S2_MUST_SEE_SELF,
-        vrimmelSpot: { x: 24, y: 64, radius: 15, label: 'Zobaczyć samego siebie' }
+        vrimmelSpot: { x: 42, y: 60, radius: 15, label: 'Zobaczyć samego siebie' }
     },
 
     // --- SÆTNING 3 (Line 2) ---
@@ -943,10 +1011,10 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_HOME,
         chipLabel: 'Chłopiec poszedł do szklarza i poprosił',
         matchTokens: ['chłopiec', 'poszedł', 'szklarza', 'poprosił'],
-        leftTitle: 'Chłopiec poszedł do szklarza (→)',
+        leftTitle: 'Chłopiec poszedł do szklarza',
         leftImg: 'assets/bazyliszek_s2/szklarz_lustro.jpg',
         hybridOverlaySvg: OVERLAY_S2_WENT_TO_GLAZIER,
-        vrimmelSpot: { x: 44, y: 68, radius: 15, label: 'Chłopiec u szklarza' }
+        vrimmelSpot: { x: 14, y: 27, radius: 14, label: 'Chłopiec u szklarza' }
     },
     {
         id: 'bz_s2_wielkie_czyste_lustro',
@@ -957,7 +1025,7 @@ export const BAZYLISZEK_VISUAL_NODES = [
         leftTitle: 'Wielkie, czyste lustro w drewnianej ramie',
         leftImg: 'assets/bazyliszek_s2/szklarz_lustro.jpg',
         hybridOverlaySvg: OVERLAY_S2_BIG_CLEAN_MIRROR,
-        vrimmelSpot: { x: 48, y: 62, radius: 15, label: 'Wielkie lustro w drewnianej ramie' }
+        vrimmelSpot: { x: 17, y: 31, radius: 14, label: 'Wielkie lustro w drewnianej ramie' }
     },
 
     // --- SÆTNING 4 (Line 3) ---
@@ -967,10 +1035,10 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_FLAME,
         chipLabel: 'Mieszkańcy pomogli Maćkowi i dali mu też jasną pochodnię',
         matchTokens: ['mieszkańcy', 'pomogli', 'maćkowi', 'dali', 'mu', 'też', 'jasną', 'pochodnię'],
-        leftTitle: 'Dali Maćkowi jasną pochodnię (→)',
+        leftTitle: 'Dali Maćkowi jasną pochodnię',
         leftImg: 'assets/bazyliszek_s2/pochodnia_schody.jpg',
         hybridOverlaySvg: OVERLAY_S2_BRIGHT_TORCH,
-        vrimmelSpot: { x: 54, y: 40, radius: 14, label: 'Jasna pochodnia' }
+        vrimmelSpot: { x: 25, y: 25, radius: 14, label: 'Jasna pochodnia' }
     },
     {
         id: 'bz_s2_w_piwnicy_ciemno',
@@ -981,7 +1049,7 @@ export const BAZYLISZEK_VISUAL_NODES = [
         leftTitle: 'W piwnicy było zupełnie ciemno',
         leftImg: 'assets/bazyliszek_s2/pochodnia_schody.jpg',
         hybridOverlaySvg: OVERLAY_S2_COMPLETELY_DARK_CELLAR,
-        vrimmelSpot: { x: 64, y: 48, radius: 15, label: 'W piwnicy zupełnie ciemno' }
+        vrimmelSpot: { x: 56, y: 24, radius: 15, label: 'W piwnicy zupełnie ciemno' }
     },
 
     // --- SÆTNING 5 (Line 4) ---
@@ -994,7 +1062,7 @@ export const BAZYLISZEK_VISUAL_NODES = [
         leftTitle: 'Mocno trzymał lustro przed swoją twarzą',
         leftImg: 'assets/bazyliszek_s2/pochodnia_schody.jpg',
         hybridOverlaySvg: OVERLAY_S2_HELD_MIRROR_IN_FRONT,
-        vrimmelSpot: { x: 60, y: 52, radius: 15, label: 'Lustro przed twarzą' }
+        vrimmelSpot: { x: 38, y: 62, radius: 15, label: 'Lustro przed twarzą' }
     },
     {
         id: 'bz_s2_aby_chronic_oczy',
@@ -1005,7 +1073,7 @@ export const BAZYLISZEK_VISUAL_NODES = [
         leftTitle: 'Aby chronić własne oczy',
         leftImg: 'assets/bazyliszek_s2/pochodnia_schody.jpg',
         hybridOverlaySvg: OVERLAY_S2_PROTECT_OWN_EYES,
-        vrimmelSpot: { x: 58, y: 48, radius: 14, label: 'Chronić własne oczy' }
+        vrimmelSpot: { x: 35, y: 55, radius: 14, label: 'Chronić własne oczy' }
     },
 
     // --- SÆTNING 6 (Line 5) ---
@@ -1015,10 +1083,10 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_STAIRS,
         chipLabel: 'Powoli i ostrożnie zszedł po starych, kamiennych schodach',
         matchTokens: ['powoli', 'ostrożnie', 'zszedł', 'po', 'starych', 'kamiennych', 'schodach'],
-        leftTitle: 'Powoli zszedł po kamiennych schodach (↘)',
+        leftTitle: 'Powoli zszedł po kamiennych schodach',
         leftImg: 'assets/bazyliszek_s2/pochodnia_schody.jpg',
         hybridOverlaySvg: OVERLAY_S2_SLOWLY_DOWN_STAIRS,
-        vrimmelSpot: { x: 62, y: 58, radius: 15, label: 'Zszedł po kamiennych schodach' }
+        vrimmelSpot: { x: 16, y: 66, radius: 15, label: 'Zszedł po kamiennych schodach' }
     },
     {
         id: 'bz_s2_prosto_do_ciemnej_piwnicy',
@@ -1026,10 +1094,10 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_STAIRS,
         chipLabel: 'prosto do ciemnej piwnicy',
         matchTokens: ['prosto', 'ciemnej'],
-        leftTitle: 'Prosto do ciemnej piwnicy (→)',
+        leftTitle: 'Prosto do ciemnej piwnicy',
         leftImg: 'assets/bazyliszek_s2/piwnica_oczy.jpg',
         hybridOverlaySvg: OVERLAY_S2_STRAIGHT_INTO_CELLAR,
-        vrimmelSpot: { x: 74, y: 56, radius: 15, label: 'Prosto do ciemnej piwnicy' }
+        vrimmelSpot: { x: 24, y: 74, radius: 15, label: 'Prosto do ciemnej piwnicy' }
     },
 
     // --- SÆTNING 7 (Line 6) ---
@@ -1039,10 +1107,10 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_SOUND,
         chipLabel: 'Na dole panowała głęboka cisza',
         matchTokens: ['dole', 'panowała', 'głęboka', 'cisza'],
-        leftTitle: 'Na dole panowała głęboka cisza (↓)',
+        leftTitle: 'Na dole panowała głęboka cisza',
         leftImg: 'assets/bazyliszek_s2/piwnica_oczy.jpg',
         hybridOverlaySvg: OVERLAY_S2_DEEP_SILENCE_BELOW,
-        vrimmelSpot: { x: 76, y: 66, radius: 15, label: 'Głęboka cisza na dole' }
+        vrimmelSpot: { x: 56, y: 48, radius: 15, label: 'Głęboka cisza na dole' }
     },
     {
         id: 'bz_s2_posagi_dwa_zolte_oczy',
@@ -1053,7 +1121,7 @@ export const BAZYLISZEK_VISUAL_NODES = [
         leftTitle: 'Wśród posągów błyszczały dwa żółte oczy',
         leftImg: 'assets/bazyliszek_s2/piwnica_oczy.jpg',
         hybridOverlaySvg: OVERLAY_S2_STATUES_AND_EYES,
-        vrimmelSpot: { x: 84, y: 58, radius: 15, label: 'Dwa żółte oczy wśród posągów' }
+        vrimmelSpot: { x: 86, y: 46, radius: 15, label: 'Dwa żółte oczy wśród posągów' }
     },
 
     // --- SÆTNING 8 (Line 7) ---
@@ -1063,10 +1131,10 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_EYE,
         chipLabel: 'Głodny bazyliszek wyszedł z ciemnego kąta',
         matchTokens: ['głodny', 'wyszedł', 'ciemnego', 'kąta'],
-        leftTitle: 'Głodny bazyliszek wyszedł z ciemnego kąta (→)',
+        leftTitle: 'Głodny bazyliszek wyszedł z ciemnego kąta',
         leftImg: 'assets/bazyliszek_s2/piwnica_oczy.jpg',
         hybridOverlaySvg: OVERLAY_S2_MONSTER_FROM_CORNER,
-        vrimmelSpot: { x: 86, y: 64, radius: 15, label: 'Wyszedł z ciemnego kąta' }
+        vrimmelSpot: { x: 72, y: 65, radius: 15, label: 'Wyszedł z ciemnego kąta' }
     },
     {
         id: 'bz_s2_ze_zloscia_spojrzal',
@@ -1074,10 +1142,10 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_EYE,
         chipLabel: 'i ze złością spojrzał prosto na chłopca',
         matchTokens: ['ze', 'złością', 'chłopca'],
-        leftTitle: 'Ze złością spojrzał prosto na chłopca (→)',
+        leftTitle: 'Ze złością spojrzał prosto na chłopca',
         leftImg: 'assets/bazyliszek_s2/lustro_odbicie.jpg',
         hybridOverlaySvg: OVERLAY_S2_ANGRY_GAZE_AT_BOY,
-        vrimmelSpot: { x: 80, y: 68, radius: 15, label: 'Spojrzał prosto na chłopca' }
+        vrimmelSpot: { x: 63, y: 49, radius: 14, label: 'Spojrzał prosto na chłopca' }
     },
 
     // --- SÆTNING 9 (Line 8) ---
@@ -1087,10 +1155,10 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_MIRROR,
         chipLabel: 'Ale zamiast Maćka potwór zobaczył w wielkim lustrze',
         matchTokens: ['ale', 'zamiast', 'maćka', 'potwór', 'wielkim', 'lustrze'],
-        leftTitle: 'Zamiast Maćka zobaczył w wielkim lustrze (≠)',
+        leftTitle: 'Zamiast Maćka zobaczył w wielkim lustrze',
         leftImg: 'assets/bazyliszek_s2/lustro_odbicie.jpg',
         hybridOverlaySvg: OVERLAY_S2_INSTEAD_OF_MACIEK,
-        vrimmelSpot: { x: 76, y: 74, radius: 15, label: 'Odbicie w wielkim lustrze' }
+        vrimmelSpot: { x: 42, y: 60, radius: 15, label: 'Odbicie w wielkim lustrze' }
     },
     {
         id: 'bz_s2_swoja_wlasna_twarz',
@@ -1098,14 +1166,14 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_EYE,
         chipLabel: 'swoją własną, straszną twarz!',
         matchTokens: ['własną', 'straszną', 'twarz'],
-        leftTitle: 'Swoją własną, straszną twarz! (!)',
+        leftTitle: 'Swoją własną, straszną twarz!',
         leftImg: 'assets/bazyliszek_s2/lustro_odbicie.jpg',
         hybridOverlaySvg: OVERLAY_S2_OWN_SCARY_FACE,
-        vrimmelSpot: { x: 74, y: 76, radius: 15, label: 'Własna, straszna twarz' }
+        vrimmelSpot: { x: 42, y: 56, radius: 14, label: 'Własna, straszna twarz' }
     },
 
     // ========================================================================
-    // DEL 3 (scene: 2) — 9 sætninger × 2 chunks = 18 noder
+    // DEL 3 (scene: 2) - 9 sætninger × 2 chunks = 18 noder
     // ========================================================================
 
     // --- SÆTNING 1 (Line 0) ---
@@ -1115,10 +1183,10 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_MIRROR,
         chipLabel: 'W jednej sekundzie magiczne spojrzenie wróciło z lustra',
         matchTokens: ['jednej', 'sekundzie', 'magiczne', 'spojrzenie', 'wróciło', 'lustra'],
-        leftTitle: 'Magiczne spojrzenie wróciło z lustra (←)',
+        leftTitle: 'Magiczne spojrzenie wróciło z lustra',
         leftImg: 'assets/bazyliszek_s3/kamienny_bazyliszek.jpg',
         hybridOverlaySvg: OVERLAY_S3_INSTANT_REFLECTION,
-        vrimmelSpot: { x: 24, y: 66, radius: 15, label: 'Spojrzenie wróciło z lustra' }
+        vrimmelSpot: { x: 10, y: 23, radius: 14, label: 'Spojrzenie wróciło z lustra' }
     },
     {
         id: 'bz_s3_prosto_w_oczy_bazyliszka',
@@ -1126,10 +1194,10 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_EYE,
         chipLabel: 'prosto w oczy bazyliszka',
         matchTokens: ['prosto', 'oczy', 'bazyliszka'],
-        leftTitle: 'Prosto w oczy bazyliszka (→)',
+        leftTitle: 'Prosto w oczy bazyliszka',
         leftImg: 'assets/bazyliszek_s3/kamienny_bazyliszek.jpg',
         hybridOverlaySvg: OVERLAY_S3_STRAIGHT_TO_MONSTER_EYES,
-        vrimmelSpot: { x: 30, y: 62, radius: 15, label: 'Prosto w oczy bazyliszka' }
+        vrimmelSpot: { x: 16, y: 20, radius: 14, label: 'Prosto w oczy bazyliszka' }
     },
 
     // --- SÆTNING 2 (Line 1) ---
@@ -1139,10 +1207,10 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_SOUND,
         chipLabel: 'Straszny potwór głośno syknął',
         matchTokens: ['straszny', 'potwór', 'głośno', 'syknął'],
-        leftTitle: 'Straszny potwór głośno syknął (!)',
+        leftTitle: 'Straszny potwór głośno syknął',
         leftImg: 'assets/bazyliszek_s3/kamienny_bazyliszek.jpg',
         hybridOverlaySvg: OVERLAY_S3_MONSTER_HISSED,
-        vrimmelSpot: { x: 28, y: 58, radius: 15, label: 'Potwór głośno syknął' }
+        vrimmelSpot: { x: 16, y: 22, radius: 14, label: 'Potwór głośno syknął' }
     },
     {
         id: 'bz_s3_zamienil_sie_w_kamien',
@@ -1150,10 +1218,10 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_STONE,
         chipLabel: 'i na oczach Maćka zamienił się w ciężki, szary kamień',
         matchTokens: ['oczach', 'maćka', 'zamienił', 'ciężki', 'szary', 'kamień'],
-        leftTitle: 'Zamienił się w ciężki, szary kamień (→)',
+        leftTitle: 'Zamienił się w ciężki, szary kamień',
         leftImg: 'assets/bazyliszek_s3/kamienny_bazyliszek.jpg',
         hybridOverlaySvg: OVERLAY_S3_MONSTER_TO_HEAVY_STONE,
-        vrimmelSpot: { x: 26, y: 74, radius: 16, label: 'Kamienny bazyliszek' }
+        vrimmelSpot: { x: 16, y: 25, radius: 15, label: 'Kamienny bazyliszek' }
     },
 
     // --- SÆTNING 3 (Line 2) ---
@@ -1163,10 +1231,10 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_SPARK,
         chipLabel: 'Natychmiast zniknęła zła magia',
         matchTokens: ['natychmiast', 'zniknęła', 'zła', 'magia'],
-        leftTitle: 'Natychmiast zniknęła zła magia (✕)',
+        leftTitle: 'Natychmiast zniknęła zła magia',
         leftImg: 'assets/bazyliszek_s3/zywi_ludzie.jpg',
         hybridOverlaySvg: OVERLAY_S3_EVIL_MAGIC_VANISHED,
-        vrimmelSpot: { x: 42, y: 60, radius: 15, label: 'Zniknęła zła magia' }
+        vrimmelSpot: { x: 22, y: 21, radius: 14, label: 'Zniknęła zła magia' }
     },
     {
         id: 'bz_s3_posagi_zywymi_ludzmi',
@@ -1174,10 +1242,10 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_SPARK,
         chipLabel: 'a wszystkie kamienne posągi w piwnicy znowu stały się żywymi ludźmi!',
         matchTokens: ['wszystkie', 'kamienne', 'posągi', 'piwnicy', 'znowu', 'stały', 'żywymi', 'ludźmi'],
-        leftTitle: 'Kamienne posągi stały się żywymi ludźmi (→)',
+        leftTitle: 'Kamienne posągi stały się żywymi ludźmi',
         leftImg: 'assets/bazyliszek_s3/zywi_ludzie.jpg',
         hybridOverlaySvg: OVERLAY_S3_STATUES_ALIVE_AGAIN,
-        vrimmelSpot: { x: 48, y: 68, radius: 16, label: 'Żywi ludzie w piwnicy' }
+        vrimmelSpot: { x: 25, y: 28, radius: 14, label: 'Żywi ludzie w piwnicy' }
     },
 
     // --- SÆTNING 4 (Line 3) ---
@@ -1187,10 +1255,10 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_SHIELD,
         chipLabel: 'Uratowani mieszkańcy podziękowali Maćkowi',
         matchTokens: ['uratowani', 'mieszkańcy', 'podziękowali', 'maćkowi'],
-        leftTitle: 'Uratowani mieszkańcy podziękowali Maćkowi (→)',
+        leftTitle: 'Uratowani mieszkańcy podziękowali Maćkowi',
         leftImg: 'assets/bazyliszek_s3/zywi_ludzie.jpg',
         hybridOverlaySvg: OVERLAY_S3_THANKED_MACIEK,
-        vrimmelSpot: { x: 52, y: 64, radius: 15, label: 'Podziękowali Maćkowi' }
+        vrimmelSpot: { x: 61, y: 74, radius: 15, label: 'Podziękowali Maćkowi' }
     },
     {
         id: 'bz_s3_wyszli_na_jasna_ulice',
@@ -1198,10 +1266,10 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_HOME,
         chipLabel: 'i razem z nim szybko wyszli na jasną ulicę',
         matchTokens: ['razem', 'nim', 'szybko', 'wyszli', 'jasną', 'ulicę'],
-        leftTitle: 'Szybko wyszli na jasną ulicę (↗)',
+        leftTitle: 'Szybko wyszli na jasną ulicę',
         leftImg: 'assets/bazyliszek_s3/zywi_ludzie.jpg',
         hybridOverlaySvg: OVERLAY_S3_OUT_TO_BRIGHT_STREET,
-        vrimmelSpot: { x: 58, y: 50, radius: 15, label: 'Wyszli na jasną ulicę' }
+        vrimmelSpot: { x: 53, y: 76, radius: 15, label: 'Wyszli na jasną ulicę' }
     },
 
     // --- SÆTNING 5 (Line 4) ---
@@ -1214,7 +1282,7 @@ export const BAZYLISZEK_VISUAL_NODES = [
         leftTitle: 'Warszawa świętowała odwagę chłopca',
         leftImg: 'assets/bazyliszek_s3/swieto_rynek.jpg',
         hybridOverlaySvg: OVERLAY_S3_CELEBRATED_COURAGE,
-        vrimmelSpot: { x: 68, y: 60, radius: 16, label: 'Święto na rynku w Warszawie' }
+        vrimmelSpot: { x: 69, y: 31, radius: 16, label: 'Święto na rynku w Warszawie' }
     },
     {
         id: 'bz_s3_spiewali_i_klaskali',
@@ -1225,7 +1293,7 @@ export const BAZYLISZEK_VISUAL_NODES = [
         leftTitle: 'Wszyscy śpiewali i klaskali na rynku',
         leftImg: 'assets/bazyliszek_s3/swieto_rynek.jpg',
         hybridOverlaySvg: OVERLAY_S3_SANG_AND_CLAPPED,
-        vrimmelSpot: { x: 74, y: 66, radius: 15, label: 'Śpiewali i klaskali na rynku' }
+        vrimmelSpot: { x: 25, y: 65, radius: 15, label: 'Śpiewali i klaskali na rynku' }
     },
 
     // --- SÆTNING 6 (Line 5) ---
@@ -1235,10 +1303,10 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_SPARK,
         chipLabel: 'Ludzie zrozumieli, że strach można pokonać rozumem',
         matchTokens: ['ludzie', 'zrozumieli', 'że', 'strach', 'można', 'pokonać', 'rozumem'],
-        leftTitle: 'Strach można pokonać rozumem (→)',
+        leftTitle: 'Strach można pokonać rozumem',
         leftImg: 'assets/bazyliszek_s3/swieto_rynek.jpg',
         hybridOverlaySvg: OVERLAY_S3_DEFEAT_FEAR_WITH_MIND,
-        vrimmelSpot: { x: 66, y: 54, radius: 15, label: 'Pokonać strach rozumem' }
+        vrimmelSpot: { x: 53, y: 74, radius: 15, label: 'Pokonać strach rozumem' }
     },
     {
         id: 'bz_s3_nie_tylko_sila_mieczem',
@@ -1246,10 +1314,10 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_SHIELD,
         chipLabel: 'a nie tylko siłą i mieczem',
         matchTokens: ['nie', 'tylko', 'siłą', 'mieczem'],
-        leftTitle: 'Nie tylko siłą i mieczem (≠)',
+        leftTitle: 'Nie tylko siłą i mieczem',
         leftImg: 'assets/bazyliszek_s3/swieto_rynek.jpg',
         hybridOverlaySvg: OVERLAY_S3_NOT_ONLY_SWORD,
-        vrimmelSpot: { x: 70, y: 56, radius: 14, label: 'Nie tylko siłą i mieczem' }
+        vrimmelSpot: { x: 46, y: 74, radius: 15, label: 'Nie tylko siłą i mieczem' }
     },
 
     // --- SÆTNING 7 (Line 6) ---
@@ -1259,10 +1327,10 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_HOME,
         chipLabel: 'Od tego dnia ulica Krzywe Koło znów była wesoła',
         matchTokens: ['od', 'tego', 'dnia', 'ulica', 'krzywe', 'koło', 'znów', 'była', 'wesoła'],
-        leftTitle: 'Od tego dnia ulica znów była wesoła (→)',
+        leftTitle: 'Od tego dnia ulica znów była wesoła',
         leftImg: 'assets/bazyliszek_s3/ulica_dzieci.jpg',
         hybridOverlaySvg: OVERLAY_S3_FROM_THAT_DAY_HAPPY,
-        vrimmelSpot: { x: 80, y: 46, radius: 15, label: 'Wesoła ulica Krzywe Koło' }
+        vrimmelSpot: { x: 38, y: 45, radius: 15, label: 'Wesoła ulica Krzywe Koło' }
     },
     {
         id: 'bz_s3_glosna_pelna_dzieci',
@@ -1273,7 +1341,7 @@ export const BAZYLISZEK_VISUAL_NODES = [
         leftTitle: 'Głośna i pełna bawiących się dzieci',
         leftImg: 'assets/bazyliszek_s3/ulica_dzieci.jpg',
         hybridOverlaySvg: OVERLAY_S3_PLAYING_CHILDREN,
-        vrimmelSpot: { x: 82, y: 54, radius: 15, label: 'Bawiące się dzieci' }
+        vrimmelSpot: { x: 17, y: 80, radius: 15, label: 'Bawiące się dzieci' }
     },
 
     // --- SÆTNING 8 (Line 7) ---
@@ -1283,10 +1351,10 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_MIRROR,
         chipLabel: 'A wielkie lustro stało się w mieście symbolem',
         matchTokens: ['wielkie', 'lustro', 'stało', 'mieście', 'symbolem'],
-        leftTitle: 'Wielkie lustro stało się symbolem (→)',
+        leftTitle: 'Wielkie lustro stało się symbolem',
         leftImg: 'assets/bazyliszek_s3/znak_bazyliszka.jpg',
         hybridOverlaySvg: OVERLAY_S3_MIRROR_SYMBOL,
-        vrimmelSpot: { x: 88, y: 74, radius: 15, label: 'Wielkie lustro jako symbol' }
+        vrimmelSpot: { x: 46, y: 74, radius: 15, label: 'Wielkie lustro jako symbol' }
     },
     {
         id: 'bz_s3_madrosci_spokoju_odwagi',
@@ -1297,7 +1365,7 @@ export const BAZYLISZEK_VISUAL_NODES = [
         leftTitle: 'Mądrości, spokoju i odwagi',
         leftImg: 'assets/bazyliszek_s3/znak_bazyliszka.jpg',
         hybridOverlaySvg: OVERLAY_S3_WISDOM_PEACE_COURAGE,
-        vrimmelSpot: { x: 86, y: 78, radius: 15, label: 'Mądrość, spokój i odwaga' }
+        vrimmelSpot: { x: 53, y: 76, radius: 15, label: 'Mądrość, spokój i odwaga' }
     },
 
     // --- SÆTNING 9 (Line 8) ---
@@ -1307,10 +1375,10 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_CLOCK,
         chipLabel: 'Do dziś w starej Warszawie można zobaczyć znak bazyliszka',
         matchTokens: ['do', 'dziś', 'starej', 'warszawie', 'zobaczyć', 'znak'],
-        leftTitle: 'Do dziś można zobaczyć znak bazyliszka (→ •)',
+        leftTitle: 'Do dziś można zobaczyć znak bazyliszka',
         leftImg: 'assets/bazyliszek_s3/znak_bazyliszka.jpg',
         hybridOverlaySvg: OVERLAY_S3_SIGN_TODAY,
-        vrimmelSpot: { x: 92, y: 80, radius: 15, label: 'Znak bazyliszka do dziś' }
+        vrimmelSpot: { x: 82, y: 71, radius: 14, label: 'Znak bazyliszka do dziś' }
     },
     {
         id: 'bz_s3_przypomina_stara_legende',
@@ -1318,10 +1386,10 @@ export const BAZYLISZEK_VISUAL_NODES = [
         icon: ICON_BOOK,
         chipLabel: 'który przypomina tę starą legendę',
         matchTokens: ['który', 'przypomina', 'tę', 'starą', 'legendę'],
-        leftTitle: 'Który przypomina tę starą legendę (←)',
+        leftTitle: 'Który przypomina tę starą legendę',
         leftImg: 'assets/bazyliszek_s3/znak_bazyliszka.jpg',
         hybridOverlaySvg: OVERLAY_S3_REMINDS_OLD_LEGEND,
-        vrimmelSpot: { x: 90, y: 84, radius: 14, label: 'Przypomina starą legendę' }
+        vrimmelSpot: { x: 88, y: 83, radius: 14, label: 'Przypomina starą legendę' }
     }
 ];
 
@@ -1404,7 +1472,7 @@ function matchesAnyStem(word, stems) {
 
 export function findBazyliszekVisualNode(sectionIndex, token, lineIndex = -1) {
     if (!token || !token.text) return null;
-    const raw = token.text.toLowerCase().replace(/[»«.,!?;:—–()"„”]/g, '').trim();
+    const raw = token.text.toLowerCase().replace(/[»«.,!?;:\-–()"„”]/g, '').trim();
     if (!raw) return null;
 
     const pool = BAZYLISZEK_VISUAL_NODES.filter(n => n.scene === sectionIndex);

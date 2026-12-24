@@ -1,5 +1,5 @@
 /**
- * Legenda o Lechu, Czechu i Rusie — Polsk B2-C1 eventyr (lokal læseoplevelse på localhost)
+ * Legenda o Lechu, Czechu i Rusie - Polsk B2-C1 eventyr (lokal læseoplevelse på localhost)
  * Bygget efter @andersen-principperne: 100 % polsk læsning + 100 % Lag C funktionsopgaver.
  */
 
@@ -16,34 +16,34 @@ export const lechCzechRusStory = {
     "hasWimmelbilder": true,
     "quote": "»Gdybyśmy pozostali razem w jednym miejscu, żadne z naszych plemion nie rozwinęłoby własnych skrzydeł.«",
     "quoteEn": "»Gdybyśmy pozostali razem w jednym miejscu, żadne z naszych plemion nie rozwinęłoby własnych skrzydeł.«",
-    "teaser": "Læs det polske grundlæggelsessagn om de tre brødre og den hvide ørn på polsk B2–C1 uden oversættelse — med 3 vrimlebilleder, billedforklaringer, 108 B2–C1 grammatikopgaver, forståelsesspørgsmål, refleksion og 9 nutidspersoner.",
-    "teaserEn": "Read Poland’s founding legend of the three brothers and the white eagle at Polish B2–C1 without translation — with 3 Wimmelbilder, visual chunk explanations, 108 B2–C1 grammar tasks, comprehension questions, reflection, and 9 everyday characters.",
+    "teaser": "Læs det polske grundlæggelsessagn om de tre brødre og den hvide ørn på polsk B2–C1 uden oversættelse - med 3 vrimlebilleder, billedforklaringer, 108 B2–C1 grammatikopgaver, forståelsesspørgsmål, refleksion og 9 nutidspersoner.",
+    "teaserEn": "Read Poland’s founding legend of the three brothers and the white eagle at Polish B2–C1 without translation - with 3 Wimmelbilder, visual chunk explanations, 108 B2–C1 grammar tasks, comprehension questions, reflection, and 9 everyday characters.",
     "sections": [
         {
             "chapter": "Del 1: Wędrówka trzech braci",
             "chapterEn": "Del 1: Wędrówka trzech braci",
-            "vrimmelImage": "assets/lech_czech_rus_scene1.svg",
-            "audioText": "Przed wiekami trzej słowiańscy bracia — Lech, Czech i Rus — wędrowali ze swoimi plemionami przez rozległe, pierwotne puszcze oraz kręte rzeki rozciągającej się przed nimi krainy. Mimo że żyzna dolina przez długie lata zapewniała im obfite plony i bezpieczne schronienie, rosnące plemiona wkrótce przestały mieścić się w jej granicach. Skoro ziemia nie potrafiła już wyżywić wszystkich rodzin jednocześnie, bracia stanęli o świcie na wysokim rozstaju dróg, szukając mądrego rozwiązania. Lech, najstarszy spośród braci, spojrzał uważnie na horyzont i zauważył, że ich dotychczasowa siedziba stała się dla tak licznego ludu zbyt ciasna. »Gdybyśmy pozostali razem w jednym miejscu, żadne z naszych plemion nie rozwinęłoby własnych skrzydeł« — powiedział spokojnie Lech, zwracając się do Czecha i Rusa. Czech przytaknął z powagą, podkreślając, że dopóki zachowają wzajemny szacunek, odległość nigdy nie zniszczy łączących ich więzów krwi. Zanim jednak każdy z nich wyruszył w nieznane, bracia złożyli sobie uroczystą przysięgę pamięci, aby przyszłe pokolenia znały swoje wspólne korzenie. Rus objął braci na pożegnanie, przekonany, że prawdziwe braterstwo polega nie na ciągłym trwaniu obok siebie, lecz na odwadze dania sobie wolności. Tak oto trzy plemiona rozeszły się w różnych kierunkach: Rus skierował się na rozległy wschód, Czech ruszył na słoneczne południe, a Lech poprowadził swój lud ku północnemu zachodowi.",
+            "vrimmelImage": "assets/lech_czech_rus_scene1.jpg",
+            "audioText": "Przed wiekami trzej słowiańscy bracia - Lech, Czech i Rus - wędrowali ze swoimi plemionami przez rozległe, pierwotne puszcze oraz kręte rzeki rozciągającej się przed nimi krainy. Mimo że żyzna dolina przez długie lata zapewniała im obfite plony i bezpieczne schronienie, rosnące plemiona wkrótce przestały mieścić się w jej granicach. Skoro ziemia nie potrafiła już wyżywić wszystkich rodzin jednocześnie, bracia stanęli o świcie na wysokim rozstaju dróg, szukając mądrego rozwiązania. Lech, najstarszy spośród braci, spojrzał uważnie na horyzont i zauważył, że ich dotychczasowa siedziba stała się dla tak licznego ludu zbyt ciasna. »Gdybyśmy pozostali razem w jednym miejscu, żadne z naszych plemion nie rozwinęłoby własnych skrzydeł« - powiedział spokojnie Lech, zwracając się do Czecha i Rusa. Czech przytaknął z powagą, podkreślając, że dopóki zachowają wzajemny szacunek, odległość nigdy nie zniszczy łączących ich więzów krwi. Zanim jednak każdy z nich wyruszył w nieznane, bracia złożyli sobie uroczystą przysięgę pamięci, aby przyszłe pokolenia znały swoje wspólne korzenie. Rus objął braci na pożegnanie, przekonany, że prawdziwe braterstwo polega nie na ciągłym trwaniu obok siebie, lecz na odwadze dania sobie wolności. Tak oto trzy plemiona rozeszły się w różnych kierunkach: Rus skierował się na rozległy wschód, Czech ruszył na słoneczne południe, a Lech poprowadził swój lud ku północnemu zachodowi.",
             "hotspots": [
                 {
-                    "x": 42,
-                    "y": 54,
+                    "x": 55,
+                    "y": 67,
                     "type": "sub",
                     "word": "Lech",
                     "label": "Lech",
                     "info": "najstarszy brat na rozstaju dróg"
                 },
                 {
-                    "x": 52,
-                    "y": 58,
+                    "x": 60,
+                    "y": 64,
                     "type": "sub",
                     "word": "Czech",
                     "label": "Czech",
                     "info": "brat zmierzający na południe"
                 },
                 {
-                    "x": 61,
-                    "y": 55,
+                    "x": 66,
+                    "y": 66,
                     "type": "sub",
                     "word": "Rus",
                     "label": "Rus",
@@ -51,39 +51,39 @@ export const lechCzechRusStory = {
                 },
                 {
                     "x": 16,
-                    "y": 28,
+                    "y": 22,
                     "type": "sub",
                     "word": "puszcze",
                     "label": "puszcze",
                     "info": "rozległe, pierwotne puszcze"
                 },
                 {
-                    "x": 24,
-                    "y": 66,
+                    "x": 71,
+                    "y": 45,
                     "type": "sub",
                     "word": "rzeki",
                     "label": "rzeki",
                     "info": "kręte rzeki dawnej krainy"
                 },
                 {
-                    "x": 34,
-                    "y": 38,
+                    "x": 84,
+                    "y": 34,
                     "type": "sub",
                     "word": "dolina",
                     "label": "dolina",
                     "info": "żyzna dolina przodków"
                 },
                 {
-                    "x": 49,
-                    "y": 74,
+                    "x": 54,
+                    "y": 83,
                     "type": "sub",
                     "word": "rozstaj",
                     "label": "rozstaj",
                     "info": "wysoki rozstaj trzech dróg"
                 },
                 {
-                    "x": 19,
-                    "y": 80,
+                    "x": 14,
+                    "y": 46,
                     "type": "sub",
                     "word": "plemiona",
                     "label": "plemiona",
@@ -91,15 +91,15 @@ export const lechCzechRusStory = {
                 },
                 {
                     "x": 78,
-                    "y": 22,
+                    "y": 18,
                     "type": "sub",
                     "word": "horyzont",
                     "label": "horyzont",
                     "info": "daleki horyzont o świcie"
                 },
                 {
-                    "x": 80,
-                    "y": 72,
+                    "x": 17,
+                    "y": 68,
                     "type": "sub",
                     "word": "wozy",
                     "label": "wozy",
@@ -109,7 +109,7 @@ export const lechCzechRusStory = {
             "dialogue": [
                 {
                     "speaker": "Fortæller",
-                    "audioText": "Przed wiekami trzej słowiańscy bracia — Lech, Czech i Rus — wędrowali ze swoimi plemionami przez rozległe, pierwotne puszcze oraz kręte rzeki rozciągającej się przed nimi krainy.",
+                    "audioText": "Przed wiekami trzej słowiańscy bracia - Lech, Czech i Rus - wędrowali ze swoimi plemionami przez rozległe, pierwotne puszcze oraz kręte rzeki rozciągającej się przed nimi krainy.",
                     "tokens": [
                         {
                             "text": "Przed",
@@ -152,7 +152,7 @@ export const lechCzechRusStory = {
                             "plNoun": "mask"
                         },
                         {
-                            "text": " — ",
+                            "text": " - ",
                             "type": "plain"
                         },
                         {
@@ -188,7 +188,7 @@ export const lechCzechRusStory = {
                             "plNoun": "mask"
                         },
                         {
-                            "text": " — ",
+                            "text": " - ",
                             "type": "plain"
                         },
                         {
@@ -923,7 +923,7 @@ export const lechCzechRusStory = {
                 },
                 {
                     "speaker": "Fortæller",
-                    "audioText": "»Gdybyśmy pozostali razem w jednym miejscu, żadne z naszych plemion nie rozwinęłoby własnych skrzydeł« — powiedział spokojnie Lech, zwracając się do Czecha i Rusa.",
+                    "audioText": "»Gdybyśmy pozostali razem w jednym miejscu, żadne z naszych plemion nie rozwinęłoby własnych skrzydeł« - powiedział spokojnie Lech, zwracając się do Czecha i Rusa.",
                     "tokens": [
                         {
                             "text": "»",
@@ -1048,7 +1048,7 @@ export const lechCzechRusStory = {
                             "plNoun": "kasus"
                         },
                         {
-                            "text": "« — ",
+                            "text": "« - ",
                             "type": "plain"
                         },
                         {
@@ -2067,7 +2067,7 @@ export const lechCzechRusStory = {
                         {
                             "id": "lcr_s1_d9",
                             "line": 8,
-                            "prompt": "Na czym — według przekonania Rusa podczas pożegnania — polega prawdziwe braterstwo?",
+                            "prompt": "Na czym - według przekonania Rusa podczas pożegnania - polega prawdziwe braterstwo?",
                             "promptEn": "Hvad består **prawdziwe braterstwo** ifølge **Rus**' overbevisning i, da brødrene tager afsked?",
                             "options": [
                                 "Nie na ciągłym trwaniu obok siebie, lecz na odwadze dania sobie wolności",
@@ -2194,8 +2194,8 @@ export const lechCzechRusStory = {
                             "id": "lcr_s1_s5",
                             "line": 3,
                             "diagramFocus": "kasus",
-                            "prompt": "Porównaj parę zdań: »Ziemia potrafiła wyżywić **wszystkie rodziny**« (biernik) vs »Ziemia **nie** potrafiła już wyżywić **wszystkich rodzin**« (dopełniacz) — podobnie »Michał ma **nowe mieszkanie**« vs »Michał **nie** ma **nowego mieszkania**«. Co wnosi dopełniacz w zdaniu przeczącym?",
-                            "promptEn": "Sammenlign »wyżywić **wszystkie rodziny**« (akkusativ) med »**nie** wyżywić **wszystkich rodzin**« (genitiv) — og »Michał ma **nowe mieszkanie**« med »**nie** ma **nowego mieszkania**«. Hvad signalerer genitiven i den nægtende sætning?",
+                            "prompt": "Porównaj parę zdań: »Ziemia potrafiła wyżywić **wszystkie rodziny**« (biernik) vs »Ziemia **nie** potrafiła już wyżywić **wszystkich rodzin**« (dopełniacz) - podobnie »Michał ma **nowe mieszkanie**« vs »Michał **nie** ma **nowego mieszkania**«. Co wnosi dopełniacz w zdaniu przeczącym?",
+                            "promptEn": "Sammenlign »wyżywić **wszystkie rodziny**« (akkusativ) med »**nie** wyżywić **wszystkich rodzin**« (genitiv) - og »Michał ma **nowe mieszkanie**« med »**nie** ma **nowego mieszkania**«. Hvad signalerer genitiven i den nægtende sætning?",
                             "options": [
                                 "Sygnalizuje brak, nieobecność lub niespełnienie czynności wobec obiektu (dopełniacz zaprzeczenia)",
                                 "Wskazuje, że obiekt należy do kogoś innego niż podmiot zdania",
@@ -2253,7 +2253,7 @@ export const lechCzechRusStory = {
                                 "Den begrænser sætningens betydning udelukkende til fortiden"
                             ],
                             "correct": 0,
-                            "explanation": "Rzeczowniki odczasownikowe rodzaju nijakiego (**trwanie**, **danie**) kondensują proces w abstrakcyjną zasadę — typowy zabieg w polszczyźnie B2–C1 (eseje, przemówienia, definicje).",
+                            "explanation": "Rzeczowniki odczasownikowe rodzaju nijakiego (**trwanie**, **danie**) kondensują proces w abstrakcyjną zasadę - typowy zabieg w polszczyźnie B2–C1 (eseje, przemówienia, definicje).",
                             "explanationEn": "Verbalsubstantiver i intetkøn (**trwanie** = vedbliven, **danie** = det at give) komprimerer handlinger til abstrakte principper, typisk for formelt og reflekterende B2–C1-polsk."
                         },
                         {
@@ -2307,7 +2307,7 @@ export const lechCzechRusStory = {
                                 "Jakub codziennie mija nowe osiedle w drodze do swojej firmy."
                             ],
                             "correct": 0,
-                            "explanation": "Czasownik **szukać** wymaga dopełniacza (**spokojnego mieszkania**), ponieważ obiekt nie znajduje się jeszcze w posiadaniu podmiotu — w przeciwieństwie do biernika przy **kupić**, **zaprojektować** czy **mijać**.",
+                            "explanation": "Czasownik **szukać** wymaga dopełniacza (**spokojnego mieszkania**), ponieważ obiekt nie znajduje się jeszcze w posiadaniu podmiotu - w przeciwieństwie do biernika przy **kupić**, **zaprojektować** czy **mijać**.",
                             "explanationEn": "**szukać** (søge) styrer genitiv (**spokojnego mieszkania** = en rolig lejlighed), fordi objektet endnu ikke er fundet eller opnået."
                         },
                         {
@@ -2441,7 +2441,7 @@ export const lechCzechRusStory = {
                                 "Fordi det får sætningen til at lyde mere gammeldags"
                             ],
                             "correct": 0,
-                            "explanation": "Czasowniki fazowe (**zacząć**, **przestać**, **kontynuować**) wyznaczają początek, koniec lub trwanie procesu — dlatego semantycznie łączą się wyłącznie z bezokolicznikiem niedokonanym (**mieścić się**, **dojeżdżać**).",
+                            "explanation": "Czasowniki fazowe (**zacząć**, **przestać**, **kontynuować**) wyznaczają początek, koniec lub trwanie procesu - dlatego semantycznie łączą się wyłącznie z bezokolicznikiem niedokonanym (**mieścić się**, **dojeżdżać**).",
                             "explanationEn": "Faseverber som **przestać** (holde op med) kræver en igangværende proces eller tilstand og derfor imperfektiv infinitiv (**mieścić się** = kunne rummes, **dojeżdżać** = pendle)."
                         },
                         {
@@ -2592,7 +2592,7 @@ export const lechCzechRusStory = {
                             "id": "lcr_s1_adj2",
                             "line": 4,
                             "diagramFocus": "fem",
-                            "prompt": "Porównaj dwa opisy przestrzeni: »siedziba stała się **zbyt ciasna**« (zdanie 4) vs »siedziba była **bardzo ciasna**« — podobnie u Karoliny: »mieszkanie okazało się **zbyt małe**« vs »mieszkanie było **bardzo małe**«. Co zmienia słowo **zbyt** zamiast **bardzo**?",
+                            "prompt": "Porównaj dwa opisy przestrzeni: »siedziba stała się **zbyt ciasna**« (zdanie 4) vs »siedziba była **bardzo ciasna**« - podobnie u Karoliny: »mieszkanie okazało się **zbyt małe**« vs »mieszkanie było **bardzo małe**«. Co zmienia słowo **zbyt** zamiast **bardzo**?",
                             "promptEn": "Sammenlign »**zbyt ciasna**« / »**zbyt małe**« med »**bardzo ciasna**« / »**bardzo małe**«. Hvad ændrer **zbyt** i stedet for **bardzo** ved betydningen?",
                             "options": [
                                 "»Zbyt« sygnalizuje przekroczenie granicy akceptowalności, które wymusza zmianę, podczas gdy »bardzo« jedynie wzmacnia opis bez oceny skutku",
@@ -2607,7 +2607,7 @@ export const lechCzechRusStory = {
                                 "Begge ord er helt synonyme og ændrer ikke beslutningens logik"
                             ],
                             "correct": 0,
-                            "explanation": "**zbyt + przymiotnik** (**zbyt ciasna**, **zbyt małe**) ocenia cechę jako *nadmierną* w stosunku do potrzeb — dlatego bezpośrednio uzasadnia wyprowadzkę lub zmianę.",
+                            "explanation": "**zbyt + przymiotnik** (**zbyt ciasna**, **zbyt małe**) ocenia cechę jako *nadmierną* w stosunku do potrzeb - dlatego bezpośrednio uzasadnia wyprowadzkę lub zmianę.",
                             "explanationEn": "**zbyt** (alt for) i **zbyt ciasna** (for trang) markerer, at grænsen er overskredet, så handling er nødvendig, i modsætning til det neutrale **bardzo** (meget)."
                         },
                         {
@@ -2629,7 +2629,7 @@ export const lechCzechRusStory = {
                                 "Det ændrer substantivets køn til maskulin-personlig"
                             ],
                             "correct": 0,
-                            "explanation": "Imiesłów przymiotnikowy czynny (**rosnące**) zachowuje dynamikę czasownika *rosnąć*: plemiona (i koszty) nie są tylko duże — one nadal się powiększają.",
+                            "explanation": "Imiesłów przymiotnikowy czynny (**rosnące**) zachowuje dynamikę czasownika *rosnąć*: plemiona (i koszty) nie są tylko duże - one nadal się powiększają.",
                             "explanationEn": "Aktivt adjektivparticipium **rosnące** (voksende) bevarer verbets dynamik og viser en fortsat stigning frem for en fast tilstand (**duże** = store)."
                         },
                         {
@@ -2674,7 +2674,7 @@ export const lechCzechRusStory = {
                             ],
                             "correct": 0,
                             "explanation": "Imiesłów bierny **przekonany** oznacza *mający wewnętrzne przekonanie* (ktoś sam w coś wierzy), natomiast czynny **przekonujący** znaczy *trafiający do innych argumentami*.",
-                            "explanationEn": "**przekonany** (overbevist — indre vished) står skarpt over for **przekonujący** (overbevisende — virker stærkt på andre)."
+                            "explanationEn": "**przekonany** (overbevist - indre vished) står skarpt over for **przekonujący** (overbevisende - virker stærkt på andre)."
                         },
                         {
                             "id": "lcr_s1_adj6",
@@ -2695,7 +2695,7 @@ export const lechCzechRusStory = {
                                 "Det henviser udelukkende til fremtidsplaner"
                             ],
                             "correct": 0,
-                            "explanation": "**dotychczasowy** (od *do tej pory*) precyzyjnie zaznacza granicę między tym, co trwało aż do teraz, a nowym etapem — w przeciwieństwie do wieloznacznego **stary**.",
+                            "explanation": "**dotychczasowy** (od *do tej pory*) precyzyjnie zaznacza granicę między tym, co trwało aż do teraz, a nowym etapem - w przeciwieństwie do wieloznacznego **stary**.",
                             "explanationEn": "**dotychczasowa siedziba** (den hidtidige boplads) markerer neutralt overgangen fra *indtil nu* til et nyt kapitel, uden den negative biklang i **stary** (gammel)."
                         },
                         {
@@ -2740,14 +2740,14 @@ export const lechCzechRusStory = {
                             ],
                             "correct": 0,
                             "explanation": "Kontrast **własne skrzydła** (autonomia, samodzielność) vs **wspólne korzenie** (jedność pochodzenia) streszcza główną ideę legendy.",
-                            "explanationEn": "**własne skrzydła** (egne vinger — selvstændighed) kontrasteres med **wspólne korzenie** (fælles rødder — delt oprindelse)."
+                            "explanationEn": "**własne skrzydła** (egne vinger - selvstændighed) kontrasteres med **wspólne korzenie** (fælles rødder - delt oprindelse)."
                         },
                         {
                             "id": "lcr_s1_adj9",
                             "line": 4,
                             "diagramFocus": "grad",
-                            "prompt": "Które zdanie współczesne pokazuje — tak jak **zbyt ciasna** w zdaniu 4 — że pewna cecha przekroczyła granicę i wymusza konkretną zmianę, a nie tylko stwierdza wysoki stopień cechy?",
-                            "promptEn": "Hvilken moderne sætning viser — ligesom **zbyt ciasna** i sætning 4 — at en egenskab har overskredet en grænse og kræver forandring, frem for blot at konstatere en høj grad?",
+                            "prompt": "Które zdanie współczesne pokazuje - tak jak **zbyt ciasna** w zdaniu 4 - że pewna cecha przekroczyła granicę i wymusza konkretną zmianę, a nie tylko stwierdza wysoki stopień cechy?",
+                            "promptEn": "Hvilken moderne sætning viser - ligesom **zbyt ciasna** i sætning 4 - at en egenskab har overskredet en grænse og kræver forandring, frem for blot at konstatere en høj grad?",
                             "options": [
                                 "Codzienne dojazdy stały się dla Weroniki zbyt męczące, dlatego zaczęła szukać mieszkania bliżej pracy.",
                                 "Codzienne dojazdy były dla Weroniki bardzo długie, ale lubiła słuchać wtedy audiobooków.",
@@ -2905,7 +2905,7 @@ export const lechCzechRusStory = {
                                 "Begge adverbier peger på vrede og manglende selvkontrol"
                             ],
                             "correct": 0,
-                            "explanation": "Przysłówek **spokojnie** pokazuje, że rozstanie braci nie wynika z kłótni, lecz z dojrzałej refleksji — w przeciwieństwie do twardego, nieustępliwego **stanowczo**.",
+                            "explanation": "Przysłówek **spokojnie** pokazuje, że rozstanie braci nie wynika z kłótni, lecz z dojrzałej refleksji - w przeciwieństwie do twardego, nieustępliwego **stanowczo**.",
                             "explanationEn": "**spokojnie** (roligt) viser moden ro og afspænding, mens **stanowczo** (bestemt/fast) signalerer en ufravigelig beslutning."
                         },
                         {
@@ -2928,7 +2928,7 @@ export const lechCzechRusStory = {
                             ],
                             "correct": 0,
                             "explanation": "W polszczyźnie **nigdy** obowiązkowo współwystępuje z **nie** i tworzy kategoryczne zaprzeczenie bez wyjątków, w przeciwieństwie do stopniowalnego **rzadko**.",
-                            "explanationEn": "**nigdy nie** (aldrig — obligatorisk dobbeltnægtelse på polsk) udelukker hændelsen fuldstændigt, mens **rzadko** (sjældent) tillader undtagelser."
+                            "explanationEn": "**nigdy nie** (aldrig - obligatorisk dobbeltnægtelse på polsk) udelukker hændelsen fuldstændigt, mens **rzadko** (sjældent) tillader undtagelser."
                         },
                         {
                             "id": "lcr_s1_adv7",
@@ -2971,15 +2971,15 @@ export const lechCzechRusStory = {
                                 "Det betyder, at begivenhederne i sætning 9 skete før sætning 1"
                             ],
                             "correct": 0,
-                            "explanation": "**Tak oto** to literacki wskaźnik nawiązania o funkcji podsumowującej — sygnalizuje finał rozdziału i przekuwa decyzję braci w historyczny fakt.",
+                            "explanation": "**Tak oto** to literacki wskaźnik nawiązania o funkcji podsumowującej - sygnalizuje finał rozdziału i przekuwa decyzję braci w historyczny fakt.",
                             "explanationEn": "**Tak oto** (således / og sådan gik det til, at) fungerer som en højtidelig, opsummerende markør, der afrunder kapitlet."
                         },
                         {
                             "id": "lcr_s1_adv9",
                             "line": 3,
                             "diagramFocus": "tid",
-                            "prompt": "Które z poniższych zdań wyraża — tak jak »ziemia **nie potrafiła już** wyżywić« — że dawny stan **definitywnie się zakończył**, a nie że coś dopiero ma nastąpić?",
-                            "promptEn": "Hvilken sætning udtrykker — ligesom »ziemia **nie potrafiła już** wyżywić« — at en tidligere tilstand **er ophørt**, og ikke at noget endnu ikke er begyndt?",
+                            "prompt": "Które z poniższych zdań wyraża - tak jak »ziemia **nie potrafiła już** wyżywić« - że dawny stan **definitywnie się zakończył**, a nie że coś dopiero ma nastąpić?",
+                            "promptEn": "Hvilken sætning udtrykker - ligesom »ziemia **nie potrafiła już** wyżywić« - at en tidligere tilstand **er ophørt**, og ikke at noget endnu ikke er begyndt?",
                             "options": [
                                 "Jakub nie pracuje już w tej korporacji, bo dwa miesiące temu założył własną pracownię.",
                                 "Jakub jeszcze nie pracuje w nowym biurze, ponieważ jego umowa zaczyna się w maju.",
@@ -3019,7 +3019,7 @@ export const lechCzechRusStory = {
                                 "Adam kupił mieszkanie blisko parku, aby móc codziennie biegać przed pracą."
                             ],
                             "correct": 0,
-                            "explanation": "**Zanim jednak** sygnalizuje ważny, ostrożny warunek wstępny, który powstrzymuje przed zbyt pochopnym krokiem — dokładnie tak jak przysięga braci przed wyruszeniem w drogę.",
+                            "explanation": "**Zanim jednak** sygnalizuje ważny, ostrożny warunek wstępny, który powstrzymuje przed zbyt pochopnym krokiem - dokładnie tak jak przysięga braci przed wyruszeniem w drogę.",
                             "explanationEn": "**Zanim jednak** (før ... dog / inden ... imidlertid) markerer et vigtigt mellemled eller forbehold før det næste skridt."
                         }
                     ]
@@ -3115,7 +3115,7 @@ export const lechCzechRusStory = {
                                 "Begge konjunktioner betyder, at ledsætningens handling aldrig fandt sted"
                             ],
                             "correct": 0,
-                            "explanation": "**Zanim A, B** znaczy *najpierw B, dopiero potem A*; zamiana na **Po tym, jak A, B** odwraca chronologię (najpierw A, potem B) — w przypadku umowy Łukasza całkowicie zmieniając sens rozsądnego działania.",
+                            "explanation": "**Zanim A, B** znaczy *najpierw B, dopiero potem A*; zamiana na **Po tym, jak A, B** odwraca chronologię (najpierw A, potem B) - w przypadku umowy Łukasza całkowicie zmieniając sens rozsądnego działania.",
                             "explanationEn": "**zanim** (før/inden) sætter hovedsætningens handling først i tid, mens **po tym, jak** (efter at) vender kronologien om."
                         },
                         {
@@ -3203,15 +3203,15 @@ export const lechCzechRusStory = {
                                 "Det bruges udelukkende til at forbinde verber i fremtid"
                             ],
                             "correct": 0,
-                            "explanation": "**oraz** jest spójnikiem łącznym o staranniejszym, pisanym rejestrze — łączy dwa równorzędne składniki (*i jedno, i drugie*), unikając monotonnego powtórzenia **i**.",
+                            "explanation": "**oraz** jest spójnikiem łącznym o staranniejszym, pisanym rejestrze - łączy dwa równorzędne składniki (*i jedno, i drugie*), unikając monotonnego powtórzenia **i**.",
                             "explanationEn": "**oraz** (samt / og) er en formel tilføjelseskonjunktion, der samler begge led uden gentagelse af **i**, i modsætning til **albo** (eller)."
                         },
                         {
                             "id": "lcr_s1_c9",
                             "line": 3,
                             "diagramFocus": "aarsag",
-                            "prompt": "Które z poniższych zdań używa spójnika **skoro** — tak jak w zdaniu 3 — aby wyciągnąć logiczny wniosek z już uznanego faktu?",
-                            "promptEn": "Hvilken sætning bruger **skoro** — ligesom i sætning 3 — til at drage en logisk konklusion ud fra en allerede anerkendt kendsgerning?",
+                            "prompt": "Które z poniższych zdań używa spójnika **skoro** - tak jak w zdaniu 3 - aby wyciągnąć logiczny wniosek z już uznanego faktu?",
+                            "promptEn": "Hvilken sætning bruger **skoro** - ligesom i sætning 3 - til at drage en logisk konklusion ud fra en allerede anerkendt kendsgerning?",
                             "options": [
                                 "Skoro dotychczasowy kontrakt Adama wygasa w czerwcu, warto już teraz rozpocząć rozmowy z nową firmą.",
                                 "Mimo że kontrakt Adama wygasa w czerwcu, nie zaczął jeszcze szukać nowej pracy.",
@@ -3226,8 +3226,8 @@ export const lechCzechRusStory = {
                             "id": "lcr_s1_c10",
                             "line": 6,
                             "diagramFocus": "tid",
-                            "prompt": "Które zdanie współczesne używa spójnika **dopóki** — tak jak w słowach Czecha w zdaniu 6 — aby określić **trwały warunek chroniący relację lub porozumienie w czasie**?",
-                            "promptEn": "Hvilken moderne sætning bruger **dopóki** — ligesom i Czechs ord i sætning 6 — til at opstille en **vedvarende betingelse, der beskytter en relation over tid**?",
+                            "prompt": "Które zdanie współczesne używa spójnika **dopóki** - tak jak w słowach Czecha w zdaniu 6 - aby określić **trwały warunek chroniący relację lub porozumienie w czasie**?",
+                            "promptEn": "Hvilken moderne sætning bruger **dopóki** - ligesom i Czechs ord i sætning 6 - til at opstille en **vedvarende betingelse, der beskytter en relation over tid**?",
                             "options": [
                                 "Dopóki Karolina i Michał otwarcie rozmawiają o swoich planach, różne godziny pracy nie stanowią dla nich problemu.",
                                 "Zanim Karolina i Michał zamieszkali razem, przez rok pracowali w dwóch różnych miastach.",
@@ -3235,15 +3235,15 @@ export const lechCzechRusStory = {
                                 "Mimo że Karolina i Michał mieszkają daleko od centrum, chętnie zapraszają znajomych."
                             ],
                             "correct": 0,
-                            "explanation": "**Dopóki... otwarcie rozmawiają...** wyznacza ciągły warunek czasowy, od którego zależy trwałość harmonii — analogicznie do **dopóki zachowają wzajemny szacunek**.",
+                            "explanation": "**Dopóki... otwarcie rozmawiają...** wyznacza ciągły warunek czasowy, od którego zależy trwałość harmonii - analogicznie do **dopóki zachowają wzajemny szacunek**.",
                             "explanationEn": "**Dopóki** (så længe) fastlægger den vedvarende betingelse, der sikrer, at forskellige arbejdstider ikke skaber problemer."
                         },
                         {
                             "id": "lcr_s1_c11",
                             "line": 8,
                             "diagramFocus": "modsaetning",
-                            "prompt": "Które zdanie współczesne używa konstrukcji **nie..., lecz...** — tak jak Rus w zdaniu 8 — aby **odrzucić powierzchowne rozumienie pojęcia i zastąpić je głębszym**?",
-                            "promptEn": "Hvilken moderne sætning bruger konstruktionen **nie..., lecz...** — ligesom Rus i sætning 8 — til at **afvise en overfladisk opfattelse og erstatte den med en dybere**?",
+                            "prompt": "Które zdanie współczesne używa konstrukcji **nie..., lecz...** - tak jak Rus w zdaniu 8 - aby **odrzucić powierzchowne rozumienie pojęcia i zastąpić je głębszym**?",
+                            "promptEn": "Hvilken moderne sætning bruger konstruktionen **nie..., lecz...** - ligesom Rus i sætning 8 - til at **afvise en overfladisk opfattelse og erstatte den med en dybere**?",
                             "options": [
                                 "Natalia uważa, że dojrzałe przywództwo polega nie na kontrolowaniu każdego kroku, lecz na dawaniu zespołowi zaufania.",
                                 "Natalia ceni w pracy zarówno jasne zasady, jak i dobrą atmosferę w zespole.",
@@ -3261,27 +3261,27 @@ export const lechCzechRusStory = {
         {
             "chapter": "Del 2: Biały orzeł o zachodzie słońca",
             "chapterEn": "Del 2: Biały orzeł o zachodzie słońca",
-            "vrimmelImage": "assets/lech_czech_rus_scene2.svg",
-            "audioText": "Przez wiele tygodni Lech wraz ze swoim plemieniem przemierzał mgliste równiny, gęste bory i ciche jeziora, nie tracąc nadziei na odnalezienie wymarzonej ojczyzny. Choć zmęczenie coraz bardziej dawało się we znaki zarówno wojownikom, jak i dzieciom, nikt nie kwestionował determinacji przywódcy. Pewnego ciepłego wieczoru, gdy słońce powoli chyliło się ku horyzontowi, wędrowcy dotarli do łagodnego, niezwykle żyznego wzgórza. Na jego szczycie wyrastał potężny, prastary dąb, którego rozłożysta korona zdawała się sięgać samego nieba. Podczas gdy wędrowcy rozbijali obóz u stóp drzewa, niebo za dębem zapłonęło intensywną, szkarłatną czerwienią zachodzącego słońca. Nagle z gałęzi dębu wzbił się w powietrze majestatyczny biały orzeł, który zatoczył szeroki krąg nad swoim gniazdem, jakby witał przybyszów z daleka. Uniósłszy głowę ku czerwonemu niebu, Lech zamarł z zachwytu, ponieważ biel rozpostartych skrzydeł odcinała się od purpurowej tarczy słońca z niezwykłą wyrazistością. »Ten królewski ptak wybrał to miejsce na swoje gniazdo, dzięki czemu wiemy, że nasza długa tułaczka właśnie dobiegła końca« — zawołał wzruszony Lech. Osiedliwszy się na tym wzgórzu, plemię odzyskało spokój i poczucie bezpieczeństwa, gdyż zrozumiało, że odnalazło wreszcie swój prawdziwy dom.",
+            "vrimmelImage": "assets/lech_czech_rus_scene2.jpg",
+            "audioText": "Przez wiele tygodni Lech wraz ze swoim plemieniem przemierzał mgliste równiny, gęste bory i ciche jeziora, nie tracąc nadziei na odnalezienie wymarzonej ojczyzny. Choć zmęczenie coraz bardziej dawało się we znaki zarówno wojownikom, jak i dzieciom, nikt nie kwestionował determinacji przywódcy. Pewnego ciepłego wieczoru, gdy słońce powoli chyliło się ku horyzontowi, wędrowcy dotarli do łagodnego, niezwykle żyznego wzgórza. Na jego szczycie wyrastał potężny, prastary dąb, którego rozłożysta korona zdawała się sięgać samego nieba. Podczas gdy wędrowcy rozbijali obóz u stóp drzewa, niebo za dębem zapłonęło intensywną, szkarłatną czerwienią zachodzącego słońca. Nagle z gałęzi dębu wzbił się w powietrze majestatyczny biały orzeł, który zatoczył szeroki krąg nad swoim gniazdem, jakby witał przybyszów z daleka. Uniósłszy głowę ku czerwonemu niebu, Lech zamarł z zachwytu, ponieważ biel rozpostartych skrzydeł odcinała się od purpurowej tarczy słońca z niezwykłą wyrazistością. »Ten królewski ptak wybrał to miejsce na swoje gniazdo, dzięki czemu wiemy, że nasza długa tułaczka właśnie dobiegła końca« - zawołał wzruszony Lech. Osiedliwszy się na tym wzgórzu, plemię odzyskało spokój i poczucie bezpieczeństwa, gdyż zrozumiało, że odnalazło wreszcie swój prawdziwy dom.",
             "hotspots": [
                 {
-                    "x": 56,
-                    "y": 24,
+                    "x": 55,
+                    "y": 19,
                     "type": "sub",
                     "word": "orzeł",
                     "label": "orzeł",
                     "info": "majestatyczny biały orzeł"
                 },
                 {
-                    "x": 52,
-                    "y": 40,
+                    "x": 71,
+                    "y": 33,
                     "type": "sub",
                     "word": "gniazdo",
                     "label": "gniazdo",
                     "info": "orle gniazdo w koronie dębu"
                 },
                 {
-                    "x": 50,
+                    "x": 70,
                     "y": 52,
                     "type": "sub",
                     "word": "dąb",
@@ -3289,47 +3289,47 @@ export const lechCzechRusStory = {
                     "info": "potężny, prastary dąb na wzgórzu"
                 },
                 {
-                    "x": 74,
-                    "y": 26,
+                    "x": 49,
+                    "y": 36,
                     "type": "sub",
                     "word": "słońce",
                     "label": "słońce",
                     "info": "szkarłatna tarcza zachodzącego słońca"
                 },
                 {
-                    "x": 48,
-                    "y": 68,
+                    "x": 54,
+                    "y": 67,
                     "type": "sub",
                     "word": "wzgórze",
                     "label": "wzgórze",
                     "info": "łagodne, żyzne wzgórze"
                 },
                 {
-                    "x": 34,
-                    "y": 66,
+                    "x": 33,
+                    "y": 71,
                     "type": "sub",
                     "word": "Lech",
                     "label": "Lech",
                     "info": "wzruszony Lech patrzący w niebo"
                 },
                 {
-                    "x": 26,
-                    "y": 78,
+                    "x": 58,
+                    "y": 84,
                     "type": "sub",
                     "word": "obóz",
                     "label": "obóz",
                     "info": "obóz wędrowców u stóp dębu"
                 },
                 {
-                    "x": 82,
-                    "y": 58,
+                    "x": 52,
+                    "y": 56,
                     "type": "sub",
                     "word": "jeziora",
                     "label": "jeziora",
                     "info": "ciche jeziora pośród równin"
                 },
                 {
-                    "x": 18,
+                    "x": 22,
                     "y": 48,
                     "type": "sub",
                     "word": "równiny",
@@ -3337,8 +3337,8 @@ export const lechCzechRusStory = {
                     "info": "mgliste równiny i gęste bory"
                 },
                 {
-                    "x": 63,
-                    "y": 21,
+                    "x": 60,
+                    "y": 14,
                     "type": "sub",
                     "word": "skrzydła",
                     "label": "skrzydła",
@@ -4578,7 +4578,7 @@ export const lechCzechRusStory = {
                 },
                 {
                     "speaker": "Fortæller",
-                    "audioText": "»Ten królewski ptak wybrał to miejsce na swoje gniazdo, dzięki czemu wiemy, że nasza długa tułaczka właśnie dobiegła końca« — zawołał wzruszony Lech.",
+                    "audioText": "»Ten królewski ptak wybrał to miejsce na swoje gniazdo, dzięki czemu wiemy, że nasza długa tułaczka właśnie dobiegła końca« - zawołał wzruszony Lech.",
                     "tokens": [
                         {
                             "text": "»",
@@ -4746,7 +4746,7 @@ export const lechCzechRusStory = {
                             "plNoun": "kasus"
                         },
                         {
-                            "text": "« — ",
+                            "text": "« - ",
                             "type": "plain"
                         },
                         {
@@ -5505,7 +5505,7 @@ export const lechCzechRusStory = {
                             ],
                             "correct": 0,
                             "explanation": "W zdaniu **Przeczytawszy wiadomość, Jakub natychmiast zadzwonił** obie czynności wykonuje Jakub, a pierwsza kończy się przed drugą. Zdanie z **telefon zadzwonił** popełnia błąd różnych podmiotów.",
-                            "explanationEn": "**Przeczytawszy wiadomość, Jakub natychmiast zadzwonił** (efter at have læst beskeden ringede Jakub straks) overholder både rækkefølgen og kravet om samme subjekt — modsat fejlen med **telefon zadzwonił**."
+                            "explanationEn": "**Przeczytawszy wiadomość, Jakub natychmiast zadzwonił** (efter at have læst beskeden ringede Jakub straks) overholder både rækkefølgen og kravet om samme subjekt - modsat fejlen med **telefon zadzwonił**."
                         },
                         {
                             "id": "lcr_s2_v9",
@@ -5633,7 +5633,7 @@ export const lechCzechRusStory = {
                             ],
                             "correct": 0,
                             "explanation": "Przedrostek **pra-** (**prastary**, **pradawny**, **przodkowie**) przenosi znaczenie w sferę zamierzchłej przeszłości i szacunku, dlatego mówimy *prastary dąb*, ale nie *prastary rower*.",
-                            "explanationEn": "Præfikset **pra-** i **prastary** (ældgammel/urgammel) løfter ordet ind i et mytisk, højtideligt register og bruges om traditioner, skove og sagn — ikke om hverdagsting."
+                            "explanationEn": "Præfikset **pra-** i **prastary** (ældgammel/urgammel) løfter ordet ind i et mytisk, højtideligt register og bruges om traditioner, skove og sagn - ikke om hverdagsting."
                         },
                         {
                             "id": "lcr_s2_adj4",
@@ -5722,7 +5722,7 @@ export const lechCzechRusStory = {
                             "line": 8,
                             "diagramFocus": "masc",
                             "prompt": "W zdaniu 8 wyrażenie **królewski ptak** używa przymiotnika **królewski** przenośnie – nie jako własności króla, lecz jako synonimu dostojeństwa i wspaniałości. Które współczesne zdanie używa **królewski** w tym samym przenośnym znaczeniu?",
-                            "promptEn": "I sætning 8 bruger **królewski ptak** adjektivet **królewski** i overført betydning — ikke som kongens ejendom, men som udtryk for værdighed og pragt. Hvilken moderne sætning bruger **królewski** på samme overførte måde?",
+                            "promptEn": "I sætning 8 bruger **królewski ptak** adjektivet **królewski** i overført betydning - ikke som kongens ejendom, men som udtryk for værdighed og pragt. Hvilken moderne sætning bruger **królewski** på samme overførte måde?",
                             "options": [
                                 "Karolina przygotowała królewską ucztę z okazji rocznicy swoich rodziców.",
                                 "Zamek Królewski w Warszawie jest ważnym zabytkiem historycznym.",
@@ -5762,7 +5762,7 @@ export const lechCzechRusStory = {
                             "prompt": "W zdaniu 8 imiesłów **wzruszony** w **zawołał wzruszony Lech** opisuje stan emocjonalny mówiącego, a nie bierną czynność na przedmiocie. Które współczesne zdanie używa imiesłowu w tej samej funkcji stanu emocjonalnego?",
                             "promptEn": "I sætning 8 beskriver participiet **wzruszony** i **zawołał wzruszony Lech** talerens følelsesmæssige tilstand frem for en passiv handling på en genstand. Hvilken moderne sætning bruger et participium med samme funktion?",
                             "options": [
-                                "»Udało nam się!« — powiedziała wzruszona Natalia po ogłoszeniu wyników konkursu.",
+                                "»Udało nam się!« - powiedziała wzruszona Natalia po ogłoszeniu wyników konkursu.",
                                 "Ten list został napisany przez Natalię wczoraj wieczorem.",
                                 "Wszystkie okna w budynku były starannie zamknięte przed burzą.",
                                 "Stary most nad rzeką został odnowiony w zeszłym miesiącu."
@@ -6041,7 +6041,7 @@ export const lechCzechRusStory = {
                             ],
                             "correct": 0,
                             "explanation": "Spójnik przyzwalający **choć** buduje napięcie między trudnością (zmęczeniem) a wytrwałością (brakiem zwątpienia); zamiana na **ponieważ** odwróciłaby sens na nielogiczny.",
-                            "explanationEn": "**Choć** (selvom) markerer en indrømmelse — trætheden burde skabe tvivl, men gør det ikke — hvor **Ponieważ** (fordi) udtrykker årsag."
+                            "explanationEn": "**Choć** (selvom) markerer en indrømmelse - trætheden burde skabe tvivl, men gør det ikke - hvor **Ponieważ** (fordi) udtrykker årsag."
                         },
                         {
                             "id": "lcr_s2_c2",
@@ -6246,84 +6246,84 @@ export const lechCzechRusStory = {
         {
             "chapter": "Del 3: Gniezno i droga każdego z braci",
             "chapterEn": "Del 3: Gniezno i droga każdego z braci",
-            "vrimmelImage": "assets/lech_czech_rus_scene3.svg",
+            "vrimmelImage": "assets/lech_czech_rus_scene3.jpg",
             "audioText": "Wkrótce na wzgórzu wokół prastarego dębu powstał warowny gród, który Lech nazwał Gnieznem na pamiątkę orlego gniazda. Białego orła na czerwonym tle przywódca uczynił godłem swojego plemienia, aby ten szlachetny znak na zawsze przypominał o wieczorze spełnionej nadziei. Mieszkańcy wznieśli solidne drewniane wały oraz gościnne chaty, przekształcając dawny obóz w tętniącą życiem pierwszą stolicę młodego państwa. Tymczasem daleko na południu Czech osiedlił swój lud w malowniczych dolinach otoczonych łagodnymi górami, gdzie wyrosło jego własne, kwitnące królestwo. Z kolei Rus, dotarłszy na bezkresne wschodnie równiny, założył rozległą krainę nad szerokimi rzekami, które stały się głównymi szlakami handlowymi. Chociaż braci dzieliły setki kilometrów, a ich języki i zwyczaje stopniowo nabierały odrębnego charakteru, nigdy nie zapomnieli o wspólnym początku. Z czasem ich dawna przysięga stała się cennym dziedzictwem, przypominającym kolejnym pokoleniom, że bliskość nie wymaga życia pod jednym dachem. Legenda o Lechu, Czechu i Rusie pokazuje bowiem, iż prawdziwe pokrewieństwo polega na szacunku dla prawa każdego człowieka do wyboru własnej drogi. Do dziś biały orzeł w koronie na czerwonej tarczy pozostaje godłem Polski, łącząc współczesność z dawną opowieścią o odwadze, wolności oraz wspólnocie.",
             "hotspots": [
                 {
-                    "x": 48,
-                    "y": 48,
+                    "x": 62,
+                    "y": 34,
                     "type": "sub",
                     "word": "Gniezno",
                     "label": "Gniezno",
                     "info": "warowny gród Gniezno na wzgórzu"
                 },
                 {
-                    "x": 42,
-                    "y": 62,
+                    "x": 33,
+                    "y": 52,
                     "type": "sub",
                     "word": "wały",
                     "label": "wały",
                     "info": "solidne drewniane wały obronne"
                 },
                 {
-                    "x": 54,
-                    "y": 58,
+                    "x": 51,
+                    "y": 35,
                     "type": "sub",
                     "word": "chaty",
                     "label": "chaty",
                     "info": "gościnne drewniane chaty grodu"
                 },
                 {
-                    "x": 50,
-                    "y": 22,
+                    "x": 46,
+                    "y": 51,
                     "type": "sub",
                     "word": "godło",
                     "label": "godło",
                     "info": "biały orzeł na czerwonym tle"
                 },
                 {
-                    "x": 62,
-                    "y": 44,
+                    "x": 72,
+                    "y": 24,
                     "type": "sub",
                     "word": "dąb",
                     "label": "dąb",
                     "info": "prastary dąb w sercu grodu"
                 },
                 {
-                    "x": 18,
-                    "y": 74,
+                    "x": 22,
+                    "y": 25,
                     "type": "sub",
                     "word": "doliny",
                     "label": "doliny",
                     "info": "malownicze południowe doliny Czecha"
                 },
                 {
-                    "x": 14,
-                    "y": 56,
+                    "x": 19,
+                    "y": 14,
                     "type": "sub",
                     "word": "góry",
                     "label": "góry",
                     "info": "łagodne góry wokół królestwa Czecha"
                 },
                 {
-                    "x": 84,
-                    "y": 60,
+                    "x": 90,
+                    "y": 74,
                     "type": "sub",
                     "word": "równiny",
                     "label": "równiny",
                     "info": "bezkresne wschodnie równiny Rusa"
                 },
                 {
-                    "x": 80,
-                    "y": 76,
+                    "x": 83,
+                    "y": 71,
                     "type": "sub",
                     "word": "rzeki",
                     "label": "rzeki",
-                    "info": "szerokie rzeki — szlaki handlowe"
+                    "info": "szerokie rzeki - szlaki handlowe"
                 },
                 {
-                    "x": 34,
-                    "y": 78,
+                    "x": 41,
+                    "y": 75,
                     "type": "sub",
                     "word": "mieszkańcy",
                     "label": "mieszkańcy",
@@ -7986,10 +7986,10 @@ export const lechCzechRusStory = {
                             "prompt": "Jak Lech nazwał warowny gród zbudowany wokół prastarego dębu i dlaczego?",
                             "promptEn": "Hvad kaldte **Lech** den befæstede borg omkring egen i sætning 1, og hvorfor?",
                             "options": [
-                                "Gniezno — na pamiątkę orlego gniazda",
-                                "Dębowo — od nazwy starego drzewa",
-                                "Warszawa — na pamiątkę szerokiej rzeki",
-                                "Kraków — na cześć swoich dwóch braci"
+                                "Gniezno - na pamiątkę orlego gniazda",
+                                "Dębowo - od nazwy starego drzewa",
+                                "Warszawa - na pamiątkę szerokiej rzeki",
+                                "Kraków - na cześć swoich dwóch braci"
                             ],
                             "correct": 0,
                             "explanation": "Lech nazwał gród **Gnieznem na pamiątkę orlego gniazda**.",
@@ -8665,7 +8665,7 @@ export const lechCzechRusStory = {
                                 "Betyder, at hovedstaden kun eksisterede i én sæson"
                             ],
                             "correct": 0,
-                            "explanation": "Zwrot **tętniąca życiem** (imiesłów czynny od *tętnić*) ożywia opis miasta — odbiorca widzi ruch, handel i rozwój zamiast samej wielkości.",
+                            "explanation": "Zwrot **tętniąca życiem** (imiesłów czynny od *tętnić*) ożywia opis miasta - odbiorca widzi ruch, handel i rozwój zamiast samej wielkości.",
                             "explanationEn": "**tętniąca życiem** (sprudlende af liv) giver et sanseligt, dynamisk indtryk af aktivitet, hvor **duża** (stor) kun beskriver fysisk omfang."
                         },
                         {
@@ -8710,7 +8710,7 @@ export const lechCzechRusStory = {
                             ],
                             "correct": 0,
                             "explanation": "Metaforyczny imiesłów **kwitnące** (od *kwitnąć*) to częsty środek stylu B2–C1 oznaczający pełnię rozkwitu gospodarczego i kulturalnego.",
-                            "explanationEn": "**kwitnące królestwo** (et blomstrende kongerige) bruger naturmetaforen til at udtrykke trivsel og velstand — ligesom **kwitnąca gospodarka** (blomstrende økonomi)."
+                            "explanationEn": "**kwitnące królestwo** (et blomstrende kongerige) bruger naturmetaforen til at udtrykke trivsel og velstand - ligesom **kwitnąca gospodarka** (blomstrende økonomi)."
                         },
                         {
                             "id": "lcr_s3_adj6",
@@ -8731,7 +8731,7 @@ export const lechCzechRusStory = {
                                 "Er et eksakt synonym til ordet *dziwny* (mærkelig)"
                             ],
                             "correct": 0,
-                            "explanation": "**Odrębny** (samodzielny, wyodrębniony, mający własne cechy) jest precyzyjniejsze niż ogólne **inny** — świetnie oddaje rozwój pokrewnych języków słowiańskich.",
+                            "explanation": "**Odrębny** (samodzielny, wyodrębniony, mający własne cechy) jest precyzyjniejsze niż ogólne **inny** - świetnie oddaje rozwój pokrewnych języków słowiańskich.",
                             "explanationEn": "**odrębny** (særskilt/selvstændig) fremhæver en egen profil udgået fra fælles rødder, hvor **inny** blot betyder anderledes."
                         },
                         {
@@ -8791,7 +8791,7 @@ export const lechCzechRusStory = {
                                 "Magda przeczytała wczoraj długi, poruszający artykuł o architekturze."
                             ],
                             "correct": 0,
-                            "explanation": "W wyrażeniu **nowoczesny budynek mieszkalny** cecha oceniająca (**nowoczesny**) stoi przed rzeczownikiem, a klasyfikująca (**mieszkalny** — typ budynku) po nim.",
+                            "explanation": "W wyrażeniu **nowoczesny budynek mieszkalny** cecha oceniająca (**nowoczesny**) stoi przed rzeczownikiem, a klasyfikująca (**mieszkalny** - typ budynku) po nim.",
                             "explanationEn": "I **nowoczesny budynek mieszkalny** (moderne beboelsesbygning) står kvalitetsadjektivet foran, mens typeadjektivet **mieszkalny** står bagefter."
                         },
                         {
@@ -8897,8 +8897,8 @@ export const lechCzechRusStory = {
                                 "Begge former udtrykker rejseretning uden forskel"
                             ],
                             "correct": 0,
-                            "explanation": "W polszczyźnie rozróżniamy **gdzie?** (miejscownik: **daleko na południu** — osiedlił) oraz **dokąd?** (biernik: **daleko na południe** — ruszył).",
-                            "explanationEn": "**na południu** (mod syd — lokativ, *hvor?*) markerer et fast opholdssted, mens **na południe** (mod syd — akkusativ, *hvorhen?*) markerer retning."
+                            "explanation": "W polszczyźnie rozróżniamy **gdzie?** (miejscownik: **daleko na południu** - osiedlił) oraz **dokąd?** (biernik: **daleko na południe** - ruszył).",
+                            "explanationEn": "**na południu** (mod syd - lokativ, *hvor?*) markerer et fast opholdssted, mens **na południe** (mod syd - akkusativ, *hvorhen?*) markerer retning."
                         },
                         {
                             "id": "lcr_s3_adv4",
@@ -8963,7 +8963,7 @@ export const lechCzechRusStory = {
                                 "At begivenheden havde en præcis dato i kalenderen"
                             ],
                             "correct": 0,
-                            "explanation": "**Z czasem** sygnalizuje dojrzewanie sensu w perspektywie historycznej — coś nabiera rangi dziedzictwa dopiero po próbie czasu.",
+                            "explanation": "**Z czasem** sygnalizuje dojrzewanie sensu w perspektywie historycznej - coś nabiera rangi dziedzictwa dopiero po próbie czasu.",
                             "explanationEn": "**z czasem** (med tiden) viser, at værdien voksede frem gennem historien, ikke øjeblikkeligt (**od razu**)."
                         },
                         {
@@ -9056,7 +9056,7 @@ export const lechCzechRusStory = {
                             ],
                             "correct": 0,
                             "explanation": "Czasownik statyczny **mieszka** łączy się z miejscownikiem **daleko na północy** (*gdzie?*), a pozostałe zdania opisują ruch (*dokąd?* → biernik).",
-                            "explanationEn": "**mieszka daleko na północy** (bor langt mod nord — lokativ) angiver et fast sted, mens de andre sætninger udtrykker bevægelse (**na północ / na południe**)."
+                            "explanationEn": "**mieszka daleko na północy** (bor langt mod nord - lokativ) angiver et fast sted, mens de andre sætninger udtrykker bevægelse (**na północ / na południe**)."
                         }
                     ]
                 },
@@ -9196,7 +9196,7 @@ export const lechCzechRusStory = {
                             ],
                             "correct": 0,
                             "explanation": "**Bowiem** (nigdy na pierwszym miejscu w zdaniu!) oraz książkowe **iż** (zamiast *że*) budują podniosły, refleksyjny ton podsumowania legendy.",
-                            "explanationEn": "**bowiem** (nemlig / thi — altid inde i sætningen) og **iż** (at — formelt) giver en ophøjet, litterær afrunding i forhold til talesprogets **bo** og **że**."
+                            "explanationEn": "**bowiem** (nemlig / thi - altid inde i sætningen) og **iż** (at - formelt) giver en ophøjet, litterær afrunding i forhold til talesprogets **bo** og **że**."
                         },
                         {
                             "id": "lcr_s3_c7",
@@ -9246,8 +9246,8 @@ export const lechCzechRusStory = {
                             "id": "lcr_s3_c9",
                             "line": 6,
                             "diagramFocus": "modsaetning",
-                            "prompt": "Które zdanie wyraża **przyzwolenie** (oczekiwana przeszkoda nie powstrzymuje rezultatu — podobnie jak »Chociaż braci dzieliły setki kilometrów...« w zdaniu 6)?",
-                            "promptEn": "Hvilken polsk sætning udtrykker **indrømmelse** (en forventet hindring stopper ikke resultatet — ligesom i sætning 6)?",
+                            "prompt": "Które zdanie wyraża **przyzwolenie** (oczekiwana przeszkoda nie powstrzymuje rezultatu - podobnie jak »Chociaż braci dzieliły setki kilometrów...« w zdaniu 6)?",
+                            "promptEn": "Hvilken polsk sætning udtrykker **indrømmelse** (en forventet hindring stopper ikke resultatet - ligesom i sætning 6)?",
                             "options": [
                                 "Mimo że Karolina mieszka od lat w innym kraju, nadal regularnie spotyka się z dawnymi przyjaciółmi.",
                                 "Ponieważ Karolina mieszka daleko, rzadziej widuje się z dawnymi przyjaciółmi.",
@@ -9384,7 +9384,7 @@ export const lechCzechRusStory = {
                 "Nazwa Gniezno pochodzi od rzek Rusa, a czerwone tło od gór Czecha"
             ],
             "correctIndex": 0,
-            "explanation": "Lech nazwał warowny gród Gnieznem od orlego gniazda, a białego orła na czerwonym tle uczynił godłem swojego plemienia — do dziś pozostaje ono godłem Polski.",
+            "explanation": "Lech nazwał warowny gród Gnieznem od orlego gniazda, a białego orła na czerwonym tle uczynił godłem swojego plemienia - do dziś pozostaje ono godłem Polski.",
             "explanationEn": "Borgen fik navnet **Gniezno** efter ørnereden (**gniazdo**), og den hvide ørn på rød baggrund (**biały orzeł na czerwonym tle**) blev og forbliver Polens våbenskjold."
         },
         {
@@ -9392,7 +9392,7 @@ export const lechCzechRusStory = {
             "question": "Jak potoczyły się losy Czecha i Rusa po rozstaniu z Lechem?",
             "questionEn": "Hvordan gik det **Czech** og **Rus**, efter brødrene skiltes?",
             "options": [
-                "Czech założył kwitnące królestwo w południowych dolinach otoczonych górami, a Rus — rozległą krainę na wschodnich równinach nad szerokimi rzekami",
+                "Czech założył kwitnące królestwo w południowych dolinach otoczonych górami, a Rus - rozległą krainę na wschodnich równinach nad szerokimi rzekami",
                 "Obaj bracia wrócili do Gniezna, aby zamieszkać pod jednym dachem z Lechem",
                 "Czech osiedlił się na wschodnich równinach, a Rus w południowych dolinach"
             ],

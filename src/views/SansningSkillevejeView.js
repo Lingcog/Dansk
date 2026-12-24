@@ -328,6 +328,43 @@ const QUIZ_QUESTIONS = [
         ],
         correct: 'medmindre det',
         explanation: '"Medmindre" betyder allerede "hvis ikke", så "medmindre det begynder at øsregne" = "hvis det ikke begynder at øsregne".'
+    },
+    {
+        prompt: 'Du er i tvivl om et ja/nej-spørgsmål efter "ved ikke". Hvad bruger man på dansk?',
+        sentencePrefix: 'Jeg ved ikke,',
+        sentenceSuffix: 'bussen allerede er kørt.',
+        options: ['om', 'hvis', 'når', 'eller'],
+        correct: 'om',
+        explanation: 'Efter "ved ikke" står et skjult ja/nej-spørgsmål ("om bussen er kørt eller ej") — på dansk bruges altid "om", aldrig "hvis".'
+    },
+    {
+        prompt: 'Et indirekte ja/nej-spørgsmål efter "spurgte": Hvilket ord binder sætningen sammen?',
+        sentencePrefix: 'Hun spurgte mig,',
+        sentenceSuffix: 'jeg havde tid til en kop kaffe i morgen.',
+        options: ['hvis', 'om', 'fordi', 'medmindre'],
+        correct: 'om',
+        explanation: 'Når nogen spørger om noget, hvor svaret er ja eller nej, bruger dansk altid "om".'
+    },
+    {
+        prompt: 'Du beder en ven tjekke noget (ja eller nej). Hvilket ord passer?',
+        sentencePrefix: 'Kan du lige tjekke,',
+        sentenceSuffix: 'vinduet i køkkenet er lukket?',
+        options: ['hvis', 'når', 'om', 'derfor'],
+        correct: 'om',
+        explanation: 'Efter "tjekke" (og "undersøge / se efter") undersøger man ja eller nej ("om vinduet er lukket eller ej") → brug "om".'
+    },
+    {
+        prompt: 'Skarp kontrast mellem "om" (ja/nej-spørgsmål) og "hvis" (betingelse): Vælg den helt rigtige sætning:',
+        sentencePrefix: 'Find den rigtige sætning:',
+        sentenceSuffix: '',
+        options: [
+            'Jeg ved ikke, om det regner — men hvis det regner, tager vi toget.',
+            'Jeg ved ikke, hvis det regner — men om det regner, tager vi toget.',
+            'Jeg ved ikke, hvis det regner — men hvis det regner, tager vi toget.',
+            'Jeg ved ikke, om det regner — men om det regner, vi tager toget.'
+        ],
+        correct: 'Jeg ved ikke, om det regner — men hvis det regner, tager vi toget.',
+        explanation: '"ved ikke, om …" er et skjult ja/nej-spørgsmål, mens "hvis det regner, tager vi toget" er en betingelse (med V2-inversion efter kommaet).'
     }
 ];
 

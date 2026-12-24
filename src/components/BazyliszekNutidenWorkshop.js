@@ -912,7 +912,7 @@ export function renderBazyliszekNutidenWorkshop(container) {
                     <div class="bz-nt-badge">${ICONS.swap}<span>Fra eventyr til nutiden · ${BAZYLISZEK_NUTIDEN_TRACKS.length} personer</span></div>
                     <h2 class="bz-nt-title">Brug de polske ord fra Bazyliszek i nutiden</h2>
                     <p class="bz-nt-sub">
-                        Mørke kældre, spejle og legender fra Warszawa er skiftet ud med arbejde, bolig, transport, studie og hverdag — men verberne, adjektiverne, adverbierne og sammenhængsordene fra <em>Bazyliszek</em> er præcis de samme.
+                        Mørke kældre, spejle og legender fra Warszawa er skiftet ud med arbejde, bolig, transport, studie og hverdag - men verberne, adjektiverne, adverbierne og sammenhængsordene fra <em>Bazyliszek</em> er præcis de samme.
                     </p>
                 </div>
                 ${renderSupportToggleHtml()}
@@ -990,7 +990,7 @@ export function renderBazyliszekNutidenWorkshop(container) {
                     <div class="bz-nt-card-title">${track.titlePl}</div>
                     ${showSupportDa && track.titleDa ? `<div class="bz-nt-card-sub">${track.titleDa}</div>` : ''}
                 </div>
-                ${track.introImage ? `<div class="bz-nt-card-thumb"><img src="${track.introImage}" alt="${escapeHtml(track.person)} — ${escapeHtml(track.titlePl)}" loading="lazy" /></div>` : ''}
+                ${track.introImage ? `<div class="bz-nt-card-thumb"><img src="${track.introImage}" alt="${escapeHtml(track.person)} - ${escapeHtml(track.titlePl)}" loading="lazy" /></div>` : ''}
                 <div class="bz-nt-card-words">
                     ${(track.transferWords || []).map(w => `<span class="bz-nt-word-pill">${w}</span>`).join('')}
                 </div>
@@ -1036,7 +1036,7 @@ export function renderBazyliszekNutidenWorkshop(container) {
                 </div>
                 ${track.introImage ? `
                     <div class="bz-nt-intro-img-wrap">
-                        <img src="${track.introImage}" alt="${escapeHtml(track.person)} — ${escapeHtml(track.titlePl)}" class="bz-nt-intro-img" />
+                        <img src="${track.introImage}" alt="${escapeHtml(track.person)} - ${escapeHtml(track.titlePl)}" class="bz-nt-intro-img" />
                     </div>
                 ` : ''}
             </div>
@@ -1241,7 +1241,7 @@ export function renderBazyliszekNutidenWorkshop(container) {
 
             stage.querySelector('#bz-nt-check-builder').onclick = () => {
                 if (placed.includes(null)) {
-                    fbEl.innerHTML = `<div class="bz-nt-feedback err">Udfyld alle ${chunks.length} pladser først — klik på klodserne nedenfor.</div>`;
+                    fbEl.innerHTML = `<div class="bz-nt-feedback err">Udfyld alle ${chunks.length} pladser først - klik på klodserne nedenfor.</div>`;
                     return;
                 }
                 checkedState = placed.map((cIdx, sIdx) => cIdx === sIdx);
@@ -1269,7 +1269,7 @@ export function renderBazyliszekNutidenWorkshop(container) {
                         <div class="bz-nt-feedback err">
                             <div>
                                 ${okCount > 0 ? `<strong>${okCount} af ${chunks.length}</strong> pladser er allerede rigtige (låst i grønt). ` : ''}
-                                Kig på <strong>${errSlotLabel}</strong> — klik på en rød brik for at flytte den (bemærk farvekanten).
+                                Kig på <strong>${errSlotLabel}</strong> - klik på en rød brik for at flytte den (bemærk farvekanten).
                             </div>
                         </div>
                     `;

@@ -1668,10 +1668,11 @@ export function renderKonjunktionerView(container, navigateFn, extraData = {}) {
             { id: 'kontekst', label: '4. Kontekst-testen (8 opgaver)' }
         ],
         2: [
-            { id: 'vrimmel', label: '1. Vrimlebilledet: Årsag, betingelse og kontrast (fordi, selvom, hvis)' },
+            { id: 'vrimmel', label: '1. Vrimlebilledet: Årsag, betingelse og kontrast (fordi, selvom, hvis, om)' },
             { id: 'detektiv', label: '2. Konjunktions-detektiven (6 gåder)' },
             { id: 'builder', label: '3. Sætningsbyggeren og puslespillet' },
-            { id: 'kontekst', label: '4. Kontekst-testen (8 opgaver)' }
+            { id: 'kontekst', label: '4. Kontekst-testen (8 opgaver)' },
+            { id: 'hvis_om', label: '5. Hvis eller om? (10 opgaver)' }
         ],
         3: [
             { id: 'vrimmel', label: '1. Vrimlebilledet: Tid og rækkefølge (8 scener)' },
@@ -1717,6 +1718,8 @@ export function renderKonjunktionerView(container, navigateFn, extraData = {}) {
             renderTabBuilder(tabContent);
         } else if (tabId === 'kontekst') {
             renderTabKontekst(tabContent);
+        } else if (tabId === 'hvis_om') {
+            renderTabHvisOm(tabContent);
         } else if (tabId === 'tid') {
             renderTabTid(tabContent);
         } else if (tabId === 'aarsag') {
@@ -1739,7 +1742,7 @@ export function renderKonjunktionerView(container, navigateFn, extraData = {}) {
         if (activeFelt === 1) {
             return KONJUNKTIONER_DATA.filter(item => item.category === 'helsaetning');
         } else if (activeFelt === 2) {
-            return KONJUNKTIONER_DATA.filter(item => ['fordi', 'selvom', 'hvis'].includes(item.id));
+            return KONJUNKTIONER_DATA.filter(item => ['fordi', 'selvom', 'hvis', 'om'].includes(item.id));
         } else {
             return KONJUNKTIONER_DATA.filter(item => item.category === 'ledsaetning_tid');
         }
@@ -3355,6 +3358,116 @@ export function renderKonjunktionerView(container, navigateFn, extraData = {}) {
             questions: ATOM_QUESTIONS,
             progressLabel: 'AT/OM & HVIS/SELVOM',
             doneTitle: 'At, om, hvis og selvom mestret!'
+        });
+    }
+
+    // ==========================================
+    // TAB 5 (FELT 2): HVIS ELLER OM? (10 OPGAVER)
+    // ==========================================
+    const hvisOmState = { idx: 0, score: 0, answered: false, done: false };
+    const HVIS_OM_QUESTIONS = [
+        {
+            text: 'Jeg ved ikke, <span class="blank-slot">_____</span> bussen allerede er kørt.',
+            options: ['hvis', 'om'],
+            correct: 'om',
+            explanation: 'Efter "ved ikke" står et skjult ja/nej-spørgsmål ("om bussen er kørt eller ej") → brug altid "om".'
+        },
+        {
+            text: 'Vi tager bussen, <span class="blank-slot">_____</span> det begynder at regne.',
+            options: ['hvis', 'om'],
+            correct: 'hvis',
+            explanation: 'Her er regnen en betingelse ("i tilfælde af at det begynder at regne") → brug "hvis".'
+        },
+        {
+            text: 'Hun spurgte mig, <span class="blank-slot">_____</span> jeg havde tid i morgen.',
+            options: ['hvis', 'om'],
+            correct: 'om',
+            explanation: 'Efter "spurgte" er det et indirekte ja/nej-spørgsmål → på dansk hedder det altid "om".'
+        },
+        {
+            text: 'Ring til mig, <span class="blank-slot">_____</span> du får brug for hjælp.',
+            options: ['hvis', 'om'],
+            correct: 'hvis',
+            explanation: 'Det er en betingelse ("i tilfælde af at du får brug for hjælp") → brug "hvis".'
+        },
+        {
+            text: 'Kan du lige tjekke, <span class="blank-slot">_____</span> døren er låst?',
+            options: ['om', 'hvis'],
+            correct: 'om',
+            explanation: 'Efter "tjekke" undersøger man et ja eller nej ("om døren er låst eller ej") → brug "om".'
+        },
+        {
+            text: '<span class="blank-slot">_____</span> du låser døren, så tager jeg nøglerne med.',
+            options: ['Hvis', 'Om'],
+            correct: 'Hvis',
+            explanation: 'Når en betingelse står forrest i sætningen ("I tilfælde af at..."), bruges "Hvis" (og udløser omvendt ordstilling efter kommaet).'
+        },
+        {
+            text: 'Han er i tvivl, <span class="blank-slot">_____</span> han skal skifte job.',
+            options: ['hvis', 'om'],
+            correct: 'om',
+            explanation: '"I tvivl" peger direkte på et ja/nej-spørgsmål ("skal han eller ej?") → brug "om".'
+        },
+        {
+            text: 'Jeg bliver virkelig glad, <span class="blank-slot">_____</span> du kan komme til festen.',
+            options: ['hvis', 'om'],
+            correct: 'hvis',
+            explanation: 'Her er det en betingelse for glæden ("i tilfælde af at du kan komme") → brug "hvis".'
+        },
+        {
+            text: 'Jeg kan ikke huske, <span class="blank-slot">_____</span> vi købte mælk i går.',
+            options: ['om', 'hvis'],
+            correct: 'om',
+            explanation: 'Efter "kan ikke huske" er man usikker på ja eller nej → brug "om".'
+        },
+        {
+            text: 'Sig bare til, <span class="blank-slot">_____</span> kaffen er for varm.',
+            options: ['hvis', 'om'],
+            correct: 'hvis',
+            explanation: 'Det er en betingelse ("i tilfælde af at kaffen er for varm") → brug "hvis".'
+        }
+    ];
+
+    function renderTabHvisOm(parent) {
+        const introHtml = `
+            <div class="special-intro-box">
+                <h2>Hvis eller om?</h2>
+                <p>Skeln sikkert mellem <strong>betingelse (<em>hvis</em>)</strong> og <strong>tvivl / indirekte ja/nej-spørgsmål (<em>om</em>)</strong>.</p>
+            </div>
+            <div class="special-rule-cards-grid" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));">
+                <div class="special-rule-card" style="border-color:#eab308;">
+                    <div class="special-rule-header">
+                        <span class="special-rule-word" style="color:#fde047;">hvis</span>
+                        <span class="special-rule-role" style="background:rgba(234,179,8,0.2); color:#fef08a;">Betingelse (»i tilfælde af at«)</span>
+                    </div>
+                    <div class="special-rule-desc">
+                        Opstiller en betingelse for, at noget andet sker. Kan ofte flyttes frem i spidsen af sætningen.
+                    </div>
+                    <div class="special-rule-example" style="border-color:#eab308;">
+                        "Vi bliver hjemme, <strong>hvis</strong> det regner."
+                    </div>
+                </div>
+                <div class="special-rule-card" style="border-color:#06b6d4;">
+                    <div class="special-rule-header">
+                        <span class="special-rule-word" style="color:#22d3ee;">om</span>
+                        <span class="special-rule-role" style="background:rgba(6,182,212,0.2); color:#67e8f9;">Tvivl &amp; Ja/Nej-spørgsmål (»… eller ej«)</span>
+                    </div>
+                    <div class="special-rule-desc">
+                        Står efter <em>ved ikke, spørge, tjekke, huske, i tvivl, undersøge</em>, når svaret er ja eller nej.
+                    </div>
+                    <div class="special-rule-example" style="border-color:#06b6d4;">
+                        "Jeg ved ikke, <strong>om</strong> det regner (eller ej)."
+                    </div>
+                </div>
+            </div>
+        `;
+
+        renderQuizEngine(parent, {
+            introHtml,
+            state: hvisOmState,
+            questions: HVIS_OM_QUESTIONS,
+            progressLabel: 'HVIS ELLER OM?',
+            doneTitle: 'Du mestrer forskellen på hvis og om!'
         });
     }
 

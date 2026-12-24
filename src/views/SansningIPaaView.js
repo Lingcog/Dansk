@@ -1,4 +1,5 @@
 import { baseUrl } from '../utils/config.js';
+import { speakSansningDanish } from '../components/SansningIntegration.js';
 
 /**
  * Station 2.1: Præpositioner – i (hulens tryghed) vs. på (eksponeret flade)
@@ -509,11 +510,11 @@ export function renderSansningIPaaView(container, navigateFn, extraData = {}) {
             border: 1px solid #851825;
         }
         .ss-quiz-card {
-            background: #5C0812;
-            border-radius: 20px;
-            border: 1.5px solid #851825;
-            padding: 1.8rem;
-            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+            background: #151a21;
+            border-radius: 16px;
+            border: 1px solid rgba(203, 213, 225, 0.14);
+            padding: 1.5rem 1.6rem;
+            box-shadow: none;
             max-width: 780px;
             margin: 0 auto;
         }
@@ -521,84 +522,85 @@ export function renderSansningIPaaView(container, navigateFn, extraData = {}) {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            margin-bottom: 1.4rem;
-            font-size: 0.86rem;
-            color: #FFC9CD;
+            margin-bottom: 1.1rem;
+            font-size: 0.84rem;
+            color: #94a3b8;
             font-weight: 700;
         }
         .ss-quiz-question-box {
-            font-size: 1.22rem;
+            font-size: 1.15rem;
             font-weight: 800;
-            color: #ffffff;
-            margin-bottom: 1.4rem;
+            color: #f8fafc;
+            margin-bottom: 1.25rem;
             text-align: center;
             line-height: 1.45;
-            background: #4A040B;
-            padding: 1.2rem;
-            border-radius: 14px;
-            border: 1px solid #851825;
+            background: #0f141b;
+            padding: 1.15rem 1.25rem;
+            border-radius: 13px;
+            border: 1px solid rgba(203, 213, 225, 0.14);
         }
         .ss-quiz-options {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 1rem;
-            margin-bottom: 1.4rem;
+            gap: 0.85rem;
+            margin-bottom: 1.2rem;
         }
         @media (max-width: 540px) {
             .ss-quiz-options { grid-template-columns: 1fr; }
         }
         .ss-quiz-opt-btn {
-            background: #4A040B;
-            border: 2px solid #851825;
-            border-radius: 14px;
-            padding: 1rem 1.2rem;
-            font-size: 1.05rem;
+            background: #1a212b;
+            border: 1.5px solid rgba(203, 213, 225, 0.22);
+            border-radius: 12px;
+            padding: 0.9rem 1.1rem;
+            font-size: 1.02rem;
             font-weight: 800;
-            color: #ffffff;
+            color: #f8fafc;
             cursor: pointer;
-            transition: all 0.2s ease;
+            transition: border-color 0.15s ease, background 0.15s ease;
         }
-        .ss-quiz-opt-btn:hover:not(:disabled) { border-color: #FFC9CD; background: #73101C; }
+        .ss-quiz-opt-btn:hover:not(:disabled) { border-color: rgba(203, 213, 225, 0.48); background: #232c38; }
         .ss-quiz-opt-btn.correct {
-            background: rgba(16, 185, 129, 0.25);
-            border-color: #10b981;
-            color: #34d399;
+            background: rgba(22, 163, 74, 0.22);
+            border-color: #4ade80;
+            color: #bbf7d0;
         }
         .ss-quiz-opt-btn.wrong {
-            background: rgba(239, 68, 68, 0.25);
-            border-color: #ef4444;
-            color: #fca5a5;
+            background: rgba(220, 38, 38, 0.2);
+            border-color: #f87171;
+            color: #fecaca;
         }
         .ss-quiz-feedback {
-            padding: 1rem 1.2rem;
+            padding: 0.9rem 1.1rem;
             border-radius: 12px;
-            font-size: 0.94rem;
-            margin-bottom: 1.2rem;
+            font-size: 0.92rem;
+            margin-bottom: 1.1rem;
             display: none;
             line-height: 1.5;
         }
         .ss-quiz-feedback.show { display: block; }
         .ss-quiz-feedback.correct {
-            background: rgba(16, 185, 129, 0.16);
-            border: 1px solid rgba(16, 185, 129, 0.45);
-            color: #a7f3d0;
+            background: rgba(22, 163, 74, 0.14);
+            border: 1px solid rgba(74, 222, 128, 0.38);
+            color: #bbf7d0;
         }
         .ss-quiz-feedback.wrong {
-            background: rgba(239, 68, 68, 0.16);
-            border: 1px solid rgba(239, 68, 68, 0.45);
-            color: #fecaca;
+            background: rgba(251, 191, 36, 0.12);
+            border: 1px solid rgba(251, 191, 36, 0.38);
+            color: #fde68a;
         }
         .ss-quiz-next-btn {
             display: none;
-            background: #FF4D5E;
-            border: none;
+            background: #2b6e78;
+            border: 1px solid #3d8b96;
             color: #ffffff;
-            padding: 0.75rem 1.5rem;
-            border-radius: 12px;
+            padding: 0.68rem 1.4rem;
+            border-radius: 999px;
             font-weight: 800;
             cursor: pointer;
             margin: 0 auto;
         }
+        .ss-quiz-next-btn:hover { background: #35838f; }
         /* Bygninger & Institutioner panel */
         .ss-bld-grid {
             display: grid;
@@ -717,8 +719,8 @@ export function renderSansningIPaaView(container, navigateFn, extraData = {}) {
     backBtn.className = 'ss-back-btn';
     backBtn.textContent = extraData.from === 'overview'
         ? '← Tilbage til sansningsoversigten'
-        : '← Tilbage til hovedflade 2';
-    backBtn.onclick = () => navigateFn(extraData.from === 'overview' ? 'grammatik_sansning' : 'sansning_flade2');
+        : '← Tilbage til 3. Rum, Tid & Relationer';
+    backBtn.onclick = () => navigateFn(extraData.from === 'overview' ? 'grammatik_sansning' : 'sansning_flade3');
     topBar.appendChild(backBtn);
 
     const stationBadge = document.createElement('span');
@@ -732,8 +734,8 @@ export function renderSansningIPaaView(container, navigateFn, extraData = {}) {
     hero.innerHTML = `
         <h1>Hulen vs. overfladen: i vs. på</h1>
         <p>
-            <strong>I</strong> lukker verden inde i hulens og rummets trygge favn (<em>i tasken, i stuen, i Danmark, i supermarkedet</em>),
-            mens <strong>på</strong> peger på åbne flader, øer, offentlige institutioner og spisesteder (<em>på bordet, på Fyn, på hospitalet, på restaurant</em>).
+            <strong>I</strong> lukker verden inde i hulens og rummets trygge favn (<em>i tasken, i stuen, i Danmark, i bilen</em>),
+            mens <strong>på</strong> peger på flader, funktionsrum, arbejdssteder, gader, øer og åbent dæk (<em>på bordet, på badeværelset, på arbejde, på Fyn, på cyklen</em>).
         </p>
     `;
     viewContainer.appendChild(hero);
@@ -742,8 +744,9 @@ export function renderSansningIPaaView(container, navigateFn, extraData = {}) {
     tabsNav.className = 'ss-tabs-nav';
     tabsNav.innerHTML = `
         <button class="ss-tab-btn active" data-tab="stage">1. Hulens rum vs. den åbne flade</button>
-        <button class="ss-tab-btn" data-tab="buildings">2. Bygninger, institutioner & spisesteder</button>
-        <button class="ss-tab-btn" data-tab="quiz">3. Stedsprøven</button>
+        <button class="ss-tab-btn" data-tab="domains">2. Hverdagskontraster (4 områder)</button>
+        <button class="ss-tab-btn" data-tab="buildings">3. Bygninger, institutioner & spisesteder</button>
+        <button class="ss-tab-btn" data-tab="quiz">4. Stedsprøven</button>
     `;
     viewContainer.appendChild(tabsNav);
 
@@ -872,107 +875,666 @@ export function renderSansningIPaaView(container, navigateFn, extraData = {}) {
     renderInspector();
     panelsContainer.appendChild(panelStage);
 
+    // =========================================================================
+    // TAB 2: HVERDAGSKONTRASTER (4 UNDERFANER MED ENKLE SVG-DIAGRAMMER)
+    // =========================================================================
+    const panelDomains = document.createElement('div');
+    panelDomains.className = 'ss-tab-panel';
+    panelDomains.id = 'panel-domains';
+
+    const domainsStyle = document.createElement('style');
+    domainsStyle.textContent = `
+        .ip-dom-card {
+            background: #151a21;
+            border: 1px solid rgba(203, 213, 225, 0.14);
+            border-radius: 16px;
+            padding: 1.2rem 1.3rem;
+        }
+        .ip-dom-subtabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            margin-bottom: 1rem;
+        }
+        .ip-dom-subtab {
+            background: #1a212b;
+            border: 1px solid rgba(203, 213, 225, 0.18);
+            color: #94a3b8;
+            border-radius: 999px;
+            padding: 0.44rem 0.9rem;
+            font-size: 0.85rem;
+            font-weight: 700;
+            cursor: pointer;
+        }
+        .ip-dom-subtab:hover { color: #f1f5f9; border-color: rgba(203, 213, 225, 0.38); }
+        .ip-dom-subtab.active {
+            background: #e2e8f0;
+            border-color: #e2e8f0;
+            color: #0f172a;
+        }
+        .ip-dom-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin-bottom: 0.85rem;
+        }
+        .ip-dom-title {
+            margin: 0;
+            font-size: 1.22rem;
+            font-weight: 800;
+            color: #f8fafc;
+        }
+        .ip-dom-why-btn {
+            background: #1a212b;
+            border: 1px solid rgba(251, 191, 36, 0.45);
+            color: #fde68a;
+            border-radius: 999px;
+            padding: 0.34rem 0.78rem;
+            font-size: 0.8rem;
+            font-weight: 700;
+            cursor: pointer;
+        }
+        .ip-dom-why-box {
+            margin-bottom: 0.9rem;
+            padding: 0.68rem 0.9rem;
+            border-left: 3px solid #fbbf24;
+            background: #0f141b;
+            border-radius: 8px;
+            font-size: 0.88rem;
+            color: #cbd5e1;
+            line-height: 1.5;
+        }
+        .ip-dom-svg-box {
+            background: #0f141b;
+            border: 1px solid rgba(203, 213, 225, 0.14);
+            border-radius: 14px;
+            padding: 0.85rem;
+            margin-bottom: 0.95rem;
+        }
+        .ip-dom-cols {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+        }
+        .ip-dom-col {
+            background: #0f141b;
+            border: 1px solid rgba(203, 213, 225, 0.14);
+            border-radius: 13px;
+            padding: 0.85rem 0.95rem;
+        }
+        .ip-dom-col.i-col { border-top: 3px solid #38bdf8; }
+        .ip-dom-col.paa-col { border-top: 3px solid #fbbf24; }
+        .ip-dom-col-label {
+            font-size: 0.75rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.55rem;
+        }
+        .ip-dom-col.i-col .ip-dom-col-label { color: #7dd3fc; }
+        .ip-dom-col.paa-col .ip-dom-col-label { color: #fde68a; }
+        .ip-dom-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+        }
+        .ip-dom-chip {
+            display: inline-flex;
+            align-items: center;
+            background: #1a212b;
+            border: 1px solid rgba(203, 213, 225, 0.14);
+            color: #e2e8f0;
+            border-radius: 8px;
+            padding: 0.28rem 0.6rem;
+            font-size: 0.84rem;
+            font-weight: 600;
+            cursor: default;
+        }
+        .ip-dom-quiz {
+            background: #0f141b;
+            border: 1px solid rgba(203, 213, 225, 0.16);
+            border-radius: 13px;
+            padding: 0.88rem 1rem;
+        }
+        .ip-dom-q-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.76rem;
+            font-weight: 800;
+            color: #94a3b8;
+            margin-bottom: 0.4rem;
+        }
+        .ip-dom-q-prompt {
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: #f8fafc;
+            margin-bottom: 0.6rem;
+        }
+        .ip-dom-q-opts {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+        .ip-dom-q-btn {
+            background: #1a212b;
+            border: 1.5px solid rgba(203, 213, 225, 0.22);
+            color: #f8fafc;
+            border-radius: 10px;
+            padding: 0.48rem 0.95rem;
+            font-size: 0.9rem;
+            font-weight: 800;
+            cursor: pointer;
+        }
+        .ip-dom-q-btn.ok { background: rgba(22, 163, 74, 0.22); border-color: #4ade80; color: #bbf7d0; }
+        .ip-dom-q-btn.no { background: rgba(220, 38, 38, 0.2); border-color: #f87171; color: #fecaca; }
+        .ip-dom-q-fb {
+            margin-top: 0.6rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            font-size: 0.86rem;
+        }
+    `;
+    viewContainer.appendChild(domainsStyle);
+
+    const domAudioSvg = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>`;
+
+    const SEMANTIC_DOMAINS = [
+        {
+            id: 'hjem',
+            tabLabel: '1. Hjemmets rum',
+            title: 'Hjemmets rum: Opholdsrum (i) vs. funktionsrum (på)',
+            why: 'I en almindelig lejlighed bruger dansk <strong>i</strong> om de store fælles- og opholdsrum (<em>i stuen, i køkkenet, i entreen, i kælderen</em>), men <strong>på</strong> om funktionsrum, enkelte værelser, altan og etager (<em>på badeværelset, på toilettet, på værelset, på kontoret, på loftet, på altanen, på 2. sal</em>).',
+            iLabel: 'I — Fællesrum & opholdsrum',
+            iChips: ['i stuen', 'i køkkenet', 'i entreen', 'i kælderen'],
+            paaLabel: 'PÅ — Funktionsrum, værelser & etager',
+            paaChips: ['på badeværelset', 'på toilettet', 'på værelset', 'på kontoret', 'på loftet', 'på altanen', 'på 2. sal'],
+            svg: `
+                <svg viewBox="0 0 460 140" width="100%" style="max-width:520px; display:block; margin:0 auto;">
+                    <!-- Venstre: I (Opholdsrum) -->
+                    <rect x="12" y="12" width="206" height="116" rx="12" fill="#151a21" stroke="#38bdf8" stroke-width="2"/>
+                    <text x="115" y="33" text-anchor="middle" fill="#7dd3fc" font-size="11.5" font-weight="800">I · FÆLLES- & OPHOLDSRUM</text>
+                    <rect x="28" y="44" width="84" height="34" rx="6" fill="rgba(56,189,248,0.14)" stroke="#38bdf8" stroke-width="1.4"/>
+                    <text x="70" y="65" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-weight="700">i stuen</text>
+                    <rect x="120" y="44" width="84" height="34" rx="6" fill="rgba(56,189,248,0.14)" stroke="#38bdf8" stroke-width="1.4"/>
+                    <text x="162" y="65" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-weight="700">i køkkenet</text>
+                    <rect x="28" y="84" width="84" height="32" rx="6" fill="rgba(56,189,248,0.09)" stroke="#38bdf8" stroke-width="1.2"/>
+                    <text x="70" y="104" text-anchor="middle" fill="#cbd5e1" font-size="10" font-weight="700">i entreen</text>
+                    <rect x="120" y="84" width="84" height="32" rx="6" fill="rgba(56,189,248,0.09)" stroke="#38bdf8" stroke-width="1.2"/>
+                    <text x="162" y="104" text-anchor="middle" fill="#cbd5e1" font-size="10" font-weight="700">i kælderen</text>
+
+                    <!-- Højre: PÅ (Funktionsrum & etager) -->
+                    <rect x="242" y="12" width="206" height="116" rx="12" fill="#151a21" stroke="#fbbf24" stroke-width="2"/>
+                    <text x="345" y="33" text-anchor="middle" fill="#fde68a" font-size="11.5" font-weight="800">PÅ · FUNKTIONSRUM & ETAGER</text>
+                    <rect x="256" y="44" width="88" height="34" rx="6" fill="rgba(251,191,36,0.14)" stroke="#fbbf24" stroke-width="1.4"/>
+                    <text x="300" y="65" text-anchor="middle" fill="#fef3c7" font-size="10" font-weight="700">på badeværelset</text>
+                    <rect x="350" y="44" width="86" height="34" rx="6" fill="rgba(251,191,36,0.14)" stroke="#fbbf24" stroke-width="1.4"/>
+                    <text x="393" y="65" text-anchor="middle" fill="#fef3c7" font-size="10" font-weight="700">på værelset</text>
+                    <rect x="256" y="84" width="88" height="32" rx="6" fill="rgba(251,191,36,0.09)" stroke="#fbbf24" stroke-width="1.2"/>
+                    <text x="300" y="104" text-anchor="middle" fill="#fde68a" font-size="10" font-weight="700">på loftet / altanen</text>
+                    <rect x="350" y="84" width="86" height="32" rx="6" fill="rgba(251,191,36,0.09)" stroke="#fbbf24" stroke-width="1.2"/>
+                    <text x="393" y="104" text-anchor="middle" fill="#fde68a" font-size="10" font-weight="700">på 2. sal</text>
+                </svg>
+            `,
+            tasks: [
+                { prompt: 'Mads børster tænder ___ badeværelset.', options: ['i', 'på'], correct: 1, ok: 'Rigtigt — badeværelse og toilet er funktionsrum → »på badeværelset«.', no: 'Badeværelset er et funktionsrum i boligen → brug »på«.' },
+                { prompt: 'Vi spiser aftensmad ___ køkkenet.', options: ['i', 'på'], correct: 0, ok: 'Rigtigt — køkkenet og stuen er fælles opholdsrum → »i køkkenet«.', no: 'Køkkenet er et fælles opholdsrum → brug »i«.' }
+            ]
+        },
+        {
+            id: 'arbejde',
+            tabLabel: '2. Arbejdspladser',
+            title: 'Arbejdspladser: Organisation (i) vs. arbejdssted & funktion (på)',
+            why: 'Når du peger på <strong>organisationen</strong> som helhed, bruger dansk <strong>i</strong> (<em>i et firma, i en virksomhed, i en afdeling</em>). Når du peger på selve <strong>arbejdsstedet eller funktionen</strong>, bruges <strong>på</strong> (<em>på arbejde, på kontoret, på fabrikken, på værkstedet, på lageret</em>).',
+            iLabel: 'I — Selve organisationen',
+            iChips: ['i et firma', 'i en virksomhed', 'i en afdeling'],
+            paaLabel: 'PÅ — Arbejdssted & funktion',
+            paaChips: ['på arbejde', 'på kontoret', 'på fabrikken', 'på værkstedet', 'på lageret'],
+            svg: `
+                <svg viewBox="0 0 460 140" width="100%" style="max-width:520px; display:block; margin:0 auto;">
+                    <rect x="12" y="12" width="206" height="116" rx="12" fill="#151a21" stroke="#38bdf8" stroke-width="2"/>
+                    <text x="115" y="33" text-anchor="middle" fill="#7dd3fc" font-size="11.5" font-weight="800">I · ORGANISATIONEN (RAMME)</text>
+                    <rect x="34" y="46" width="162" height="68" rx="10" fill="rgba(56,189,248,0.1)" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="5 3"/>
+                    <text x="115" y="72" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="800">i et firma / en virksomhed</text>
+                    <text x="115" y="96" text-anchor="middle" fill="#7dd3fc" font-size="10.5" font-weight="700">i en afdeling</text>
+
+                    <rect x="242" y="12" width="206" height="116" rx="12" fill="#151a21" stroke="#fbbf24" stroke-width="2"/>
+                    <text x="345" y="33" text-anchor="middle" fill="#fde68a" font-size="11.5" font-weight="800">PÅ · ARBEJDSSTED & FUNKTION</text>
+                    <line x1="262" y1="98" x2="428" y2="98" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+                    <rect x="274" y="54" width="64" height="36" rx="6" fill="rgba(251,191,36,0.16)" stroke="#fbbf24" stroke-width="1.5"/>
+                    <text x="306" y="76" text-anchor="middle" fill="#fef3c7" font-size="10" font-weight="800">på arbejde</text>
+                    <rect x="348" y="54" width="70" height="36" rx="6" fill="rgba(251,191,36,0.16)" stroke="#fbbf24" stroke-width="1.5"/>
+                    <text x="383" y="76" text-anchor="middle" fill="#fef3c7" font-size="10" font-weight="800">på kontoret</text>
+                    <text x="345" y="116" text-anchor="middle" fill="#fde68a" font-size="9.8" font-weight="700">på fabrikken · på værkstedet · på lageret</text>
+                </svg>
+            `,
+            tasks: [
+                { prompt: 'Jeg tager bussen ___ arbejde hver morgen.', options: ['i', 'på'], correct: 1, ok: 'Rigtigt — »på arbejde« er fast hverdagsudtryk for arbejdssted og funktion.', no: 'Arbejdssted og funktion tager »på«: »på arbejde«.' },
+                { prompt: 'Hun arbejder ___ en stor virksomhed i Aarhus.', options: ['i', 'på'], correct: 0, ok: 'Rigtigt — når du nævner selve organisationen (et firma, en virksomhed), bruges »i«.', no: 'Selve organisationen (firma, virksomhed, afdeling) tager »i«.' }
+            ]
+        },
+        {
+            id: 'geografi',
+            tabLabel: '3. By & verden',
+            title: 'By & verden: Lande/byer/ø-lande (i) vs. gader/bydele/øer (på)',
+            why: '<strong>Lande, byer og store ø-lande</strong> tager <strong>i</strong> (<em>i Danmark, i København, i Jylland, i England, i Japan, i Australien</em>). <strong>Gader, veje, pladser, brokvarterer og mindre øer</strong> tager <strong>på</strong> (<em>på Strøget, på Rådhuspladsen, på Vesterbro, på Frederiksberg, på Fyn, på Sjælland, på Bornholm, på Amager</em>).',
+            iLabel: 'I — Lande, byer & store ø-lande',
+            iChips: ['i Danmark', 'i København', 'i Aarhus', 'i Jylland', 'i England', 'i Japan', 'i Australien'],
+            paaLabel: 'PÅ — Gader, pladser, brokvarterer & øer',
+            paaChips: ['på Strøget', 'på Nørrebrogade', 'på Rådhuspladsen', 'på Vesterbro', 'på Frederiksberg', 'på Fyn', 'på Sjælland', 'på Bornholm', 'på Amager'],
+            svg: `
+                <svg viewBox="0 0 460 140" width="100%" style="max-width:520px; display:block; margin:0 auto;">
+                    <rect x="12" y="12" width="206" height="116" rx="12" fill="#151a21" stroke="#38bdf8" stroke-width="2"/>
+                    <text x="115" y="33" text-anchor="middle" fill="#7dd3fc" font-size="11.2" font-weight="800">I · LANDE, BYER & Ø-LANDE</text>
+                    <circle cx="115" cy="76" r="34" fill="rgba(56,189,248,0.13)" stroke="#38bdf8" stroke-width="2"/>
+                    <text x="115" y="72" text-anchor="middle" fill="#f8fafc" font-size="10.5" font-weight="800">i Danmark · i Aarhus</text>
+                    <text x="115" y="88" text-anchor="middle" fill="#7dd3fc" font-size="9.8" font-weight="700">i England · i Japan</text>
+
+                    <rect x="242" y="12" width="206" height="116" rx="12" fill="#151a21" stroke="#fbbf24" stroke-width="2"/>
+                    <text x="345" y="33" text-anchor="middle" fill="#fde68a" font-size="11.2" font-weight="800">PÅ · GADER, BYDELE & ØER</text>
+                    <line x1="262" y1="68" x2="428" y2="68" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="6 4"/>
+                    <text x="345" y="60" text-anchor="middle" fill="#fef3c7" font-size="10" font-weight="800">på Strøget · på Vesterbro</text>
+                    <ellipse cx="345" cy="99" rx="70" ry="16" fill="rgba(251,191,36,0.14)" stroke="#fbbf24" stroke-width="1.6"/>
+                    <text x="345" y="103" text-anchor="middle" fill="#fde68a" font-size="10" font-weight="800">på Fyn · på Sjælland</text>
+                </svg>
+            `,
+            tasks: [
+                { prompt: 'Min ven bor ___ Vesterbro, tæt på hovedbanegården.', options: ['i', 'på'], correct: 1, ok: 'Rigtigt — brokvarterer og Frederiksberg tager »på« (på Vesterbro).', no: 'Gader, pladser og brokvarterer tager »på« → »på Vesterbro«.' },
+                { prompt: 'De har boet tre år ___ Japan.', options: ['i', 'på'], correct: 0, ok: 'Rigtigt — store øer, der opfattes som hele lande (England, Japan, Australien), tager »i«.', no: 'Store ø-lande som Japan, England og Australien tager »i«.' }
+            ]
+        },
+        {
+            id: 'transport',
+            tabLabel: '4. Transportmidler',
+            title: 'Transportmidler: Lukket kabine (i) vs. oven på / åbent dæk (på)',
+            why: 'Her passer grundmetaforen næsten 100 %: Sidder du inde i en <strong>lukket kabine</strong>, bruger dansk <strong>i</strong> (<em>i bilen, i bussen, i toget, i flyet</em>). Sidder du <strong>oven på</strong> eller går rundt på et <strong>åbent dæk</strong>, bruges <strong>på</strong> (<em>på cyklen, på motorcyklen, på skibet, på færgen</em>).',
+            iLabel: 'I — Lukket kabine',
+            iChips: ['i bilen', 'i bussen', 'i toget', 'i flyet'],
+            paaLabel: 'PÅ — Oven på / åbent dæk',
+            paaChips: ['på cyklen', 'på motorcyklen', 'på skibet', 'på færgen'],
+            svg: `
+                <svg viewBox="0 0 460 140" width="100%" style="max-width:520px; display:block; margin:0 auto;">
+                    <rect x="12" y="12" width="206" height="116" rx="12" fill="#151a21" stroke="#38bdf8" stroke-width="2"/>
+                    <text x="115" y="33" text-anchor="middle" fill="#7dd3fc" font-size="11.5" font-weight="800">I · LUKKET KABINE</text>
+                    <rect x="46" y="48" width="138" height="44" rx="10" fill="rgba(56,189,248,0.14)" stroke="#38bdf8" stroke-width="2"/>
+                    <circle cx="80" cy="96" r="8" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/>
+                    <circle cx="150" cy="96" r="8" fill="#1e293b" stroke="#7dd3fc" stroke-width="2"/>
+                    <text x="115" y="74" text-anchor="middle" fill="#f8fafc" font-size="11" font-weight="800">i bilen · i bussen · i toget</text>
+
+                    <rect x="242" y="12" width="206" height="116" rx="12" fill="#151a21" stroke="#fbbf24" stroke-width="2"/>
+                    <text x="345" y="33" text-anchor="middle" fill="#fde68a" font-size="11.5" font-weight="800">PÅ · OVEN PÅ / ÅBENT DÆK</text>
+                    <line x1="274" y1="84" x2="416" y2="84" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+                    <circle cx="304" cy="94" r="9" fill="none" stroke="#fbbf24" stroke-width="2"/>
+                    <circle cx="386" cy="94" r="9" fill="none" stroke="#fbbf24" stroke-width="2"/>
+                    <circle cx="345" cy="64" r="9" fill="rgba(251,191,36,0.22)" stroke="#fbbf24" stroke-width="2"/>
+                    <text x="345" y="117" text-anchor="middle" fill="#fef3c7" font-size="10.2" font-weight="800">på cyklen · på færgen · på skibet</text>
+                </svg>
+            `,
+            tasks: [
+                { prompt: 'Vi drak kaffe oppe ___ færgen mod Bornholm.', options: ['i', 'på'], correct: 1, ok: 'Rigtigt — skibe og færger opleves som et dæk → »på færgen«.', no: 'Færgen og skibet tager »på« (åbent dæk).' },
+                { prompt: 'Han glemte sin taske ___ toget.', options: ['i', 'på'], correct: 0, ok: 'Rigtigt — toget er en lukket kabine → »i toget«.', no: 'Toget, bussen, bilen og flyet er lukkede kabiner → »i«.' }
+            ]
+        }
+    ];
+
+    let activeDomIdx = 0;
+    let showDomWhy = false;
+    let domTaskIdx = 0;
+    let domChoice = null;
+
+    function renderDomainsPanel() {
+        const d = SEMANTIC_DOMAINS[activeDomIdx];
+        const curTask = d.tasks[domTaskIdx];
+        panelDomains.innerHTML = `
+            <div class="ip-dom-card">
+                <div class="ip-dom-subtabs" role="tablist">
+                    ${SEMANTIC_DOMAINS.map((item, idx) => `
+                        <button type="button" class="ip-dom-subtab ${idx === activeDomIdx ? 'active' : ''}" data-dom-idx="${idx}">
+                            ${item.tabLabel}
+                        </button>
+                    `).join('')}
+                </div>
+
+                <div class="ip-dom-head">
+                    <h2 class="ip-dom-title">${d.title}</h2>
+                    <button type="button" class="ip-dom-why-btn" id="ip-dom-why-btn">
+                        ${showDomWhy ? 'Skjul regel' : '? Hvorfor?'}
+                    </button>
+                </div>
+
+                ${showDomWhy ? `<div class="ip-dom-why-box">${d.why}</div>` : ''}
+
+                <div class="ip-dom-svg-box">${d.svg}</div>
+
+                ${d.id === 'geografi' ? `
+                    <div class="ip-dom-cols">
+                        <div class="ip-dom-col i-col">
+                            <div class="ip-dom-col-label">${d.iLabel}</div>
+                            <div class="ip-dom-chips">
+                                ${d.iChips.map(c => `<span class="ip-dom-chip">${c}</span>`).join('')}
+                            </div>
+                        </div>
+                        <div class="ip-dom-col paa-col">
+                            <div class="ip-dom-col-label">${d.paaLabel}</div>
+                            <div class="ip-dom-chips">
+                                ${d.paaChips.map(c => `<span class="ip-dom-chip">${c}</span>`).join('')}
+                            </div>
+                        </div>
+                    </div>
+                ` : ''}
+
+                <div class="ip-dom-quiz">
+                    <div class="ip-dom-q-meta">
+                        <span style="color:#fbbf24; text-transform:uppercase; letter-spacing:0.05em;">Prøv selv</span>
+                        <span>${domTaskIdx + 1} / ${d.tasks.length}</span>
+                    </div>
+                    <div class="ip-dom-q-prompt">${curTask.prompt}</div>
+                    <div class="ip-dom-q-opts">
+                        ${curTask.options.map((opt, oIdx) => {
+                            let cls = 'ip-dom-q-btn';
+                            if (domChoice !== null) {
+                                if (oIdx === curTask.correct) cls += ' ok';
+                                else if (oIdx === domChoice) cls += ' no';
+                            }
+                            return `<button type="button" class="${cls}" data-dom-opt="${oIdx}" ${domChoice !== null ? 'disabled' : ''}>${opt}</button>`;
+                        }).join('')}
+                    </div>
+                    ${domChoice !== null ? `
+                        <div class="ip-dom-q-fb" style="color:${domChoice === curTask.correct ? '#86efac' : '#fde68a'};">
+                            <span>${domChoice === curTask.correct ? '✓ ' + curTask.ok : curTask.no}</span>
+                            <button type="button" class="ip-dom-subtab active" id="ip-dom-q-next" style="padding:0.3rem 0.75rem; font-size:0.8rem;">
+                                ${domTaskIdx < d.tasks.length - 1 ? 'Næste →' : 'Prøv igen ↻'}
+                            </button>
+                        </div>
+                    ` : ''}
+                </div>
+            </div>
+        `;
+
+        panelDomains.querySelectorAll('[data-dom-idx]').forEach(btn => {
+            btn.onclick = () => {
+                activeDomIdx = parseInt(btn.getAttribute('data-dom-idx'), 10);
+                showDomWhy = false;
+                domTaskIdx = 0;
+                domChoice = null;
+                renderDomainsPanel();
+            };
+        });
+        const whyBtn = panelDomains.querySelector('#ip-dom-why-btn');
+        if (whyBtn) whyBtn.onclick = () => { showDomWhy = !showDomWhy; renderDomainsPanel(); };
+
+        panelDomains.querySelectorAll('[data-dom-opt]').forEach(btn => {
+            btn.onclick = () => {
+                if (domChoice !== null) return;
+                domChoice = parseInt(btn.getAttribute('data-dom-opt'), 10);
+                renderDomainsPanel();
+            };
+        });
+        const nextBtn = panelDomains.querySelector('#ip-dom-q-next');
+        if (nextBtn) {
+            nextBtn.onclick = () => {
+                domTaskIdx = (domTaskIdx + 1) % d.tasks.length;
+                domChoice = null;
+                renderDomainsPanel();
+            };
+        }
+    }
+
+    renderDomainsPanel();
+    panelsContainer.appendChild(panelDomains);
+
     const panelBuildings = document.createElement('div');
     panelBuildings.className = 'ss-tab-panel';
     panelBuildings.id = 'panel-buildings';
-    panelBuildings.innerHTML = `
-        <div class="ss-detail-card" style="margin-bottom: 1.4rem;">
-            <div class="ss-detail-header">
-                <span class="ss-main-word">Bygninger i dansk: Omsluttet hule (i) vs. Institution & spisested (på)</span>
-                <span class="ss-cat-pill">Hverdagsrum vs. samfundets adresser</span>
-            </div>
-            <p style="margin:0; color:#FFC9CD; font-size:0.95rem; line-height:1.55;">
-                Selvom man fysisk går ind ad en dør til alle disse bygninger, skelner dansk skarpt mellem <strong>at træde ind i et omsluttet hverdagsrum (i)</strong>
-                og <strong>at opsøge en offentlig institution, et præcist egennavn eller et spisested (på)</strong>.
-            </p>
-        </div>
 
-        <div class="ss-school-contrast">
-            <h3>🎯 Skole-eksemplet: Generel ramme vs. præcis navngiven skole</h3>
-            <div class="ss-school-pair">
-                <div class="ss-contrast-box naerhed">
-                    <span class="ss-box-badge">Generel ramme (uden navn) ➔ I</span>
-                    <div class="ss-box-sent">Han går <span class="ss-box-verb-highlight">i</span> skole.</div>
-                    <div class="ss-box-exp">
-                        Når du taler om selve det at være elev eller befinde sig inde i skolens hverdag uden at nævne et bestemt navn, er skolen et omsluttende rum: <strong>i skole</strong> (ligesom <em>i børnehave</em> og <em>i vuggestue</em>).
-                    </div>
-                </div>
-                <div class="ss-contrast-box afstand">
-                    <span class="ss-box-badge">Præcis navngiven skole / højere trin ➔ PÅ</span>
-                    <div class="ss-box-sent">Han går <span class="ss-box-verb-highlight">på</span> Vesterbroskole.</div>
-                    <div class="ss-box-exp">
-                        Så snart du peger præcist på <strong>skolens navn</strong> (<em>på Vesterbroskole</em>) eller et videregående trin (<em>på gymnasiet, på efterskole, på universitetet</em>), bruger dansk altid <strong>på</strong>!
-                    </div>
-                </div>
-            </div>
-        </div>
+    const BUILDING_DOMAINS = [
+        {
+            id: 'uddannelse',
+            tabLabel: '1. Uddannelse',
+            title: 'Uddannelse: Daglig ramme (i) vs. konkret institution (på)',
+            why: 'Når du taler om barnets faste, generelle hverdagsramme uden et bestemt navn, bruger dansk <strong>i</strong> (<em>i vuggestue, i børnehave, i skole</em>). Så snart du peger på en <strong>navngiven adresse</strong> eller et <strong>videregående trin</strong>, skifter fokus til institutionen på samfundets kort med <strong>på</strong> (<em>på Vesterbroskole, på efterskole, på gymnasiet, på universitetet</em>).',
+            iLabel: 'I — Den generelle hverdagsramme',
+            iNote: 'Du befinder dig inde i barnets faste daglige ramme uden at pege på et bestemt navn.',
+            iChips: ['i vuggestue', 'i børnehave', 'i skole'],
+            paaLabel: 'PÅ — Konkret navn eller højere trin',
+            paaNote: 'Så snart du peger på en navngiven adresse eller et videregående trin, skifter fokus til institutionen.',
+            paaChips: ['på Vesterbroskole', 'på efterskole', 'på gymnasiet', 'på universitetet'],
+            svg: `
+                <svg viewBox="0 0 460 140" width="100%" style="max-width:520px; display:block; margin:0 auto;">
+                    <rect x="12" y="12" width="206" height="116" rx="12" fill="#151a21" stroke="#38bdf8" stroke-width="2"/>
+                    <text x="115" y="33" text-anchor="middle" fill="#7dd3fc" font-size="11.2" font-weight="800">I · DAGLIG RAMME (UDEN NAVN)</text>
+                    <rect x="34" y="46" width="162" height="68" rx="10" fill="rgba(56,189,248,0.12)" stroke="#38bdf8" stroke-width="1.6"/>
+                    <text x="115" y="72" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="800">i skole</text>
+                    <text x="115" y="96" text-anchor="middle" fill="#7dd3fc" font-size="10.2" font-weight="700">i vuggestue · i børnehave</text>
 
-        <div class="ss-bld-grid">
-            <div class="ss-bld-card naerhed">
-                <div class="ss-bld-title">
-                    <span>🏠 Omsluttede bygninger & hverdagsrum</span>
-                    <span class="ss-bld-pill">Bruger I</span>
-                </div>
-                <div class="ss-bld-list">
-                    <div class="ss-bld-item">
-                        <div class="ss-bld-phrase">går <span class="ss-bld-prep">i</span> supermarkedet</div>
-                        <div class="ss-bld-note">Butikker og indkøbsrum sanses som lukkede rum fulde af hylder omkring dig (også <em>i Netto, i bageren, i tøjbutikken</em>).</div>
-                    </div>
-                    <div class="ss-bld-item">
-                        <div class="ss-bld-phrase">går <span class="ss-bld-prep">i</span> biograf(en)</div>
-                        <div class="ss-bld-note">Oplevelsesrum med vægge og mørke omkring tilskueren: <em>går i biograf, i teatret, i svømmehallen, i fitnesscenteret</em>.</div>
-                    </div>
-                    <div class="ss-bld-item">
-                        <div class="ss-bld-phrase">går <span class="ss-bld-prep">i</span> skole</div>
-                        <div class="ss-bld-note">Den generelle daglige ramme uden navn (også <em>går i børnehave, i kirke, i banken</em>).</div>
-                    </div>
-                </div>
-            </div>
+                    <rect x="242" y="12" width="206" height="116" rx="12" fill="#151a21" stroke="#fbbf24" stroke-width="2"/>
+                    <text x="345" y="33" text-anchor="middle" fill="#fde68a" font-size="11.2" font-weight="800">PÅ · NAVN / HØJERE TRIN</text>
+                    <polygon points="345,45 278,66 412,66" fill="rgba(251,191,36,0.16)" stroke="#fbbf24" stroke-width="1.6"/>
+                    <rect x="286" y="66" width="118" height="44" rx="4" fill="#1e293b" stroke="#fbbf24" stroke-width="1.5"/>
+                    <text x="345" y="84" text-anchor="middle" fill="#fef3c7" font-size="10.2" font-weight="800">på Vesterbroskole</text>
+                    <text x="345" y="100" text-anchor="middle" fill="#fde68a" font-size="9.5" font-weight="700">på gymnasiet · på universitetet</text>
+                </svg>
+            `,
+            tasks: [
+                { prompt: 'Min søn begynder ___ skole til august.', options: ['i', 'på'], correct: 0, ok: 'Rigtigt — den generelle hverdagsramme uden navn bruger »i skole«.', no: 'Uden et konkret skolenavn bruges den generelle ramme: »i skole«.' },
+                { prompt: 'Min storesøster går ___ Vesterbroskole.', options: ['i', 'på'], correct: 1, ok: 'Rigtigt — en konkret navngiven skole tager »på«.', no: 'Når skolens navn nævnes, skifter dansk til »på«.' }
+            ]
+        },
+        {
+            id: 'arbejde_bld',
+            tabLabel: '2. Arbejde',
+            title: 'Arbejde: Organisation (i) vs. arbejdsfunktion (på)',
+            why: 'Når du er en del af <strong>selve organisationen</strong> og fællesskabet indefra, bruges <strong>i</strong> (<em>i et firma, i en virksomhed, i en afdeling</em>). Når fokus ligger på <strong>arbejdsstedet og din funktion</strong>, bruges <strong>på</strong> (<em>på arbejde, på kontoret, på fabrikken, på værkstedet, på lageret</em>).',
+            iLabel: 'I — Selve organisationen',
+            iNote: 'Du er en del af fællesskabet og rammen indefra.',
+            iChips: ['i et firma', 'i en virksomhed', 'i en afdeling'],
+            paaLabel: 'PÅ — Arbejdssted & funktion',
+            paaNote: 'Fokus ligger på selve stedet, hvor du udfører din opgave.',
+            paaChips: ['på arbejde', 'på kontoret', 'på fabrikken', 'på værkstedet', 'på lageret'],
+            svg: `
+                <svg viewBox="0 0 460 140" width="100%" style="max-width:520px; display:block; margin:0 auto;">
+                    <rect x="12" y="12" width="206" height="116" rx="12" fill="#151a21" stroke="#38bdf8" stroke-width="2"/>
+                    <text x="115" y="33" text-anchor="middle" fill="#7dd3fc" font-size="11.2" font-weight="800">I · ORGANISATIONEN</text>
+                    <rect x="34" y="46" width="162" height="68" rx="10" fill="rgba(56,189,248,0.1)" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="5 3"/>
+                    <text x="115" y="74" text-anchor="middle" fill="#f8fafc" font-size="11" font-weight="800">i et firma · i en virksomhed</text>
+                    <text x="115" y="96" text-anchor="middle" fill="#7dd3fc" font-size="10.2" font-weight="700">i en afdeling</text>
 
-            <div class="ss-bld-card afstand">
-                <div class="ss-bld-title">
-                    <span>🏛️ Offentlige institutioner & navngivne steder</span>
-                    <span class="ss-bld-pill">Bruger PÅ</span>
-                </div>
-                <div class="ss-bld-list">
-                    <div class="ss-bld-item">
-                        <div class="ss-bld-phrase">går <span class="ss-bld-prep">på</span> Vesterbroskole &bull; går <span class="ss-bld-prep">på</span> universitetet</div>
-                        <div class="ss-bld-note">Præcise navngivne skoler og videregående uddannelser ses som institutioner på samfundets kort: <em>på Vesterbroskole, på gymnasiet, på universitetet</em>.</div>
-                    </div>
-                    <div class="ss-bld-item">
-                        <div class="ss-bld-phrase">går <span class="ss-bld-prep">på</span> biblioteket &bull; tager <span class="ss-bld-prep">på</span> hospitalet</div>
-                        <div class="ss-bld-note">Offentlige bygninger og samfundsfunktioner bruger fast <strong>på</strong>: <em>på biblioteket, på hospitalet, på rådhuset, på politistationen, på apoteket, på posthuset</em>.</div>
-                    </div>
-                </div>
-            </div>
-        </div>
+                    <rect x="242" y="12" width="206" height="116" rx="12" fill="#151a21" stroke="#fbbf24" stroke-width="2"/>
+                    <text x="345" y="33" text-anchor="middle" fill="#fde68a" font-size="11.2" font-weight="800">PÅ · ARBEJDSFUNKTION</text>
+                    <line x1="262" y1="98" x2="428" y2="98" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+                    <rect x="272" y="54" width="66" height="36" rx="6" fill="rgba(251,191,36,0.16)" stroke="#fbbf24" stroke-width="1.5"/>
+                    <text x="305" y="76" text-anchor="middle" fill="#fef3c7" font-size="10" font-weight="800">på arbejde</text>
+                    <rect x="346" y="54" width="74" height="36" rx="6" fill="rgba(251,191,36,0.16)" stroke="#fbbf24" stroke-width="1.5"/>
+                    <text x="383" y="76" text-anchor="middle" fill="#fef3c7" font-size="10" font-weight="800">på værkstedet</text>
+                    <text x="345" y="116" text-anchor="middle" fill="#fde68a" font-size="9.6" font-weight="700">på kontoret · på fabrikken · på lageret</text>
+                </svg>
+            `,
+            tasks: [
+                { prompt: 'Han arbejder ___ lageret hver eftermiddag.', options: ['i', 'på'], correct: 1, ok: 'Rigtigt — lageret, værkstedet og kontoret er arbejdssteder → »på lageret«.', no: 'Arbejdssted og funktion bruger »på« → »på lageret«.' },
+                { prompt: 'Hun er ansat ___ en ny afdeling.', options: ['i', 'på'], correct: 0, ok: 'Rigtigt — en afdeling, et firma og en virksomhed er organisationsrammer → »i«.', no: 'Selve organisationen (firma, virksomhed, afdeling) bruger »i«.' }
+            ]
+        },
+        {
+            id: 'byens_bygninger',
+            tabLabel: '3. Byens bygninger',
+            title: 'Byens bygninger: Oplevelsesrum (i) vs. offentlig service (på)',
+            why: 'Indkøbs- og oplevelsesrum har vægge, hylder, vand eller mørke, der omslutter dig — derfor bruges <strong>i</strong> (<em>i supermarkedet, i Netto, i bageriet, i tøjbutikken, i biografen, i teatret, i svømmehallen, i fitnesscenteret</em>). Når du opsøger en <strong>offentlig institution eller samfundsydelse</strong>, bruges <strong>på</strong> (<em>på biblioteket, på hospitalet, på rådhuset, på politistationen, på apoteket, på posthuset</em>).',
+            iLabel: 'I — Indkøbs- & oplevelsesrum',
+            iNote: 'Rum med vægge, hylder, vand eller mørke, der omslutter dig.',
+            iChips: ['i supermarkedet', 'i Netto', 'i bageriet', 'i tøjbutikken', 'i biografen', 'i teatret', 'i svømmehallen', 'i fitnesscenteret'],
+            paaLabel: 'PÅ — Offentlige institutioner & service',
+            paaNote: 'Du opsøger en bestemt samfundsfunktion eller ydelse.',
+            paaChips: ['på biblioteket', 'på hospitalet', 'på rådhuset', 'på politistationen', 'på apoteket', 'på posthuset'],
+            svg: `
+                <svg viewBox="0 0 460 140" width="100%" style="max-width:520px; display:block; margin:0 auto;">
+                    <rect x="12" y="12" width="206" height="116" rx="12" fill="#151a21" stroke="#38bdf8" stroke-width="2"/>
+                    <text x="115" y="33" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="800">I · INDKØB & OPLEVELSESRUM</text>
+                    <path d="M40 46 L40 108 L190 108 L190 46" fill="rgba(56,189,248,0.12)" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round"/>
+                    <text x="115" y="72" text-anchor="middle" fill="#f8fafc" font-size="10.5" font-weight="800">i supermarkedet · i biografen</text>
+                    <text x="115" y="94" text-anchor="middle" fill="#7dd3fc" font-size="10" font-weight="700">i svømmehallen · i Netto</text>
 
-        <div class="ss-bld-card afstand" style="margin-bottom: 1.4rem;">
-            <div class="ss-bld-title">
-                <span>🍽️ Alle steder hvor man spiser og drikker</span>
-                <span class="ss-bld-pill">Altid PÅ</span>
-            </div>
-            <div class="ss-bld-list" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.7rem;">
-                <div class="ss-bld-item">
-                    <div class="ss-bld-phrase">går <span class="ss-bld-prep">på</span> restaurant</div>
-                    <div class="ss-bld-note">Man tager ud til en serveringsflade og sidder ved et dækket bord.</div>
-                </div>
-                <div class="ss-bld-item">
-                    <div class="ss-bld-phrase">går <span class="ss-bld-prep">på</span> café / <span class="ss-bld-prep">på</span> pizzeria</div>
-                    <div class="ss-bld-note">Gælder alle spisesteder og udskænkningssteder: <em>på café, på kro, på burgerbar, på bodega</em>.</div>
-                </div>
-                <div class="ss-bld-item">
-                    <div class="ss-bld-phrase">spiser <span class="ss-bld-prep">på</span> McDonald's / <span class="ss-bld-prep">på</span> hotel</div>
-                    <div class="ss-bld-note">Også konkrete restaurantnavne og hoteller følger spisested-reglen med <strong>på</strong>.</div>
-                </div>
-            </div>
-        </div>
+                    <rect x="242" y="12" width="206" height="116" rx="12" fill="#151a21" stroke="#fbbf24" stroke-width="2"/>
+                    <text x="345" y="33" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="800">PÅ · OFFENTLIG SERVICE</text>
+                    <polygon points="345,45 274,64 416,64" fill="rgba(251,191,36,0.15)" stroke="#fbbf24" stroke-width="1.6"/>
+                    <line x1="286" y1="64" x2="286" y2="104" stroke="#fbbf24" stroke-width="2.2"/>
+                    <line x1="345" y1="64" x2="345" y2="104" stroke="#fbbf24" stroke-width="2.2"/>
+                    <line x1="404" y1="64" x2="404" y2="104" stroke="#fbbf24" stroke-width="2.2"/>
+                    <line x1="270" y1="104" x2="420" y2="104" stroke="#fbbf24" stroke-width="2.5"/>
+                    <text x="345" y="120" text-anchor="middle" fill="#fef3c7" font-size="9.8" font-weight="800">på biblioteket · på hospitalet · på apoteket</text>
+                </svg>
+            `,
+            tasks: [
+                { prompt: 'Jeg skal hente medicin ___ apoteket.', options: ['i', 'på'], correct: 1, ok: 'Rigtigt — apoteket, biblioteket og hospitalet er offentlig service → »på apoteket«.', no: 'Offentlige institutioner og service bruger »på« → »på apoteket«.' },
+                { prompt: 'Vi skal ___ svømmehallen i eftermiddag.', options: ['i', 'på'], correct: 0, ok: 'Rigtigt — svømmehallen, biografen og supermarkedet er omsluttende rum → »i svømmehallen«.', no: 'Indkøbs- og oplevelsesrum (svømmehal, biograf, Netto) bruger »i«.' }
+            ]
+        },
+        {
+            id: 'mad_ophold',
+            tabLabel: '4. Mad & ophold',
+            title: 'Mad og ophold: Dit eget rum (i) vs. serveringsfladen (på)',
+            why: 'Hjemme sidder du i <strong>dit eget lukkede rum</strong> omkring dig (<em>i køkkenet, i stuen</em>). Når du tager ud til et <strong>spisested eller hotel</strong>, opsøger du en ydelse og sidder ved et dækket bord — en serveringsflade — derfor bruges <strong>på</strong> (<em>på restaurant, på café, på pizzeria, på kro, på bodega, på McDonald\'s, på hotel</em>).',
+            iLabel: 'I — Hjemmets opholdsrum',
+            iNote: 'Dit eget lukkede rum omkring dig.',
+            iChips: ['i køkkenet', 'i stuen'],
+            paaLabel: 'PÅ — Spisesteder & hoteller',
+            paaNote: 'Du tager ud til en ydelse og sidder ved et dækket bord – en serveringsflade.',
+            paaChips: ['på restaurant', 'på café', 'på pizzeria', 'på kro', 'på bodega', "på McDonald's", 'på hotel'],
+            svg: `
+                <svg viewBox="0 0 460 140" width="100%" style="max-width:520px; display:block; margin:0 auto;">
+                    <rect x="12" y="12" width="206" height="116" rx="12" fill="#151a21" stroke="#38bdf8" stroke-width="2"/>
+                    <text x="115" y="33" text-anchor="middle" fill="#7dd3fc" font-size="11.2" font-weight="800">I · DIT EGET OPHOLDSRUM</text>
+                    <rect x="44" y="48" width="142" height="64" rx="10" fill="rgba(56,189,248,0.12)" stroke="#38bdf8" stroke-width="2"/>
+                    <text x="115" y="76" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="800">i køkkenet · i stuen</text>
+                    <text x="115" y="96" text-anchor="middle" fill="#7dd3fc" font-size="9.8" font-weight="700">lukket rum hjemme</text>
 
-        <div class="ss-insp-aha">
-            <strong>Huskeregel til bygninger:</strong> Hverdagens indkøb og oplevelsesrum føles som huler du træder ind <strong>i</strong> (<em>i supermarkedet, i biograf, i skole</em>).
-            Men så snart det er en <strong>offentlig institution</strong> (<em>på biblioteket, på hospitalet, på universitetet</em>), en <strong>præcis navngiven skole</strong> (<em>på Vesterbroskole</em>) eller et <strong>sted man spiser</strong> (<em>på restaurant, på café</em>), skifter kameraet til <strong>på</strong>!
-        </div>
-    `;
+                    <rect x="242" y="12" width="206" height="116" rx="12" fill="#151a21" stroke="#fbbf24" stroke-width="2"/>
+                    <text x="345" y="33" text-anchor="middle" fill="#fde68a" font-size="11.2" font-weight="800">PÅ · SERVERINGSFLADEN</text>
+                    <!-- Dækket bord / serveringsflade -->
+                    <line x1="274" y1="84" x2="416" y2="84" stroke="#fbbf24" stroke-width="3.5" stroke-linecap="round"/>
+                    <line x1="296" y1="84" x2="296" y2="108" stroke="#94a3b8" stroke-width="2.2"/>
+                    <line x1="394" y1="84" x2="394" y2="108" stroke="#94a3b8" stroke-width="2.2"/>
+                    <ellipse cx="345" cy="76" rx="22" ry="6" fill="rgba(251,191,36,0.22)" stroke="#fbbf24" stroke-width="1.6"/>
+                    <text x="345" y="60" text-anchor="middle" fill="#fef3c7" font-size="10.2" font-weight="800">på restaurant · på café</text>
+                    <text x="345" y="120" text-anchor="middle" fill="#fde68a" font-size="9.6" font-weight="700">på pizzeria · på kro · på hotel</text>
+                </svg>
+            `,
+            tasks: [
+                { prompt: 'Skal vi mødes ___ en café i centrum?', options: ['i', 'på'], correct: 1, ok: 'Rigtigt — alle spisesteder og caféer bruger »på« (serveringsflade).', no: 'Spisesteder, caféer og hoteller bruger altid »på«.' },
+                { prompt: 'I aften spiser vi hjemme ___ stuen.', options: ['i', 'på'], correct: 0, ok: 'Rigtigt — hjemmets opholdsrum (stuen, køkkenet) bruger »i«.', no: 'Dit eget opholdsrum hjemme (stuen, køkkenet) bruger »i«.' }
+            ]
+        }
+    ];
+
+    let activeBldIdx = 0;
+    let showBldWhy = false;
+    let bldTaskIdx = 0;
+    let bldChoice = null;
+
+    function renderBuildingsPanel() {
+        const d = BUILDING_DOMAINS[activeBldIdx];
+        const curTask = d.tasks[bldTaskIdx];
+        panelBuildings.innerHTML = `
+            <div class="ip-dom-card">
+                <div class="ip-dom-subtabs" role="tablist">
+                    ${BUILDING_DOMAINS.map((item, idx) => `
+                        <button type="button" class="ip-dom-subtab ${idx === activeBldIdx ? 'active' : ''}" data-bld-idx="${idx}">
+                            ${item.tabLabel}
+                        </button>
+                    `).join('')}
+                </div>
+
+                <div class="ip-dom-head">
+                    <h2 class="ip-dom-title">${d.title}</h2>
+                    <button type="button" class="ip-dom-why-btn" id="ip-bld-why-btn">
+                        ${showBldWhy ? 'Skjul regel' : '? Hvorfor?'}
+                    </button>
+                </div>
+
+                ${showBldWhy ? `<div class="ip-dom-why-box">${d.why}</div>` : ''}
+
+                <div class="ip-dom-svg-box">${d.svg}</div>
+
+                <div class="ip-dom-cols">
+                    <div class="ip-dom-col i-col">
+                        <div class="ip-dom-col-label">${d.iLabel}</div>
+                        <div class="ip-dom-chips">
+                            ${d.iChips.map(c => `<span class="ip-dom-chip">${c}</span>`).join('')}
+                        </div>
+                        <div style="margin-top:0.5rem; font-size:0.8rem; color:#94a3b8; line-height:1.4;">${d.iNote}</div>
+                    </div>
+                    <div class="ip-dom-col paa-col">
+                        <div class="ip-dom-col-label">${d.paaLabel}</div>
+                        <div class="ip-dom-chips">
+                            ${d.paaChips.map(c => `<span class="ip-dom-chip">${c}</span>`).join('')}
+                        </div>
+                        <div style="margin-top:0.5rem; font-size:0.8rem; color:#94a3b8; line-height:1.4;">${d.paaNote}</div>
+                    </div>
+                </div>
+
+                <div class="ip-dom-quiz">
+                    <div class="ip-dom-q-meta">
+                        <span style="color:#fbbf24; text-transform:uppercase; letter-spacing:0.05em;">Prøv selv</span>
+                        <span>${bldTaskIdx + 1} / ${d.tasks.length}</span>
+                    </div>
+                    <div class="ip-dom-q-prompt">${curTask.prompt}</div>
+                    <div class="ip-dom-q-opts">
+                        ${curTask.options.map((opt, oIdx) => {
+                            let cls = 'ip-dom-q-btn';
+                            if (bldChoice !== null) {
+                                if (oIdx === curTask.correct) cls += ' ok';
+                                else if (oIdx === bldChoice) cls += ' no';
+                            }
+                            return `<button type="button" class="${cls}" data-bld-opt="${oIdx}" ${bldChoice !== null ? 'disabled' : ''}>${opt}</button>`;
+                        }).join('')}
+                    </div>
+                    ${bldChoice !== null ? `
+                        <div class="ip-dom-q-fb" style="color:${bldChoice === curTask.correct ? '#86efac' : '#fde68a'};">
+                            <span>${bldChoice === curTask.correct ? '✓ ' + curTask.ok : curTask.no}</span>
+                            <button type="button" class="ip-dom-subtab active" id="ip-bld-q-next" style="padding:0.3rem 0.75rem; font-size:0.8rem;">
+                                ${bldTaskIdx < d.tasks.length - 1 ? 'Næste →' : 'Prøv igen ↻'}
+                            </button>
+                        </div>
+                    ` : ''}
+                </div>
+            </div>
+        `;
+
+        panelBuildings.querySelectorAll('[data-bld-idx]').forEach(btn => {
+            btn.onclick = () => {
+                activeBldIdx = parseInt(btn.getAttribute('data-bld-idx'), 10);
+                showBldWhy = false;
+                bldTaskIdx = 0;
+                bldChoice = null;
+                renderBuildingsPanel();
+            };
+        });
+        const whyBtn = panelBuildings.querySelector('#ip-bld-why-btn');
+        if (whyBtn) whyBtn.onclick = () => { showBldWhy = !showBldWhy; renderBuildingsPanel(); };
+
+        panelBuildings.querySelectorAll('[data-bld-opt]').forEach(btn => {
+            btn.onclick = () => {
+                if (bldChoice !== null) return;
+                bldChoice = parseInt(btn.getAttribute('data-bld-opt'), 10);
+                renderBuildingsPanel();
+            };
+        });
+        const nextBtn = panelBuildings.querySelector('#ip-bld-q-next');
+        if (nextBtn) {
+            nextBtn.onclick = () => {
+                bldTaskIdx = (bldTaskIdx + 1) % d.tasks.length;
+                bldChoice = null;
+                renderBuildingsPanel();
+            };
+        }
+    }
+
+    renderBuildingsPanel();
     panelsContainer.appendChild(panelBuildings);
 
     const panelQuiz = document.createElement('div');
@@ -989,10 +1551,10 @@ export function renderSansningIPaaView(container, navigateFn, extraData = {}) {
                     <h2 style="font-size: 1.75rem; margin: 0.4rem 0 0.9rem; color: #fde68a;">
                         Stedsprøven gennemført!
                     </h2>
-                    <p style="font-size: 1.08rem; color: #FFC9CD; margin-bottom: 1.5rem;">
+                    <p style="font-size: 1.05rem; color: #cbd5e1; margin-bottom: 1.5rem;">
                         Du fik <strong>${quizScore} af ${quizQuestions.length}</strong> rigtige.
                     </p>
-                    <button class="ss-back-btn" id="btn-restart-quiz" style="margin: 0 auto; background: #FF4D5E; border-color: #FF4D5E;">
+                    <button class="ss-back-btn" id="btn-restart-quiz" style="margin: 0 auto; background: #2b6e78; border-color: #3d8b96; color: #ffffff;">
                         Tag prøven igen
                     </button>
                 </div>

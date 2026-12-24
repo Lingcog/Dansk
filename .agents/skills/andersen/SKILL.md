@@ -106,22 +106,26 @@ Formålet er en rolig **museums-/forlagsramme**, der fungerer på tværs af alle
 
 Reference-implementering: `src/components/KlodsHansVisualSentence1Lab.js` og `src/components/GrantraeetVisualLab.js` (Del 1).
 
-Bygger på **6 faste principper**, der gør forklaringsboksene umiddelbart forståelige for både DU1- og DU2-kursister:
+Bygger på **7 faste principper**, der gør forklaringsboksene umiddelbart forståelige for både DU1- og DU2-kursister (og for helt nye begyndere i et nyt sprog):
 
-1. **Korte danske mærkater direkte på symbolerne (slut med "ordløse gåder"):**
-   - Hvert grafisk element i det halvtransparente SVG-diagram-overlay (`renderHybridOverlaySvg`, nederst på billedet med `preserveAspectRatio="xMidYMax meet"`) eller rene SVG-diagram skal bære **1–3 korte, tydelige danske mærkater** direkte på eller lige ved symbolet (fx `[ inde ]` · `ude i skoven`, `stod (før) ← nu`, `sol · frisk luft · god plads`, `hvert år`, `sagde` / `lytte`, `mange dage` → `én dag`).
-   - Forklaringsboksene forbliver **100 % dansk (0 % oversættelse)** — mærkaterne er korte danske hverdagsord, der forankrer billedet uden at blive til lange forklaringer.
-2. **Ingen dobbelt overskrift oven over billedet/diagrammet:**
-   - Fjern både top-pilen (`chipLabel`) og kort-overskriften (`leftTitle`) over billedet/diagrammet, når diagrammet selv bærer de danske mærkater (`hideLeftTitle: true` / `isGrantraeetPart1`). Kun `Luk`-knappen og selve billedet/diagrammet vises, så øjet går direkte til billedet.
-3. **Ingen `vs.`-billeder (modsat-kolonner) i forklaringsboksene:**
+1. **Korte målsprogs-mærkater direkte på symbolerne (slut med "ordløse gåder"):**
+   - Hvert grafisk element i det halvtransparente SVG-diagram-overlay (`renderHybridOverlaySvg`, nederst på billedet med `preserveAspectRatio="xMidYMax meet"`) eller rene SVG-diagram skal bære **1–3 korte, tydelige målsprogs-mærkater** direkte på eller lige ved symbolet (fx `[ inde ]` · `ude i skoven`, `stod (før) ← nu`, `sol · frisk luft · god plads`, `hvert år`, `sagde` / `lytte`, `mange dage` → `én dag`).
+   - Forklaringsboksene forbliver **100 % på målsproget (0 % oversættelse)** — mærkaterne er korte hverdagsord, der forankrer billedet uden at blive til lange forklaringer.
+2. **Integreret 1:1-grafik — Begyndertesten (aldrig en separat tekstboks ved siden af et ikon):**
+   - Forestil dig en bruger, der **ikke forstår et eneste ord** af målsproget. Når ordene klumpes sammen i én separat tekstboks ved siden af et ikon (`[ ikon ] | [ samlet tekstboks ]`), skal begynderen stadig gætte, hvilket ord der peger på hvad.
+   - I stedet skal **hvert nøgleord sidde direkte PÅ eller LIGE VED sit eget grafiske element inde i et samlet diagram** (som i *Grantræet*: `sol` ved solen, `frisk luft` ved vind-bølgen, `god plads` ved plads-firkanten — eller `szeroka` ved bredde-måleren `⟷` + `rzeka Wisła` ved de blå bølger; `wysoki` ved højde-måleren `↕` + `zamek` ved tårnet + `na wzgórzu` på den grønne bakke; `szybko biegli` ved fartpilen + `domów` ved huset + `ciężkie drzwi` ved den lukkede røde dør).
+   - *Billedet giver stemning og kontekst · grafikken nedbryder betydningen i konkrete elementer · hvert ord sidder 1:1 direkte på sit eget element — helt uden separat tekstboks.*
+3. **Ingen dobbelt overskrift oven over billedet/diagrammet:**
+   - Fjern både top-pilen (`chipLabel`) og kort-overskriften (`leftTitle`) over billedet/diagrammet, når diagrammet selv bærer målsprogs-mærkaterne (`hideLeftTitle: true` / `isCleanAndersenBox`). Kun `Luk`-knappen og selve billedet/diagrammet vises, så øjet går direkte til billedet.
+4. **Ingen `vs.`-billeder (modsat-kolonner) i forklaringsboksene:**
    - Vis **kun ét rent 1-spalte-kort** af det, der faktisk står i sætningen — ingen 2-spalte `vs.`-modsatbilleder (fx *varm sol vs. kold sne* eller *glad vs. vred*), som forvirrer kursisten i læsesituationen.
-4. **Ingen parentes-bemærkninger eller meta-sprog:**
+5. **Ingen parentes-bemærkninger eller meta-sprog:**
    - Ingen parentes-forklaringer som `(talebølger)`, `(ude ⟷ inde)`, `(passiv handling)` eller `(negation ✕)` i boks-etiketter eller titler.
-5. **Visuel præcision: Kun pil ved ægte bevægelse — og rødt kryds (`✕`) ved negation:**
+6. **Visuel præcision: Kun pil ved ægte bevægelse — og rødt kryds (`✕`) ved negation:**
    - **Ingen bevægelsespile ved sted/ro** (fx `ude i skoven`, `i skoven · vinter`). Brug kun bevægelsespile, når der faktisk sker en bevægelse/handling (`kom ind`, `sat ind i en varm stue`, `hen over`, `lagde på vognen`).
    - **Negation:** Vis det benægtede billedindhold/diagram med et stort, tydeligt rødt **kryds (`✕`)** direkte hen over (fx `tænkte` → kryds over *sol/frisk luft/god plads*; `lyttede ikke` → kryds over *øre + lydbølger*; `mere har vi ikke set` → kryds over *øje*).
    - **Tidspile-konvention:** Datidspile peger **altid mod venstre (`←`)** med mærkatet `før` ← `nu`; fremtidspile peger **altid mod højre (`→`)**.
-6. **Saml naturlige chunks, fjern støjende enkeltords-bokse og brug scene-tro billeder:**
+7. **Saml naturlige chunks, fjern støjende enkeltords-bokse og brug scene-tro billeder:**
    - Forklaringsboksen skal gælde **sammenhængende, meningsbærende tekststykker (chunks)** — fx *»de satte sig ved træet«*, *»lyttede ikke«*, *»nogle træer bliver fældet«*, *»sat ind i en varm stue«*, *»mere har vi ikke set«*, *»Det var helt vidunderligt!«* og *»unge grantræ«*.
    - Fjern støjende enkeltords-bokse uden pædagogisk gevinst (fx `hvor`, `lille` i *lille hare*, `små` i *små gråspurve*, `stor` i *stor vogn*).
    - Billederne skal matche historiens faktiske sted, årstid og udviklingstrin i scenen (fx det halvvoksne træ i den grønne skov fra vrimlebillede nr. 3 til `ungdom` og `gråspurvene`, og juletræet i stuen til `Det var helt vidunderligt!`).

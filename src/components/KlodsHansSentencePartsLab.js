@@ -8,6 +8,8 @@
  * Stil: Kølig skandinavisk minimalisme (skifer + monokrome knapper + én petrol-accent), nul emojis.
  */
 
+import { KLODS_HANS_A1_DEL1_PARTS_CATEGORIES } from '../data/klods_hans_a1_del1.js';
+
 const PARTS_CATEGORIES = [
     {
         key: 'hvem_handling',
@@ -1961,7 +1963,7 @@ const LECH_CZECH_RUS_PARTS_BY_SCENE = {
     ]
 };
 
-export function createSentencePartsLab({ storyId = 'klods_hans', sceneIndex = 0, onHighlightParts = null } = {}) {
+export function createSentencePartsLab({ storyId = 'klods_hans', sceneIndex = 0, level = 'a2', onHighlightParts = null } = {}) {
     if (!document.getElementById('kh-parts-lab-styles')) {
         const st = document.createElement('style');
         st.id = 'kh-parts-lab-styles';
@@ -2180,7 +2182,9 @@ export function createSentencePartsLab({ storyId = 'klods_hans', sceneIndex = 0,
                 ? (BAZYLISZEK_PARTS_BY_SCENE[sceneIndex] || BAZYLISZEK_PARTS_BY_SCENE[0])
                 : (storyId === 'smok_wawelski'
                     ? (SMOK_WAWELSKI_PARTS_BY_SCENE[sceneIndex] || SMOK_WAWELSKI_PARTS_BY_SCENE[0])
-                    : (sceneIndex === 1 ? SCENE_2_PARTS_CATEGORIES : PARTS_CATEGORIES))));
+                    : (sceneIndex === 1
+                        ? SCENE_2_PARTS_CATEGORIES
+                        : (level === 'a1' ? KLODS_HANS_A1_DEL1_PARTS_CATEGORIES : PARTS_CATEGORIES)))));
     let activeCatKey = activeCategories[0].key;
     const stateMap = {};
 

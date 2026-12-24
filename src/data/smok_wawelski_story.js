@@ -1,5 +1,5 @@
 /**
- * Smok Wawelski — Polsk A2-eventyr (lokal læseoplevelse på localhost)
+ * Smok Wawelski - Polsk A2-eventyr (lokal læseoplevelse på localhost)
  * Bygget efter @andersen-principperne: 100 % polsk læsning + dansk støtte i opgaverne.
  */
 
@@ -16,8 +16,8 @@ export const smokWawelskiStory = {
     "hasWimmelbilder": true,
     "quote": "»Kto pokona wielkiego smoka i uratuje nasze miasto?«",
     "quoteEn": "»Kto pokona wielkiego smoka i uratuje nasze miasto?«",
-    "teaser": "Læs Polens mest berømte eventyr på polsk uden oversættelse — med 3 vrimlebilleder, billedforklaringer, polske grammatikopgaver med dansk støtte og 9 forståelsesspørgsmål.",
-    "teaserEn": "Read Poland’s most famous legend in Polish without translation — with 3 Wimmelbilder, visual chunk explanations, Polish grammar tasks, and 9 comprehension questions.",
+    "teaser": "Læs Polens mest berømte eventyr på polsk uden oversættelse - med 3 vrimlebilleder, billedforklaringer, polske grammatikopgaver med dansk støtte og 9 forståelsesspørgsmål.",
+    "teaserEn": "Read Poland’s most famous legend in Polish without translation - with 3 Wimmelbilder, visual chunk explanations, Polish grammar tasks, and 9 comprehension questions.",
     "sections": [
         {
             "chapter": "Del 1: Na Wawelu",
@@ -1536,7 +1536,7 @@ export const smokWawelskiStory = {
                                 "ogień"
                             ],
                             "correct": 0,
-                            "explanation": "**miasto** kończy się na **-o** (spokojne miasto było) — to rodzaj nijaki.",
+                            "explanation": "**miasto** kończy się na **-o** (spokojne miasto było) - to rodzaj nijaki.",
                             "explanationEn": "**miasto** (by) ender på **-o** (**spokojne miasto było** = den rolige by var), så det er intetkøn."
                         },
                         {
@@ -1552,7 +1552,7 @@ export const smokWawelskiStory = {
                                 "rzeka"
                             ],
                             "correct": 0,
-                            "explanation": "**ogień** kończy się na spółgłoskę (**gorący ogień**) — to rodzaj męski.",
+                            "explanation": "**ogień** kończy się na spółgłoskę (**gorący ogień**) - to rodzaj męski.",
                             "explanationEn": "**ogień** (ild) ender på en konsonant (**gorący ogień** = varm ild), så det er hankøn."
                         },
                         {
@@ -1644,13 +1644,13 @@ export const smokWawelskiStory = {
                             "options": [
                                 "»do domu« pokazuje ruch w stronę środka, a »w domu« oznacza bycie w środku",
                                 "»do domu« oznacza czas przeszły, a »w domu« oznacza czas przyszły",
-                                "Oba zdania znaczą dokładnie to samo — to tylko liczba pojedyncza i mnoga",
+                                "Oba zdania znaczą dokładnie to samo - to tylko liczba pojedyncza i mnoga",
                                 "»w domu« pokazuje szybki ruch na zewnątrz, a »do domu« oznacza stanie w miejscu"
                             ],
                             "optionsEn": [
                                 "»do domu« viser bevægelse hen mod/ind i huset, mens »w domu« betyder at man allerede er inde",
                                 "»do domu« markerer datid, mens »w domu« markerer fremtid",
-                                "Begge sætninger betyder præcis det samme — kun forskel på ental og flertal",
+                                "Begge sætninger betyder præcis det samme - kun forskel på ental og flertal",
                                 "»w domu« viser hurtig bevægelse udad, mens »do domu« betyder at stå stille"
                             ],
                             "correct": 0,
@@ -1813,7 +1813,7 @@ export const smokWawelskiStory = {
                             ],
                             "correct": 0,
                             "explanation": "**pracuje** i **pije** to formy czasu teraźniejszego (teraz) dla trzeciej osoby liczby pojedynczej.",
-                            "explanationEn": "**pracuje** (arbejder) og **pije** (drikker) er nutidsformer — de passer til **teraz** (nu)."
+                            "explanationEn": "**pracuje** (arbejder) og **pije** (drikker) er nutidsformer - de passer til **teraz** (nu)."
                         },
                         {
                             "id": "sw_s1_v4",
@@ -1829,7 +1829,7 @@ export const smokWawelskiStory = {
                             ],
                             "correct": 0,
                             "explanation": "**kupi** i **pomoże** to dokonane formy czasu przyszłego, które pasują do słowa **jutro**.",
-                            "explanationEn": "**kupi** (vil købe) og **pomoże** (vil hjælpe) er perfektive fremtidsformer uden hjælpeverbum — passer til **jutro** (i morgen)."
+                            "explanationEn": "**kupi** (vil købe) og **pomoże** (vil hjælpe) er perfektive fremtidsformer uden hjælpeverbum - passer til **jutro** (i morgen)."
                         },
                         {
                             "id": "sw_s1_v5",
@@ -1863,17 +1863,17 @@ export const smokWawelskiStory = {
                                 "**piła** pokazuje trwający proces, a **wypiła** oznacza, że kawa jest już skończona",
                                 "**piła** to rodzaj żeński, a **wypiła** to rodzaj męski",
                                 "**wypiła** oznacza, że Anna będzie pić kawę dopiero jutro",
-                                "Nie ma żadnej różnicy — oba słowa znaczą, że Anna nie lubi kawy"
+                                "Nie ma żadnej różnicy - oba słowa znaczą, że Anna nie lubi kawy"
                             ],
                             "optionsEn": [
                                 "**piła** viser selve processen, mens **wypiła** betyder, at kaffen er drukket helt op (afsluttet handling)",
                                 "**piła** er hunkøn, mens **wypiła** er hankøn",
                                 "**wypiła** betyder, at Anna først drikker kaffe i morgen",
-                                "Der er ingen forskel — begge ord betyder, at Anna ikke kan lide kaffe"
+                                "Der er ingen forskel - begge ord betyder, at Anna ikke kan lide kaffe"
                             ],
                             "correct": 0,
                             "explanation": "**piła** (czasownik niedokonany) opisuje czynność w trakcie, a **wypiła** (dokonany) podkreśla gotowy rezultat.",
-                            "explanationEn": "**piła** (drak — imperfektiv) fokuserer på processen, mens **wypiła** (drak op — perfektiv) viser, at handlingen er helt færdig."
+                            "explanationEn": "**piła** (drak - imperfektiv) fokuserer på processen, mens **wypiła** (drak op - perfektiv) viser, at handlingen er helt færdig."
                         },
                         {
                             "id": "sw_s1_v11",
@@ -1889,7 +1889,7 @@ export const smokWawelskiStory = {
                             ],
                             "correct": 0,
                             "explanation": "**kupił** (dokonany) pasuje do jednego faktu (**pewnego dnia**), a **chodził** (niedokonany) do codziennego nawyku (**codziennie rano**).",
-                            "explanationEn": "**kupił** (købte — perfektiv) passer til én begivenhed (**pewnego dnia** = en dag), mens **chodził** (gik — imperfektiv) viser en gentagen vane (**codziennie rano** = hver morgen)."
+                            "explanationEn": "**kupił** (købte - perfektiv) passer til én begivenhed (**pewnego dnia** = en dag), mens **chodził** (gik - imperfektiv) viser en gentagen vane (**codziennie rano** = hver morgen)."
                         }
                     ]
                 },
@@ -2034,19 +2034,19 @@ export const smokWawelskiStory = {
                             "prompt": "Dlaczego przymiotnik zmienia końcówkę w parze »**nowa** praca« → »wracam z **nowej** pracy« (tak jak »**ciemna** jaskinia« → »z **ciemnej** jaskini«)?",
                             "promptEn": "Hvorfor skifter adjektivet endelse i parret »**nowa** praca« → »wracam z **nowej** pracy« (ligesom »**ciemna** jaskinia« → »z **ciemnej** jaskini«)?",
                             "options": [
-                                "Przymiotnik zawsze dopasowuje swój przypadek do rzeczownika — po **z** oba słowa przechodzą w dopełniacz (**-ej**)",
+                                "Przymiotnik zawsze dopasowuje swój przypadek do rzeczownika - po **z** oba słowa przechodzą w dopełniacz (**-ej**)",
                                 "Końcówka **-ej** zmienia rodzaj żeński na rodzaj męski",
                                 "Końcówka **-ej** oznacza, że praca była dawno temu w przeszłości",
                                 "W języku polskim przymiotniki nigdy nie zmieniają końcówki po przyimkach"
                             ],
                             "optionsEn": [
-                                "Adjektivet følger altid substantivets kasus — efter **z** skifter begge ord til genitiv (**-ej**)",
+                                "Adjektivet følger altid substantivets kasus - efter **z** skifter begge ord til genitiv (**-ej**)",
                                 "Endelsen **-ej** ændrer hunkøn til hankøn",
                                 "Endelsen **-ej** betyder, at arbejdet lå langt tilbage i fortiden",
                                 "På polsk skifter adjektiver aldrig endelse efter forholdsord"
                             ],
                             "correct": 0,
-                            "explanation": "Przymiotnik i rzeczownik tworzą jedną parę — gdy **praca** po **z** zmienia się na **pracy**, **nowa** też zmienia się na **nowej**.",
+                            "explanation": "Przymiotnik i rzeczownik tworzą jedną parę - gdy **praca** po **z** zmienia się na **pracy**, **nowa** też zmienia się na **nowej**.",
                             "explanationEn": "Adjektiv og substantiv hænger altid sammen i kasus: efter **z** (fra) skifter **nowa praca** (nyt arbejde) til genitiv **z nowej pracy** (fra det nye arbejde)."
                         },
                         {
@@ -2109,8 +2109,8 @@ export const smokWawelskiStory = {
                             "id": "sw_s1_adv1",
                             "line": 3,
                             "diagramFocus": "sted",
-                            "prompt": "Jaskinia nie była **daleko** od rzeki — była przeciwnie: »___ rzeki była ciemna jaskinia.«",
-                            "promptEn": "Hulen lå ikke **daleko** fra floden — vælg det modsatte stedsadverbium: »___ rzeki była ciemna jaskinia.«",
+                            "prompt": "Jaskinia nie była **daleko** od rzeki - była przeciwnie: »___ rzeki była ciemna jaskinia.«",
+                            "promptEn": "Hulen lå ikke **daleko** fra floden - vælg det modsatte stedsadverbium: »___ rzeki była ciemna jaskinia.«",
                             "options": [
                                 "Blisko",
                                 "Głośno",
@@ -2126,7 +2126,7 @@ export const smokWawelskiStory = {
                             "line": 5,
                             "diagramFocus": "grad_maade",
                             "prompt": "Smok ryczał tak, że słyszało go całe miasto: »Ryczał ___ głośno nad całym miastem.«",
-                            "promptEn": "Dragen brølede, så hele byen hørte det — indsæt forstærkeren: »Ryczał ___ głośno nad całym miastem.«",
+                            "promptEn": "Dragen brølede, så hele byen hørte det - indsæt forstærkeren: »Ryczał ___ głośno nad całym miastem.«",
                             "options": [
                                 "bardzo",
                                 "nie",
@@ -2141,8 +2141,8 @@ export const smokWawelskiStory = {
                             "id": "sw_s1_adv2",
                             "line": 6,
                             "diagramFocus": "tid",
-                            "prompt": "W części 1 smok był głodny bez przerwy (przeciwieństwo **nigdy**). Użyj tego samego przysłówka w codziennym zdaniu: »Przed pracą Piotr ___ pije gorącą kawę — nigdy o niej nie zapomina.«",
-                            "promptEn": "I Del 1 brugte vi tidsadverbiet modsat **nigdy** om dragen. Brug samme ord i en hverdagssætning om Piotr: »Przed pracą Piotr ___ pije gorącą kawę — nigdy o niej nie zapomina.«",
+                            "prompt": "W części 1 smok był głodny bez przerwy (przeciwieństwo **nigdy**). Użyj tego samego przysłówka w codziennym zdaniu: »Przed pracą Piotr ___ pije gorącą kawę - nigdy o niej nie zapomina.«",
+                            "promptEn": "I Del 1 brugte vi tidsadverbiet modsat **nigdy** om dragen. Brug samme ord i en hverdagssætning om Piotr: »Przed pracą Piotr ___ pije gorącą kawę - nigdy o niej nie zapomina.«",
                             "options": [
                                 "zawsze",
                                 "nigdy",
@@ -2224,13 +2224,13 @@ export const smokWawelskiStory = {
                             "prompt": "Przeczytaj dwa zdania: »Mieszkanie jest bardzo blisko biura. Jest **jednak** dość drogie.« Jaką funkcję pełni małe słowo **jednak**?",
                             "promptEn": "Læs to sætninger: »Mieszkanie jest bardzo blisko biura. Jest **jednak** dość drogie.« Hvilken funktion har småordet **jednak** her?",
                             "options": [
-                                "Wprowadza łagodny kontrast — po zalecie pojawia się niespodziewany minus",
+                                "Wprowadza łagodny kontrast - po zalecie pojawia się niespodziewany minus",
                                 "Pokazuje przyczynę, dlaczego mieszkanie jest blisko biura",
                                 "Informuje, o której godzinie mieszkanie jest otwarte",
                                 "Łączy dwa podobne plusy bez żadnego kontrastu"
                             ],
                             "optionsEn": [
-                                "Skaber en blød kontrast — efter en fordel kommer et uventet minus",
+                                "Skaber en blød kontrast - efter en fordel kommer et uventet minus",
                                 "Forklarer årsagen til, at lejligheden ligger tæt på kontoret",
                                 "Fortæller, hvilket tidspunkt lejligheden er åben",
                                 "Binder to ens fordele sammen uden nogen kontrast"
@@ -2246,20 +2246,20 @@ export const smokWawelskiStory = {
                             "prompt": "W zdaniu »W niedzielę **nikt nie** pracuje w biurze« mamy dwa przeczenia (**nikt** + **nie**). Co oznacza to zdanie po polsku?",
                             "promptEn": "I sætningen »W niedzielę **nikt nie** pracuje w biurze« er der to nægtelser (**nikt** + **nie**). Hvad betyder sætningen på polsk?",
                             "options": [
-                                "Biuro jest puste — język polski zawsze wymaga **nie** przed czasownikiem przy słowie **nikt**",
+                                "Biuro jest puste - język polski zawsze wymaga **nie** przed czasownikiem przy słowie **nikt**",
                                 "Wszyscy pracują, bo dwa przeczenia się znoszą",
                                 "Tylko jedna osoba nie pracuje w niedzielę",
                                 "Słowo **nie** oznacza tutaj pytanie do szefa"
                             ],
                             "optionsEn": [
-                                "Kontoret er tomt — polsk kræver altid **nie** før verbet sammen med **nikt** (dobbelt nægtelse)",
+                                "Kontoret er tomt - polsk kræver altid **nie** før verbet sammen med **nikt** (dobbelt nægtelse)",
                                 "Alle arbejder, fordi to nægtelser ophæver hinanden",
                                 "Kun én person holder fri om søndagen",
                                 "Ordet **nie** gør sætningen til et spørgsmål til chefen"
                             ],
                             "correct": 0,
                             "explanation": "W języku polskim podwójne przeczenie (**nikt nie pracuje**) nie znosi się, lecz jest obowiązkową normą gramatyczną.",
-                            "explanationEn": "På polsk ophæver dobbelt nægtelse ikke hinanden — **nikt nie pracuje** (ingen arbejder) kræver altid **nie** før verbet."
+                            "explanationEn": "På polsk ophæver dobbelt nægtelse ikke hinanden - **nikt nie pracuje** (ingen arbejder) kræver altid **nie** før verbet."
                         },
                         {
                             "id": "sw_s1_adv11",
@@ -2306,7 +2306,7 @@ export const smokWawelskiStory = {
                             "line": 5,
                             "diagramFocus": "tilfoejelse",
                             "prompt": "Ten sam podmiot (**smok**) robi dwie rzeczy po kolei. Wstaw spójnik: »Smok wychodził z ciemnej jaskini ___ ryczał bardzo głośno.«",
-                            "promptEn": "Det samme subjekt (**smok**) gør to ting efter hinanden — indsæt sammenhængsordet: »Smok wychodził z ciemnej jaskini ___ ryczał bardzo głośno.«",
+                            "promptEn": "Det samme subjekt (**smok**) gør to ting efter hinanden - indsæt sammenhængsordet: »Smok wychodził z ciemnej jaskini ___ ryczał bardzo głośno.«",
                             "options": [
                                 "i",
                                 "ale",
@@ -2321,8 +2321,8 @@ export const smokWawelskiStory = {
                             "id": "sw_s1_c2",
                             "line": 8,
                             "diagramFocus": "modsaetning",
-                            "prompt": "Zamek jest silny — ale mimo to jest problem. Wybierz spójnik kontrastu: »Nasz zamek jest silny, ___ nikt nie śpi spokojnie!«",
-                            "promptEn": "Slottet er stærkt, men alligevel er der et problem — vælg modsætningsordet: »Nasz zamek jest silny, ___ nikt nie śpi spokojnie!«",
+                            "prompt": "Zamek jest silny - ale mimo to jest problem. Wybierz spójnik kontrastu: »Nasz zamek jest silny, ___ nikt nie śpi spokojnie!«",
+                            "promptEn": "Slottet er stærkt, men alligevel er der et problem - vælg modsætningsordet: »Nasz zamek jest silny, ___ nikt nie śpi spokojnie!«",
                             "options": [
                                 "ale",
                                 "bo",
@@ -2448,8 +2448,8 @@ export const smokWawelskiStory = {
                                 "Anna pije gorącą kawę, więc jest jeszcze wcześnie rano."
                             ],
                             "correct": 0,
-                            "explanation": "Spóźniony autobus jest przyczyną, a szybki marsz do biura skutkiem — dlatego używamy **więc**.",
-                            "explanationEn": "Den forsinkede **autobus** (bus) er årsagen, og at Ewa går hurtigt til **biuro** (kontoret) er følgen — derfor bruger man **więc** (så/derfor) og ikke **bo** (fordi)."
+                            "explanation": "Spóźniony autobus jest przyczyną, a szybki marsz do biura skutkiem - dlatego używamy **więc**.",
+                            "explanationEn": "Den forsinkede **autobus** (bus) er årsagen, og at Ewa går hurtigt til **biuro** (kontoret) er følgen - derfor bruger man **więc** (så/derfor) og ikke **bo** (fordi)."
                         },
                         {
                             "id": "sw_s1_c11",
@@ -3737,7 +3737,7 @@ export const smokWawelskiStory = {
                             ],
                             "correct": 0,
                             "explanation": "**szewczyk** kończy się na spółgłoskę **-k** i jest rodzaju męskiego (**młody, odważny szewczyk**).",
-                            "explanationEn": "**szewczyk** (skomagerlærling) ender på konsonant og er hankøn — i modsætning til hunkønsordene **skóra** (skind), **owca** (får) og **siarka** (svovl)."
+                            "explanationEn": "**szewczyk** (skomagerlærling) ender på konsonant og er hankøn - i modsætning til hunkønsordene **skóra** (skind), **owca** (får) og **siarka** (svovl)."
                         },
                         {
                             "id": "sw_s2_s2",
@@ -3769,7 +3769,7 @@ export const smokWawelskiStory = {
                             ],
                             "correct": 0,
                             "explanation": "**wejście** kończy się na **-e** i jest rodzaju nijakiego (w zdaniu 6: **przed wejściem**).",
-                            "explanationEn": "**wejście** (indgang) ender på **-e** og er intetkøn — i modsætning til **zamek** (slot, hankøn), **jaskinia** (hule, hunkøn) og **brzuch** (mave, hankøn)."
+                            "explanationEn": "**wejście** (indgang) ender på **-e** og er intetkøn - i modsætning til **zamek** (slot, hankøn), **jaskinia** (hule, hunkøn) og **brzuch** (mave, hankøn)."
                         },
                         {
                             "id": "sw_s2_s4",
@@ -3833,7 +3833,7 @@ export const smokWawelskiStory = {
                             ],
                             "correct": 0,
                             "explanation": "Po przyimku **w** (gdzie?) rzeczowniki męskie kończące się na **-k, -g, -ch** dostają w miejscowniku **-u**: **w parku** (jak **w brzuchu**).",
-                            "explanationEn": "Efter **w** (i — om sted) får hankønsord på **-k, -g, -ch** endelsen **-u** i lokativ: **w parku** (i parken), ligesom **w brzuchu** (i maven)."
+                            "explanationEn": "Efter **w** (i - om sted) får hankønsord på **-k, -g, -ch** endelsen **-u** i lokativ: **w parku** (i parken), ligesom **w brzuchu** (i maven)."
                         },
                         {
                             "id": "sw_s2_s8",
@@ -3848,7 +3848,7 @@ export const smokWawelskiStory = {
                                 "długopisie"
                             ],
                             "correct": 0,
-                            "explanation": "Narzędnik bez przyimka (**czarnym długopisem**) wskazuje narzędzie, którym Kasia pisze — tak samo jak **grubą nicią** w Del 2.",
+                            "explanation": "Narzędnik bez przyimka (**czarnym długopisem**) wskazuje narzędzie, którym Kasia pisze - tak samo jak **grubą nicią** w Del 2.",
                             "explanationEn": "Instrumentalis uden præposition viser redskabet: **czarnym długopisem** (med en sort kuglepen), efter samme princip som **grubą nicią** (med tyk tråd)."
                         },
                         {
@@ -3883,13 +3883,13 @@ export const smokWawelskiStory = {
                                 "Bez **z** narzędnik pokazuje środek lub narzędzie (czym?), a z **z** pokazuje towarzystwo (z kim?).",
                                 "Bez **z** zdanie jest w czasie przeszłym, a z **z** w czasie przyszłym.",
                                 "Przyimek **z** zawsze zmienia narzędnik na dopełniacz.",
-                                "Nie ma żadnej różnicy znaczeniowej — oba zdania oznaczają to samo."
+                                "Nie ma żadnej różnicy znaczeniowej - oba zdania oznaczają to samo."
                             ],
                             "optionsEn": [
                                 "Uden **z** viser instrumentalis midlet eller redskabet (hvormed?), mens med **z** viser det selskab (med hvem?).",
                                 "Uden **z** står sætningen i datid, og med **z** i fremtid.",
                                 "Præpositionen **z** ændrer altid instrumentalis til genitiv.",
-                                "Der er ingen betydningsforskel — begge sætninger betyder det samme."
+                                "Der er ingen betydningsforskel - begge sætninger betyder det samme."
                             ],
                             "correct": 0,
                             "explanation": "Sam narzędnik (**autobusem**, **grubą nicią**) oznacza środek lub narzędzie, natomiast **z** + narzędnik (**z przyjacielem**, **ze smokiem**) oznacza towarzystwo lub partnera czynności.",
@@ -3899,8 +3899,8 @@ export const smokWawelskiStory = {
                             "id": "sw_s2_s11",
                             "line": 8,
                             "diagramFocus": "kasus",
-                            "prompt": "W Del 2 mamy dopełniacz przynależności (**w brzuchu smoka** — czyim?) oraz miejscownik tematu po **o** (**myślał o podstępie** — o czym?). Które codzienne zdanie poprawnie używa obu tych przypadków?",
-                            "promptEn": "I Del 2 har vi ejefalds-genitiv (**w brzuchu smoka** — hvis?) og emne-lokativ efter **o** (**myślał o podstępie** — om hvad?). Hvilken hverdagssætning bruger begge kasus korrekt?",
+                            "prompt": "W Del 2 mamy dopełniacz przynależności (**w brzuchu smoka** - czyim?) oraz miejscownik tematu po **o** (**myślał o podstępie** - o czym?). Które codzienne zdanie poprawnie używa obu tych przypadków?",
+                            "promptEn": "I Del 2 har vi ejefalds-genitiv (**w brzuchu smoka** - hvis?) og emne-lokativ efter **o** (**myślał o podstępie** - om hvad?). Hvilken hverdagssætning bruger begge kasus korrekt?",
                             "options": [
                                 "W biurze szefa Anna i Tomasz rozmawiają o nowym projekcie.",
                                 "W biurze szef Anna i Tomasz rozmawiają o nowy projekt.",
@@ -4082,7 +4082,7 @@ export const smokWawelskiStory = {
                             ],
                             "correct": 0,
                             "explanation": "**zgubił** (dokonany) opisuje nagłe, jednorazowe zdarzenie, a **myślał** (niedokonany) opisuje trwający stan w tle.",
-                            "explanationEn": "**zgubił** (tabte — perfektiv) viser den pludselige enkelthandling, mens **myślał** (tænkte på — imperfektiv) beskriver den vedvarende tilstand i baggrunden."
+                            "explanationEn": "**zgubił** (tabte - perfektiv) viser den pludselige enkelthandling, mens **myślał** (tænkte på - imperfektiv) beskriver den vedvarende tilstand i baggrunden."
                         },
                         {
                             "id": "sw_s2_v11",
@@ -4091,20 +4091,20 @@ export const smokWawelskiStory = {
                             "prompt": "W pracy Ewa mówi o swoim planie: »Jutro **skończę** projekt i **wyślę** go szefowi.« Dlaczego formy **skończę** i **wyślę** oznaczają przyszłość bez słowa **będę**?",
                             "promptEn": "På arbejdet fortæller Ewa om sin plan: »Jutro **skończę** projekt i **wyślę** go szefowi.« Hvorfor udtrykker **skończę** og **wyślę** fremtid uden hjælpeverbet **będę**?",
                             "options": [
-                                "To czasowniki dokonane — ich forma osobowa zawsze oznacza zakończoną czynność w przyszłości.",
+                                "To czasowniki dokonane - ich forma osobowa zawsze oznacza zakończoną czynność w przyszłości.",
                                 "W języku polskim słowo **będę** nie istnieje w żadnym zdaniu.",
                                 "Słowo **jutro** zamienia każdy czas przeszły na czas przyszły.",
                                 "Formy z końcówką **-ę** zawsze oznaczają czas przeszły."
                             ],
                             "optionsEn": [
-                                "Det er perfektive verber — deres bøjede form udtrykker altid en afsluttet handling i fremtiden.",
+                                "Det er perfektive verber - deres bøjede form udtrykker altid en afsluttet handling i fremtiden.",
                                 "På polsk findes ordet **będę** slet ikke i nogen sætninger.",
                                 "Ordet **jutro** forvandler enhver datidsform til fremtid.",
                                 "Former med endelsen **-ę** betyder altid datid."
                             ],
                             "correct": 0,
-                            "explanation": "Czasowniki dokonane (**skończyć → skończę**, **wysłać → wyślę**) nie mają czasu teraźniejszego — ich forma odmieniona wyraża wprost przyszły rezultat.",
-                            "explanationEn": "Perfektive verber (**skończę** = vil gøre færdig, **wyślę** = vil sende) har ingen nutid — deres bøjede form udtrykker direkte et fremtidigt resultat."
+                            "explanation": "Czasowniki dokonane (**skończyć → skończę**, **wysłać → wyślę**) nie mają czasu teraźniejszego - ich forma odmieniona wyraża wprost przyszły rezultat.",
+                            "explanationEn": "Perfektive verber (**skończę** = vil gøre færdig, **wyślę** = vil sende) har ingen nutid - deres bøjede form udtrykker direkte et fremtidigt resultat."
                         }
                     ]
                 },
@@ -4248,13 +4248,13 @@ export const smokWawelskiStory = {
                             "prompt": "W Del 2 zdanie 1 zaczyna się od »**Następnego** dnia«, a w codziennej polszczyźnie mówimy »**Następnego** dnia Ewa poszła do biura«. Dlaczego przymiotnik ma tu końcówkę **-ego** (dopełniacz), a nie **-y**?",
                             "promptEn": "I Del 2 begynder sætning 1 med »**Następnego** dnia«, og på hverdags-polsk siger man »**Następnego** dnia Ewa poszła do biura«. Hvorfor har adjektivet her endelsen **-ego** (genitiv) i stedet for **-y**?",
                             "options": [
-                                "Dopełniacz (**-ego + -a**) tworzy w polszczyźnie określenie czasu (kiedy? — bez przyimka).",
+                                "Dopełniacz (**-ego + -a**) tworzy w polszczyźnie określenie czasu (kiedy? - bez przyimka).",
                                 "Końcówka **-ego** oznacza zawsze liczbę mnogą.",
                                 "Przymiotnik dopasowuje się do rodzaju żeńskiego słowa **Ewa**.",
                                 "Końcówka **-ego** pokazuje, że zdanie jest przeczeniem."
                             ],
                             "optionsEn": [
-                                "Genitiv (**-ego + -a**) danner på polsk et tidsudtryk (hvornår? — uden præposition).",
+                                "Genitiv (**-ego + -a**) danner på polsk et tidsudtryk (hvornår? - uden præposition).",
                                 "Endelsen **-ego** betyder altid flertal.",
                                 "Adjektivet retter sig efter hunkøn i ordet **Ewa**.",
                                 "Endelsen **-ego** viser, at sætningen er nægtende."
@@ -4312,8 +4312,8 @@ export const smokWawelskiStory = {
                             "id": "sw_s2_adv1",
                             "line": 3,
                             "diagramFocus": "grad_maade",
-                            "prompt": "Skuba nie krzyczał przed królem — mówił przeciwnie do **głośno**. Uzupełnij zdanie 3: »Powiedział ___ Skuba.«",
-                            "promptEn": "Skuba råbte ikke — vælg mådesadverbiet (modsat **głośno**) i sætning 3: »Powiedział ___ Skuba.«",
+                            "prompt": "Skuba nie krzyczał przed królem - mówił przeciwnie do **głośno**. Uzupełnij zdanie 3: »Powiedział ___ Skuba.«",
+                            "promptEn": "Skuba råbte ikke - vælg mådesadverbiet (modsat **głośno**) i sætning 3: »Powiedział ___ Skuba.«",
                             "options": [
                                 "cicho",
                                 "głośno",
@@ -4329,7 +4329,7 @@ export const smokWawelskiStory = {
                             "line": 5,
                             "diagramFocus": "tid",
                             "prompt": "Najpierw Skuba wsypał siarkę, a co było w następnym kroku? Uzupełnij zdanie 5: »___ dokładnie zaszył skórę grubą nicią.«",
-                            "promptEn": "Først hældte Skuba svovl i — indsæt tidsadverbiet for næste trin i sætning 5: »___ dokładnie zaszył skórę grubą nicią.«",
+                            "promptEn": "Først hældte Skuba svovl i - indsæt tidsadverbiet for næste trin i sætning 5: »___ dokładnie zaszył skórę grubą nicią.«",
                             "options": [
                                 "Potem",
                                 "Cicho",
@@ -4369,7 +4369,7 @@ export const smokWawelskiStory = {
                                 "dokładnego"
                             ],
                             "correct": 0,
-                            "explanation": "**dokładnie** to przysłówek opisujący czasownik **sprawdziła** (jak sprawdziła? — dokładnie).",
+                            "explanation": "**dokładnie** to przysłówek opisujący czasownik **sprawdziła** (jak sprawdziła? - dokładnie).",
                             "explanationEn": "**dokładnie** (omhyggeligt / grundigt) er et adverbium, der beskriver verbet **sprawdziła** (tjekkede)."
                         },
                         {
@@ -4471,8 +4471,8 @@ export const smokWawelskiStory = {
                                 "Kiedy kolega zadzwonił, Ewa cicho wyszła z biura."
                             ],
                             "correct": 0,
-                            "explanation": "Tylko **od razu** oznacza brak zwłoki — **potem** oznacza późniejszy krok, a **wieczorem** oznacza konkretną porę dnia.",
-                            "explanationEn": "Kun **od razu** (straks / med det samme) viser øjeblikkelig handling — **potem** (bagefter) udskyder handlingen, og **wieczorem** (om aftenen) angiver tidspunkt på dagen."
+                            "explanation": "Tylko **od razu** oznacza brak zwłoki - **potem** oznacza późniejszy krok, a **wieczorem** oznacza konkretną porę dnia.",
+                            "explanationEn": "Kun **od razu** (straks / med det samme) viser øjeblikkelig handling - **potem** (bagefter) udskyder handlingen, og **wieczorem** (om aftenen) angiver tidspunkt på dagen."
                         },
                         {
                             "id": "sw_s2_adv11",
@@ -4493,8 +4493,8 @@ export const smokWawelskiStory = {
                                 "Ordet **nie** gør sætningen til et spørgsmål."
                             ],
                             "correct": 0,
-                            "explanation": "W przeciwieństwie do języka duńskiego, po polsku **nikt** zawsze wymaga **nie** przed czasownikiem — oba słowa razem tworzą jedną negację.",
-                            "explanationEn": "I modsætning til dansk kræver **nikt** (ingen) altid **nie** (ikke) foran verbet på polsk — sammen danner de én samlet nægtelse."
+                            "explanation": "W przeciwieństwie do języka duńskiego, po polsku **nikt** zawsze wymaga **nie** przed czasownikiem - oba słowa razem tworzą jedną negację.",
+                            "explanationEn": "I modsætning til dansk kræver **nikt** (ingen) altid **nie** (ikke) foran verbet på polsk - sammen danner de én samlet nægtelse."
                         }
                     ]
                 },
@@ -4524,7 +4524,7 @@ export const smokWawelskiStory = {
                             "line": 4,
                             "diagramFocus": "tilfoejelse",
                             "prompt": "Skuba wykonuje dwie czynności po kolei. Wstaw spójnik w zdaniu 4: »Młody szewczyk wziął białą skórę owcy ___ wsypał do środka żółtą siarkę.«",
-                            "promptEn": "Skuba gør to ting lige efter hinanden — indsæt sammenhængsordet i sætning 4: »Młody szewczyk wziął białą skórę owcy ___ wsypał do środka żółtą siarkę.«",
+                            "promptEn": "Skuba gør to ting lige efter hinanden - indsæt sammenhængsordet i sætning 4: »Młody szewczyk wziął białą skórę owcy ___ wsypał do środka żółtą siarkę.«",
                             "options": [
                                 "i",
                                 "ale",
@@ -4540,7 +4540,7 @@ export const smokWawelskiStory = {
                             "line": 2,
                             "diagramFocus": "modsaetning",
                             "prompt": "Rycerze byli silni i walczyli, jednak bez sukcesu. Wstaw spójnik kontrastu: »Wielu silnych rycerzy próbowało walczyć ze smokiem, ___ nikt nie wygrał.«",
-                            "promptEn": "Ridderne kæmpede, men uden held — indsæt modsætningsordet i sætning 2: »Wielu silnych rycerzy próbowało walczyć ze smokiem, ___ nikt nie wygrał.«",
+                            "promptEn": "Ridderne kæmpede, men uden held - indsæt modsætningsordet i sætning 2: »Wielu silnych rycerzy próbowało walczyć ze smokiem, ___ nikt nie wygrał.«",
                             "options": [
                                 "ale",
                                 "bo",
@@ -4597,7 +4597,7 @@ export const smokWawelskiStory = {
                             ],
                             "correct": 0,
                             "explanation": "Brak kawy w sklepie wywołał skutek (pójście do kawiarni), więc poprawny spójnik to **więc**.",
-                            "explanationEn": "At der ikke var mere kaffe i butikken førte til, at Tomasz gik på café — derfor bruges **więc** (så / derfor)."
+                            "explanationEn": "At der ikke var mere kaffe i butikken førte til, at Tomasz gik på café - derfor bruges **więc** (så / derfor)."
                         },
                         {
                             "id": "sw_s2_c7",
@@ -4670,20 +4670,20 @@ export const smokWawelskiStory = {
                             "prompt": "Porównaj zdania: »Projekt był trudny, **i** Anna go skończyła« oraz »Projekt był trudny, **ale** Anna go skończyła«. Co wnosi spójnik **ale**?",
                             "promptEn": "Sammenlign sætningerne: »Projekt był trudny, **i** Anna go skończyła« og »Projekt był trudny, **ale** Anna go skończyła«. Hvad tilføjer forbindelsesordet **ale**?",
                             "options": [
-                                "**ale** wyraża kontrast — Anna skończyła projekt mimo trudności, wbrew oczekiwaniom.",
+                                "**ale** wyraża kontrast - Anna skończyła projekt mimo trudności, wbrew oczekiwaniom.",
                                 "**ale** oznacza, że trudność projektu była przyczyną sukcesu.",
                                 "**ale** porównuje projekt z inną pracą.",
                                 "**ale** pokazuje tylko kolejność zdarzeń w czasie bez żadnego kontrastu."
                             ],
                             "optionsEn": [
-                                "**ale** udtrykker en modsætning — Anna gjorde projektet færdigt på trods af vanskelighederne.",
+                                "**ale** udtrykker en modsætning - Anna gjorde projektet færdigt på trods af vanskelighederne.",
                                 "**ale** betyder, at projektets sværhedsgrad var årsagen til succesen.",
                                 "**ale** sammenligner projektet med et andet arbejde.",
                                 "**ale** viser kun rækkefølgen i tid uden nogen modsætning."
                             ],
                             "correct": 0,
-                            "explanation": "**ale** wprowadza kontrast lub niespodziewany zwrot — tak jak w Del 2: rycerze byli silni, **ale** nikt nie wygrał.",
-                            "explanationEn": "**ale** (men) markerer modsætning eller uventet udfald — ligesom i Del 2, hvor ridderne var stærke, **ale** (men) ingen vandt."
+                            "explanation": "**ale** wprowadza kontrast lub niespodziewany zwrot - tak jak w Del 2: rycerze byli silni, **ale** nikt nie wygrał.",
+                            "explanationEn": "**ale** (men) markerer modsætning eller uventet udfald - ligesom i Del 2, hvor ridderne var stærke, **ale** (men) ingen vandt."
                         }
                     ]
                 }
@@ -4693,82 +4693,82 @@ export const smokWawelskiStory = {
             "chapter": "Del 3: Nad rzeką Wisłą",
             "chapterEn": "Del 3: Nad rzeką Wisłą",
             "vrimmelImage": "assets/smok_wawelski_scene3.jpg",
-            "audioText": "Smok czuł wielkie pragnienie, dlatego szybko pobiegł w dół nad szeroką rzekę Wisłę. Zaczął pić zimną wodę z rzeki — pił i pił, ale ogień w brzuchu nie gasł. Smok wypił prawie połowę rzeki, więc jego zielony brzuch zrobił się ogromny jak góra. Nagle rozległ się potężny huk i wielki smok pękł na tysiąc małych kawałków! Wszyscy ludzie w Krakowie wyszli ze swoich domów i radośnie krzyczeli na ulicy. Mądry król Krak podziękował odważnemu szewczykowi i dał mu złoto oraz rękę swojej córki. W całym mieście odbyła się wielka uczta z muzyką, tańcem i pysznym jedzeniem. Od tego dnia Kraków znów był spokojnym i bezpiecznym miastem nad rzeką Wisłą. A pod zamkiem na Wawelu do dziś stoi brązowy pomnik smoka, który zionie ogniem.",
+            "audioText": "Smok czuł wielkie pragnienie, dlatego szybko pobiegł w dół nad szeroką rzekę Wisłę. Zaczął pić zimną wodę z rzeki - pił i pił, ale ogień w brzuchu nie gasł. Smok wypił prawie połowę rzeki, więc jego zielony brzuch zrobił się ogromny jak góra. Nagle rozległ się potężny huk i wielki smok pękł na tysiąc małych kawałków! Wszyscy ludzie w Krakowie wyszli ze swoich domów i radośnie krzyczeli na ulicy. Mądry król Krak podziękował odważnemu szewczykowi i dał mu złoto oraz rękę swojej córki. W całym mieście odbyła się wielka uczta z muzyką, tańcem i pysznym jedzeniem. Od tego dnia Kraków znów był spokojnym i bezpiecznym miastem nad rzeką Wisłą. A pod zamkiem na Wawelu do dziś stoi brązowy pomnik smoka, który zionie ogniem.",
             "hotspots": [
                 {
-                    "x": 10,
-                    "y": 66,
+                    "x": 42,
+                    "y": 38,
                     "type": "sub",
                     "word": "Wisła",
                     "label": "Wisła",
                     "info": "szeroka rzeka Wisła"
                 },
                 {
-                    "x": 16,
-                    "y": 84,
+                    "x": 23,
+                    "y": 27,
                     "type": "sub",
                     "word": "woda",
                     "label": "woda",
                     "info": "zimna woda"
                 },
                 {
-                    "x": 38,
-                    "y": 66,
+                    "x": 15,
+                    "y": 21,
                     "type": "sub",
                     "word": "brzuch",
                     "label": "brzuch",
                     "info": "zielony brzuch jak góra"
                 },
                 {
-                    "x": 23,
-                    "y": 30,
+                    "x": 25,
+                    "y": 17,
                     "type": "sub",
                     "word": "huk",
                     "label": "huk",
                     "info": "potężny huk"
                 },
                 {
-                    "x": 8,
-                    "y": 52,
+                    "x": 56,
+                    "y": 45,
                     "type": "sub",
                     "word": "ludzie",
                     "label": "ludzie",
                     "info": "radośni ludzie na ulicy"
                 },
                 {
-                    "x": 74,
-                    "y": 67,
+                    "x": 37,
+                    "y": 68,
                     "type": "sub",
                     "word": "król",
                     "label": "król",
                     "info": "mądry król Krak"
                 },
                 {
-                    "x": 77,
-                    "y": 76,
+                    "x": 40,
+                    "y": 75,
                     "type": "sub",
                     "word": "złoto",
                     "label": "złoto",
                     "info": "złoto dla szewczyka"
                 },
                 {
-                    "x": 80,
-                    "y": 71,
+                    "x": 32,
+                    "y": 73,
                     "type": "sub",
                     "word": "córka",
                     "label": "córka",
                     "info": "córka króla"
                 },
                 {
-                    "x": 66,
-                    "y": 62,
+                    "x": 63,
+                    "y": 58,
                     "type": "sub",
                     "word": "uczta",
                     "label": "uczta",
                     "info": "wielka uczta z muzyką"
                 },
                 {
-                    "x": 74,
+                    "x": 63,
                     "y": 21,
                     "type": "sub",
                     "word": "zamek",
@@ -4776,8 +4776,8 @@ export const smokWawelskiStory = {
                     "info": "zamek na Wawelu"
                 },
                 {
-                    "x": 94,
-                    "y": 83,
+                    "x": 84,
+                    "y": 79,
                     "type": "sub",
                     "word": "pomnik",
                     "label": "pomnik",
@@ -4908,7 +4908,7 @@ export const smokWawelskiStory = {
                 },
                 {
                     "speaker": "Fortæller",
-                    "audioText": "Zaczął pić zimną wodę z rzeki — pił i pił, ale ogień w brzuchu nie gasł.",
+                    "audioText": "Zaczął pić zimną wodę z rzeki - pił i pił, ale ogień w brzuchu nie gasł.",
                     "tokens": [
                         {
                             "text": "Zaczął",
@@ -4960,7 +4960,7 @@ export const smokWawelskiStory = {
                             "plNoun": "kasus"
                         },
                         {
-                            "text": " — ",
+                            "text": " - ",
                             "type": "plain"
                         },
                         {
@@ -6092,7 +6092,7 @@ export const smokWawelskiStory = {
                             ],
                             "correct": 0,
                             "explanation": "**pragnienie** kończy się na **-e** i jest rodzaju nijakiego (**wielkie pragnienie**).",
-                            "explanationEn": "**pragnienie** (tørst) ender på **-e** og er intetkøn — derfor har adjektivet også **-e**: **wielkie pragnienie** (stor tørst)."
+                            "explanationEn": "**pragnienie** (tørst) ender på **-e** og er intetkøn - derfor har adjektivet også **-e**: **wielkie pragnienie** (stor tørst)."
                         },
                         {
                             "id": "sw_s3_s2",
@@ -6123,8 +6123,8 @@ export const smokWawelskiStory = {
                                 "ulica"
                             ],
                             "correct": 0,
-                            "explanation": "**pomnik** kończy się na spółgłoskę (**brązowy pomnik**) — to rodzaj męski.",
-                            "explanationEn": "**pomnik** (statue / monument) ender på en konsonant og er hankøn — derfor hedder det **brązowy pomnik** (bronzestatue)."
+                            "explanation": "**pomnik** kończy się na spółgłoskę (**brązowy pomnik**) - to rodzaj męski.",
+                            "explanationEn": "**pomnik** (statue / monument) ender på en konsonant og er hankøn - derfor hedder det **brązowy pomnik** (bronzestatue)."
                         },
                         {
                             "id": "sw_s3_s4",
@@ -6140,7 +6140,7 @@ export const smokWawelskiStory = {
                             ],
                             "correct": 0,
                             "explanation": "Po czasowniku **pije** (co?) rzeczownik rodzaju żeńskiego **kawa** dostaje w bierniku końcówkę **-ę** → **gorącą kawę**.",
-                            "explanationEn": "Efter **pije** (drikker — hvad?) får hunkønsordet **kawa** (kaffe) akkusativ-endelsen **-ę** → **gorącą kawę** (varm kaffe)."
+                            "explanationEn": "Efter **pije** (drikker - hvad?) får hunkønsordet **kawa** (kaffe) akkusativ-endelsen **-ę** → **gorącą kawę** (varm kaffe)."
                         },
                         {
                             "id": "sw_s3_s5",
@@ -6172,14 +6172,14 @@ export const smokWawelskiStory = {
                             ],
                             "correct": 0,
                             "explanation": "Po przyimku **w** (gdzie?) rzeczownik żeński **kuchnia** ma w miejscowniku formę **w kuchni**.",
-                            "explanationEn": "Efter **w** (i — hvor?) får hunkønsordet **kuchnia** (køkken) lokativ-formen **w kuchni** (i køkkenet)."
+                            "explanationEn": "Efter **w** (i - hvor?) får hunkønsordet **kuchnia** (køkken) lokativ-formen **w kuchni** (i køkkenet)."
                         },
                         {
                             "id": "sw_s3_s7",
                             "line": 7,
                             "diagramFocus": "kasus",
                             "prompt": "W zdaniu 7 rzeczownik nijaki po **w** (gdzie?) dostaje końcówkę **-e** ze zmianą spółgłoski (**miasto → w mieście**). Uzupełnij codzienne zdanie o słowie **biuro**: »Od rana Piotr pracuje w nowym ___ w centrum.«",
-                            "promptEn": "I sætning 7 får intetkønsord efter **w** (i — hvor?) endelsen **-e** med konsonantskifte (**miasto → w mieście**). Brug samme mønster med **biuro**: »Od rana Piotr pracuje w nowym ___ w centrum.«",
+                            "promptEn": "I sætning 7 får intetkønsord efter **w** (i - hvor?) endelsen **-e** med konsonantskifte (**miasto → w mieście**). Brug samme mønster med **biuro**: »Od rana Piotr pracuje w nowym ___ w centrum.«",
                             "options": [
                                 "biurze",
                                 "biuro",
@@ -6213,20 +6213,20 @@ export const smokWawelskiStory = {
                             "prompt": "W zdaniu 6 król »podziękował odważnemu szewczykowi« (celownik), a w codziennej sytuacji powiemy: »Tomasz podziękował swojemu koledze za pomoc.« Jaką funkcję pełni tu celownik (**koledze**)?",
                             "promptEn": "I sætning 6 bruger teksten dativ (»podziękował odważnemu szewczykowi«), ligesom i hverdagssætningen: »Tomasz podziękował swojemu koledze za pomoc.« Hvilken funktion har dativ (**koledze**) her?",
                             "options": [
-                                "Wskazuje odbiorcę działania — osobę, której ktoś dziękuje lub coś daje.",
+                                "Wskazuje odbiorcę działania - osobę, której ktoś dziękuje lub coś daje.",
                                 "Wskazuje narzędzie, którym ktoś wykonuje czynność.",
                                 "Wskazuje miejsce, w którym odbywa się spotkanie.",
                                 "Wskazuje osobę, która wykonuje czynność (podmiot)."
                             ],
                             "optionsEn": [
-                                "Udpeger modtageren af handlingen — den person, man takker eller giver noget.",
+                                "Udpeger modtageren af handlingen - den person, man takker eller giver noget.",
                                 "Udpeger det redskab, som man udfører handlingen med.",
                                 "Udpeger stedet, hvor mødet finder sted.",
                                 "Udpeger personen, der udfører handlingen (subjektet)."
                             ],
                             "correct": 0,
                             "explanation": "Celownik (**komu? czemu?**) pokazuje odbiorcę: **szewczykowi** i **koledze** to osoby, które otrzymują podziękowanie.",
-                            "explanationEn": "Dativ (**komu?** — til hvem?) markerer modtageren: både **szewczykowi** (skomagerdrengen) og **koledze** (kollegaen) er modtageren af takken."
+                            "explanationEn": "Dativ (**komu?** - til hvem?) markerer modtageren: både **szewczykowi** (skomagerdrengen) og **koledze** (kollegaen) er modtageren af takken."
                         },
                         {
                             "id": "sw_s3_s10",
@@ -6263,8 +6263,8 @@ export const smokWawelskiStory = {
                                 "Codziennie rano Ewa wysiada z autobusu blisko biura."
                             ],
                             "correct": 0,
-                            "explanation": "**autobusem** to narzędnik (**czym jedzie?** — środkiem transportu), dokładnie tak jak **ogniem** po **zionie**.",
-                            "explanationEn": "**autobusem** (med bus) står i instrumentalis som middel — præcis samme kasusfunktion som **ogniem** (med ild) i sætning 9."
+                            "explanation": "**autobusem** to narzędnik (**czym jedzie?** - środkiem transportu), dokładnie tak jak **ogniem** po **zionie**.",
+                            "explanationEn": "**autobusem** (med bus) står i instrumentalis som middel - præcis samme kasusfunktion som **ogniem** (med ild) i sætning 9."
                         }
                     ]
                 },
@@ -6304,7 +6304,7 @@ export const smokWawelskiStory = {
                             ],
                             "correct": 0,
                             "explanation": "**stoi** to forma czasu teraźniejszego od **stać** (pomnik stoi do dziś).",
-                            "explanationEn": "**stoi** (står) er nutidsformen af **stać** — i modsætning til datid **stał** (stod)."
+                            "explanationEn": "**stoi** (står) er nutidsformen af **stać** - i modsætning til datid **stał** (stod)."
                         },
                         {
                             "id": "sw_s3_v3",
@@ -6319,7 +6319,7 @@ export const smokWawelskiStory = {
                                 "zionęła"
                             ],
                             "correct": 0,
-                            "explanation": "**zionie** to czas teraźniejszy — pomnik robi to do dziś.",
+                            "explanation": "**zionie** to czas teraźniejszy - pomnik robi to do dziś.",
                             "explanationEn": "**zionie** (spyr) er nutidsformen, fordi statuen stadig gør det i dag (**do dziś**)."
                         },
                         {
@@ -6399,8 +6399,8 @@ export const smokWawelskiStory = {
                                 "wypiła"
                             ],
                             "correct": 0,
-                            "explanation": "Określenie **całą kawę** i następna czynność (**i poszedł**) pokazują zakończony rezultat — dlatego używamy formy dokonanej **wypił**.",
-                            "explanationEn": "**całą kawę** (hele kaffen) og næste handling (**i poszedł** — og gik) viser et afsluttet resultat, så der bruges **wypił** (drak op)."
+                            "explanation": "Określenie **całą kawę** i następna czynność (**i poszedł**) pokazują zakończony rezultat - dlatego używamy formy dokonanej **wypił**.",
+                            "explanationEn": "**całą kawę** (hele kaffen) og næste handling (**i poszedł** - og gik) viser et afsluttet resultat, så der bruges **wypił** (drak op)."
                         },
                         {
                             "id": "sw_s3_v9",
@@ -6412,17 +6412,17 @@ export const smokWawelskiStory = {
                                 "»piła« opisuje trwającą czynność, a »wypiła« pokazuje, że kawa została skończona do końca.",
                                 "»piła« odnosi się do przyszłości, a »wypiła« do przeszłości.",
                                 "»piła« dotyczy tylko zimnych napojów, a »wypiła« tylko gorących.",
-                                "Nie ma żadnej różnicy znaczenia — oba słowa znaczą dokładnie to samo."
+                                "Nie ma żadnej różnicy znaczenia - oba słowa znaczą dokładnie to samo."
                             ],
                             "optionsEn": [
                                 "»piła« beskriver en igangværende proces, mens »wypiła« viser, at kaffen blev drukket helt op.",
                                 "»piła« handler om fremtiden, mens »wypiła« handler om fortiden.",
                                 "»piła« bruges kun om kolde drikke, mens »wypiła« kun bruges om varme.",
-                                "Der er ingen betydningsforskel — begge ord betyder nøjagtig det samme."
+                                "Der er ingen betydningsforskel - begge ord betyder nøjagtig det samme."
                             ],
                             "correct": 0,
                             "explanation": "To różnica aspektu: **piła** (niedokonany) pokazuje proces w trakcie, a przedrostek **wy-** w **wypiła** (dokonany) oznacza doprowadzenie czynności do końca.",
-                            "explanationEn": "Det er aspektforskellen på polsk: **piła** (drak — imperfektiv proces) over for **wypiła** (drak op — perfektivt, afsluttet resultat)."
+                            "explanationEn": "Det er aspektforskellen på polsk: **piła** (drak - imperfektiv proces) over for **wypiła** (drak op - perfektivt, afsluttet resultat)."
                         },
                         {
                             "id": "sw_s3_v10",
@@ -6444,7 +6444,7 @@ export const smokWawelskiStory = {
                             ],
                             "correct": 0,
                             "explanation": "Przejście z **był** (przeszłość) do **stoi** i **zionie** (teraźniejszość) buduje most między dawną opowieścią a dzisiejszym Krakowem.",
-                            "explanationEn": "Skiftet fra **był** (var — datid) til **stoi** (står) og **zionie** (spyr — nutid) bygger bro fra den gamle legende til nutidens Kraków."
+                            "explanationEn": "Skiftet fra **był** (var - datid) til **stoi** (står) og **zionie** (spyr - nutid) bygger bro fra den gamle legende til nutidens Kraków."
                         },
                         {
                             "id": "sw_s3_v11",
@@ -6459,7 +6459,7 @@ export const smokWawelskiStory = {
                                 "Rano Anna wypiła gorącą kawę i pobiegła na autobus."
                             ],
                             "correct": 0,
-                            "explanation": "**będzie pracowała** to czas przyszły złożony dla rodzaju żeńskiego — razem ze słowem **jutro** wyraża przyszły plan.",
+                            "explanation": "**będzie pracowała** to czas przyszły złożony dla rodzaju żeńskiego - razem ze słowem **jutro** wyraża przyszły plan.",
                             "explanationEn": "**będzie pracowała** (vil arbejde / skal arbejde) er sammensat fremtid i hunkøn og udtrykker planen for **jutro** (i morgen)."
                         }
                     ]
@@ -6618,7 +6618,7 @@ export const smokWawelskiStory = {
                             ],
                             "correct": 0,
                             "explanation": "W języku polskim przymiotnik i rzeczownik tworzą jedną parę: skoro **koledze** stoi w celowniku, przymiotnik też musi mieć celownik (**dobremu**).",
-                            "explanationEn": "På polsk danner adjektiv og substantiv et samlet par: når **koledze** (kollegaen) står i dativ, må adjektivet også stå i dativ (**dobremu** — den gode)."
+                            "explanationEn": "På polsk danner adjektiv og substantiv et samlet par: når **koledze** (kollegaen) står i dativ, må adjektivet også stå i dativ (**dobremu** - den gode)."
                         },
                         {
                             "id": "sw_s3_a10",
@@ -6640,7 +6640,7 @@ export const smokWawelskiStory = {
                             ],
                             "correct": 0,
                             "explanation": "Sam przymiotnik po **być** stoi w mianowniku (**spokojny**), ale gdy dochodzi rzeczownik (**przyjacielem**, **miastem**), cała grupa przechodzi w narzędnik (**spokojnym przyjacielem**).",
-                            "explanationEn": "Et adjektiv alene efter **być** står i nominativ (**spokojny** — rolig), men sammen med et substantiv går hele gruppen i instrumentalis (**spokojnym przyjacielem** — en rolig ven)."
+                            "explanationEn": "Et adjektiv alene efter **być** står i nominativ (**spokojny** - rolig), men sammen med et substantiv går hele gruppen i instrumentalis (**spokojnym przyjacielem** - en rolig ven)."
                         },
                         {
                             "id": "sw_s3_a11",
@@ -6655,8 +6655,8 @@ export const smokWawelskiStory = {
                                 "Marek mieszka bardzo **spokojnie** blisko parku."
                             ],
                             "correct": 0,
-                            "explanation": "**cichy** opisuje rzeczownik **telefon** (jaki telefon?), więc jest przymiotnikiem. Słowa **cicho**, **szybko** i **spokojnie** opisują czasowniki — to przysłówki.",
-                            "explanationEn": "**cichy** (stille/lydløs) beskriver substantivet **telefon** (telefon) og er derfor et adjektiv — modsat adverbierne **cicho** (stille), **szybko** (hurtigt) og **spokojnie** (roligt)."
+                            "explanation": "**cichy** opisuje rzeczownik **telefon** (jaki telefon?), więc jest przymiotnikiem. Słowa **cicho**, **szybko** i **spokojnie** opisują czasowniki - to przysłówki.",
+                            "explanationEn": "**cichy** (stille/lydløs) beskriver substantivet **telefon** (telefon) og er derfor et adjektiv - modsat adverbierne **cicho** (stille), **szybko** (hurtigt) og **spokojnie** (roligt)."
                         }
                     ]
                 },
@@ -6670,8 +6670,8 @@ export const smokWawelskiStory = {
                             "id": "sw_s3_adv1",
                             "line": 1,
                             "diagramFocus": "grad_maade",
-                            "prompt": "Smok nie biegł **wolno** — pobiegł przeciwnie. Uzupełnij zdanie 1: »Smok czuł wielkie pragnienie, dlatego ___ pobiegł w dół nad rzekę.«",
-                            "promptEn": "Dragen løb ikke **wolno** — vælg det modsatte mådesadverbium i sætning 1: »Smok czuł wielkie pragnienie, dlatego ___ pobiegł w dół nad rzekę.«",
+                            "prompt": "Smok nie biegł **wolno** - pobiegł przeciwnie. Uzupełnij zdanie 1: »Smok czuł wielkie pragnienie, dlatego ___ pobiegł w dół nad rzekę.«",
+                            "promptEn": "Dragen løb ikke **wolno** - vælg det modsatte mådesadverbium i sætning 1: »Smok czuł wielkie pragnienie, dlatego ___ pobiegł w dół nad rzekę.«",
                             "options": [
                                 "szybko",
                                 "wolno",
@@ -6687,7 +6687,7 @@ export const smokWawelskiStory = {
                             "line": 1,
                             "diagramFocus": "sted",
                             "prompt": "Zamek stoi wysoko na wzgórzu, a rzeka płynie nisko. W którą stronę pobiegł smok? »Szybko pobiegł w ___ nad szeroką rzekę Wisłę.«",
-                            "promptEn": "Slottet ligger højt på højen, og floden ligger lavere — vælg den modsatte retning af **w górę** i sætning 1: »Szybko pobiegł w ___ nad szeroką rzekę Wisłę.«",
+                            "promptEn": "Slottet ligger højt på højen, og floden ligger lavere - vælg den modsatte retning af **w górę** i sætning 1: »Szybko pobiegł w ___ nad szeroką rzekę Wisłę.«",
                             "options": [
                                 "dół",
                                 "górę",
@@ -6703,7 +6703,7 @@ export const smokWawelskiStory = {
                             "line": 2,
                             "diagramFocus": "smaaord",
                             "prompt": "Woda z rzeki wcale nie ugasiła ognia. Wstaw przeczenie przed czasownikiem w zdaniu 2: »Pił i pił, ale ogień w brzuchu ___ gasł.«",
-                            "promptEn": "Vandet slukkede ikke ilden — indsæt nægtelsen lige før verbet i sætning 2: »Pił i pił, ale ogień w brzuchu ___ gasł.«",
+                            "promptEn": "Vandet slukkede ikke ilden - indsæt nægtelsen lige før verbet i sætning 2: »Pił i pił, ale ogień w brzuchu ___ gasł.«",
                             "options": [
                                 "nie",
                                 "prawie",
@@ -6728,7 +6728,7 @@ export const smokWawelskiStory = {
                             ],
                             "correct": 0,
                             "explanation": "**radośnie** (przeciwieństwo **smutno**) opisuje, w jaki sposób Anna zadzwoniła po dobrej wiadomości.",
-                            "explanationEn": "**radośnie** (glædeligt — modsat **smutno**, trist) beskriver måden, Anna ringede til sin familie på."
+                            "explanationEn": "**radośnie** (glædeligt - modsat **smutno**, trist) beskriver måden, Anna ringede til sin familie på."
                         },
                         {
                             "id": "sw_s3_adv5",
@@ -6743,7 +6743,7 @@ export const smokWawelskiStory = {
                                 "głośno"
                             ],
                             "correct": 0,
-                            "explanation": "**prawie** oznacza „blisko całości, ale jeszcze nie do końca” — **prawie całą książkę**.",
+                            "explanation": "**prawie** oznacza „blisko całości, ale jeszcze nie do końca” - **prawie całą książkę**.",
                             "explanationEn": "**prawie** (næsten) viser, at Ewa var tæt på at læse hele bogen færdig, men ikke helt."
                         },
                         {
@@ -6791,8 +6791,8 @@ export const smokWawelskiStory = {
                                 "w dół"
                             ],
                             "correct": 0,
-                            "explanation": "**do dziś** łączy przeszłość (pięć lat temu) z chwilą obecną — telefon wciąż działa.",
-                            "explanationEn": "**do dziś** (indtil i dag / stadigvæk) forbinder fortiden med nutiden — telefonen virker stadig."
+                            "explanation": "**do dziś** łączy przeszłość (pięć lat temu) z chwilą obecną - telefon wciąż działa.",
+                            "explanationEn": "**do dziś** (indtil i dag / stadigvæk) forbinder fortiden med nutiden - telefonen virker stadig."
                         },
                         {
                             "id": "sw_s3_adv9",
@@ -6852,7 +6852,7 @@ export const smokWawelskiStory = {
                             ],
                             "correct": 0,
                             "explanation": "**nagle** sygnalizuje gwałtowną, nieoczekiwaną zmianę; **znów** to powrót, **prawie** to zbliżenie do całości, a **do dziś** to ciągłość w czasie.",
-                            "explanationEn": "**nagle** (pludselig) markerer det uventede skift — modsat **znów** (igen), **prawie** (næsten) og **do dziś** (indtil i dag)."
+                            "explanationEn": "**nagle** (pludselig) markerer det uventede skift - modsat **znów** (igen), **prawie** (næsten) og **do dziś** (indtil i dag)."
                         }
                     ]
                 },
@@ -6867,7 +6867,7 @@ export const smokWawelskiStory = {
                             "line": 5,
                             "diagramFocus": "tilfoejelse",
                             "prompt": "Ten sam podmiot (**wszyscy ludzie**) robi dwie rzeczy po kolei. Wstaw spójnik w zdaniu 5: »Wszyscy ludzie wyszli ze swoich domów ___ radośnie krzyczeli na ulicy.«",
-                            "promptEn": "Det samme subjekt (**wszyscy ludzie**) gør to ting efter hinanden — indsæt sammenhængsordet i sætning 5: »Wszyscy ludzie wyszli ze swoich domów ___ radośnie krzyczeli na ulicy.«",
+                            "promptEn": "Det samme subjekt (**wszyscy ludzie**) gør to ting efter hinanden - indsæt sammenhængsordet i sætning 5: »Wszyscy ludzie wyszli ze swoich domów ___ radośnie krzyczeli na ulicy.«",
                             "options": [
                                 "i",
                                 "ale",
@@ -6883,7 +6883,7 @@ export const smokWawelskiStory = {
                             "line": 2,
                             "diagramFocus": "modsaetning",
                             "prompt": "Smok pił zimną wodę bez przerwy, jednak ogień nie zniknął. Wstaw spójnik kontrastu w zdaniu 2: »Pił i pił, ___ ogień w brzuchu nie gasł.«",
-                            "promptEn": "Dragen drak hele tiden, alligevel slukkedes ilden ikke — indsæt modsætningsordet i sætning 2: »Pił i pił, ___ ogień w brzuchu nie gasł.«",
+                            "promptEn": "Dragen drak hele tiden, alligevel slukkedes ilden ikke - indsæt modsætningsordet i sætning 2: »Pił i pił, ___ ogień w brzuchu nie gasł.«",
                             "options": [
                                 "ale",
                                 "więc",
@@ -6955,8 +6955,8 @@ export const smokWawelskiStory = {
                                 "więc"
                             ],
                             "correct": 0,
-                            "explanation": "**oraz** działa jak **i**, ale brzmi bardziej oficjalnie i elegancko — świetnie pasuje do podziękowania dyrektora.",
-                            "explanationEn": "**oraz** (samt / og) fungerer som **i**, men har en mere formel og højtidelig tone — perfekt til en officiel tak."
+                            "explanation": "**oraz** działa jak **i**, ale brzmi bardziej oficjalnie i elegancko - świetnie pasuje do podziękowania dyrektora.",
+                            "explanationEn": "**oraz** (samt / og) fungerer som **i**, men har en mere formel og højtidelig tone - perfekt til en officiel tak."
                         },
                         {
                             "id": "sw_s3_c7",
@@ -6994,22 +6994,22 @@ export const smokWawelskiStory = {
                             "id": "sw_s3_c9",
                             "line": 9,
                             "diagramFocus": "tilfoejelse",
-                            "prompt": "W zdaniu 9 zaimek **który** łączy dwa zdania o tym samym rzeczowniku (»pomnik smoka, który zionie ogniem«). Jaką formę wybierzesz w codziennym zdaniu: »To jest nowa książka, ___ Ewa kupiła wczoraj w sklepie« — i dlaczego?",
-                            "promptEn": "I sætning 9 binder **który** to sætninger om samme substantiv sammen (»pomnik smoka, który zionie ogniem«). Hvilken form vælger du i »To jest nowa książka, ___ Ewa kupiła wczoraj w sklepie« — og hvorfor?",
+                            "prompt": "W zdaniu 9 zaimek **który** łączy dwa zdania o tym samym rzeczowniku (»pomnik smoka, który zionie ogniem«). Jaką formę wybierzesz w codziennym zdaniu: »To jest nowa książka, ___ Ewa kupiła wczoraj w sklepie« - i dlaczego?",
+                            "promptEn": "I sætning 9 binder **który** to sætninger om samme substantiv sammen (»pomnik smoka, który zionie ogniem«). Hvilken form vælger du i »To jest nowa książka, ___ Ewa kupiła wczoraj w sklepie« - og hvorfor?",
                             "options": [
-                                "»którą« — bo zaimek względny dopasowuje rodzaj (żeński: książka) i przypadek do nowej części zdania.",
-                                "»który« — bo zaimek względny ma w języku polskim zawsze tylko jedną niezmienną formę.",
-                                "»dlatego« — bo każda dodatkowa informacja o książce wyraża skutek.",
-                                "»ale« — bo zaimek względny zawsze wprowadza sprzeczność między zdaniami."
+                                "»którą« - bo zaimek względny dopasowuje rodzaj (żeński: książka) i przypadek do nowej części zdania.",
+                                "»który« - bo zaimek względny ma w języku polskim zawsze tylko jedną niezmienną formę.",
+                                "»dlatego« - bo każda dodatkowa informacja o książce wyraża skutek.",
+                                "»ale« - bo zaimek względny zawsze wprowadza sprzeczność między zdaniami."
                             ],
                             "optionsEn": [
-                                "»którą« — fordi det relative pronomen tilpasser køn (hunkøn: książka) og kasus til den nye ledsætning.",
-                                "»który« — fordi det relative pronomen på polsk altid kun har én uforanderlig form.",
-                                "»dlatego« — fordi enhver ekstra oplysning om en bog udtrykker en følge.",
-                                "»ale« — fordi et relativt pronomen altid indleder en modsætning."
+                                "»którą« - fordi det relative pronomen tilpasser køn (hunkøn: książka) og kasus til den nye ledsætning.",
+                                "»który« - fordi det relative pronomen på polsk altid kun har én uforanderlig form.",
+                                "»dlatego« - fordi enhver ekstra oplysning om en bog udtrykker en følge.",
+                                "»ale« - fordi et relativt pronomen altid indleder en modsætning."
                             ],
                             "correct": 0,
-                            "explanation": "**książka** ma rodzaj żeński, a w zdaniu podrzędnym jest dopełnieniem po **kupiła** (kogo? co?) — dlatego zaimek względny przyjmuje formę **którą**.",
+                            "explanation": "**książka** ma rodzaj żeński, a w zdaniu podrzędnym jest dopełnieniem po **kupiła** (kogo? co?) - dlatego zaimek względny przyjmuje formę **którą**.",
                             "explanationEn": "**książka** (bog) er hunkøn og står som objekt for **kupiła** (købte), så det relative pronomen bøjes i akkusativ hunkøn: **którą** (som)."
                         },
                         {
@@ -7025,15 +7025,15 @@ export const smokWawelskiStory = {
                                 "Anna była bardzo zmęczona, ale od razu położyła się spać."
                             ],
                             "correct": 0,
-                            "explanation": "Spóźnienie na autobus to przyczyna, a pójście pieszo to logiczny skutek — dlatego **więc** stoi we właściwym miejscu.",
+                            "explanation": "Spóźnienie na autobus to przyczyna, a pójście pieszo to logiczny skutek - dlatego **więc** stoi we właściwym miejscu.",
                             "explanationEn": "At misse bussen er årsagen, og at gå til fods er følgen → **więc** (så/derfor) binder sætningen rigtigt sammen."
                         },
                         {
                             "id": "sw_s3_c11",
                             "line": 2,
                             "diagramFocus": "modsaetning",
-                            "prompt": "W zdaniu 2 smok pił bez przerwy, a mimo to ogień nie gasł. Które codzienne zdanie wyraża tę samą relację — **niespodziewany kontrast** między wysiłkiem a wynikiem?",
-                            "promptEn": "I sætning 2 drak dragen uafbrudt, og alligevel slukkedes ilden ikke. Hvilken hverdagssætning udtrykker den samme relation — en **uventet kontrast** mellem indsats og resultat?",
+                            "prompt": "W zdaniu 2 smok pił bez przerwy, a mimo to ogień nie gasł. Które codzienne zdanie wyraża tę samą relację - **niespodziewany kontrast** między wysiłkiem a wynikiem?",
+                            "promptEn": "I sætning 2 drak dragen uafbrudt, og alligevel slukkedes ilden ikke. Hvilken hverdagssætning udtrykker den samme relation - en **uventet kontrast** mellem indsats og resultat?",
                             "options": [
                                 "Piotr szukał telefonu w całym mieszkaniu, ale nie mógł go znaleźć.",
                                 "Piotr był bardzo głodny, więc szybko przygotował kolację w kuchni.",
@@ -7042,7 +7042,7 @@ export const smokWawelskiStory = {
                             ],
                             "correct": 0,
                             "explanation": "Spójnik **ale** zderza duży wysiłek (**szukał w całym mieszkaniu**) z niespodziewanym brakiem wyniku (**nie mógł go znaleźć**).",
-                            "explanationEn": "**ale** (men) skaber den uventede kontrast mellem indsatsen (**szukał** — ledte) og resultatet (**nie mógł znaleźć** — kunne ikke finde)."
+                            "explanationEn": "**ale** (men) skaber den uventede kontrast mellem indsatsen (**szukał** - ledte) og resultatet (**nie mógł znaleźć** - kunne ikke finde)."
                         }
                     ]
                 }

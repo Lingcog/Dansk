@@ -56,7 +56,7 @@ const REFLECTION_QUESTIONS = [
                 labelDa: 'Afrunding',
                 color: '4',
                 chips: [
-                    { pl: '— tak jak Lech, Czech i Rus na rozstaju dróg.', da: '— ligesom Lech, Czech og Rus ved skillevejen.' },
+                    { pl: '- tak jak Lech, Czech i Rus na rozstaju dróg.', da: '- ligesom Lech, Czech og Rus ved skillevejen.' },
                     { pl: ', co w dłuższej perspektywie przynosi spełnienie.', da: ', hvilket på længere sigt giver opfyldelse.' },
                     { pl: 'i kształtuje naszą dojrzałość.', da: 'og former vores modenhed.' },
                     { pl: ', niezależnie od wieku i etapu życia.', da: ', uanset alder og livsfase.' },
@@ -113,7 +113,7 @@ const REFLECTION_QUESTIONS = [
                 labelDa: 'Afrunding',
                 color: '4',
                 chips: [
-                    { pl: '— zupełnie jak Lech pod dębem w Gnieźnie.', da: '— præcis som Lech under egen i Gniezno.' },
+                    { pl: '- zupełnie jak Lech pod dębem w Gnieźnie.', da: '- præcis som Lech under egen i Gniezno.' },
                     { pl: ', niezależnie od szerokości geograficznej.', da: ', uanset breddegrad.' },
                     { pl: 'i właśnie na tym polega prawdziwe zakorzenienie.', da: 'og netop deri består ægte rodfæstethed.' },
                     { pl: ', nawet jeśli po drodze zmienialiśmy miejsce zamieszkania.', da: ', selv hvis vi undervejs har skiftet bopæl.' },
@@ -170,7 +170,7 @@ const REFLECTION_QUESTIONS = [
                 labelDa: 'Afrunding',
                 color: '4',
                 chips: [
-                    { pl: '— w duchu braterskiego szacunku z tej legendy.', da: '— i ånden af den broderlige respekt fra dette sagn.' },
+                    { pl: '- w duchu braterskiego szacunku z tej legendy.', da: '- i ånden af den broderlige respekt fra dette sagn.' },
                     { pl: ', nawet jeśli dzielą nas tysiące kilometrów.', da: ', selv hvis tusindvis af kilometer adskiller os.' },
                     { pl: 'i daje poczucie wolności bez utraty korzeni.', da: 'og giver en følelse af frihed uden at miste rødderne.' },
                     { pl: ', co szczególnie widać w dzisiejszym mobilnym świecie.', da: ', hvilket især ses i nutidens mobile verden.' },
@@ -227,7 +227,7 @@ const REFLECTION_QUESTIONS = [
                 labelDa: 'Afrunding',
                 color: '4',
                 chips: [
-                    { pl: '— dokładnie tak jak opowieść o początkach Gniezna.', da: '— præcis som fortællingen om Gnieznos oprindelse.' },
+                    { pl: '- dokładnie tak jak opowieść o początkach Gniezna.', da: '- præcis som fortællingen om Gnieznos oprindelse.' },
                     { pl: 'w kulturze, języku i codziennych rozmowach.', da: 'i kulturen, sproget og hverdagens samtaler.' },
                     { pl: ', łącząc szacunek dla tradycji z otwartością na przyszłość.', da: ', ved at forene respekt for traditionen med åbenhed over for fremtiden.' },
                     { pl: ', nadając głębszy sens wspólnemu życiu.', da: ', og giver dybere mening til det fælles liv.' },
@@ -722,10 +722,10 @@ export function renderLechCzechRusReflectionPanel(container) {
             <div class="lcr-refl-header">
                 <div>
                     <h3 class="lcr-refl-title">Pytania do refleksji</h3>
-                    <p class="lcr-refl-sub">Wybierz klocki w 4 polach, aby zbudować swoją odpowiedź po polsku — albo napisz własne zdania poniżej.</p>
+                    <p class="lcr-refl-sub">Wybierz klocki w 4 polach, aby zbudować swoją odpowiedź po polsku - albo napisz własne zdania poniżej.</p>
                     <div class="lcr-refl-support">
                         <span class="lcr-refl-lang-tag">DA</span>
-                        <span>Spørgsmål du kan tænke over. Klik på brikkerne i de 4 bokse — eller skriv dit eget svar på polsk på linjerne nedenfor.</span>
+                        <span>Spørgsmål du kan tænke over. Klik på brikkerne i de 4 bokse - eller skriv dit eget svar på polsk på linjerne nedenfor.</span>
                     </div>
                 </div>
                 <button type="button" class="lcr-refl-support-btn ${showSupportLang ? 'active' : ''}" title="Skift dansk støttesprog til eller fra">
@@ -780,10 +780,10 @@ export function renderLechCzechRusReflectionPanel(container) {
                 <div class="lcr-refl-write-box">
                     <div class="lcr-refl-write-head">
                         <div>
-                            <div class="lcr-refl-write-label">Twoje własne zdania — napisz swoją odpowiedź tutaj:</div>
+                            <div class="lcr-refl-write-label">Twoje własne zdania - napisz swoją odpowiedź tutaj:</div>
                             <div class="lcr-refl-support" style="margin-top: 0.18rem;">
                                 <span class="lcr-refl-lang-tag">DA</span>
-                                <span>Dine egne linjer — skriv eller tilpas dit svar på polsk her (gemmes lokalt).</span>
+                                <span>Dine egne linjer - skriv eller tilpas dit svar på polsk her (gemmes lokalt).</span>
                             </div>
                         </div>
                         <span class="lcr-refl-saved-hint">${currentNote.trim() ? 'Gemt lokalt' : ''}</span>

@@ -207,6 +207,51 @@ export function initGlobalLanguageSwitcher() {
             color: #10b981;
             font-weight: 800;
         }
+        .global-lang-section-label {
+            font-size: 0.74rem;
+            font-weight: 800;
+            letter-spacing: 0.07em;
+            text-transform: uppercase;
+            color: #94a3b8;
+            margin: 0 0 0.55rem 0.1rem;
+        }
+        .global-lang-courses-divider {
+            margin-top: 1.15rem;
+            padding-top: 1rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.12);
+        }
+        .global-lang-course-item {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.78rem 0.95rem;
+            background: rgba(43, 110, 120, 0.2);
+            border: 1.5px solid rgba(61, 139, 150, 0.45);
+            border-radius: 12px;
+            color: #f8fafc;
+            cursor: pointer;
+            font-size: 0.94rem;
+            font-weight: 700;
+            transition: all 0.2s;
+            text-align: left;
+        }
+        .global-lang-course-item:hover {
+            background: rgba(43, 110, 120, 0.36);
+            border-color: #5eead4;
+            transform: translateY(-1px);
+        }
+        .global-lang-course-item.active {
+            border-color: #fbbf24;
+            background: rgba(251, 191, 36, 0.14);
+        }
+        .global-lang-course-sub {
+            display: block;
+            font-size: 0.75rem;
+            font-weight: 500;
+            color: #cbd5e1;
+            margin-top: 0.12rem;
+        }
     `;
     document.head.appendChild(style);
 
@@ -242,16 +287,73 @@ export function initGlobalLanguageSwitcher() {
         <button class="global-lang-close-btn" aria-label="Luk">✕</button>
     `;
 
+    const learnDaLabel = document.createElement('div');
+    learnDaLabel.className = 'global-lang-section-label';
+    learnDaLabel.textContent = 'Lær dansk · Vælg støttesprog';
+
     const grid = document.createElement('div');
     grid.className = 'global-lang-grid';
+
+    const coursesWrap = document.createElement('div');
+    coursesWrap.className = 'global-lang-courses-divider';
+
+    const isLocalhost = () => {
+        if (typeof window === 'undefined') return false;
+        const h = window.location.hostname;
+        return h === 'localhost' || h === '127.0.0.1' || h === '0.0.0.0' || h.endsWith('.local');
+    };
+
+    const isOnPolishRoute = () => {
+        const h = (window.location.hash || '').toLowerCase();
+        return h.includes('polsk_hub') ||
+            h.includes('polsk_grammatik_sansning') ||
+            h.includes('polsk_ord_sansning') ||
+            h.includes('polsk_ordstilling') ||
+            h.includes('smok_wawelski') ||
+            h.includes('bazyliszek') ||
+            h.includes('lech_czech_rus');
+    };
+
+    function renderCourses() {
+        coursesWrap.innerHTML = '';
+        coursesWrap.style.display = 'block';
+
+        const secLabel = document.createElement('div');
+        secLabel.className = 'global-lang-section-label';
+        secLabel.style.color = '#fbbf24';
+        secLabel.textContent = 'For danskere · Lær andre sprog';
+        coursesWrap.appendChild(secLabel);
+
+        const activePl = isOnPolishRoute();
+        const plBtn = document.createElement('button');
+        plBtn.type = 'button';
+        plBtn.className = `global-lang-course-item ${activePl ? 'active' : ''}`;
+        plBtn.innerHTML = `
+            <div class="global-lang-name-group">
+                <span class="global-lang-flag" style="gap:0.28rem;">🇩🇰 <span style="font-size:0.85rem;color:#fbbf24;font-weight:800;">→</span> 🇵🇱</span>
+                <div>
+                    <span>Træn polsk</span>
+                    <span class="global-lang-course-sub">Eventyr, grammatik, 60 verber &amp; ordstilling</span>
+                </div>
+            </div>
+            ${activePl ? '<span class="global-lang-check">✓</span>' : '<span style="color:#5eead4;font-weight:800;">→</span>'}
+        `;
+        plBtn.onclick = () => {
+            closeModal();
+            setLanguage('da');
+            window.location.hash = '#/da/polsk_hub';
+        };
+        coursesWrap.appendChild(plBtn);
+    }
 
     function renderLanguages() {
         grid.innerHTML = '';
         const currentLang = getLang();
+        const onPolish = isOnPolishRoute();
 
         LANGUAGES.forEach(l => {
             const item = document.createElement('button');
-            item.className = `global-lang-item ${currentLang === l.code ? 'active' : ''}`;
+            item.className = `global-lang-item ${(!onPolish && currentLang === l.code) ? 'active' : ''}`;
 
             const nameGroup = document.createElement('div');
             nameGroup.className = 'global-lang-name-group';
@@ -278,7 +380,7 @@ export function initGlobalLanguageSwitcher() {
             nameGroup.appendChild(labelSpan);
             item.appendChild(nameGroup);
 
-            if (currentLang === l.code) {
+            if (!onPolish && currentLang === l.code) {
                 const checkSpan = document.createElement('span');
                 checkSpan.className = 'global-lang-check';
                 checkSpan.textContent = '✓';
@@ -288,10 +390,13 @@ export function initGlobalLanguageSwitcher() {
             item.onclick = () => selectLanguage(l.code);
             grid.appendChild(item);
         });
+        renderCourses();
     }
 
     dialog.appendChild(header);
+    dialog.appendChild(learnDaLabel);
     dialog.appendChild(grid);
+    dialog.appendChild(coursesWrap);
     overlay.appendChild(backdrop);
     overlay.appendChild(dialog);
     document.body.appendChild(overlay);
@@ -306,10 +411,16 @@ export function initGlobalLanguageSwitcher() {
     }
 
     function selectLanguage(code) {
+        const wasOnPolish = isOnPolishRoute();
         closeModal();
-        if (getLang() === code) return;
+        if (!wasOnPolish && getLang() === code) return;
 
         setLanguage(code);
+
+        if (wasOnPolish) {
+            window.location.hash = '#/' + code + '/main';
+            return;
+        }
 
         // Update hash keeping path & query intact
         const hash = window.location.hash.replace(/^#\//, '');

@@ -589,6 +589,49 @@ export const SANSNING_REALMS = {
                         svgType: 'threshold_er'
                     }
                 ]
+            },
+            {
+                num: '2.7',
+                route: 'sansning_praefikser',
+                short: 'Præfikser',
+                minimalist: true,
+                title: 'Præfikser & projektøren',
+                storyStep: 'Kapitel 7: Præfikser & projektøren',
+                storyTilstand: 'Hun arbejder på teksten. Han røvede pengene fra ham.',
+                storyForvandling: 'Hun bearbejder teksten. Han berøvede ham pengene.',
+                tactileTitle: 'Afstand (arbejde på) eller direkte træffer (bearbejde)?',
+                tactilePrompt: '',
+                modes: [
+                    {
+                        id: 'afstand',
+                        btnLabel: 'Afstand (arbejde på · røve fra)',
+                        badge: 'Præposition som buffer',
+                        color: '#38bdf8',
+                        slots: [
+                            { label: 'Subjekt', text: 'Hun', role: 'subj' },
+                            { label: 'Verbum', text: 'arbejder', role: 'verb-cool' },
+                            { label: 'Buffer', text: 'på', role: 'pred' },
+                            { label: 'Mål', text: 'teksten.', role: 'pred' }
+                        ],
+                        sentence: 'Hun arbejder på teksten. Han røvede pengene fra ham.',
+                        explain: '<strong>Præposition (afstand):</strong> Småordet <em>på</em> eller <em>fra</em> ligger som en buffer mellem handlingen og målet — projektøren holdes på afstand.',
+                        svgType: 'prefix_distance'
+                    },
+                    {
+                        id: 'direkte',
+                        btnLabel: 'Direkte træffer (bearbejde · berøve)',
+                        badge: 'Præfiks = direkte projektør',
+                        color: '#fb923c',
+                        slots: [
+                            { label: 'Subjekt', text: 'Hun', role: 'subj' },
+                            { label: 'Præfiks + verbum', text: 'bearbejder', role: 'verb-warm' },
+                            { label: 'Direkte mål', text: 'teksten.', role: 'obj-warm' }
+                        ],
+                        sentence: 'Hun bearbejder teksten. Han berøvede ham pengene.',
+                        explain: '<strong>Præfiks (direkte træffer):</strong> <em>Be-</em> fjerner bufferen og retter projektøren direkte ind på målet — teksten og personen rammes uden omvej.',
+                        svgType: 'prefix_spotlight'
+                    }
+                ]
             }
         ]
     },
@@ -1180,6 +1223,22 @@ export const SANSNING_REALMS = {
                         targetMode: 0,
                         ok: 'Rigtigt — når personen selv står på plads 1, er det normal ordstilling (Mads cykler).',
                         no: 'Når personen står først i en almindelig sætning, står verbet bagefter (Mads cykler).'
+                    },
+                    {
+                        prompt: 'Start sætningen med tiden »I aften«:',
+                        options: ['I aften vi spiser varm suppe.', 'I aften spiser vi varm suppe.'],
+                        correct: 1,
+                        targetMode: 1,
+                        ok: 'Rigtigt — »I aften« fylder plads 1, så verbet (spiser) bliver på plads 2 før »vi«.',
+                        no: 'Husk plads 2: når »I aften« står først, skal verbet (spiser) stå før »vi«.'
+                    },
+                    {
+                        prompt: 'Start sætningen med personen »Sara«:',
+                        options: ['Læser Sara en bog i sofaen.', 'Sara læser en bog i sofaen.'],
+                        correct: 1,
+                        targetMode: 0,
+                        ok: 'Rigtigt — når »Sara« selv står på plads 1, kommer verbet (læser) lige efter på plads 2.',
+                        no: 'I en almindelig fortællende sætning med personen først står »Sara« på plads 1 og »læser« på plads 2.'
                     }
                 ],
                 modes: [
@@ -1250,6 +1309,22 @@ export const SANSNING_REALMS = {
                         targetMode: 0,
                         ok: 'Rigtigt — efter »derfor« står verbet (tager) altid før personen (Mads).',
                         no: 'Se det fremhævede felt i diagrammet: efter »derfor« kommer verbet (tager) før Mads.'
+                    },
+                    {
+                        prompt: 'Jeg drikker en kop kaffe, ___ jeg er træt.',
+                        options: ['derfor', 'fordi'],
+                        correct: 1,
+                        targetMode: 1,
+                        ok: 'Rigtigt — handlingen (jeg drikker kaffe) står først, og »fordi« peger tilbage på grunden (jeg er træt).',
+                        no: 'Her kommer grunden bagefter (jeg er træt) — så skal du bruge »fordi«.'
+                    },
+                    {
+                        prompt: 'Bussen er forsinket, ___.',
+                        options: ['derfor hun går til stationen', 'derfor går hun til stationen'],
+                        correct: 1,
+                        targetMode: 0,
+                        ok: 'Rigtigt — efter »derfor« står verbet (går) lige efter på plads 2, før »hun«.',
+                        no: 'Efter »derfor« bytter verbet og personen plads: »derfor går hun«, ikke »derfor hun går«.'
                     }
                 ],
                 modes: [
@@ -1320,6 +1395,22 @@ export const SANSNING_REALMS = {
                         targetMode: 1,
                         ok: 'Rigtigt — hele »Selvom det regner« er plads 1, så verbet (går) kommer på plads 2.',
                         no: 'Se diagrammet ovenfor: lige efter kommaet kommer verbet (går) før personen (vi).'
+                    },
+                    {
+                        prompt: 'Hvilken ordstilling er rigtig efter »men«?',
+                        options: ['Kaffen er varm, men er teen kold.', 'Kaffen er varm, men teen er kold.'],
+                        correct: 1,
+                        targetMode: 0,
+                        ok: 'Rigtigt — »men« laver ikke omvendt ordstilling, så tingen (teen) står før verbet (er).',
+                        no: 'Efter »men« er ordstillingen helt normal: først »teen«, så »er«.'
+                    },
+                    {
+                        prompt: 'Fuldend sætningen: »Selvom han er træt, ___«',
+                        options: ['laver han aftensmad alligevel.', 'han laver aftensmad alligevel.'],
+                        correct: 0,
+                        targetMode: 1,
+                        ok: 'Rigtigt — hele »Selvom han er træt« tager plads 1, så verbet (laver) kommer på plads 2 før »han«.',
+                        no: 'Når »Selvom …« står først, kommer verbet (laver) lige efter kommaet — før »han«.'
                     }
                 ],
                 modes: [
@@ -1358,44 +1449,60 @@ export const SANSNING_REALMS = {
             {
                 num: '5.4',
                 route: 'sansning_skilleveje',
-                short: 'Hvis & eller',
+                short: 'Hvis, om & eller',
                 minimalist: true,
-                title: 'Hvis eller enten … eller?',
-                storyStep: 'Kapitel 4: Hvis eller eller?',
+                title: 'Hvis, om eller enten … eller?',
+                storyStep: 'Kapitel 4: Hvis, om eller eller?',
                 storyTilstand: 'Hvis det regner, så tager Mads toget.',
-                storyForvandling: 'Enten cykler Mads, eller også tager han bussen.',
-                tactileTitle: 'Hvis eller enten … eller?',
+                storyForvandling: 'Mads ved ikke, om det regner — enten cykler han, eller også tager han bussen.',
+                tactileTitle: 'Hvis, om eller enten … eller?',
                 tactilePrompt: '',
                 quickTasks: [
                     {
                         prompt: '___ det regner i morgen, tager Mads toget.',
-                        options: ['Hvis', 'Eller'],
+                        options: ['Hvis', 'Om'],
                         correct: 0,
                         targetMode: 0,
-                        ok: 'Rigtigt — »Hvis« sætter en betingelse (kun i det tilfælde).',
+                        ok: 'Rigtigt — »Hvis« sætter en betingelse (i tilfælde af at det regner).',
                         no: 'Kig på diagrammet: her er der en betingelse (bro) → brug »Hvis«.'
+                    },
+                    {
+                        prompt: 'Mads ved ikke, ___ det regner i morgen.',
+                        options: ['hvis', 'om'],
+                        correct: 1,
+                        targetMode: 1,
+                        ok: 'Rigtigt — efter »ved ikke« står et skjult ja/nej-spørgsmål (om det regner eller ej) → brug altid »om«.',
+                        no: 'Kig på »om«-diagrammet: efter »ved ikke« er det et ja/nej-spørgsmål (… eller ej) → brug »om«, ikke »hvis«.'
+                    },
+                    {
+                        prompt: 'Hun spurgte, ___ bussen allerede var kørt.',
+                        options: ['hvis', 'om'],
+                        correct: 1,
+                        targetMode: 1,
+                        ok: 'Rigtigt — efter »spurgte« er det et indirekte ja/nej-spørgsmål → dansk bruger altid »om«.',
+                        no: 'Se »om«-diagrammet: når nogen spørger eller tjekker ja/nej, bruger man »om«.'
                     },
                     {
                         prompt: 'Skal vi tage toget ___ bussen?',
                         options: ['hvis', 'eller'],
                         correct: 1,
-                        targetMode: 1,
+                        targetMode: 2,
                         ok: 'Rigtigt — »eller« viser et valg mellem to muligheder.',
                         no: 'Kig på diagrammet: to mulige veje (valg) → brug »eller«.'
                     },
                     {
-                        prompt: 'Hvilken ordstilling er rigtig efter »Hvis det regner,«?',
-                        options: ['Hvis det regner, tager Mads toget.', 'Hvis det regner, Mads tager toget.'],
-                        correct: 0,
+                        prompt: 'Fuldend sætningen: »Hvis du har tid i aften, ___«',
+                        options: ['vi kan se en film.', 'kan vi se en film.'],
+                        correct: 1,
                         targetMode: 0,
-                        ok: 'Rigtigt — efter »Hvis det regner,« kommer verbet (tager) før Mads.',
-                        no: 'Se det gule felt i diagrammet: lige efter kommaet står verbet (tager) først.'
+                        ok: 'Rigtigt — efter »Hvis du har tid i aften,« står verbet (kan) lige efter kommaet før »vi«.',
+                        no: 'Når »Hvis …« står først i sætningen, kommer verbet (kan) lige efter kommaet — før »vi«.'
                     }
                 ],
                 modes: [
                     {
                         id: 'haengebro_hvis',
-                        btnLabel: 'hvis …, så →',
+                        btnLabel: 'hvis (betingelse)',
                         badge: '',
                         color: '#38bdf8',
                         slots: [
@@ -1405,12 +1512,27 @@ export const SANSNING_REALMS = {
                         ],
                         sentenceHtml: '<strong style="color:#7dd3fc;">Hvis</strong> det regner, <strong style="color:#fde047;">så tager Mads</strong> toget.',
                         sentence: 'Hvis det regner, så tager Mads toget.',
-                        explain: '<strong>Hvis</strong> sætter en betingelse. Når <em>Hvis …</em> står først, kommer verbet lige efter kommaet (<em>så tager Mads</em>).',
+                        explain: '<strong>Hvis</strong> sætter en <em>betingelse</em> (»i tilfælde af at …«). Når <em>Hvis …</em> står først, kommer verbet lige efter kommaet (<em>så tager Mads</em>).',
                         svgType: 'bridge_hvis'
                     },
                     {
+                        id: 'spoergsmaal_om',
+                        btnLabel: 'om (ja / nej?)',
+                        badge: '',
+                        color: '#22d3ee',
+                        slots: [
+                            { label: 'Tvivl / spørgsmål', text: 'Mads ved ikke,', role: 'subj' },
+                            { label: 'Ja eller nej?', text: 'om', role: 'verb-cool' },
+                            { label: 'Mulighed', text: 'det regner (eller ej).', role: 'pred' }
+                        ],
+                        sentenceHtml: 'Mads ved ikke, <strong style="color:#22d3ee;">om</strong> det regner i morgen.',
+                        sentence: 'Mads ved ikke, om det regner i morgen.',
+                        explain: '<strong>Om</strong> bruges efter <em>ved ikke, spørger, tjekker, i tvivl</em>, når svaret er <strong>ja eller nej</strong> (»… eller ej«) — her må man aldrig bruge <em>hvis</em>.',
+                        svgType: 'question_om'
+                    },
+                    {
                         id: 'gaffel_eller',
-                        btnLabel: 'enten … eller ⑂',
+                        btnLabel: 'enten … eller',
                         badge: '',
                         color: '#fb923c',
                         slots: [
@@ -2610,6 +2732,42 @@ function renderTactileSvgScene(svgType) {
                 </svg>
             `;
 
+        // 2.7 Præfikser & projektøren
+        case 'prefix_distance':
+            return `
+                <svg viewBox="0 0 380 120" width="100%" height="120" role="img" aria-label="Afstand med præposition: arbejde på teksten">
+                    <rect width="380" height="120" rx="12" fill="#0f172a"/>
+                    <text x="18" y="22" fill="#7dd3fc" font-size="10.5" font-weight="800">BUFFER-AFSTAND: Præpositionen (på / fra) holder lyset på afstand</text>
+                    <rect x="20" y="42" width="84" height="44" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+                    <text x="62" y="69" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="800">arbejde</text>
+                    <line x1="112" y1="64" x2="176" y2="64" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="5,4"/>
+                    <polygon points="174,58 186,64 174,70" fill="#38bdf8"/>
+                    <line x1="196" y1="34" x2="196" y2="96" stroke="#94a3b8" stroke-width="2.4" stroke-dasharray="4,4"/>
+                    <rect x="176" y="49" width="40" height="28" rx="7" fill="#0f172a" stroke="#7dd3fc" stroke-width="1.8"/>
+                    <text x="196" y="67" text-anchor="middle" fill="#7dd3fc" font-size="11.5" font-weight="900">på</text>
+                    <rect x="242" y="40" width="116" height="48" rx="11" fill="rgba(56,189,248,0.08)" stroke="#475569" stroke-width="1.8" stroke-dasharray="5,4"/>
+                    <text x="300" y="62" text-anchor="middle" fill="#cbd5e1" font-size="12.5" font-weight="800">teksten</text>
+                    <text x="300" y="78" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-weight="700">røve fra ham</text>
+                    <text x="190" y="110" text-anchor="middle" fill="#94a3b8" font-size="10" font-weight="700">Småordet skaber en buffer før målet</text>
+                </svg>
+            `;
+        case 'prefix_spotlight':
+            return `
+                <svg viewBox="0 0 380 120" width="100%" height="120" role="img" aria-label="Direkte træffer med præfiks: bearbejde teksten">
+                    <rect width="380" height="120" rx="12" fill="#171219"/>
+                    <text x="18" y="22" fill="#fdba74" font-size="10.5" font-weight="800">DIREKTE PROJEKTØR (BE-): Ingen buffer — fuldt lys på målet</text>
+                    <polygon points="118,52 246,32 246,96 118,76" fill="rgba(251,191,36,0.16)"/>
+                    <rect x="18" y="42" width="102" height="44" rx="10" fill="rgba(251,146,60,0.2)" stroke="#fb923c" stroke-width="2.2"/>
+                    <text x="69" y="69" text-anchor="middle" fill="#fde68a" font-size="12.5" font-weight="900">be-arbejde</text>
+                    <line x1="126" y1="64" x2="226" y2="64" stroke="#fbbf24" stroke-width="3.4"/>
+                    <polygon points="224,57 238,64 224,71" fill="#fbbf24"/>
+                    <rect x="242" y="38" width="118" height="52" rx="11" fill="rgba(251,191,36,0.2)" stroke="#fbbf24" stroke-width="2.4"/>
+                    <text x="301" y="61" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="900">teksten</text>
+                    <text x="301" y="78" text-anchor="middle" fill="#fde68a" font-size="9.5" font-weight="800">berøve ham</text>
+                    <text x="190" y="110" text-anchor="middle" fill="#fdba74" font-size="10" font-weight="700">Præfikset trækker målet direkte ind i projektøren</text>
+                </svg>
+            `;
+
         // 1.5 Aspekt
         case 'aspect_wave':
             return `
@@ -3123,22 +3281,56 @@ function renderTactileSvgScene(svgType) {
                 </svg>
             `;
 
-        // 5.3 Hvis vs. Eller
+        // 5.4 Hvis vs. Om vs. Eller
         case 'bridge_hvis':
             return `
                 <svg viewBox="0 0 380 120" width="100%" height="120" role="img" aria-label="Hvis det regner, så tager Mads toget">
                     <rect width="380" height="120" rx="12" fill="#0f172a"/>
-                    <rect x="16" y="24" width="126" height="72" rx="11" fill="#151f33" stroke="#38bdf8" stroke-width="1.6"/>
-                    <text x="79" y="53" text-anchor="middle" fill="#7dd3fc" font-size="11.5" font-weight="800">Hvis</text>
-                    <text x="79" y="72" text-anchor="middle" fill="#f1f5f9" font-size="11" font-weight="700">det regner,</text>
+                    <rect x="16" y="20" width="126" height="80" rx="11" fill="#151f33" stroke="#38bdf8" stroke-width="1.6"/>
+                    <text x="79" y="38" text-anchor="middle" fill="#94a3b8" font-size="8.5" font-weight="800" letter-spacing="0.06em">BETINGELSE</text>
+                    <text x="79" y="58" text-anchor="middle" fill="#7dd3fc" font-size="12" font-weight="900">Hvis</text>
+                    <text x="79" y="76" text-anchor="middle" fill="#f1f5f9" font-size="11" font-weight="700">det regner,</text>
+                    <text x="79" y="92" text-anchor="middle" fill="#64748b" font-size="8.5">i tilfælde af at</text>
 
                     <path d="M 148 60 Q 178 36 204 60" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
                     <polygon points="200,53 210,62 197,64" fill="#38bdf8"/>
 
                     <rect x="214" y="20" width="150" height="80" rx="11" fill="rgba(251,191,36,0.09)" stroke="#fbbf24" stroke-width="2.2"/>
-                    <text x="289" y="52" text-anchor="middle" fill="#fde047" font-size="11.5" font-weight="900">(så) tager Mads</text>
-                    <text x="289" y="71" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">toget</text>
-                    <text x="289" y="90" text-anchor="middle" fill="#94a3b8" font-size="9">verbum først (V2)</text>
+                    <text x="289" y="38" text-anchor="middle" fill="#94a3b8" font-size="8.5" font-weight="800" letter-spacing="0.06em">RESULTAT</text>
+                    <text x="289" y="57" text-anchor="middle" fill="#fde047" font-size="11.5" font-weight="900">(så) tager Mads</text>
+                    <text x="289" y="75" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700">toget</text>
+                    <text x="289" y="92" text-anchor="middle" fill="#94a3b8" font-size="8.5">verbum først (V2)</text>
+                </svg>
+            `;
+        case 'question_om':
+            return `
+                <svg viewBox="0 0 380 120" width="100%" height="120" role="img" aria-label="Mads ved ikke, om det regner (ja eller nej?)">
+                    <rect width="380" height="120" rx="12" fill="#0f172a"/>
+                    <!-- Venstre: Tvivl / spørgsmål -->
+                    <rect x="14" y="24" width="114" height="72" rx="11" fill="#151f33" stroke="rgba(148,163,184,0.32)" stroke-width="1.4"/>
+                    <text x="71" y="46" text-anchor="middle" fill="#94a3b8" font-size="8.5" font-weight="800" letter-spacing="0.06em">TVIVL / SPØRGSMÅL</text>
+                    <text x="71" y="65" text-anchor="middle" fill="#f1f5f9" font-size="11" font-weight="800">Mads ved ikke,</text>
+                    <text x="71" y="83" text-anchor="middle" fill="#64748b" font-size="8.5">spørger · tjekker</text>
+
+                    <!-- Midte: om-knude -->
+                    <rect x="140" y="32" width="66" height="56" rx="11" fill="rgba(34,211,238,0.14)" stroke="#22d3ee" stroke-width="2.2"/>
+                    <text x="173" y="57" text-anchor="middle" fill="#22d3ee" font-size="13.5" font-weight="900">om</text>
+                    <text x="173" y="75" text-anchor="middle" fill="#a5f3fc" font-size="8.5" font-weight="700">ja / nej?</text>
+
+                    <!-- Pile til JA / NEJ -->
+                    <path d="M 210 52 L 242 38" fill="none" stroke="#4ade80" stroke-width="2.4" stroke-linecap="round"/>
+                    <polygon points="237,34 247,36 241,44" fill="#4ade80"/>
+                    <path d="M 210 68 L 242 82" fill="none" stroke="#f87171" stroke-width="2.4" stroke-linecap="round"/>
+                    <polygon points="241,76 247,84 237,86" fill="#f87171"/>
+
+                    <!-- Højre: JA / NEJ muligheder -->
+                    <rect x="250" y="16" width="116" height="38" rx="9" fill="rgba(74,222,128,0.12)" stroke="#4ade80" stroke-width="1.5"/>
+                    <text x="308" y="33" text-anchor="middle" fill="#86efac" font-size="9" font-weight="900">JA</text>
+                    <text x="308" y="47" text-anchor="middle" fill="#f1f5f9" font-size="10.5" font-weight="700">det regner</text>
+
+                    <rect x="250" y="66" width="116" height="38" rx="9" fill="rgba(248,113,113,0.1)" stroke="#f87171" stroke-width="1.5" stroke-dasharray="4,2"/>
+                    <text x="308" y="83" text-anchor="middle" fill="#fca5a5" font-size="9" font-weight="900">NEJ (eller ej)</text>
+                    <text x="308" y="97" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="700">det regner ikke</text>
                 </svg>
             `;
         case 'fork_eller':
@@ -3633,6 +3825,7 @@ function getStationRouteFromHash() {
         verber_tider_4: 'sansning_verber_tider',
         har_er: 'sansning_har_er',
         verber_har_er: 'sansning_har_er',
+        praefikser: 'sansning_praefikser',
         kraft_hvile: 'sansning_kraft_hvile',
         verber_kraft_hvile: 'sansning_kraft_hvile',
         verber_ligger_og_laeser: 'sansning_kraft_hvile',

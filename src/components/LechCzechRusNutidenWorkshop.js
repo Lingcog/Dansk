@@ -910,7 +910,7 @@ export function renderLechCzechRusNutidenWorkshop(container) {
                     <div class="lcr-nt-badge">${ICONS.swap}<span>Fra eventyr til nutiden · B2–C1 · ${LECH_CZECH_RUS_NUTIDEN_TRACKS.length} personer</span></div>
                     <h2 class="lcr-nt-title">Brug de polske ord fra Lech, Czech i Rus i nutiden</h2>
                     <p class="lcr-nt-sub">
-                        Urskove, brødrenes opbrud og den hvide ørn ved Gniezno er skiftet ud med flytning, karriereskift, boligjagt, nabofællesskab og kulturarv — men verberne, adjektiverne, adverbierne og sammenhængsordene fra <em>Lech, Czech i Rus</em> er præcis de samme på B2–C1-niveau.
+                        Urskove, brødrenes opbrud og den hvide ørn ved Gniezno er skiftet ud med flytning, karriereskift, boligjagt, nabofællesskab og kulturarv - men verberne, adjektiverne, adverbierne og sammenhængsordene fra <em>Lech, Czech i Rus</em> er præcis de samme på B2–C1-niveau.
                     </p>
                 </div>
                 ${renderSupportToggleHtml()}
@@ -988,7 +988,7 @@ export function renderLechCzechRusNutidenWorkshop(container) {
                     <div class="lcr-nt-card-title">${track.titlePl}</div>
                     ${showSupportDa && track.titleDa ? `<div class="lcr-nt-card-sub">${track.titleDa}</div>` : ''}
                 </div>
-                ${track.introImage ? `<div class="lcr-nt-card-thumb"><img src="${track.introImage}" alt="${escapeHtml(track.person)} — ${escapeHtml(track.titlePl)}" loading="lazy" /></div>` : ''}
+                ${track.introImage ? `<div class="lcr-nt-card-thumb"><img src="${track.introImage}" alt="${escapeHtml(track.person)} - ${escapeHtml(track.titlePl)}" loading="lazy" /></div>` : ''}
                 <div class="lcr-nt-card-words">
                     ${(track.transferWords || []).map(w => `<span class="lcr-nt-word-pill">${w}</span>`).join('')}
                 </div>
@@ -1034,7 +1034,7 @@ export function renderLechCzechRusNutidenWorkshop(container) {
                 </div>
                 ${track.introImage ? `
                     <div class="lcr-nt-intro-img-wrap">
-                        <img src="${track.introImage}" alt="${escapeHtml(track.person)} — ${escapeHtml(track.titlePl)}" class="lcr-nt-intro-img" />
+                        <img src="${track.introImage}" alt="${escapeHtml(track.person)} - ${escapeHtml(track.titlePl)}" class="lcr-nt-intro-img" />
                     </div>
                 ` : ''}
             </div>
@@ -1239,7 +1239,7 @@ export function renderLechCzechRusNutidenWorkshop(container) {
 
             stage.querySelector('#lcr-nt-check-builder').onclick = () => {
                 if (placed.includes(null)) {
-                    fbEl.innerHTML = `<div class="lcr-nt-feedback err">Udfyld alle ${chunks.length} pladser først — klik på klodserne nedenfor.</div>`;
+                    fbEl.innerHTML = `<div class="lcr-nt-feedback err">Udfyld alle ${chunks.length} pladser først - klik på klodserne nedenfor.</div>`;
                     return;
                 }
                 checkedState = placed.map((cIdx, sIdx) => cIdx === sIdx);
@@ -1267,7 +1267,7 @@ export function renderLechCzechRusNutidenWorkshop(container) {
                         <div class="lcr-nt-feedback err">
                             <div>
                                 ${okCount > 0 ? `<strong>${okCount} af ${chunks.length}</strong> pladser er allerede rigtige (låst i grønt). ` : ''}
-                                Kig på <strong>${errSlotLabel}</strong> — klik på en rød brik for at flytte den (bemærk farvekanten).
+                                Kig på <strong>${errSlotLabel}</strong> - klik på en rød brik for at flytte den (bemærk farvekanten).
                             </div>
                         </div>
                     `;

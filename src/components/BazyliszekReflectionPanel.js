@@ -56,10 +56,10 @@ const REFLECTION_QUESTIONS = [
                 labelDa: 'Afrunding',
                 color: '4',
                 chips: [
-                    { pl: '— krok po kroku.', da: '— skridt for skridt.' },
+                    { pl: '- krok po kroku.', da: '- skridt for skridt.' },
                     { pl: ', zwłaszcza w nowym miejscu.', da: ', især et nyt sted.' },
                     { pl: 'i to naprawdę działa.', da: 'og det virker faktisk.' },
-                    { pl: '— tak jak w tej legendzie.', da: '— ligesom i dette sagn.' },
+                    { pl: '- tak jak w tej legendzie.', da: '- ligesom i dette sagn.' },
                     { pl: '(bez dodatku)', da: '(ingen ekstra)' }
                 ]
             }
@@ -114,7 +114,7 @@ const REFLECTION_QUESTIONS = [
                 color: '4',
                 chips: [
                     { pl: 'w codziennym życiu.', da: 'i hverdagen.' },
-                    { pl: '— tak jak lustro Maćka.', da: '— ligesom Maćeks spejl.' },
+                    { pl: '- tak jak lustro Maćka.', da: '- ligesom Maćeks spejl.' },
                     { pl: 'i daje prawdziwy spokój.', da: 'og giver ægte ro.' },
                     { pl: ', nie tylko w legendach.', da: ', ikke kun i sagn.' },
                     { pl: '(bez dodatku)', da: '(ingen ekstra)' }
@@ -126,8 +126,8 @@ const REFLECTION_QUESTIONS = [
     {
         num: 3,
         theme: 'Del 2–3 · Fællesskab & mod',
-        q: 'Maciek był mądry, ale mieszkańcy i szklarz pomogli mu z lustrem i pochodnią. Czy odwaga to coś, co robimy sami — czy razem z innymi?',
-        qDa: 'Maciek var klog, men indbyggerne og glarmesteren hjalp ham med spejlet og faklen. Er mod noget, man klarer alene — eller sammen med andre?',
+        q: 'Maciek był mądry, ale mieszkańcy i szklarz pomogli mu z lustrem i pochodnią. Czy odwaga to coś, co robimy sami - czy razem z innymi?',
+        qDa: 'Maciek var klog, men indbyggerne og glarmesteren hjalp ham med spejlet og faklen. Er mod noget, man klarer alene - eller sammen med andre?',
         slots: [
             {
                 label: '1 · Twoje zdanie',
@@ -170,7 +170,7 @@ const REFLECTION_QUESTIONS = [
                 labelDa: 'Afrunding',
                 color: '4',
                 chips: [
-                    { pl: '— tak jak Maciek i szklarz.', da: '— ligesom Maciek og glarmesteren.' },
+                    { pl: '- tak jak Maciek i szklarz.', da: '- ligesom Maciek og glarmesteren.' },
                     { pl: 'w pracy, w szkole i w rodzinie.', da: 'på arbejde, i skolen og i familien.' },
                     { pl: ', nawet w małych sprawach.', da: ', selv i små ting.' },
                     { pl: 'i daje dużo nadziei.', da: 'og giver meget håb.' },
@@ -230,7 +230,7 @@ const REFLECTION_QUESTIONS = [
                     { pl: 'każdego dnia.', da: 'hver dag.' },
                     { pl: ', szczególnie gdy coś jest nowe.', da: ', især når noget er nyt.' },
                     { pl: 'i to jest mądre przesłanie.', da: 'og det er et klogt budskab.' },
-                    { pl: '— dokładnie jak w tej historii.', da: '— præcis som i denne historie.' },
+                    { pl: '- dokładnie jak w tej historii.', da: '- præcis som i denne historie.' },
                     { pl: '(bez dodatku)', da: '(ingen ekstra)' }
                 ]
             }
@@ -722,10 +722,10 @@ export function renderBazyliszekReflectionPanel(container) {
             <div class="bz-refl-header">
                 <div>
                     <h3 class="bz-refl-title">Pytania do refleksji</h3>
-                    <p class="bz-refl-sub">Wybierz klocki w 4 polach, aby zbudować swoją odpowiedź po polsku — albo napisz własne zdania poniżej.</p>
+                    <p class="bz-refl-sub">Wybierz klocki w 4 polach, aby zbudować swoją odpowiedź po polsku - albo napisz własne zdania poniżej.</p>
                     <div class="bz-refl-support">
                         <span class="bz-refl-lang-tag">DA</span>
-                        <span>Spørgsmål du kan tænke over. Klik på brikkerne i de 4 bokse — eller skriv dit eget svar på polsk på linjerne nedenfor.</span>
+                        <span>Spørgsmål du kan tænke over. Klik på brikkerne i de 4 bokse - eller skriv dit eget svar på polsk på linjerne nedenfor.</span>
                     </div>
                 </div>
                 <button type="button" class="bz-refl-support-btn ${showSupportLang ? 'active' : ''}" title="Skift dansk støttesprog til eller fra">
@@ -780,10 +780,10 @@ export function renderBazyliszekReflectionPanel(container) {
                 <div class="bz-refl-write-box">
                     <div class="bz-refl-write-head">
                         <div>
-                            <div class="bz-refl-write-label">Twoje własne zdania — napisz swoją odpowiedź tutaj:</div>
+                            <div class="bz-refl-write-label">Twoje własne zdania - napisz swoją odpowiedź tutaj:</div>
                             <div class="bz-refl-support" style="margin-top: 0.18rem;">
                                 <span class="bz-refl-lang-tag">DA</span>
-                                <span>Dine egne linjer — skriv eller tilpas dit svar på polsk her (gemmes lokalt).</span>
+                                <span>Dine egne linjer - skriv eller tilpas dit svar på polsk her (gemmes lokalt).</span>
                             </div>
                         </div>
                         <span class="bz-refl-saved-hint">${currentNote.trim() ? 'Gemt lokalt' : ''}</span>

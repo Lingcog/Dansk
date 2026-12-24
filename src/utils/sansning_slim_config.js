@@ -24,6 +24,30 @@ export const SANSNING_SLIM_OVERRIDES = {
                 targetMode: 1,
                 ok: 'Rigtigt — en kop er en fast, tællelig ting → »en kop«.',
                 no: 'Når tingen har fast form og kan tælles, bruges »en / et«.'
+            },
+            {
+                prompt: 'Vi køber altid ___ til bollerne i weekenden.',
+                options: ['et mel', 'mel'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — mel er et løst stof uden fast form → uden artikel (mel).',
+                no: 'Løst stof som mel, sukker og mælk står uden artikel.'
+            },
+            {
+                prompt: 'Jeg har ___ med i tasken til togturen.',
+                options: ['æble', 'et æble'],
+                correct: 1,
+                targetMode: 1,
+                ok: 'Rigtigt — et æble er én tydelig, tællelig ting → »et æble«.',
+                no: 'En enkelt ting med fast form kræver artikel: »et æble«.'
+            },
+            {
+                prompt: 'Husk at drikke ___ , når du cykler i varmen.',
+                options: ['vand', 'et vand'],
+                correct: 0,
+                targetMode: 0,
+                ok: 'Rigtigt — vand i almindelighed er stof uden beholder → »vand«.',
+                no: 'Når du taler om væske uden flaske eller glas, bruges ingen artikel.'
             }
         ]
     },
@@ -46,6 +70,30 @@ export const SANSNING_SLIM_OVERRIDES = {
                 targetMode: 1,
                 ok: 'Rigtigt — her tænker vi på enkelte fisk, der kan tælles → »mange«.',
                 no: 'Når du kan tælle dem én for én, bruges »mange«.'
+            },
+            {
+                prompt: 'Der er ___ regn i Danmark om efteråret.',
+                options: ['mange', 'meget'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — regn kan ikke tælles én for én → »meget regn«.',
+                no: 'Vejr og stof uden flertal bruger altid »meget«.'
+            },
+            {
+                prompt: 'Der holder ___ cykler foran stationen.',
+                options: ['mange', 'meget'],
+                correct: 0,
+                targetMode: 1,
+                ok: 'Rigtigt — cykler kan tælles én for én → »mange cykler«.',
+                no: 'Når du kan tælle tingene i flertal, bruges »mange«.'
+            },
+            {
+                prompt: 'Vi fik ___ gæster til fødselsdagen i lørdags.',
+                options: ['meget', 'mange'],
+                correct: 1,
+                targetMode: 1,
+                ok: 'Rigtigt — gæster er tællelige personer i flertal → »mange«.',
+                no: 'Personer og ting i flertal tælles med »mange«.'
             }
         ]
     },
@@ -68,6 +116,30 @@ export const SANSNING_SLIM_OVERRIDES = {
                 targetMode: 1,
                 ok: 'Rigtigt — vi ved præcis hvilken kop → »koppen«.',
                 no: 'I bestemt form flytter »-en« bag på ordet (koppen) — aldrig begge dele.'
+            },
+            {
+                prompt: 'Der ligger ___ nede på hjørnet — jeg har aldrig været der før.',
+                options: ['bageren', 'en bager'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — du introducerer stedet som noget nyt → »en bager«.',
+                no: 'Når du nævner et nyt sted første gang, bruges ubestemt form (en bager).'
+            },
+            {
+                prompt: 'Vi mangler ___ til vores nye spisebord.',
+                options: ['stole', 'stolene'],
+                correct: 0,
+                targetMode: 0,
+                ok: 'Rigtigt — det er ikke bestemte stole endnu → »stole«.',
+                no: 'Når du taler om nogle ubestemte ting i flertal, bruges formen uden »-ne«.'
+            },
+            {
+                prompt: 'Husk at låse ___ , inden du tager på arbejde.',
+                options: ['en dør', 'døren'],
+                correct: 1,
+                targetMode: 1,
+                ok: 'Rigtigt — I ved begge præcis hvilken dør der menes → »døren«.',
+                no: 'Når det er den bestemte dør i jeres hjem, sættes »-en« bagpå.'
             }
         ]
     },
@@ -90,6 +162,30 @@ export const SANSNING_SLIM_OVERRIDES = {
                 targetMode: 1,
                 ok: 'Rigtigt — »den varme kop« (uden »-en« på kop).',
                 no: 'Efter »den« + adjektiv på »-e« står navneordet uden endelse: »den varme kop«.'
+            },
+            {
+                prompt: 'Husk at låse ___ ude i gården.',
+                options: ['den cyklen', 'cyklen'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — uden beskrivende ord foran står endelsen blot bagpå: »cyklen«.',
+                no: 'Uden adjektiv foran sættes bestemthed kun bag på ordet: »cyklen«.'
+            },
+            {
+                prompt: 'Sæt »ny« foran »jakken«:',
+                options: ['den nye jakken', 'den nye jakke'],
+                correct: 1,
+                targetMode: 1,
+                ok: 'Rigtigt — »den« overtager bestemthed, så endelsen bagpå falder af: »den nye jakke«.',
+                no: 'Efter »den« + adjektiv på »-e« står navneordet uden endelse.'
+            },
+            {
+                prompt: 'Kan du lukke ___ , før det begynder at regne?',
+                options: ['vinduet', 'det vinduet'],
+                correct: 0,
+                targetMode: 0,
+                ok: 'Rigtigt — uden beskrivende ord foran bruges den enkle form »vinduet«.',
+                no: 'Uden adjektiv foran sætter dansk blot »-et« bag på ordet.'
             }
         ]
     },
@@ -112,6 +208,30 @@ export const SANSNING_SLIM_OVERRIDES = {
                 targetMode: 1,
                 ok: 'Rigtigt — efter forholdsordet »Efter« passer navneordet »træningen«.',
                 no: 'Her taler vi om træningen som en fast begivenhed/ting → »træningen«.'
+            },
+            {
+                prompt: 'Vi skal snart i gang med ___ i køkkenet.',
+                options: ['at gøre rent', 'rengøringen'],
+                correct: 1,
+                targetMode: 1,
+                ok: 'Rigtigt — efter »med« pakkes aktiviteten ind som en fast ting: »rengøringen«.',
+                no: 'Efter »i gang med« bruger vi navneordet for opgaven: »rengøringen«.'
+            },
+            {
+                prompt: 'Det er hyggeligt ___ mad sammen med venner.',
+                options: ['madlavning', 'at lave'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — »Det er hyggeligt at …« peger på selve handlingen: »at lave«.',
+                no: 'Efter »Det er hyggeligt« beskriver vi handlingen med »at + udsagnsord«.'
+            },
+            {
+                prompt: '___ til arbejdet tager tyve minutter på cykel.',
+                options: ['Turen', 'At køre'],
+                correct: 0,
+                targetMode: 1,
+                ok: 'Rigtigt — her taler vi om hele turen som en samlet størrelse → »Turen«.',
+                no: 'Når vi måler varigheden med »til arbejdet«, passer navneordet »Turen«.'
             }
         ]
     },
@@ -136,6 +256,30 @@ export const SANSNING_SLIM_OVERRIDES = {
                 targetMode: 1,
                 ok: 'Rigtigt — kaffen skifter fra varm til kold → »bliver«.',
                 no: 'Her sker en forandring fra varm til kold → brug »bliver«.'
+            },
+            {
+                prompt: 'Vejret ___ helt stille og klart i dag.',
+                options: ['bliver', 'er'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — vejret har allerede den tilstand lige nu → »er«.',
+                no: 'Når du beskriver en rolig tilstand her og nu, bruger dansk »er«.'
+            },
+            {
+                prompt: 'Om vinteren ___ det allerede mørkt kl. 16.',
+                options: ['bliver', 'er'],
+                correct: 0,
+                targetMode: 1,
+                ok: 'Rigtigt — lyset skifter fra lyst til mørkt → »bliver«.',
+                no: 'Her sker et skift i lyset kl. 16 → brug »bliver«.'
+            },
+            {
+                prompt: 'Suppen ___ klar på komfuret — vi kan spise nu.',
+                options: ['er', 'bliver'],
+                correct: 0,
+                targetMode: 0,
+                ok: 'Rigtigt — suppen er allerede færdig i dette øjeblik → »er«.',
+                no: 'Når tilstanden allerede er nået, bruges »er«.'
             }
         ]
     },
@@ -158,6 +302,30 @@ export const SANSNING_SLIM_OVERRIDES = {
                 targetMode: 1,
                 ok: 'Rigtigt — du bevæger bogen med hånden → »lægger«.',
                 no: 'Når du selv placerer en ting et sted, bruges »lægger«.'
+            },
+            {
+                prompt: 'Mælken ___ allerede inde i køleskabet.',
+                options: ['stiller', 'står'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — mælken er i ro på hylden → »står«.',
+                no: 'Når tingen allerede er placeret og ikke flyttes, bruges »står«.'
+            },
+            {
+                prompt: 'Jeg ___ lige koppen i opvaskemaskinen.',
+                options: ['stiller', 'står'],
+                correct: 0,
+                targetMode: 1,
+                ok: 'Rigtigt — du løfter og placerer koppen med hånden → »stiller«.',
+                no: 'Når du aktivt flytter noget på plads, bruges »stiller«.'
+            },
+            {
+                prompt: 'Hun ___ sin jakke over stolen, da hun kommer ind.',
+                options: ['ligger', 'lægger'],
+                correct: 1,
+                targetMode: 1,
+                ok: 'Rigtigt — hun udfører bevægelsen og placerer jakken → »lægger«.',
+                no: 'Bevægelsen fra hånden hen på stolen hedder »lægger«.'
             }
         ]
     },
@@ -180,6 +348,30 @@ export const SANSNING_SLIM_OVERRIDES = {
                 targetMode: 1,
                 ok: 'Rigtigt — nu begynder han på aktiviteten → »sætter sig til at«.',
                 no: 'Når aktiviteten lige starter, bruges »sætter sig til at«.'
+            },
+            {
+                prompt: 'Vi ___ drikker te ved køkkenbordet.',
+                options: ['sætter os til at', 'sidder og'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — I er allerede midt i hyggen → »sidder og«.',
+                no: 'Når aktiviteten allerede er i gang, bruges »sidder og«.'
+            },
+            {
+                prompt: 'Efter aftensmaden ___ børnene ___ tegne.',
+                options: ['sætter … sig til at', 'sidder … og'],
+                correct: 0,
+                targetMode: 1,
+                ok: 'Rigtigt — de begynder på aktiviteten efter maden → »sætter sig til at«.',
+                no: 'Når man tager plads for at starte noget nyt, bruges »sætter sig til at«.'
+            },
+            {
+                prompt: 'Min kollega ___ skriver en mail ved sit skrivebord.',
+                options: ['sætter sig til at', 'sidder og'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — kollegaen er midt i at skrive lige nu → »sidder og«.',
+                no: 'En rolig aktivitet, der allerede foregår, vises med »sidder og«.'
             }
         ]
     },
@@ -202,6 +394,30 @@ export const SANSNING_SLIM_OVERRIDES = {
                 targetMode: 1,
                 ok: 'Rigtigt — bevægelse hen mod stedet → kort form (hjem).',
                 no: 'Ved bevægelse (går, kører, kommer) bruges kort form uden »-e«: »hjem«.'
+            },
+            {
+                prompt: 'Det regner kraftigt, så katten bliver ___ i varmen.',
+                options: ['ind', 'inde'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — katten bliver på stedet → lang form med »-e« (inde).',
+                no: 'Når nogen bliver samme sted uden at flytte sig, bruges »inde«.'
+            },
+            {
+                prompt: 'Kom ___ i stuen, kaffen er klar!',
+                options: ['ind', 'inde'],
+                correct: 0,
+                targetMode: 1,
+                ok: 'Rigtigt — »Kom« er en bevægelse over tærsklen → kort form »ind«.',
+                no: 'Ved bevægelse gennem en dør bruges kort form uden »-e«: »ind«.'
+            },
+            {
+                prompt: 'Børnene leger ___ i haven hele eftermiddagen.',
+                options: ['ud', 'ude'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — de befinder sig på stedet i haven → »ude«.',
+                no: 'Når legen foregår på stedet uden retning væk, bruges formen med »-e«.'
             }
         ]
     },
@@ -232,6 +448,22 @@ export const SANSNING_SLIM_OVERRIDES = {
                 targetMode: 2,
                 ok: '»ned« kobler lavere retning med mindre styrke eller lyd.',
                 no: 'Se + NED ↓ i diagrammet: »ned« sænker lydniveauet.'
+            },
+            {
+                prompt: 'Jeg ___ døren forsigtigt, så ingen vågner.',
+                options: ['lukker op', 'lukker', 'lukker ned'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — »lukker« alene betyder, at døren bliver lukket i.',
+                no: 'Se »Verbum alene«: uden partikel lukker du døren i — med »op« åbner du den.'
+            },
+            {
+                prompt: 'Det er varmt herinde. Kan du lukke vinduet ___?',
+                options: ['ned', 'af', 'op'],
+                correct: 2,
+                targetMode: 1,
+                ok: 'Rigtigt — »lukke op« åbner vinduet helt ud mod frisk luft.',
+                no: 'Se + OP ↑ i diagrammet: »lukke op« betyder at åbne.'
             }
         ]
     },
@@ -254,6 +486,76 @@ export const SANSNING_SLIM_OVERRIDES = {
                 targetMode: 1,
                 ok: 'Rigtigt — toget har flyttet sig væk (stedskift) → »er kørt«.',
                 no: 'Ved bevægelse fra et sted til et andet (eller tilstandsskift) bruges »er«.'
+            },
+            {
+                prompt: 'Vi ___ lavet aftensmad til hele familien.',
+                options: ['er', 'har'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — at lave mad er en aktivitet → »har lavet«.',
+                no: 'Almindelige aktiviteter uden stedskift bruger »har«.'
+            },
+            {
+                prompt: 'Min nabo ___ flyttet til Aarhus i år.',
+                options: ['er', 'har'],
+                correct: 0,
+                targetMode: 1,
+                ok: 'Rigtigt — naboen har skiftet sted → »er flyttet«.',
+                no: 'Når en person flytter fra ét sted til et andet, bruger dansk »er«.'
+            },
+            {
+                prompt: 'Isen på søen ___ smeltet i forårssolen.',
+                options: ['har', 'er'],
+                correct: 1,
+                targetMode: 1,
+                ok: 'Rigtigt — isen skifter tilstand fra fast til flydende → »er smeltet«.',
+                no: 'Ved tilstandsskift (smelte, fryse, vågne) bruges »er«.'
+            }
+        ]
+    },
+    '2.7': {
+        title: 'Afstand (arbejde på) eller direkte træffer (be-)?',
+        btnLabels: ['Afstand (arbejde på · røve fra)', 'Direkte træffer (bearbejde · berøve)'],
+        quickTasks: [
+            {
+                prompt: 'Hun sidder ved skrivebordet og ___ en ny artikel (med »på« som buffer):',
+                options: ['arbejder på', 'bearbejder'],
+                correct: 0,
+                targetMode: 0,
+                ok: 'Rigtigt — med »på« holdes handlingen på afstand: »arbejder på en artikel«.',
+                no: 'Når du vil have småordet »på« med som buffer, siger vi »arbejder på«.'
+            },
+            {
+                prompt: 'Svindlerne ___ ham hele hans opsparing (direkte træffer uden »fra«):',
+                options: ['røvede', 'berøvede'],
+                correct: 1,
+                targetMode: 1,
+                ok: 'Rigtigt — »berøvede ham« rammer personen direkte uden småordet »fra«.',
+                no: 'Uden småordet »fra« sætter dansk »be-« foran, så projektøren rammer ham direkte: »berøvede«.'
+            },
+            {
+                prompt: 'Billedet på væggen ___ mig om sommeren ved havet:',
+                options: ['påminder', 'minder'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — billedet vækker bare en tanke hos dig: »minder mig om«.',
+                no: 'Et billede giver ikke en direkte påmindelse — vi bruger »minder mig om«.'
+            },
+            {
+                prompt: 'Jeg kom en time for tidligt — jeg må have ___ tidspunktet:',
+                options: ['misforstået', 'forstået'],
+                correct: 0,
+                targetMode: 1,
+                ok: 'Rigtigt — »mis-« viser, at forståelsen ramte skævt: »misforstået«.',
+                no: 'Når noget går skævt eller bliver forkert opfattet, sætter dansk »mis-« foran: »misforstået«.'
+            },
+            {
+                prompt: 'Selvom der var gået ti år, kunne jeg straks ___ hendes stemme:',
+                options: ['kende', 'genkende'],
+                correct: 1,
+                targetMode: 1,
+                ok: 'Rigtigt — »gen-« viser, at du møder og kender stemmen igen: »genkende«.',
+                no: 'Når du møder noget, du har kendt før, sætter dansk »gen-« foran: »genkende«.'
             }
         ]
     },
@@ -278,6 +580,30 @@ export const SANSNING_SLIM_OVERRIDES = {
                 targetMode: 1,
                 ok: 'Rigtigt — bordet er en flade → »på bordet«.',
                 no: 'Når noget står oven på en flade, bruges »på«.'
+            },
+            {
+                prompt: 'Der er frisk mælk ___ køleskabet.',
+                options: ['på', 'i'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — køleskabet er et lukket rum → »i køleskabet«.',
+                no: 'Når noget står inde i et skab eller et rum, bruges »i«.'
+            },
+            {
+                prompt: 'Min jakke hænger ___ knagen ude i gangen.',
+                options: ['på', 'i'],
+                correct: 0,
+                targetMode: 1,
+                ok: 'Rigtigt — jakken hænger udvendigt på en knage → »på knagen«.',
+                no: 'Kontakt med en overflade eller krog bruger »på«.'
+            },
+            {
+                prompt: 'Jeg har glemt min pung ___ lommen på frakken.',
+                options: ['på', 'i'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — en lomme omslutter pungen som en beholder → »i lommen«.',
+                no: 'En lomme er et lukket rum omkring tingen → brug »i«.'
             }
         ]
     },
@@ -308,6 +634,22 @@ export const SANSNING_SLIM_OVERRIDES = {
                 targetMode: 1,
                 ok: '»vente på« holder din opmærksomhed rettet mod bussen, indtil den ankommer.',
                 no: '»vente« bygger altid bro med »på« (vente på bussen).'
+            },
+            {
+                prompt: 'Han læste ___ færdig på én weekend.',
+                options: ['på bogen', 'bogen'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — han nåede hele bogen igennem som en afsluttet helhed → »bogen«.',
+                no: 'Når handlingen griber hele tingen til ende, bruges ingen præposition.'
+            },
+            {
+                prompt: 'Jeg elsker at lytte ___ radio, mens jeg laver kaffe.',
+                options: ['på', 'til', '(ingen præposition)'],
+                correct: 1,
+                targetMode: 1,
+                ok: 'Rigtigt — »lytte til« retter din aktive opmærksomhed mod lyden.',
+                no: 'Når du aktivt retter øret mod noget, bygger dansk bro med »til«.'
             }
         ]
     },
@@ -330,6 +672,30 @@ export const SANSNING_SLIM_OVERRIDES = {
                 targetMode: 1,
                 ok: 'Rigtigt — på afstand (derovre) og et-ord → »det hus«.',
                 no: 'På afstand (derovre) bruges »den / det«.'
+            },
+            {
+                prompt: 'Prøv at smage ___ brød her foran os.',
+                options: ['det', 'dette'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — brødet står lige her ved jer (et-ord) → »dette brød«.',
+                no: 'Når et-ordet er helt tæt på (her foran os), bruges »dette«.'
+            },
+            {
+                prompt: 'Kan du se ___ cykel helt nede ved hjørnet?',
+                options: ['denne', 'den'],
+                correct: 1,
+                targetMode: 1,
+                ok: 'Rigtigt — cyklen er på afstand nede ved hjørnet → »den cykel«.',
+                no: 'Når tingen står længere væk, peger dansk med »den / det«.'
+            },
+            {
+                prompt: '___ stol her ved siden af mig er ledig.',
+                options: ['Den', 'Denne'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — stolen er lige ved siden af dig → »Denne stol«.',
+                no: 'Ting lige ved siden af dig peger man på med »denne / dette«.'
             }
         ]
     },
@@ -352,6 +718,30 @@ export const SANSNING_SLIM_OVERRIDES = {
                 targetMode: 1,
                 ok: 'Rigtigt — cyklen tilhører Peter (en anden person) → »hans«.',
                 no: 'Når tingen tilhører en anden end subjektet, bruges »hans / hendes«.'
+            },
+            {
+                prompt: 'Sara finder ___ nøgler i tasken, før hun går hjem.',
+                options: ['hendes', 'sine'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — det er Saras egne nøgler i flertal → »sine«.',
+                no: 'Når tingene tilhører sætningens hovedperson selv (Sara), bruges »sin / sit / sine«.'
+            },
+            {
+                prompt: 'Anna låner Sofies paraply. Hun tager ___ paraply med i regnen.',
+                options: ['sin', 'hendes'],
+                correct: 1,
+                targetMode: 1,
+                ok: 'Rigtigt — paraplyen tilhører Sofie (en anden person) → »hendes«.',
+                no: 'Når tingen tilhører en anden end hovedpersonen, bruges »hans / hendes«.'
+            },
+            {
+                prompt: 'Jonas vasker ___ nye glas efter morgenmaden.',
+                options: ['hans', 'sit'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — det er Jonas eget glas (et-ord) → »sit«.',
+                no: 'Ved et-ord, der tilhører personen selv, bruger dansk »sit«.'
             }
         ]
     },
@@ -374,6 +764,30 @@ export const SANSNING_SLIM_OVERRIDES = {
                 targetMode: 0,
                 ok: 'Rigtigt — erfaring op til nu uden fast fortidstidspunkt → »har set«.',
                 no: 'Om erfaring op til nu bruger dansk førnutid: »har set«.'
+            },
+            {
+                prompt: 'Sidste sommer ___ vi på ferie ved vestkysten.',
+                options: ['har været', 'var'],
+                correct: 1,
+                targetMode: 1,
+                ok: 'Rigtigt — »Sidste sommer« er afsluttet og forbi → datid (var).',
+                no: 'Når tidspunktet er helt afsluttet (sidste sommer), bruges datid.'
+            },
+            {
+                prompt: 'Jeg ___ boet i lejligheden i tre år og bor her stadig.',
+                options: ['boede', 'har'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — det rækker helt op til nu → »har boet«.',
+                no: 'Når noget begyndte før og stadig gælder nu, bruges »har« + tillægsform.'
+            },
+            {
+                prompt: 'I morges ___ jeg toget kl. 7.30.',
+                options: ['tog', 'har taget'],
+                correct: 0,
+                targetMode: 1,
+                ok: 'Rigtigt — kl. 7.30 i morges er et fast, afsluttet tidspunkt → »tog«.',
+                no: 'Et præcist klokkeslæt i fortiden peger på afsluttet tid → datid.'
             }
         ]
     },
@@ -396,6 +810,30 @@ export const SANSNING_SLIM_OVERRIDES = {
                 targetMode: 1,
                 ok: 'Rigtigt — »Ville du have lyst til…« er varm og høflig dansk.',
                 no: 'Brug »Ville« for at gøre en forespørgsel blød og høflig.'
+            },
+            {
+                prompt: 'Til en nær ven ved spisebordet: ___ du lige række mig saltet?',
+                options: ['Ville', 'Kan'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — blandt nære venner lyder direkte nutid (Kan du…) helt naturligt.',
+                no: 'I helt afslappede situationer med venner bruger dansk ofte direkte »Kan du…«.'
+            },
+            {
+                prompt: 'Du skriver til en ny kollega om et møde. Hvad lyder mest høfligt?',
+                options: ['Kan vi flytte mødet i morgen?', 'Kunne vi flytte mødet i morgen?'],
+                correct: 1,
+                targetMode: 1,
+                ok: 'Rigtigt — »Kunne vi…« giver den anden plads til at svare roligt.',
+                no: 'Datid (Kunne) skaber en høflig og blød afstand i forespørgsler.'
+            },
+            {
+                prompt: 'Du giver en hurtig, direkte besked til din bror: Jeg ___ lige hente cyklen nu.',
+                options: ['vil', 'ville'],
+                correct: 0,
+                targetMode: 0,
+                ok: 'Rigtigt — når du fortæller direkte, hvad du gør nu, bruges nutid (vil).',
+                no: 'En direkte besked om din plan lige nu bruger nutidsformen »vil«.'
             }
         ]
     },
@@ -418,6 +856,30 @@ export const SANSNING_SLIM_OVERRIDES = {
                 targetMode: 1,
                 ok: 'Rigtigt — et uvirkeligt ønske lige nu bruger datid (havde).',
                 no: 'Efter »Bare jeg …« om en drøm bruger dansk datid: »havde«.'
+            },
+            {
+                prompt: 'Hvis jeg ___ tid i går, ville jeg have bagt en kage.',
+                options: ['har', 'havde haft'],
+                correct: 1,
+                targetMode: 2,
+                ok: 'Rigtigt — noget der ikke skete i fortiden (i går) bruger »havde haft«.',
+                no: 'Når du drømmer om, hvordan fortiden (i går) kunne have været, bruges »havde haft«.'
+            },
+            {
+                prompt: 'Hvis jeg ___ fri i dag, ville jeg cykle til stranden.',
+                options: ['har', 'havde'],
+                correct: 1,
+                targetMode: 1,
+                ok: 'Rigtigt — du har ikke fri i dag, så det er en tænkt situation → »havde«.',
+                no: 'En tænkt drøm om dagen i dag bruger datid: »havde«.'
+            },
+            {
+                prompt: 'Hvis vejret ___ godt på søndag, spiser vi frokost i haven.',
+                options: ['havde været', 'er'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — det er en helt reel mulighed på søndag → nutid (er).',
+                no: 'Når betingelsen sagtens kan ske i virkeligheden, bruger dansk nutid.'
             }
         ]
     },
@@ -442,6 +904,30 @@ export const SANSNING_SLIM_OVERRIDES = {
                 targetMode: 1,
                 ok: 'Rigtigt — du gætter på fremtiden → »tror«.',
                 no: 'Når du gætter på noget du ikke ved med sikkerhed, bruges »tror«.'
+            },
+            {
+                prompt: 'Jeg ___ , at den nye kaffe smager rigtig godt.',
+                options: ['tror', 'synes'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — du har selv smagt kaffen og giver din vurdering → »synes«.',
+                no: 'Når du vurderer smag eller oplevelse ud fra dig selv, bruges »synes«.'
+            },
+            {
+                prompt: 'Jeg ___ , at bussen kommer om fem minutter.',
+                options: ['tror', 'synes'],
+                correct: 0,
+                targetMode: 1,
+                ok: 'Rigtigt — du gætter på et tidspunkt, du ikke kan vide sikkert → »tror«.',
+                no: 'Når du gætter på fakta eller fremtid, bruger dansk »tror«.'
+            },
+            {
+                prompt: 'Hvad ___ du om vores nye sofa?',
+                options: ['tror', 'synes'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — du spørger om personens egen smag og mening → »synes«.',
+                no: 'Når man spørger til nogens mening om noget synligt, bruges »synes«.'
             }
         ]
     },
@@ -464,6 +950,30 @@ export const SANSNING_SLIM_OVERRIDES = {
                 targetMode: 1,
                 ok: 'Rigtigt — »Må jeg…?« spørger om lov.',
                 no: 'Når man spørger om tilladelse/lov, bruger dansk »Må«.'
+            },
+            {
+                prompt: 'Jeg ___ aflevere rapporten inden kl. 15 i dag.',
+                options: ['kan', 'skal'],
+                correct: 1,
+                targetMode: 1,
+                ok: 'Rigtigt — »skal« viser en pligt eller fast aftale udefra.',
+                no: 'Når der er en deadline eller pligt, bruger dansk »skal«.'
+            },
+            {
+                prompt: 'Jeg ___ gerne lære at bage surdejsbrød i år.',
+                options: ['må', 'vil'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — »vil gerne« udtrykker dit eget ønske og din vilje.',
+                no: 'Når drivkraften er dit eget ønske, bruges »vil«.'
+            },
+            {
+                prompt: 'Man ___ ikke cykle på fortovet i Danmark.',
+                options: ['må', 'vil'],
+                correct: 0,
+                targetMode: 1,
+                ok: 'Rigtigt — »må ikke« viser en regel eller et forbud.',
+                no: 'Regler om hvad der er tilladt eller forbudt bruger »må«.'
             }
         ]
     },
@@ -486,6 +996,30 @@ export const SANSNING_SLIM_OVERRIDES = {
                 targetMode: 2,
                 ok: 'Rigtigt — »måske« viser, at det er åbent og usikkert.',
                 no: 'Når du ikke ved det endnu, bruges »måske«.'
+            },
+            {
+                prompt: 'Skyerne er meget mørke, så det regner ___ om lidt.',
+                options: ['næppe', 'formentlig'],
+                correct: 1,
+                targetMode: 1,
+                ok: 'Rigtigt — »formentlig« viser høj sandsynlighed uden 100 % garanti.',
+                no: 'Når noget er ret sandsynligt ud fra tegnene, bruges »formentlig«.'
+            },
+            {
+                prompt: 'Jeg har billetten lige her i hånden, så vi kommer ___ med toget.',
+                options: ['måske', 'helt sikkert'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — med billetten i hånden er sikkerheden i top → »helt sikkert«.',
+                no: 'Når du har sikkert bevis i hånden, bruges »helt sikkert«.'
+            },
+            {
+                prompt: 'Hun plejer at være præcis, så hun er her ___ kl. 10.',
+                options: ['sandsynligvis', 'måske'],
+                correct: 0,
+                targetMode: 1,
+                ok: 'Rigtigt — »sandsynligvis« passer til en fast vane, hvor du er ret sikker.',
+                no: 'Når noget plejer at ske, ligger sikkerheden omkring »sandsynligvis«.'
             }
         ]
     },
@@ -508,6 +1042,30 @@ export const SANSNING_SLIM_OVERRIDES = {
                 targetMode: 1,
                 ok: 'Rigtigt — »nok« beroliger og viser en varm forventning.',
                 no: 'Brug »nok« som beroligende gæt: »Det skal nok gå!«'
+            },
+            {
+                prompt: 'Den nye café på hjørnet skulle ___ have rigtig god kaffe.',
+                options: ['jo', 'vist'],
+                correct: 1,
+                targetMode: 2,
+                ok: 'Rigtigt — »vist« viser, at du har hørt det fra andre og ikke selv har prøvet det.',
+                no: 'Når du bygger på noget, du har hørt eller husker vagt, bruger dansk »vist«.'
+            },
+            {
+                prompt: 'Du skal ___ også med toget kl. 8?',
+                options: ['vist', 'vel'],
+                correct: 1,
+                targetMode: 1,
+                ok: 'Rigtigt — »vel« viser et forsigtigt gæt, hvor du søger bekræftelse.',
+                no: 'Når du gætter og håber på et ja fra den anden, bruges »vel«.'
+            },
+            {
+                prompt: 'Tag en paraply med — det er ___ november!',
+                options: ['vist', 'jo'],
+                correct: 1,
+                targetMode: 0,
+                ok: 'Rigtigt — »jo« peger på noget indlysende, som I begge ved.',
+                no: 'Når du minder om en selvfølge, I begge kender, bruges »jo«.'
             }
         ]
     }
@@ -540,7 +1098,7 @@ export const SANSNING_PATH_AND_BRIDGES = {
         }
     },
     flade2: {
-        pathLabels: ['Ro/skift', 'Placering', 'I gang', 'Retning', 'Partikelverber', 'Resultat'],
+        pathLabels: ['Ro/skift', 'Placering', 'I gang', 'Retning', 'Partikelverber', 'Resultat', 'Præfikser'],
         bridges: {
             '2.1': {
                 text: 'Fra den helt enkle forskel på ro (<em>er</em>) og forandring (<em>bliver</em>) zoomer vi ind på kroppen og tingene: <em>Ligger</em> bogen stille, eller <em>lægger</em> du den?'
@@ -558,8 +1116,11 @@ export const SANSNING_PATH_AND_BRIDGES = {
                 text: 'Bevægelsen sætter også spor i datidens hjælpeord: Har du blot udført en aktivitet (<em>har gået</em>), eller har du flyttet dig til et nyt sted (<em>er gået hjem</em>)?'
             },
             '2.6': {
+                text: 'Til sidst ser vi, hvordan små forstavelser som <em>be-</em>, <em>mis-</em> og <em>gen-</em> flytter projektøren helt ind på målet — fra <em>arbejde på teksten</em> til <em>bearbejde teksten</em>.'
+            },
+            '2.7': {
                 isEnding: true,
-                text: 'Ro på stedet eller bevægelse mod et mål. På dansk hænger kropsstilling, retning, partikler og verber tæt sammen i ét samlet system.'
+                text: 'Ro på stedet, bevægelse mod et mål, partikler og præfikser. På dansk hænger kropsstilling, retning og projektørlys tæt sammen i ét samlet system.'
             }
         }
     },
@@ -618,7 +1179,7 @@ export const SANSNING_PATH_AND_BRIDGES = {
                 text: 'Ikke alle veje går lige ud. Nu bygger vi en forhindring op med <em>selvom</em> – og bryder igennem den med <em>alligevel</em> og <em>men</em>.'
             },
             '5.3': {
-                text: 'På sidste station åbner vejen sig i flere retninger. Med <em>hvis</em> og <em>eller</em> sætter du betingelser op og vælger mellem muligheder.'
+                text: 'På sidste station åbner vejen sig i flere retninger. Med <em>hvis</em> sætter du en betingelse, med <em>om</em> åbner du et ja/nej-spørgsmål, og med <em>eller</em> vælger du mellem muligheder.'
             },
             '5.4': {
                 isEnding: true,

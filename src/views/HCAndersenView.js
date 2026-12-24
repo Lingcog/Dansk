@@ -7,7 +7,7 @@ import { renderKlodsHansFinaleActivities } from '../components/KlodsHansFinaleAc
 import { renderGrantraeetReflectionPanel } from '../components/GrantraeetReflectionPanel.js';
 import { renderBazyliszekReflectionPanel } from '../components/BazyliszekReflectionPanel.js';
 import { renderLechCzechRusReflectionPanel } from '../components/LechCzechRusReflectionPanel.js';
-import { createSentence1VisualLab, SENTENCE_1_VISUAL_NODES, SCENE_2_VISUAL_NODES, findVisualNodeForBrotherToken, findSentence2NodeByToken, findDel1VisualNodeByToken, findDel2VisualNodeByToken } from '../components/KlodsHansVisualSentence1Lab.js';
+import { createSentence1VisualLab, SENTENCE_1_VISUAL_NODES, SCENE_2_VISUAL_NODES, SCENE_3_VISUAL_NODES, findVisualNodeForBrotherToken, findSentence2NodeByToken, findDel1VisualNodeByToken, findDel2VisualNodeByToken, findDel3VisualNodeByToken } from '../components/KlodsHansVisualSentence1Lab.js';
 import { GRANTRAEET_VISUAL_NODES, findGrantraeetVisualNode } from '../components/GrantraeetVisualLab.js';
 import { SMOK_WAWELSKI_VISUAL_NODES, findSmokWawelskiVisualNode } from '../components/SmokWawelskiVisualLab.js';
 import { BAZYLISZEK_VISUAL_NODES, findBazyliszekVisualNode } from '../components/BazyliszekVisualLab.js';
@@ -15,8 +15,12 @@ import { LECH_CZECH_RUS_VISUAL_NODES, findLechCzechRusVisualNode } from '../comp
 import { renderPolishGrammarDiagram } from '../components/SmokWawelskiGrammarDiagrams.js';
 import { renderSmokWawelskiHverdagWorkshop } from '../components/SmokWawelskiHverdagWorkshop.js';
 import { renderGrantraeetNutidenWorkshop } from '../components/GrantraeetNutidenWorkshop.js';
+import { renderKlodsHansNutidenWorkshop } from '../components/KlodsHansNutidenWorkshop.js';
 import { renderBazyliszekNutidenWorkshop } from '../components/BazyliszekNutidenWorkshop.js';
 import { renderLechCzechRusNutidenWorkshop } from '../components/LechCzechRusNutidenWorkshop.js';
+import { KLODS_HANS_A1_DEL1_SECTION } from '../data/klods_hans_a1_del1.js';
+import { KLODS_HANS_A1_DEL2_SECTION } from '../data/klods_hans_a1_del2.js';
+import { KLODS_HANS_A1_DEL3_SECTION } from '../data/klods_hans_a1_del3.js';
 import { renderGrantraeetArbejdsark, getArbejdsarkTabLabel } from '../components/GrantraeetArbejdsark.js';
 import { createSentencePartsLab } from '../components/KlodsHansSentencePartsLab.js';
 import { createKeySentenceBridge } from '../components/KlodsHansKeySentenceBridge.js';
@@ -153,8 +157,12 @@ function stripEmojis(str) {
 export function renderHCAndersenView(container, navigateFn, extraData = {}) {
     injectStyles();
 
-    // Dev Gate: Check if dev mode is enabled (always true on localhost / 127.0.0.1)
-    if (!isHCDevMode(extraData)) {
+    const POLISH_STORY_IDS = ['smok_wawelski', 'bazyliszek', 'lech_czech_rus'];
+    const requestedStorySeg = String(extraData?.storyId || extraData?.story || String(extraData?.subPath || '').trim().split('/').filter(Boolean)[0] || '').toLowerCase();
+    const isRequestedPolishStory = POLISH_STORY_IDS.includes(requestedStorySeg);
+
+    // Dev Gate: Hold danske H.C. Andersen-eventyr låst til localhost/devMode, men åbn de 3 polske eventyr fra polsk_hub
+    if (!isHCDevMode(extraData) && !isRequestedPolishStory) {
         renderComingSoonView(container, navigateFn, extraData);
         return;
     }
@@ -171,6 +179,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
     let fontSizeLevel = 1; // 0 = standard, 1 = medium (default), 2 = stor
     let readingMode = 'steps'; // 'steps' | 'full'
     let currentStepIdx = 0;
+    let klodsHansDel1Level = (localStorage.getItem('kh_del1_level_v1') === 'a2') ? 'a2' : 'a1';
     let activeTaskCatSlug = null;
     let pendingTaskDeepLink = false;
     let completedScenes = {};
@@ -192,7 +201,10 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
     }
 
     const isLocalhostHost = typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
-    const availableStories = isLocalhostHost ? [...hcAndersenStories, smokWawelskiStory, bazyliszekStory, lechCzechRusStory] : hcAndersenStories;
+    const polishStories = [smokWawelskiStory, bazyliszekStory, lechCzechRusStory];
+    const availableStories = isHCDevMode(extraData)
+        ? [...hcAndersenStories, ...polishStories]
+        : polishStories;
 
     const rawSubPath = String(extraData?.subPath || '').trim().toLowerCase();
     if (rawSubPath) {
@@ -205,7 +217,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             activeStoryId = matchedStory.id;
             if (seg2 === 'talemaader') {
                 activeStorySubView = 'talemaader';
-            } else if ((seg2 === 'hverdag' || seg2 === 'nutiden') && (matchedStory.id === 'smok_wawelski' || matchedStory.id === 'grantraeet' || matchedStory.id === 'bazyliszek' || matchedStory.id === 'lech_czech_rus')) {
+            } else if ((seg2 === 'hverdag' || seg2 === 'nutiden') && (matchedStory.id === 'smok_wawelski' || matchedStory.id === 'grantraeet' || matchedStory.id === 'klods_hans' || matchedStory.id === 'bazyliszek' || matchedStory.id === 'lech_czech_rus')) {
                 currentStepIdx = matchedStory.sections?.length || 1;
             } else if (seg2 === 'arbejdsark' && matchedStory.id === 'grantraeet') {
                 currentStepIdx = (matchedStory.sections?.length || 3) + 1;
@@ -214,10 +226,15 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 if (delMatch) {
                     const maxIdx = Math.max(0, (matchedStory.sections?.length || 1) - 1);
                     currentStepIdx = Math.min(maxIdx, Math.max(0, parseInt(delMatch[1], 10) - 1));
-                    const parsedCat = normalizeTaskCatSlug(seg3);
-                    if (matchedStory.id === 'grantraeet' && parsedCat) {
-                        activeTaskCatSlug = parsedCat;
-                        pendingTaskDeepLink = true;
+                    if (matchedStory.id === 'klods_hans' && currentStepIdx <= 2 && (seg3 === 'a1' || seg3 === 'a2')) {
+                        klodsHansDel1Level = seg3;
+                        localStorage.setItem('kh_del1_level_v1', seg3);
+                    } else {
+                        const parsedCat = normalizeTaskCatSlug(seg3);
+                        if (matchedStory.id === 'grantraeet' && parsedCat) {
+                            activeTaskCatSlug = parsedCat;
+                            pendingTaskDeepLink = true;
+                        }
                     }
                 }
             }
@@ -231,6 +248,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             const activeStoryObj = availableStories.find(s => s.id === activeStoryId);
             const isSmokHverdag = activeStoryId === 'smok_wawelski' && currentStepIdx === (activeStoryObj?.sections?.length || 1);
             const isGrantraeetNutiden = activeStoryId === 'grantraeet' && currentStepIdx === (activeStoryObj?.sections?.length || 3);
+            const isKlodsHansNutiden = activeStoryId === 'klods_hans' && currentStepIdx === (activeStoryObj?.sections?.length || 3);
             const isBazyliszekNutiden = activeStoryId === 'bazyliszek' && currentStepIdx === (activeStoryObj?.sections?.length || 3);
             const isLechCzechRusNutiden = activeStoryId === 'lech_czech_rus' && currentStepIdx === (activeStoryObj?.sections?.length || 3);
             const isGrantraeetArbejdsark = activeStoryId === 'grantraeet' && currentStepIdx === (activeStoryObj?.sections?.length || 3) + 1;
@@ -238,13 +256,15 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 targetHash += `/${activeStoryId}/talemaader`;
             } else if (isSmokHverdag) {
                 targetHash += `/${activeStoryId}/hverdag`;
-            } else if (isGrantraeetNutiden || isBazyliszekNutiden || isLechCzechRusNutiden) {
+            } else if (isGrantraeetNutiden || isKlodsHansNutiden || isBazyliszekNutiden || isLechCzechRusNutiden) {
                 targetHash += `/${activeStoryId}/nutiden`;
             } else if (isGrantraeetArbejdsark) {
                 targetHash += `/${activeStoryId}/arbejdsark`;
             } else {
                 targetHash += `/${activeStoryId}/del-${currentStepIdx + 1}`;
-                if (activeStoryId === 'grantraeet' && activeTaskCatSlug) {
+                if (activeStoryId === 'klods_hans' && currentStepIdx <= 2) {
+                    targetHash += `/${klodsHansDel1Level}`;
+                } else if (activeStoryId === 'grantraeet' && activeTaskCatSlug) {
                     targetHash += `/${activeTaskCatSlug}`;
                 }
             }
@@ -333,6 +353,12 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     renderView();
                     window.scrollTo({ top: 0, behavior: 'smooth' });
                 };
+            } else if (POLISH_STORY_IDS.includes(activeStoryId)) {
+                backBtn.innerHTML = `← ${isEn ? 'Back to Polish' : 'Tilbage til polsk'}`;
+                backBtn.onclick = () => {
+                    stopSpeech();
+                    navigateFn('polsk_hub');
+                };
             } else {
                 backBtn.innerHTML = `← ${isEn ? 'All Fairy Tales' : 'Alle eventyr'}`;
                 backBtn.onclick = () => {
@@ -379,7 +405,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         const hero = document.createElement('div');
         hero.className = 'hc-hero-card';
         hero.innerHTML = `
-            <div class="hc-hero-badge">${isEn ? 'Danish Cultural Heritage & Graded Reading' : 'Dansk kulturarv & Letlæst'}</div>
+            <div class="hc-hero-badge">${isEn ? 'Danish Cultural Heritage & Graded Reading' : 'Dansk kulturarv & letlæst'}</div>
             <h1 class="hc-hero-title">${isEn ? "H.C. Andersen's Fairy Tales" : 'H.C. Andersens eventyr'}</h1>
         `;
         mainContent.appendChild(hero);
@@ -407,7 +433,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         const lockSvg = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>`;
 
         orderedStories.forEach(story => {
-            const isLockedStory = story.id !== 'grantraeet' && story.id !== 'smok_wawelski' && story.id !== 'bazyliszek' && story.id !== 'lech_czech_rus';
+            const isLockedStory = story.id !== 'grantraeet' && story.id !== 'smok_wawelski' && story.id !== 'bazyliszek' && story.id !== 'lech_czech_rus' && !(isLocalhostHost && story.id === 'klods_hans');
             const card = document.createElement('div');
             card.className = `hc-story-card${isLockedStory ? ' is-locked' : ''}`;
             card.dataset.storyId = story.id;
@@ -499,7 +525,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         if (readingMode === 'steps') {
             const hasFinale = false;
             const finaleStepIdx = story.sections.length;
-            const hasHverdagWorkshop = story.id === 'smok_wawelski' || story.id === 'grantraeet' || story.id === 'bazyliszek' || story.id === 'lech_czech_rus';
+            const hasHverdagWorkshop = story.id === 'smok_wawelski' || story.id === 'grantraeet' || story.id === 'klods_hans' || story.id === 'bazyliszek' || story.id === 'lech_czech_rus';
             const hverdagStepIdx = story.sections.length;
             const hasArbejdsark = story.id === 'grantraeet';
             const arbejdsarkStepIdx = story.sections.length + 1;
@@ -574,6 +600,8 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 workshopHost.className = 'hc-hverdag-workshop-host';
                 if (story.id === 'grantraeet') {
                     renderGrantraeetNutidenWorkshop(workshopHost);
+                } else if (story.id === 'klods_hans') {
+                    renderKlodsHansNutidenWorkshop(workshopHost);
                 } else if (story.id === 'bazyliszek') {
                     renderBazyliszekNutidenWorkshop(workshopHost);
                 } else if (story.id === 'lech_czech_rus') {
@@ -622,8 +650,41 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
 
                 sectionsContainer.appendChild(stepActions);
             } else {
+                // Niveau-vælger øverst i Del 1, Del 2 og Del 3 af Klods-Hans (A1 · Let vs. A2 · Mellem)
+                if (story.id === 'klods_hans' && currentStepIdx <= 2) {
+                    const lvlBar = document.createElement('div');
+                    lvlBar.className = 'hc-level-switch-bar';
+                    lvlBar.style.cssText = 'display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.75rem; background:#151a21; border:1px solid rgba(203,213,225,0.14); border-left:3px solid #2b6e78; border-radius:12px; padding:0.7rem 1rem; margin-bottom:1rem;';
+                    lvlBar.innerHTML = `
+                        <div style="display:flex; flex-direction:column; gap:0.15rem;">
+                            <span style="font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#7ec4ce;">${isEn ? `Choose reading & exercise level (Part ${currentStepIdx + 1})` : `Vælg niveau for tekst og opgaver (Del ${currentStepIdx + 1})`}</span>
+                            <span style="font-size:0.84rem; color:#94a3b8;">${klodsHansDel1Level === 'a1'
+                                ? (isEn ? 'A1: Present tense, short sentences in prose & targeted A1 exercises' : 'A1: Nutid, korte sætninger i prosa og målrettede A1-opgaver')
+                                : (isEn ? 'A2: Past tense, fuller sentences & A2 exercises' : 'A2: Datid, længere sætninger og A2-opgaver')}</span>
+                        </div>
+                        <div style="display:inline-flex; gap:0.4rem; background:#0f1318; padding:0.25rem; border-radius:999px; border:1px solid rgba(203,213,225,0.14);">
+                            <button type="button" data-lvl="a1" style="padding:0.42rem 0.95rem; border-radius:999px; border:none; cursor:pointer; font-weight:700; font-size:0.84rem; transition:all 0.18s ease; ${klodsHansDel1Level === 'a1' ? 'background:#2b6e78; color:#f8fafc;' : 'background:transparent; color:#94a3b8;'}">A1 · ${isEn ? 'Easy' : 'Let'}</button>
+                            <button type="button" data-lvl="a2" style="padding:0.42rem 0.95rem; border-radius:999px; border:none; cursor:pointer; font-weight:700; font-size:0.84rem; transition:all 0.18s ease; ${klodsHansDel1Level === 'a2' ? 'background:#2b6e78; color:#f8fafc;' : 'background:transparent; color:#94a3b8;'}">A2 · ${isEn ? 'Medium' : 'Mellem'}</button>
+                        </div>
+                    `;
+                    lvlBar.querySelectorAll('button[data-lvl]').forEach(btn => {
+                        btn.onclick = () => {
+                            const chosen = btn.dataset.lvl;
+                            if (chosen === klodsHansDel1Level) return;
+                            stopSpeech();
+                            klodsHansDel1Level = chosen;
+                            localStorage.setItem('kh_del1_level_v1', chosen);
+                            renderView();
+                        };
+                    });
+                    sectionsContainer.appendChild(lvlBar);
+                }
+
                 // Active section card
-                const activeSec = story.sections[currentStepIdx];
+                const klodsHansA1Sections = [KLODS_HANS_A1_DEL1_SECTION, KLODS_HANS_A1_DEL2_SECTION, KLODS_HANS_A1_DEL3_SECTION];
+                const activeSec = (story.id === 'klods_hans' && currentStepIdx <= 2 && klodsHansDel1Level === 'a1')
+                    ? (klodsHansA1Sections[currentStepIdx] || story.sections[currentStepIdx])
+                    : story.sections[currentStepIdx];
                 const hasStepFlow = activeSec && activeSec.dialogue && activeSec.dialogue.length > 0;
                 isActiveSectionUnlocked = !hasStepFlow;
 
@@ -786,14 +847,22 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
 
         const backToListBtn = document.createElement('button');
         backToListBtn.className = 'back-to-list-btn';
-        backToListBtn.innerHTML = `← ${isEn ? 'Back to All Fairy Tales' : 'Tilbage til alle eventyr'}`;
-        backToListBtn.onclick = () => {
-            stopSpeech();
-            activeStoryId = null;
-            currentStepIdx = 0;
-            renderView();
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        };
+        if (POLISH_STORY_IDS.includes(activeStoryId)) {
+            backToListBtn.innerHTML = `← ${isEn ? 'Back to Polish' : 'Tilbage til polsk'}`;
+            backToListBtn.onclick = () => {
+                stopSpeech();
+                navigateFn('polsk_hub');
+            };
+        } else {
+            backToListBtn.innerHTML = `← ${isEn ? 'Back to All Fairy Tales' : 'Tilbage til alle eventyr'}`;
+            backToListBtn.onclick = () => {
+                stopSpeech();
+                activeStoryId = null;
+                currentStepIdx = 0;
+                renderView();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            };
+        }
         bottomNav.appendChild(backToListBtn);
 
         const homeBtn = document.createElement('button');
@@ -1114,6 +1183,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             const sentencePartsLab = createSentencePartsLab({
                 storyId,
                 sceneIndex: index,
+                level: (storyId === 'klods_hans' && index <= 2) ? klodsHansDel1Level : 'a2',
                 onHighlightParts: (payload) => applyPartsTextHighlight(payload)
             });
 
@@ -2491,7 +2561,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
 
             // Question prompt with audio button (+ støttelinje på brugerens sprog + lille billed-anker fra forklaringsboksen)
             const findVisualAnchorForQuestion = (q, catKey) => {
-                if ((storyId !== 'grantraeet' && !isPolishStory && index !== 0 && index !== 1) || catKey === 'detektiv' || !q || !q.prompt) return null;
+                if ((storyId !== 'grantraeet' && !isPolishStory && index !== 0 && index !== 1 && index !== 2) || catKey === 'detektiv' || !q || !q.prompt) return null;
                 const nodePool = storyId === 'grantraeet'
                     ? GRANTRAEET_VISUAL_NODES.filter(n => n.scene === index && n.leftImg)
                     : (storyId === 'lech_czech_rus'
@@ -2500,7 +2570,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                             ? BAZYLISZEK_VISUAL_NODES.filter(n => n.scene === index && n.leftImg)
                             : (storyId === 'smok_wawelski'
                                 ? SMOK_WAWELSKI_VISUAL_NODES.filter(n => n.scene === index && n.leftImg)
-                                : (index === 1 ? SCENE_2_VISUAL_NODES : SENTENCE_1_VISUAL_NODES))));
+                                : (index === 2 ? SCENE_3_VISUAL_NODES : (index === 1 ? SCENE_2_VISUAL_NODES : SENTENCE_1_VISUAL_NODES)))));
                 const STOP_WORDS = new Set([
                     'en', 'et', 'den', 'det', 'de', 'er', 'var', 'og', 'i', 'på', 'til', 'af', 'at',
                     'som', 'der', 'har', 'kan', 'vil', 'skal', 'jeg', 'du', 'han', 'hun', 'vi',
@@ -3177,9 +3247,14 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                             const isBazyliszekStoryActive = activeStoryId === 'bazyliszek';
                             const isLechCzechRusStoryActive = activeStoryId === 'lech_czech_rus';
                             const isCustomVisualOnly = isGrantraeetStory || isSmokStoryActive || isBazyliszekStoryActive || isLechCzechRusStoryActive;
+                            const isKlodsHansDel1 = activeStoryId === 'klods_hans' && sectionIndex === 0;
+                            const isKlodsHansA1Del1 = isKlodsHansDel1 && klodsHansDel1Level === 'a1';
                             const brotherNode = isCustomVisualOnly ? null : findVisualNodeForBrotherToken(token);
-                            const del1Node = (!isCustomVisualOnly && sectionIndex === 0 && i >= 1 && i <= 8) ? findDel1VisualNodeByToken(i, token) : null;
+                            const del1Node = (!isCustomVisualOnly && isKlodsHansDel1 && (isKlodsHansA1Del1 ? (i >= 0 && i <= 8) : (i >= 1 && i <= 8)))
+                                ? findDel1VisualNodeByToken(i, token, isKlodsHansA1Del1 ? 'a1' : 'a2')
+                                : null;
                             const del2Node = (!isCustomVisualOnly && sectionIndex === 1) ? findDel2VisualNodeByToken(token) : null;
+                            const del3Node = (!isCustomVisualOnly && activeStoryId === 'klods_hans' && sectionIndex === 2) ? findDel3VisualNodeByToken(token) : null;
                             const grNode = isGrantraeetStory
                                 ? findGrantraeetVisualNode(sectionIndex, token, i, tokenIdx)
                                 : (isLechCzechRusStoryActive
@@ -3187,10 +3262,13 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                                     : (isBazyliszekStoryActive
                                         ? findBazyliszekVisualNode(sectionIndex, token, i)
                                         : (isSmokStoryActive ? findSmokWawelskiVisualNode(sectionIndex, token, i) : null)));
-                            if (isCustomVisualOnly && !grNode) {
+                            const hasKlodsHansDel1Node = isKlodsHansDel1 && (isKlodsHansA1Del1 ? Boolean(brotherNode || del1Node) : (i === 0 || Boolean(brotherNode || del1Node)));
+                            const isKlodsHansStory = activeStoryId === 'klods_hans';
+                            const hasKlodsHansVisualNode = hasKlodsHansDel1Node || Boolean(del2Node || del3Node || brotherNode);
+                            if ((isCustomVisualOnly && !grNode) || (isKlodsHansStory && !hasKlodsHansVisualNode)) {
                                 tokenBtn.classList.add('hc-token-nonclickable');
                             } else {
-                                tokenBtn.title = (!isCustomVisualOnly && sectionIndex === 0 && (i === 0 || del1Node)) || del2Node || grNode || brotherNode
+                                tokenBtn.title = hasKlodsHansVisualNode || grNode
                                     ? 'Klik for visuel forklaring'
                                     : `${token.type.toUpperCase()}: Klik for detaljer`;
                                 tokenBtn.onclick = (e) => {
@@ -3199,6 +3277,12 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                                         activeLabLineIndex = i;
                                         lineEl.appendChild(sentence1VisualLab);
                                         sentence1VisualLab.selectNodeById(grNode.id);
+                                        return;
+                                    }
+                                    if (del3Node && sentence1VisualLab) {
+                                        activeLabLineIndex = i;
+                                        lineEl.appendChild(sentence1VisualLab);
+                                        sentence1VisualLab.selectNodeById(del3Node.id);
                                         return;
                                     }
                                     if (brotherNode && sentence1VisualLab) {
@@ -3264,12 +3348,30 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                                 tokenBtn.className = `hc-word-token token-${token.type} token-class-${normalizedType}`;
                                 tokenBtn.dataset.wordType = normalizedType;
                                 tokenBtn.textContent = token.text;
-                                tokenBtn.title = `${token.type.toUpperCase()}: Klik for detaljer og udtale`;
-                                tokenBtn.onclick = (e) => {
-                                    e.stopPropagation();
-                                    speakDanish(token.text);
-                                    handleWordClick(token, line.challenge.targetSentence);
-                                };
+                                const isKlodsHansCompleted = activeStoryId === 'klods_hans';
+                                const compNode = isKlodsHansCompleted
+                                    ? (sectionIndex === 2
+                                        ? (findDel3VisualNodeByToken(token) || findVisualNodeForBrotherToken(token))
+                                        : (sectionIndex === 1
+                                            ? (findDel2VisualNodeByToken(token) || findVisualNodeForBrotherToken(token))
+                                            : (findDel1VisualNodeByToken(i, token, klodsHansDel1Level === 'a1' ? 'a1' : 'a2') || findVisualNodeForBrotherToken(token))))
+                                    : null;
+                                if (isKlodsHansCompleted && !compNode) {
+                                    tokenBtn.classList.add('hc-token-nonclickable');
+                                } else {
+                                    tokenBtn.title = compNode ? 'Klik for visuel forklaring' : `${token.type.toUpperCase()}: Klik for detaljer og udtale`;
+                                    tokenBtn.onclick = (e) => {
+                                        e.stopPropagation();
+                                        if (compNode && sentence1VisualLab) {
+                                            activeLabLineIndex = i;
+                                            lineEl.appendChild(sentence1VisualLab);
+                                            sentence1VisualLab.selectNodeById(compNode.id);
+                                            return;
+                                        }
+                                        speakDanish(token.text);
+                                        handleWordClick(token, line.challenge.targetSentence);
+                                    };
+                                }
                                 speechEl.appendChild(tokenBtn);
                             }
                         });
@@ -3731,7 +3833,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             card.appendChild(drawer);
         }
 
-        // Sammenfoldet nordisk boks til afslutningsaktiviteterne (Det indre liv & Speeddating) i 3. del af Klods-Hans
+        // Sammenfoldet nordisk boks til afslutningsaktiviteterne (Det indre liv & speeddating) i 3. del af Klods-Hans
         if (story?.id === 'klods_hans' && index === 2) {
             const finaleDrawer = document.createElement('div');
             finaleDrawer.className = 'hc-tasks-drawer hc-finale-drawer';
@@ -3749,7 +3851,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
                     </svg>
-                    <span>${isEn ? 'Finale · Character Traits & Speed Dating (2 activities)' : 'Afslutning · Det indre liv & Speeddating (2 aktiviteter)'}</span>
+                    <span>${isEn ? 'Finale · Character Traits & Speed Dating (2 activities)' : 'Afslutning · Det indre liv & speeddating (2 aktiviteter)'}</span>
                 </span>
                 <span class="hc-drawer-right">
                     <span class="hc-drawer-status">${completedScenes[sceneKey] ? (isEn ? 'Ready' : 'Klar') : ''}</span>

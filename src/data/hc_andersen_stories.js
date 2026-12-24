@@ -4378,32 +4378,32 @@ export const hcAndersenStories = [
             "info": "Adjektiv: varm"
           },
           {
-            "x": 61,
-            "y": 40,
+            "x": 42,
+            "y": 50,
             "type": "sub",
             "word": "fugl",
             "label": "kragen",
             "info": "Substantiv: en krage"
           },
           {
-            "x": 55,
-            "y": 35,
+            "x": 44,
+            "y": 53,
             "type": "sub",
             "word": "sko",
             "label": "træskoen",
             "info": "Substantiv: en sko"
           },
           {
-            "x": 67,
-            "y": 42,
+            "x": 55,
+            "y": 58,
             "type": "sub",
             "word": "mudder",
             "label": "sovs (mudder)",
             "info": "Substantiv: mudder"
           },
           {
-            "x": 64,
-            "y": 69,
+            "x": 61,
+            "y": 71,
             "type": "sub",
             "word": "ged",
             "label": "geden",
@@ -4680,24 +4680,7 @@ export const hcAndersenStories = [
                 "text": "«",
                 "type": "plain"
               }
-            ],
-            "challenge": {
-              "type": "cloze_speech",
-              "title": "Mesterens replik: Centraladverbiets plads",
-              "badge": "Mesterens replik",
-              "prompt": "Indsæt det vigtige centraladverbium der benægter handlingen:",
-              "sentenceTemplate": "Jeg kan [ ___ ] huske.",
-              "options": [
-                "ikke",
-                "altid",
-                "måske",
-                "gerne"
-              ],
-              "correct": "ikke",
-              "speechPrompt": "Udtal sætningen med sved på panden ligesom Storebror: »Det er så varmt. Jeg kan ikke huske.«",
-              "audioText": "Det er så varmt. Jeg kan ikke huske.",
-              "explanation": "Lige præcis! I en hovedsætning placeres centraladverbiet 'ikke' altid lige efter det bøjede verbum ('kan')."
-            }
+            ]
           },
           {
             "speaker": "Mellembror",
@@ -5032,25 +5015,7 @@ export const hcAndersenStories = [
                 "text": "«",
                 "type": "plain"
               }
-            ],
-            "challenge": {
-              "type": "ordstilling",
-              "title": "Mesterens replik: Klods-Hans' kvikke svar",
-              "badge": "Mesterens replik",
-              "prompt": "Saml Klods-Hans' kække replik til prinsessen:",
-              "targetSentence": "Det kan vi koge i træskoen!",
-              "tiles": [
-                "Det",
-                "kan",
-                "vi",
-                "koge",
-                "i",
-                "træskoen!"
-              ],
-              "speechPrompt": "Prøv at gentage replikken med Klods-Hans' glade selvtillid: »Det kan vi koge i træskoen!«",
-              "audioText": "Det kan vi koge i træskoen!",
-              "explanation": "Fremragende! Klods-Hans har svar på alting og mister aldrig mælet i varmen!"
-            }
+            ]
           },
           {
             "speaker": "Prinsessen",

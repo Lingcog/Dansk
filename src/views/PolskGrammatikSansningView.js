@@ -632,12 +632,22 @@ export function renderPolskGrammatikSansningView(container, navigateFn, extraDat
             dkBtn.innerHTML = `<span>${supportDa ? 'Dansk udgave →' : 'Wersja duńska →'}</span>`;
             dkBtn.onclick = () => navigateFn('grammatik_sansning');
             leftBtns.appendChild(dkBtn);
+
+            const guideLink = document.createElement('a');
+            guideLink.className = 'pls-btn-ghost';
+            guideLink.href = 'polsk_grammatik_vejledning.html';
+            guideLink.target = '_blank';
+            guideLink.rel = 'noopener';
+            guideLink.style.textDecoration = 'none';
+            guideLink.title = 'Åbn brugervejledningen i en ny fane';
+            guideLink.innerHTML = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>${supportDa ? 'Brugervejledning' : 'Instrukcja'}</span>`;
+            leftBtns.appendChild(guideLink);
         }
 
         const supBtn = document.createElement('button');
         supBtn.type = 'button';
         supBtn.className = `pls-support-toggle ${supportDa ? 'is-on' : ''}`;
-        supBtn.innerHTML = `${SVG_GLOBE}<span>${supportDa ? 'Dansk støtte: Til' : 'Tylko po polsku'}</span>`;
+        supBtn.innerHTML = `${SVG_GLOBE}<span>${supportDa ? 'Dansk støtte: til' : 'Tylko po polsku'}</span>`;
         supBtn.onclick = () => {
             supportDa = !supportDa;
             setDanishSupport(supportDa);

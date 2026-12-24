@@ -1,0 +1,1915 @@
+import{g as k}from"./translations-bundle-YTSO-kTR.js";function le(H,z,P={}){H.innerHTML="";function E(){if(typeof z=="function")z("main");else{const t=k()||"zh";window.location.hash=`#/${t}/main`}}function j(){if(typeof z=="function")z("mit_sprog_sammenlignet");else{const t=k()||"zh";window.location.hash=`#/${t}/mit_sprog_sammenlignet`}}function Q(t){let e=document.querySelector("#vlk-copy-toast");e||(e=document.createElement("div"),e.id="vlk-copy-toast",e.style.cssText=`
+                position: fixed;
+                bottom: 24px;
+                left: 50%;
+                transform: translateX(-50%);
+                background: linear-gradient(135deg, #0284c7, #0369a1);
+                color: #ffffff;
+                padding: 0.75rem 1.4rem;
+                border-radius: 9999px;
+                font-weight: 800;
+                font-size: 0.92rem;
+                box-shadow: 0 10px 25px rgba(0,0,0,0.45);
+                z-index: 10000;
+                display: flex;
+                align-items: center;
+                gap: 0.5rem;
+                pointer-events: none;
+                transition: all 0.25s ease;
+            `,document.body.appendChild(e)),e.innerHTML=t,e.style.opacity="1",e.style.transform="translateX(-50%) translateY(0)",clearTimeout(e._timer),e._timer=setTimeout(()=>{e.style.opacity="0",e.style.transform="translateX(-50%) translateY(12px)"},3200)}function $(t,e){const r=k()==="da",n=e||(r?"Lektie-link":"练习链接");navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(t).then(()=>{Q(r?`📋 ${n} kopieret til udklipsholder!`:`📋 已复制：${n}`)}).catch(()=>{W(t,n)}):W(t,n)}function W(t,e){const r=k()==="da",n=document.createElement("input");n.value=t,document.body.appendChild(n),n.select(),document.execCommand("copy"),document.body.removeChild(n),Q(r?`📋 ${e} kopieret!`:`📋 已复制：${e}`)}function R(t,e){const r=window.location.origin,n=window.location.pathname,i=k()||"zh";return`${r}${n}#/${i}/vanskelige_lyde_kinesisk/${t}/${e}`}function G(){const t=document.querySelector("#vlk-hw-modal");t&&t.remove();const e=k()==="da",r=document.createElement("div");r.id="vlk-hw-modal",r.className="vlk-modal-overlay";const n={principles:{da:"1. Mundstilling & Princip (Teori)",zh:"1. 口型与发音要诀"},pairs:{da:"2. Minimale Par (Lyttequiz)",zh:"2. 极小对立体辨音"},speech:{da:"3. Mikrofontræning (Udtaleopgave)",zh:"3. 麦克风跟读实战"}};r.innerHTML=`
+            <div class="vlk-modal-card">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem; border-bottom:1px solid rgba(255,255,255,0.12); padding-bottom:0.75rem;">
+                    <div>
+                        <div style="font-size:0.75rem; font-weight:900; color:#38bdf8; text-transform:uppercase;">${e?"📚 Lærer-værktøj • Hjemmearbejde URL'er":"📚 全部练习直达链接"}</div>
+                        <h2 style="margin:0.2rem 0 0; font-size:1.3rem; font-weight:900; color:#ffffff;">${e?"Direkte links til alle lektier og opgaver":"全部 5 个重点发音模块与练习链接"}</h2>
+                    </div>
+                    <button type="button" class="vlk-back-btn" id="vlk-modal-close" style="padding:0.4rem 0.8rem;">${e?"✕ Luk":"✕ 关闭"}</button>
+                </div>
+                <div style="font-size:0.86rem; color:#cbd5e1; margin-bottom:1.15rem; line-height:1.45;">
+                    ${e?"Klik på <strong>Kopier link</strong> ud for den ønskede opgave. Kursisten sendes direkte ind på det valgte modul og den specifikke opgavefane.":"点击任意练习旁的<strong>复制链接</strong>，即可直接进入对应的发音模块与练习页面。"}
+                </div>
+                <div style="display:flex; flex-direction:column; gap:1.15rem;">
+                    ${N.map(i=>`
+                        <div style="background:rgba(30,41,59,0.7); border:1px solid rgba(148,163,184,0.22); border-radius:12px; padding:0.9rem 1rem;">
+                            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.6rem; flex-wrap:wrap; gap:0.4rem;">
+                                <div>
+                                    <span style="font-size:0.7rem; font-weight:800; background:rgba(56,189,248,0.2); color:#7dd3fc; padding:0.15rem 0.5rem; border-radius:9999px;">${i.badge}</span>
+                                    <strong style="color:#ffffff; font-size:1.02rem; margin-left:0.35rem;">${e?i.titleDa:i.titleZh}</strong>
+                                    ${e?`<span style="color:#94a3b8; font-size:0.84rem; margin-left:0.25rem;">(${i.titleZh})</span>`:""}
+                                </div>
+                            </div>
+                            <div style="display:flex; flex-direction:column; gap:0.45rem;">
+                                ${["principles","pairs","speech"].map(c=>{const o=R(i.id,c),a=n[c];return`
+                                        <div style="display:flex; justify-content:space-between; align-items:center; background:rgba(15,23,42,0.65); padding:0.45rem 0.75rem; border-radius:8px; gap:0.5rem; flex-wrap:wrap;">
+                                            <div style="font-size:0.82rem; color:#e2e8f0;">
+                                                <strong>${e?a.da:a.zh}</strong>
+                                                ${e?`<span style="color:#94a3b8; font-size:0.76rem;"> ${a.zh}</span>`:""}
+                                            </div>
+                                            <button type="button" class="vlk-copy-btn" data-hw-url="${o}" data-hw-label="${e?`${i.titleDa} - ${a.da}`:`${i.titleZh} - ${a.zh}`}">
+                                                ${e?"📋 Kopier link":"📋 复制链接"}
+                                            </button>
+                                        </div>
+                                    `}).join("")}
+                            </div>
+                        </div>
+                    `).join("")}
+                </div>
+            </div>
+        `,r.querySelector("#vlk-modal-close").onclick=()=>r.remove(),r.onclick=i=>{i.target===r&&r.remove()},r.querySelectorAll("[data-hw-url]").forEach(i=>{i.onclick=()=>{$(i.dataset.hwUrl,i.dataset.hwLabel)}}),document.body.appendChild(r)}let _="l_vs_n",C="principles";const B=P.subPath||"";if(B){const t=B.split("/").filter(Boolean);t[0]&&["l_vs_n","bloedt_d","dansk_r","udlyd","stumme_lyde"].includes(t[0])&&(_=t[0]),t[1]&&["principles","pairs","speech"].includes(t[1])&&(C=t[1])}else try{const e=window.location.hash.replace(/^#\/?/,"").split("?")[0].split("/"),r=e.findIndex(n=>n==="vanskelige_lyde_kinesisk"||n==="kinesiske_lyde");r!==-1&&(e[r+1]&&["l_vs_n","bloedt_d","dansk_r","udlyd","stumme_lyde"].includes(e[r+1])&&(_=e[r+1]),e[r+2]&&["principles","pairs","speech"].includes(e[r+2])&&(C=e[r+2]))}catch{}let v=_,u="l",h=C;function y(t=!1){const r=`#/${k()||"zh"}/vanskelige_lyde_kinesisk/${v}/${h}`;window.location.hash!==r&&(t?history.replaceState(null,"",r):history.pushState(null,"",r))}let m=0,L=0,f=0,w=!1,S=0;const b=document.createElement("div");b.className="vlk-wrapper";const M=document.createElement("style");M.textContent=`
+        .vlk-wrapper {
+            box-sizing: border-box;
+            width: 100%;
+            max-width: 1040px;
+            margin: 0 auto;
+            padding: 1.25rem 1rem 3.5rem 1rem;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            color: #f8fafc;
+            overflow-x: hidden;
+        }
+
+        .vlk-wrapper *,
+        .vlk-wrapper *::before,
+        .vlk-wrapper *::after {
+            box-sizing: border-box;
+        }
+
+        .vlk-copy-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.35rem;
+            background: rgba(56, 189, 248, 0.16);
+            border: 1px solid rgba(56, 189, 248, 0.45);
+            color: #7dd3fc;
+            padding: 0.42rem 0.8rem;
+            border-radius: 9px;
+            font-size: 0.8rem;
+            font-weight: 800;
+            cursor: pointer;
+            transition: all 0.16s ease;
+            white-space: nowrap;
+        }
+
+        .vlk-copy-btn:hover {
+            background: rgba(56, 189, 248, 0.28);
+            color: #ffffff;
+        }
+
+        .vlk-modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(2, 6, 23, 0.82);
+            backdrop-filter: blur(6px);
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+            overflow-y: auto;
+        }
+
+        .vlk-modal-card {
+            width: 100%;
+            max-width: 720px;
+            max-height: 90vh;
+            overflow-y: auto;
+            background: #0f172a;
+            border: 1px solid rgba(56, 189, 248, 0.35);
+            border-radius: 16px;
+            padding: 1.25rem;
+            color: #f8fafc;
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.55);
+        }
+
+        /* Top & Bottom Bar Navigation */
+        .vlk-top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-bottom: 1.35rem;
+            padding-bottom: 0.85rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .vlk-back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            background: rgba(30, 41, 59, 0.85);
+            border: 1px solid rgba(148, 163, 184, 0.35);
+            color: #f8fafc;
+            padding: 0.55rem 1.05rem;
+            border-radius: 11px;
+            font-weight: 800;
+            font-size: 0.88rem;
+            cursor: pointer;
+            transition: all 0.16s ease;
+            text-decoration: none;
+            backdrop-filter: blur(8px);
+        }
+
+        .vlk-back-btn:hover {
+            background: rgba(51, 65, 85, 0.95);
+            border-color: #38bdf8;
+            color: #38bdf8;
+            transform: translateY(-1px);
+        }
+
+        .vlk-back-btn-primary {
+            background: linear-gradient(135deg, rgba(56, 189, 248, 0.2), rgba(30, 41, 59, 0.85));
+            border-color: #38bdf8;
+            color: #7dd3fc;
+        }
+
+        .vlk-back-btn-primary:hover {
+            background: #0284c7;
+            color: #ffffff;
+            border-color: #38bdf8;
+        }
+
+        .vlk-badge-top {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.78rem;
+            font-weight: 800;
+            color: #cbd5e1;
+            background: rgba(30, 41, 59, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 9999px;
+            padding: 0.35rem 0.8rem;
+        }
+
+        .vlk-bottom-bar {
+            margin-top: 2.75rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        /* Top Module Tabs */
+        .vlk-nav-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+            gap: 0.75rem;
+            margin-bottom: 1.75rem;
+        }
+
+        .vlk-mod-card {
+            min-width: 0;
+            background: rgba(30, 41, 59, 0.7);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 14px;
+            padding: 1rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            text-align: left;
+            position: relative;
+            backdrop-filter: blur(8px);
+        }
+
+        .vlk-mod-card:hover {
+            transform: translateY(-2px);
+            border-color: rgba(96, 165, 250, 0.4);
+            background: rgba(30, 41, 59, 0.9);
+        }
+
+        .vlk-mod-card.active {
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.3) 0%, rgba(30, 41, 59, 0.9) 100%);
+            border-color: #3b82f6;
+            box-shadow: 0 0 20px rgba(59, 130, 246, 0.25);
+        }
+
+        .vlk-mod-badge {
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            padding: 0.2rem 0.55rem;
+            border-radius: 9999px;
+            display: inline-block;
+            margin-bottom: 0.45rem;
+            background: rgba(59, 130, 246, 0.2);
+            color: #93c5fd;
+            border: 1px solid rgba(59, 130, 246, 0.3);
+        }
+
+        .vlk-mod-card.active .vlk-mod-badge {
+            background: #3b82f6;
+            color: #ffffff;
+            border-color: #60a5fa;
+        }
+
+        .vlk-mod-title-da {
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: #f1f5f9;
+            margin-bottom: 0.2rem;
+        }
+
+        .vlk-mod-title-zh {
+            font-size: 0.88rem;
+            color: #94a3b8;
+            line-height: 1.3;
+        }
+
+        .vlk-mod-card.active .vlk-mod-title-zh {
+            color: #cbd5e1;
+            font-weight: 600;
+        }
+
+        /* Hero Header */
+        .vlk-hero {
+            background: linear-gradient(180deg, rgba(15, 23, 42, 0.8) 0%, rgba(30, 41, 59, 0.6) 100%);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 18px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+        }
+
+        .vlk-hero-title {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: #ffffff;
+            margin-bottom: 0.35rem;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            flex-wrap: wrap;
+        }
+
+        .vlk-hero-sub {
+            font-size: 0.95rem;
+            color: #94a3b8;
+            margin-bottom: 1rem;
+            line-height: 1.5;
+        }
+
+        /* 3 Main Action Tabs */
+        .vlk-tabs-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+            padding-bottom: 0.75rem;
+        }
+
+        .vlk-tab-btn {
+            background: transparent;
+            border: 1px solid transparent;
+            color: #94a3b8;
+            font-size: 0.92rem;
+            font-weight: 600;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-align: left;
+            line-height: 1.3;
+        }
+
+        .vlk-tab-btn:hover {
+            color: #ffffff;
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .vlk-tab-btn.active {
+            color: #ffffff;
+            background: rgba(59, 130, 246, 0.2);
+            border: 1px solid rgba(59, 130, 246, 0.4);
+            box-shadow: 0 0 12px rgba(59, 130, 246, 0.2);
+        }
+
+        /* Target Sub-Selector (Radio-like pills) */
+        .vlk-sub-controls {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin: 1.25rem 0 1.5rem 0;
+            flex-wrap: wrap;
+            background: rgba(15, 23, 42, 0.5);
+            padding: 0.75rem 1rem;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .vlk-sub-label {
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: #cbd5e1;
+        }
+
+        .vlk-sub-btn {
+            padding: 0.5rem 1.1rem;
+            border-radius: 9999px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            cursor: pointer;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            background: rgba(30, 41, 59, 0.8);
+            color: #94a3b8;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .vlk-sub-btn:hover {
+            background: rgba(51, 65, 85, 0.9);
+            color: #ffffff;
+        }
+
+        .vlk-sub-btn.active-primary {
+            background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
+            color: #ffffff;
+            border-color: #38bdf8;
+            box-shadow: 0 0 15px rgba(56, 189, 248, 0.35);
+        }
+
+        .vlk-sub-btn.active-secondary {
+            background: linear-gradient(135deg, #db2777 0%, #be185d 100%);
+            color: #ffffff;
+            border-color: #f472b6;
+            box-shadow: 0 0 15px rgba(244, 114, 182, 0.35);
+        }
+
+        /* Diagram Grid */
+        .vlk-diagram-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+            gap: 1.25rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .vlk-diagram-card {
+            min-width: 0;
+            background: rgba(30, 41, 59, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 1.25rem;
+            display: flex;
+            flex-direction: column;
+            backdrop-filter: blur(8px);
+        }
+
+        .vlk-diagram-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .vlk-diagram-title {
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: #f1f5f9;
+        }
+
+        .vlk-diagram-tag {
+            font-size: 0.72rem;
+            padding: 0.2rem 0.55rem;
+            border-radius: 6px;
+            font-weight: 600;
+        }
+
+        .vlk-svg-wrapper {
+            background: #0f172a;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.5rem;
+        }
+
+        .vlk-svg-wrapper svg,
+        .vlk-diag-svg {
+            width: 100%;
+            height: auto;
+            aspect-ratio: 360 / 300;
+            max-height: 280px;
+            display: block;
+        }
+
+        .vlk-diagram-notes {
+            margin-top: 0.85rem;
+            font-size: 0.85rem;
+            line-height: 1.5;
+            color: #cbd5e1;
+            background: rgba(15, 23, 42, 0.4);
+            padding: 0.75rem 0.85rem;
+            border-radius: 10px;
+            border-left: 3px solid #38bdf8;
+        }
+
+        /* Practical Pinch Test Card */
+        .vlk-pinch-card {
+            background: linear-gradient(135deg, rgba(30, 58, 138, 0.4) 0%, rgba(15, 23, 42, 0.8) 100%);
+            border: 1px solid rgba(96, 165, 250, 0.3);
+            border-radius: 16px;
+            padding: 1.25rem 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .vlk-pinch-title {
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: #93c5fd;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .vlk-pinch-body {
+            font-size: 0.92rem;
+            line-height: 1.6;
+            color: #e2e8f0;
+            margin-bottom: 0.75rem;
+        }
+
+        .vlk-pinch-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+            gap: 0.75rem;
+        }
+
+        .vlk-pinch-item {
+            min-width: 0;
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 10px;
+            padding: 0.75rem 1rem;
+        }
+
+        /* Bilingual Guide Card */
+        .vlk-bilingual-card {
+            background: rgba(30, 41, 59, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 1.25rem 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .vlk-bilingual-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: #fde047;
+            margin-bottom: 0.6rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .vlk-zh-block {
+            font-size: 0.9rem;
+            line-height: 1.65;
+            color: #e2e8f0;
+            margin-bottom: 0.75rem;
+        }
+
+        .vlk-da-block {
+            font-size: 0.86rem;
+            line-height: 1.5;
+            color: #94a3b8;
+            font-style: italic;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            padding-top: 0.5rem;
+        }
+
+        /* Minimal Pairs (Tab 2) */
+        .vlk-quiz-container {
+            background: rgba(30, 41, 59, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 18px;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .vlk-quiz-progress {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.88rem;
+            color: #94a3b8;
+            margin-bottom: 1rem;
+        }
+
+        .vlk-quiz-score-pill {
+            background: rgba(34, 197, 94, 0.2);
+            color: #4ade80;
+            border: 1px solid rgba(34, 197, 94, 0.3);
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-weight: 700;
+        }
+
+        .vlk-listen-btn-big {
+            background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+            color: #ffffff;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 14px;
+            font-size: 1.15rem;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(59, 130, 246, 0.35);
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            margin: 1.25rem 0 2rem 0;
+        }
+
+        .vlk-listen-btn-big:hover {
+            transform: scale(1.03);
+            box-shadow: 0 6px 20px rgba(59, 130, 246, 0.5);
+        }
+
+        .vlk-quiz-options {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.25rem;
+            max-width: 600px;
+            margin: 0 auto 1.5rem auto;
+        }
+
+        .vlk-pair-choice-btn {
+            background: rgba(15, 23, 42, 0.7);
+            border: 2px solid rgba(255, 255, 255, 0.12);
+            border-radius: 16px;
+            padding: 1.25rem 1rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            text-align: center;
+            color: #ffffff;
+        }
+
+        .vlk-pair-choice-btn:hover {
+            border-color: #60a5fa;
+            background: rgba(30, 41, 59, 0.9);
+            transform: translateY(-2px);
+        }
+
+        .vlk-pair-word {
+            font-size: 1.6rem;
+            font-weight: 900;
+            margin-bottom: 0.3rem;
+            letter-spacing: 0.5px;
+        }
+
+        .vlk-pair-meaning {
+            font-size: 0.85rem;
+            color: #94a3b8;
+        }
+
+        .vlk-quiz-feedback {
+            font-size: 1rem;
+            font-weight: 700;
+            padding: 0.75rem 1.25rem;
+            border-radius: 12px;
+            margin-top: 1rem;
+            display: none;
+        }
+
+        /* Speech Recognition (Tab 3) */
+        .vlk-speech-card {
+            background: rgba(30, 41, 59, 0.7);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 18px;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .vlk-speech-meta-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.88rem;
+            color: #94a3b8;
+            margin-bottom: 1.25rem;
+        }
+
+        .vlk-speech-prompt {
+            font-size: 1.65rem;
+            font-weight: 900;
+            color: #ffffff;
+            margin: 1.25rem 0 0.5rem 0;
+            line-height: 1.35;
+        }
+
+        .vlk-target-word {
+            display: inline-block;
+            padding: 0.15rem 0.4rem;
+            border-radius: 6px;
+            font-weight: 900;
+        }
+
+        .vlk-target-word.word-primary {
+            background: rgba(56, 189, 248, 0.25);
+            color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.4);
+        }
+
+        .vlk-target-word.word-secondary {
+            background: rgba(244, 114, 182, 0.25);
+            color: #f472b6;
+            border: 1px solid rgba(244, 114, 182, 0.4);
+        }
+
+        .vlk-speech-sub {
+            font-size: 0.95rem;
+            color: #cbd5e1;
+            margin-bottom: 1.5rem;
+        }
+
+        .vlk-streak-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: rgba(245, 158, 11, 0.2);
+            color: #fbbf24;
+            border: 1px solid rgba(245, 158, 11, 0.35);
+            padding: 0.3rem 0.85rem;
+            border-radius: 9999px;
+            font-weight: 800;
+            font-size: 0.88rem;
+            margin-bottom: 1rem;
+        }
+
+        .vlk-mic-row {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1.25rem;
+            margin: 1.5rem 0;
+        }
+
+        .vlk-listen-model-btn {
+            background: rgba(15, 23, 42, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            color: #cbd5e1;
+            padding: 0.85rem 1.4rem;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .vlk-listen-model-btn:hover {
+            color: #ffffff;
+            border-color: #60a5fa;
+            background: rgba(30, 41, 59, 0.9);
+        }
+
+        .vlk-mic-btn {
+            width: 72px;
+            height: 72px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+            border: 3px solid rgba(255, 255, 255, 0.2);
+            color: #ffffff;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 25px rgba(239, 68, 68, 0.4);
+            transition: all 0.2s ease;
+        }
+
+        .vlk-mic-btn:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 30px rgba(239, 68, 68, 0.6);
+        }
+
+        .vlk-mic-btn.listening {
+            animation: pulse-ring 1.4s infinite;
+            background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+            box-shadow: 0 0 35px rgba(34, 197, 94, 0.7);
+        }
+
+        @keyframes pulse-ring {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); }
+            70% { transform: scale(1.06); box-shadow: 0 0 0 16px rgba(34, 197, 94, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+        }
+
+        .vlk-speech-status {
+            font-size: 0.92rem;
+            color: #94a3b8;
+            min-height: 24px;
+            margin-top: 0.5rem;
+        }
+
+        .vlk-speech-feedback-box {
+            background: rgba(15, 23, 42, 0.7);
+            border-radius: 12px;
+            padding: 1rem 1.25rem;
+            margin-top: 1.25rem;
+            text-align: left;
+            border-left: 4px solid #3b82f6;
+            display: none;
+        }
+
+        .vlk-speech-nav-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 1.5rem;
+            padding-top: 1rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .vlk-nav-step-btn {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            color: #f1f5f9;
+            padding: 0.6rem 1.2rem;
+            border-radius: 10px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .vlk-nav-step-btn:hover:not(:disabled) {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: #94a3b8;
+        }
+
+        .vlk-nav-step-btn:disabled {
+            opacity: 0.4;
+            cursor: not-allowed;
+        }
+
+        .vlk-url-strip {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.55rem;
+            background: rgba(15, 23, 42, 0.85);
+            border: 1px solid rgba(56, 189, 248, 0.35);
+            border-radius: 11px;
+            padding: 0.55rem 0.85rem;
+            margin-bottom: 1.15rem;
+        }
+
+        .vlk-url-text-wrap {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.35rem;
+            min-width: 0;
+            flex: 1 1 220px;
+            font-size: 0.8rem;
+            color: #cbd5e1;
+        }
+
+        .vlk-url-code {
+            color: #fde68a;
+            font-family: monospace;
+            font-size: 0.78rem;
+            word-break: break-all;
+            overflow-wrap: anywhere;
+        }
+
+        @media (max-width: 640px) {
+            .vlk-wrapper {
+                padding: 0.6rem 0.35rem 2.25rem 0.35rem;
+            }
+
+            .vlk-top-bar {
+                gap: 0.45rem;
+                margin-bottom: 0.85rem;
+                padding-bottom: 0.65rem;
+            }
+
+            .vlk-top-bar > div {
+                width: 100%;
+                gap: 0.4rem !important;
+            }
+
+            .vlk-back-btn {
+                padding: 0.45rem 0.7rem;
+                font-size: 0.78rem;
+                border-radius: 9px;
+                line-height: 1.25;
+                text-align: left;
+            }
+
+            .vlk-badge-top {
+                font-size: 0.72rem;
+                padding: 0.28rem 0.6rem;
+                width: 100%;
+                justify-content: center;
+            }
+
+            .vlk-nav-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 0.45rem;
+                margin-bottom: 1rem;
+            }
+
+            .vlk-mod-card {
+                padding: 0.65rem 0.7rem;
+                border-radius: 11px;
+            }
+
+            .vlk-mod-badge {
+                font-size: 0.64rem;
+                padding: 0.14rem 0.42rem;
+                margin-bottom: 0.3rem;
+            }
+
+            .vlk-mod-title-da {
+                font-size: 0.92rem;
+                line-height: 1.2;
+            }
+
+            .vlk-mod-title-zh {
+                font-size: 0.76rem;
+                line-height: 1.25;
+            }
+
+            .vlk-hero {
+                padding: 0.9rem 0.8rem;
+                border-radius: 14px;
+                margin-bottom: 1rem;
+            }
+
+            .vlk-hero-title {
+                font-size: 1.12rem;
+                line-height: 1.3;
+            }
+
+            .vlk-hero-sub {
+                font-size: 0.84rem;
+                margin-bottom: 0.75rem;
+                line-height: 1.45;
+            }
+
+            .vlk-hero-focus {
+                font-size: 0.8rem !important;
+                padding: 0.55rem 0.7rem !important;
+                margin-bottom: 0.85rem !important;
+                line-height: 1.45;
+            }
+
+            .vlk-url-strip {
+                padding: 0.5rem 0.65rem;
+                margin-bottom: 0.85rem;
+            }
+
+            .vlk-url-text-wrap,
+            .vlk-url-code {
+                font-size: 0.72rem;
+                line-height: 1.35;
+            }
+
+            .vlk-copy-btn {
+                width: 100%;
+                padding: 0.45rem 0.7rem;
+                font-size: 0.78rem;
+            }
+
+            .vlk-tabs-nav {
+                flex-direction: column;
+                gap: 0.38rem;
+                padding-bottom: 0.4rem;
+            }
+
+            .vlk-tab-btn {
+                width: 100%;
+                padding: 0.55rem 0.75rem;
+                font-size: 0.84rem;
+                background: rgba(15, 23, 42, 0.45);
+                border-color: rgba(255, 255, 255, 0.08);
+            }
+
+            .vlk-sub-controls {
+                padding: 0.65rem 0.7rem;
+                gap: 0.45rem;
+                margin: 0.85rem 0 1rem 0;
+            }
+
+            .vlk-sub-label {
+                font-size: 0.82rem;
+                width: 100%;
+            }
+
+            .vlk-sub-btn {
+                width: 100%;
+                border-radius: 12px;
+                padding: 0.55rem 0.8rem;
+                font-size: 0.83rem;
+                line-height: 1.35;
+                flex-wrap: wrap;
+                justify-content: flex-start;
+                text-align: left;
+            }
+
+            .vlk-diagram-grid {
+                grid-template-columns: 1fr;
+                gap: 0.85rem;
+                margin-bottom: 1rem;
+            }
+
+            .vlk-diagram-card {
+                padding: 0.8rem 0.75rem;
+                border-radius: 14px;
+            }
+
+            .vlk-diagram-title {
+                font-size: 0.9rem;
+                line-height: 1.3;
+            }
+
+            .vlk-diagram-tag {
+                font-size: 0.7rem;
+            }
+
+            .vlk-svg-wrapper {
+                padding: 0.3rem;
+                min-height: 0;
+            }
+
+            .vlk-svg-wrapper svg,
+            .vlk-diag-svg {
+                height: auto !important;
+                max-height: 245px;
+            }
+
+            .vlk-diagram-notes {
+                font-size: 0.82rem;
+                padding: 0.65rem 0.7rem;
+                margin-top: 0.65rem;
+            }
+
+            .vlk-pinch-card,
+            .vlk-bilingual-card,
+            .vlk-quiz-container,
+            .vlk-speech-card {
+                padding: 0.9rem 0.8rem;
+                border-radius: 14px;
+                margin-bottom: 1rem;
+            }
+
+            .vlk-pinch-title,
+            .vlk-bilingual-title {
+                font-size: 0.96rem;
+                line-height: 1.35;
+            }
+
+            .vlk-pinch-body,
+            .vlk-zh-block,
+            .vlk-da-block {
+                font-size: 0.84rem;
+                line-height: 1.5;
+            }
+
+            .vlk-pinch-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .vlk-quiz-options {
+                grid-template-columns: 1fr;
+                gap: 0.75rem;
+            }
+
+            .vlk-listen-btn-big {
+                width: 100%;
+                justify-content: center;
+                padding: 0.8rem 1rem;
+                font-size: 1rem;
+                margin: 0.9rem 0 1.25rem 0;
+            }
+
+            .vlk-pair-word {
+                font-size: 1.35rem;
+            }
+
+            .vlk-speech-meta-bar {
+                flex-wrap: wrap;
+                gap: 0.4rem;
+                font-size: 0.8rem;
+            }
+
+            .vlk-speech-prompt {
+                font-size: 1.28rem;
+            }
+
+            .vlk-mic-row {
+                flex-wrap: wrap;
+                gap: 0.85rem;
+                margin: 1rem 0;
+            }
+
+            .vlk-speech-nav-row {
+                flex-wrap: wrap;
+                gap: 0.5rem;
+            }
+
+            .vlk-nav-step-btn {
+                flex: 1 1 45%;
+                padding: 0.55rem 0.7rem;
+                font-size: 0.84rem;
+            }
+
+            .vlk-bottom-bar {
+                margin-top: 1.5rem;
+                padding-top: 1rem;
+                gap: 0.65rem;
+            }
+
+            .vlk-modal-card {
+                padding: 0.9rem;
+            }
+        }
+    `,b.appendChild(M);function D(t,e=.85){if(!("speechSynthesis"in window)){alert("Din browser understøtter ikke Web Speech API.");return}window.speechSynthesis.cancel();const r=new SpeechSynthesisUtterance(t);r.lang="da-DK",r.rate=e,window.speechSynthesis.speak(r)}const N=[{id:"l_vs_n",titleDa:"L vs. N (Mundvigene mod næsen)",titleZh:"L-音 vs. N-音（两颊吹风 vs. 鼻子哼音）",badge:"核心对比",status:"active",descDa:'L-lyd: Tungespidsen er oppe, men luften suser frit ud af begge mundvige. N-lyd: Munden er helt lukket foran, og al luften presses ud igennem næsen. På dansk er forskellen afgørende: "læse" vs. "næse", "lys" vs. "nys".',descZh:"L-音：舌尖在上方门牙后，气流从两颊和嘴角呼呼吹出；N-音：嘴巴前沿完全闭死，气流全部被迫由鼻腔震动发出。在丹麦语中绝对不可混淆（如 læse 读 vs. næse 鼻子）。",heroTitleZh:"中国学习者核心难点：L-音（两颊吹风）vs. N-音（鼻子哼音）",heroSubZh:"掌握发音机关：L 音两颊通气流出，N 音按住鼻子有强烈震动！"},{id:"bloedt_d",titleDa:"Blødt d (Som at ånde på brillerne)",titleZh:"软 d（擦眼镜哈气法）",badge:"核心难点",status:"active",descDa:'Gør præcis som når du ånder på dine briller, men lad tungespidsen hvile fladt mod bagsiden af undertænderne og sæt stemme på: "ma... d", "brø... d". Mærk hvordan den lune luft bare glider dovent ud over tungen uden modstand!',descZh:"擦眼镜哈气口诀：“就像你在擦眼镜前对着镜片轻轻哈一口气一样，但让舌尖平平地贴在下排门牙背面，并带上声音：‘ma... d’、‘brø... d’。感受温暖的气流完全没有任何阻碍地从舌面上懒洋洋滑出来！”",heroTitleZh:"中国学习者核心难点：丹麦语软 d（擦眼镜哈气法）",heroSubZh:"像擦眼镜哈气一样：舌尖放平紧贴下牙背，让温暖气流懒洋洋滑出 (ma...d, brø...d)"},{id:"dansk_r",titleDa:"Dansk r (Kragelyden dybt i halsen)",titleZh:"丹麦语 r 音（深喉乌鸦叫声 kraa-kraa）",badge:"深喉发音",status:"active",descDa:'Helt nede bagerst i halsen – som når en krage skriger kraa, eller som en tør gurglelyd. Tungespidsen ligger fladt og sover nede i munden (ingen opad-krøllet kinesisk r som i "rén").',descZh:"丹麦语 r 根本不卷舌！发音就像乌鸦“kraa-kraa”叫一样，在喉咙最深处振动。舌尖彻底放松放平躺在嘴底，千万别像汉语拼音“人 rén”那样向上卷舌！",heroTitleZh:"中国学习者喉音难点：丹麦语 r 就像乌鸦叫 “kraa-kraa”！",heroSubZh:"喉咙深处振动发声，舌头完全放平，摆脱汉语卷舌音干扰"},{id:"udlyd",titleDa:"Udlyd (-st, -lt, -kt: Smæk døren i!)",titleZh:"词尾收尾（像关门一样立刻刹车）",badge:"果断断音",status:"active",descDa:'Flere hårde lyde i træk til sidst (-st, -lt, -kt), som skal lukkes brat, som at smække en dør! Pas på ikke at hænge en lille ekstra "e"-lyd på enden af ordet (sig "koldt" – ikke "kold-te").',descZh:"词尾遇到连着的辅音（如 -lt, -st, -kt 如 koldt, fast），必须像关门一样立刻刹车断音！绝不能拖泥带水多念一口气变成“koldt-e”或“fast-e”。",heroTitleZh:"中国学习者结构难点：词尾辅音收尾，像关门一样立刻刹车！",heroSubZh:"干净利落断音收尾，既不漏掉尾音，也绝不多带多余的“-e”尾巴"},{id:"stumme_lyde",titleDa:"Fraværet af lyde (mand, kage, hvad)",titleZh:"声音的隐形：不发音的字母",badge:"隐形发音",status:"active",descDa:'Mange bogstaver på dansk er tavse passagerer: d i "mand" og "finde", g i "kage" og "søge", samt h i "hvad" og "hjem". Forsøg aldrig at udtale alt, hvad du ser skrevet!',descZh:"中国学生最大的心理陷阱：习惯了汉语拼音“见字必须读音”。但在丹麦语中，大量写在纸上的字母完全不发音！mand 读作 man（没有 d）、kage 里的 g 融化成元音（没有硬 g 哥）、hvad 里的 h 隐形（直接从 v 开始）。绝不能见字必读！",heroTitleZh:"中国学习者最大陷阱：声音的隐形与“不发音”的字母",heroSubZh:"字母只是沉睡的乘客！突破 mand（无 d）、kage（无硬 g）、hvad（无 h）"}],q={l_vs_n:{defaultTarget:"l",subControls:{labelZh:"选择要探索的发音：",options:[{id:"l",label:"🌊 L-音：两颊吹风",sub:"(舌尖在门牙后)",activeClass:"active-primary"},{id:"n",label:"🌸 N-音：鼻子震动",sub:"(嘴巴封死，鼻腔出气)",activeClass:"active-secondary"}]},diagCard1:t=>{const e=t==="l";return{title:"图 1：侧面剖面图",tag:e?"舌头细长 • 极小接触点":"宽大接触面 • 口腔封死",tagStyle:e?"background:rgba(56,189,248,0.2); color:#38bdf8;":"background:rgba(244,114,182,0.2); color:#f472b6;",svg:F(t),notes:e?"<strong>L 音：细长舌头与极小接触点：</strong><br>舌头向前伸展，变得<strong>细长</strong>。仅最前端的舌尖轻触上门牙正后方的一个极小接触点（黄点处）。舌头两侧自然放低，鼻腔通道关闭，气流从口腔两侧顺畅吹出。":"<strong>N 音：宽大接触面与紧闭口腔：</strong><br>与 L 音相反，<strong>舌头前部更大面积平压在上腭上</strong>，形成一道严密的红色屏障，彻底封住口腔前部！软腭下垂，100% 的气流被迫从鼻腔涌出。"}},diagCard2:t=>{const e=t==="l";return{title:"图 2：镜子正面口型",tag:e?"两侧嘴角完全畅通 ➔":"口腔封死 • 气流从鼻腔冲出 ⬆️",tagStyle:e?"background:rgba(56,189,248,0.2); color:#38bdf8;":"background:rgba(244,114,182,0.2); color:#f472b6;",svg:V(t),notes:e?"<strong>照镜子观察两侧嘴角：</strong><br>舌尖顶在中间上门牙后方，但<strong>舌头两侧完全放松下垂</strong>。脸颊两侧留出两条宽敞的通道，气流从左右嘴角自由吹出。即使捏住鼻子，L 音也 100% 保持不变！":"<strong>N 音正面镜子视角：</strong><br>舌头贴满整个上牙弓前部，口腔被严密密封 - 嘴角一丝气流也漏不出来。所有气流都被压入鼻腔。如果捏住鼻子，声音会瞬间卡住中断！"}},pinchCardHtml:`
+                <div class="vlk-pinch-title">
+                    <span>👃</span>
+                    <span>实用自检绝招：捏住鼻子测试法（一秒测出是 L 还是 N）</span>
+                </div>
+                <div class="vlk-pinch-body">
+                    用食指和拇指捏紧鼻孔，同时发出持续的长音：
+                </div>
+                <div class="vlk-pinch-grid">
+                    <div class="vlk-pinch-item">
+                        <div style="font-weight: 800; color: #38bdf8; margin-bottom: 0.25rem;">当你发 "Lllll..." 时：</div>
+                        <div style="font-size: 0.88rem; color: #cbd5e1; line-height: 1.45;">
+                            舌尖顶在门牙后，但气流从两侧嘴角呼呼吹出。即使捏住鼻子，声音依然<strong>100% 纯净不变</strong>！
+                        </div>
+                    </div>
+                    <div class="vlk-pinch-item">
+                        <div style="font-weight: 800; color: #f472b6; margin-bottom: 0.25rem;">当你发 "Nnnnn..." 时：</div>
+                        <div style="font-size: 0.88rem; color: #cbd5e1; line-height: 1.45;">
+                            口腔前部完全封死，全部气流被迫经由鼻腔排出。一旦捏住鼻子，<strong>声音会瞬间被憋住中断</strong>！
+                        </div>
+                    </div>
+                </div>
+            `,bilingualGuideHtml:`
+                <div class="vlk-bilingual-title">中文发音核心要诀</div>
+                <div class="vlk-zh-block">
+                    <strong>L 音（两颊出风）：</strong>舌尖轻触上门牙正后方，气流从两侧嘴角顺畅吹出，鼻腔保持关闭。<br>
+                    <strong>N 音（鼻子震动）：</strong>舌头前部封死口腔，全部气流被迫从鼻腔冲出；捏住鼻子时声音立刻停止。
+                </div>
+                <div class="vlk-da-block">
+                    💡 <em>实用小贴士：</em>读 <strong>læse</strong> 和 <strong>lys</strong> 时，注意不要让舌头两侧碰到大牙。放松脸颊，让气流从嘴角自由吹出来！
+                </div>
+            `,minimalPairs:[{l:"læse",n:"næse",contextL:"Hun vil læse en bog",contextN:"Puds din næse",meanL_zh:"阅读 (læse)",meanN_zh:"鼻子 (næse)"},{l:"lys",n:"nys",contextL:"Tænd et lys",contextN:"Han slog et nys",meanL_zh:"光 / 蜡烛 (lys)",meanN_zh:"喷嚏 (nys)"},{l:"lave",n:"nave",contextL:"Vi vil lave mad",contextN:"Hjulets nave",meanL_zh:"做 / 制作 (lave)",meanN_zh:"轮毂 (nave)"},{l:"lille",n:"Nille",contextL:"En lille kat",contextN:"Pigen hedder Nille",meanL_zh:"小的 (lille)",meanN_zh:"人名 (Nille)"},{l:"lås",n:"nås",contextL:"En stærk lås",contextN:"Bussen kan nås",meanL_zh:"锁 (lås)",meanN_zh:"能赶上 (nås)"},{l:"male",n:"mane",contextL:"Male et hus",contextN:"Mane til ro",meanL_zh:"画画/刷漆 (male)",meanN_zh:"告诫/唤醒 (mane)"},{l:"lam",n:"nam",contextL:"Et lille lam",contextN:"Mums nam nam",meanL_zh:"羊羔 (lam)",meanN_zh:"拟声词 (nam)"},{l:"kold",n:"kone",contextL:"Vinteren er kold",contextN:"Hans søde kone",meanL_zh:"冷的 (kold [l])",meanN_zh:"妻子 (kone [n])"}],speechExercises:[{text:"Lise laver linsesuppe",targetSound:"l",type:"alliteration",targetWords:["lise","laver","linsesuppe"],hintDa:"3 × L! Tungespidsen er oppe, men luften suser frit ud af begge mundvige: Lise - laver - linsesuppe.",hintZh:"连续3个 L 音（Lise - laver - linsesuppe）：舌尖在门牙后，两颊保持完全通气。"},{text:"Nissens næse nyser",targetSound:"n",type:"alliteration",targetWords:["nissens","næse","nyser"],hintDa:"3 × N! Munden er helt lukket foran, og al luften presses ud igennem næsen: Nissens - næse - nyser.",hintZh:"连续3个 N 音（Nissens - næse - nyser）：舌头封住前沿，全部气流通过鼻腔振动发出。"},{text:"Lasse læser lektier",targetSound:"l",type:"alliteration",targetWords:["lasse","læser","lektier"],hintDa:"3 × L: Tungespidsen bag fortænderne og fri luft ud ved kinderne: Lasse - læser - lektier.",hintZh:"连续3个 L 音（Lasse - læser - lektier）：气流从两腮冲出。"},{text:"Nanna napper nødder",targetSound:"n",type:"alliteration",targetWords:["nanna","napper","nødder"],hintDa:"3 × N: Mærk den kraftige snurren i næseryggen ved hvert ord: Nanna - napper - nødder.",hintZh:"连续3个 N 音（Nanna - napper - nødder）：按住鼻翼感受每次发音的鼻腔震颤。"},{text:"Lene låner lygten",targetSound:"l",type:"alliteration",targetWords:["lene","låner","lygten"],hintDa:"3 × L: Hold munden åben i siderne og lad luften suse frit forbi kinderne.",hintZh:"连续3个 L 音（Lene - låner - lygten）：两边大牙完全离开，两腮透风。"},{text:"Ni nisser nynner",targetSound:"n",type:"alliteration",targetWords:["ni","nisser","nynner"],hintDa:"3 × N: Luk munden foran med tungen, så al lyd presses ud af næsen.",hintZh:"连续3个 N 音（Ni - nisser - nynner）：发出饱满集中的鼻腔哼鸣。"},{text:"Niels tænder lyset",targetSound:"contrast",type:"contrast",targetWords:["niels","lyset"],hintDa:'Skift hurtigt: Start med lukket mund og næselyd i "Niels", og åbn så straks mundvigene for luften i "lyset"!',hintZh:"快速换位挑战：从 Niels 的闭嘴鼻音，瞬间切换为 lyset 的两颊吹风！"},{text:"Lise pudser næsen",targetSound:"contrast",type:"contrast",targetWords:["lise","næsen"],hintDa:'Skift hurtigt: Start med luft ud i mundvigene i "Lise", og luk så munden helt foran i "næsen"!',hintZh:"快速换位挑战：从 Lise 的两颊通气，立刻切换为 næsen 的封闭鼻子发音！"}]},bloedt_d:{defaultTarget:"soft_d",subControls:{labelZh:"选择要探索的发音角度：",options:[{id:"soft_d",label:"🍃 软 d 正确发音：擦眼镜哈气法",sub:"(舌尖平贴下牙背)",activeClass:"active-primary"},{id:"hard_d_vs_l",label:"⚡ 错误发音警示",sub:"(千万不要碰上牙！)",activeClass:"active-secondary"}]},diagCard1:t=>{const e=t==="soft_d";return{title:"视角 1：侧面看口型（舌头平平躺在底部）",tag:e?"舌尖平贴下牙背 • 轻柔滑出":"错误警示：舌头翘起碰上牙",tagStyle:e?"background:rgba(34,197,94,0.2); color:#4ade80;":"background:rgba(239,68,68,0.2); color:#f87171;",svg:U(t),notes:e?"<strong>软 d（擦眼镜哈气法）：</strong><br>“就像你在擦眼镜前对着镜片轻轻哈一口气一样，但让舌尖平平地贴在下排门牙的背面，并带上声音：‘ma... d’、‘brø... d’。感受温暖的气流完全没有任何阻碍地从舌面上懒洋洋滑出来！”":"<strong>典型错误：</strong><br>如果把舌头抬起来碰到上门牙或上腭，单词就会变成硬 d 或 L 音：<em>brød</em>（面包）会变成 <em>brøl</em>（吼叫），<em>mad</em>（食物）会变成 <em>mal</em>（刷漆）！务必让舌头待在下方！"}},diagCard2:t=>{const e=t==="soft_d";return{title:"视角 2：正面看上下牙缝隙",tag:e?"上下牙留微缝 • 气流平稳吹出":"错误：舌尖堵死门牙缝隙",tagStyle:e?"background:rgba(34,197,94,0.2); color:#4ade80;":"background:rgba(239,68,68,0.2); color:#f87171;",svg:A(t),notes:e?"<strong>气流顺畅滑出：</strong><br>上下门牙留出一条小缝，舌头就像懒洋洋躺在沙发里一样，平平地躲在下排门牙背面。":"<strong>出口被堵死：</strong><br>如果舌头顶到口腔上方，气流通道就会被封死，发出僵硬的撞击音。"}},pinchCardHtml:`
+                <div class="vlk-pinch-title">
+                    <span>👓</span>
+                    <span>实用自检绝招：擦眼镜哈气法（一秒掌握软 d 发音感觉）</span>
+                </div>
+                <div class="vlk-pinch-body" style="font-size: 0.98rem; line-height: 1.7; background: rgba(15, 23, 42, 0.6); padding: 0.9rem 1.1rem; border-radius: 12px; border-left: 4px solid #4ade80; margin-bottom: 0.85rem;">
+                    <div style="font-weight: 800; color: #4ade80; margin-bottom: 0.35rem; font-size: 1.05rem;">
+                        💡 核心发音指导口诀：
+                    </div>
+                    “就像你在擦眼镜前对着镜片轻轻哈一口气一样，但让舌尖平平地贴在下排门牙的背面，并带上声音：‘ma... d’、‘brø... d’。感受温暖的气流完全没有任何阻碍地从舌面上懒洋洋滑出来！”
+                </div>
+                <div class="vlk-pinch-grid">
+                    <div class="vlk-pinch-item">
+                        <div style="font-weight: 800; color: #4ade80; margin-bottom: 0.25rem;">正确哈气体验：</div>
+                        <div style="font-size: 0.88rem; color: #cbd5e1; line-height: 1.45;">
+                            像对着眼镜镜片轻轻哈气一样，舌尖平平地放平在下牙背。不要用力，发出懒洋洋的暖气流："mad..."。舌头完全不向上弹跳。
+                        </div>
+                    </div>
+                    <div class="vlk-pinch-item">
+                        <div style="font-weight: 800; color: #f87171; margin-bottom: 0.25rem;">错误警示体验：</div>
+                        <div style="font-size: 0.88rem; color: #cbd5e1; line-height: 1.45;">
+                            如果你感觉舌头向上跳了一下碰到了上牙，你读出来的肯定是 "mal"（涂漆）或者硬 "mat"！请立刻重置舌头向下放平。
+                        </div>
+                    </div>
+                </div>
+            `,bilingualGuideHtml:`
+                <div class="vlk-bilingual-title">中文发音核心要诀</div>
+                <div class="vlk-zh-block">
+                    <strong>软 d 的生活化发音绝招（擦眼镜哈气法）：</strong><br>
+                    “就像你在擦眼镜前对着镜片轻轻哈一口气一样，但让舌尖平平地贴在下排门牙的背面，并带上声音：‘ma... d’、‘brø... d’。感受温暖的气流完全没有任何阻碍地从舌面上懒洋洋滑出来！”<br><br>
+                    <strong>切勿变成 L 或硬 D：</strong>读 "brød"（面包）时如果舌头往上碰，丹麦人听起来就是 "brøl"（狮子吼叫）！舌尖必须像地毯一样平平地铺在下牙后。
+                </div>
+                <div class="vlk-da-block">
+                    💡 <em>实用小贴士：</em>发软 d 时不要刻意用力卷舌或顶牙，把它想象成一口带着声带振动的温暖哈气，越放松越自然！
+                </div>
+            `,minimalPairs:[{l:"mad",n:"mal",contextL:"Vi spiser god mad",contextN:"Han vil male huset",meanL_zh:"食物 (mad [ð])",meanN_zh:"刷漆/画 (mal [l])"},{l:"brød",n:"brøl",contextL:"Friskbagt rugbrød",contextN:"Løvens høje brøl",meanL_zh:"面包 (brød [ð])",meanN_zh:"吼叫 (brøl [l])"},{l:"hvid",n:"hvil",contextL:"En hvid skjorte",contextN:"Tag et lille hvil",meanL_zh:"白色 (hvid [ð])",meanN_zh:"休息 (hvil [l])"},{l:"gade",n:"gale",contextL:"Bo på samme gade",contextN:"De gale hunde",meanL_zh:"街道 (gade [ð])",meanN_zh:"疯狂的 (gale [l])"},{l:"rød",n:"rør",contextL:"En rød cykel",contextN:"Rør ved mig",meanL_zh:"红色 (rød [ð])",meanN_zh:"管子/触摸 (rør [ɐ̯])"},{l:"bade",n:"bale",contextL:"Bade i havet",contextN:"Bale med tunge kasser",meanL_zh:"洗澡/游泳 (bade [ð])",meanN_zh:"搬动挣扎 (bale [l])"},{l:"sidde",n:"silde",contextL:"Sidde på stolen",contextN:"Komme silde (for sent)",meanL_zh:"坐下 (sidde [ð])",meanN_zh:"迟晚 (silde [l])"},{l:"lød",n:"løn",contextL:"Det lød smukt",contextN:"Få en god løn",meanL_zh:"听起来 (lød [ð])",meanN_zh:"工资 (løn [n])"}],speechExercises:[{text:"Mads spiser varm mad",targetSound:"ð",type:"alliteration",targetWords:["mads","spiser","mad"],hintDa:'Lad tungespidsen hvile fladt mod bagsiden af undertænderne – rør aldrig ganen i "Mads" og "mad"!',hintZh:"“Mads” 和 “mad”：舌尖牢牢压在下齿背，不可上翘碰上牙！"},{text:"Gitte går på gaden",targetSound:"ð",type:"alliteration",targetWords:["gitte","går","gaden"],hintDa:"Gaden - en blød, glidende lyd midt i ordet, uden at tungen støder mod overmunden.",hintZh:"“gaden” 词中的软 d：平滑过渡，切勿发出硬磕牙的撞击声。"},{text:"Vi bager hvidt brød",targetSound:"ð",type:"alliteration",targetWords:["bager","hvidt","brød"],hintDa:'Hvidt og brød - hold tungen nede i bunden af munden, så du ikke kommer til at sige "brøl"!',hintZh:"“hvidt” 和 “brød”：两处软 d，绝不能读成 “brøl” 边音！"},{text:"En rød båd sejler",targetSound:"ð",type:"alliteration",targetWords:["rød","båd","sejler"],hintDa:"Rød og båd - lad luften glide blidt ud, mens tungen hviler bag undertænderne.",hintZh:"“rød” 和 “båd”：轻柔送气，下齿背固舌。"},{text:"Mads vil gerne bade",targetSound:"ð",type:"alliteration",targetWords:["mads","gerne","bade"],hintDa:"Mads og bade - slap af i tungen bag undertænderne.",hintZh:"“bade”：双唇微开，舌头贴于下齿背。"},{text:"Sid ned og hvil dig",targetSound:"contrast",type:"contrast",targetWords:["sid","hvil"],hintDa:'Skift op og ned: I "sid" skal tungen hvile bag undertænderne; i "hvil" skal tungen op bag overmunden!',hintZh:"上下换位：“sid” 软 d（舌头向下）切换到 “hvil” 边音 L（舌尖向上）！"},{text:"Hunden bider i maden",targetSound:"ð",type:"alliteration",targetWords:["hunden","bider","maden"],hintDa:"Bider og maden - to bløde glidelyde i træk med tungen fladt i bunden.",hintZh:"“bider” 与 “maden”：连贯的两个软 d 发音。"},{text:"Maler maden rød og hvid",targetSound:"contrast",type:"contrast",targetWords:["maler","maden","rød","hvid"],hintDa:'Maler maden rød og hvid - pas på! I "maler" skal tungen op bag overmunden, men i "maden rød og hvid" skal tungen straks ned og hvile bag undertænderne!',hintZh:"终极挑战：Maler（舌头向上 L）紧接3个软 d 单词（maden rød hvid，舌尖贴紧下齿背）！"}]},dansk_r:{defaultTarget:"danish_r",subControls:{labelZh:"选择要探索的发音角度：",options:[{id:"danish_r",label:"🦅 正确 r 音：乌鸦叫声 kraa-kraa",sub:"(深喉振动，舌头放平)",activeClass:"active-primary"},{id:"chinese_r",label:"⚡ 典型错误：向上卷舌",sub:"(切勿学汉语拼音“人”)",activeClass:"active-secondary"}]},diagCard1:t=>{const e=t==="danish_r";return{title:"视角 1：侧面看口型（喉咙深处发力）",tag:e?"喉咙深处发声 • 舌头平放":"错误警示：舌头向前卷起",tagStyle:e?"background:rgba(250,204,21,0.2); color:#facc15;":"background:rgba(239,68,68,0.2); color:#f87171;",svg:K(t),notes:e?"<strong>就在喉咙最深处 - 像乌鸦叫 “kraa” 一样！</strong><br>声音在喉咙最深处发出，就像乌鸦沙哑地叫 <em>“kraa... kraa...”</em>，或者像干漱口时的轻柔摩擦声。<strong>舌尖完全平放、像在嘴底睡觉一样</strong> - 不要触碰任何地方！":"<strong>切忌把舌尖向上卷起：</strong><br>在汉语普通话（如 <em>rén</em> 人、<em>rì</em> 日）中，舌尖会向上卷向硬腭。但在丹麦语中，舌头必须完全放平！一旦卷舌，真正的深喉 r 音就会消失。"}},diagCard2:t=>{const e=t==="danish_r";return{title:"视角 2：喉咙深处气流通视",tag:e?"深喉共鸣通道开通":"错误：舌头挡在前面",tagStyle:e?"background:rgba(250,204,21,0.2); color:#facc15;":"background:rgba(239,68,68,0.2); color:#f87171;",svg:O(t),notes:e?"<strong>全世界的乌鸦都这样叫：</strong><br>世界各地（包括亚洲和中东）的乌鸦都是用这种深喉音叫唤的。在阿拉伯语中，乌鸦甚至直接叫 <em>ghurāb (غراب)</em>，就是以这个深喉音开头的！":"<strong>声音通道受阻：</strong><br>如果你把舌尖抬起挡在口腔前部，就会堵住喉咙深处自由共鸣的通道。"}},pinchCardHtml:`
+                <div class="vlk-pinch-title">
+                    <span>🦅</span>
+                    <span>实用自检绝招：乌鸦叫与干漱口测试法（一秒找到喉咙发音点）</span>
+                </div>
+                <div class="vlk-pinch-body">
+                    发力点就在喉咙最深处 - 像乌鸦叫 “kraa-kraa”，或者像干漱口一样轻柔振动！
+                </div>
+                <div class="vlk-pinch-grid">
+                    <div class="vlk-pinch-item">
+                        <div style="font-weight: 800; color: #facc15; margin-bottom: 0.25rem;">像乌鸦叫一样发音：</div>
+                        <div style="font-size: 0.88rem; color: #cbd5e1; line-height: 1.45;">
+                            模仿乌鸦叫：<strong>“kraa... kraa...”</strong>。感受喉咙最深处那股轻柔、微哑的摩擦振动，再把这种感觉带入 <strong>rød</strong>、<strong>ris</strong>、<strong>rejse</strong> 等单词！
+                        </div>
+                    </div>
+                    <div class="vlk-pinch-item">
+                        <div style="font-weight: 800; color: #38bdf8; margin-bottom: 0.25rem;">舌尖平躺防卷：</div>
+                        <div style="font-size: 0.88rem; color: #cbd5e1; line-height: 1.45;">
+                            让舌尖彻底平躺在口腔底部“睡觉”！只要感觉舌尖碰到上腭，或像汉语拼音 <em>rén</em> 那样往上卷，就立刻放松舌头。
+                        </div>
+                    </div>
+                </div>
+            `,bilingualGuideHtml:`
+                <div class="vlk-bilingual-title">中文发音核心要诀</div>
+                <div class="vlk-zh-block">
+                    <strong>丹麦语 r 音的秘密：</strong>发音位置在<strong>喉咙最深处</strong>，就像乌鸦叫 “kraa-kraa” 或干漱口时喉部的轻柔摩擦。<br>
+                    <strong>舌头千万别动：</strong>舌尖平平地躺在嘴底休息，切忌像汉语“人 rén、日 rì”那样把舌头向上卷起！
+                </div>
+                <div class="vlk-da-block">
+                    💡 <em>实用小贴士：</em>练习时可以轻轻仰起一点下巴，发出极轻的干漱口声，让舌尖全程安静贴在口腔底部！
+                </div>
+            `,minimalPairs:[{l:"rive",n:"live",contextL:"Rive i haven med riven",contextN:"Se fodboldkampen live",meanL_zh:"耙地/撕裂 (rive [ʁ])",meanN_zh:"现场直播 (live [l])"},{l:"ret",n:"let",contextL:"En lækker ret mad",contextN:"En let og nem opgave",meanL_zh:"菜肴/正确 (ret [ʁ])",meanN_zh:"容易/轻的 (let [l])"},{l:"rød",n:"død",contextL:"En rød cykel",contextN:"Blomsten er død",meanL_zh:"红色的 (rød [ʁ])",meanN_zh:"死亡的 (død [d])"},{l:"rose",n:"lose",contextL:"En smuk rød rose",contextN:"Lose et vigtigt spil",meanL_zh:"玫瑰花 (rose [ʁ])",meanN_zh:"输掉比赛 (lose [l])"},{l:"rende",n:"lande",contextL:"Rende stærkt",contextN:"Flyet vil lande",meanL_zh:"奔跑飞奔 (rende [ʁ])",meanN_zh:"着陆降落 (lande [l])"},{l:"rakke",n:"lakke",contextL:"Rakke ned på andre",contextN:"Lakke mod enden",meanL_zh:"贬低贬损 (rakke [ʁ])",meanN_zh:"接近尾声 (lakke [l])"},{l:"ringe",n:"linge",contextL:"Ringe med telefonen",contextN:"Linge med snor",meanL_zh:"打电话/戒指 (ringe [ʁ])",meanN_zh:"绳结束缚 (linge [l])"},{l:"rask",n:"vask",contextL:"Sund og rask person",contextN:"Vask dine hænder",meanL_zh:"健康的 (rask [ʁ])",meanN_zh:"洗手/水池 (vask [v])"}],speechExercises:[{text:"Rikke rider på hesten",targetSound:"ʁ",type:"alliteration",targetWords:["rikke","rider","hesten"],hintDa:'Helt nede bagerst i halsen – som når en krage skriger kraa! Lad tungespidsen sove fladt nede i munden i "Rikke rider på hesten".',hintZh:"像乌鸦叫声一样在喉咙深处发音：Rikke rider，舌尖完全放平。"},{text:"Rene roser i regnen",targetSound:"ʁ",type:"alliteration",targetWords:["rene","roser","regnen"],hintDa:'3 × r dybt i halsen: Rene, roser, regnen - ingen opad-krøllet tunge som i kinesisk "rén"!',hintZh:"连续三个深喉 r 音（Rene - roser - regnen）：舌尖平放放松，深喉送气。"},{text:"Rune ringer til Rita",targetSound:"ʁ",type:"alliteration",targetWords:["rune","ringer","rita"],hintDa:"Tre r-lyde i træk dybt i halsen: Rune ringer til Rita.",hintZh:"深喉乌鸦发音挑战（Rune - ringer - Rita）。"},{text:"Lasse og Rikke løber",targetSound:"contrast",type:"contrast",targetWords:["lasse","rikke","løber"],hintDa:'Skift fra forsiden til halsen: "Lasse" laves foran bag fortænderne, mens "Rikke" laves dybt i halsen som kragen!',hintZh:"前后换位：Lasse（门牙后 L）➔ Rikke（深喉 r）➔ løber（门牙后 L）！"},{text:"Røde ræve i skoven",targetSound:"ʁ",type:"alliteration",targetWords:["røde","ræve","skoven"],hintDa:"Røde ræve - mærk den hæse kragelyd dybt i halsen ved begge ord.",hintZh:"Røde ræve：喉咙深处微弱摩擦，舌头平放。"},{text:"Rene river græsset",targetSound:"ʁ",type:"alliteration",targetWords:["rene","river","græsset"],hintDa:"Rene river græsset - lad halsen lave arbejdet, mens tungen hviler fladt.",hintZh:"Rene river：深喉自然发力，切勿卷舌。"},{text:"Rasmus vil gerne rive",targetSound:"contrast",type:"contrast",targetWords:["rasmus","rive"],hintDa:'Skift hurtigt: Kragelyd dybt i halsen i "rive", men tungen op bag overmunden i "live"!',hintZh:"深喉与前门牙对比练习。"},{text:"Ride en tur på hesten",targetSound:"contrast",type:"contrast",targetWords:["ride"],hintDa:'Skift hurtigt: Kragelyd dybt i halsen i "ride", men tungen op bag overmunden i "lide"!',hintZh:"深喉 r 与前门牙 l 辨析。"}]},udlyd:{defaultTarget:"clean_cluster",subControls:{labelZh:"选择要探索的发音角度：",options:[{id:"clean_cluster",label:"🧱 正确收尾：关门断音",sub:"(像关门一样立刻刹车)",activeClass:"active-primary"},{id:"vowel_error",label:"⚡ 典型错误：多带尾音",sub:"(切勿拖泥带水多念“-e”)",activeClass:"active-secondary"}]},diagCard1:t=>{const e=t==="clean_cluster";return{title:"视角 1：几个辅音连着收尾，立刻刹车",tag:e?"声音到位 • 立即刹车":"错误警示：多念了一口气",tagStyle:e?"background:rgba(34,197,94,0.2); color:#4ade80;":"background:rgba(239,68,68,0.2); color:#f87171;",svg:I(t),notes:e?"<strong>词尾连续辅音果断收尾：</strong><br>词尾连续出现多个辅音（如 -st, -lt, -kt）时，必须像啪地关上门一样立刻刹车截断！读 <strong>koldt</strong> 时，口腔从 o 滑向 l，然后瞬间扣死 t 音，绝不多漏一丝余音！":"<strong>切忌在词尾多带一个 “-e” 尾巴：</strong><br>千万不要在词尾多挂一个多余的 “e” 音（要读 <strong>koldt</strong>，不要读成 <em>kold-te</em>）！很多学习者在发完 t 后又松开嘴巴呼出一口气，这会让丹麦人误以为换了别的语法形式！"}},diagCard2:t=>{const e=t==="clean_cluster";return{title:"视角 2：声波瞬间截断",tag:e?"如剪刀一刀剪断":"拖泥带水的尾音",tagStyle:e?"background:rgba(34,197,94,0.2); color:#4ade80;":"background:rgba(239,68,68,0.2); color:#f87171;",svg:Y(t),notes:e?"<strong>干脆利落的截断：</strong><br>声音像被剪刀“咔嚓”一刀剪断，收尾之后完全归于安静。":"<strong>拖沓的尾音尾巴：</strong><br>如果收尾时没有紧闭口腔，后面就会拖出一段多余的余音。"}},pinchCardHtml:`
+                <div class="vlk-pinch-title">
+                    <span>✋</span>
+                    <span>实用自检绝招：手掌阻风闭气法（一秒测出是否多带尾音）</span>
+                </div>
+                <div class="vlk-pinch-body">
+                    将手掌放在嘴前 2–3 厘米处进行测试：
+                </div>
+                <div class="vlk-pinch-grid">
+                    <div class="vlk-pinch-item">
+                        <div style="font-weight: 800; color: #4ade80; margin-bottom: 0.25rem;">正确停顿检验：</div>
+                        <div style="font-size: 0.88rem; color: #cbd5e1; line-height: 1.45;">
+                            词尾连续辅音要像关门一样瞬间关停！读 <strong>koldt</strong> 或 <strong>fast</strong> 时，气流必须立刻刹住，收尾后手掌感受不到丝毫额外呼气。
+                        </div>
+                    </div>
+                    <div class="vlk-pinch-item">
+                        <div style="font-weight: 800; color: #f87171; margin-bottom: 0.25rem;">多加元音检验：</div>
+                        <div style="font-size: 0.88rem; color: #cbd5e1; line-height: 1.45;">
+                            切忌在词尾多拖出一个 “-e” 音（读 <strong>koldt</strong>，不要读成 <em>kold-te</em>）！如果手掌感觉到后面又吹来一口暖气，说明嘴巴松开得太早了。
+                        </div>
+                    </div>
+                </div>
+            `,bilingualGuideHtml:`
+                <div class="vlk-bilingual-title">中文发音核心要诀</div>
+                <div class="vlk-zh-block">
+                    <strong>词尾收音的黄金法则：</strong>词尾连续出现多个辅音时，必须像“关门”一样瞬间刹车截断！汉语字尾只有元音或 n/ng，因此最容易犯的错误就是读完后嘴巴又松开，多带出一个弱读的 “-e” 尾音（把 <em>fast</em> 念成 <em>fast-e</em>，把 <em>koldt</em> 念成 <em>kold-te</em>）。<br>
+                    <strong>语法意义极其重要：</strong>词尾这个短促的 <strong>-t</strong> 往往标志着中性词（如 <em>et koldt glas</em>）或过去时态。如果收尾不干净，听起来就会像完全不同的词形变化！
+                </div>
+                <div class="vlk-da-block">
+                    💡 <em>实用小贴士：</em>发完词尾辅音后，刻意屏住呼吸半秒钟再松口，立刻就能改掉拖出 “-e” 尾音的习惯！
+                </div>
+            `,minimalPairs:[{l:"kold",n:"koldt",contextL:"En kold dag",contextN:"Et koldt glas mælk",meanL_zh:"单辅音 -ld (kold [l])",meanN_zh:"复合收音 -ldt (koldt [lˀd])"},{l:"lys",n:"lyst",contextL:"Tænd et lys",contextN:"Et lyst værelse",meanL_zh:"单辅音 -s (lys [s])",meanN_zh:"复合收音 -st (lyst [sd])"},{l:"ven",n:"vent",contextL:"Min gode ven",contextN:"Vent et øjeblik",meanL_zh:"鼻音 -n (ven [n])",meanN_zh:"复合收音 -nt (vent [nˀd])"},{l:"hus",n:"husk",contextL:"Et stort hus",contextN:"Husk dine nøgler",meanL_zh:"单辅音 -s (hus [s])",meanN_zh:"复合收音 -sk (husk [sg])"},{l:"fest",n:"fed",contextL:"En sjov fest",contextN:"Fed mad",meanL_zh:"复合收音 -st (fest [sd])",meanN_zh:"软 d [ð] (fed [ð])"},{l:"salt",n:"sal",contextL:"Drys lidt salt",contextN:"Bo på 2. sal",meanL_zh:"复合收音 -lt (salt [lˀd])",meanN_zh:"单辅音 -l (sal [l])"},{l:"fast",n:"fad",contextL:"Et fast job",contextN:"Et stort fad",meanL_zh:"复合收音 -st (fast [sd])",meanN_zh:"软 d [ð] (fad [ð])"},{l:"saft",n:"sag",contextL:"Drik kold saft",contextN:"En god sag",meanL_zh:"复合收音 -ft (saft [fd])",meanN_zh:"元音收尾 (sag [w/j])"}],speechExercises:[{text:"Et koldt glas mælk",targetSound:"cluster",type:"cluster",targetWords:["koldt","glas","mælk"],hintDa:'Pas på ikke at hænge en lille ekstra "e"-lyd på enden af ordet: sig "koldt" (ikke "kold-te") og "mælk" (ikke "mælk-e")!',hintZh:"koldt (-ldt) 与 mælk (-lk)：两次干净闭锁断音，严禁读成 “kold-te”！"},{text:"Husk en fast aftale",targetSound:"cluster",type:"cluster",targetWords:["husk","fast","aftale"],hintDa:"Flere hårde lyde i træk til sidst (-sk og -st), som skal lukkes brat, som at smække en dør: Husk en fast aftale!",hintZh:"husk (-sk) 与 fast (-st)：手掌阻风，瞬间断音。"},{text:"Frisk frugt til frokost",targetSound:"cluster",type:"cluster",targetWords:["frisk","frugt","frokost"],hintDa:"Tre ord i træk med skarp afslutning: Frisk - frugt - frokost! Smæk døren i ved hvert ord.",hintZh:"三词连环词尾挑战（frisk - frugt - frokost）！"},{text:"Kold vind og lyst vejr",targetSound:"contrast",type:"contrast",targetWords:["kold","lyst"],hintDa:'Kontrast: "Kold" slutter blødt med tungen i siderne; "lyst" lukkes brat med tænderne som en smækket dør!',hintZh:"单辅音 kold 与复合收音 lyst 切换对比。"},{text:"Katten sidder helt fast",targetSound:"cluster",type:"cluster",targetWords:["helt","fast"],hintDa:"Helt og fast - luk lyden brat og kontant ved begge ord!",hintZh:"“helt” (-lt) 与 “fast” (-st)：干脆利落收声。"},{text:"Kom lidt salt på ægget",targetSound:"cluster",type:"cluster",targetWords:["salt","ægget"],hintDa:'Kom lidt salt på ægget - "salt" lukkes brat med tungen mod fortænderne.',hintZh:"“salt”：在门牙后形成短暂停顿切断。"},{text:"En rigtig god fest i aften",targetSound:"cluster",type:"cluster",targetWords:["rigtig","fest","aften"],hintDa:'Fest i aften - smæk døren i ved "-st" i fest.',hintZh:"“fest”：牙关紧闭，气流骤停。"},{text:"Læs en kort tekst højt",targetSound:"cluster",type:"cluster",targetWords:["kort","tekst","højt"],hintDa:"Kort tekst højt - to hårde afslutninger i træk (-rt og -kst): stands luften med det samme!",hintZh:"高难度复合词尾：“kort” (-rt) 与 “tekst” (-kst)！"}]},stumme_lyde:{defaultTarget:"silent_d",subControls:{labelZh:"选择要探索的隐形字母类型：",options:[{id:"silent_d",label:"👻 不发音的 d（mand, vand, finde）",sub:"(字母 d 完全沉默)",activeClass:"active-primary"},{id:"silent_g_h",label:"🌫️ 融化/不发音的 g 与 h（kage, hvad）",sub:"(融化成元音或彻底隐形)",activeClass:"active-secondary"}]},diagCard1:t=>{const e=t==="silent_d";return{title:e?"视角 1：不发音的 d（舌头停在 N）":"视角 1：不发音的 h（直接从 V 开始）",tag:e?"d 完全隐形 • 停在 N":"h 彻底不发音 • 直接读 V",tagStyle:"background:rgba(168,85,247,0.2); color:#c084fc;",svg:X(t),notes:e?"<strong>字母 d 只是沉睡的乘客：</strong><br>在单词 <em>mand</em> [mænˀ] 中，你只发 m-a-n（带一点轻微喉顿）。舌头停在门牙后的 n 位置即可。<strong>千万不要在最后多发一个 d 音！</strong>如果念成 “mand-de”，听起来就像两个词。":"<strong>v 和 j 前面的 h 100% 不发音：</strong><br>看到 <em>hvad</em>、<em>hvem</em>、<em>hvor</em> 或 <em>hjem</em> 时，直接当成字母 h 不存在！直接从 v 音开始读：[væð]、[vɛm]、[vɒː]，或直接从 j 音开始读 [jɛm]。"}},diagCard2:t=>{const e=t==="silent_d";return{title:e?"视角 2：对比 - 眼睛看到的 vs. 嘴巴读出来的":"视角 2：kage（g 融化成柔和元音）",tag:e?"拼写：mand ➔ 实际发音：[mænˀ]":"绝无硬“哥”音 • 滑读作 [kæːɪ]",tagStyle:"background:rgba(168,85,247,0.2); color:#c084fc;",svg:J(t),notes:e?"<strong>必须打破汉语拼音的“见字必读”习惯：</strong><br>在汉语拼音里，每个字母都对应一个读音；但丹麦语有 500 年拼写历史，许多字母留在纸面上，在口语里早已“睡着”。学会直接跳过它们！":"<strong>元音后的字母 g：</strong><br>在 <em>kage</em>、<em>tage</em>、<em>søge</em> 这类词中，绝对不要像汉语“哥 (gē)”那样从喉咙发出硬 g！这里的 g 会与元音融化成一个柔和的滑音，像轻轻带过一个 i 或 j（[kæːɪ]）。"}},pinchCardHtml:`
+                <div class="vlk-pinch-title">
+                    <span>👆</span>
+                    <span>实用自检绝招：手指遮字法（强迫眼睛跳过不发音字母）</span>
+                </div>
+                <div class="vlk-pinch-body">
+                    朗读时直接用食指盖住那个不发音的字母：
+                </div>
+                <div class="vlk-pinch-grid">
+                    <div class="vlk-pinch-item">
+                        <div style="font-weight: 800; color: #c084fc; margin-bottom: 0.25rem;">不发音的 d：man[d], van[d], fin[d]e</div>
+                        <div style="font-size: 0.88rem; color: #cbd5e1; line-height: 1.45;">
+                            用手指盖住 d，直接大声读出："man"、"van"、"finne"。就算大脑提醒“这里明明写着 d！”，也要记住：<strong>它只是个不发音的沉默乘客</strong>。
+                        </div>
+                    </div>
+                    <div class="vlk-pinch-item">
+                        <div style="font-weight: 800; color: #38bdf8; margin-bottom: 0.25rem;">不发音的 h：[h]vad, [h]vem, [h]vor</div>
+                        <div style="font-size: 0.88rem; color: #cbd5e1; line-height: 1.45;">
+                            用手指盖住 h，直接读成 "vad"、"vem"、"vor" 和 "jem"。这里完全没有任何 h 的气音！
+                        </div>
+                    </div>
+                </div>
+            `,bilingualGuideHtml:`
+                <div class="vlk-bilingual-title">中文发音核心要诀</div>
+                <div class="vlk-zh-block">
+                    <strong>为什么这是中国人最大的障碍：</strong>汉语普通话的拼音是极其严谨的一对一拼读系统（见 b 读 b，见 d 读 d）。但丹麦语是历史悠久的拼写，经历了几个世纪的“懒人音变”：很多辅音在嘴里慢慢退化、融化甚至彻底消失了！<br>
+                    <strong>三大必须装作看不见的字母：</strong><br>
+                    1. <strong>词尾 nd 中的 d：</strong>mand 读 man，vand 读 van，land 读 lan。千万别加“-de”！<br>
+                    2. <strong>元音后的 g：</strong>kage 读 kæ-i，tage 读 ta，sige 读 si。绝不要发出拼音“哥 gē”的声音！<br>
+                    3. <strong>hv- 和 hj- 里的 h：</strong>hvad 读 væð，hvor 读 vo，hjem 读 jæm。h 完全不发音！
+                </div>
+                <div class="vlk-da-block">
+                    💡 <em>实用小贴士：</em>学会大胆跳过沉默字母！如果把 <strong>manden spiser en kage</strong> 里的每个字母都一字不落地读出来，丹麦人反而几乎听不懂！
+                </div>
+            `,minimalPairs:[{l:"mand",n:"mande",contextL:"En flink mand",contextN:"Mande sig op",meanL_zh:"男人（mand [mænˀ] - d 不发音）",meanN_zh:"鼓起勇气（mande sig op）"},{l:"vand",n:"vane",contextL:"Drik koldt vand",contextN:"En god vane",meanL_zh:"水（vand [vænˀ] - d 不发音）",meanN_zh:"习惯（vane）"},{l:"land",n:"lån",contextL:"Danmark er et dejligt land",contextN:"Optage et lån",meanL_zh:"国家/陆地（land [lænˀ] - d 不发音）",meanN_zh:"贷款（lån）"},{l:"kage",n:"kat",contextL:"Spise en sød kage",contextN:"En lille kat",meanL_zh:"蛋糕（kage [kæːɪ] - g 融化成元音）",meanN_zh:"猫（kat [kæd]）"},{l:"hvad",n:"fad",contextL:"Hvad siger du?",contextN:"Et stort fad mad",meanL_zh:"什么（hvad [væð] - h 不发音）",meanN_zh:"大盘子（fad [fæð]）"},{l:"hjem",n:"gem",contextL:"Gå hjem nu",contextN:"Gem dine penge",meanL_zh:"家/回家（hjem [jɛm] - h 不发音）",meanN_zh:"藏起来（gem [gɛm]）"},{l:"godt",n:"god",contextL:"Det smager rigtig godt",contextN:"En god ven",meanL_zh:"好（godt [gʌd] - d 不发音，仅读 t）",meanN_zh:"好的（god [goːð] - 软 d）"},{l:"finde",n:"fiske",contextL:"Vi vil finde vejen",contextN:"Fiske i søen",meanL_zh:"寻找/找到（finde [fenə] - d 不发音）",meanN_zh:"钓鱼（fiske）"}],speechExercises:[{text:"Manden spiser en kage",targetSound:"silent",type:"silent",targetWords:["manden","kage"],hintDa:'Stumt d i "manden" (sig "mannen") og intet hårdt g i "kage" (sig "kæ-ie")!',hintZh:"manden 里的 d 完全不发音（读 mannen）；kage 里的 g 融化成元音（绝无硬 g）！"},{text:"Hvad hedder du egentlig",targetSound:"silent",type:"silent",targetWords:["hvad","egentlig"],hintDa:"Hvad: h er helt stumt, start direkte på v! Egentlig: g er stumt.",hintZh:"“hvad” 的 h 彻底隐形，直接读 vad！“egentlig” 的 g 也是不发音的！"},{text:"Et koldt glas vand",targetSound:"silent",type:"silent",targetWords:["koldt","vand"],hintDa:'Vand: d er helt stumt! Sig "van". I "koldt" smækker du døren på t.',hintZh:"“vand” 里的 d 是哑巴，只念 van！千万别念成 van-de！"},{text:"Hvor er dit hjem",targetSound:"silent",type:"silent",targetWords:["hvor","hjem"],hintDa:'Hvor og hjem - begge ord starter med stumt h: sig "vor" og "jem"!',hintZh:"“hvor” 和 “hjem” 的首字母 h 都是不发音的：直接读 vor 和 jem！"},{text:"Det smager rigtig godt",targetSound:"silent",type:"silent",targetWords:["smager","godt"],hintDa:"Smager: g er blødt og glider. Godt: d er stumt, afsluttes rent på t!",hintZh:"“smager” 的 g 变成滑音；“godt” 里的 d 完全不发音，只发 t 的顿音！"},{text:"Vi skal finde en god plads",targetSound:"silent",type:"silent",targetWords:["finde","plads"],hintDa:'Finde (sig "finne" - d er stumt!) og plads (d er stumt!).',hintZh:"“finde” 读作 finne（d 隐形）；“plads” 的 d 也是不发音的！"},{text:"Børnene leger i haven",targetSound:"silent",type:"silent",targetWords:["leger","haven"],hintDa:'Leger og haven - intet hårdt g i "leger" (sig "le-er") og v er blødt.',hintZh:"“leger” 里的 g 消失融化（读 le-er），绝不是“le-ge”！"},{text:"Manden tager bussen hjem",targetSound:"silent",type:"silent",targetWords:["manden","tager","hjem"],hintDa:'Tre stumme lyde: "manden" (uden d), "tager" (uden g, sig "ta-er"), "hjem" (uden h)!',hintZh:"连环不发音挑战：manden（无 d）+ tager（无 g）+ hjem（无 h）！"}]}};function F(t){const e=t==="l",r=e?"#38bdf8":"#f472b6";return`
+            <svg class="vlk-diag-svg" viewBox="0 0 360 300" width="100%" height="280" style="display:block; width:100%; height:auto;" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="lAirflowGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.2"/>
+                        <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.95"/>
+                    </linearGradient>
+                    <linearGradient id="nAirflowGrad" x1="0%" y1="100%" x2="50%" y2="0%">
+                        <stop offset="0%" stop-color="#f472b6" stop-opacity="0.2"/>
+                        <stop offset="100%" stop-color="#f472b6" stop-opacity="0.95"/>
+                    </linearGradient>
+                    <filter id="glowAir" x="-20%" y="-20%" width="140%" height="140%">
+                        <feGaussianBlur stdDeviation="3" result="blur" />
+                        <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                    </filter>
+                    <marker id="arrowL" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto">
+                        <polygon points="0 0, 6 3, 0 6" fill="#38bdf8"/>
+                    </marker>
+                    <marker id="arrowN" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto">
+                        <polygon points="0 0, 6 3, 0 6" fill="#f472b6"/>
+                    </marker>
+                </defs>
+
+                <!-- Background Frame -->
+                <rect width="360" height="300" rx="14" fill="#0b1329" stroke="rgba(148, 163, 184, 0.2)" stroke-width="1.5"/>
+
+                <!-- Anatomical Contours -->
+                <!-- Forehead, Nose & Upper Lip (Facing RIGHT) -->
+                <path d="M 330 30 C 310 30, 295 50, 290 85 C 285 105, 305 115, 295 130 C 288 138, 275 142, 270 148 C 265 154, 270 162, 268 170" 
+                      fill="none" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+
+                <!-- Hard Palate & Alveolar Ridge -->
+                <path d="M 264 165 C 255 125, 235 98, 175 110" 
+                      fill="none" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+
+                <!-- Upper Incisors (Overfortænder) -->
+                <rect x="250" y="112" width="6" height="15" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+
+                <!-- Lower Lip & Chin -->
+                <path d="M 260 215 C 275 225, 270 245, 255 260 C 240 275, 220 280, 200 280" 
+                      fill="none" stroke="#475569" stroke-width="2.5"/>
+                <!-- Lower Incisors -->
+                <rect x="245" y="195" width="6" height="14" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+
+                <!-- Pharyngeal Back Wall (Svælgets bagvæg) -->
+                <path d="M 205 110 L 205 270" fill="none" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+
+                <!-- Nasal Cavity (Næsehulen) -->
+                <path d="M 205 70 C 240 60, 260 70, 285 115" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="3,3"/>
+                <text x="235" y="55" fill="#94a3b8" font-size="11" font-weight="bold" text-anchor="middle">鼻腔</text>
+
+                <!-- Velum / Soft Palate (Ganesejlet) -->
+                <path d="${e?"M 175 110 C 190 125, 198 138, 208 145 C 205 148, 195 135, 170 118 Z":"M 175 110 C 182 135, 186 160, 188 175 C 182 173, 178 150, 170 118 Z"}" fill="${e?"#38bdf8":"#f472b6"}" stroke="#f8fafc" stroke-width="1.5"/>
+
+                <!-- Tongue (Tungen) -->
+                <path d="${e?"M 140 240 C 150 185, 175 160, 215 135 C 225 125, 230 110, 235 102 C 220 115, 195 130, 165 170 C 145 195, 135 220, 130 250 Z":"M 140 240 C 155 180, 185 145, 222 108 C 235 96, 248 94, 255 96 C 240 118, 205 138, 170 178 C 145 205, 135 225, 130 250 Z"}" fill="url(#${e?"lAirflowGrad":"nAirflowGrad"})" stroke="${r}" stroke-width="2.5"/>
+
+                ${e?`
+                    <!-- L: Slank aflang tunge, rører KUN i ét punkt bag fortænderne -->
+                    <circle cx="236" cy="100" r="6" fill="#facc15" stroke="#fef08a" stroke-width="2"/>
+                    <text x="236" y="85" fill="#facc15" font-size="11" font-weight="900" text-anchor="middle">极小接触点（仅舌尖）</text>
+                    <text x="236" y="118" fill="#93c5fd" font-size="9.5" text-anchor="middle">细长舌头</text>
+
+                    <!-- Velum closure cross (Næsen lukket) -->
+                    <circle cx="206" cy="143" r="5" fill="#ef4444"/>
+                    <line x1="202" y1="139" x2="210" y2="147" stroke="#ffffff" stroke-width="1.8"/>
+                    <line x1="210" y1="139" x2="202" y2="147" stroke="#ffffff" stroke-width="1.8"/>
+                    <text x="170" y="148" fill="#f87171" font-size="10.5" font-weight="bold" text-anchor="end">鼻腔已关闭！</text>
+
+                    <!-- Blue Oral Airflow Path -->
+                    <path d="M 175 250 C 180 200, 195 180, 220 165 C 240 155, 275 165, 305 168" 
+                          fill="none" stroke="#38bdf8" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="8,4" 
+                          filter="url(#glowAir)" marker-end="url(#arrowL)"/>
+                    <text x="295" y="195" fill="#38bdf8" font-size="11.5" font-weight="bold" text-anchor="middle">气流从口腔吹出 ➔</text>
+                    <text x="295" y="211" fill="#cbd5e1" font-size="10" text-anchor="middle">从两侧嘴角呼呼吹出</text>
+                `:`
+                    <!-- N: Bred kontaktflade der spærrer hele munden -->
+                    <path d="M 222 104 C 235 96, 250 96, 258 108" fill="none" stroke="#ef4444" stroke-width="6" stroke-linecap="round"/>
+                    <text x="236" y="85" fill="#f87171" font-size="11" font-weight="900" text-anchor="middle">宽大接触面封口 ⛔</text>
+                    <text x="288" y="145" fill="#f87171" font-size="10.5" font-weight="bold" text-anchor="middle">口腔前部被封死 ⛔</text>
+
+                    <!-- Open velum indicator -->
+                    <text x="170" y="148" fill="#4ade80" font-size="10.5" font-weight="bold" text-anchor="end">通向鼻腔打开 ➔</text>
+
+                    <!-- Pink Nasal Airflow Path -->
+                    <path d="M 175 250 C 180 190, 185 140, 195 110 C 205 75, 245 70, 290 120" 
+                          fill="none" stroke="#f472b6" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="8,4" 
+                          filter="url(#glowAir)" marker-end="url(#arrowN)"/>
+                    <text x="292" y="45" fill="#f472b6" font-size="11.5" font-weight="bold" text-anchor="middle">向上经鼻腔冲出 ➔</text>
+                    <text x="292" y="61" fill="#cbd5e1" font-size="10" text-anchor="middle">感受鼻翼震动</text>
+                `}
+
+                <!-- Mode Pill in SVG -->
+                <rect x="15" y="15" width="130" height="26" rx="6" fill="rgba(15, 23, 42, 0.85)" stroke="${r}" stroke-width="1.5"/>
+                <text x="80" y="32" fill="${r}" font-size="12" font-weight="900" text-anchor="middle">${e?"🌊 L：细长舌头":"🌸 N：宽大封口"}</text>
+            </svg>
+        `}function V(t){const e=t==="l",r=e?"#38bdf8":"#f472b6";return`
+            <svg class="vlk-diag-svg" viewBox="0 0 360 300" width="100%" height="280" style="display:block; width:100%; height:auto;" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <filter id="glowFront" x="-20%" y="-20%" width="140%" height="140%">
+                        <feGaussianBlur stdDeviation="3" result="blur" />
+                        <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                    </filter>
+                    <marker id="arrowLFront" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto">
+                        <polygon points="0 0, 6 3, 0 6" fill="#38bdf8"/>
+                    </marker>
+                    <marker id="arrowNFront" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto">
+                        <polygon points="0 0, 6 3, 0 6" fill="#f472b6"/>
+                    </marker>
+                </defs>
+
+                <!-- Background Frame -->
+                <rect width="360" height="300" rx="14" fill="#0b1329" stroke="rgba(148, 163, 184, 0.2)" stroke-width="1.5"/>
+
+                <!-- Perspective Title -->
+                <text x="235" y="29" fill="#94a3b8" font-size="11" font-weight="bold" text-anchor="middle" letter-spacing="0.04em">
+                    镜子正面视角
+                </text>
+
+                <!-- Nose outline at the top -->
+                <path d="M 160 50 C 160 65, 170 70, 180 70 C 190 70, 200 65, 200 50" fill="none" stroke="#475569" stroke-width="2"/>
+                <!-- Nostrils -->
+                <ellipse cx="170" cy="62" rx="4" ry="2.5" fill="#1e293b" stroke="#64748b"/>
+                <ellipse cx="190" cy="62" rx="4" ry="2.5" fill="#1e293b" stroke="#64748b"/>
+
+                <!-- Lips outer contour -->
+                <path d="M 80 150 C 120 115, 160 115, 180 120 C 200 115, 240 115, 280 150 C 240 190, 200 195, 180 195 C 160 195, 120 190, 80 150 Z" 
+                      fill="#1e293b" stroke="#64748b" stroke-width="3"/>
+
+                <!-- Mouth inner cavity -->
+                <ellipse cx="180" cy="155" rx="85" ry="30" fill="#0f172a"/>
+
+                <!-- Upper Teeth Row -->
+                <g fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2">
+                    <rect x="168" y="125" width="11" height="15" rx="2"/>
+                    <rect x="181" y="125" width="11" height="15" rx="2"/>
+                    <rect x="155" y="127" width="11" height="14" rx="2"/>
+                    <rect x="194" y="127" width="11" height="14" rx="2"/>
+                    <rect x="142" y="130" width="11" height="12" rx="2"/>
+                    <rect x="207" y="130" width="11" height="12" rx="2"/>
+                    <rect x="130" y="135" width="10" height="10" rx="2"/>
+                    <rect x="220" y="135" width="10" height="10" rx="2"/>
+                </g>
+
+                ${e?`
+                    <!-- L-SOUND: Slender center tongue, BOTH CORNERS WIDE OPEN -->
+                    <!-- Slender tongue reaching up in the middle -->
+                    <path d="M 160 185 C 165 155, 172 136, 180 136 C 188 136, 195 155, 200 185 Z" 
+                          fill="#38bdf8" opacity="0.9" stroke="#60a5fa" stroke-width="2"/>
+                    <circle cx="180" cy="136" r="4.5" fill="#facc15"/>
+                    <text x="180" y="110" fill="#facc15" font-size="11" font-weight="bold" text-anchor="middle">仅舌尖顶在中间！</text>
+
+                    <!-- Big Open Gaps at the sides with Airflow -->
+                    <!-- Left Corner Airflow -->
+                    <path d="M 140 160 C 115 160, 85 165, 55 170" 
+                          fill="none" stroke="#38bdf8" stroke-width="4.5" stroke-dasharray="6,3" 
+                          filter="url(#glowFront)" marker-end="url(#arrowLFront)"/>
+                    <text x="48" y="148" fill="#38bdf8" font-size="10.5" font-weight="bold" text-anchor="middle">⬅ 气流从此出</text>
+                    <text x="48" y="162" fill="#94a3b8" font-size="9.5" text-anchor="middle">（左嘴角）</text>
+
+                    <!-- Right Corner Airflow -->
+                    <path d="M 220 160 C 245 160, 275 165, 305 170" 
+                          fill="none" stroke="#38bdf8" stroke-width="4.5" stroke-dasharray="6,3" 
+                          filter="url(#glowFront)" marker-end="url(#arrowLFront)"/>
+                    <text x="312" y="148" fill="#38bdf8" font-size="10.5" font-weight="bold" text-anchor="middle">气流从此出 ➔</text>
+                    <text x="312" y="162" fill="#94a3b8" font-size="9.5" text-anchor="middle">（右嘴角）</text>
+
+                    <!-- Bottom Explanation Box -->
+                    <rect x="25" y="225" width="310" height="55" rx="10" fill="rgba(15, 23, 42, 0.9)" stroke="rgba(56, 189, 248, 0.4)"/>
+                    <text x="180" y="246" fill="#38bdf8" font-size="12" font-weight="bold" text-anchor="middle">两侧嘴角完全畅通</text>
+                    <text x="180" y="264" fill="#cbd5e1" font-size="10.5" text-anchor="middle">舌头两侧自然放松下垂，气流从左右嘴角呼呼吹出。</text>
+                `:`
+                    <!-- N-SOUND: Broad tongue sealing the entire mouth arch, Airflow goes up through nose -->
+                    <!-- Solid tongue seal covering all teeth -->
+                    <path d="M 120 170 C 120 132, 140 126, 180 126 C 220 126, 240 132, 240 170 Z" 
+                          fill="#f472b6" opacity="0.9" stroke="#ec4899" stroke-width="2"/>
+                    <path d="M 125 132 C 145 125, 215 125, 235 132" fill="none" stroke="#ef4444" stroke-width="4"/>
+                    <text x="180" y="156" fill="#ffffff" font-size="11" font-weight="900" text-anchor="middle">⛔ 口腔完全封死 ⛔</text>
+
+                    <!-- Airflow blasting UP through nostrils -->
+                    <path d="M 170 58 C 165 40, 150 30, 130 22" 
+                          fill="none" stroke="#f472b6" stroke-width="4.5" stroke-dasharray="6,3" 
+                          filter="url(#glowFront)" marker-end="url(#arrowNFront)"/>
+                    <path d="M 190 58 C 195 40, 210 30, 230 22" 
+                          fill="none" stroke="#f472b6" stroke-width="4.5" stroke-dasharray="6,3" 
+                          filter="url(#glowFront)" marker-end="url(#arrowNFront)"/>
+                    <text x="180" y="45" fill="#f472b6" font-size="11" font-weight="bold" text-anchor="middle">⬆️ 全部气流从鼻腔冲出！ ⬆️</text>
+
+                    <!-- Bottom Explanation Box -->
+                    <rect x="25" y="225" width="310" height="55" rx="10" fill="rgba(15, 23, 42, 0.9)" stroke="rgba(244, 114, 182, 0.4)"/>
+                    <text x="180" y="246" fill="#f472b6" font-size="12" font-weight="bold" text-anchor="middle">口腔前部完全密封</text>
+                    <text x="180" y="264" fill="#cbd5e1" font-size="10.5" text-anchor="middle">舌头严密封住前部，捏住鼻子时声音立刻停止！</text>
+                `}
+
+                <!-- Mode Pill in SVG -->
+                <rect x="15" y="15" width="125" height="24" rx="6" fill="rgba(15, 23, 42, 0.85)" stroke="${r}" stroke-width="1.2"/>
+                <text x="77" y="31" fill="${r}" font-size="11" font-weight="900" text-anchor="middle">${e?"🌊 L：两颊出风":"🌸 N：鼻腔出气"}</text>
+            </svg>
+        `}function U(t){const e=t==="soft_d",r=e?"#4ade80":"#f87171";return`
+            <svg viewBox="0 0 360 300" width="100%" height="280" style="display:block;" xmlns="http://www.w3.org/2000/svg">
+                <!-- Head contour -->
+                <path d="M 120 40 Q 190 20 270 45 Q 310 65 315 110 Q 320 145 305 165 Q 295 175 300 205 Q 305 225 290 240 Q 260 255 240 255 Q 210 270 190 290" 
+                      fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+                
+                <!-- Hard palate & Upper Teeth -->
+                <path d="M 170 130 Q 190 85 235 85 L 238 100" fill="none" stroke="#e2e8f0" stroke-width="3"/>
+                <rect x="236" y="85" width="6" height="15" fill="#f8fafc" rx="1.5"/>
+
+                <!-- Lower jaw & teeth -->
+                <path d="M 180 250 Q 220 245 245 210 L 243 195" fill="none" stroke="#64748b" stroke-width="2.5"/>
+                <rect x="240" y="195" width="5" height="13" fill="#cbd5e1" rx="1.5"/>
+
+                ${e?`
+                    <!-- Tongue resting against lower incisors (Blødt d) -->
+                    <path d="M 190 240 Q 210 230 238 210 L 235 225 Q 210 245 190 240 Z" fill="#4ade80" opacity="0.9"/>
+                    <path d="M 190 240 Q 215 215 238 208" fill="none" stroke="#22c55e" stroke-width="3"/>
+                    <text x="225" y="238" fill="#facc15" font-size="10.5" font-weight="bold" text-anchor="middle">舌尖平贴在下门牙背面！</text>
+                    
+                    <!-- Free glide airflow out -->
+                    <path d="M 180 200 Q 210 180 260 175 L 290 175" fill="none" stroke="#4ade80" stroke-width="3.5" stroke-dasharray="5 3"/>
+                    <text x="285" y="168" fill="#4ade80" font-size="11.5" font-weight="bold" text-anchor="middle">气流轻柔滑出 ➔</text>
+                    <text x="285" y="185" fill="#cbd5e1" font-size="10" text-anchor="middle">绝不碰上腭！</text>
+                `:`
+                    <!-- Erroneous tongue touching upper teeth (Hard D or L) -->
+                    <path d="M 190 240 Q 215 170 236 98 L 230 110 Q 210 180 190 240 Z" fill="#f87171" opacity="0.85"/>
+                    <text x="236" y="78" fill="#ef4444" font-size="11" font-weight="bold" text-anchor="middle">绝对不能碰这里！⛔</text>
+                    <path d="M 180 210 L 225 150" fill="none" stroke="#ef4444" stroke-width="3" stroke-dasharray="3 3"/>
+                    <text x="282" y="180" fill="#f87171" font-size="10.5" font-weight="bold" text-anchor="middle">错误：变成 L 或硬 D！</text>
+                `}
+
+                <rect x="15" y="15" width="142" height="24" rx="6" fill="#1e293b" stroke="${r}" stroke-width="1.5"/>
+                <text x="86" y="31" fill="${r}" font-size="11.5" font-weight="900" text-anchor="middle">${e?"🍃 软 d（舌头放低）":"⛔ 错误：碰到上牙"}</text>
+            </svg>
+        `}function A(t){const e=t==="soft_d",r=e?"#4ade80":"#f87171";return`
+            <svg viewBox="0 0 360 300" width="100%" height="280" style="display:block;" xmlns="http://www.w3.org/2000/svg">
+                <!-- Lips opening contour -->
+                <ellipse cx="180" cy="150" rx="110" ry="65" fill="#0f172a" stroke="#475569" stroke-width="3"/>
+
+                <!-- Upper incisors -->
+                <g fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5">
+                    <rect x="150" y="115" width="28" height="26" rx="3"/>
+                    <rect x="182" y="115" width="28" height="26" rx="3"/>
+                </g>
+
+                <!-- Lower incisors -->
+                <g fill="#cbd5e1" stroke="#64748b" stroke-width="1.5">
+                    <rect x="152" y="165" width="26" height="24" rx="3"/>
+                    <rect x="182" y="165" width="26" height="24" rx="3"/>
+                </g>
+
+                ${e?`
+                    <!-- Tongue resting behind lower teeth -->
+                    <path d="M 120 185 Q 180 178 240 185 L 240 210 Q 180 210 120 210 Z" fill="#4ade80" opacity="0.85"/>
+                    <text x="180" y="155" fill="#4ade80" font-size="11.5" font-weight="bold" text-anchor="middle">牙缝微开：气流顺畅滑出 ➔</text>
+                    <text x="180" y="242" fill="#cbd5e1" font-size="11" text-anchor="middle">舌尖平平地贴在下排门牙背面</text>
+                `:`
+                    <!-- Tongue rising up and blocking teeth gap -->
+                    <path d="M 130 155 Q 180 120 230 155 L 230 190 Q 180 190 130 190 Z" fill="#f87171" opacity="0.9"/>
+                    <text x="180" y="150" fill="#ef4444" font-size="12.5" font-weight="bold" text-anchor="middle">⛔ 舌头堵住了口腔</text>
+                    <text x="180" y="242" fill="#fca5a5" font-size="11" text-anchor="middle">舌头一抬起，就会变成 “brøl” 或 “mal”！</text>
+                `}
+
+                <rect x="15" y="15" width="135" height="24" rx="6" fill="#1e293b" stroke="${r}" stroke-width="1.5"/>
+                <text x="82" y="31" fill="${r}" font-size="11.5" font-weight="900" text-anchor="middle">${e?"🍃 牙缝畅通":"⛔ 口腔堵死"}</text>
+            </svg>
+        `}function K(t){const e=t==="danish_r",r=e?"#facc15":"#f87171";return`
+            <svg viewBox="0 0 360 300" width="100%" height="280" style="display:block;" xmlns="http://www.w3.org/2000/svg">
+                <!-- Head contour -->
+                <path d="M 120 40 Q 190 20 270 45 Q 310 65 315 110 Q 320 145 305 165 Q 295 175 300 205 Q 305 225 290 240 Q 260 255 240 255 Q 210 270 190 290" 
+                      fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+                
+                <!-- Palate -->
+                <path d="M 170 130 Q 190 85 235 85 L 238 100" fill="none" stroke="#e2e8f0" stroke-width="3"/>
+                <!-- Upper Teeth -->
+                <rect x="236" y="85" width="6" height="15" fill="#f8fafc" rx="1.5"/>
+
+                <!-- Deep in throat (Kragelyden) -->
+                <circle cx="165" cy="165" r="7" fill="#facc15"/>
+                <text x="155" y="155" fill="#facc15" font-size="10.5" font-weight="bold" text-anchor="end">喉咙深处（乌鸦叫 kraa）</text>
+
+                ${e?`
+                    <!-- Tongue lying completely flat; tongue root retracted -->
+                    <path d="M 175 185 Q 185 170 200 220 Q 220 235 245 235 L 235 245 Q 200 245 175 185 Z" fill="#facc15" opacity="0.85"/>
+                    <text x="230" y="255" fill="#38bdf8" font-size="11" font-weight="bold" text-anchor="middle">舌尖完全放平！</text>
+                    
+                    <!-- Throaty vibration wave -->
+                    <path d="M 160 175 Q 170 160 180 180 Q 210 185 270 190" fill="none" stroke="#facc15" stroke-width="3.5" stroke-dasharray="4 2"/>
+                    <text x="285" y="182" fill="#facc15" font-size="11.5" font-weight="bold" text-anchor="middle">发声位置在此 ➔</text>
+                    <text x="285" y="198" fill="#cbd5e1" font-size="10" text-anchor="middle">像喉咙里的乌鸦叫</text>
+                `:`
+                    <!-- Chinese retroflex R: Tongue curled up forwards -->
+                    <path d="M 180 240 Q 205 180 225 105 L 215 105 Q 195 180 180 240 Z" fill="#f87171" opacity="0.85"/>
+                    <text x="215" y="92" fill="#ef4444" font-size="11" font-weight="bold" text-anchor="middle">绝不要向上卷舌！⛔</text>
+                    <text x="282" y="180" fill="#f87171" font-size="10.5" font-weight="bold" text-anchor="middle">错误：汉语 “rén” 卷舌音</text>
+                `}
+
+                <rect x="15" y="15" width="142" height="24" rx="6" fill="#1e293b" stroke="${r}" stroke-width="1.5"/>
+                <text x="86" y="31" fill="${r}" font-size="11.5" font-weight="900" text-anchor="middle">${e?"🦅 深喉乌鸦叫声":"⛔ 错误：舌头卷起"}</text>
+            </svg>
+        `}function O(t){const e=t==="danish_r",r=e?"#facc15":"#f87171";return`
+            <svg viewBox="0 0 360 300" width="100%" height="280" style="display:block;" xmlns="http://www.w3.org/2000/svg">
+                <!-- Open mouth back wall view -->
+                <ellipse cx="180" cy="150" rx="120" ry="90" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+                
+                <!-- Throat passage -->
+                <circle cx="180" cy="150" r="45" fill="#1e1b4b" stroke="#4338ca" stroke-width="2"/>
+                <circle cx="180" cy="125" r="8" fill="#facc15"/>
+                <text x="180" y="108" fill="#facc15" font-size="11" font-weight="bold" text-anchor="middle">喉咙深处（像乌鸦叫声）</text>
+
+                ${e?`
+                    <!-- Flat tongue at bottom -->
+                    <path d="M 90 200 Q 180 185 270 200 L 270 240 L 90 240 Z" fill="#facc15" opacity="0.4"/>
+                    <!-- Vibration waves emerging from deep throat -->
+                    <circle cx="180" cy="150" r="25" fill="none" stroke="#facc15" stroke-width="3" stroke-dasharray="6 3"/>
+                    <circle cx="180" cy="150" r="38" fill="none" stroke="#facc15" stroke-width="2" stroke-dasharray="8 4"/>
+                    <text x="180" y="242" fill="#facc15" font-size="11.5" font-weight="bold" text-anchor="middle">声音在深喉轻柔摩擦：kraa-kraa！</text>
+                `:`
+                    <!-- Tongue blocking the throat completely -->
+                    <path d="M 120 220 Q 180 130 240 220 Z" fill="#f87171" opacity="0.8"/>
+                    <text x="180" y="175" fill="#ffffff" font-size="12" font-weight="bold" text-anchor="middle">舌头挡住了口腔 ⛔</text>
+                    <text x="180" y="242" fill="#f87171" font-size="11" font-weight="bold" text-anchor="middle">深喉共鸣声被完全憋住！</text>
+                `}
+
+                <rect x="15" y="15" width="135" height="24" rx="6" fill="#1e293b" stroke="${r}" stroke-width="1.5"/>
+                <text x="82" y="31" fill="${r}" font-size="11.5" font-weight="900" text-anchor="middle">${e?"🦅 深喉通道畅通":"⛔ 舌头挡住通道"}</text>
+            </svg>
+        `}function I(t){const e=t==="clean_cluster",r=e?"#4ade80":"#f87171";return`
+            <svg viewBox="0 0 360 300" width="100%" height="280" style="display:block;" xmlns="http://www.w3.org/2000/svg">
+                <text x="180" y="52" fill="#f8fafc" font-size="12.5" font-weight="900" text-anchor="middle">示例："koldt" (k + o + l + dt)</text>
+
+                <!-- Step 1: Vowel /ɔ/ -->
+                <rect x="40" y="80" width="75" height="50" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+                <text x="77" y="105" fill="#38bdf8" font-size="12" font-weight="bold" text-anchor="middle">元音：o</text>
+                <text x="77" y="120" fill="#94a3b8" font-size="10" text-anchor="middle">发声</text>
+                <text x="127" y="110" fill="#64748b" font-size="16">➔</text>
+
+                <!-- Step 2: Consonant 1: /l/ -->
+                <rect x="142" y="80" width="75" height="50" rx="8" fill="#1e293b" stroke="#facc15" stroke-width="2"/>
+                <text x="179" y="105" fill="#facc15" font-size="12" font-weight="bold" text-anchor="middle">尾音 1：l</text>
+                <text x="179" y="120" fill="#94a3b8" font-size="10" text-anchor="middle">舌尖抬起</text>
+                <text x="227" y="110" fill="#64748b" font-size="16">➔</text>
+
+                <!-- Step 3: Consonant 2: /t/ stop -->
+                <rect x="242" y="80" width="75" height="50" rx="8" fill="#1e293b" stroke="${r}" stroke-width="2"/>
+                <text x="279" y="105" fill="${r}" font-size="12" font-weight="bold" text-anchor="middle">尾音 2：dt</text>
+                <text x="279" y="120" fill="#94a3b8" font-size="10" text-anchor="middle">关门刹车！</text>
+
+                ${e?`
+                    <!-- Clean sudden stop -->
+                    <line x1="317" y1="65" x2="317" y2="145" stroke="#4ade80" stroke-width="4"/>
+                    <rect x="235" y="165" width="95" height="30" rx="6" fill="rgba(34,197,94,0.2)" stroke="#4ade80"/>
+                    <text x="282" y="185" fill="#86efac" font-size="11" font-weight="bold" text-anchor="middle">⏹️ 立刻刹车！</text>
+                    <text x="180" y="235" fill="#4ade80" font-size="12.5" font-weight="bold" text-anchor="middle">✅ 像关门一样：气流在一瞬间停止！</text>
+                    <text x="180" y="255" fill="#cbd5e1" font-size="11" text-anchor="middle">就像用剪刀把声音一刀剪断</text>
+                `:`
+                    <!-- Error: Leaking trailing vowel -->
+                    <rect x="235" y="165" width="105" height="30" rx="6" fill="rgba(239,68,68,0.2)" stroke="#ef4444"/>
+                    <text x="287" y="185" fill="#fca5a5" font-size="11" font-weight="bold" text-anchor="middle">+ 多余 "-e" ⛔</text>
+                    <text x="180" y="235" fill="#ef4444" font-size="12" font-weight="bold" text-anchor="middle">⚠️ 错误：末尾多吐出一口气 ("koldt-e")！</text>
+                    <text x="180" y="255" fill="#fca5a5" font-size="11" text-anchor="middle">收尾时闭紧嘴巴，短暂屏住呼吸</text>
+                `}
+
+                <rect x="15" y="15" width="135" height="24" rx="6" fill="#1e293b" stroke="${r}" stroke-width="1.5"/>
+                <text x="82" y="31" fill="${r}" font-size="11.5" font-weight="900" text-anchor="middle">${e?"🧱 瞬间关停":'⛔ 多余 "-e" 尾巴'}</text>
+            </svg>
+        `}function Y(t){const e=t==="clean_cluster",r=e?"#4ade80":"#f87171";return`
+            <svg viewBox="0 0 360 300" width="100%" height="280" style="display:block;" xmlns="http://www.w3.org/2000/svg">
+                <text x="180" y="52" fill="#f8fafc" font-size="12" font-weight="bold" text-anchor="middle">声波图（立刻截断声音）</text>
+
+                <!-- Baseline -->
+                <line x1="30" y1="140" x2="330" y2="140" stroke="#334155" stroke-width="1.5"/>
+
+                <!-- Vowel Wave -->
+                <path d="M 40 140 Q 55 80 70 140 Q 85 200 100 140 Q 115 85 130 140 Q 145 195 160 140" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+                <text x="100" y="165" fill="#38bdf8" font-size="11" font-weight="bold" text-anchor="middle">元音</text>
+
+                <!-- First Consonant Wave -->
+                <path d="M 160 140 Q 175 110 190 140 Q 205 170 220 140 Q 235 120 250 140" fill="none" stroke="#facc15" stroke-width="2.5"/>
+                <text x="205" y="165" fill="#facc15" font-size="11" font-weight="bold" text-anchor="middle">L 音</text>
+
+                ${e?`
+                    <!-- Sudden flatline -->
+                    <line x1="250" y1="140" x2="330" y2="140" stroke="#4ade80" stroke-width="4"/>
+                    <circle cx="250" cy="140" r="5" fill="#4ade80"/>
+                    <text x="290" y="125" fill="#4ade80" font-size="11.5" font-weight="bold" text-anchor="middle">彻底安静 ⏹️</text>
+                    <text x="180" y="235" fill="#4ade80" font-size="12.5" font-weight="bold" text-anchor="middle">像按下开关一样瞬间断音</text>
+                `:`
+                    <!-- Trailing ripple (epenthetic vowel) -->
+                    <path d="M 250 140 Q 270 115 290 140 Q 305 160 320 140" fill="none" stroke="#f87171" stroke-width="2.5" stroke-dasharray="4 2"/>
+                    <text x="290" y="110" fill="#f87171" font-size="11" font-weight="bold" text-anchor="middle">+ 拖尾余音 ⚠️</text>
+                    <text x="180" y="235" fill="#f87171" font-size="12.5" font-weight="bold" text-anchor="middle">多余的尾音拖泥带水留在后面</text>
+                `}
+
+                <rect x="15" y="15" width="135" height="24" rx="6" fill="#1e293b" stroke="${r}" stroke-width="1.5"/>
+                <text x="82" y="31" fill="${r}" font-size="11.5" font-weight="900" text-anchor="middle">${e?"🧱 干净断音":"⛔ 拖泥带水"}</text>
+            </svg>
+        `}function X(t){const e=t==="silent_d";return`
+            <svg viewBox="0 0 360 300" width="100%" height="280" style="display:block;" xmlns="http://www.w3.org/2000/svg">
+                <!-- Head contour -->
+                <path d="M 120 40 Q 190 20 270 45 Q 310 65 315 110 Q 320 145 305 165 Q 295 175 300 205 Q 305 225 290 240 Q 260 255 240 255 Q 210 270 190 290" 
+                      fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+                
+                <!-- Hard palate & Upper Teeth -->
+                <path d="M 170 130 Q 190 85 235 85 L 238 100" fill="none" stroke="#e2e8f0" stroke-width="3"/>
+                <rect x="236" y="85" width="6" height="15" fill="#f8fafc" rx="1.5"/>
+
+                <!-- Lower jaw & teeth -->
+                <path d="M 180 250 Q 220 245 245 210 L 243 195" fill="none" stroke="#64748b" stroke-width="2.5"/>
+                <rect x="240" y="195" width="5" height="13" fill="#cbd5e1" rx="1.5"/>
+
+                ${e?`
+                    <!-- Tongue resting against alveolar ridge on N - and staying there! -->
+                    <path d="M 195 240 Q 210 210 226 140 Q 232 100 238 85 Q 234 110 220 170 Q 210 230 195 240 Z" fill="#c084fc" opacity="0.85"/>
+                    <path d="M 195 240 Q 210 210 226 140 Q 232 100 238 85" fill="none" stroke="#a855f7" stroke-width="2.5"/>
+
+                    <text x="236" y="70" fill="#c084fc" font-size="11" font-weight="bold" text-anchor="middle">舌头停在 N 即可！⏹️</text>
+                    <text x="285" y="180" fill="#f87171" font-size="11.5" font-weight="bold" text-anchor="middle">🚫 这里没有 d 音！</text>
+                    <text x="285" y="198" fill="#cbd5e1" font-size="10" text-anchor="middle">只读 "man" [mænˀ]</text>
+                    <text x="180" y="250" fill="#a855f7" font-size="11.5" font-weight="bold" text-anchor="middle">字母 d 是沉默的乘客（完全不发音）</text>
+                `:`
+                    <!-- Stumt h: Starts directly on V / J without throat friction -->
+                    <path d="M 190 240 Q 215 220 240 200 L 235 225 Q 210 245 190 240 Z" fill="#38bdf8" opacity="0.85"/>
+                    <text x="285" y="165" fill="#38bdf8" font-size="11.5" font-weight="bold" text-anchor="middle">直接从 V 开始读 ➔</text>
+                    <text x="285" y="183" fill="#cbd5e1" font-size="10" text-anchor="middle">完全没有 h 气音</text>
+                    <text x="180" y="250" fill="#38bdf8" font-size="11.5" font-weight="bold" text-anchor="middle">"hvad" 读作 [væð] - 彻底忽略 h！</text>
+                `}
+
+                <rect x="15" y="15" width="142" height="24" rx="6" fill="#1e293b" stroke="#c084fc" stroke-width="1.5"/>
+                <text x="86" y="31" fill="#c084fc" font-size="11.5" font-weight="900" text-anchor="middle">${e?"👻 不发音的 d (mand)":"🌫️ 不发音的 h (hvad)"}</text>
+            </svg>
+        `}function J(t){const e=t==="silent_d";return`
+            <svg viewBox="0 0 360 300" width="100%" height="280" style="display:block;" xmlns="http://www.w3.org/2000/svg">
+                ${e?`
+                    <text x="180" y="52" fill="#94a3b8" font-size="11" font-weight="bold" text-anchor="middle">👀 纸面上写着的字母：</text>
+                    
+                    <!-- Written word: m a n d -->
+                    <g font-size="24" font-weight="900" text-anchor="middle">
+                        <rect x="55" y="65" width="45" height="45" rx="8" fill="#1e293b" stroke="#38bdf8"/>
+                        <text x="77" y="97" fill="#38bdf8">m</text>
+                        <rect x="110" y="65" width="45" height="45" rx="8" fill="#1e293b" stroke="#38bdf8"/>
+                        <text x="132" y="97" fill="#38bdf8">a</text>
+                        <rect x="165" y="65" width="45" height="45" rx="8" fill="#1e293b" stroke="#38bdf8"/>
+                        <text x="187" y="97" fill="#38bdf8">n</text>
+                        
+                        <!-- Silent d crossed out -->
+                        <rect x="220" y="65" width="45" height="45" rx="8" fill="#0f172a" stroke="#64748b" stroke-dasharray="3 3"/>
+                        <text x="242" y="97" fill="#64748b" opacity="0.6">d</text>
+                        <line x1="225" y1="70" x2="260" y2="105" stroke="#ef4444" stroke-width="3"/>
+                        <line x1="225" y1="105" x2="260" y2="70" stroke="#ef4444" stroke-width="3"/>
+                    </g>
+                    <text x="242" y="127" fill="#f87171" font-size="10.5" font-weight="bold" text-anchor="middle">👻 不发音！</text>
+
+                    <text x="180" y="165" fill="#4ade80" font-size="12" font-weight="bold" text-anchor="middle">🗣️ 嘴巴实际读出来的音：</text>
+                    <rect x="75" y="180" width="210" height="45" rx="10" fill="rgba(34,197,94,0.15)" stroke="#4ade80" stroke-width="2"/>
+                    <text x="180" y="210" fill="#4ade80" font-size="22" font-weight="900" text-anchor="middle">[ m æ n ˀ ]</text>
+
+                    <text x="180" y="255" fill="#cbd5e1" font-size="11" text-anchor="middle">✅ 停在 N 即可！绝不要读成 "mand-de" 或 "man-duh"</text>
+                `:`
+                    <text x="180" y="52" fill="#94a3b8" font-size="11" font-weight="bold" text-anchor="middle">👀 纸面上写着的字母：k-a-g-e</text>
+                    
+                    <g font-size="22" font-weight="900" text-anchor="middle">
+                        <rect x="50" y="65" width="45" height="45" rx="8" fill="#1e293b" stroke="#38bdf8"/>
+                        <text x="72" y="97" fill="#38bdf8">k</text>
+                        <rect x="105" y="65" width="45" height="45" rx="8" fill="#1e293b" stroke="#38bdf8"/>
+                        <text x="127" y="97" fill="#38bdf8">a</text>
+                        
+                        <!-- Soft G melting -->
+                        <rect x="160" y="65" width="45" height="45" rx="8" fill="rgba(168,85,247,0.2)" stroke="#c084fc"/>
+                        <text x="182" y="97" fill="#c084fc">g</text>
+                        
+                        <rect x="215" y="65" width="45" height="45" rx="8" fill="#1e293b" stroke="#38bdf8"/>
+                        <text x="237" y="97" fill="#38bdf8">e</text>
+                    </g>
+                    <text x="182" y="127" fill="#c084fc" font-size="10.5" font-weight="bold" text-anchor="middle">融化成 [i]！</text>
+
+                    <text x="180" y="165" fill="#4ade80" font-size="12" font-weight="bold" text-anchor="middle">🗣️ 嘴巴实际读出来的音：</text>
+                    <rect x="75" y="180" width="210" height="45" rx="10" fill="rgba(34,197,94,0.15)" stroke="#4ade80" stroke-width="2"/>
+                    <text x="180" y="210" fill="#4ade80" font-size="22" font-weight="900" text-anchor="middle">[ k æ ː ɪ ]</text>
+
+                    <text x="180" y="255" fill="#cbd5e1" font-size="11" text-anchor="middle">✅ g 融化成柔和元音 - 绝不要发出喉咙里的硬“哥 (ge)”！</text>
+                `}
+
+                <rect x="15" y="15" width="142" height="24" rx="6" fill="#1e293b" stroke="#c084fc" stroke-width="1.5"/>
+                <text x="86" y="31" fill="#c084fc" font-size="11.5" font-weight="900" text-anchor="middle">${e?"👻 拼写与发音对比":"🌫️ g 融化成元音"}</text>
+            </svg>
+        `}function p(){b.innerHTML="",b.appendChild(M),y(!0);const t=k()==="da",e=N.find(s=>s.id===v)||N[0],r=q[v],n=R(v,h),i=document.createElement("div");i.className="vlk-top-bar",i.innerHTML=`
+            <div style="display:flex; gap:0.65rem; flex-wrap:wrap; align-items:center;">
+                <button type="button" class="vlk-back-btn vlk-back-btn-primary" id="vlk-btn-back-main">
+                    ${t?"← Tilbage til forsiden (返回主页)":"← 返回主页"}
+                </button>
+                <button type="button" class="vlk-back-btn" id="vlk-btn-back-mss">
+                    ${t?"🌍 Mit sprog sammenlignet (母语对比)":"🌍 母语对比"}
+                </button>
+                <button type="button" class="vlk-back-btn" id="vlk-btn-all-hw" style="border-color:#fde68a; color:#fde68a;">
+                    ${t?"📚 Vis alle lektie-links (全套作业链接)":"📚 查看全部练习链接"}
+                </button>
+            </div>
+            <div class="vlk-badge-top">
+                <span>🇨🇳</span> <span>专为中文母语者定制 • 难点发音突破</span>
+            </div>
+        `,i.querySelector("#vlk-btn-back-main").onclick=E,i.querySelector("#vlk-btn-back-mss").onclick=j,i.querySelector("#vlk-btn-all-hw").onclick=G,b.appendChild(i);const c=document.createElement("div");c.className="vlk-nav-grid",N.forEach(s=>{const l=document.createElement("div");l.className=`vlk-mod-card ${s.id===v?"active":""}`,l.innerHTML=`
+                <span class="vlk-mod-badge">${s.badge}</span>
+                ${t?`<div class="vlk-mod-title-da">${s.titleDa}</div>`:""}
+                <div class="vlk-mod-title-zh" style="${t?"":"font-size:0.95rem; font-weight:800; color:#ffffff; margin-top:0.2rem;"}">${s.titleZh}</div>
+            `,l.onclick=()=>{v!==s.id&&(v=s.id,u=q[s.id].defaultTarget,m=0,L=0,f=0,y(),p())},c.appendChild(l)}),b.appendChild(c);const o=document.createElement("div");o.className="vlk-hero",o.innerHTML=`
+            <div class="vlk-hero-title">
+                <span>${e.heroTitleZh}</span>
+            </div>
+            <div class="vlk-hero-sub">${e.heroSubZh}</div>
+            <div class="vlk-hero-focus" style="font-size:0.88rem; color:#cbd5e1; margin-bottom:1.25rem; background:rgba(15,23,42,0.5); padding:0.65rem 0.9rem; border-radius:10px; border-left:3px solid #60a5fa;">
+                ${t?`<strong>Dansk pædagogisk fokus:</strong> ${e.descDa}<div style="margin-top:0.35rem; color:#93c5fd;">${e.descZh}</div>`:`<strong>核心发音要点：</strong> ${e.descZh}`}
+            </div>
+
+            <!-- Direct Homework URL strip -->
+            <div class="vlk-url-strip">
+                <div class="vlk-url-text-wrap">
+                    <span style="color:#38bdf8; font-weight:900;">${t?"🔗 Direkte lektie-URL:":"🔗 本页直达练习链接："}</span>
+                    <span class="vlk-url-code">${n}</span>
+                </div>
+                <button type="button" class="vlk-copy-btn" id="vlk-copy-hero-url">
+                    ${t?"📋 Kopier lektie-link":"📋 复制练习链接"}
+                </button>
+            </div>
+
+            <!-- Tabs Nav -->
+            <div class="vlk-tabs-nav">
+                <button type="button" class="vlk-tab-btn ${h==="principles"?"active":""}" id="tab-btn-principles">
+                    <span>👄</span>
+                    <span>${t?"1. 口型与发音要诀 Mundstilling & princip":"1. 口型与发音要诀"}</span>
+                </button>
+                <button type="button" class="vlk-tab-btn ${h==="pairs"?"active":""}" id="tab-btn-pairs">
+                    <span>🎧</span>
+                    <span>${t?`2. 极小对立体辨音 Minimale Par (${r.minimalPairs.length} 组)`:`2. 极小对立体辨音（${r.minimalPairs.length} 组）`}</span>
+                </button>
+                <button type="button" class="vlk-tab-btn ${h==="speech"?"active":""}" id="tab-btn-speech">
+                    <span>🎙️</span>
+                    <span>${t?`3. 麦克风跟读实战 Mikrofontræning (${r.speechExercises.length} 题)`:`3. 麦克风跟读实战（${r.speechExercises.length} 题）`}</span>
+                </button>
+            </div>
+        `,o.querySelector("#vlk-copy-hero-url").onclick=()=>{$(n,t?`${e.titleDa} (${h})`:e.titleZh)},o.querySelector("#tab-btn-principles").onclick=()=>{h="principles",y(),p()},o.querySelector("#tab-btn-pairs").onclick=()=>{h="pairs",y(),p()},o.querySelector("#tab-btn-speech").onclick=()=>{h="speech",y(),p()},b.appendChild(o);const a=document.createElement("div");h==="principles"?ee(a,r):h==="pairs"?te(a,r):h==="speech"&&re(a,r),b.appendChild(a);const d=document.createElement("div");d.className="vlk-bottom-bar",d.innerHTML=`
+            <div style="display:flex; gap:0.65rem; flex-wrap:wrap; align-items:center;">
+                <button type="button" class="vlk-back-btn vlk-back-btn-primary" id="vlk-btn-bottom-main">
+                    ${t?"← Tilbage til forsiden (返回主页)":"← 返回主页"}
+                </button>
+                <button type="button" class="vlk-back-btn" id="vlk-btn-bottom-mss">
+                    ${t?"🌍 Tilbage til Mit sprog sammenlignet (返回母语对比) ➔":"🌍 返回母语对比 ➔"}
+                </button>
+            </div>
+            <button type="button" class="vlk-copy-btn" id="vlk-btn-bottom-copy" style="font-size:0.86rem; padding:0.55rem 1rem;">
+                ${t?"📋 Kopier dette lektie-link":"📋 复制本页练习链接"}
+            </button>
+        `,d.querySelector("#vlk-btn-bottom-main").onclick=E,d.querySelector("#vlk-btn-bottom-mss").onclick=j,d.querySelector("#vlk-btn-bottom-copy").onclick=()=>{$(n,t?`${e.titleDa} (${h})`:e.titleZh)},b.appendChild(d)}function ee(t,e){const r=document.createElement("div");r.className="vlk-sub-controls",r.innerHTML=`<span class="vlk-sub-label">${e.subControls.labelZh}</span>`,e.subControls.options.forEach(l=>{const g=document.createElement("button");g.type="button";const x=u===l.id;g.className=`vlk-sub-btn ${x?l.activeClass:""}`,g.innerHTML=`<span>${l.label}</span> <span style="font-size:0.75rem; opacity:0.8;">${l.sub}</span>`,g.onclick=()=>{u=l.id,p()},r.appendChild(g)}),t.appendChild(r);const n=document.createElement("div");n.className="vlk-diagram-grid";const i=e.diagCard1(u),c=document.createElement("div");c.className="vlk-diagram-card",c.innerHTML=`
+            <div class="vlk-diagram-header">
+                <div class="vlk-diagram-title">${i.title}</div>
+                <div class="vlk-diagram-tag" style="${i.tagStyle}">${i.tag}</div>
+            </div>
+            <div class="vlk-svg-wrapper">${i.svg}</div>
+            <div class="vlk-diagram-notes">${i.notes}</div>
+        `,n.appendChild(c);const o=e.diagCard2(u),a=document.createElement("div");a.className="vlk-diagram-card",a.innerHTML=`
+            <div class="vlk-diagram-header">
+                <div class="vlk-diagram-title">${o.title}</div>
+                <div class="vlk-diagram-tag" style="${o.tagStyle}">${o.tag}</div>
+            </div>
+            <div class="vlk-svg-wrapper">${o.svg}</div>
+            <div class="vlk-diagram-notes">${o.notes}</div>
+        `,n.appendChild(a),t.appendChild(n);const d=document.createElement("div");d.className="vlk-pinch-card",d.innerHTML=e.pinchCardHtml,t.appendChild(d);const s=document.createElement("div");s.className="vlk-bilingual-card",s.innerHTML=e.bilingualGuideHtml,t.appendChild(s)}function te(t,e){const r=e.minimalPairs,n=r[m];typeof n._targetSound>"u"&&(n._targetSound=Math.random()<.5?"l":"n");const i=document.createElement("div");i.className="vlk-quiz-container";const c=n._targetSound==="l"?n.l:n.n;i.innerHTML=`
+            <div class="vlk-quiz-progress">
+                <span>第 ${m+1} 组，共 ${r.length} 组</span>
+                <span class="vlk-quiz-score-pill">得分: ${L} / ${r.length}</span>
+            </div>
+
+            <div style="font-size:1.1rem; color:#cbd5e1; margin-bottom:0.25rem;">
+                点击下方按钮聆听丹麦语示范发音，并选择你听到的单词：
+            </div>
+
+            <button type="button" class="vlk-listen-btn-big" id="vlk-play-target">
+                <span>🔊</span>
+                <span>${k()==="da"?"播放发音 (Lyt)":"播放发音"}</span>
+            </button>
+
+            <div class="vlk-quiz-options">
+                <button type="button" class="vlk-pair-choice-btn" id="choice-btn-l">
+                    <div class="vlk-pair-word" style="color:#38bdf8;">${n.l}</div>
+                    <div class="vlk-pair-meaning">${n.meanL_zh}</div>
+                    <div style="font-size:0.75rem; color:#64748b; margin-top:0.35rem;">例: "${n.contextL}"</div>
+                </button>
+                <button type="button" class="vlk-pair-choice-btn" id="choice-btn-n">
+                    <div class="vlk-pair-word" style="color:#f472b6;">${n.n}</div>
+                    <div class="vlk-pair-meaning">${n.meanN_zh}</div>
+                    <div style="font-size:0.75rem; color:#64748b; margin-top:0.35rem;">例: "${n.contextN}"</div>
+                </button>
+            </div>
+
+            <div class="vlk-quiz-feedback" id="vlk-quiz-fb"></div>
+
+            <div class="vlk-speech-nav-row" style="margin-top:2rem;">
+                <button type="button" class="vlk-nav-step-btn" id="prev-pair" ${m===0?"disabled":""}>
+                    ← 上一组
+                </button>
+                <button type="button" class="vlk-nav-step-btn" id="next-pair">
+                    ${m===r.length-1?"重新开始":"下一组 →"}
+                </button>
+            </div>
+        `,i.querySelector("#vlk-play-target").onclick=()=>{D(c,.8)};const o=i.querySelector("#vlk-quiz-fb"),a=i.querySelector("#choice-btn-l"),d=i.querySelector("#choice-btn-n");function s(l){a.disabled=!0,d.disabled=!0,l===n._targetSound?(L++,o.style.display="block",o.style.background="rgba(34,197,94,0.2)",o.style.color="#4ade80",o.style.border="1px solid rgba(34,197,94,0.4)",o.innerHTML=`🎉 <strong>完全正确！</strong> 听到的单词是 <em>"${c}"</em>！`):(o.style.display="block",o.style.background="rgba(239,68,68,0.2)",o.style.color="#f87171",o.style.border="1px solid rgba(239,68,68,0.4)",o.innerHTML=`❌ <strong>很遗憾！</strong> 正确答案其实是 <em>"${c}"</em>。再仔细听一遍感受区别！`),D(c,.75)}a.onclick=()=>s("l"),d.onclick=()=>s("n"),i.querySelector("#prev-pair").onclick=()=>{m>0&&(m--,p())},i.querySelector("#next-pair").onclick=()=>{m<r.length-1?m++:(m=0,L=0),p()},t.appendChild(i)}function re(t,e){const r=e.speechExercises,n=r[f],i=document.createElement("div");i.className="vlk-speech-card";const c=n.text.split(" ").map(l=>{const g=l.toLowerCase().replace(/[.,\/#!$%\^&\*;:{}=\-_`~()?]/g,"");return n.targetWords.some(T=>T.toLowerCase()===g)?`<span class="vlk-target-word word-primary">${l}</span>`:`<span>${l}</span>`}).join(" ");i.innerHTML=`
+            <div class="vlk-speech-meta-bar">
+                <span>第 ${f+1} 题，共 ${r.length} 题</span>
+                <span class="vlk-target-word word-primary" style="font-weight:bold; font-size:0.78rem;">
+                    重点突破训练
+                </span>
+            </div>
+
+            <div class="vlk-speech-prompt">${c}</div>
+            <div class="vlk-speech-sub">大声朗读上方完整句子，注意高亮标出的发音重点！</div>
+
+            ${S>0?`
+                <div class="vlk-streak-pill">
+                    <span>🔥</span>
+                    <span>连续 ${S} 题发音标准！</span>
+                </div>
+            `:""}
+
+            <div class="vlk-mic-row">
+                <button type="button" class="vlk-listen-model-btn" id="vlk-speech-listen">
+                    <span>🔊 听示范发音</span>
+                </button>
+                <button type="button" class="vlk-mic-btn" id="vlk-speech-mic" title="点击开始麦克风录音">
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
+                        <path d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3z"/>
+                        <path d="M17 11c0 2.76-2.24 5-5 5s-5-2.24-5-5H5c0 3.53 2.61 6.43 6 6.92V21h2v-3.08c3.39-.49 6-3.39 6-6.92h-2z"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="vlk-speech-status" id="vlk-mic-status">
+                点击红色麦克风，大声清晰朗读整句
+            </div>
+
+            <div class="vlk-speech-feedback-box" id="vlk-speech-fb"></div>
+
+            <div style="background:rgba(30,41,59,0.7); border-radius:12px; padding:0.85rem 1rem; margin-top:1.2rem; font-size:0.86rem; color:#cbd5e1; text-align:left;">
+                <strong style="color:#fde68a;">发音要领指导：</strong> ${n.hintZh}
+                ${k()==="da"?`<br><span style="font-size:0.82rem; color:#94a3b8; display:inline-block; margin-top:0.3rem;">Dansk: ${n.hintDa}</span>`:""}
+            </div>
+
+            <div class="vlk-speech-nav-row">
+                <button type="button" class="vlk-nav-step-btn" id="prev-speech" ${f===0?"disabled":""}>
+                    ← 上一题
+                </button>
+                <button type="button" class="vlk-nav-step-btn" id="next-speech">
+                    ${f===r.length-1?"完成训练":"下一题 →"}
+                </button>
+            </div>
+        `,i.querySelector("#vlk-speech-listen").onclick=()=>{D(n.text,.85)};const o=i.querySelector("#vlk-speech-mic"),a=i.querySelector("#vlk-mic-status"),d=i.querySelector("#vlk-speech-fb"),s=window.SpeechRecognition||window.webkitSpeechRecognition;if(!s)a.textContent="您的浏览器不支持实时语音识别（请使用 Chrome 或 Safari）。",o.style.opacity="0.5",o.style.cursor="not-allowed";else{const l=new s;l.lang="da-DK",l.continuous=!1,l.interimResults=!1,o.onclick=()=>{if(w){l.stop();return}try{l.start(),w=!0,o.classList.add("listening"),a.textContent="🎙️ 正在倾听，请朗读...",a.style.color="#4ade80",d.style.display="none"}catch(g){console.error("Recognition start error:",g)}},l.onresult=g=>{w=!1,o.classList.remove("listening");const x=g.results[0][0].transcript.trim(),T=Math.round(g.results[0][0].confidence*100);a.textContent=`识别完毕：你读的是 "${x}"`,a.style.color="#93c5fd";const ne=x.toLowerCase().split(/\s+/).map(Z=>Z.replace(/[.,\/#!$%\^&\*;:{}=\-_`~()?]/g,"")),ie=n.targetWords.filter(Z=>ne.includes(Z.toLowerCase())).length===n.targetWords.length;d.style.display="block",ie?(S++,d.style.borderLeftColor="#22c55e",d.innerHTML=`
+                        <div style="font-weight:bold; color:#4ade80; font-size:1.05rem; margin-bottom:0.3rem;">
+                            🌟 太棒了！发音完全精准！
+                        </div>
+                        <div style="font-size:0.88rem; color:#cbd5e1;">
+                            您成功读出了核心目标发音词：<strong>${n.targetWords.join(", ")}</strong>。<br>
+                            识别置信度：${T}%。继续保持这个口腔发音位置！
+                        </div>
+                    `):(S=0,d.style.borderLeftColor="#ef4444",d.innerHTML=`
+                        <div style="font-weight:bold; color:#f87171; font-size:1.05rem; margin-bottom:0.3rem;">
+                            ⚠️ 需要微调发音细节
+                        </div>
+                        <div style="font-size:0.88rem; color:#cbd5e1; line-height:1.5;">
+                            目标词：<strong>${n.targetWords.join(", ")}</strong><br>
+                            您读的是：<em>"${x}"</em><br>
+                            <span style="color:#fde047;">诊断点：</span>${n.hintZh}
+                        </div>
+                    `)},l.onerror=g=>{w=!1,o.classList.remove("listening"),a.textContent="未检测到有效声音，请允许麦克风权限后重试。",a.style.color="#94a3b8"},l.onend=()=>{w=!1,o.classList.remove("listening")}}i.querySelector("#prev-speech").onclick=()=>{f>0&&(f--,p())},i.querySelector("#next-speech").onclick=()=>{f<r.length-1?f++:f=0,p()},t.appendChild(i)}p(),H.appendChild(b)}export{le as renderVanskeligeLydeKinesiskView};

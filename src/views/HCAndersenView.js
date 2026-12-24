@@ -7,7 +7,7 @@ import { renderKlodsHansFinaleActivities } from '../components/KlodsHansFinaleAc
 import { renderGrantraeetReflectionPanel } from '../components/GrantraeetReflectionPanel.js';
 import { renderBazyliszekReflectionPanel } from '../components/BazyliszekReflectionPanel.js';
 import { renderLechCzechRusReflectionPanel } from '../components/LechCzechRusReflectionPanel.js';
-import { createSentence1VisualLab, SENTENCE_1_VISUAL_NODES, SCENE_2_VISUAL_NODES, SCENE_3_VISUAL_NODES, findVisualNodeForBrotherToken, findSentence2NodeByToken, findDel1VisualNodeByToken, findDel2VisualNodeByToken, findDel3VisualNodeByToken } from '../components/KlodsHansVisualSentence1Lab.js';
+import { createSentence1VisualLab, SENTENCE_1_VISUAL_NODES, SCENE_2_VISUAL_NODES, SCENE_3_VISUAL_NODES, findVisualNodeForBrotherToken, findSentence2NodeByToken, findDel1VisualNodeByToken, findDel2VisualNodeByToken, findDel3VisualNodeByToken, findKlodsHansA1VisualNode } from '../components/KlodsHansVisualSentence1Lab.js';
 import { GRANTRAEET_VISUAL_NODES, findGrantraeetVisualNode } from '../components/GrantraeetVisualLab.js';
 import { SMOK_WAWELSKI_VISUAL_NODES, findSmokWawelskiVisualNode } from '../components/SmokWawelskiVisualLab.js';
 import { BAZYLISZEK_VISUAL_NODES, findBazyliszekVisualNode } from '../components/BazyliszekVisualLab.js';
@@ -3245,13 +3245,15 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                             const isLechCzechRusStoryActive = activeStoryId === 'lech_czech_rus';
                             const isCustomVisualOnly = isGrantraeetStory || isSmokStoryActive || isBazyliszekStoryActive || isLechCzechRusStoryActive;
                             const isKlodsHansDel1 = activeStoryId === 'klods_hans' && sectionIndex === 0;
-                            const isKlodsHansA1Del1 = isKlodsHansDel1 && klodsHansDel1Level === 'a1';
-                            const brotherNode = isCustomVisualOnly ? null : findVisualNodeForBrotherToken(token);
-                            const del1Node = (!isCustomVisualOnly && isKlodsHansDel1 && (isKlodsHansA1Del1 ? (i >= 0 && i <= 8) : (i >= 1 && i <= 8)))
-                                ? findDel1VisualNodeByToken(i, token, isKlodsHansA1Del1 ? 'a1' : 'a2')
-                                : null;
-                            const del2Node = (!isCustomVisualOnly && sectionIndex === 1) ? findDel2VisualNodeByToken(token) : null;
-                            const del3Node = (!isCustomVisualOnly && activeStoryId === 'klods_hans' && sectionIndex === 2) ? findDel3VisualNodeByToken(token) : null;
+                            const isKlodsHansA1Any = activeStoryId === 'klods_hans' && klodsHansDel1Level === 'a1' && sectionIndex >= 0 && sectionIndex <= 2;
+                            const brotherNode = (isCustomVisualOnly || isKlodsHansA1Any) ? null : findVisualNodeForBrotherToken(token);
+                            const del1Node = isKlodsHansA1Any
+                                ? findKlodsHansA1VisualNode(sectionIndex, i, token)
+                                : ((!isCustomVisualOnly && isKlodsHansDel1 && i >= 1 && i <= 8)
+                                    ? findDel1VisualNodeByToken(i, token, 'a2')
+                                    : null);
+                            const del2Node = (!isCustomVisualOnly && !isKlodsHansA1Any && sectionIndex === 1) ? findDel2VisualNodeByToken(token) : null;
+                            const del3Node = (!isCustomVisualOnly && !isKlodsHansA1Any && activeStoryId === 'klods_hans' && sectionIndex === 2) ? findDel3VisualNodeByToken(token) : null;
                             const grNode = isGrantraeetStory
                                 ? findGrantraeetVisualNode(sectionIndex, token, i, tokenIdx)
                                 : (isLechCzechRusStoryActive
@@ -3259,7 +3261,9 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                                     : (isBazyliszekStoryActive
                                         ? findBazyliszekVisualNode(sectionIndex, token, i)
                                         : (isSmokStoryActive ? findSmokWawelskiVisualNode(sectionIndex, token, i) : null)));
-                            const hasKlodsHansDel1Node = isKlodsHansDel1 && (isKlodsHansA1Del1 ? Boolean(brotherNode || del1Node) : (i === 0 || Boolean(brotherNode || del1Node)));
+                            const hasKlodsHansDel1Node = isKlodsHansA1Any
+                                ? Boolean(del1Node)
+                                : (isKlodsHansDel1 && (i === 0 || Boolean(brotherNode || del1Node)));
                             const isKlodsHansStory = activeStoryId === 'klods_hans';
                             const hasKlodsHansVisualNode = hasKlodsHansDel1Node || Boolean(del2Node || del3Node || brotherNode);
                             if ((isCustomVisualOnly && !grNode) || (isKlodsHansStory && !hasKlodsHansVisualNode)) {
@@ -3628,6 +3632,15 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     guideLink.rel = 'noopener';
                     guideLink.title = 'Åbn underviservejledningen i en ny fane';
                     guideLink.innerHTML = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Til underviseren</span>`;
+                    stageControlRow.appendChild(guideLink);
+                } else if (story?.id === 'smok_wawelski' && index === 0) {
+                    const guideLink = document.createElement('a');
+                    guideLink.className = 'hc-pins-toggle-btn hc-teacher-guide-link';
+                    guideLink.href = 'smok_wawelski_vejledning.html';
+                    guideLink.target = '_blank';
+                    guideLink.rel = 'noopener';
+                    guideLink.title = 'Åbn brugervejledningen til Smok Wawelski i en ny fane';
+                    guideLink.innerHTML = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Brugervejledning</span>`;
                     stageControlRow.appendChild(guideLink);
                 }
                 card.appendChild(stageControlRow);

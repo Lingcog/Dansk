@@ -294,7 +294,7 @@ export function renderPolskHubView(container, navigateFn) {
         topbar.innerHTML = `
             <div class="plh-left">
                 <button type="button" class="plh-btn-ghost" id="plh-back">
-                    ${SVG_BACK}<span>${supportDa ? 'Tilbage til Dansk-appen' : 'Powrót do wersji duńskiej'}</span>
+                    ${SVG_BACK}<span>${supportDa ? 'Tilbage til dansk-appen' : 'Powrót do wersji duńskiej'}</span>
                 </button>
                 <span class="plh-dir-pill" title="Dansk til polsk">
                     ${SVG_DK_FLAG}<span>→</span>${SVG_PL_FLAG}

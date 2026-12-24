@@ -622,7 +622,7 @@ export function renderPolskGrammatikSansningView(container, navigateFn, extraDat
             const ordBtn = document.createElement('button');
             ordBtn.type = 'button';
             ordBtn.className = 'pls-btn-ghost';
-            ordBtn.innerHTML = `<span>${supportDa ? 'Ord og min sansning (Polsk) →' : 'Słowa i zmysły (PL) →'}</span>`;
+            ordBtn.innerHTML = `<span>${supportDa ? 'Ord og min sansning (polsk) →' : 'Słowa i zmysły (PL) →'}</span>`;
             ordBtn.onclick = () => navigateFn('polsk_ord_sansning');
             leftBtns.appendChild(ordBtn);
 

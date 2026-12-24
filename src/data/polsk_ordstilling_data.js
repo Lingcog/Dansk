@@ -250,7 +250,7 @@ export const POLSK_SYNTAX_TRACKS = [
         num: 2,
         shortDa: 'Kendt -> Nyt',
         shortPl: 'Znane -> Nowe',
-        titleDa: 'Kendt -> Nyt (Polsk uden "en / den")',
+        titleDa: 'Kendt -> nyt (polsk uden "en / den")',
         titlePl: 'Znane -> Nowe (Polski bez rodzajników)',
         hvorforDa: 'Uden kendeord ("en/den") bruger polsk rækkefølgen som projektør: det kendte står først, og det nye ("en bog", "en kat") står til sidst.',
         hvorforPl: 'W języku polskim brak rodzajników zastępuje szyk zdania: to, co znane (określone), stoi na początku, a nowa informacja (nieokreślona) na końcu.',

@@ -129,7 +129,7 @@ const SVG_ZOOM_IN = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none"
 const SVG_ZOOM_OUT = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="8" y1="11" x2="14" y2="11"/></svg>`;
 
 const TAB_FALLBACK_LABELS = {
-    intro: { da: 'Intro · Dansk vs. polsk', pl: 'Intro · Duński vs. polski' },
+    intro: { da: 'Intro · dansk vs. polsk', pl: 'Intro · duński vs. polski' },
     'bane-1': { da: '1. Ingen V2', pl: '1. Bez V2' },
     'bane-2': { da: '2. Kendt → Nyt', pl: '2. Znane → Nowe' },
     'bane-3': { da: '3. Nægtelse (nie)', pl: '3. Przeczenie (nie)' },

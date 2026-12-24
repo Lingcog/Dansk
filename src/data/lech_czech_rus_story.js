@@ -6,7 +6,7 @@
 export const lechCzechRusStory = {
     "id": "lech_czech_rus",
     "title": "Lech, Czech i Rus",
-    "titleEn": "Lech, Czech og Rus (Polsk · B2–C1 · 3 dele)",
+    "titleEn": "Lech, Czech og Rus (polsk · B2-C1 · 3 dele)",
     "icon": "",
     "level": "Polsk (B2–C1)",
     "readingTime": "10 min",

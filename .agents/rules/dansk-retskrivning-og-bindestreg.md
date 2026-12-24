@@ -5,6 +5,7 @@ Disse regler gælder altid i al dansk UI-tekst, overskrifter, faner, knapper, ko
 1. **Stort begyndelsesbogstav (dansk retskrivning, aldrig engelsk Title Case):**
    - Kun det **første ord** i en sætning, overskrift, knap, fane eller label samt **egennavne** (fx `Danmark`, `Kraków`, `Klods-Hans`, `WSJP`) skrives med stort begyndelsesbogstav.
    - Skriv **aldrig** ord med stort efter `og`, `&`, `,`, `/` eller `-`.
+   - **Sprognavne på dansk:** Alle danske navne for sprog (`dansk`, `polsk`, `engelsk`, `tysk`, `svensk`, `norsk`, osv.) skrives **altid med lille begyndelsesbogstav**, undtagen når ordet står allerførst i en sætning/overskrift (fx `Dansk → polsk`, `Intro · dansk vs. polsk`, `Ord og min sansning (polsk)`, `Ordstilling & sætningsbygning - polsk`).
    - Eksempler:
      - Rigtigt: `Ordstilling & sætningsbygning`, `Præfikser & projektøren`, `Køn, mængde & tælling`, `Polsk ordstilling - fra dansk V2 til polsk flow`.
      - Forkert: `Ordstilling & Sætningsbygning`, `Præfikser & Projektøren`, `Køn, Mængde & Tælling`.

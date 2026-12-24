@@ -6,7 +6,7 @@
 export const bazyliszekStory = {
     "id": "bazyliszek",
     "title": "Bazyliszek",
-    "titleEn": "Basilisken i Warszawa (Polsk · 3 dele)",
+    "titleEn": "Basilisken i Warszawa (polsk · 3 dele)",
     "icon": "",
     "level": "Polsk (B1)",
     "readingTime": "9 min",

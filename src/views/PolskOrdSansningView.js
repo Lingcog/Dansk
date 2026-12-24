@@ -1727,7 +1727,7 @@ export function renderPolskOrdSansningView(container, navigateFn, extraData = {}
         gramPill.type = 'button';
         gramPill.className = 'pos-sister-pill';
         gramPill.textContent = supportDa
-            ? 'Grammatik og min sansning (Polsk)'
+            ? 'Grammatik og min sansning (polsk)'
             : 'Gramatyka i zmysły (Polski)';
         gramPill.onclick = () => navigateFn('polsk_grammatik_sansning');
         sisterGroup.appendChild(gramPill);
@@ -1736,7 +1736,7 @@ export function renderPolskOrdSansningView(container, navigateFn, extraData = {}
         ordPill.type = 'button';
         ordPill.className = 'pos-sister-pill is-active';
         ordPill.textContent = supportDa
-            ? 'Ord og min sansning (Polsk)'
+            ? 'Ord og min sansning (polsk)'
             : 'Słowa i zmysły (Polski)';
         sisterGroup.appendChild(ordPill);
 

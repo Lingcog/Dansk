@@ -6,7 +6,7 @@
 export const smokWawelskiStory = {
     "id": "smok_wawelski",
     "title": "Smok Wawelski",
-    "titleEn": "Dragen fra Wawel (Polsk · 3 dele)",
+    "titleEn": "Dragen fra Wawel (polsk · 3 dele)",
     "icon": "",
     "level": "Polsk (A2)",
     "readingTime": "9 min",

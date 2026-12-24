@@ -665,7 +665,7 @@ export function renderPolskGrammatikSansningView(container, navigateFn, extraDat
         hero.className = 'pls-hero';
         hero.innerHTML = `
             <div class="pls-kicker">POLSK · 6 HOVEDFLADER · ${doneCount} / ${totalStations} STATIONER</div>
-            <h1>${supportDa ? 'Grammatik og min sansning af verden - Polsk' : 'Gramatyka i moje zmysły - Polski'}</h1>
+            <h1>${supportDa ? 'Grammatik og min sansning af verden - polsk' : 'Gramatyka i moje zmysły - polski'}</h1>
             <p>${supportDa
                 ? 'Mærk hvordan polsk grammatik giver mening i rum, bevægelse og roller - fra køn, magnet-pakker og kasus til aspekt (film vs. foto), lokativ og nuancer. Et kognitivt supplement til de tre polske eventyr.'
                 : 'Poczuj sens polskiej gramatyki w przestrzeni, ruchu i rolach - od rodzaju i przypadków po aspekt, miejscownik i niuanse.'}</p>

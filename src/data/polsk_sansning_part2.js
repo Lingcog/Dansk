@@ -1395,7 +1395,7 @@ export const POLSK_SANSNING_REALMS_PART2 = [
         ],
         bridgeLines: [
           'Informations-flow, kendte præmisser, modstand, tidsgrænser samt dobbelt nægtelse og który binder nu dine tanker sammen på polsk.',
-          'Du har gennemført alle 6 hovedflader i Grammatik og min sansning af verden - Polsk.'
+          'Du har gennemført alle 6 hovedflader i Grammatik og min sansning af verden - polsk.'
         ],
         isEnding: true
       }

@@ -296,13 +296,13 @@ export function renderPolskHubView(container, navigateFn) {
                 <button type="button" class="plh-btn-ghost" id="plh-back">
                     ${SVG_BACK}<span>${supportDa ? 'Tilbage til Dansk-appen' : 'Powrót do wersji duńskiej'}</span>
                 </button>
-                <span class="plh-dir-pill" title="Dansk til Polsk">
+                <span class="plh-dir-pill" title="Dansk til polsk">
                     ${SVG_DK_FLAG}<span>→</span>${SVG_PL_FLAG}
-                    <span>${supportDa ? 'Dansk → Polsk' : 'Duński → Polski'}</span>
+                    <span>${supportDa ? 'Dansk → polsk' : 'Duński → polski'}</span>
                 </span>
             </div>
             <button type="button" class="plh-support-btn ${supportDa ? 'is-on' : ''}" id="plh-support">
-                ${SVG_GLOBE}<span>${supportDa ? 'Dansk støtte: Til' : 'Tylko po polsku'}</span>
+                ${SVG_GLOBE}<span>${supportDa ? 'Dansk støtte: til' : 'Tylko po polsku'}</span>
             </button>
         `;
         topbar.querySelector('#plh-back').onclick = () => navigateFn('main');
@@ -374,7 +374,7 @@ export function renderPolskHubView(container, navigateFn) {
                 <div class="plh-icon-box">${SVG_GRAMMAR}</div>
                 <span class="plh-stat-pill">${supportDa ? '6 flader · 32 stationer · 160 opgaver' : '6 obszarów · 32 stacje · 160 zadań'}</span>
             </div>
-            <h2 class="plh-card-title">${supportDa ? 'Grammatik og min sansning af verden - Polsk' : 'Gramatyka i moje zmysły - Polski'}</h2>
+            <h2 class="plh-card-title">${supportDa ? 'Grammatik og min sansning af verden - polsk' : 'Gramatyka i moje zmysły - polski'}</h2>
             <div class="plh-card-cta"><span>${supportDa ? 'Åbn grammatikfladen' : 'Otwórz gramatykę'}</span>${SVG_ARROW}</div>
         `;
         gramCard.onclick = () => navigateFn('polsk_grammatik_sansning');
@@ -387,7 +387,7 @@ export function renderPolskHubView(container, navigateFn) {
                 <div class="plh-icon-box">${SVG_WORDS}</div>
                 <span class="plh-stat-pill">${supportDa ? 'Trin 1–3 · 60 verber · Præfikser · WSJP' : 'Etap 1–3 · 60 słów · Przedrostki · WSJP'}</span>
             </div>
-            <h2 class="plh-card-title">${supportDa ? 'Ord og min sansning af verden - Polsk' : 'Słowa i moje zmysły - Polski'}</h2>
+            <h2 class="plh-card-title">${supportDa ? 'Ord og min sansning af verden - polsk' : 'Słowa i moje zmysły - polski'}</h2>
             <div class="plh-card-cta"><span>${supportDa ? 'Åbn ordfladen' : 'Otwórz słowa i przedrostki'}</span>${SVG_ARROW}</div>
         `;
         ordCard.onclick = () => navigateFn('polsk_ord_sansning');
@@ -401,7 +401,7 @@ export function renderPolskHubView(container, navigateFn) {
                 <div class="plh-icon-box">${SVG_BLOCKS}</div>
                 <span class="plh-stat-pill">${supportDa ? 'Intro · 6 brik-baner · Zoom ind & ud' : 'Wstęp · 6 tras · Zbliżenie części zdania'}</span>
             </div>
-            <h2 class="plh-card-title">${supportDa ? 'Ordstilling & sætningsbygning - Polsk' : 'Szyk zdania i budowa zdań - Polski'}</h2>
+            <h2 class="plh-card-title">${supportDa ? 'Ordstilling & sætningsbygning - polsk' : 'Szyk zdania i budowa zdań - polski'}</h2>
             <div class="plh-card-cta"><span>${supportDa ? 'Åbn ordstillingsfladen' : 'Otwórz szyk zdania'}</span>${SVG_ARROW}</div>
         `;
         syntaxCard.onclick = () => navigateFn('polsk_ordstilling');

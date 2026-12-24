@@ -418,17 +418,14 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
         const grid = document.createElement('div');
         grid.className = 'hc-stories-grid';
 
-        const orderedStories = [...availableStories].sort((a, b) => {
-            if (a.id === 'grantraeet') return -1;
-            if (b.id === 'grantraeet') return 1;
-            if (a.id === 'smok_wawelski') return -1;
-            if (b.id === 'smok_wawelski') return 1;
-            if (a.id === 'bazyliszek') return -1;
-            if (b.id === 'bazyliszek') return 1;
-            if (a.id === 'lech_czech_rus') return -1;
-            if (b.id === 'lech_czech_rus') return 1;
-            return 0;
-        });
+        // Vis kun danske H.C. Andersen-eventyr i oversigten (de 3 polske eventyr åbnes fra polsk_hub)
+        const orderedStories = availableStories
+            .filter(s => !POLISH_STORY_IDS.includes(s.id))
+            .sort((a, b) => {
+                if (a.id === 'grantraeet') return -1;
+                if (b.id === 'grantraeet') return 1;
+                return 0;
+            });
 
         const lockSvg = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>`;
 

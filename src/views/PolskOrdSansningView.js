@@ -1809,7 +1809,7 @@ export function renderPolskOrdSansningView(container, navigateFn, extraData = {}
         hero.className = 'pos-hero';
         hero.innerHTML = `
             <div class="pos-kicker">${supportDa ? `POLSK · ${ALL_FELTER.length} SANSEFELTER · ${totalVerbs} VERBER · ${doneCount} / ${ALL_FELTER.length} FULDFØRT` : `POLSKI · ${ALL_FELTER.length} PÓL · ${totalVerbs} CZASOWNIKÓW · ${doneCount} / ${ALL_FELTER.length}`}</div>
-            <h1>${supportDa ? 'Ord og min sansning af verden - Polsk' : 'Słowa i moje zmysły - Polski'}</h1>
+            <h1>${supportDa ? 'Ord og min sansning af verden - polsk' : 'Słowa i moje zmysły - polski'}</h1>
             <p>${supportDa
                 ? 'Udforsk 60 højfrekvente polske verber fordelt på 12 sansefelter fra kraft 1 til 5 - med aspektpar, retning, linse, ordbogs-gren (metafor, metonymi, meronymi, WSJP) og sporjagt.'
                 : 'Odkryj 60 polskich czasowników w 12 polach zmysłowych w skali od 1 do 5 - z parami aspektowymi, kierunkiem, soczewką i zadaniami w kontekście.'}</p>

@@ -1,0 +1,1407 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brugervejledning - Smok Wawelski (polsk A2)</title>
+    <style>
+        :root {
+            --bg-canvas: #101419;
+            --bg-surface: #151a21;
+            --bg-elevated: #1a212b;
+            --border-subtle: rgba(203, 213, 225, 0.13);
+            --border-strong: rgba(203, 213, 225, 0.24);
+            --text-primary: #e2e8f0;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+            --accent: #2b6e78;
+            --accent-hover: #35838f;
+            --accent-border: #4c9ba6;
+            --accent-light: #7ec4ce;
+
+            /* VISL-inspirerede ordklassefarver */
+            --wc-sub: #60a5fa;
+            --wc-vrb: #fb923c;
+            --wc-adj: #c084fc;
+            --wc-adv: #2dd4bf;
+            --wc-conn: #fbbf24;
+        }
+
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            margin: 0;
+            background: var(--bg-canvas);
+            color: var(--text-primary);
+            font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .guide-shell {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 2.5rem 1.5rem 5rem;
+        }
+
+        .guide-topbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            padding-bottom: 1.25rem;
+            margin-bottom: 2.25rem;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .guide-brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+            font-size: 0.82rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: var(--accent-light);
+        }
+
+        .guide-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+        }
+
+        .guide-nav a {
+            text-decoration: none;
+            color: var(--text-secondary);
+            background: var(--bg-elevated);
+            border: 1px solid var(--border-subtle);
+            border-radius: 999px;
+            padding: 0.32rem 0.78rem;
+            font-size: 0.8rem;
+            font-weight: 600;
+            transition: border-color 0.15s ease, color 0.15s ease;
+        }
+
+        .guide-nav a:hover {
+            border-color: var(--accent-border);
+            color: var(--text-primary);
+        }
+
+        .guide-nav a.is-primary {
+            background: var(--accent);
+            border-color: var(--accent-border);
+            color: #ffffff;
+        }
+
+        .guide-hero {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 16px;
+            padding: 2rem 2rem 1.85rem;
+            margin-bottom: 2.25rem;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--accent-light);
+            margin-bottom: 0.7rem;
+        }
+
+        h1 {
+            margin: 0 0 0.85rem;
+            font-size: clamp(1.65rem, 3.2vw, 2.25rem);
+            line-height: 1.2;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            color: #f8fafc;
+        }
+
+        .hero-lead {
+            margin: 0 0 1.25rem;
+            font-size: 1.03rem;
+            color: var(--text-primary);
+            max-width: 72ch;
+        }
+
+        .visl-callout {
+            background: var(--bg-elevated);
+            border: 1px solid var(--border-subtle);
+            border-left: 3px solid var(--accent-border);
+            border-radius: 10px;
+            padding: 1.05rem 1.2rem;
+            font-size: 0.94rem;
+            color: var(--text-secondary);
+        }
+
+        .visl-callout strong { color: var(--text-primary); }
+
+        section.guide-section { margin-bottom: 2.75rem; }
+
+        .section-head {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin-bottom: 1.15rem;
+            padding-bottom: 0.65rem;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        h2 {
+            margin: 0;
+            font-size: 1.32rem;
+            font-weight: 700;
+            color: #f8fafc;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+        }
+
+        .section-kicker {
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        p {
+            margin: 0 0 0.9rem;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        .principle-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 14px;
+            padding: 1.25rem 1.35rem;
+        }
+
+        .card h3 {
+            margin: 0 0 0.45rem;
+            font-size: 1rem;
+            font-weight: 700;
+            color: #f1f5f9;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .card p:last-child { margin-bottom: 0; }
+
+        .steps-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 1.35rem;
+        }
+
+        .step-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 16px;
+            padding: 1.45rem 1.55rem;
+        }
+
+        .step-header {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.95rem;
+            margin-bottom: 1rem;
+        }
+
+        .step-num {
+            flex-shrink: 0;
+            width: 34px;
+            height: 34px;
+            border-radius: 999px;
+            background: rgba(43, 110, 120, 0.22);
+            border: 1px solid var(--accent-border);
+            color: var(--accent-light);
+            font-weight: 800;
+            font-size: 0.92rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 0.1rem;
+        }
+
+        .step-title {
+            margin: 0 0 0.2rem;
+            font-size: 1.12rem;
+            font-weight: 700;
+            color: #f8fafc;
+        }
+
+        .step-split {
+            display: grid;
+            grid-template-columns: 1.05fr 1fr;
+            gap: 1.25rem;
+            align-items: center;
+        }
+
+        @media (max-width: 740px) {
+            .step-split { grid-template-columns: 1fr; }
+        }
+
+        .figure-frame {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--border-subtle);
+            background: var(--bg-elevated);
+        }
+
+        .figure-frame img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .hotspot-dot {
+            position: absolute;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: rgba(43, 110, 120, 0.88);
+            border: 2px solid #e2e8f0;
+            box-shadow: 0 0 0 5px rgba(126, 196, 206, 0.28);
+            transform: translate(-50%, -50%);
+        }
+
+        .hotspot-tag {
+            position: absolute;
+            transform: translate(-50%, -145%);
+            background: rgba(16, 20, 25, 0.92);
+            color: #f1f5f9;
+            border: 1px solid var(--accent-border);
+            border-radius: 999px;
+            padding: 0.14rem 0.55rem;
+            font-size: 0.72rem;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        .figure-caption {
+            padding: 0.65rem 0.85rem;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            background: var(--bg-elevated);
+            border-top: 1px solid var(--border-subtle);
+        }
+
+        .hybrid-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 0.85rem;
+        }
+
+        .hybrid-card {
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--accent-border);
+            background: var(--bg-elevated);
+        }
+
+        .hybrid-media {
+            position: relative;
+            aspect-ratio: 16 / 10;
+            overflow: hidden;
+        }
+
+        .hybrid-media img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .hybrid-overlay {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            height: 36%;
+            background: linear-gradient(to top, rgba(16, 20, 25, 0.92), rgba(16, 20, 25, 0.55) 70%, transparent);
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding: 0.45rem 0.75rem;
+        }
+
+        .hybrid-caption {
+            padding: 0.65rem 0.85rem;
+            font-size: 0.82rem;
+            color: var(--text-secondary);
+            border-top: 1px solid var(--border-subtle);
+        }
+
+        .hybrid-caption strong { color: var(--text-primary); }
+
+        .prose-demo {
+            background: var(--bg-elevated);
+            border: 1px solid var(--border-subtle);
+            border-left: 3px solid var(--accent-border);
+            border-radius: 10px;
+            padding: 1rem 1.15rem;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 1.06rem;
+            line-height: 1.85;
+            color: #f1f5f9;
+            margin-top: 0.85rem;
+        }
+
+        .tok-click {
+            border-bottom: 1.5px dotted rgba(126, 196, 206, 0.65);
+            padding-bottom: 1px;
+        }
+
+        .tok-glue { color: #94a3b8; }
+
+        .tok-hl-vrb {
+            background: rgba(251, 146, 60, 0.16);
+            color: #fdba74;
+            border-radius: 4px;
+            padding: 0.05rem 0.28rem;
+            font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+            font-weight: 700;
+            font-size: 0.94rem;
+        }
+
+        .diagram-box {
+            background: var(--bg-canvas);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            padding: 1.05rem 1.1rem;
+            margin-top: 0.9rem;
+        }
+
+        .diagram-label {
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-bottom: 0.65rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+        }
+
+        .diagram-box svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .wc-legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            margin-top: 0.8rem;
+        }
+
+        .wc-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: var(--bg-elevated);
+            border: 1px solid var(--border-subtle);
+            border-radius: 999px;
+            padding: 0.24rem 0.65rem;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        .wc-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+
+        .scaffold-mock {
+            background: var(--bg-elevated);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            padding: 1.1rem 1.2rem;
+            margin-top: 0.9rem;
+        }
+
+        .scaffold-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 0.8rem;
+            padding-bottom: 0.65rem;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .mock-toggle {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.25rem 0.65rem;
+            border-radius: 999px;
+            border: 1px solid var(--accent-border);
+            background: rgba(43, 110, 120, 0.22);
+            color: #e2e8f0;
+            font-size: 0.76rem;
+            font-weight: 600;
+            cursor: pointer;
+            font-family: inherit;
+        }
+
+        .mock-toggle.is-off {
+            background: var(--bg-surface);
+            border-color: var(--border-subtle);
+            color: var(--text-secondary);
+        }
+
+        .lang-tag {
+            display: inline-block;
+            font-size: 0.64rem;
+            font-weight: 800;
+            letter-spacing: 0.05em;
+            color: var(--accent-light);
+            background: rgba(126, 196, 206, 0.12);
+            border: 1px solid rgba(126, 196, 206, 0.28);
+            border-radius: 4px;
+            padding: 0.04rem 0.3rem;
+        }
+
+        .mock-prompt-da {
+            font-size: 0.96rem;
+            color: #f8fafc;
+            margin-bottom: 0.35rem;
+        }
+
+        .mock-support-line {
+            display: flex;
+            align-items: baseline;
+            gap: 0.45rem;
+            font-size: 0.82rem;
+            color: var(--text-secondary);
+        }
+
+        .mock-options {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.6rem;
+            margin-top: 0.85rem;
+        }
+
+        @media (max-width: 640px) {
+            .mock-options { grid-template-columns: 1fr; }
+        }
+
+        .mock-opt {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 9px;
+            padding: 0.65rem 0.78rem;
+            font-size: 0.84rem;
+            color: var(--text-primary);
+        }
+
+        .mock-opt.is-correct {
+            border-color: var(--accent-border);
+            background: rgba(43, 110, 120, 0.12);
+        }
+
+        .mock-opt .mock-support-line {
+            margin-top: 0.28rem;
+            font-size: 0.76rem;
+        }
+
+        .showcase-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            margin-bottom: 0.9rem;
+        }
+
+        .showcase-tab-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.42rem;
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-secondary);
+            border-radius: 999px;
+            padding: 0.36rem 0.8rem;
+            font-size: 0.8rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+        }
+
+        .showcase-tab-btn:hover {
+            border-color: var(--accent-border);
+            color: var(--text-primary);
+        }
+
+        .showcase-tab-btn.active {
+            background: rgba(43, 110, 120, 0.24);
+            border-color: var(--accent-border);
+            color: #ffffff;
+        }
+
+        .showcase-card {
+            background: var(--bg-canvas);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            padding: 1.05rem 1.15rem;
+        }
+
+        .showcase-meta {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+            padding-bottom: 0.6rem;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .showcase-badges {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+        }
+
+        .showcase-badge {
+            font-size: 0.7rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            padding: 0.2rem 0.55rem;
+            border-radius: 6px;
+            border: 1px solid var(--border-strong);
+            color: #f8fafc;
+            background: var(--bg-elevated);
+        }
+
+        .showcase-line-pill {
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: #fde047;
+            background: rgba(234, 179, 8, 0.12);
+            border: 1px solid rgba(234, 179, 8, 0.32);
+            border-radius: 6px;
+            padding: 0.16rem 0.5rem;
+        }
+
+        .showcase-progress {
+            font-size: 0.76rem;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+
+        .showcase-score {
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: var(--accent-light);
+            background: rgba(43, 110, 120, 0.18);
+            border: 1px solid rgba(76, 155, 166, 0.35);
+            border-radius: 999px;
+            padding: 0.16rem 0.55rem;
+        }
+
+        .showcase-prompt-row {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 0.9rem;
+            flex-wrap: wrap;
+        }
+
+        .showcase-prompt-col {
+            flex: 1;
+            min-width: 240px;
+        }
+
+        .showcase-anchor {
+            flex-shrink: 0;
+            width: 152px;
+            background: var(--bg-surface);
+            border: 1px solid var(--accent-border);
+            border-radius: 10px;
+            overflow: hidden;
+            text-align: left;
+        }
+
+        .showcase-anchor img {
+            width: 100%;
+            height: 82px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .showcase-anchor-cap {
+            padding: 0.36rem 0.5rem;
+            font-size: 0.69rem;
+            line-height: 1.3;
+            color: var(--accent-light);
+            font-weight: 600;
+        }
+
+        .showcase-opt {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.6rem;
+        }
+
+        .showcase-letter {
+            flex-shrink: 0;
+            width: 22px;
+            height: 22px;
+            border-radius: 6px;
+            background: var(--bg-elevated);
+            border: 1px solid var(--border-strong);
+            color: var(--text-primary);
+            font-size: 0.74rem;
+            font-weight: 800;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 1px;
+        }
+
+        .mock-opt.is-correct .showcase-letter {
+            background: var(--accent);
+            border-color: var(--accent-border);
+            color: #ffffff;
+        }
+
+        .scaffold-mock[data-support="pl-only"] .mock-support-line {
+            display: none !important;
+        }
+
+        .teacher-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 1rem;
+        }
+
+        .teacher-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 14px;
+            padding: 1.25rem 1.35rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.55rem;
+        }
+
+        .teacher-card-head {
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+            color: var(--accent-light);
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+        }
+
+        .teacher-card h3 {
+            margin: 0;
+            font-size: 1.02rem;
+            color: #f8fafc;
+        }
+
+        .teacher-card ul {
+            margin: 0.2rem 0 0;
+            padding-left: 1.1rem;
+            color: var(--text-secondary);
+            font-size: 0.89rem;
+        }
+
+        .teacher-card li { margin-bottom: 0.35rem; }
+
+        .ref-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            overflow: hidden;
+            font-size: 0.88rem;
+        }
+
+        .ref-table th,
+        .ref-table td {
+            padding: 0.78rem 1rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border-subtle);
+            vertical-align: top;
+        }
+
+        .ref-table th {
+            background: var(--bg-elevated);
+            color: var(--text-primary);
+            font-weight: 700;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .ref-table td { color: var(--text-secondary); }
+        .ref-table td strong { color: var(--text-primary); }
+        .ref-table tr:last-child td { border-bottom: none; }
+
+        .guide-footer {
+            margin-top: 3rem;
+            padding-top: 1.4rem;
+            border-top: 1px solid var(--border-subtle);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+            font-size: 0.82rem;
+            color: var(--text-muted);
+        }
+
+        .btn-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            text-decoration: none;
+            background: var(--accent);
+            border: 1px solid var(--accent-border);
+            color: #ffffff;
+            border-radius: 999px;
+            padding: 0.45rem 1rem;
+            font-size: 0.84rem;
+            font-weight: 600;
+        }
+
+        .btn-back:hover { background: var(--accent-hover); }
+
+        @media print {
+            body { background: #ffffff; color: #0f172a; }
+            .guide-nav, .btn-back { display: none; }
+            .guide-hero, .step-card, .card, .teacher-card, .diagram-box, .scaffold-mock, .ref-table {
+                background: #ffffff;
+                border-color: #cbd5e1;
+                color: #0f172a;
+                break-inside: avoid;
+            }
+            p, .visl-callout, .figure-caption, .teacher-card ul, .ref-table td { color: #334155; }
+            h1, h2, h3, .step-title, .mock-prompt-da, .ref-table th { color: #0f172a; }
+        }
+    </style>
+</head>
+<body>
+    <div class="guide-shell">
+        <header class="guide-topbar">
+            <div class="guide-brand">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                </svg>
+                <span>Brugervejledning · Polske eventyr</span>
+            </div>
+            <nav class="guide-nav" aria-label="Genveje">
+                <a href="#raekkefoelge">5 trin</a>
+                <a href="#diagrammer">Opgaver &amp; diagrammer</a>
+                <a href="#anbefalet-brug">Anbefalet brug</a>
+                <a href="./#/da/hc_andersen_eventyr/smok_wawelski/del-1" class="is-primary">Åbn Smok Wawelski →</a>
+            </nav>
+        </header>
+
+        <!-- HERO + VISL-INDLEDNING -->
+        <section class="guide-hero">
+            <div class="eyebrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M12 16v-4"></path>
+                    <path d="M12 8h.01"></path>
+                </svg>
+                <span>Brugervejledning · Smok Wawelski (Del 1-3 · polsk A2)</span>
+            </div>
+            <h1>Brugervejledning til <em>Smok Wawelski</em></h1>
+            <p class="hero-lead">
+                Grammatikfunktionerne er inspireret af <strong>VISL-projektet</strong> (<em>Visual Interactive Syntax Learning</em>), skabt af bl.a. <strong>Eckhard Bick</strong> ved <strong>Aarhus Universitet</strong> og siden forankret på <strong>Syddansk Universitet</strong>.
+            </p>
+            <div class="visl-callout">
+                <strong>Princippet bag eventyret:</strong> Ligesom VISL gør modellen polsk grammatik synlig med farvekoder, kasus- og aspektdiagrammer og direkte kobling til teksten. Selve læsningen foregår 100 % på polsk - grammatikken og den danske støtte foldes først ud i opgaverne bagefter.
+
+                <div style="margin-top: 0.9rem; padding-top: 0.85rem; border-top: 1px solid rgba(203, 213, 225, 0.13);">
+                    <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.55rem;">
+                        <span style="font-size: 0.75rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: #7ec4ce;">VISL-princippet i praksis</span>
+                        <span style="display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.74rem; font-weight: 700; color: #fdba74; background: rgba(251, 146, 60, 0.14); border: 1px solid rgba(251, 146, 60, 0.45); border-radius: 999px; padding: 0.16rem 0.62rem;">Imperfektiv datid (film) valgt</span>
+                    </div>
+                    <div class="prose-demo" style="margin-top: 0; font-size: 1rem; padding: 0.8rem 1rem; border-left-color: #fb923c;">
+                        Codziennie rano smok <span class="tok-hl-vrb">wychodził</span> z ciemnej jaskini i <span class="tok-hl-vrb">ryczał</span> bardzo głośno nad całym miastem.
+                    </div>
+                    <p style="margin: 0.55rem 0 0; font-size: 0.84rem; color: #94a3b8;">
+                        Klik på en kategori i diagrammet, og de matchende polske ord lyser op i teksten ovenfor (<em>wychodził, ryczał</em>). Brugeren ser mønsteret i selve fortællingen - ikke i løsrevne eksempler.
+                    </p>
+                </div>
+            </div>
+
+            <div class="principle-grid">
+                <div class="card">
+                    <h3>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7ec4ce" stroke-width="2" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                        1. Læsningen: kun polsk
+                    </h3>
+                    <p>Teksten og billedforklaringerne bruger billeder, enkle pile og polsk oplæsning i stedet for dansk oversættelse. Man træner forståelse direkte i sammenhæng.</p>
+                </div>
+                <div class="card">
+                    <h3>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7ec4ce" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+                        2. Opgaverne: dansk støtte
+                    </h3>
+                    <p>I <em>Opgaver til scenen</em> er spørgsmål og forklaringer på dansk (eller kan slås over på kun polsk), mens citater og ord fra eventyret <strong>altid</strong> forbliver på polsk.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ANBEFALET RÆKKEFØLGE -->
+        <section class="guide-section" id="raekkefoelge">
+            <div class="section-head">
+                <h2>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7ec4ce" stroke-width="2" aria-hidden="true"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                    Anbefalet rækkefølge (5 trin)
+                </h2>
+                <span class="section-kicker">Fra billede til ord og sætningsbygning</span>
+            </div>
+
+            <div class="steps-stack">
+                <!-- TRIN 1 -->
+                <article class="step-card">
+                    <div class="step-header">
+                        <div class="step-num">1</div>
+                        <div>
+                            <h3 class="step-title">Start i vrimlebilledet</h3>
+                        </div>
+                    </div>
+                    <div class="step-split">
+                        <div>
+                            <p>Hver af de 3 dele åbner med et vrimlebillede: Del 1 (<em>Na Wawelu</em>), Del 2 (<em>Pomysł szewczyka</em>) og Del 3 (<em>Nad rzeką Wisłą</em>).</p>
+                            <p>Se først på billedet og klik derefter på <strong>pegefelterne</strong> for at høre og se de centrale polske ord (<em>zamek, król, rzeka, jaskinia, smok, ogień, owce</em>). Med <strong>Skjul/Vis pegefelter</strong> under billedet skifter man mellem ren billedlæsning og ordstøtte.</p>
+                        </div>
+                        <div class="figure-frame">
+                            <img src="assets/smok_wawelski_scene1.jpg" alt="Vrimlebillede til Smok Wawelski Del 1 ved Wawel-slottet og Wisła" loading="lazy" />
+                            <span class="hotspot-dot" style="left: 25%; top: 24%;" aria-hidden="true"></span>
+                            <span class="hotspot-tag" style="left: 25%; top: 24%;">zamek</span>
+                            <span class="hotspot-dot" style="left: 65%; top: 66%;" aria-hidden="true"></span>
+                            <span class="hotspot-tag" style="left: 65%; top: 66%;">smok</span>
+                            <span class="hotspot-dot" style="left: 88%; top: 79%;" aria-hidden="true"></span>
+                            <span class="hotspot-tag" style="left: 88%; top: 79%;">owce</span>
+                            <div class="figure-caption">Vrimlebillede (Del 1: Na Wawelu) med klikbare polske pegefelter og udtale.</div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- TRIN 2 -->
+                <article class="step-card">
+                    <div class="step-header">
+                        <div class="step-num">2</div>
+                        <div>
+                            <h3 class="step-title">Læs sætning for sætning</h3>
+                        </div>
+                    </div>
+                    <p>Teksten vises én sætning ad gangen. Lyt til den polske oplæsning, læs i eget tempo og klik på <strong>»Jeg forstår sætningen - Næste sætning →«</strong> (eller vælg <strong>»Vis samlet tekst«</strong> ved genlæsning).</p>
+                    <div class="prose-demo" aria-label="Eksempel på polsk eventyrtekst med klikbare ord og udtryk">
+                        <span class="tok-click">Dawno temu w Polsce</span> <span class="tok-click">było spokojne miasto Kraków</span>, <span class="tok-glue">a</span> <span class="tok-click">nad szeroką rzeką Wisłą</span> <span class="tok-click">stał wysoki zamek na wzgórzu</span>.
+                    </div>
+                    <p style="margin-top: 0.7rem; font-size: 0.85rem;">
+                        <strong>Bemærk:</strong> Alle indholdsord og nøgleudtryk kan klikkes under læsningen. Når man går til næste sætning, lukker forklaringsboksen automatisk, så overblikket bevares.
+                    </p>
+                </article>
+
+                <!-- TRIN 3 -->
+                <article class="step-card">
+                    <div class="step-header">
+                        <div class="step-num">3</div>
+                        <div>
+                            <h3 class="step-title">Klik på det svære - billedforklaringer</h3>
+                        </div>
+                    </div>
+                    <p>Klik på et ord eller udtryk for at åbne en billedforklaring direkte under sætningen. Billedet og enkle grafiske pile viser sted, retning, kasus eller aspekt uden dansk oversættelse - og markerer samtidig stedet på vrimlebilledet ovenfor.</p>
+                    <div class="hybrid-grid">
+                        <div class="hybrid-card">
+                            <div class="hybrid-media">
+                                <img src="assets/smok_wawelski_s1/zamek_rzeka.jpg" alt="Illustration af Wawel-slottet over floden Wisła" loading="lazy" />
+                                <div class="hybrid-overlay">
+                                    <svg viewBox="0 0 220 44" width="200" height="40" aria-hidden="true">
+                                        <rect x="30" y="10" width="58" height="22" rx="6" fill="rgba(126,196,206,0.18)" stroke="#7ec4ce" stroke-width="2"/>
+                                        <line x1="98" y1="22" x2="152" y2="22" stroke="#7ec4ce" stroke-width="2.5"/>
+                                        <polygon points="154,22 144,16 144,28" fill="#7ec4ce"/>
+                                        <circle cx="176" cy="22" r="10" fill="none" stroke="#94a3b8" stroke-width="2"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="hybrid-caption"><strong>nad szeroką rzeką Wisłą</strong> - billede og pil viser sted og instrumental uden oversættelse.</div>
+                        </div>
+                        <div class="hybrid-card">
+                            <div class="hybrid-media">
+                                <img src="assets/smok_wawelski_s1/smok_jaskinia.jpg" alt="Illustration af dragen ved hulen" loading="lazy" />
+                                <div class="hybrid-overlay">
+                                    <svg viewBox="0 0 220 44" width="200" height="40" aria-hidden="true">
+                                        <circle cx="48" cy="22" r="9" fill="rgba(251,146,60,0.22)" stroke="#fb923c" stroke-width="2"/>
+                                        <line x1="62" y1="22" x2="132" y2="22" stroke="#fb923c" stroke-width="2.5"/>
+                                        <polygon points="136,22 126,16 126,28" fill="#fb923c"/>
+                                        <rect x="148" y="10" width="40" height="24" rx="6" fill="rgba(251,146,60,0.12)" stroke="#fb923c" stroke-width="2"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="hybrid-caption"><strong>przyleciał tam wielki smok</strong> - pil mod punkt viser afsluttet bevægelse (perfektiv).</div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- TRIN 4 -->
+                <article class="step-card" id="diagrammer">
+                    <div class="step-header">
+                        <div class="step-num">4</div>
+                        <div>
+                            <h3 class="step-title">Opgaver til scenen: <code>1. Ord</code> og <code>2. Sætningsdele</code></h3>
+                        </div>
+                    </div>
+                    <p>Når scenen er læst, åbner <strong>Valgfri træning</strong> nederst. Først trænes <strong>1. Ord</strong> (5 polske ordklasser + visuel detektiv) og derefter <strong>2. Sætningsdele</strong> (polsk ordstilling og sætningsroller).</p>
+
+                    <div class="wc-legend" aria-label="Farvekoder for polske ordklasser">
+                        <span class="wc-pill"><span class="wc-dot" style="background: var(--wc-sub);"></span>Substantiver (kasus)</span>
+                        <span class="wc-pill"><span class="wc-dot" style="background: var(--wc-vrb);"></span>Verber (tid &amp; aspekt)</span>
+                        <span class="wc-pill"><span class="wc-dot" style="background: var(--wc-adj);"></span>Adjektiver (køn &amp; kasus)</span>
+                        <span class="wc-pill"><span class="wc-dot" style="background: var(--wc-adv);"></span>Adverbier</span>
+                        <span class="wc-pill"><span class="wc-dot" style="background: var(--wc-conn);"></span>Sammenhængsord</span>
+                    </div>
+
+                    <!-- Rumligt Scenediagram -->
+                    <div class="diagram-box">
+                        <div class="diagram-label">
+                            <span>Scenediagram (nøglesætning i lag 1 og 2)</span>
+                            <span>Polsk ordstilling (kendt → nyt)</span>
+                        </div>
+                        <svg viewBox="0 0 760 185" role="img" aria-label="Scenediagram med ramme, verbum og nyt indhold til sidst på polsk">
+                            <polygon points="45,126 715,126 745,168 15,168" fill="#151a21" stroke="rgba(203,213,225,0.16)" stroke-width="1"/>
+                            <rect x="28" y="24" width="185" height="72" rx="10" fill="#1a212b" stroke="rgba(45,212,191,0.45)" stroke-width="1.5"/>
+                            <text x="120" y="47" text-anchor="middle" fill="#2dd4bf" font-size="11" font-weight="700">1 · RAMME (TID / STED)</text>
+                            <text x="120" y="73" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700">Dawno temu w Polsce</text>
+
+                            <rect x="245" y="16" width="145" height="82" rx="10" fill="rgba(251,146,60,0.12)" stroke="#fb923c" stroke-width="1.8"/>
+                            <text x="317" y="40" text-anchor="middle" fill="#fb923c" font-size="11" font-weight="800">2 · VERBUM</text>
+                            <text x="317" y="68" text-anchor="middle" fill="#fff7ed" font-size="16" font-weight="800">było</text>
+                            <text x="317" y="86" text-anchor="middle" fill="#fdba74" font-size="10">← datid (intetkøn)</text>
+
+                            <rect x="422" y="20" width="310" height="76" rx="10" fill="rgba(96,165,250,0.12)" stroke="#60a5fa" stroke-width="1.6"/>
+                            <text x="577" y="44" text-anchor="middle" fill="#60a5fa" font-size="11" font-weight="800">3 · NYT I PROJEKTØREN (TIL SIDST)</text>
+                            <text x="577" y="71" text-anchor="middle" fill="#f8fafc" font-size="15" font-weight="700">spokojne miasto Kraków</text>
+
+                            <path d="M216 60 L240 60" stroke="#64748b" stroke-width="2"/>
+                            <path d="M393 60 L417 60" stroke="#64748b" stroke-width="2"/>
+
+                            <text x="380" y="152" text-anchor="middle" fill="#94a3b8" font-size="12" font-weight="600">
+                                1. Dawno temu w Polsce  →  2. było  →  3. spokojne miasto Kraków (nyt uden »en/et«)
+                            </text>
+                        </svg>
+                    </div>
+
+                    <!-- Grammatikdiagram (Polsk aspekt: film vs. foto) -->
+                    <div class="diagram-box">
+                        <div class="diagram-label">
+                            <span>Grammatikdiagrammer (klik i diagrammet → ordene lyser op i teksten ovenfor)</span>
+                            <span>Eksempel: Polsk aspekt</span>
+                        </div>
+                        <svg viewBox="0 0 760 120" role="img" aria-label="Polsk aspekt: imperfektiv proces mod perfektiv hændelse og nutid">
+                            <line x1="40" y1="60" x2="720" y2="60" stroke="rgba(203,213,225,0.22)" stroke-width="2"/>
+
+                            <rect x="40" y="22" width="206" height="76" rx="10" fill="rgba(251,146,60,0.14)" stroke="#fb923c" stroke-width="1.6"/>
+                            <text x="143" y="46" text-anchor="middle" fill="#fb923c" font-size="12" font-weight="800">IMPERFEKTIV (FILM)</text>
+                            <text x="143" y="67" text-anchor="middle" fill="#e2e8f0" font-size="11">wychodził · ryczał · zjadał</text>
+                            <text x="143" y="85" text-anchor="middle" fill="#94a3b8" font-size="10">Gentagelse / igangværende</text>
+
+                            <rect x="277" y="22" width="206" height="76" rx="10" fill="#1a212b" stroke="rgba(126,196,206,0.55)" stroke-width="1.5"/>
+                            <text x="380" y="46" text-anchor="middle" fill="#7ec4ce" font-size="12" font-weight="800">PERFEKTIV (FOTO)</text>
+                            <text x="380" y="67" text-anchor="middle" fill="#e2e8f0" font-size="11">przyleciał · powiedział · zapytał</text>
+                            <text x="380" y="85" text-anchor="middle" fill="#94a3b8" font-size="10">Én afsluttet hændelse</text>
+
+                            <rect x="514" y="22" width="206" height="76" rx="10" fill="#1a212b" stroke="rgba(203,213,225,0.24)" stroke-width="1.2"/>
+                            <text x="617" y="46" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="700">NUTID / FREMTID</text>
+                            <text x="617" y="67" text-anchor="middle" fill="#cbd5e1" font-size="11">jest · śpi · pokona · uratuje</text>
+                            <text x="617" y="85" text-anchor="middle" fill="#94a3b8" font-size="10">Replikker og spørgsmål</text>
+                        </svg>
+                    </div>
+
+                    <!-- 5-kategoriers fremviser af udvalgte opgaver -->
+                    <div class="scaffold-mock" id="iconicTaskShowcase" data-support="on">
+                        <div class="scaffold-top">
+                            <span style="font-size: 0.84rem; font-weight: 700; color: #f1f5f9;">Klik på en ordklasse for at se et opgaveeksempel fra <em>Smok Wawelski</em>:</span>
+                            <button type="button" class="mock-toggle" id="showcaseSupportBtn" title="Slå dansk støtte til og fra">
+                                <span class="lang-tag">DA</span>
+                                <span id="showcaseSupportLbl">Dansk støtte: til</span>
+                            </button>
+                        </div>
+
+                        <div class="showcase-tabs" role="tablist" aria-label="Vælg ordklasse">
+                            <button type="button" class="showcase-tab-btn active" data-cat="substantiver"><span class="wc-dot" style="background: var(--wc-sub);"></span>Substantiver</button>
+                            <button type="button" class="showcase-tab-btn" data-cat="verber"><span class="wc-dot" style="background: var(--wc-vrb);"></span>Verber</button>
+                            <button type="button" class="showcase-tab-btn" data-cat="adjektiver"><span class="wc-dot" style="background: var(--wc-adj);"></span>Adjektiver</button>
+                            <button type="button" class="showcase-tab-btn" data-cat="adverbier"><span class="wc-dot" style="background: var(--wc-adv);"></span>Adverbier</button>
+                            <button type="button" class="showcase-tab-btn" data-cat="sammenhaeng"><span class="wc-dot" style="background: var(--wc-conn);"></span>Sammenhængsord</button>
+                        </div>
+
+                        <div class="showcase-card" id="showcaseCardMount"></div>
+
+                        <p style="margin: 0.8rem 0 0; font-size: 0.81rem;">
+                            <strong>Princip:</strong> Eventyrcitater og polske ord forbliver på polsk. Støtteknappen slår forklaringer mellem <strong>Dansk støtte</strong> og <strong>Kun polsk</strong>.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- TRIN 5 -->
+                <article class="step-card" id="nutiden">
+                    <div class="step-header">
+                        <div class="step-num">5</div>
+                        <div>
+                            <h3 class="step-title">Fra eventyr til nutiden: quiz og nutidige dialoger</h3>
+                        </div>
+                    </div>
+                    <div class="step-split">
+                        <div>
+                            <p>Hver af de 3 dele afsluttes med <strong>forståelsesquiz</strong> (9 spørgsmål i alt, 3 pr. del), der tester indholdet direkte på polsk.</p>
+                            <p>Derefter åbner fane <strong>4 · Fra eventyr til nutiden</strong>. Her overføres <strong>24 nøgleord</strong> fra eventyret (verber, adjektiver, adverbier og sammenhængsord som <em>mieszkał, wychodził, ciężkie, blisko, więc, bo</em>) til <strong>6 nutidige hverdagsspor</strong> (bolig &amp; naboer, arbejde, pendling, mad &amp; indkøb, venner og aftenrutine).</p>
+                            <p>Hvert spor består af 4 faste trin: <strong>1. Skift kulissen</strong> (eventyrsætningen spejlet i en nutidig situation), <strong>2. Byg hverdagssætningen</strong> (4 farvekodede sætningsdele), <strong>3. 5 nutidige mini-dialoger</strong> på polsk og <strong>4. Din egen sætning</strong>.</p>
+                        </div>
+                        <div class="figure-frame">
+                            <img src="assets/smok_wawelski_s2/szewczyk_rycerze.jpg" alt="Skomagerdrengen Skuba og ridderne i Del 2" loading="lazy" />
+                            <div class="figure-caption">Fra eventyr til nutiden: samme polske ord og bøjninger flyttes fra Wawel-slottet over i 6 nutidige hverdagsdialoger.</div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ANBEFALET BRUG -->
+        <section class="guide-section" id="anbefalet-brug">
+            <div class="section-head">
+                <h2>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7ec4ce" stroke-width="2" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    Anbefalet brug
+                </h2>
+                <span class="section-kicker">Til selvstudium og undervisning</span>
+            </div>
+
+            <div class="teacher-grid">
+                <div class="teacher-card">
+                    <div class="teacher-card-head">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                        Før læsning
+                    </div>
+                    <h3>Start uden pegefelter</h3>
+                    <ul>
+                        <li>Klik på <strong>Skjul pegefelter</strong> og dan et overblik over personerne og stederne på billedet.</li>
+                        <li>Vis derefter pegefelterne og lyt til de polske nøgleord, før teksten åbnes.</li>
+                    </ul>
+                </div>
+
+                <div class="teacher-card">
+                    <div class="teacher-card-head">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                        VISL-grebet
+                    </div>
+                    <h3>Mønsteret før reglen</h3>
+                    <ul>
+                        <li>Klik på en kategori i diagrammet (fx <strong>Kasus</strong> eller <strong>Imperfektiv</strong>) og se ordene lyse op i teksten ovenfor.</li>
+                        <li>Sammenlign <em>wychodził / ryczał</em> (hver morgen) med <em>przyleciał</em> (én dag).</li>
+                    </ul>
+                </div>
+
+                <div class="teacher-card">
+                    <div class="teacher-card-head">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/></svg>
+                        Differentiering
+                    </div>
+                    <h3>Én tekst - to niveauer</h3>
+                    <ul>
+                        <li>Begyndere på A1-A2 beholder <strong>dansk støtte</strong> slået til i grammatikopgaverne.</li>
+                        <li>Øvede slår støtten fra ved genlæsning og bruger <strong>Vis samlet tekst</strong> + quiz.</li>
+                    </ul>
+                </div>
+
+                <div class="teacher-card">
+                    <div class="teacher-card-head">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+                        Overførsel
+                    </div>
+                    <h3>Genfortælling &amp; nutidige dialoger</h3>
+                    <ul>
+                        <li>Brug de 3 vrimlebilleder uden pegefelter som støtte til kort mundtlig genfortælling på polsk.</li>
+                        <li>Afslut med <strong>Fra eventyr til nutiden</strong>: gennemgå mindst 2 af de 6 hverdagsspor og øv de 5 nutidige mini-dialoger højt.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- OVERSIGT OVER FUNKTIONERNE -->
+        <section class="guide-section">
+            <div class="section-head">
+                <h2>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7ec4ce" stroke-width="2" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+                    Oversigt over funktionerne
+                </h2>
+                <span class="section-kicker">Reference</span>
+            </div>
+
+            <table class="ref-table">
+                <thead>
+                    <tr>
+                        <th>Funktion</th>
+                        <th>Placering</th>
+                        <th>Formål</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Vrimlebillede + Skjul/Vis pegefelter</strong></td>
+                        <td>Øverst i Del 1-3</td>
+                        <td>Billedoverblik og polsk kerneordforråd med udtale uden oversættelse.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Sætning for sætning &amp; Vis samlet tekst</strong></td>
+                        <td>Under billedet</td>
+                        <td>Styrer tempoet ved førstegangslæsning og giver samlet overblik ved genlæsning.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Billedforklaringer</strong></td>
+                        <td>Klik på ord/udtryk i teksten</td>
+                        <td>Billede og enkle pile forklarer betydning, retning, kasus og aspekt direkte på polsk.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>1. Ord / 2. Sætningsdele + Scenediagram</strong></td>
+                        <td>I <em>Opgaver til scenen</em></td>
+                        <td>Kobler 5 polske ordklasser og ordstilling til nøglesætninger i scenen.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Grammatikdiagrammer</strong></td>
+                        <td>Øverst i hver opgavefane</td>
+                        <td>Klik i diagrammet og se mønsteret lyse op i teksten ovenfor.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Forståelsesquiz (9 spørgsmål)</strong></td>
+                        <td>Nederst i Del 1-3</td>
+                        <td>Tjekker tekstforståelsen (3 spørgsmål pr. del) direkte på polsk.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Fra eventyr til nutiden</strong></td>
+                        <td>4. fane efter Del 3</td>
+                        <td>Overfører 24 nøgleord fra eventyret til 6 hverdagsspor med ordspejl, sætningsbygning, 5 nutidige mini-dialoger og egen sætning.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <footer class="guide-footer">
+            <span>Smok Wawelski (polsk A2) · Inspireret af VISL (Aarhus Universitet / Syddansk Universitet)</span>
+            <a class="btn-back" href="./#/da/hc_andersen_eventyr/smok_wawelski/del-1">← Tilbage til Smok Wawelski</a>
+        </footer>
+    </div>
+
+    <script>
+        (function () {
+            const ICONIC_TASKS = {
+                substantiver: {
+                    color: '#60a5fa',
+                    badge: 'Kasus: Lokativ (w + hvor?)',
+                    line: 'Sætning 1-2 af 9',
+                    progress: 'Opgave 1 af 6',
+                    score: '1 / 6',
+                    promptPl: 'W tekście: »w <strong>Polsce</strong>«, »w pięknym <strong>zamku</strong>«, »na <strong>wzgórzu</strong>«.',
+                    promptDa: 'Hvorfor ændrer <em>Polska, zamek</em> og <em>wzgórze</em> endelse efter <strong>w</strong> og <strong>na</strong>?',
+                    anchor: {
+                        img: 'assets/smok_wawelski_s1/zamek_rzeka.jpg',
+                        title: 'Zamek na wzgórzu',
+                        quote: 'w Polsce · w zamku · na wzgórzu'
+                    },
+                    options: [
+                        { letter: 'A', pl: 'Liczba mnoga (flertal)', da: 'Fordi der er flere slotte og bakker' },
+                        { letter: 'B', pl: 'Miejscownik (lokativ: gdzie?)', da: 'Fordi w/na + stilstand (hvor?) udløser lokativ', correct: true },
+                        { letter: 'C', pl: 'Biernik (akkusativ: retning)', da: 'Fordi noget bevæger sig hen imod stedet' },
+                        { letter: 'D', pl: 'Mianownik (grundform)', da: 'Fordi ordet er subjekt i sætningen' }
+                    ]
+                },
+                verber: {
+                    color: '#fb923c',
+                    badge: 'Aspekt: Film vs. foto',
+                    line: 'Sætning 3 & 5 af 9',
+                    progress: 'Opgave 2 af 6',
+                    score: '1 / 6',
+                    promptPl: 'Porównaj: »pewnego dnia <strong>przyleciał</strong> smok« vs. »codziennie rano <strong>wychodził</strong>«.',
+                    promptDa: 'Hvad er forskellen på <strong>przyleciał</strong> og <strong>wychodził</strong> i historien?',
+                    anchor: {
+                        img: 'assets/smok_wawelski_s1/smok_jaskinia.jpg',
+                        title: 'Smok przy jaskini',
+                        quote: 'przyleciał (foto) vs. wychodził (film)'
+                    },
+                    options: [
+                        { letter: 'A', pl: 'przyleciał = nutid, wychodził = datid', da: 'De står i to forskellige tider' },
+                        { letter: 'B', pl: 'przyleciał = én afsluttet ankomst (perfektiv); wychodził = gentaget vane (imperfektiv)', da: 'Perfektiv viser engangshændelsen, imperfektiv viser den daglige gentagelse', correct: true },
+                        { letter: 'C', pl: 'Der er ingen forskel på dem', da: 'Begge betyder nøjagtig det samme i polsk' },
+                        { letter: 'D', pl: 'wychodził bruges kun i flertal', da: 'Endelsen -ł viser flertal' }
+                    ]
+                },
+                adjektiver: {
+                    color: '#c084fc',
+                    badge: 'Køn i grundform',
+                    line: 'Sætning 1-3 af 9',
+                    progress: 'Opgave 1 af 5',
+                    score: '0 / 5',
+                    promptPl: 'W tekście: »<strong>spokojne</strong> miasto«, »<strong>wysoki</strong> zamek«, »<strong>ciemna</strong> jaskinia«.',
+                    promptDa: 'Hvorfor har adjektiverne 3 forskellige endelser (<strong>-e, -i, -a</strong>)?',
+                    anchor: {
+                        img: 'assets/smok_wawelski_s1/krol_krak.jpg',
+                        title: 'Mądry król Krak',
+                        quote: 'spokojne · wysoki · ciemna'
+                    },
+                    options: [
+                        { letter: 'A', pl: 'Adjektivet følger substantivets køn (intetkøn -e, hankøn -i/-y, hunkøn -a)', da: 'miasto (intetkøn), zamek (hankøn), jaskinia (hunkøn)', correct: true },
+                        { letter: 'B', pl: 'Endelsen viser datid', da: 'Polske adjektiver bøjes i tid' },
+                        { letter: 'C', pl: 'Det viser bestemt og ubestemt form', da: 'Ligesom dansk en/den' },
+                        { letter: 'D', pl: 'Det er gradbøjning (større/størst)', da: 'Alle tre er komparativ' }
+                    ]
+                },
+                adverbier: {
+                    color: '#2dd4bf',
+                    badge: 'Tid & måde',
+                    line: 'Sætning 5 & 7 af 9',
+                    progress: 'Opgave 1 af 4',
+                    score: '0 / 4',
+                    promptPl: 'W tekście: »<strong>Codziennie rano</strong> smok wychodził« og »<strong>szybko</strong> biegli do domów«.',
+                    promptDa: 'Hvilken rolle har <strong>codziennie rano</strong> og <strong>szybko</strong> i sætningerne?',
+                    anchor: {
+                        img: 'assets/smok_wawelski_s1/ludzie_domy.jpg',
+                        title: 'Ludzie biegną do domów',
+                        quote: 'codziennie rano · szybko'
+                    },
+                    options: [
+                        { letter: 'A', pl: 'De er subjekter i sætningen', da: 'De viser hvem der handler' },
+                        { letter: 'B', pl: 'De angiver hyppighed/tid (hvornår?) og måde (hvordan?)', da: 'Tids- og mådesadverbier der rammer handlingen ind', correct: true },
+                        { letter: 'C', pl: 'De er præpositioner', da: 'De styrer kasus på næste ord' },
+                        { letter: 'D', pl: 'De binder to hovedsætninger sammen', da: 'De er konjunktioner' }
+                    ]
+                },
+                sammenhaeng: {
+                    color: '#fbbf24',
+                    badge: 'Sammenhæng: bo · więc · ale',
+                    line: 'Sætning 2 & 6 af 9',
+                    progress: 'Opgave 2 af 5',
+                    score: '1 / 5',
+                    promptPl: 'W tekście: »Był zawsze głodny, <strong>bo</strong> zjadał białe owce« vs. »mieszkał mądry król, <strong>więc</strong> ludzie żyli spokojnie«.',
+                    promptDa: 'Hvad er forskellen på <strong>bo</strong> og <strong>więc</strong>?',
+                    anchor: {
+                        img: 'assets/smok_wawelski_s1/smok_owce.jpg',
+                        title: 'Smok i owce',
+                        quote: 'bo (årsag) vs. więc (følge)'
+                    },
+                    options: [
+                        { letter: 'A', pl: 'bo viser årsag (fordi), więc viser følge (så / derfor)', da: 'bo peger bagud på grunden; więc peger fremad på konsekvensen', correct: true },
+                        { letter: 'B', pl: 'Begge viser modsætning (= ale)', da: 'De betyder begge »men«' },
+                        { letter: 'C', pl: 'bo viser tid, więc viser sted', da: 'De angiver tid og sted' },
+                        { letter: 'D', pl: 'De bruges kun i spørgsmål', da: 'De svarer til polsk czy' }
+                    ]
+                }
+            };
+
+            const wrap = document.getElementById('iconicTaskShowcase');
+            const mount = document.getElementById('showcaseCardMount');
+            const supportBtn = document.getElementById('showcaseSupportBtn');
+            const supportLbl = document.getElementById('showcaseSupportLbl');
+            if (!wrap || !mount) return;
+
+            let activeCat = 'substantiver';
+            let supportOn = true;
+
+            function renderTask() {
+                const item = ICONIC_TASKS[activeCat];
+                if (!item) return;
+                mount.innerHTML = `
+                    <div class="showcase-meta">
+                        <div class="showcase-badges">
+                            <span class="showcase-badge" style="border-color: ${item.color}; color: ${item.color};">${item.badge}</span>
+                            <span class="showcase-line-pill">${item.line}</span>
+                            <span class="showcase-progress">${item.progress}</span>
+                        </div>
+                        <span class="showcase-score">${item.score}</span>
+                    </div>
+                    <div class="showcase-prompt-row">
+                        <div class="showcase-prompt-col">
+                            <div class="mock-prompt-da">${item.promptPl}</div>
+                            <div class="mock-support-line"><span class="lang-tag">DA</span><span>${item.promptDa}</span></div>
+                        </div>
+                        ${item.anchor ? `
+                            <div class="showcase-anchor">
+                                <img src="${item.anchor.img}" alt="${item.anchor.title}" />
+                                <div class="showcase-anchor-cap">${item.anchor.quote}</div>
+                            </div>
+                        ` : ''}
+                    </div>
+                    <div class="mock-options">
+                        ${item.options.map(opt => `
+                            <div class="mock-opt ${opt.correct ? 'is-correct' : ''}">
+                                <div class="showcase-opt">
+                                    <span class="showcase-letter">${opt.letter}</span>
+                                    <div>
+                                        <div>${opt.pl}</div>
+                                        ${opt.da ? `<div class="mock-support-line"><span class="lang-tag">DA</span><span>${opt.da}</span></div>` : ''}
+                                    </div>
+                                </div>
+                            </div>
+                        `).join('')}
+                    </div>
+                `;
+            }
+
+            wrap.querySelectorAll('.showcase-tab-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    activeCat = btn.dataset.cat;
+                    wrap.querySelectorAll('.showcase-tab-btn').forEach(b => b.classList.toggle('active', b === btn));
+                    renderTask();
+                });
+            });
+
+            if (supportBtn) {
+                supportBtn.addEventListener('click', () => {
+                    supportOn = !supportOn;
+                    wrap.dataset.support = supportOn ? 'on' : 'pl-only';
+                    supportBtn.classList.toggle('is-off', !supportOn);
+                    if (supportLbl) supportLbl.textContent = supportOn ? 'Dansk støtte: til' : 'Kun polsk';
+                });
+            }
+
+            renderTask();
+        })();
+    </script>
+</body>
+</html>

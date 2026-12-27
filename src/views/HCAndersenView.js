@@ -593,12 +593,40 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 renderGrantraeetArbejdsark(arkHost);
                 sectionsContainer.appendChild(arkHost);
             } else if (hasHverdagWorkshop && currentStepIdx === hverdagStepIdx) {
+                if (story.id === 'klods_hans') {
+                    const lvlBar = document.createElement('div');
+                    lvlBar.className = 'hc-level-switch-bar';
+                    lvlBar.style.cssText = 'display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.75rem; background:#151a21; border:1px solid rgba(203,213,225,0.14); border-left:3px solid #2b6e78; border-radius:12px; padding:0.7rem 1rem; margin-bottom:1rem;';
+                    lvlBar.innerHTML = `
+                        <div style="display:flex; flex-direction:column; gap:0.15rem;">
+                            <span style="font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#7ec4ce;">${isEn ? 'Choose level (From Fairy Tale to Everyday Life)' : 'Vælg niveau (Fra eventyr til nutiden)'}</span>
+                            <span style="font-size:0.84rem; color:#94a3b8;">${klodsHansDel1Level === 'a1'
+                                ? (isEn ? 'A1: Present tense, short everyday dialogues & A1 backpack words (24 words)' : 'A1: Nutid, korte hverdagsdialoger og A1-rygsækord (24 ord)')
+                                : (isEn ? 'A2: Past tense, present perfect, subordinate clauses & A2 backpack words (24 words)' : 'A2: Datid, førnutid, ledsætninger og A2-rygsækord (24 ord)')}</span>
+                        </div>
+                        <div style="display:inline-flex; gap:0.4rem; background:#0f1318; padding:0.25rem; border-radius:999px; border:1px solid rgba(203,213,225,0.14);">
+                            <button type="button" data-lvl="a1" style="padding:0.42rem 0.95rem; border-radius:999px; border:none; cursor:pointer; font-weight:700; font-size:0.84rem; transition:all 0.18s ease; ${klodsHansDel1Level === 'a1' ? 'background:#2b6e78; color:#f8fafc;' : 'background:transparent; color:#94a3b8;'}">A1 · ${isEn ? 'Easy' : 'Let'}</button>
+                            <button type="button" data-lvl="a2" style="padding:0.42rem 0.95rem; border-radius:999px; border:none; cursor:pointer; font-weight:700; font-size:0.84rem; transition:all 0.18s ease; ${klodsHansDel1Level === 'a2' ? 'background:#2b6e78; color:#f8fafc;' : 'background:transparent; color:#94a3b8;'}">A2 · ${isEn ? 'Medium' : 'Mellem'}</button>
+                        </div>
+                    `;
+                    lvlBar.querySelectorAll('button[data-lvl]').forEach(btn => {
+                        btn.onclick = () => {
+                            const chosen = btn.dataset.lvl;
+                            if (chosen === klodsHansDel1Level) return;
+                            stopSpeech();
+                            klodsHansDel1Level = chosen;
+                            localStorage.setItem('kh_del1_level_v1', chosen);
+                            renderView();
+                        };
+                    });
+                    sectionsContainer.appendChild(lvlBar);
+                }
                 const workshopHost = document.createElement('div');
                 workshopHost.className = 'hc-hverdag-workshop-host';
                 if (story.id === 'grantraeet') {
                     renderGrantraeetNutidenWorkshop(workshopHost);
                 } else if (story.id === 'klods_hans') {
-                    renderKlodsHansNutidenWorkshop(workshopHost);
+                    renderKlodsHansNutidenWorkshop(workshopHost, klodsHansDel1Level);
                 } else if (story.id === 'bazyliszek') {
                     renderBazyliszekNutidenWorkshop(workshopHost);
                 } else if (story.id === 'lech_czech_rus') {

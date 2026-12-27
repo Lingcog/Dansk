@@ -3,6 +3,7 @@ import { baseUrl } from './utils/config.js';
 export { baseUrl };
 import { initGlobalLanguageSwitcher } from './components/GlobalLanguageSwitcher.js';
 import { initDesignSystemToggle } from './components/DesignSystemToggle.js';
+import { initDailyUserCounter } from './components/DailyUserCounter.js';
 import { initSpotlightSearch } from './components/SpotlightSearch.js';
 import { renderLanguageView } from './views/LanguageView.js';
 import { renderMainView } from './views/MainView.js';
@@ -843,6 +844,7 @@ function handleRouting() {
 function boot() {
   initGlobalLanguageSwitcher();
   initDesignSystemToggle();
+  initDailyUserCounter();
   initSpotlightSearch(navigate);
   installGlobalVrimmelStandard();
   installGlobalWordDeepLinks(() => ({ lang: appState.lang || getLang(), currentView: appState.currentView }));

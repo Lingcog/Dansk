@@ -15,6 +15,8 @@ import { GRANTRAEET_VISUAL_NODES } from './GrantraeetVisualLab.js';
 import { SMOK_WAWELSKI_VISUAL_NODES } from './SmokWawelskiVisualLab.js';
 import { BAZYLISZEK_VISUAL_NODES } from './BazyliszekVisualLab.js';
 import { LECH_CZECH_RUS_VISUAL_NODES } from './LechCzechRusVisualLab.js';
+import { KLODS_HANS_A1_ALL_VISUAL_NODES, findKlodsHansA1Del1VisualNode, findKlodsHansA1VisualNode } from './KlodsHansA1VisualNodes.js';
+export { findKlodsHansA1VisualNode };
 
 // ============================================================================
 // MONOKROME SVG-IKONER (Stram, redaktionel stil - nul emojis)
@@ -670,46 +672,9 @@ export function findDel1VisualNodeByToken(lineIndex, token, level = 'a2') {
     const rawText = (token.text || '').toLowerCase().trim();
     const rawKey = (token.key || '').toLowerCase().trim();
 
-    // A1 Del 1 (9 prosa-linjer: 0..8) - 100 % synk med den faktiske A1-tekst, ingen støj-enkeltord
+    // A1 Del 1 (9 prosa-linjer: 0..8) - dedikerede 1:1 symbol-forklaringsbokse uden tekstbånd
     if (level === 'a1') {
-        const a1LineMap = {
-            0: ['gammel_gaard', 'ude_paa_landet', 'kh_a1_her_bor', 'far_havde_soenner'],
-            1: ['en_dag', 'fortalte_dem', 'gammel_far', 'hans_datter', 'skal_finde_mand', 'taler_bedst'],
-            2: ['tager_til_slottet', 'storebror', 'kh_a1_mange_flere', 'kan_tale', 'meget_klog'],
-            3: ['mellembror', 'vil_ogsaa_gaa', 'tager_til_slottet', 'mange_sange', 'taler_bedst'],
-            4: ['tredje_bror', 'kh_a1_ikke_klog', 'glad_smilede', 'klods_hans_yngst'],
-            5: ['vil_ogsaa_gaa', 'raabte', 'klods_hans_yngst', 'lo_hoejt', 'red_af_sted'],
-            6: ['klods_hans_yngst', 'kan_baere', 'glad_smilede', 'kh_a1_maa_faa', 'gammel_far', 'blive_gift'],
-            7: ['rystede_paa_hovedet', 'svarede', 'gammel_far', 'hest_vs_ged', 'kh_a1_kan_ikke_tale'],
-            8: ['kan_baere', 'klods_hans_yngst', 'baere_mig', 'sprang_op', 'mange_sange', 'her_kommer_jeg', 'raabte']
-        };
-        if (lineIndex === 0 && (rawText === 'gammel' || rawText === 'gård' || rawKey === 'gård' || rawKey === 'gammel')) {
-            return SENTENCE_1_VISUAL_NODES.find(n => n.id === 'gammel_gaard') || null;
-        }
-        if (lineIndex === 4 && (rawText === 'ikke' || rawText === 'klog' || rawKey === 'klog')) {
-            return SENTENCE_1_VISUAL_NODES.find(n => n.id === 'kh_a1_ikke_klog') || null;
-        }
-        if (lineIndex === 6 && (rawText === 'gamle' || rawText === 'ged' || rawKey === 'ged' || rawKey === 'gammel')) {
-            return SENTENCE_1_VISUAL_NODES.find(n => n.id === 'kan_baere') || null;
-        }
-        if (lineIndex === 6 && (rawText === 'hest' || rawKey === 'hest')) {
-            return SENTENCE_1_VISUAL_NODES.find(n => n.id === 'red_af_sted') || null;
-        }
-        if (lineIndex === 7 && (rawText === 'kan' || rawText === 'ikke' || rawText === 'tale' || rawKey === 'tale')) {
-            return SENTENCE_1_VISUAL_NODES.find(n => n.id === 'kh_a1_kan_ikke_tale') || null;
-        }
-        if (lineIndex === 7 && (rawText === 'får' || rawText === 'ingen' || rawText === 'hest' || rawKey === 'hest')) {
-            return SENTENCE_1_VISUAL_NODES.find(n => n.id === 'hest_vs_ged') || null;
-        }
-        const a1Ids = a1LineMap[lineIndex];
-        if (!a1Ids) return null;
-        for (const id of a1Ids) {
-            const node = SENTENCE_1_VISUAL_NODES.find(n => n.id === id);
-            if (node && (node.matchTokens.includes(rawText) || node.matchTokens.includes(rawKey))) {
-                return node;
-            }
-        }
-        return null;
+        return findKlodsHansA1Del1VisualNode(lineIndex, token);
     }
 
     // A2 Del 1 (linjer 1..8; linje 0 bruger findSentence1NodeByToken)
@@ -4384,7 +4349,8 @@ export function createSentence1VisualLab(vrimmelStageEl) {
             return;
         }
 
-        const node = SENTENCE_1_VISUAL_NODES.find(n => n.id === activeNodeId)
+        const node = KLODS_HANS_A1_ALL_VISUAL_NODES.find(n => n.id === activeNodeId)
+            || SENTENCE_1_VISUAL_NODES.find(n => n.id === activeNodeId)
             || SCENE_2_VISUAL_NODES.find(n => n.id === activeNodeId)
             || SCENE_3_VISUAL_NODES.find(n => n.id === activeNodeId)
             || GRANTRAEET_VISUAL_NODES.find(n => n.id === activeNodeId)
@@ -4394,25 +4360,27 @@ export function createSentence1VisualLab(vrimmelStageEl) {
             || SENTENCE_1_VISUAL_NODES[0];
         updateVrimmelOverlay(node);
 
-        const leftMedia = node.leftDiagramType
-            ? (node.diagramLabel
-                ? `
+        const leftMedia = node.customSvg
+            ? node.customSvg
+            : (node.leftDiagramType
+                ? (node.diagramLabel
+                    ? `
+                        <div class="kh-s1-hybrid-stage">
+                            ${renderCustomDiagram(node.leftDiagramType)}
+                            ${node.diagramNegated ? khNegationImageOverlay(node.diagramLabel) : khLabelBand(node.diagramLabel)}
+                        </div>
+                    `
+                    : renderCustomDiagram(node.leftDiagramType))
+                : `
                     <div class="kh-s1-hybrid-stage">
-                        ${renderCustomDiagram(node.leftDiagramType)}
-                        ${node.diagramNegated ? khNegationImageOverlay(node.diagramLabel) : khLabelBand(node.diagramLabel)}
+                        <img src="${node.leftImg}" alt="${node.leftTitle}" class="kh-s1-illus-img" />
+                        ${node.hybridOverlaySvg !== undefined ? node.hybridOverlaySvg : renderHybridOverlaySvg(node.id, 'left')}
                     </div>
-                `
-                : renderCustomDiagram(node.leftDiagramType))
-            : `
-                <div class="kh-s1-hybrid-stage">
-                    <img src="${node.leftImg}" alt="${node.leftTitle}" class="kh-s1-illus-img" />
-                    ${node.hybridOverlaySvg || renderHybridOverlaySvg(node.id, 'left')}
-                </div>
-                ${node.leftBelowDiagramType ? renderCustomDiagram(node.leftBelowDiagramType) : ''}
-            `;
+                    ${node.leftBelowDiagramType ? renderCustomDiagram(node.leftBelowDiagramType) : ''}
+                `);
 
         const isGrantraeetCleanBox = Boolean(node && typeof node.id === 'string' && (node.id.startsWith('gr_s1_') || node.id.startsWith('gr_s2_') || node.id.startsWith('gr_s3_')));
-        const isKlodsHansDel1CleanBox = Boolean(node && SENTENCE_1_VISUAL_NODES.some(n => n.id === node.id));
+        const isKlodsHansDel1CleanBox = Boolean(node && (KLODS_HANS_A1_ALL_VISUAL_NODES.some(n => n.id === node.id) || SENTENCE_1_VISUAL_NODES.some(n => n.id === node.id)));
         const isKlodsHansDel2CleanBox = Boolean(node && SCENE_2_VISUAL_NODES.some(n => n.id === node.id));
         const isKlodsHansDel3CleanBox = Boolean(node && SCENE_3_VISUAL_NODES.some(n => n.id === node.id));
         const isSmokWawelskiCleanBox = Boolean(node && typeof node.id === 'string' && node.id.startsWith('sw_s'));

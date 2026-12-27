@@ -1,7 +1,13 @@
-import { getTranslation } from '../utils/i18n.js';
+import { getTranslation, getLang } from '../utils/i18n.js';
 import { baseUrl } from '../utils/config.js';
+import { getInteractiveStoryTexts, RTL_LANGS } from '../utils/interactive_story_i18n.js';
 
 export function renderInteractiveStoryView(container, navigateFn) {
+    const lang = getLang();
+    const t = getInteractiveStoryTexts(lang);
+    const isRtl = RTL_LANGS.has(lang);
+    const dirAttr = isRtl ? 'rtl' : 'ltr';
+
     const viewContainer = document.createElement('div');
     viewContainer.className = 'view-container story-view-container';
 
@@ -10,16 +16,16 @@ export function renderInteractiveStoryView(container, navigateFn) {
     topBar.className = 'top-bar';
     const backBtn = document.createElement('button');
     backBtn.className = 'back-btn';
-    backBtn.innerHTML = `← ${getTranslation('back') || 'Tilbage'}`;
+    backBtn.innerHTML = `← ${getTranslation('back') || t.back}`;
     backBtn.onclick = () => navigateFn('historier_menu');
     topBar.appendChild(backBtn);
     
     const resetBtn = document.createElement('button');
     resetBtn.className = 'back-btn';
     resetBtn.style.color = '#ff5e5b';
-    resetBtn.innerHTML = `↻ Start forfra`;
+    resetBtn.innerHTML = `↻ ${t.startOver}`;
     resetBtn.onclick = () => {
-        if(confirm('Er du sikker på, at du vil starte historien forfra?')) {
+        if(confirm(t.confirmRestart)) {
             localStorage.removeItem('story_progress');
             currentStepIndex = 0;
             appState.currentPhase = 'trps';
@@ -44,9 +50,9 @@ export function renderInteractiveStoryView(container, navigateFn) {
     function initStoryData() {
         storyData = [
             // --- SCENE 1 ---
-            { type: 'narrative', text: '📍 Scene 1: Sprogskolen. Et lyst klasselokale. Du sidder ved et bord. Mateo, en ny kursist, sætter sig ved siden af dig.' },
+            { type: 'narrative', text: t.scene1 },
             { type: 'user_action', 
-              trps: 'Præsenter dig selv og spørg, hvad han hedder.', 
+              trps: t.trps1, 
               construction: {
                 type: 'OP', 
                 words: ['Hej,', 'jeg', 'hedder', `${userName}.`, 'Hvad', 'hedder', 'du?']
@@ -58,7 +64,7 @@ export function renderInteractiveStoryView(container, navigateFn) {
             },
             { type: 'npc', name: 'Mateo', text: `Hej ${userName}. Jeg hedder Mateo. Jeg er ny her på holdet.` },
             { type: 'user_action',
-              trps: 'Byd ham velkommen og spørg, hvor han kommer fra.',
+              trps: t.trps2,
               construction: {
                 type: 'OP',
                 words: ['Velkommen', 'til!', 'Hvor', 'kommer', 'du', 'fra?']
@@ -70,7 +76,7 @@ export function renderInteractiveStoryView(container, navigateFn) {
             },
             { type: 'npc', name: 'Mateo', text: 'Jeg kommer fra Spanien. Og hvad med dig? Hvor kommer du fra?' },
             { type: 'user_action',
-              trps: 'Fortæl ham, hvilket land du kommer fra.',
+              trps: t.trps3,
               construction: {
                 type: 'OP',
                 words: ['Jeg', 'kommer', 'fra', '[dit land]']
@@ -81,7 +87,7 @@ export function renderInteractiveStoryView(container, navigateFn) {
               }
             },
             { type: 'user_action',
-              trps: 'Spørg hvor længe han har boet her i Danmark.',
+              trps: t.trps4,
               construction: {
                 type: 'OP',
                 words: ['Hvor', 'længe', 'har', 'du', 'boet', 'her', 'i', 'Danmark?']
@@ -94,9 +100,9 @@ export function renderInteractiveStoryView(container, navigateFn) {
             { type: 'npc', name: 'Mateo', text: 'Jeg har boet her i syv måneder.' },
 
             // --- SCENE 2 ---
-            { type: 'narrative', text: '📍 Scene 2: Grønthandleren. Du er hos den lokale grønthandler for at købe ind.' },
+            { type: 'narrative', text: t.scene2 },
             { type: 'user_action',
-              trps: 'Du vil gerne vide, hvor tomaterne er. Hvordan spørger du?',
+              trps: t.trps5,
               construction: {
                 type: 'MO',
                 text: 'Hej. Undskyld, hvor er [blank_0]?',
@@ -104,7 +110,7 @@ export function renderInteractiveStoryView(container, navigateFn) {
                     { 
                         answer: 'tomaterne', 
                         options: ['tomater', 'tomaterne', 'tomat'],
-                        feedback: 'Husk at bruge <b>bestemt form</b>, fordi du spørger til nogle specifikke tomater. (Se evt. fladen <a href="#" class="feedback-link" style="color: #ff9800; text-decoration: underline;">"En kat / katten?"</a>)'
+                        feedback: t.fbDefinite
                     }
                 ]
               },
@@ -115,7 +121,7 @@ export function renderInteractiveStoryView(container, navigateFn) {
             },
             { type: 'npc', name: 'Grønthandler', text: 'De står lige derovre i den røde kasse.' },
             { type: 'user_action',
-              trps: 'Spørg om prisen på et kilo tomater.',
+              trps: t.trps6,
               construction: {
                 type: 'MO',
                 text: 'Hvad koster et kilo [blank_0]?',
@@ -123,7 +129,7 @@ export function renderInteractiveStoryView(container, navigateFn) {
                     { 
                         answer: 'tomater', 
                         options: ['tomater', 'tomaterne', 'tomat'],
-                        feedback: 'Husk at bruge <b>ubestemt form</b>, fordi du spørger til prisen på tomater generelt og ikke nogle specifikke tomater. (Se evt. fladen <a href="#" class="feedback-link" style="color: #ff9800; text-decoration: underline;">"En kat / katten?"</a>)'
+                        feedback: t.fbIndefinite
                     }
                 ]
               },
@@ -134,7 +140,7 @@ export function renderInteractiveStoryView(container, navigateFn) {
             },
             { type: 'npc', name: 'Grønthandler', text: 'De koster 25 kroner for et kilo. De er meget friske i dag.' },
             { type: 'user_action',
-              trps: 'Bestil et kilo røde tomater og et kilo grønne agurker.',
+              trps: t.trps7,
               construction: {
                 type: 'MO',
                 text: 'Jeg vil gerne bede om et kilo af de [blank_0] tomater og et kilo af de [blank_1] agurker.',
@@ -151,10 +157,10 @@ export function renderInteractiveStoryView(container, navigateFn) {
             { type: 'npc', name: 'Grønthandler', text: 'Værsgo. Det bliver 30 kroner i alt. Hav en god dag!' },
 
             // --- SCENE 3 ---
-            { type: 'narrative', text: '📍 Scene 3: Hjemme i køkkenet. Du står og laver aftensmad. Din veninde Sofie ringer.' },
+            { type: 'narrative', text: t.scene3 },
             { type: 'npc', name: 'Sofie', text: `Hej ${userName}, det er Sofie! Hvad laver du?` },
             { type: 'user_action',
-              trps: 'Fortæl, at du står i køkkenet og laver aftensmad.',
+              trps: t.trps8,
               construction: {
                 type: 'OP',
                 words: ['Jeg', 'står', 'i', 'køkkenet', 'og', 'laver', 'aftensmad.']
@@ -166,7 +172,7 @@ export function renderInteractiveStoryView(container, navigateFn) {
             },
             { type: 'npc', name: 'Sofie', text: 'Uh, det lyder lækkert. Hvad laver du for noget mad?' },
             { type: 'user_action',
-              trps: 'Fortæl, at du laver pasta med hjemmelavet tomatsovs og hvidløg.',
+              trps: t.trps9,
               construction: {
                 type: 'MO',
                 text: 'Jeg laver pasta med hjemmelavet tomatsovs og [blank_0].',
@@ -181,7 +187,7 @@ export function renderInteractiveStoryView(container, navigateFn) {
             },
             { type: 'npc', name: 'Sofie', text: 'Mums! Jeg elsker pasta. Spiser du ofte pasta?' },
             { type: 'user_action',
-              trps: 'Svar at du tit spiser det, og spørg hende.',
+              trps: t.trps10,
               construction: {
                 type: 'OP',
                 words: ['Ja,', 'jeg', 'spiser', 'det', 'ret', 'tit,', 'og', 'hvad', 'med', 'dig?']
@@ -193,7 +199,7 @@ export function renderInteractiveStoryView(container, navigateFn) {
             },
             { type: 'npc', name: 'Sofie', text: 'Jeg spiser nogle gange pasta. ' },
             { type: 'user_action',
-              trps: 'Inviter hende over til mad (ren mundtlig øvelse).',
+              trps: t.trps11,
               construction: {
                 type: 'HIDDEN_OP',
                 words: ['Vil', 'du', 'komme', 'over', 'og', 'spise', 'med?', 'Der', 'er', 'rigeligt', 'mad!'],
@@ -205,7 +211,7 @@ export function renderInteractiveStoryView(container, navigateFn) {
               }
             },
             { type: 'npc', name: 'Sofie', text: 'Ja tak! Jeg er der om ti minutter!' },
-            { type: 'narrative', text: '🏆 Historien er slut! Du klarede alle opgaver.' }
+            { type: 'narrative', text: t.storyEnd }
         ];
     }
 
@@ -223,24 +229,25 @@ export function renderInteractiveStoryView(container, navigateFn) {
         const card = document.createElement('div');
         card.className = 'exercise-card';
         card.style.textAlign = 'center';
+        card.dir = dirAttr;
 
         const h1 = document.createElement('h2');
-        h1.textContent = 'Velkommen til Historien';
+        h1.textContent = t.startHeading;
         h1.style.marginBottom = '1rem';
 
         const p = document.createElement('p');
-        p.textContent = 'Indtast dit navn for at starte. Du vil spille hovedrollen i historien.';
+        p.textContent = t.startDesc;
         p.style.marginBottom = '2rem';
         p.style.color = 'var(--text-muted)';
 
         const input = document.createElement('input');
         input.type = 'text';
-        input.placeholder = 'Dit navn...';
+        input.placeholder = t.namePlaceholder;
         input.className = 'story-input';
 
         const btn = document.createElement('button');
         btn.className = 'gemini-btn';
-        btn.textContent = 'Start Historien';
+        btn.textContent = t.startBtn;
         btn.style.marginTop = '1.5rem';
         btn.onclick = () => {
             if (input.value.trim().length > 0) {
@@ -281,12 +288,14 @@ export function renderInteractiveStoryView(container, navigateFn) {
             if (step.type === 'narrative') {
                 const bubble = document.createElement('div');
                 bubble.className = 'chat-bubble narrative';
+                bubble.dir = dirAttr;
                 bubble.textContent = step.text;
                 chatContainer.appendChild(bubble);
             } 
             else if (step.type === 'npc') {
                 const bubble = document.createElement('div');
                 bubble.className = 'chat-bubble npc';
+                bubble.dir = 'ltr';
                 bubble.innerHTML = `<strong>${step.name}:</strong> ${step.text}`;
                 chatContainer.appendChild(bubble);
             }
@@ -295,6 +304,7 @@ export function renderInteractiveStoryView(container, navigateFn) {
                     // Past user action - just show the completed text
                     const bubble = document.createElement('div');
                     bubble.className = 'chat-bubble user past';
+                    bubble.dir = 'ltr';
                     bubble.innerHTML = `<strong>${userName}:</strong> ${step.pronunciation.target}`;
                     chatContainer.appendChild(bubble);
                 } else {
@@ -317,6 +327,7 @@ export function renderInteractiveStoryView(container, navigateFn) {
         // 1. TRPS (Thought Bubble)
         const trpsBox = document.createElement('div');
         trpsBox.className = 'trps-box';
+        trpsBox.dir = dirAttr;
         trpsBox.innerHTML = `💭 <em>${step.trps}</em>`;
         actionBox.appendChild(trpsBox);
 
@@ -337,7 +348,7 @@ export function renderInteractiveStoryView(container, navigateFn) {
             }
         } else if (step.construction.type !== 'HIDDEN_OP') {
             // Already constructed, show the correct sentence
-            constructBox.innerHTML = `<div style="color: #4caf50; font-weight: bold; margin: 1rem 0;">✓ Sætning bygget!</div>`;
+            constructBox.innerHTML = `<div dir="${dirAttr}" style="color: #4caf50; font-weight: bold; margin: 1rem 0;">${t.sentenceBuilt}</div>`;
         }
         actionBox.appendChild(constructBox);
 
@@ -364,11 +375,14 @@ export function renderInteractiveStoryView(container, navigateFn) {
 
         const dropZone = document.createElement('div');
         dropZone.className = 'op-dropzone';
+        dropZone.dir = 'ltr';
         
         const poolZone = document.createElement('div');
         poolZone.className = 'op-poolzone';
+        poolZone.dir = 'ltr';
         
         const feedbackArea = document.createElement('div');
+        feedbackArea.dir = dirAttr;
         feedbackArea.style.textAlign = 'center';
         feedbackArea.style.marginTop = '1rem';
         feedbackArea.style.fontSize = '1.1rem';
@@ -415,7 +429,7 @@ export function renderInteractiveStoryView(container, navigateFn) {
                     dropZone.style.border = '2px solid #ff5e5b';
                     appState.opFails++;
                     if (appState.opFails >= 2 && step.construction.fallbackLink) {
-                        feedbackArea.innerHTML = `<span style="color:#ffcc00">Driller det? <a href="#" id="fb-link" style="color:white; text-decoration:underline;">Klik her for at træne ordstilling i spørgsmål</a>.</span>`;
+                        feedbackArea.innerHTML = `<span style="color:#ffcc00">${t.opFallback}</span>`;
                         setTimeout(() => {
                             document.getElementById('fb-link').onclick = (e) => {
                                 e.preventDefault();
@@ -440,6 +454,7 @@ export function renderInteractiveStoryView(container, navigateFn) {
     function renderManglerOrd(container, step) {
         const textContainer = document.createElement('div');
         textContainer.className = 'grammatik-text-container';
+        textContainer.dir = 'ltr';
         textContainer.style.margin = '1rem 0';
         textContainer.style.fontSize = '1.2rem';
 
@@ -484,7 +499,7 @@ export function renderInteractiveStoryView(container, navigateFn) {
                                 };
                             }
                         } else {
-                            feedbackContainer.textContent = 'Prøv igen.';
+                            feedbackContainer.textContent = t.tryAgain;
                         }
                     } else {
                         select.classList.remove('wrong', 'correct');
@@ -501,6 +516,7 @@ export function renderInteractiveStoryView(container, navigateFn) {
 
         const feedbackContainer = document.createElement('div');
         feedbackContainer.className = 'mo-feedback';
+        feedbackContainer.dir = dirAttr;
         feedbackContainer.style.color = '#ff9800';
         feedbackContainer.style.fontSize = '0.95rem';
         feedbackContainer.style.marginTop = '10px';
@@ -535,10 +551,13 @@ export function renderInteractiveStoryView(container, navigateFn) {
         pronCont.style.marginTop = '1rem';
 
         const instruction = document.createElement('div');
-        instruction.innerHTML = `<strong>Udtale-test:</strong> Tryk på mikrofonen og læs din sætning højt.`;
+        instruction.dir = dirAttr;
+        instruction.style.textAlign = 'center';
+        instruction.innerHTML = t.pronInstruction;
         
         const sentenceDisplay = document.createElement('div');
         sentenceDisplay.className = 'udtale-sentence';
+        sentenceDisplay.dir = 'ltr';
         sentenceDisplay.style.fontSize = '1.5rem';
         sentenceDisplay.style.fontWeight = 'bold';
         sentenceDisplay.style.textAlign = 'center';
@@ -552,7 +571,8 @@ export function renderInteractiveStoryView(container, navigateFn) {
         progressContainer.style.margin = '1rem 0';
         
         const label = document.createElement('span');
-        label.textContent = 'Mestring:';
+        label.textContent = t.masteryLabel;
+        label.dir = dirAttr;
         label.style.fontWeight = 'bold';
         
         const barWrapper = document.createElement('div');
@@ -594,12 +614,14 @@ export function renderInteractiveStoryView(container, navigateFn) {
         micBtn.innerHTML = '🎤';
         
         const statusText = document.createElement('div');
+        statusText.dir = dirAttr;
         statusText.style.color = 'var(--text-muted)';
-        statusText.textContent = 'Klar...';
+        statusText.textContent = t.statusReady;
 
         const nextBtn = document.createElement('button');
         nextBtn.className = 'gemini-btn';
-        nextBtn.textContent = 'Videre i historien ➔';
+        nextBtn.dir = dirAttr;
+        nextBtn.textContent = t.continueBtn;
         nextBtn.style.display = 'none';
         nextBtn.onclick = () => {
             currentStepIndex++;
@@ -612,13 +634,14 @@ export function renderInteractiveStoryView(container, navigateFn) {
 
         const skipBtn = document.createElement('button');
         skipBtn.className = 'back-btn';
-        skipBtn.textContent = 'Spring over (kun for test)';
+        skipBtn.dir = dirAttr;
+        skipBtn.textContent = t.skipBtn;
         skipBtn.onclick = nextBtn.onclick;
 
         // Speech Logic
         const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
         if (!SpeechRecognition) {
-            statusText.textContent = 'Browser understøtter ikke mikrofon. Tryk Spring over.';
+            statusText.textContent = t.noMicSupport;
             skipBtn.style.display = 'block';
         } else {
             const recognition = new SpeechRecognition();
@@ -631,7 +654,7 @@ export function renderInteractiveStoryView(container, navigateFn) {
                     recognition.start();
                     isListening = true;
                     micBtn.classList.add('listening');
-                    statusText.innerHTML = 'Lytter... Tal nu (stopper af sig selv)';
+                    statusText.innerHTML = t.listening;
                     progressContainer.style.display = 'none';
                     progressBar.style.width = '0%';
                     scoreText.textContent = '0%';
@@ -641,7 +664,7 @@ export function renderInteractiveStoryView(container, navigateFn) {
 
             recognition.onresult = (e) => {
                 const spoken = e.results[0][0].transcript;
-                statusText.innerHTML = `Behandler...`;
+                statusText.innerHTML = t.evaluating;
                 evaluatePronunciation(spoken);
             };
 
@@ -701,11 +724,11 @@ export function renderInteractiveStoryView(container, navigateFn) {
                 setTimeout(() => {
                     progressBar.style.width = score + '%';
                     scoreText.textContent = score + '%';
-                    const spokenHTML = `<div style="margin-top: 1rem; padding: 1rem; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); border-radius: 12px; font-size: 1.1rem; color: #ffffff; text-align: center;">Du sagde:<br/><span style="color: #ffcc00; font-size: 1.3rem; font-weight: bold; line-height: 1.8;">"${spoken}"</span></div>`;
+                    const spokenHTML = `<div dir="${dirAttr}" style="margin-top: 1rem; padding: 1rem; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); border-radius: 12px; font-size: 1.1rem; color: #ffffff; text-align: center;">${t.youSaid}<br/><span dir="ltr" style="color: #ffcc00; font-size: 1.3rem; font-weight: bold; line-height: 1.8;">"${spoken}"</span></div>`;
                     
                     if (score >= 80) {
                         progressBar.style.background = '#4caf50';
-                        statusText.innerHTML = `<span style="color:#4caf50; font-weight: bold;">Flot udtalt!</span>${spokenHTML}`;
+                        statusText.innerHTML = `<span style="color:#4caf50; font-weight: bold;">${t.greatPron}</span>${spokenHTML}`;
                         
                         if (isHiddenOP) {
                             const spans = sentenceDisplay.querySelectorAll('.udtale-word');
@@ -721,7 +744,7 @@ export function renderInteractiveStoryView(container, navigateFn) {
                         if (appState.pronunciationFails >= 2 && step.construction.type === 'HIDDEN_OP') {
                             // Fallback triggered!
                             progressBar.style.background = '#ffcc00';
-                            statusText.innerHTML = `<span style="color:#ffcc00; font-weight: bold;">Det var tæt på! Lad os prøve at bygge sætningen først som hjælp.</span>${spokenHTML}`;
+                            statusText.innerHTML = `<span style="color:#ffcc00; font-weight: bold;">${t.closeBuildFirst}</span>${spokenHTML}`;
                             
                             setTimeout(() => {
                                 step.construction.type = 'OP'; // Downgrade to standard OP
@@ -730,7 +753,7 @@ export function renderInteractiveStoryView(container, navigateFn) {
                                 renderStory(); // Rerender to show OP
                             }, 3000);
                         } else {
-                            statusText.innerHTML = `<span style="color:#ff5e5b; font-weight: bold;">Næsten! Prøv igen.</span>${spokenHTML}`;
+                            statusText.innerHTML = `<span style="color:#ff5e5b; font-weight: bold;">${t.almostPron}</span>${spokenHTML}`;
                         }
                     }
                 }, 100);

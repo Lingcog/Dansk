@@ -66,8 +66,6 @@ export function renderDagensOpgaveView(container, navigateFn) {
             svgIcon: dsSvgIcons.activity(22),
             titleKey: 'grammatikSansningTitle',
             fallbackTitle: 'Grammatik og min sansning af verden',
-            comingSoon: true,
-            comingSoonLabel: 'Prøveversion (Beta)',
             action: () => navigateFn('grammatik_sansning')
         },
         {
@@ -75,8 +73,6 @@ export function renderDagensOpgaveView(container, navigateFn) {
             svgIcon: dsSvgIcons.bookOpen(22),
             titleKey: 'ordSansningTitle',
             fallbackTitle: 'Ord og min sansning af verden',
-            comingSoon: true,
-            comingSoonLabel: 'Prøveversion (Beta)',
             action: () => navigateFn('ord_sansning')
         },
         {

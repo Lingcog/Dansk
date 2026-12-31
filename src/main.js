@@ -474,30 +474,6 @@ export function navigate(viewTarget, extraData = {}, skipHashUpdate = false) {
   } else if (viewTarget === 'punktet_og_broen') {
     appState.currentView = 'punktet_og_broen';
     lazyRender(appDiv, token, () => import('./views/PunktetOgBroenView.js'), 'renderPunktetOgBroenView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-  } else if (
-    (viewTarget === 'grammatik_sansning' ||
-      viewTarget === 'ord_sansning' ||
-      viewTarget === 'sansning' ||
-      viewTarget === 'tilstand_forvandling' ||
-      viewTarget.startsWith('sansning_') ||
-      [
-        'flade1_substans', 'flade1_dynamik', 'flade2_dynamik', 'flade2_rum_tid', 'flade3_rum_tid',
-        'flade3_modalitet', 'flade4_modalitet', 'flade4_flow', 'flade5_flow',
-        'stof_enhed', 'bestemthed', 'adjektiv_bestemthed', 'aktivitet_til_ting',
-        'i_paa', 'praepositionsverber', 'denne_den', 'sin_hans', 'social_deiksis', 'hypotese_datid',
-        'form_masse', 'aspekt_maade', 'vaere_blive', 'rummet_taersklen', 'partikelverber', 'sansning_praefikser', 'praefikser',
-        'sindets_sansning', 'fundamentets_fasthed', 'evidensens_kilde', 'modalverbernes_pres',
-        'uhindret_fremdrift', 'kraft_mod_modstand', 'valg_skilleveje', 'saetningsdansen'
-      ].includes(viewTarget)) &&
-    !(typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    ))
-  ) {
-    navigate('dagens_opgave', {}, true);
-    return;
   } else if (viewTarget === 'ord_sansning') {
     appState.currentView = 'ord_sansning';
     lazyRender(appDiv, token, () => import('./views/OrdSansningView.js'), 'renderOrdSansningView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });

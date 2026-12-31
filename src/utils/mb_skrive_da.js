@@ -153,6 +153,7 @@ export const MB_SKRIVE_DA = {
     sh_sc_dag: 'Fortæl om din dag / weekend',
     sh_sc_mail: 'Skriv en kort mail',
     sh_sc_mening: 'Min mening om et emne',
+    sh_sc_argumentation: 'Argumentation',
     sh_sc_person: 'En person jeg godt kan lide',
     sh_sc_arbejde: 'Arbejde & fremtidsplaner',
     sh_sc_rejse: 'En rejse eller god oplevelse',

@@ -188,6 +188,13 @@ export const KLODS_HANS_NUTIDEN_A2_TRACKS = [
         transferWords: ['fortalte', 'hvis', 'mens', 'alligevel', 'egen'],
         storyIntroDa: 'I morges sad Amira ved køkkenbordet med sin mand og deres søn. Mens de spiste morgenmad, fortalte manden, at han skulle arbejde sent. Hvis det regner i eftermiddag, henter Amira sønnen i bil, men ellers cykler de hjem alligevel.',
         storyIntroEn: 'This morning Amira and her family planned the day over breakfast. Notice the Part 1 A2 words: **fortalte** (told), **hvis** (if), **mens** (while), **alligevel** (anyway), **egen** (own).',
+        everydayDialog: [
+            { speaker: 'Amira', da: 'Hvis du henter vores søn klokken fire, så køber jeg ind på vej hjem.', en: 'If you pick up our son at four, then I will do the shopping on the way home.' },
+            { speaker: 'Mand', da: 'Det passer mig fint. Jeg har jo et møde til halv fire, men jeg når det alligevel.', en: 'That suits me fine. I have a meeting until 3:30, you know, but I will make it anyway.' },
+            { speaker: 'Amira', da: 'Skal vi lave noget nemt til aftensmad? Jeg er ret træt i dag.', en: 'Shall we make something easy for dinner? I am quite tired today.' },
+            { speaker: 'Mand', da: 'Ja, bare pasta eller suppe. Min søster fortalte forresten, at hun kommer forbi på søndag.', en: 'Yes, just pasta or soup. By the way, my sister told me she is dropping by on Sunday.' },
+            { speaker: 'Amira', da: 'Ej, hvor hyggeligt! Så bager jeg boller søndag morgen, mens I dækker bord.', en: 'Oh, how nice! Then I will bake buns Sunday morning while you set the table.' }
+        ],
         mirror: {
             fairyQuote: 'En dag **fortalte** den gamle far dem, at kongens datter skulle finde en mand.',
             everydayTemplate: 'Mens de spiste morgenmad, fortalte manden om sin lange ___ på kontoret.',
@@ -330,6 +337,14 @@ export const KLODS_HANS_NUTIDEN_A2_TRACKS = [
         transferWords: ['stolt', 'altid', 'komplicerede', 'som', 'trådte frem'],
         storyIntroDa: 'I lørdags spillede Yusufs hold en svær kamp mod et stærkt hold. Træneren forklarede nogle komplicerede regler før kampen, men Yusuf holdt hovedet koldt. Da hans lillebror trådte frem og scorede et mål, var Yusuf meget stolt af ham.',
         storyIntroEn: 'Last Saturday Yusuf’s team played a tough match. Notice the Part 1 A2 words: **stolt** (proud), **altid** (always), **komplicerede** (complicated), **som** (who/which), **trådte frem** (stepped forward).',
+        everydayDialog: [
+            { speaker: 'Holdkammerat', da: 'God træning i dag, Yusuf! Du var virkelig god til at dække op.', en: 'Good practice today, Yusuf! You were really good at defending.' },
+            { speaker: 'Yusuf', da: 'Tak! Jeg er stadig ikke så hurtig som jer andre, men jeg øver mig hver uge.', en: 'Thanks! I am still not as fast as the rest of you, but I practice every week.' },
+            { speaker: 'Holdkammerat', da: 'Træneren sagde jo også, at du er blevet meget bedre på det sidste.', en: 'The coach also said, you know, that you have improved a lot lately.' },
+            { speaker: 'Yusuf', da: 'Det gør mig faktisk ret stolt. I starten syntes jeg, reglerne var lidt komplicerede.', en: 'That actually makes me quite proud. At first I thought the rules were a bit complicated.' },
+            { speaker: 'Holdkammerat', da: 'Har du lyst til en kop kaffe i klubhuset, inden vi tager hjem?', en: 'Do you feel like a cup of coffee in the clubhouse before we head home?' },
+            { speaker: 'Yusuf', da: 'Ja gerne! Jeg har tyve minutter, så jeg bliver lige lidt endnu.', en: 'Yes please! I have twenty minutes, so I will stay a little longer.' }
+        ],
         mirror: {
             fairyQuote: '»Jeg kan tale om store og **komplicerede** ting!« sagde storebror **stolt**.',
             everydayTemplate: 'Træneren forklarede nogle komplicerede ___ før kampen.',
@@ -472,6 +487,14 @@ export const KLODS_HANS_NUTIDEN_A2_TRACKS = [
         transferWords: ['af sted', 'sprang', 'egen', 'alligevel', 'bære'],
         storyIntroDa: 'I morges skulle Sara til et vigtigt møde på kontoret, men hendes bus blev aflyst. Hun sprang hurtigt op på sin egen cykel og kørte af sted i modvind. Selv om hun fik sved på panden, nåede hun frem til tiden alligevel.',
         storyIntroEn: 'This morning Sara’s bus was cancelled before an important meeting. Notice the Part 1 A2 words: **af sted** (off), **sprang** (jumped), **egen** (own), **alligevel** (anyway), **bære** (carry).',
+        everydayDialog: [
+            { speaker: 'Sara', da: 'Undskyld, at jeg kommer fem minutter for sent!', en: 'Sorry that I am five minutes late!' },
+            { speaker: 'Kollega', da: 'Det er helt i orden, vi er lige startet. Var der problemer med bussen?', en: 'That is completely fine, we just started. Were there problems with the bus?' },
+            { speaker: 'Sara', da: 'Ja, den blev aflyst, mens jeg stod ved stoppestedet.', en: 'Yes, it was cancelled while I was standing at the stop.' },
+            { speaker: 'Kollega', da: 'Øv, hvordan kom du så herind så hurtigt?', en: 'Ugh, how did you get in here so quickly then?' },
+            { speaker: 'Sara', da: 'Jeg gik bare hjem og tog min egen cykel — så nåede jeg mødet alligevel.', en: 'I just went home and took my own bike — so I made the meeting anyway.' },
+            { speaker: 'Kollega', da: 'Godt klaret! Sæt dig bare, så gennemgår vi planen sammen.', en: 'Well done! Just have a seat, and we will go through the plan together.' }
+        ],
         mirror: {
             fairyQuote: 'Han **sprang** op på geden og red **af sted** ud ad vejen.',
             everydayTemplate: 'Sara sprang op på sin egen ___ og kørte af sted mod kontoret.',
@@ -614,6 +637,14 @@ export const KLODS_HANS_NUTIDEN_A2_TRACKS = [
         transferWords: ['har fundet', 'viste', 'fineste', 'jo', 'for'],
         storyIntroDa: 'I søndags gik Peter på loppemarked og fandt den fineste gamle messinglampe. Da han kom hjem, viste han lampen til sin veninde og sagde: »Se, hvad jeg har fundet!« Hun blev begejstret, for den passede jo perfekt til stuen.',
         storyIntroEn: 'Last Sunday Peter found a vintage brass lamp at a flea market. Notice the Part 2 A2 words: **har fundet** (have found), **viste** (showed), **fineste** (finest), **jo** (you know/after all), **for** (because).',
+        everydayDialog: [
+            { speaker: 'Peter', da: 'Hej! Virker den her lampe stadig, eller skal ledningen skiftes?', en: 'Hi! Does this lamp still work, or does the cord need replacing?' },
+            { speaker: 'Sælger', da: 'Den virker helt fint — jeg testede den jo lige i morges.', en: 'It works completely fine — I just tested it this morning, you know.' },
+            { speaker: 'Peter', da: 'Hvad skal du have for den, hvis jeg også tager de to kopper?', en: 'What do you want for it if I also take those two cups?' },
+            { speaker: 'Sælger', da: 'Lad os sige 150 kroner i alt, for det er jo søndag.', en: 'Let’s say 150 kroner in total, because it is Sunday after all.' },
+            { speaker: 'Peter', da: 'Det er en aftale! Tager du MobilePay, eller skal det være kontant?', en: 'Deal! Do you take MobilePay, or should it be cash?' },
+            { speaker: 'Sælger', da: 'MobilePay er helt fint — nummeret står bare her på skiltet.', en: 'MobilePay is totally fine — the number is just right here on the sign.' }
+        ],
         mirror: {
             fairyQuote: '»Se, hvad jeg **har fundet** på landevejen!« Og så **viste** han dem en død krage.',
             everydayTemplate: 'Peter viste stolt den gamle ___ frem, som han havde fundet på loppemarkedet.',
@@ -756,6 +787,13 @@ export const KLODS_HANS_NUTIDEN_A2_TRACKS = [
         transferWords: ['tænkte', 'fyldte', 'længere fremme', 'spurgte', 'videre'],
         storyIntroDa: 'I går eftermiddags var der travlt i supermarkedet, da Lina handlede ind. Hun fyldte kurven med grøntsager og brød, mens hun tænkte på ugens madplan. Lidt længere fremme ved kassen spurgte en venlig mand, om hun ville foran ham, fordi hun kun havde få varer.',
         storyIntroEn: 'Yesterday afternoon the supermarket was busy when Lina went shopping. Notice the Part 2 A2 words: **tænkte** (thought), **fyldte** (filled), **længere fremme** (further ahead), **spurgte** (asked), **videre** (on).',
+        everydayDialog: [
+            { speaker: 'Lina', da: 'Undskyld, I har jo ikke flere af de små mælk her — er de udsolgt?', en: 'Excuse me, you don’t have any more of the small milks here — are they sold out?' },
+            { speaker: 'Ansat', da: 'Lad mig lige kigge. Der står nogle flere lidt længere fremme på nederste hylde.', en: 'Let me just look. There are some more a bit further ahead on the bottom shelf.' },
+            { speaker: 'Lina', da: 'Åh, dem havde jeg ikke set! Mange tak for hjælpen.', en: 'Oh, I hadn’t seen those! Thank you very much for the help.' },
+            { speaker: 'Ansat', da: 'Det var så lidt. Hvis du skal til kassen, så åbner vi kasse to lige om lidt.', en: 'You’re welcome. If you are heading to checkout, we are opening register two in a moment.' },
+            { speaker: 'Lina', da: 'Perfekt, for jeg har lidt travlt i dag. Hav en god eftermiddag!', en: 'Perfect, because I am in a bit of a hurry today. Have a nice afternoon!' }
+        ],
         mirror: {
             fairyQuote: 'Og så **fyldte** han **lommen** med mudder fra grøften.',
             everydayTemplate: 'Lina fyldte sin ___ med friske grøntsager og brød.',
@@ -898,6 +936,14 @@ export const KLODS_HANS_NUTIDEN_A2_TRACKS = [
         transferWords: ['vendte sig om', 'lo', 'for', 'jo', 'videre'],
         storyIntroDa: 'I går eftermiddags gik Omar tur i parken med sin hund. Pludselig hørte han en kendt stemme bag sig, så han vendte sig om. Det var hans gamle studiekammerat Jonas, og de lo højt sammen, for de havde ikke set hinanden i to år.',
         storyIntroEn: 'Yesterday afternoon Omar bumped into an old classmate in the park. Notice the Part 2 A2 words: **vendte sig om** (turned around), **lo** (laughed), **for** (because), **jo** (you know), **videre** (on).',
+        everydayDialog: [
+            { speaker: 'Jonas', da: 'Ej, Omar! Hvor er det lang tid siden! Hvordan har du det?', en: 'Hey, Omar! Long time no see! How have you been?' },
+            { speaker: 'Omar', da: 'Hej Jonas! Det går rigtig godt. Min søster fortalte, at du har fået nyt job?', en: 'Hi Jonas! Really well. My sister told me you got a new job?' },
+            { speaker: 'Jonas', da: 'Ja, jeg startede i marts. Det er jo lidt anderledes end før, men jeg er meget glad for det.', en: 'Yes, I started in March. It is a bit different than before, you know, but I am very happy with it.' },
+            { speaker: 'Omar', da: 'Hvor er det godt at høre! Bor du stadig i den samme lejlighed?', en: 'How great to hear! Do you still live in the same apartment?' },
+            { speaker: 'Jonas', da: 'Nej, vi flyttede sidste måned, for vi ville gerne have lidt mere plads.', en: 'No, we moved last month, because we wanted a bit more space.' },
+            { speaker: 'Omar', da: 'Har du lyst til at ses til en kop kaffe næste uge? Så skriver jeg bare til dig.', en: 'Do you feel like meeting for a cup of coffee next week? Then I will just text you.' }
+        ],
         mirror: {
             fairyQuote: 'De **vendte sig om**, **lo** højt og red **videre** ad landevejen.',
             everydayTemplate: 'Omar vendte sig om og genkendte straks sin gamle ___ fra studiet.',
@@ -1040,6 +1086,14 @@ export const KLODS_HANS_NUTIDEN_A2_TRACKS = [
         transferWords: ['sad', 'svedte', 'har glemt', 'alt for', 'at'],
         storyIntroDa: 'I formiddags var Ali til mundtlig prøve på sprogskolen. Da han sad ved bordet, var lokalet alt for varmt, så han svedte lidt og troede et øjeblik, at han havde glemt alt. Men læreren smilede roligt, og da Ali begyndte at tale, gik det rigtig godt.',
         storyIntroEn: 'This morning Ali took his oral exam at language school. Notice the Part 3 A2 words: **sad** (sat), **svedte** (sweated), **har glemt** (have forgotten), **alt for** (way too), **at** (that).',
+        everydayDialog: [
+            { speaker: 'Ali', da: 'Tak for timen i dag! Må jeg lige spørge dig om noget?', en: 'Thanks for class today! May I just ask you something?' },
+            { speaker: 'Lærer', da: 'Ja, selvfølgelig, Ali. Hvad tænker du på?', en: 'Yes, of course, Ali. What are you thinking about?' },
+            { speaker: 'Ali', da: 'Jeg synes stadig, at de komplicerede ord er svære, når jeg er nervøs.', en: 'I still think that the complicated words are hard when I am nervous.' },
+            { speaker: 'Lærer', da: 'Det er helt normalt! Hvis du glemmer et ord, så brug bare et enklere ord i stedet.', en: 'That is completely normal! If you forget a word, just use a simpler word instead.' },
+            { speaker: 'Ali', da: 'Okay, det giver god mening. Jeg øver mig ti minutter hver aften, så det hjælper jo også.', en: 'Okay, that makes good sense. I practice ten minutes every evening, so that helps too.' },
+            { speaker: 'Lærer', da: 'Ja, du er allerede blevet meget mere sikker — det skal nok gå rigtig godt!', en: 'Yes, you have already become much more confident — it will go really well!' }
+        ],
         mirror: {
             fairyQuote: '»Jeg **har glemt**, hvad jeg vil sige... Det er **alt for varmt**!«',
             everydayTemplate: 'Ali var bange for at glemme ordene til sin mundtlige ___ på sprogskolen.',
@@ -1182,6 +1236,14 @@ export const KLODS_HANS_NUTIDEN_A2_TRACKS = [
         transferWords: ['tænkte', 'selvfølgelig', 'lige', 'tøve', 'ville'],
         storyIntroDa: 'I fredags inviterede Mette to venner på middag. Hun tænkte på at lave en varm gryderet med friske grøntsager, og da hun spurgte, om de ville hjælpe i køkkenet, sagde de ja uden at tøve. De smagte lige på sovsen undervejs, og selvfølgelig blev maden en succes.',
         storyIntroEn: 'Last Friday Mette invited two friends over for dinner. Notice the Part 3 A2 words: **tænkte** (thought), **selvfølgelig** (of course), **lige** (just), **tøve** (hesitate), **ville** (wanted).',
+        everydayDialog: [
+            { speaker: 'Ven', da: 'Kan jeg hjælpe med noget her i køkkenet, Mette?', en: 'Can I help with anything here in the kitchen, Mette?' },
+            { speaker: 'Mette', da: 'Ja tak! Vil du skære løgene, mens jeg varmer panden?', en: 'Yes please! Will you chop the onions while I heat the pan?' },
+            { speaker: 'Ven', da: 'Selvfølgelig. Skal der meget chili i sovsen?', en: 'Of course. Should there be a lot of chili in the sauce?' },
+            { speaker: 'Mette', da: 'Nej, bare lidt — jeg plejer ikke at spise stærk mad, men jeg kan godt lide lidt smag alligevel.', en: 'No, just a little — I don’t usually eat spicy food, but I like a bit of flavor anyway.' },
+            { speaker: 'Ven', da: 'Det dufter allerede rigtig godt! Skal jeg sætte brødet ind på bordet?', en: 'It already smells really good! Shall I put the bread on the table?' },
+            { speaker: 'Mette', da: 'Ja, gør bare det, for vi kan spise om fem minutter.', en: 'Yes, just do that, because we can eat in five minutes.' }
+        ],
         mirror: {
             fairyQuote: '»Jeg **tænkte** på at stege den og lave god mad!«',
             everydayTemplate: 'Mette tænkte på at lave en varm ___ med friske grøntsager.',
@@ -1324,6 +1386,14 @@ export const KLODS_HANS_NUTIDEN_A2_TRACKS = [
         transferWords: ['hilste', 'anderledes', 'har valgt', 'da', 'virkelig'],
         storyIntroDa: 'I tirsdags var Fatima til jobsamtale på et plejehjem. Da hun kom ind på kontoret, hilste chefen varmt på hende og sagde, at hendes anderledes erfaring fra udlandet var en stor styrke. I dag ringede chefen og fortalte, at de har valgt Fatima til stillingen.',
         storyIntroEn: 'Last Tuesday Fatima had a job interview at a care home. Notice the Part 3 A2 words: **hilste** (greeted), **anderledes** (different), **har valgt** (have chosen), **da** (when, past), **virkelig** (really).',
+        everydayDialog: [
+            { speaker: 'Chef', da: 'Hvad var du særligt glad for på dit sidste arbejde, Fatima?', en: 'What did you especially enjoy at your last job, Fatima?' },
+            { speaker: 'Fatima', da: 'Jeg var god til at bevare roen, når der var travlt, og jeg kunne godt lide kontakten med borgerne.', en: 'I was good at staying calm when it was busy, and I liked the contact with the residents.' },
+            { speaker: 'Chef', da: 'Hvordan har du det med at arbejde hver anden weekend?', en: 'How do you feel about working every other weekend?' },
+            { speaker: 'Fatima', da: 'Det passer mig fint. Hvis jeg ved vagtplanen i god tid, så kan jeg også tage ekstra vagter.', en: 'That suits me fine. If I know the shift schedule in good time, I can also take extra shifts.' },
+            { speaker: 'Chef', da: 'Det lyder virkelig godt. Har du selv nogle spørgsmål til os?', en: 'That sounds really good. Do you have any questions for us?' },
+            { speaker: 'Fatima', da: 'Ja, hvornår regner I med at give svar? Jeg har nemlig virkelig lyst til jobbet.', en: 'Yes, when do you expect to get back to me? I really want the job.' }
+        ],
         mirror: {
             fairyQuote: '»Du er virkelig **anderledes**, Klods-Hans! Det ser ud til, at prinsessen **har valgt**.«',
             everydayTemplate: 'Chefen sagde, at Fatimas anderledes ___ fra udlandet var en stor styrke.',

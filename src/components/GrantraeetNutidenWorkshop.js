@@ -1014,6 +1014,23 @@ export function renderNutidenWorkshop(container, config = {}) {
                 ` : ''}
             </div>
 
+            ${Array.isArray(track.everydayDialog) && track.everydayDialog.length > 0 ? `
+                <div style="background:#101419;border:1px solid rgba(203,213,225,0.14);border-left:3px solid #d9a54c;border-radius:12px;padding:1rem 1.25rem;">
+                    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.4rem;margin-bottom:0.55rem;">
+                        <span style="font-size:0.74rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#d9a54c;">Brug det i dag · Kort hverdagsdialog (sig den højt)</span>
+                        <span style="font-size:0.74rem;color:#94a3b8;">${track.everydayDialog.length} replikker · spørgsmål &amp; svar</span>
+                    </div>
+                    <div style="display:flex;flex-direction:column;gap:0.42rem;" dir="ltr">
+                        ${track.everydayDialog.map((line) => `
+                            <div style="display:flex;gap:0.55rem;align-items:baseline;font-size:0.95rem;line-height:1.5;">
+                                <span style="min-width:74px;font-weight:700;color:#7ec4ce;font-size:0.84rem;">${line.speaker}:</span>
+                                <span style="color:#f1f5f9;">${line.da}${showSupport && line.en ? ` <span style="color:#94a3b8;font-size:0.82rem;">(${line.en})</span>` : ''}</span>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+            ` : ''}
+
             <div class="gr-nt-step-tabs" dir="${dir()}">
                 ${stepKeys.map((k, idx) => `
                     <button type="button" class="gr-nt-step-tab ${idx === activeStepIdx ? 'active' : ''} ${entry[k] ? 'is-done' : ''}" data-step="${idx}">

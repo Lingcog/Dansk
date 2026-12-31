@@ -2219,6 +2219,108 @@ export const hcAndersenStories = [
                 "explanationEn": "After *til* (the receiver/object), Danish uses the object form **dig** ('you') - not the subject form *du*."
               }
             ]
+          },
+          "sammenhaeng": {
+            "intro": "På A2-niveau binder vi flere sætninger sammen med **som/der**, **at**, **for**, **hvis … så**, **mens** og **alligevel**.",
+            "introEn": "At A2 level, we link clauses with **som/der**, **at**, **for**, **hvis … så**, **mens**, and **alligevel**.",
+            "items": [
+              {
+                "id": "s1_sam1",
+                "line": 1,
+                "badge": "Relativsætning (som / der)",
+                "prompt": "I sætning 1 står der: »… en gammel far, **___** havde tre sønner, **___** var så kloge.« Hvilke to ord indleder beskrivelserne?",
+                "promptEn": "In line 1: '… an old father ___ had three sons ___ were so clever.' Which words introduce these relative clauses?",
+                "options": [
+                  "som … der",
+                  "for … men",
+                  "hvis … så",
+                  "mens … da"
+                ],
+                "correct": 0,
+                "explanation": "**som** og **der** fungerer som 'who/which' og binder en ekstra beskrivelse direkte på et substantiv (*far*, *sønner*).",
+                "explanationEn": "**som** and **der** ('who/which') attach a descriptive clause directly to a noun."
+              },
+              {
+                "id": "s1_sam2",
+                "line": 2,
+                "badge": "Udsagn (at)",
+                "prompt": "Faren siger: »Kongen har sagt, **___** hans datter skal finde en mand.« Hvilket bindeord indleder det, kongen har sagt?",
+                "promptEn": "The father says: 'The king has said ___ his daughter must find a husband.' Which connector introduces what was said?",
+                "options": [
+                  "at",
+                  "for",
+                  "mens",
+                  "alligevel"
+                ],
+                "correct": 0,
+                "explanation": "Efter verber som *sige, tro, mene, vide* bruger dansk **at** til at indlede indholdet.",
+                "explanationEn": "After verbs like *sige, tro, mene*, Danish uses **at** ('that') to introduce the statement."
+              },
+              {
+                "id": "s1_sam3",
+                "line": 5,
+                "badge": "Årsag (for)",
+                "prompt": "»Ingen regnede ham rigtig med, **___** han var ikke så klog som de to andre.« Hvilket ord giver grunden med normal ordstilling (*var ikke*)?",
+                "promptEn": "'Nobody really counted him, ___ he was not as clever as the other two.' Which word gives the reason with main-clause word order (*var ikke*)?",
+                "options": [
+                  "for",
+                  "fordi",
+                  "mens",
+                  "hvis"
+                ],
+                "correct": 0,
+                "explanation": "Efter **for** står *ikke* **efter** verbet (*han var ikke*). Efter *fordi* ville *ikke* flytte ind før verbet (*fordi han ikke var*).",
+                "explanationEn": "After **for** ('because'), *ikke* stays after the verb (*han var ikke*). After *fordi*, it moves before the verb."
+              },
+              {
+                "id": "s1_sam4",
+                "line": 7,
+                "badge": "Betingelse & gennembrud",
+                "prompt": "Klods-Hans råber: »**Hvis** hun ikke vil, **så** tager jeg hende **___**!« Hvilket ord viser, at han gør det på trods af modstand?",
+                "promptEn": "Klods-Hans shouts: 'If she doesn’t want me, I’ll take her ___!' Which word shows he acts despite resistance?",
+                "options": [
+                  "alligevel",
+                  "fordi",
+                  "mens",
+                  "ellers"
+                ],
+                "correct": 0,
+                "explanation": "**alligevel** ('anyway') skaber et gennembrud: selv hvis hun siger nej, gør han det alligevel.",
+                "explanationEn": "**alligevel** ('anyway') shows persistence despite an obstacle."
+              },
+              {
+                "id": "s1_sam5",
+                "line": 9,
+                "badge": "Samtidighed (mens)",
+                "prompt": "»Han red ud ad vejen, **___** han sang.« Hvilket bindeord viser, at to ting sker på samme tid?",
+                "promptEn": "'He rode down the road ___ he sang.' Which connector shows two actions happening at the same time?",
+                "options": [
+                  "mens",
+                  "derfor",
+                  "selvom",
+                  "for"
+                ],
+                "correct": 0,
+                "explanation": "**mens** ('while') binder to samtidige handlinger sammen: han rider og synger på én gang.",
+                "explanationEn": "**mens** ('while') links two simultaneous actions."
+              },
+              {
+                "id": "s1_sam6",
+                "line": 7,
+                "badge": "V2 efter ledsætning (hverdag)",
+                "prompt": "Hvilken hverdagssætning har rigtig V2-ordstilling, når **Hvis …** står forrest?",
+                "promptEn": "Which everyday sentence has correct V2 word order when **Hvis …** comes first?",
+                "options": [
+                  "Hvis bussen er aflyst, tager jeg min egen cykel.",
+                  "Hvis bussen er aflyst, jeg tager min egen cykel.",
+                  "Hvis er bussen aflyst, tager jeg min egen cykel.",
+                  "Hvis bussen aflyst er, jeg tager min egen cykel."
+                ],
+                "correct": 0,
+                "explanation": "Når hele **Hvis …**-sætningen står på Plads 1, skal verbet (**tager**) stå lige efter kommaet på Plads 2 før *jeg*.",
+                "explanationEn": "When the **Hvis …** clause occupies Place 1, the verb (**tager**) must follow immediately on Place 2 before *jeg*."
+              }
+            ]
           }
         }
       },
@@ -4341,6 +4443,108 @@ export const hcAndersenStories = [
                 "correct": 0,
                 "explanation": "Begge pladser er subjekter (dem der taler og tænker) - derfor subjektformen **De / de**.",
                 "explanationEn": "Both slots are subjects performing the verbs - so we use the subject form **De / de** ('they')."
+              }
+            ]
+          },
+          "sammenhaeng": {
+            "intro": "I Scene 2 træner du **for vs. fordi**, **ledsatnings-ordstilling** (*Se, hvad jeg har fundet*), **samtalepartiklen jo** og **kontrast**.",
+            "introEn": "In Scene 2 you practice **for vs. fordi**, **subordinate word order**, the conversational particle **jo**, and **contrast**.",
+            "items": [
+              {
+                "id": "s2_sam1",
+                "line": 1,
+                "badge": "Årsag (for)",
+                "prompt": "»De talte ikke, **___** de tænkte over alt det kloge, de ville sige.« Hvilket årsagsord står i teksten?",
+                "promptEn": "'They did not speak, ___ they were thinking about all the clever things they wanted to say.' Which reason word is used?",
+                "options": [
+                  "for",
+                  "men",
+                  "mens",
+                  "hvis"
+                ],
+                "correct": 0,
+                "explanation": "**for** forklarer årsagen bagefter — hvorfor talte de ikke? Fordi/for de tænkte på deres taler.",
+                "explanationEn": "**for** explains the reason afterward."
+              },
+              {
+                "id": "s2_sam2",
+                "line": 2,
+                "badge": "Spørgeord i ledsætning",
+                "prompt": "Klods-Hans råber: »Se, **hvad** jeg har fundet!« Hvorfor står *jeg* før *har* her?",
+                "promptEn": "Klods-Hans shouts: 'Look what I have found!' Why does *jeg* come before *har* here?",
+                "options": [
+                  "Fordi det er en ledsætning (ikke et direkte spørgsmål)",
+                  "Fordi det altid er sådan på dansk",
+                  "Fordi *har* er et substantiv",
+                  "Fordi det er fremtid"
+                ],
+                "correct": 0,
+                "explanation": "I et direkte spørgsmål siger man *Hvad har jeg fundet?*, men inde i en ledsætning efter *Se,* står subjektet først: *hvad **jeg har** fundet*.",
+                "explanationEn": "In a direct question we invert (*Hvad har jeg…?*), but inside a subordinate clause the subject comes first (*hvad jeg har…*)."
+              },
+              {
+                "id": "s2_sam3",
+                "line": 2,
+                "badge": "Sekvens (Og så)",
+                "prompt": "»**___** viste han dem en død krage, han havde fundet.« Hvilken overgang viser næste trin i fortællingen med V2-inversion?",
+                "promptEn": "'___ he showed them a dead crow he had found.' Which transition moves the story forward with V2 inversion?",
+                "options": [
+                  "Og så",
+                  "Fordi",
+                  "Selvom",
+                  "Hvis"
+                ],
+                "correct": 0,
+                "explanation": "**Og så** ('And then') fører handlingen fremad og udløser V2-inversion: *Og så **viste han***.",
+                "explanationEn": "**Og så** ('And then') advances the narrative and triggers V2 inversion (*viste han*)."
+              },
+              {
+                "id": "s2_sam4",
+                "line": 6,
+                "badge": "Samtalepartikel (jo)",
+                "prompt": "Brødrene siger: »Det er **jo** en gammel træsko!« Hvad signalerer småordet **jo** her?",
+                "promptEn": "The brothers say: 'It is **jo** an old clog!' What does the particle **jo** signal here?",
+                "options": [
+                  "Noget begge parter tydeligt kan se eller ved",
+                  "Et ja-svar på et spørgsmål",
+                  "En tvivl eller usikkerhed",
+                  "Noget der skete for ti år siden"
+                ],
+                "correct": 0,
+                "explanation": "**jo** bruges i dansk samtale om noget indlysende, som begge kan se (*Det er jo bare en gammel træsko!*).",
+                "explanationEn": "**jo** signals shared, obvious knowledge ('after all / you know')."
+              },
+              {
+                "id": "s2_sam5",
+                "line": 1,
+                "badge": "Ordstilling (for vs. fordi)",
+                "prompt": "Hvilken hverdagssætning har rigtig placering af **ikke** efter **fordi**?",
+                "promptEn": "Which everyday sentence places **ikke** correctly after **fordi**?",
+                "options": [
+                  "Jeg købte ikke lampen, fordi jeg ikke havde kontanter.",
+                  "Jeg købte ikke lampen, fordi jeg havde ikke kontanter.",
+                  "Jeg købte ikke lampen, fordi ikke jeg havde kontanter.",
+                  "Jeg købte ikke lampen, fordi havde jeg ikke kontanter."
+                ],
+                "correct": 0,
+                "explanation": "Efter **fordi** hopper **ikke** ind foran verbet: *fordi jeg **ikke havde***.",
+                "explanationEn": "After **fordi**, **ikke** moves before the finite verb: *fordi jeg ikke havde*."
+              },
+              {
+                "id": "s2_sam6",
+                "line": 9,
+                "badge": "Modsætning & gennembrud (hverdag)",
+                "prompt": "»Der var lang kø i supermarkedet, **___** jeg ventede **___**, for vi manglede mælk.« Vælg de to ord:",
+                "promptEn": "'There was a long queue at the supermarket, ___ I waited ___, because we needed milk.' Choose the two words:",
+                "options": [
+                  "men … alligevel",
+                  "fordi … aldrig",
+                  "hvis … derfor",
+                  "mens … ikke"
+                ],
+                "correct": 0,
+                "explanation": "**men … alligevel** viser først forhindringen (lang kø) og derefter gennembruddet (jeg ventede alligevel).",
+                "explanationEn": "**men … alligevel** ('but … anyway') contrasts the obstacle with the action taken."
               }
             ]
           }
@@ -6815,6 +7019,210 @@ export const hcAndersenStories = [
                 ],
                 "correct": 0,
                 "explanation": "'Hurra!' er det klassiske danske hyldestudråb til festlige begivenheder."
+              }
+            ]
+          },
+          "pronominer": {
+            "intro": "I Scene 3 møder du **I** (flertal), refleksivt **sig**, henvisende **den**, ejestedordet **hendes** og **du / dig**.",
+            "introEn": "In Scene 3 you practice plural **I**, reflexive **sig**, **den**, possessive **hendes**, and **du / dig**.",
+            "items": [
+              {
+                "id": "s3_pro1",
+                "line": 1,
+                "badge": "Flertal (I)",
+                "prompt": "Kongen taler til flere personer i salen og råber: »Vis, hvad **___** kan!« Hvilket pronomen bruger man til flere personer?",
+                "promptEn": "The king addresses several people and shouts: 'Show what ___ can do!' Which pronoun addresses multiple people?",
+                "options": [
+                  "I",
+                  "du",
+                  "jer",
+                  "de"
+                ],
+                "correct": 0,
+                "explanation": "**I** (altid med stort I) er subjektformen for 'you' i flertal, når man taler direkte til flere personer.",
+                "explanationEn": "**I** (always capitalized) is the plural subject 'you' when speaking directly to several people."
+              },
+              {
+                "id": "s3_pro2",
+                "line": 3,
+                "badge": "Refleksivt pronomen (sig)",
+                "prompt": "Mellembror bliver nervøs og ser **___** rundt i salen. Hvilket refleksivt pronomen peger tilbage på ham selv?",
+                "promptEn": "The middle brother gets nervous and looks around (*ser ___ rundt*). Which reflexive pronoun refers back to him?",
+                "options": [
+                  "sig",
+                  "ham",
+                  "han",
+                  "sin"
+                ],
+                "correct": 0,
+                "explanation": "Når subjektet (*han/hun/de*) gør noget mod eller omkring sig selv, bruger dansk **sig** (*han ser sig rundt*).",
+                "explanationEn": "When the subject acts on/around themselves (3rd person), Danish uses reflexive **sig**."
+              },
+              {
+                "id": "s3_pro3",
+                "line": 6,
+                "badge": "Henvisende pronomen (den)",
+                "prompt": "Prinsessen spørger om **kragen** (*en krage*). Klods-Hans svarer: »Jeg tænkte på at stege **___**!« Hvilket ord passer?",
+                "promptEn": "The princess asks about the crow (*en krage*). Klods-Hans replies: 'I thought of roasting ___!' Which word fits?",
+                "options": [
+                  "den",
+                  "det",
+                  "de",
+                  "ham"
+                ],
+                "correct": 0,
+                "explanation": "Fordi *en krage* er et **en-ord**, erstatter vi den med **den** (ikke *det*, som bruges om et-ord).",
+                "explanationEn": "Because *en krage* is an **en-word**, we replace it with **den**."
+              },
+              {
+                "id": "s3_pro4",
+                "line": 12,
+                "badge": "Ejestedord (hendes)",
+                "prompt": "Kongen siger til Klods-Hans: »Du har vundet **___** hjerte!« (prinsessens hjerte). Hvilket ord passer?",
+                "promptEn": "The king says to Klods-Hans: 'You have won ___ heart!' (the princess’s heart). Which word fits?",
+                "options": [
+                  "hendes",
+                  "sin",
+                  "hans",
+                  "deres"
+                ],
+                "correct": 0,
+                "explanation": "Subjektet er *du* (Klods-Hans), mens hjertet tilhører prinsessen — derfor **hendes** (ikke *sin*).",
+                "explanationEn": "The subject is *du* (Klods-Hans), while the heart belongs to the princess — so we use **hendes** ('her')."
+              },
+              {
+                "id": "s3_pro5",
+                "line": 11,
+                "badge": "Subjekt & objekt (du / dig)",
+                "prompt": "Hvilken hverdagssætning bruger **du** og **dig** rigtigt?",
+                "promptEn": "Which everyday sentence uses **du** and **dig** correctly?",
+                "options": [
+                  "Du var virkelig god til samtalen — vi vælger dig!",
+                  "Dig var virkelig god til samtalen — vi vælger du!",
+                  "Du var virkelig god til samtalen — vi vælger du!",
+                  "Dig var virkelig god til samtalen — vi vælger dig!"
+                ],
+                "correct": 0,
+                "explanation": "**Du** er subjektet (den der var god), og **dig** er objektet (den vi vælger).",
+                "explanationEn": "**Du** is the subject and **dig** is the object."
+              },
+              {
+                "id": "s3_pro6",
+                "line": 13,
+                "badge": "Ubestemt pronomen (alle)",
+                "prompt": "»**___** råbte: Hurra for Klods-Hans og prinsessen!« Hvilket ord betyder samtlige personer i salen?",
+                "promptEn": "'___ shouted: Hurrah for Klods-Hans and the princess!' Which word means every person in the hall?",
+                "options": [
+                  "Alle",
+                  "Ingen",
+                  "Nogen",
+                  "Alt"
+                ],
+                "correct": 0,
+                "explanation": "**Alle** bruges om personer i flertal, mens *alt* bruges om ting eller mængder (*Jeg har glemt alt*).",
+                "explanationEn": "**Alle** ('everyone/all') is used for people in plural, whereas *alt* ('everything') is used for things."
+              }
+            ]
+          },
+          "sammenhaeng": {
+            "intro": "I Scene 3 samler du trådene med **at-sætninger**, **ledsætninger efter hvad**, **infinitiv med at**, **så** (følge) og **selvom … alligevel**.",
+            "introEn": "In Scene 3 you combine **at-clauses**, **hvad-clauses**, **at + infinitive**, **så** (result), and **selvom … alligevel**.",
+            "items": [
+              {
+                "id": "s3_sam1",
+                "line": 12,
+                "badge": "at-sætning",
+                "prompt": "Kongen siger: »Det ser ud til, **___** prinsessen har valgt.« Hvilket bindeord indleder konklusionen?",
+                "promptEn": "The king says: 'It looks like ___ the princess has chosen.' Which connector introduces the clause?",
+                "options": [
+                  "at",
+                  "for",
+                  "men",
+                  "hvis"
+                ],
+                "correct": 0,
+                "explanation": "Udtrykket **Det ser ud til, at …** efterfølges altid af en **at**-ledsætning.",
+                "explanationEn": "**Det ser ud til, at …** ('It looks like …') is always followed by an **at**-clause."
+              },
+              {
+                "id": "s3_sam2",
+                "line": 3,
+                "badge": "Indirekte spørgsmål (hvad)",
+                "prompt": "Mellembror siger: »Jeg har glemt, **___** jeg vil sige!« Hvorfor står *jeg* før *vil*?",
+                "promptEn": "The middle brother says: 'I have forgotten ___ I want to say!' Which word fits with subordinate word order (*jeg vil*)?",
+                "options": [
+                  "hvad",
+                  "hvorfor",
+                  "mens",
+                  "for"
+                ],
+                "correct": 0,
+                "explanation": "**hvad** indleder her en ledsætning (*hvad jeg vil sige*), hvor subjektet (*jeg*) altid står før verbet (*vil*).",
+                "explanationEn": "**hvad** ('what') introduces a subordinate clause with subject-before-verb order (*jeg vil*)."
+              },
+              {
+                "id": "s3_sam3",
+                "line": 6,
+                "badge": "Præposition + at + infinitiv",
+                "prompt": "Klods-Hans svarer: »Jeg tænkte på **___** stege den og lave god mad!« Hvilket lille ord skal stå foran *stege*?",
+                "promptEn": "Klods-Hans replies: 'I thought of ___ roasting it and making good food!' Which small word comes before *stege*?",
+                "options": [
+                  "at",
+                  "og",
+                  "så",
+                  "for"
+                ],
+                "correct": 0,
+                "explanation": "Efter en præposition som *på* bruger dansk infinitivmærket **at** + infinitiv (*tænke på **at stege***).",
+                "explanationEn": "After a preposition like *på*, Danish uses the infinitive marker **at** + infinitive (*tænke på at stege*)."
+              },
+              {
+                "id": "s3_sam4",
+                "line": 2,
+                "badge": "Følge (så)",
+                "prompt": "»Der er alt for varmt i salen, **___** storebror kan ikke huske sin tale.« Hvilket ord viser resultatet?",
+                "promptEn": "'It is way too hot in the hall, ___ the older brother cannot remember his speech.' Which word shows the result?",
+                "options": [
+                  "så",
+                  "fordi",
+                  "selvom",
+                  "mens"
+                ],
+                "correct": 0,
+                "explanation": "**så** viser den direkte følge/resultat — først grunden (varmt), derefter resultatet (han kan ikke huske).",
+                "explanationEn": "**så** ('so') connects the cause to its direct result."
+              },
+              {
+                "id": "s3_sam5",
+                "line": 11,
+                "badge": "Kontrast (men)",
+                "prompt": "»De to store brødre sveder og glemmer alt, **___** Klods-Hans smiler og svarer uden at tøve.«",
+                "promptEn": "'The two older brothers sweat and forget everything, ___ Klods-Hans smiles and answers without hesitation.'",
+                "options": [
+                  "men",
+                  "for",
+                  "hvis",
+                  "at"
+                ],
+                "correct": 0,
+                "explanation": "**men** stiller brødrenes nervøsitet direkte op imod Klods-Hans’ ro og overskud.",
+                "explanationEn": "**men** ('but') directly contrasts the brothers’ nervousness with Klods-Hans’ calm."
+              },
+              {
+                "id": "s3_sam6",
+                "line": 12,
+                "badge": "Selvom … alligevel (hverdag)",
+                "prompt": "Hvilken hverdagssætning er rigtig med **Selvom** forrest?",
+                "promptEn": "Which everyday sentence is correct with **Selvom** at the start?",
+                "options": [
+                  "Selvom jeg var nervøs til samtalen, svarede jeg roligt alligevel.",
+                  "Selvom jeg var nervøs til samtalen, jeg svarede roligt alligevel.",
+                  "Selvom var jeg nervøs til samtalen, svarede jeg roligt alligevel.",
+                  "Selvom jeg nervøs var til samtalen, jeg svarede roligt alligevel."
+                ],
+                "correct": 0,
+                "explanation": "Når hele **Selvom …**-sætningen står på Plads 1, skal hovedsætningens verbum (**svarede**) stå på Plads 2 før *jeg*.",
+                "explanationEn": "When **Selvom …** takes Place 1, the main clause verb (**svarede**) must stand on Place 2 before *jeg*."
               }
             ]
           }

@@ -9,6 +9,7 @@ import {
     getSubstantivContextTranslation,
     getSubstantivQuestionPromptTranslation
 } from '../utils/substantiv_saetningsbygger_translations.js';
+import { renderKoekkenHjemmetBrugIDagWorkshop } from '../components/KoekkenHjemmetBrugIDagWorkshop.js';
 
 function stripLeadingEmoji(text) {
     if (!text) return '';
@@ -1662,7 +1663,8 @@ export function renderKoekkenHjemmetView(container, navigateFn, extraData = {}) 
         { id: 'tab_detektiv', label: getTranslation('tab_label_detektiv'), icon: renderDsIcon('eye', '', { size: 16 }) },
         { id: 'tab_historie', label: getTranslation('tab_label_historie'), icon: renderDsIcon('thought', '', { size: 16 }) },
         { id: 'tab_kontekst', label: getTranslation('tab_label_kontekst'), icon: renderDsIcon('layers', '', { size: 16 }) },
-        { id: 'tab_saetning', label: getTranslation('tab_label_saetning'), icon: renderDsIcon('edit', '', { size: 16 }) }
+        { id: 'tab_saetning', label: getTranslation('tab_label_saetning'), icon: renderDsIcon('edit', '', { size: 16 }) },
+        { id: 'tab_brug_i_dag', label: getLang() === 'en' ? 'Use them today' : 'Brug dem i dag', icon: renderDsIcon('coffee', '', { size: 16 }) }
     ];
 
     let currentTab = 'tab_vrimmel';
@@ -2484,17 +2486,29 @@ export function renderKoekkenHjemmetView(container, navigateFn, extraData = {}) 
         completeBox.style.display = 'none';
 
         const isLastStory = currKitchenStoryIdx === kitchenStories.length - 1;
+        // Map fra "En kort historie" (0: Kaffen vælter, 1: Godmorgen, 2: Aftensmad, 3: Katten) til omgivelse i "Brug dem i dag"
+        const storyToEnvIdx = [1, 0, 2, 2];
         completeBox.innerHTML = `
             <div style="font-size: 1.25rem; font-weight: 800; margin-bottom: 0.5rem;">
                 🎉 Flot klaret! Du har gennemført historien.
             </div>
             <div style="display: flex; gap: 0.8rem; justify-content: center; flex-wrap: wrap; margin-top: 1rem;">
+                <button class="story-opt-btn" id="btn-to-brug-i-dag" style="background: #2b6e78; color: #f8fafc; font-weight: 800; border-color: #7ec4ce;">
+                    Brug historien i en rigtig samtale ➔
+                </button>
                 <button class="story-opt-btn" id="btn-next-koekken-story" style="background: #22c55e; color: #0f172a; font-weight: 800;">
                     ${isLastStory ? 'Start forfra ↺' : 'Gå til næste historie ➔'}
                 </button>
             </div>
         `;
         storyContainer.appendChild(completeBox);
+
+        completeBox.querySelector('#btn-to-brug-i-dag').onclick = () => {
+            if (brugIDagController) {
+                brugIDagController.openEnvironment(storyToEnvIdx[currKitchenStoryIdx] ?? 0);
+            }
+            switchTab('tab_brug_i_dag');
+        };
 
         completeBox.querySelector('#btn-next-koekken-story').onclick = () => {
             currKitchenStoryIdx = (currKitchenStoryIdx + 1) % kitchenStories.length;
@@ -3439,6 +3453,24 @@ export function renderKoekkenHjemmetView(container, navigateFn, extraData = {}) 
 
     saetningPanel.appendChild(sentenceCard);
     panelsHolder.appendChild(saetningPanel);
+
+    // ========================================================
+    // --- TAB 6: BRUG DEM I DAG (3 sproglige omgivelser) ---
+    // ========================================================
+    let brugIDagController = null;
+    const brugIDagPanel = document.createElement('div');
+    brugIDagPanel.className = 'kv-panel';
+    brugIDagPanel.dataset.panel = 'tab_brug_i_dag';
+    brugIDagController = renderKoekkenHjemmetBrugIDagWorkshop(brugIDagPanel, {
+        onOpenStory: (storyIdx) => {
+            if (storyIdx >= 0 && storyIdx < kitchenStories.length) {
+                currKitchenStoryIdx = storyIdx;
+                renderActiveKitchenStory();
+            }
+            switchTab('tab_historie');
+        }
+    });
+    panelsHolder.appendChild(brugIDagPanel);
 
     const initialTab = (extraData && (extraData.subPath || extraData.activeTab || extraData.tab)) || 'tab_vrimmel';
     switchTab(initialTab);

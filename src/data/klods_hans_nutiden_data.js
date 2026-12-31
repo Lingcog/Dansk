@@ -187,6 +187,14 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
         transferWords: ['bor', 'vil', 'må', 'også', 'men'],
         storyIntroDa: 'Amira bor i et lille hus med sin mand og deres søn. Om morgenen sidder de i det lyse køkken og spiser morgenmad. Sønnen vil gerne have et æble og brød, men han spørger også, om han må få en is.',
         storyIntroEn: 'Amira lives in a small house with her husband and their son. Notice the Part 1 words: **bor** (lives), **vil** (wants), **må** (may), **også** (also), **men** (but).',
+        everydayDialog: [
+            { speaker: 'Veninde', da: 'Hej Amira! Hvor bor du?', en: 'Hi Amira! Where do you live?' },
+            { speaker: 'Amira', da: 'Jeg bor i et lille hus med min mand og vores søn.', en: 'I live in a small house with my husband and our son.' },
+            { speaker: 'Veninde', da: 'Har du også søskende her i Danmark?', en: 'Do you also have siblings here in Denmark?' },
+            { speaker: 'Amira', da: 'Ja, jeg har to brødre. Min storebror bor på landet.', en: 'Yes, I have two brothers. My older brother lives in the countryside.' },
+            { speaker: 'Veninde', da: 'Må jeg få en kop kaffe?', en: 'May I have a cup of coffee?' },
+            { speaker: 'Amira', da: 'Ja, selvfølgelig! Vil du også have et stykke brød?', en: 'Yes, of course! Would you also like a piece of bread?' }
+        ],
         mirror: {
             fairyQuote: 'Her **bor** en far med tre sønner på en gammel **gård**.',
             everydayTemplate: 'Amira bor med sin familie i et lille ___.',
@@ -329,6 +337,14 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
         transferWords: ['kender', 'kan', 'godt', 'glad', 'og'],
         storyIntroDa: 'Yusuf spiller fodbold i en lokal klub to gange om ugen. Han kender mange på holdet, og han kan spille godt på banen. Hans lillebror vil også gerne være med, så Yusuf er glad for at tage ham med til træning.',
         storyIntroEn: 'Yusuf plays football at a local club twice a week. Notice the Part 1 words: **kender** (knows), **kan** (can), **godt** (well), **glad** (happy), **og** (and).',
+        everydayDialog: [
+            { speaker: 'Yusuf', da: 'Hej! Jeg hedder Yusuf. Hvad hedder du?', en: 'Hi! My name is Yusuf. What is your name?' },
+            { speaker: 'Træner', da: 'Hej Yusuf! Jeg hedder Henrik. Hvor bor du?', en: 'Hi Yusuf! My name is Henrik. Where do you live?' },
+            { speaker: 'Yusuf', da: 'Jeg bor her i byen. Jeg vil gerne spille med i dag.', en: 'I live here in town. I would like to play along today.' },
+            { speaker: 'Træner', da: 'Dejligt! Kender du nogen på holdet?', en: 'Lovely! Do you know anyone on the team?' },
+            { speaker: 'Yusuf', da: 'Ja, jeg kender to drenge. Og min lillebror vil også med!', en: 'Yes, I know two boys. And my little brother wants to come too!' },
+            { speaker: 'Træner', da: 'Super! I er meget velkomne.', en: 'Great! You are very welcome.' }
+        ],
         mirror: {
             fairyQuote: 'Mellembror siger: »Jeg **kender** flere sange. Jeg synger **godt**!«',
             everydayTemplate: 'Yusuf kender mange på ___ i klubben.',
@@ -471,6 +487,14 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
         transferWords: ['tager', 'kommer', 'gammel', 'bære', 'så'],
         storyIntroDa: 'Sara arbejder på et kontor i byen. En morgen kommer bussen for sent ved stoppestedet, så hun tager sin gamle cykel i stedet. Cyklen er ikke ny, men den kan godt bære både hende og hendes taske.',
         storyIntroEn: 'Sara works at an office in the city. Notice the Part 1 words: **tager** (takes), **kommer** (comes), **gammel** (old), **bære** (carry), **så** (so).',
+        everydayDialog: [
+            { speaker: 'Nabo', da: 'Godmorgen Sara! Hvor arbejder du?', en: 'Good morning Sara! Where do you work?' },
+            { speaker: 'Sara', da: 'Godmorgen! Jeg arbejder på et kontor i byen.', en: 'Good morning! I work at an office in town.' },
+            { speaker: 'Nabo', da: 'Hvornår møder du i dag?', en: 'What time do you start today?' },
+            { speaker: 'Sara', da: 'Jeg møder klokken otte. Bussen kommer for sent, så jeg tager min cykel.', en: 'I start at eight. The bus is late, so I am taking my bike.' },
+            { speaker: 'Nabo', da: 'Kan din gamle cykel bære den store taske?', en: 'Can your old bike carry that big bag?' },
+            { speaker: 'Sara', da: 'Ja, den kan godt! Undskyld, jeg skal skynde mig. Vi ses!', en: 'Yes, it can! Sorry, I have to hurry. See you!' }
+        ],
         mirror: {
             fairyQuote: '»Så **tager** jeg min **ged** — den kan godt **bære** mig!«',
             everydayTemplate: 'Bussen kommer for sent, så Sara tager sin gamle ___.',
@@ -613,6 +637,14 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
         transferWords: ['finder', 'kigger', 'gammel', 'give', 'fantastisk'],
         storyIntroDa: 'Søndag formiddag går Peter på loppemarked i byen og kigger på gamle ting. Pludselig finder han en fin lampe og to kopper på et lille bord. Han vil give lampen til sin søster, for den er helt fantastisk.',
         storyIntroEn: 'On Sunday morning Peter visits a flea market in town. Notice the Part 2 words: **finder** (finds), **kigger** (looks), **gammel** (old), **give** (give), **fantastisk** (fantastic).',
+        everydayDialog: [
+            { speaker: 'Peter', da: 'Hej! Se den gamle lampe der. Hvad koster den?', en: 'Hi! Look at that old lamp there. How much is it?' },
+            { speaker: 'Sælger', da: 'Den koster 75 kroner. Den virker helt fint.', en: 'It costs 75 kroner. It works completely fine.' },
+            { speaker: 'Peter', da: 'Den er helt fantastisk! Må jeg også se de to kopper?', en: 'It is fantastic! May I also see those two cups?' },
+            { speaker: 'Sælger', da: 'Ja, selvfølgelig. De koster 25 kroner i alt.', en: 'Yes, of course. They are 25 kroner in total.' },
+            { speaker: 'Peter', da: 'Jeg tager lampen og kopperne. Jeg vil give lampen til min søster.', en: 'I will take the lamp and the cups. I want to give the lamp to my sister.' },
+            { speaker: 'Sælger', da: 'Tak skal du have! God søndag.', en: 'Thank you! Have a nice Sunday.' }
+        ],
         mirror: {
             fairyQuote: 'Lidt senere **finder** han en **gammel** træsko i græsset. Den er helt **fantastisk**!',
             everydayTemplate: 'På loppemarkedet finder Peter en fin ___ til sin søster.',
@@ -755,6 +787,13 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
         transferWords: ['fylder', 'tænker', 'foran', 'lidt senere', 'videre'],
         storyIntroDa: 'Lina handler ind i supermarkedet efter arbejde. Hun fylder sin kurv med brød, mælk og tomater og tænker på aftensmaden. Lidt senere står der mange mennesker foran kassen, men køen går hurtigt videre.',
         storyIntroEn: 'Lina shops at the supermarket after work. Notice the Part 2 words: **fylder** (fills), **tænker** (thinks), **foran** (in front of), **lidt senere** (a little later), **videre** (on/forward).',
+        everydayDialog: [
+            { speaker: 'Lina', da: 'Undskyld, hvor finder jeg friske tomater?', en: 'Excuse me, where do I find fresh tomatoes?' },
+            { speaker: 'Ansat', da: 'De ligger lige der foran brødet.', en: 'They are right there in front of the bread.' },
+            { speaker: 'Lina', da: 'Mange tak! Har I også mælk i små kartoner?', en: 'Thank you very much! Do you also have milk in small cartons?' },
+            { speaker: 'Ansat', da: 'Ja, helt nede til venstre ved køleskabet.', en: 'Yes, all the way down to the left by the fridge.' },
+            { speaker: 'Lina', da: 'Super, tak for hjælpen! Hav en god dag.', en: 'Great, thanks for the help! Have a nice day.' }
+        ],
         mirror: {
             fairyQuote: 'Han **fylder** sin **lomme** med mudder.',
             everydayTemplate: 'Lina fylder sin ___ med brød, mælk og tomater.',
@@ -897,6 +936,14 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
         transferWords: ['pludselig', 'vender', 'smiler', 'for', 'igen'],
         storyIntroDa: 'Omar går en tur i parken med sin hund efter frokost. Pludselig hører han nogen råbe hans navn, så han vender sig om. Det er hans gamle ven Jonas, og de smiler og snakker længe sammen, for de har ikke set hinanden i et år.',
         storyIntroEn: 'Omar walks his dog in the park after lunch. Notice the Part 2 words: **pludselig** (suddenly), **vender** (turns), **smiler** (smiles), **for** (because), **igen** (again).',
+        everydayDialog: [
+            { speaker: 'Jonas', da: 'Hej Omar! Hvordan går det?', en: 'Hi Omar! How are you?' },
+            { speaker: 'Omar', da: 'Hej Jonas! Det går rigtig godt, tak. Og med dig?', en: 'Hi Jonas! Really well, thanks. And you?' },
+            { speaker: 'Jonas', da: 'Godt! Det er dejligt varmt i dag, ikke?', en: 'Good! It is nicely warm today, isn’t it?' },
+            { speaker: 'Omar', da: 'Jo, helt fantastisk vejr! Jeg går tur med min hund i parken.', en: 'Yes, fantastic weather! I am walking my dog in the park.' },
+            { speaker: 'Jonas', da: 'Hvad laver du lidt senere? Skal vi drikke en kop kaffe?', en: 'What are you doing a bit later? Shall we have a cup of coffee?' },
+            { speaker: 'Omar', da: 'Ja gerne! Det vil jeg meget gerne.', en: 'Yes please! I would love to.' }
+        ],
         mirror: {
             fairyQuote: '**Pludselig** finder han en død krage på **landevejen**.',
             everydayTemplate: 'Omar går en dejlig tur i ___ med sin hund.',
@@ -1039,6 +1086,14 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
         transferWords: ['sidder', 'varmt', 'alt for', 'huske', 'glemmer'],
         storyIntroDa: 'Ali sidder i et klasselokale på sprogskolen, for han skal til mundtlig prøve. Der er alt for varmt i lokalet, så han er lidt nervøs for at glemme ordene. Men læreren smiler venligt og giver ham vand, og så kan Ali huske det hele.',
         storyIntroEn: 'Ali sits in a classroom at language school for his oral exam. Notice the Part 3 words: **sidder** (sits), **varmt** (hot), **alt for** (way too), **huske** (remember), **glemmer** (forgets).',
+        everydayDialog: [
+            { speaker: 'Lærer', da: 'Hej Ali! Kom indenfor og sæt dig. Er du klar?', en: 'Hi Ali! Come in and have a seat. Are you ready?' },
+            { speaker: 'Ali', da: 'Hej! Ja, men der er lidt varmt herinde. Må jeg få et glas vand?', en: 'Hi! Yes, but it is a bit warm in here. May I have a glass of water?' },
+            { speaker: 'Lærer', da: 'Selvfølgelig! Fortæl lidt om din hverdag i Danmark.', en: 'Of course! Tell me a little about your everyday life in Denmark.' },
+            { speaker: 'Ali', da: 'Jeg går på sprogskole om morgenen. Øh, jeg glemmer lige ordet …', en: 'I go to language school in the morning. Um, I forget the word …' },
+            { speaker: 'Lærer', da: 'Bare rolig! Forklar det med dine egne ord.', en: 'No worries! Explain it in your own words.' },
+            { speaker: 'Ali', da: 'Nu kan jeg huske det! Om eftermiddagen arbejder jeg i en café.', en: 'Now I remember! In the afternoon I work in a café.' }
+        ],
         mirror: {
             fairyQuote: 'Inde i **riddersalen** **sidder** kongen. Det er **alt for varmt**!',
             everydayTemplate: 'Ali sidder i et lyst ___ på sprogskolen.',
@@ -1181,6 +1236,14 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
         transferWords: ['lave', 'bruge', 'god', 'viser', 'selvfølgelig'],
         storyIntroDa: 'Fredag aften får Mette besøg af to venner, og de vil lave god mad sammen. Hun viser dem køkkenet og spørger, hvilke grøntsager de skal bruge i gryden. De griner og snakker, og selvfølgelig hjælper alle med at dække bord.',
         storyIntroEn: 'On Friday evening Mette cooks dinner with two friends. Notice the Part 3 words: **lave** (make/cook), **bruge** (use), **god** (good), **viser** (shows), **selvfølgelig** (of course).',
+        everydayDialog: [
+            { speaker: 'Ven', da: 'Hvad skal vi lave til aftensmad i aften, Mette?', en: 'What shall we make for dinner tonight, Mette?' },
+            { speaker: 'Mette', da: 'Vi skal stege grøntsager og lave en god sovs.', en: 'We are going to fry vegetables and make a good sauce.' },
+            { speaker: 'Ven', da: 'Hvor er den store gryde?', en: 'Where is the big pot?' },
+            { speaker: 'Mette', da: 'Den er her i skabet! Vil du hjælpe med at skære tomater?', en: 'It is here in the cupboard! Will you help cut tomatoes?' },
+            { speaker: 'Ven', da: 'Ja, selvfølgelig! Skal jeg også dække bord?', en: 'Yes, of course! Shall I also set the table?' },
+            { speaker: 'Mette', da: 'Ja tak! Så er maden klar om ti minutter.', en: 'Yes please! Then dinner will be ready in ten minutes.' }
+        ],
         mirror: {
             fairyQuote: '»Jeg vil stege den og **lave god mad**!«',
             everydayTemplate: 'Mette og hendes venner vil lave god ___ sammen fredag aften.',
@@ -1323,6 +1386,14 @@ export const KLODS_HANS_NUTIDEN_TRACKS = [
         transferWords: ['kommer ind', 'fortæl', 'vælger', 'virkelig', 'glad'],
         storyIntroDa: 'Fatima kommer ind på et lyst kontor til en jobsamtale. Chefen smiler venligt og beder hende fortælle om sin erfaring. To dage senere ringer chefen og siger, at de vælger Fatima til jobbet, og hun bliver virkelig glad.',
         storyIntroEn: 'Fatima walks into a bright office for a job interview. Notice the Part 3 words: **kommer ind** (walks in), **fortæl** (tell), **vælger** (choose), **virkelig** (really), **glad** (happy).',
+        everydayDialog: [
+            { speaker: 'Chef', da: 'Hej Fatima, velkommen! Fortæl lidt om, hvad du kan.', en: 'Hi Fatima, welcome! Tell me a little about what you can do.' },
+            { speaker: 'Fatima', da: 'Hej og tak! Jeg har arbejdet i butik, og jeg kan tale med mange kunder.', en: 'Hi and thanks! I have worked in a shop, and I can talk with many customers.' },
+            { speaker: 'Chef', da: 'Hvorfor vil du gerne arbejde her hos os?', en: 'Why would you like to work here with us?' },
+            { speaker: 'Fatima', da: 'Jeg kan godt lide at hjælpe mennesker, og jeg vil gerne lære mere dansk.', en: 'I like helping people, and I would like to learn more Danish.' },
+            { speaker: 'Chef', da: 'Hvornår kan du starte, hvis vi vælger dig?', en: 'When can you start, if we choose you?' },
+            { speaker: 'Fatima', da: 'Jeg kan starte på mandag! Tak for samtalen.', en: 'I can start on Monday! Thank you for the interview.' }
+        ],
         mirror: {
             fairyQuote: 'Prinsessen **vælger** dig, Klods-Hans!',
             everydayTemplate: 'Chefen ringer og siger, at de vælger Fatima til ___.',

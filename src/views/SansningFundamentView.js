@@ -167,6 +167,22 @@ const FUNDAMENT_HOTSPOTS = [
     }
 ];
 
+// Monokrome SVG-ikoner (erstatter Unicode-emojis for et stramt nordisk udtryk)
+const SVG_ICONS = {
+    rock: `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;flex-shrink:0;" aria-hidden="true"><path d="M8 3l4 8 5-5 5 15H2L8 3z"/></svg>`,
+    eye: `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;flex-shrink:0;" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>`,
+    shield: `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;flex-shrink:0;" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>`,
+    bridge: `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;flex-shrink:0;" aria-hidden="true"><path d="M2 16h20"/><path d="M4 16V9a8 8 0 0 1 16 0v7"/><line x1="8" y1="16" x2="8" y2="11"/><line x1="16" y1="16" x2="16" y2="11"/></svg>`,
+    fog: `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;flex-shrink:0;" aria-hidden="true"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>`,
+    compass: `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;flex-shrink:0;" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>`,
+    snow: `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;flex-shrink:0;" aria-hidden="true"><line x1="12" y1="2" x2="12" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/><line x1="19.07" y1="4.93" x2="4.93" y2="19.07"/></svg>`,
+    ice: `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;flex-shrink:0;" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>`,
+    warn: `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;flex-shrink:0;" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>`,
+    volume: `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:4px;flex-shrink:0;" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>`,
+    check: `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:4px;flex-shrink:0;" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>`,
+    bulb: `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:4px;flex-shrink:0;" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>`
+};
+
 const THERMOMETER_LEVELS = [
     {
         id: 'selvfoelgelig',
@@ -174,7 +190,7 @@ const THERMOMETER_LEVELS = [
         percent: 100,
         zone: 'klippe',
         zoneLabel: 'Klippegrund (fast vished)',
-        groundIcon: '🪨',
+        groundIcon: SVG_ICONS.rock,
         color: '#38bdf8',
         nuance: '100% - Det siger sig selv. Helt naturligt, logisk eller allerede aftalt.',
         canFrontNoInversion: false,
@@ -187,7 +203,7 @@ const THERMOMETER_LEVELS = [
         percent: 95,
         zone: 'klippe',
         zoneLabel: 'Klippegrund (synligt bevis)',
-        groundIcon: '🗼',
+        groundIcon: SVG_ICONS.eye,
         color: '#38bdf8',
         nuance: '95% - Du slutter dig til det ud fra klare, synlige tegn lige foran dig.',
         canFrontNoInversion: false,
@@ -200,7 +216,7 @@ const THERMOMETER_LEVELS = [
         percent: 85,
         zone: 'klippe',
         zoneLabel: 'Klippegrund (tryg forventning)',
-        groundIcon: '🥾',
+        groundIcon: SVG_ICONS.shield,
         color: '#67e8f9',
         nuance: '85% - Stærk indre ro og tillid til, at det holder ("det går nok").',
         canFrontNoInversion: false,
@@ -214,7 +230,7 @@ const THERMOMETER_LEVELS = [
         percent: 75,
         zone: 'gyngende',
         zoneLabel: 'Gyngende grund (overvejende ja)',
-        groundIcon: '🌉',
+        groundIcon: SVG_ICONS.bridge,
         color: '#fcd34d',
         nuance: '75% - Det taler de fleste argumenter for, men der er stadig en lille risiko.',
         canFrontNoInversion: false,
@@ -227,7 +243,7 @@ const THERMOMETER_LEVELS = [
         percent: 65,
         zone: 'gyngende',
         zoneLabel: 'Gyngende grund (kvalificeret skøn)',
-        groundIcon: '🌫️',
+        groundIcon: SVG_ICONS.fog,
         color: '#fbbf24',
         nuance: '65% - Du formoder det ud fra din viden, men har ikke set beviset endnu.',
         canFrontNoInversion: false,
@@ -240,7 +256,7 @@ const THERMOMETER_LEVELS = [
         percent: 60,
         zone: 'gyngende',
         zoneLabel: 'Gyngende grund (antagelse)',
-        groundIcon: '🧭',
+        groundIcon: SVG_ICONS.compass,
         color: '#f59e0b',
         nuance: '60% - Man går ud fra det som et rimeligt skøn (lidt mere formelt end formentlig).',
         canFrontNoInversion: false,
@@ -253,7 +269,7 @@ const THERMOMETER_LEVELS = [
         percent: 45,
         zone: 'tyndis',
         zoneLabel: 'Tynd is (åben tvivl)',
-        groundIcon: '❄️',
+        groundIcon: SVG_ICONS.snow,
         color: '#fb923c',
         nuance: '45% - Vægten vipper frit mellem ja og nej. Alt er åbent.',
         canFrontNoInversion: true,
@@ -267,7 +283,7 @@ const THERMOMETER_LEVELS = [
         percent: 35,
         zone: 'tyndis',
         zoneLabel: 'Tynd is (svag mulighed)',
-        groundIcon: '🧊',
+        groundIcon: SVG_ICONS.ice,
         color: '#f97316',
         nuance: '35% - Det kan ikke udelukkes, men det føles lidt mere usikkert end "måske".',
         canFrontNoInversion: false,
@@ -280,7 +296,7 @@ const THERMOMETER_LEVELS = [
         percent: 15,
         zone: 'tyndis',
         zoneLabel: 'Tynd is (tæt på nej)',
-        groundIcon: '⚠️',
+        groundIcon: SVG_ICONS.warn,
         color: '#f87171',
         nuance: '15% - Meget lille chance ("sandsynligvis ikke"). Indeholder allerede en nægtelse!',
         canFrontNoInversion: false,
@@ -1046,7 +1062,7 @@ export function renderSansningFundamentView(container, navigateFn, extraData = {
                 <div class="ss-detail-card">
                     <div class="ss-detail-top">
                         <span class="ss-detail-badge ${selectedHotspot.side === 'right' ? 'warm' : ''}">${selectedHotspot.badge}</span>
-                        <button type="button" class="ss-tts-btn" id="btn-tts-hotspot">🔊 Lyt til dansk</button>
+                        <button type="button" class="ss-tts-btn" id="btn-tts-hotspot">${SVG_ICONS.volume}Lyt til dansk</button>
                     </div>
                     <h2 style="margin:0 0 0.25rem; font-size:1.35rem; font-weight:900;">${selectedHotspot.title}</h2>
                     <div class="ss-detail-sentence ${selectedHotspot.side === 'right' ? 'warm' : ''}">
@@ -1066,10 +1082,10 @@ export function renderSansningFundamentView(container, navigateFn, extraData = {
                         <strong>Aha-regel:</strong> ${selectedHotspot.aha}
                     </div>
                     <div class="ss-insp-languages">
-                        <span class="ss-lang-pill">🇬🇧 ${selectedHotspot.translation.en}</span>
-                        <span class="ss-lang-pill">🇩🇪 ${selectedHotspot.translation.de}</span>
-                        <span class="ss-lang-pill">🇪🇸 ${selectedHotspot.translation.es}</span>
-                        <span class="ss-lang-pill">🇸🇦 ${selectedHotspot.translation.ar}</span>
+                        <span class="ss-lang-pill"><strong>EN</strong> ${selectedHotspot.translation.en}</span>
+                        <span class="ss-lang-pill"><strong>DE</strong> ${selectedHotspot.translation.de}</span>
+                        <span class="ss-lang-pill"><strong>ES</strong> ${selectedHotspot.translation.es}</span>
+                        <span class="ss-lang-pill"><strong>AR</strong> ${selectedHotspot.translation.ar}</span>
                     </div>
                 </div>
             `;
@@ -1098,12 +1114,12 @@ export function renderSansningFundamentView(container, navigateFn, extraData = {
                     </p>
                     <div class="thermo-layout">
                         <div class="thermo-column">
-                            <span style="font-size:0.78rem;font-weight:800;color:#BAE6FD;">🪨 Klippegrund</span>
+                            <span style="display:inline-flex;align-items:center;gap:4px;font-size:0.78rem;font-weight:800;color:#BAE6FD;">${SVG_ICONS.rock} Klippegrund</span>
                             <div class="thermo-tube-wrap">
                                 <div class="thermo-fill" style="height:${level.percent}%; background: linear-gradient(180deg, ${level.color} 0%, #FF4D5E 100%);"></div>
                             </div>
                             <div class="thermo-readout">${level.percent}%</div>
-                            <span style="font-size:0.78rem;font-weight:800;color:#FCA5A5;">🧊 Tynd is</span>
+                            <span style="display:inline-flex;align-items:center;gap:4px;font-size:0.78rem;font-weight:800;color:#FCA5A5;">${SVG_ICONS.ice} Tynd is</span>
                         </div>
                         <div>
                             <label for="thermo-range" style="display:block;font-size:0.84rem;font-weight:700;color:#FFE4E6;">
@@ -1134,7 +1150,7 @@ export function renderSansningFundamentView(container, navigateFn, extraData = {
                             <div class="thermo-sentence-box">
                                 <div style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;flex-wrap:wrap;margin-bottom:0.5rem;">
                                     <span class="ss-detail-badge ${level.zone !== 'klippe' ? 'warm' : ''}">${level.zoneLabel}</span>
-                                    <button type="button" class="ss-tts-btn" id="btn-tts-thermo" data-say="${plainSentence.replace(/"/g, '&quot;')}">🔊 Lyt til sætningen</button>
+                                    <button type="button" class="ss-tts-btn" id="btn-tts-thermo" data-say="${plainSentence.replace(/"/g, '&quot;')}">${SVG_ICONS.volume}Lyt til sætningen</button>
                                 </div>
                                 <div class="thermo-sentence-text">${liveSentence}</div>
                                 <p style="margin:0 0 0.5rem;color:#FFE4E6;font-size:0.93rem;">${level.nuance}</p>
@@ -1184,10 +1200,10 @@ export function renderSansningFundamentView(container, navigateFn, extraData = {
                         </div>
                         ${quizAnswered ? `
                             <div class="ss-quiz-feedback">
-                                <strong>${selectedOption === q.correct ? '✅ Helt fast grund!' : '💡 Se lige en ekstra gang:'}</strong>
+                                <strong>${selectedOption === q.correct ? `${SVG_ICONS.check}Helt fast grund!` : `${SVG_ICONS.bulb}Se lige en ekstra gang:`}</strong>
                                 ${q.explanation}
                                 <div style="margin-top:0.75rem;display:flex;gap:0.6rem;flex-wrap:wrap;align-items:center;">
-                                    <button type="button" class="ss-tts-btn" id="btn-tts-quiz" data-say="${completedText.replace(/"/g, '&quot;')}">🔊 Hør hele sætningen</button>
+                                    <button type="button" class="ss-tts-btn" id="btn-tts-quiz" data-say="${completedText.replace(/"/g, '&quot;')}">${SVG_ICONS.volume}Hør hele sætningen</button>
                                     <button type="button" class="ss-quiz-next-btn" style="margin-top:0;" id="btn-quiz-next">
                                         ${quizIndex + 1 === QUIZ_QUESTIONS.length ? 'Se resultat →' : 'Næste spørgsmål →'}
                                     </button>

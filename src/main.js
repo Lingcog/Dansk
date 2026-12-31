@@ -265,7 +265,7 @@ export function navigate(viewTarget, extraData = {}, skipHashUpdate = false) {
     lazyRender(appDiv, token, () => import('./views/AiConversationArbejdeView.js'), 'renderAiConversationArbejdeView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
   } else if (viewTarget === 'skrive_hjaelp') {
     appState.currentView = 'skrive_hjaelp';
-    lazyRender(appDiv, token, () => import('./views/SkrivehjaelpView.js'), 'renderSkrivehjaelpView', (fn) => fn(appDiv, navigate), { view: appState.currentView, extraData, lang });
+    lazyRender(appDiv, token, () => import('./views/SkrivehjaelpView.js'), 'renderSkrivehjaelpView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
   } else if (viewTarget === 'du1_modul3') {
     appState.currentView = 'du1_modul3';
     lazyRender(appDiv, token, () => import('./views/Du1Modul3View.js'), 'renderDu1Modul3View', (fn) => fn(appDiv, navigate), { view: appState.currentView, extraData, lang });

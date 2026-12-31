@@ -1,5 +1,10 @@
 import { getTranslation, getLang } from '../utils/i18n.js';
 import { swT, isSwRtl } from '../utils/mb_skrive_translations.js';
+import { renderFundamentfeltWorkshop } from '../components/FundamentfeltWorkshop.js';
+import { renderInformationsflowWorkshop } from '../components/InformationsflowWorkshop.js';
+import { renderArgumentationWorkshop } from '../components/ArgumentationWorkshop.js';
+import { renderDu3Modul4Workshop } from '../components/Du3Modul4Workshop.js';
+import { renderPd2TekstflowWorkshop } from '../components/Pd2TekstflowWorkshop.js';
 import {
     ORDSTILLING_COLORS,
     getColorCodesEnabled,
@@ -63,8 +68,15 @@ Når du opdager specifikke fejltyper, skal du altid henvise til det præcise lin
 
 6. ORDKLASSER OG ØVRIG GRAMMATIK:
 - Konjunktioner (bindeord): https://lingcog.github.io/Dansk/#/da/top_konjunktioner
+- Tekstens trafik og tekstflow (bindeord i sammenhæng): https://lingcog.github.io/Dansk/#/da/konjunktioner_tekstflow
 - Adjektiver (tillægsord / bøjning og endelser): https://lingcog.github.io/Dansk/#/da/adjective_comparison
 - Adverbier (biord: tid, sted, måde & holdning): https://lingcog.github.io/Dansk/#/da/top100_adverbier
+
+7. SKRIVETEKNIK, TEKSTFLOW & ARGUMENTATION (Skrivehjælp):
+- Sådan starter du en sætning (Plads 1, variation & V2-inversion): https://lingcog.github.io/Dansk/#/da/skrive_hjaelp/fundamentfeltet
+- Informationsflow (stafet mellem sætninger, fokusfelt & flow): https://lingcog.github.io/Dansk/#/da/skrive_hjaelp/informationsflow
+- Argumentation (kræfter i sproget, for/så/fordi, men/selvom & samtaleord): https://lingcog.github.io/Dansk/#/da/skrive_hjaelp/argumentation
+- Prøveværksted (DU3 Modul 4 & PD2-skriftlig fremstilling): https://lingcog.github.io/Dansk/#/da/skrive_hjaelp/du3_modul4
 
 Eksempel på din feedback med link:
 "Du er rigtig godt på vej! Kig dog lige en ekstra gang på dit valg af stedord i anden sætning. Hvem ejer egentlig bilen? Hvis du har brug for at genopfriske reglerne for stedord, kan du finde hjælp her: https://lingcog.github.io/Dansk/#/da/pronomen/p. Prøv at skrive sætningen igen!"
@@ -223,6 +235,66 @@ const SCENARIOS = {
             { label: ', som styrker fællesskabet', text: ', som styrker fællesskabet' },
             { label: ', der gør en forskel i hverdagen', text: ', der gør en forskel i hverdagen' },
             { label: ', som alle kan have glæde af', text: ', som alle kan have glæde af' }
+        ]
+    },
+    argumentation: {
+        id: 'argumentation',
+        labelKey: 'sh_sc_argumentation',
+        starts: {
+            person: { labelKey: 'cat_person', mode: 'normal', options: ['Jeg', 'Bussen', 'De', 'Lyset', 'Peter', 'Mette'] },
+            tid: { labelKey: 'cat_tid', mode: 'inversion', options: ['Hver morgen', 'I dag', 'Efter arbejde', 'I går'] },
+            sted: { labelKey: 'cat_sted', mode: 'inversion', options: ['I stuen', 'På arbejdet', 'På nettet', 'Udenfor'] },
+            sammenhaeng: { labelKey: 'cat_sammenhaeng', mode: 'inversion', options: ['Derfor', 'Alligevel', 'Den ekstra tid', 'På den ene side', 'På den anden side'] },
+            baggrund: { labelKey: 'sh_cat_baggrund', labelFallback: 'Baggrund / Mur først (V2)', mode: 'inversion', options: ['Selvom det blæser meget,', 'Selvom det regner meget,', 'Da klokken allerede er ti,', 'Fordi mit vækkeur ikke ringede,'] },
+            to_verber: { labelKey: 'sh_cat_to_verber', labelFallback: 'To verber (Ramme)', mode: 'two_verbs', options: ['Jeg', 'Vi', 'Peter', 'I dag'] },
+            at_clause: { labelKey: 'cat_at_mening', mode: 'at_clause', options: ['Jeg forstår godt, at', 'Jeg synes, at', 'Jeg mener, at', 'Det er vigtigt, at'] },
+            kan_lide: { labelKey: 'sh_cat_kan_lide', mode: 'kan_lide', options: ['Jeg', 'Mange unge', 'Vi'] }
+        },
+        verbs: ['tager', 'cykler', 'går', 'bliver', 'er', 'fik', 'ville', 'forstår', 'læser'],
+        twoVerb2Options: ['cykle', 'lave', 'tage', 'gå', 'komme ind', 'sige godnat'],
+        kanLideInfinitives: ['lide at læse bøger', 'lide at cykle på arbejde', 'lide at drikke kaffe', 'lide at gå en tur'],
+        atSubjects: ['du', 'det', 'mange unge', 'bussen', 'vi'],
+        atVerbs: ['havde travlt', 'er koldt', 'elsker at læse', 'kører lige uden for døren', 'må sige godnat'],
+        invertedSubjects: ['jeg', 'vi', 'han', 'hun', 'man'],
+        objects: [
+            'bussen på arbejde hver morgen',
+            'en rolig kop kaffe',
+            'fri tidligt',
+            'en tur',
+            'min varme jakke på',
+            'en paraply med',
+            'hjemme i dag',
+            'nyheder på nettet',
+            'kaffe',
+            'med til festen'
+        ],
+        midAdvOptions: [
+            { label: 'Ingen', val: '' },
+            { label: 'alligevel', val: 'alligevel' },
+            { label: 'altså', val: 'altså' },
+            { label: 'ellers', val: 'ellers' },
+            { label: 'da', val: 'da' },
+            { label: 'nu', val: 'nu' },
+            { label: 'godt', val: 'godt' },
+            { label: 'ikke', val: 'ikke' }
+        ],
+        extensionsConj: [
+            { label: 'Ingen udvidelse', text: '' },
+            { label: ', så jeg sparer meget tid', text: ', så jeg sparer meget tid' },
+            { label: ', så jeg købte ind', text: ', så jeg købte ind' },
+            { label: ', så han kunne ikke komme ind', text: ', så han kunne ikke komme ind' },
+            { label: ', men mit dæk var fladt', text: ', men mit dæk var fladt' },
+            { label: ', men vi har ikke mere mælk', text: ', men vi har ikke mere mælk' },
+            { label: ', for lyset er tændt i stuen', text: ', for lyset er tændt i stuen' },
+            { label: ', for det ser ud til regn', text: ', for det ser ud til regn' },
+            { label: ', for jeg kan ikke tage på arbejde', text: ', for jeg kan ikke tage på arbejde' },
+            { label: ', fordi det er koldt udenfor', text: ', fordi det er koldt udenfor' },
+            { label: ', fordi jeg ikke kan tage på arbejde', text: ', fordi jeg ikke kan tage på arbejde' }
+        ],
+        extensionsRel: [
+            { label: ', som kører lige uden for min dør', text: ', som kører lige uden for min dør' },
+            { label: ', der elsker at læse bøger', text: ', der elsker at læse bøger' },
+            { label: ', som giver et godt modargument', text: ', som giver et godt modargument' }
         ]
     },
     person: {
@@ -428,7 +500,7 @@ function analyzeLocalHints(sentences, scenarioId, lang) {
         observations.push({
             title: swT('hint_v2_title', lang),
             text: swT('sh_h_v2_text', lang),
-            link: { label: swT('hint_v2_link', lang), route: 'ordstilling' }
+            link: { label: '1. Sådan starter du (Plads 1 & V2) →', route: 'teknik:fundamentfeltet' }
         });
     }
 
@@ -461,7 +533,7 @@ function analyzeLocalHints(sentences, scenarioId, lang) {
         observations.push({
             title: swT('hint_repconn_title', lang, { conn: repConn.connector }),
             text: swT('hint_repconn_text', lang, { conn: repConn.connector, alts }),
-            link: { label: swT('hint_repconn_link', lang), route: 'top_konjunktioner' }
+            link: { label: '3. Argumentation (Kræfter & bindeord) →', route: 'teknik:argumentation' }
         });
     }
 
@@ -470,7 +542,7 @@ function analyzeLocalHints(sentences, scenarioId, lang) {
         prompts.push({
             title: swT('sh_h_s1_title', lang),
             text: swT('sh_h_s1_text', lang),
-            link: { label: swT('hint_v2_link', lang), route: 'ordstilling' }
+            link: { label: '1. Sådan starter du (Plads 1 & V2) →', route: 'teknik:fundamentfeltet' }
         });
         prompts.push({
             title: swT('sh_h_meaning_title', lang),
@@ -486,7 +558,7 @@ function analyzeLocalHints(sentences, scenarioId, lang) {
         observations.push({
             title: swT('hint_jeg_title', lang),
             text: swT('hint_jeg_text', lang),
-            link: { label: swT('hint_jeg_link', lang), route: 'ordstilling' }
+            link: { label: '2. Informationsflow (Grebet stafet) →', route: 'teknik:informationsflow' }
         });
     }
 
@@ -510,7 +582,7 @@ function analyzeLocalHints(sentences, scenarioId, lang) {
         prompts.push({
             title: swT('hint_conj_title', lang),
             text: swT('hint_conj_text', lang),
-            link: { label: swT('hint_conj_link', lang), route: 'top_konjunktioner' }
+            link: { label: '3. Argumentation (Forbind dine sætninger) →', route: 'teknik:argumentation' }
         });
     }
 
@@ -537,7 +609,7 @@ function analyzeLocalHints(sentences, scenarioId, lang) {
         prompts.push({
             title: swT('sh_h_short_title', lang),
             text: swT('sh_h_short_text', lang),
-            link: { label: swT('hint_conj_link', lang), route: 'ordstilling_saetningsdele' }
+            link: { label: '2. Informationsflow (Skab bedre flow) →', route: 'teknik:informationsflow' }
         });
     }
 
@@ -1289,7 +1361,7 @@ function copyTextWithFeedback(text, btn, defaultLabel) {
     }
 }
 
-export function renderSkrivehjaelpView(container, navigateFn) {
+export function renderSkrivehjaelpView(container, navigateFn, extraData = {}) {
     injectStyles();
     ensureOrdstillingColorStyles();
 
@@ -1304,7 +1376,20 @@ export function renderSkrivehjaelpView(container, navigateFn) {
         try { localStorage.setItem(STORAGE_KEY, JSON.stringify(sentences)); } catch {}
     }
 
-    let activeMainTab = 'workshop'; // 'workshop' | 'prompt'
+    const initialSub = extraData?.subPath || extraData?.tab || '';
+    const isExamSub = initialSub === 'du3_modul4' || initialSub === 'pd2' || initialSub === 'pd2_spare_penge' || initialSub === 'pd2_boernehave';
+    let activeMainTab = (initialSub === 'informationsflow' || initialSub === 'fundamentfeltet' || initialSub === 'argumentation' || isExamSub || initialSub === 'skriveteknik')
+        ? 'teknik'
+        : (initialSub === 'prompt' ? 'prompt' : 'workshop'); // 'teknik' | 'workshop' | 'prompt'
+    let activeTeknikSubTab = isExamSub
+        ? 'du3_modul4'
+        : (initialSub === 'argumentation'
+            ? 'argumentation'
+            : (initialSub === 'informationsflow' ? 'informationsflow' : 'fundamentfeltet')); // 'fundamentfeltet' | 'informationsflow' | 'argumentation' | 'du3_modul4'
+    let activeExamTask = initialSub === 'pd2_boernehave'
+        ? 'pd2_boernehave'
+        : ((initialSub === 'pd2' || initialSub === 'pd2_spare_penge') ? 'pd2_spare_penge' : 'du3_mobilfri');
+    let carriedPromptDraft = '';
     let activeScenarioId = 'dag';
     let startCategory = 'person';
     let extTab = 'conj'; // 'conj' | 'rel'
@@ -1496,14 +1581,18 @@ export function renderSkrivehjaelpView(container, navigateFn) {
         `;
         viewContainer.appendChild(header);
 
+        const SVG_SPOT = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>`;
         const mainTabs = document.createElement('div');
         mainTabs.className = 'sh-main-tabs';
         mainTabs.innerHTML = `
+            <button type="button" class="sh-main-tab ${activeMainTab === 'teknik' ? 'active' : ''}" data-mtab="teknik"${rtlAttr}>
+                ${SVG_SPOT}<span>${lang === 'en' ? 'Writing Technique' : 'Skriveteknik'}</span>
+            </button>
             <button type="button" class="sh-main-tab ${activeMainTab === 'workshop' ? 'active' : ''}" data-mtab="workshop"${rtlAttr}>
-                ${SVG_FLOW}<span>${swT('sh_tab_workshop', lang)}</span>
+                ${SVG_FLOW}<span>${lang === 'da' ? 'Skriveværksted' : swT('sh_tab_workshop', lang)}</span>
             </button>
             <button type="button" class="sh-main-tab ${activeMainTab === 'prompt' ? 'active' : ''}" data-mtab="prompt"${rtlAttr}>
-                ${SVG_PEN}<span>${swT('subtab_prompt', lang)}</span>
+                ${SVG_PEN}<span>${lang === 'da' ? 'AI-hjælp' : swT('subtab_prompt', lang)}</span>
             </button>
         `;
         mainTabs.querySelectorAll('[data-mtab]').forEach(b => {
@@ -1514,7 +1603,111 @@ export function renderSkrivehjaelpView(container, navigateFn) {
         });
         viewContainer.appendChild(mainTabs);
 
-        if (activeMainTab === 'workshop') {
+        if (activeMainTab === 'teknik') {
+            const subNav = document.createElement('div');
+            subNav.style.cssText = 'display:flex;justify-content:center;flex-wrap:wrap;gap:0.5rem;margin:0 auto 1.25rem;max-width:920px;background:#101419;border:1px solid rgba(203,213,225,0.13);border-radius:12px;padding:0.45rem;';
+            subNav.innerHTML = `
+                <button type="button" data-tsub="fundamentfeltet" style="flex:1;min-width:145px;padding:0.55rem 0.85rem;border-radius:9px;border:1px solid ${activeTeknikSubTab === 'fundamentfeltet' ? '#3d8b96' : 'transparent'};background:${activeTeknikSubTab === 'fundamentfeltet' ? '#2b6e78' : 'transparent'};color:${activeTeknikSubTab === 'fundamentfeltet' ? '#f8fafc' : '#94a3b8'};font-weight:700;font-size:0.85rem;cursor:pointer;transition:all 0.16s ease;">
+                    1. Sådan starter du
+                </button>
+                <button type="button" data-tsub="informationsflow" style="flex:1;min-width:145px;padding:0.55rem 0.85rem;border-radius:9px;border:1px solid ${activeTeknikSubTab === 'informationsflow' ? '#3d8b96' : 'transparent'};background:${activeTeknikSubTab === 'informationsflow' ? '#2b6e78' : 'transparent'};color:${activeTeknikSubTab === 'informationsflow' ? '#f8fafc' : '#94a3b8'};font-weight:700;font-size:0.85rem;cursor:pointer;transition:all 0.16s ease;">
+                    2. Informationsflow
+                </button>
+                <button type="button" data-tsub="argumentation" style="flex:1;min-width:145px;padding:0.55rem 0.85rem;border-radius:9px;border:1px solid ${activeTeknikSubTab === 'argumentation' ? '#3d8b96' : 'transparent'};background:${activeTeknikSubTab === 'argumentation' ? '#2b6e78' : 'transparent'};color:${activeTeknikSubTab === 'argumentation' ? '#f8fafc' : '#94a3b8'};font-weight:700;font-size:0.85rem;cursor:pointer;transition:all 0.16s ease;">
+                    3. Argumentation
+                </button>
+                <button type="button" data-tsub="du3_modul4" style="flex:1;min-width:145px;padding:0.55rem 0.85rem;border-radius:9px;border:1px solid ${activeTeknikSubTab === 'du3_modul4' ? '#3d8b96' : 'transparent'};background:${activeTeknikSubTab === 'du3_modul4' ? '#2b6e78' : 'transparent'};color:${activeTeknikSubTab === 'du3_modul4' ? '#f8fafc' : '#94a3b8'};font-weight:700;font-size:0.85rem;cursor:pointer;transition:all 0.16s ease;">
+                    4. DU3 / PD2
+                </button>
+            `;
+            subNav.querySelectorAll('[data-tsub]').forEach((b) => {
+                b.onclick = () => {
+                    activeTeknikSubTab = b.dataset.tsub;
+                    render();
+                };
+            });
+            viewContainer.appendChild(subNav);
+
+            const teknikHost = document.createElement('div');
+            viewContainer.appendChild(teknikHost);
+            if (activeTeknikSubTab === 'fundamentfeltet') {
+                renderFundamentfeltWorkshop(teknikHost, {
+                    navigateFn,
+                    onGoToInformationsflow: () => {
+                        activeTeknikSubTab = 'informationsflow';
+                        render();
+                        window.scrollTo({ top: 0, behavior: 'smooth' });
+                    }
+                });
+            } else if (activeTeknikSubTab === 'informationsflow') {
+                renderInformationsflowWorkshop(teknikHost, {
+                    navigateFn,
+                    onOpenWriteTab: () => {
+                        activeMainTab = 'workshop';
+                        render();
+                        window.scrollTo({ top: 0, behavior: 'smooth' });
+                    }
+                });
+            } else if (activeTeknikSubTab === 'argumentation') {
+                renderArgumentationWorkshop(teknikHost, {
+                    onGoToDu3Modul4: () => {
+                        activeTeknikSubTab = 'du3_modul4';
+                        render();
+                        window.scrollTo({ top: 0, behavior: 'smooth' });
+                    },
+                    onOpenWriteTab: () => {
+                        activeScenarioId = 'argumentation';
+                        resetDraftForScenario('argumentation', 'person');
+                        activeMainTab = 'workshop';
+                        render();
+                        window.scrollTo({ top: 0, behavior: 'smooth' });
+                    }
+                });
+            } else {
+                const examBar = document.createElement('div');
+                examBar.style.cssText = 'max-width:920px;margin:0 auto 1.1rem;background:#151a21;border:1px solid rgba(203,213,225,0.14);border-radius:12px;padding:0.75rem 1.05rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.75rem;';
+                examBar.innerHTML = `
+                    <div>
+                        <div style="font-size:0.72rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#7ec4ce;">Prøveværksted · Vælg niveau &amp; opgave</div>
+                        <div style="font-size:0.84rem;color:#94a3b8;margin-top:2px;">Skift mellem DU3 Modul 4 (blogindlæg) og autentiske PD2-opgaver (e-mail med tekstflow).</div>
+                    </div>
+                    <label style="display:inline-flex;align-items:center;gap:0.5rem;font-size:0.84rem;color:#cbd5e1;font-weight:600;">
+                        <span>Prøve:</span>
+                        <select id="sh-exam-select" class="sh-topic-select" style="min-width:270px;">
+                            <option value="du3_mobilfri" ${activeExamTask === 'du3_mobilfri' ? 'selected' : ''}>DU3 · Modul 4 — Blogindlæg (Mobilfri skoler)</option>
+                            <option value="pd2_spare_penge" ${activeExamTask === 'pd2_spare_penge' ? 'selected' : ''}>PD2 · E-mail 1 — At spare penge i hverdagen</option>
+                            <option value="pd2_boernehave" ${activeExamTask === 'pd2_boernehave' ? 'selected' : ''}>PD2 · E-mail 2 — Nyt job i børnehaven</option>
+                        </select>
+                    </label>
+                `;
+                examBar.querySelector('#sh-exam-select').onchange = (e) => {
+                    activeExamTask = e.target.value;
+                    render();
+                };
+                teknikHost.appendChild(examBar);
+
+                const examBody = document.createElement('div');
+                teknikHost.appendChild(examBody);
+
+                const handleSendToAi = (text) => {
+                    carriedPromptDraft = text;
+                    activeMainTab = 'prompt';
+                    render();
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                };
+
+                if (activeExamTask === 'du3_mobilfri') {
+                    renderDu3Modul4Workshop(examBody, { onSendToAiPrompt: handleSendToAi });
+                } else {
+                    const pd2Id = activeExamTask === 'pd2_boernehave' ? 'boernehave' : 'spare_penge';
+                    renderPd2TekstflowWorkshop(examBody, {
+                        taskId: pd2Id,
+                        navigateFn,
+                        onSendToAiPrompt: handleSendToAi
+                    });
+                }
+            }
+        } else if (activeMainTab === 'workshop') {
             renderWorkshop(lang, rtlAttr);
         } else {
             renderPromptSubView(lang, rtlAttr);
@@ -1665,7 +1858,15 @@ export function renderSkrivehjaelpView(container, navigateFn) {
         docCard.querySelectorAll('[data-hint-route]').forEach(btn => {
             btn.onclick = () => {
                 const route = btn.dataset.hintRoute;
-                if (route && typeof navigateFn === 'function') navigateFn(route);
+                if (!route) return;
+                if (route.startsWith('teknik:')) {
+                    activeMainTab = 'teknik';
+                    activeTeknikSubTab = route.replace('teknik:', '');
+                    render();
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                    return;
+                }
+                if (typeof navigateFn === 'function') navigateFn(route);
             };
         });
         const inlineUpBtn = docCard.querySelector('#sh-inline-up-btn');
@@ -1777,6 +1978,7 @@ export function renderSkrivehjaelpView(container, navigateFn) {
         const toPromptBtn = docCard.querySelector('#sh-send-to-prompt-btn');
         if (toPromptBtn) {
             toPromptBtn.onclick = () => {
+                carriedPromptDraft = '';
                 activeMainTab = 'prompt';
                 render();
             };
@@ -1802,14 +2004,16 @@ export function renderSkrivehjaelpView(container, navigateFn) {
             toggleOff: swT('col_toggle_off', lang)
         };
 
-        const MID_ADV_OPTIONS = [
-            { label: lang === 'en' ? 'None' : 'Ingen', val: '' },
-            { label: 'ikke', val: 'ikke' },
-            { label: 'gerne', val: 'gerne' },
-            { label: 'ofte', val: 'ofte' },
-            { label: 'altid', val: 'altid' },
-            { label: 'desværre', val: 'desværre' }
-        ];
+        const MID_ADV_OPTIONS = sc.midAdvOptions
+            ? sc.midAdvOptions.map(o => o.val === '' ? { label: lang === 'en' ? 'None' : 'Ingen', val: '' } : o)
+            : [
+                { label: lang === 'en' ? 'None' : 'Ingen', val: '' },
+                { label: 'ikke', val: 'ikke' },
+                { label: 'gerne', val: 'gerne' },
+                { label: 'ofte', val: 'ofte' },
+                { label: 'altid', val: 'altid' },
+                { label: 'desværre', val: 'desværre' }
+            ];
         const midAdvColorObj = { dot: '#38bdf8', bg: 'rgba(56, 189, 248, 0.14)', border: 'rgba(56, 189, 248, 0.5)' };
         const renderMidAdvRow = (labelText) => `
             <div class="sh-options-wrap" dir="ltr" style="margin-top:0.55rem;">
@@ -2202,7 +2406,7 @@ export function renderSkrivehjaelpView(container, navigateFn) {
     }
 
     function renderPromptSubView(lang, rtlAttr) {
-        const plainUserText = formatDocPlain(sentences);
+        const plainUserText = (carriedPromptDraft || '').trim() || formatDocPlain(sentences);
         if (plainUserText) {
             const draftCarryCard = document.createElement('div');
             draftCarryCard.className = 'sh-card';

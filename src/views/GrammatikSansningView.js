@@ -11,13 +11,14 @@
  */
 
 import { baseUrl } from '../utils/config.js';
-import { getTranslation } from '../utils/i18n.js';
+import { getTranslation, getLang } from '../utils/i18n.js';
 import {
     DANSK_SANSNING_REALMS,
     findDanishSansningTarget
 } from '../data/dansk_sansning_data.js';
 import { IPAA_OVERFOERT_DOMAINS } from '../data/ipaa_overfoert_data.js';
 import { renderDanskSansningSvg } from '../components/DanskSansningDiagrams.js';
+import { renderBestemthedStories, renderBestemthedBuilderPuzzle } from '../components/BestemthedFlowWorkshop.js';
 
 const COMPLETED_KEY = 'dansk_sansning_completed_v2';
 
@@ -513,7 +514,12 @@ export function renderGrammatikSansningView(container, navigateFn, extraData = {
     injectStyles();
     container.innerHTML = '';
 
-    const initialTarget = findDanishSansningTarget(extraData?.subPath || extraData?.target || '');
+    let rawSubPath = extraData?.subPath || extraData?.target || '';
+    if (!rawSubPath && typeof window !== 'undefined') {
+        const m = window.location.hash.match(/grammatik_sansning\/([^?]+)/i);
+        if (m) rawSubPath = decodeURIComponent(m[1]);
+    }
+    const initialTarget = findDanishSansningTarget(rawSubPath);
     let activeRealmIdx = initialTarget ? initialTarget.realmIdx : null;
     let activeStationIdx = initialTarget ? initialTarget.stationIdx : 0;
     let activeModeKey = null;
@@ -521,17 +527,48 @@ export function renderGrammatikSansningView(container, navigateFn, extraData = {
     let qIdx = 0;
     let pickedIdx = null;
     let stationDone = false;
-    let showIpaaMeta = false;
+    let showIpaaMeta = Boolean(initialTarget && initialTarget.openOverfoert);
     let ipaaMetaIdx = 0;
     let ipaaMetaAnswers = {};
+    let bestemthedExtra = (initialTarget && initialTarget.bestemthedPanel) || null; // null | 'historier' | 'byg'
+    let showDerDetBegge = Boolean(initialTarget && initialTarget.openDerDetBegge);
+    let derDetBeggeChoice = {}; // { [idx]: 'der' | 'det' }
 
     const totalStations = DANSK_SANSNING_REALMS.reduce((sum, r) => sum + r.stations.length, 0);
+
+    function syncGrammatikSansningHash() {
+        if (typeof window === 'undefined') return;
+        const lang = (typeof getLang === 'function' ? getLang() : null) || 'da';
+        let suffix = '';
+        if (activeRealmIdx !== null) {
+            const realm = DANSK_SANSNING_REALMS[activeRealmIdx];
+            const station = realm && realm.stations[activeStationIdx];
+            suffix = `/flade${activeRealmIdx + 1}`;
+            if (station && station.id) {
+                suffix += `/${encodeURIComponent(station.id)}`;
+                if (station.id === 'i_paa' && showIpaaMeta) {
+                    suffix += '/overfoert';
+                } else if (station.id === 'bestemthed' && bestemthedExtra) {
+                    suffix += `/${bestemthedExtra}`;
+                } else if (station.id === 'der_det' && showDerDetBegge) {
+                    suffix += '/begge';
+                }
+            }
+        }
+        const targetHash = `#/${lang}/grammatik_sansning${suffix}`;
+        if (window.location.hash !== targetHash) {
+            window.history.replaceState(null, '', targetHash);
+        }
+    }
 
     function openRealm(rIdx, sIdx = 0) {
         activeRealmIdx = rIdx;
         activeStationIdx = sIdx;
         activeModeKey = null;
         showWhy = false;
+        showIpaaMeta = false;
+        bestemthedExtra = null;
+        showDerDetBegge = false;
         qIdx = 0;
         pickedIdx = null;
         stationDone = false;
@@ -543,6 +580,9 @@ export function renderGrammatikSansningView(container, navigateFn, extraData = {
         activeStationIdx = sIdx;
         activeModeKey = null;
         showWhy = false;
+        showIpaaMeta = false;
+        bestemthedExtra = null;
+        showDerDetBegge = false;
         qIdx = 0;
         pickedIdx = null;
         stationDone = false;
@@ -550,6 +590,7 @@ export function renderGrammatikSansningView(container, navigateFn, extraData = {
     }
 
     function render() {
+        syncGrammatikSansningHash();
         container.innerHTML = '';
         const completed = getCompletedSet();
         const wrap = document.createElement('div');
@@ -737,6 +778,44 @@ export function renderGrammatikSansningView(container, navigateFn, extraData = {
             card.appendChild(whyBox);
         }
 
+        // 6a. Station 1.3 (bestemthed): Knapper til "Korte historier" og "Prøv selv: Bygger & puslespil"
+        if (station.id === 'bestemthed') {
+            const bBar = document.createElement('div');
+            bBar.style.cssText = 'display:flex;flex-wrap:wrap;gap:0.45rem;margin-bottom:0.85rem;';
+
+            const btnHist = document.createElement('button');
+            btnHist.type = 'button';
+            btnHist.className = bestemthedExtra === 'historier' ? 'dks-btn-primary' : 'dks-btn-ghost';
+            btnHist.innerHTML = `${SVG_BOOK}<span>${bestemthedExtra === 'historier' ? 'Skjul: Korte historier' : 'Korte historier · Tekstflow i praksis (5)'}</span>`;
+            btnHist.onclick = () => {
+                bestemthedExtra = bestemthedExtra === 'historier' ? null : 'historier';
+                render();
+            };
+
+            const btnByg = document.createElement('button');
+            btnByg.type = 'button';
+            btnByg.className = bestemthedExtra === 'byg' ? 'dks-btn-primary' : 'dks-btn-ghost';
+            btnByg.innerHTML = `${SVG_ARROW}<span>${bestemthedExtra === 'byg' ? 'Skjul: Bygger & puslespil' : 'Prøv selv · Bygger & puslespil'}</span>`;
+            btnByg.onclick = () => {
+                bestemthedExtra = bestemthedExtra === 'byg' ? null : 'byg';
+                render();
+            };
+
+            bBar.appendChild(btnHist);
+            bBar.appendChild(btnByg);
+            card.appendChild(bBar);
+
+            if (bestemthedExtra === 'historier') {
+                const host = document.createElement('div');
+                renderBestemthedStories(host);
+                card.appendChild(host);
+            } else if (bestemthedExtra === 'byg') {
+                const host = document.createElement('div');
+                renderBestemthedBuilderPuzzle(host);
+                card.appendChild(host);
+            }
+        }
+
         // 6b. Station 3.1: Knap & panel til "I og på i overført betydning"
         if (station.id === 'i_paa') {
             const metaToggleWrap = document.createElement('div');
@@ -810,6 +889,57 @@ export function renderGrammatikSansningView(container, navigateFn, extraData = {
                     };
                 });
                 card.appendChild(metaPanel);
+            }
+        }
+
+        // 6c. Station 3.4 (der_det): Knap & panel til "Når begge kan bruges — flyt kameraet"
+        if (station.id === 'der_det' && Array.isArray(station.bothCases)) {
+            const bWrap = document.createElement('div');
+            bWrap.style.cssText = 'margin-bottom:0.85rem;';
+            const bBtn = document.createElement('button');
+            bBtn.type = 'button';
+            bBtn.className = showDerDetBegge ? 'dks-btn-primary' : 'dks-btn-ghost';
+            bBtn.innerHTML = `${SVG_BOOK}<span>${showDerDetBegge ? 'Skjul: Når begge kan bruges' : `Når begge kan bruges — flyt kameraet (${station.bothCases.length})`}</span>`;
+            bBtn.onclick = () => {
+                showDerDetBegge = !showDerDetBegge;
+                render();
+            };
+            bWrap.appendChild(bBtn);
+            card.appendChild(bWrap);
+
+            if (showDerDetBegge) {
+                const panel = document.createElement('div');
+                panel.style.cssText = 'background:#0f151d;border:1px solid rgba(126,196,206,0.3);border-radius:12px;padding:1.1rem 1.2rem;margin-bottom:1rem;';
+                panel.innerHTML = `
+                    <div style="font-size:0.74rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#7ec4ce;margin-bottom:0.35rem;">Når både der og det virker — klik og se kameraet skifte</div>
+                    <p style="margin:0 0 0.85rem;font-size:0.88rem;color:#94a3b8;line-height:1.5;">I disse 4 sætninger er begge ord rigtige på dansk, men de flytter fokus mellem <strong>stedet (Pilen: der)</strong> og <strong>hele tilstanden (Paraplyen: det)</strong>.</p>
+                `;
+                station.bothCases.forEach((bc, bIdx) => {
+                    const picked = derDetBeggeChoice[bIdx] || null;
+                    const item = document.createElement('div');
+                    item.style.cssText = 'background:#151a21;border:1px solid rgba(203,213,225,0.12);border-radius:10px;padding:0.75rem 0.9rem;margin-bottom:0.55rem;';
+                    const filledPrompt = picked
+                        ? bc.prompt.replace('___', `<strong>${bc.prompt.startsWith('___') ? (picked === 'der' ? 'Der' : 'Det') : picked}</strong>`)
+                        : bc.prompt;
+                    item.innerHTML = `
+                        <div style="font-size:0.95rem;font-weight:600;color:#f8fafc;margin-bottom:0.45rem;">${bIdx + 1}. ${filledPrompt}</div>
+                        <div class="dks-opt-row">
+                            <button type="button" class="dks-mode-btn ${picked === 'der' ? 'is-active' : ''}" data-dd-idx="${bIdx}" data-dd-val="der" style="padding:0.3rem 0.78rem;font-size:0.83rem;">der (Pilen)</button>
+                            <button type="button" class="dks-mode-btn ${picked === 'det' ? 'is-active' : ''}" data-dd-idx="${bIdx}" data-dd-val="det" style="padding:0.3rem 0.78rem;font-size:0.83rem;">det (Paraplyen)</button>
+                        </div>
+                        ${picked ? `<div class="dks-fb ok" style="margin-top:0.45rem;padding:0.48rem 0.75rem;font-size:0.84rem;">${fmtMd(picked === 'der' ? bc.derExpl : bc.detExpl)}</div>` : ''}
+                    `;
+                    item.querySelectorAll('[data-dd-idx]').forEach((btn) => {
+                        btn.onclick = () => {
+                            const val = btn.dataset.ddVal;
+                            derDetBeggeChoice[bIdx] = val;
+                            activeModeKey = val;
+                            render();
+                        };
+                    });
+                    panel.appendChild(item);
+                });
+                card.appendChild(panel);
             }
         }
 

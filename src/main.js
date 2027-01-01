@@ -439,8 +439,9 @@ export function navigate(viewTarget, extraData = {}, skipHashUpdate = false) {
     appState.currentView = 'pronominer_refleksiv';
     lazyRender(appDiv, token, () => import('./views/PronomenFladeView.js'), 'renderPronomenFladeView', (fn) => fn(appDiv, navigate, { viewMode: 'refleksiv', ...extraData }), { view: appState.currentView, extraData, lang });
   } else if (viewTarget === 'der_er_det_er') {
-    appState.currentView = 'der_er_det_er';
-    lazyRender(appDiv, token, () => import('./views/PronomenView.js'), 'renderPronomenView', (fn) => fn(appDiv, navigate, { viewMode: 'der_er_det_er', ...extraData }), { view: appState.currentView, extraData, lang });
+    appState.currentView = 'grammatik_sansning';
+    const redirectData = { ...extraData, subPath: 'flade3/der_det' };
+    lazyRender(appDiv, token, () => import('./views/GrammatikSansningView.js'), 'renderGrammatikSansningView', (fn) => fn(appDiv, navigate, redirectData), { view: 'grammatik_sansning', extraData: redirectData, lang });
   } else if (viewTarget === 'adverbier') {
     appState.currentView = 'adverbier';
     lazyRender(appDiv, token, () => import('./views/PronomenView.js'), 'renderPronomenView', (fn) => fn(appDiv, navigate, { viewMode: 'adverbier', ...extraData }), { view: appState.currentView, extraData, lang });
@@ -509,9 +510,10 @@ export function navigate(viewTarget, extraData = {}, skipHashUpdate = false) {
   } else if (viewTarget === 'sansning_stof_enhed' || viewTarget === 'stof_enhed') {
     appState.currentView = 'sansning_stof_enhed';
     lazyRender(appDiv, token, () => import('./views/SansningStofEnhedView.js'), 'renderSansningStofEnhedView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-  } else if (viewTarget === 'sansning_bestemthed' || viewTarget === 'bestemthed') {
-    appState.currentView = 'sansning_bestemthed';
-    lazyRender(appDiv, token, () => import('./views/SansningBestemthedView.js'), 'renderSansningBestemthedView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
+  } else if (viewTarget === 'sansning_bestemthed') {
+    appState.currentView = 'grammatik_sansning';
+    const redirectData = { ...extraData, subPath: 'flade1/bestemthed' };
+    lazyRender(appDiv, token, () => import('./views/GrammatikSansningView.js'), 'renderGrammatikSansningView', (fn) => fn(appDiv, navigate, redirectData), { view: 'grammatik_sansning', extraData: redirectData, lang });
   } else if (viewTarget === 'sansning_adjektiv_bestemthed' || viewTarget === 'adjektiv_bestemthed') {
     appState.currentView = 'sansning_adjektiv_bestemthed';
     lazyRender(appDiv, token, () => import('./views/SansningAdjektivBestemthedView.js'), 'renderSansningAdjektivBestemthedView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
@@ -643,12 +645,10 @@ export function navigate(viewTarget, extraData = {}, skipHashUpdate = false) {
   } else if (viewTarget === 'grounding') {
     appState.currentView = 'grounding';
     lazyRender(appDiv, token, () => import('./views/GroundingView.js'), 'renderGroundingView', (fn) => fn(appDiv, navigate), { view: appState.currentView, extraData, lang });
-  } else if (viewTarget === 'bestemthed') {
-    appState.currentView = 'bestemthed';
-    lazyRender(appDiv, token, () => import('./views/BestemthedView.js'), 'renderBestemthedView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-  } else if (viewTarget === 'artikler') {
-    appState.currentView = 'artikler';
-    lazyRender(appDiv, token, () => import('./views/ArtiklerView.js'), 'renderArtiklerView', (fn) => fn(appDiv, navigate), { view: appState.currentView, extraData, lang });
+  } else if (viewTarget === 'bestemthed' || viewTarget === 'artikler') {
+    appState.currentView = 'grammatik_sansning';
+    const redirectData = { ...extraData, subPath: 'flade1/bestemthed' };
+    lazyRender(appDiv, token, () => import('./views/GrammatikSansningView.js'), 'renderGrammatikSansningView', (fn) => fn(appDiv, navigate, redirectData), { view: 'grammatik_sansning', extraData: redirectData, lang });
   } else if (viewTarget === 'modal_force') {
     appState.currentView = 'modal_force';
     lazyRender(appDiv, token, () => import('./views/ModalForceView.js'), 'renderModalForceView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });

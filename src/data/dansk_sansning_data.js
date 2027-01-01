@@ -896,7 +896,7 @@ export const DANSK_SANSNING_REALMS = [
         teaser: 'Æblet i kurven, skålen på bordet, kompasset i hånden — og sejlbåden langt ude i disen ved horisonten.',
         image: 'assets/grammatik_flade3_rum_tid.jpg',
         chips: ['i vs. på', 'denne vs. den', 'sin vs. hans', 'da vs. når'],
-        pathLabels: ['I / på', 'Fokus', 'Nærhed', 'Sin / hans', 'Tid', 'Høflighed', 'Drøm', 'Da / når', 'Før / inden'],
+        pathLabels: ['I / på', 'Fokus', 'Nærhed', 'Der / det', 'Sin / hans', 'Tid', 'Høflighed', 'Drøm', 'Da / når', 'Før / inden'],
         stations: [
             {
                 id: 'i_paa',
@@ -1049,8 +1049,87 @@ export const DANSK_SANSNING_REALMS = [
                 ]
             },
             {
-                id: 'sin_hans',
+                id: 'der_det',
                 num: '3.4',
+                title: 'Der (Pilen: et sted) eller det (Paraplyen: hele tilstanden)?',
+                svgType: 'der_det',
+                modes: [
+                    {
+                        key: 'der',
+                        label: 'der (Pilen · nyt på et sted)',
+                        sentence: '**Der** ligger en tung kuffert på gulvet.',
+                        why: '**der** er Pilen: du peger på en konkret, ubestemt ting eller person på et bestemt sted (*på gulvet, i koppen, ude foran*).'
+                    },
+                    {
+                        key: 'det',
+                        label: 'det (Paraplyen · vejr / tilstand)',
+                        sentence: '**Det** er solrigt og varmt i dag.',
+                        why: '**det** er Paraplyen: du beskriver vejret, tiden, stemningen som helhed eller en vurdering (*Det er hyggeligt at…*).'
+                    }
+                ],
+                bothCases: [
+                    {
+                        prompt: 'Husk din varme jakke, for ___ er koldt udenfor i dag.',
+                        derExpl: 'Pilen (**der**): Du zoomer ind på det konkrete sted *udenfor*.',
+                        detExpl: 'Paraplyen (**det**): Du beskriver vejret og temperaturen som generel tilstand.'
+                    },
+                    {
+                        prompt: 'Tænd venligst lyset. ___ er meget mørkt herinde i stuen.',
+                        derExpl: 'Pilen (**der**): Du fokuserer på det afgrænsede rum *herinde i stuen*.',
+                        detExpl: 'Paraplyen (**det**): Du beskriver den generelle stemning/belysning omkring jer.'
+                    },
+                    {
+                        prompt: 'Pas på i kælderen! ___ er mørkt under trappen.',
+                        derExpl: 'Pilen (**der**): Du peger på et skarpt afgrænset punkt (*under trappen*) — her er **der** ekstra naturligt.',
+                        detExpl: 'Paraplyen (**det**): Du beskriver tilstanden (at det er mørkt) generelt.'
+                    },
+                    {
+                        prompt: 'I juli måned er ___ som regel rigtig varmt i Danmark.',
+                        derExpl: 'Pilen (**der**): Du fokuserer på stedet (*i Danmark*).',
+                        detExpl: 'Paraplyen (**det**): Du taler om sommervejret som helhed.'
+                    }
+                ],
+                tasks: [
+                    {
+                        prompt: 'Pas på dine tæer! ___ ligger en tung kuffert på gulvet.',
+                        options: ['Der', 'Det'],
+                        optionModes: ['der', 'det'],
+                        correct: 0,
+                        feedback: 'Rigtigt! Pilen: en konkret fysisk ting (*en kuffert*) på et bestemt sted (*på gulvet*) → **Der**.'
+                    },
+                    {
+                        prompt: 'Pas på din mund! ___ er meget varm kaffe i koppen.',
+                        options: ['Der', 'Det'],
+                        optionModes: ['der', 'det'],
+                        correct: 0,
+                        feedback: 'Præcis! Du zoomer ind på et bestemt sted (*i koppen*) og peger på kaffen dér → **Der**.'
+                    },
+                    {
+                        prompt: 'Hvordan er vejret på din ferie? – ___ er meget solrigt og varmt.',
+                        options: ['Der', 'Det'],
+                        optionModes: ['der', 'det'],
+                        correct: 1,
+                        feedback: 'Ja! Paraplyen: vejret og den generelle tilstand → **Det**.'
+                    },
+                    {
+                        prompt: 'Vi må ikke larme, for ___ sover et lille barn inde i soveværelset.',
+                        options: ['der', 'det'],
+                        optionModes: ['der', 'det'],
+                        correct: 0,
+                        feedback: 'Flot! Pilen: du introducerer en ny person (*et lille barn*) på et bestemt sted → **der**.'
+                    },
+                    {
+                        prompt: '___ er rigtig hyggeligt at drikke kaffe sammen på altanen.',
+                        options: ['Der', 'Det'],
+                        optionModes: ['der', 'det'],
+                        correct: 1,
+                        feedback: 'Rigtigt! Paraplyen: en vurdering med *at + verbum* bruger altid **Det**.'
+                    }
+                ]
+            },
+            {
+                id: 'sin_hans',
+                num: '3.5',
                 title: 'Sin (egen) eller hans (en andens)?',
                 svgType: 'sin_hans',
                 modes: [
@@ -1100,7 +1179,7 @@ export const DANSK_SANSNING_REALMS = [
             },
             {
                 id: 'verber_tider',
-                num: '3.5',
+                num: '3.6',
                 title: 'Førnutid (bro til nu) eller datid (lukket punkt)?',
                 svgType: 'tense_bridge',
                 modes: [
@@ -1150,7 +1229,7 @@ export const DANSK_SANSNING_REALMS = [
             },
             {
                 id: 'social_deiksis',
-                num: '3.6',
+                num: '3.7',
                 title: 'Direkte (nutid) eller ekstra høflig (datid)?',
                 svgType: 'politeness',
                 modes: [
@@ -1200,7 +1279,7 @@ export const DANSK_SANSNING_REALMS = [
             },
             {
                 id: 'hypotese_datid',
-                num: '3.7',
+                num: '3.8',
                 title: 'Virkelighed (nutid) eller ønske / drøm (datid)?',
                 svgType: 'real_dream',
                 modes: [
@@ -1250,7 +1329,7 @@ export const DANSK_SANSNING_REALMS = [
             },
             {
                 id: 'da_naar',
-                num: '3.8',
+                num: '3.9',
                 title: 'Da (1 gang i fortiden) eller når (vane / fremtid)?',
                 svgType: 'da_naar',
                 modes: [
@@ -1307,7 +1386,7 @@ export const DANSK_SANSNING_REALMS = [
             },
             {
                 id: 'foer_inden',
-                num: '3.9',
+                num: '3.10',
                 title: 'Før (rækkefølge A → B) eller inden (deadline-ramme)?',
                 svgType: 'foer_inden',
                 modes: [
@@ -1830,7 +1909,8 @@ export const DANSK_SANSNING_REALMS = [
 
 export function findDanishSansningTarget(subPath) {
     if (!subPath) return null;
-    const s = String(subPath).toLowerCase().trim();
+    const rawParts = String(subPath).toLowerCase().trim().split('/').filter(Boolean);
+    if (!rawParts.length) return null;
 
     // Realm-level aliases
     const realmAlias = {
@@ -1840,7 +1920,6 @@ export function findDanishSansningTarget(subPath) {
         flade4: 3, modalitet: 3, flade3_modalitet: 3, flade4_modalitet: 3, sansning_flade4: 3,
         flade5: 4, tekstflow: 4, flow: 4, flade4_flow: 4, flade5_flow: 4, sansning_flade5: 4
     };
-    if (s in realmAlias) return { realmIdx: realmAlias[s], stationIdx: 0 };
 
     // Station-level aliases
     const stationAlias = {
@@ -1849,11 +1928,27 @@ export function findDanishSansningTarget(subPath) {
         station1_2: 'stof_enhed',
         sansning_praefikser: 'praefikser'
     };
-    const norm = stationAlias[s] || s.replace(/^sansning_/, '');
 
+    const openOverfoert = rawParts.includes('overfoert');
+    const openDerDetBegge = rawParts.includes('begge');
+    const bestemthedPanel = rawParts.includes('historier')
+        ? 'historier'
+        : (rawParts.includes('byg') ? 'byg' : null);
+    const p0 = rawParts[0];
+    const p1 = rawParts[1] && !['overfoert', 'historier', 'byg', 'begge'].includes(rawParts[1]) ? rawParts[1] : null;
+
+    if (p0 in realmAlias) {
+        const rIdx = realmAlias[p0];
+        if (!p1) return { realmIdx: rIdx, stationIdx: 0, openOverfoert, bestemthedPanel, openDerDetBegge };
+        const norm1 = stationAlias[p1] || p1.replace(/^sansning_/, '');
+        const sIdx = DANSK_SANSNING_REALMS[rIdx].stations.findIndex((st) => st.id === norm1 || st.num === norm1);
+        return { realmIdx: rIdx, stationIdx: sIdx >= 0 ? sIdx : 0, openOverfoert, bestemthedPanel, openDerDetBegge };
+    }
+
+    const norm = stationAlias[p0] || p0.replace(/^sansning_/, '');
     for (let r = 0; r < DANSK_SANSNING_REALMS.length; r++) {
         const idx = DANSK_SANSNING_REALMS[r].stations.findIndex((st) => st.id === norm || st.num === norm);
-        if (idx >= 0) return { realmIdx: r, stationIdx: idx };
+        if (idx >= 0) return { realmIdx: r, stationIdx: idx, openOverfoert, bestemthedPanel, openDerDetBegge };
     }
     return null;
 }

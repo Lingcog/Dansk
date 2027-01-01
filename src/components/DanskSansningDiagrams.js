@@ -418,7 +418,25 @@ export function renderDanskSansningSvg(svgType, modeKey) {
                 }
             , modeKey || 'denne'), 'Denne eller den');
 
-        // 3.4 Sin (egen) vs. Hans (en andens)
+        // 3.4 Der (Pilen: konkret punkt/sted) vs. Det (Paraplyen: hele tilstanden/vejret)
+        case 'der_det':
+            return wrap(twoPanels(
+                {
+                    key: 'der', label: 'der (Pilen · punkt på sted)', color: C.sky,
+                    art: `<line x1="62" y1="86" x2="176" y2="86" stroke="${C.border}" stroke-width="2.2" stroke-linecap="round"/>
+                          <line x1="119" y1="32" x2="119" y2="56" stroke="${C.sky}" stroke-width="3" stroke-linecap="round"/>
+                          <polyline points="110,49 119,59 128,49" fill="none" stroke="${C.sky}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                          <rect x="103" y="64" width="32" height="20" rx="5" fill="rgba(56,189,248,0.26)" stroke="${C.sky}" stroke-width="2.2"/>`
+                },
+                {
+                    key: 'det', label: 'det (Paraplyen · tilstand)', color: C.amber,
+                    art: `<path d="M 296 64 Q 341 28 386 64 Z" fill="rgba(251,191,36,0.22)" stroke="${C.amber}" stroke-width="2.4" stroke-linejoin="round"/>
+                          <line x1="341" y1="38" x2="341" y2="46" stroke="${C.amber}" stroke-width="2.2" stroke-linecap="round"/>
+                          <path d="M 341 64 L 341 83 Q 341 89 334 89 Q 329 89 329 84" fill="none" stroke="${C.amber}" stroke-width="2.4" stroke-linecap="round"/>`
+                }
+            , modeKey || 'der'), 'Der eller det');
+
+        // 3.5 Sin (egen) vs. Hans (en andens)
         case 'sin_hans':
             return wrap(twoPanels(
                 {

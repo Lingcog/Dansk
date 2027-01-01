@@ -89,9 +89,10 @@ export function renderDagensOpgaveView(container, navigateFn) {
         {
             icon: '🫂',
             svgIcon: dsSvgIcons.users(22),
-            titleKey: 'hvilketOrd',
-            descKey: 'hvilketOrdDesc',
-            action: () => navigateFn('pronomen')
+            titleKey: 'hanHamHans',
+            fallbackTitle: 'Han / ham / hans (Pronominer)',
+            fallbackDesc: 'Træn pronominer med familiemiddagen, aha-værkstedet, detektiven, sætningsbyggeren og historier.',
+            action: () => navigateFn('pronomen', { subPath: 'p' })
         }
     ];
 

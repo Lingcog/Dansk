@@ -418,7 +418,7 @@ export function navigate(viewTarget, extraData = {}, skipHashUpdate = false) {
   } else if (viewTarget === 'pronomen') {
     appState.currentView = 'pronomen';
     const pSub = String(extraData.subPath || '');
-    if (pSub === 'p' || pSub.startsWith('p/')) {
+    if (!pSub || pSub === 'p' || pSub.startsWith('p/')) {
       lazyRender(appDiv, token, () => import('./views/PronomenFladeView.js'), 'renderPronomenFladeView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
     } else {
       lazyRender(appDiv, token, () => import('./views/PronomenView.js'), 'renderPronomenView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });

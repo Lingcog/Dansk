@@ -1,6 +1,7 @@
 import { baseUrl } from '../utils/config.js';
 import { ORD_SANSNING_FELTER, ORD_PARTIKEL_VAERKSTED, ORD_ORDBOG_VAERKSTED } from '../utils/ord_sansning_data.js';
 import { speakSansningDanish } from '../components/SansningIntegration.js';
+import { renderOrdNaestenEnsWorkshop } from '../components/OrdNaestenEnsWorkshop.js';
 
 const ORD_DONE_STORAGE_KEY = 'ord_sansning_done_v1';
 
@@ -506,7 +507,8 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
     const extSvg = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>`;
 
     // State
-    let activeStep = 'trin1'; // 'trin1' | 'trin2' | 'trin3'
+    let activeStep = 'trin1'; // 'trin1' | 'trin2' | 'trin3' | 'trin4'
+    let trin4PairId = null;
     let activeFieldId = null; // null = 10-card grid, or 'felt_1'..'felt_10'
     let fieldSubTab = 'udforsk'; // 'udforsk' | 'brikker' | 'skala' | 'sporjagt'
     let activeWordIdx = 0;
@@ -1898,6 +1900,8 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
             if (portalSubTab === 'udforsk' && portalOpenLemma) {
                 suffix += `/${encodeURIComponent(portalOpenLemma)}`;
             }
+        } else if (activeStep === 'trin4') {
+            suffix = '/trin4';
         }
         const targetHash = `#/${lang}/ord_sansning${suffix}`;
         if (window.location.hash !== targetHash) {
@@ -1965,6 +1969,11 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
             }
             return;
         }
+        if (p0 === 'trin4' || p0 === 'naesten_ens') {
+            activeStep = 'trin4';
+            if (p1) trin4PairId = p1;
+            return;
+        }
         // Match felt_1 .. felt_12 (or bare number 1..12)
         const fieldMatch = p0.match(/^(?:felt_)?(\d{1,2})$/);
         if (fieldMatch) {
@@ -2012,11 +2021,12 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
                 <p class="os-sub">Hvorfor kan man både »holde en kop«, »holde fest« og »tygge på en idé«? Opdag den kropslige kraft bag 60 danske kerneverber - og se hvordan ét fysisk greb åbner hele ordbogen.</p>
             </div>
 
-            <!-- Tretrins-sti -->
+            <!-- Firetrins-sti -->
             <div class="os-steps-nav" role="tablist">
                 <button type="button" class="os-pill ${activeStep === 'trin1' ? 'active' : ''}" data-step="trin1">Trin 1 · De 12 sansefelter (60 ord)</button>
                 <button type="button" class="os-pill ${activeStep === 'trin2' ? 'active' : ''}" data-step="trin2">Trin 2 · Præpositions- &amp; partikelværksted</button>
                 <button type="button" class="os-pill ${activeStep === 'trin3' ? 'active' : ''}" data-step="trin3">Trin 3 · Ordbogs-grenen (DDO)</button>
+                <button type="button" class="os-pill ${activeStep === 'trin4' ? 'active' : ''}" data-step="trin4">Trin 4 · Næsten ens ord</button>
             </div>
 
             ${activeStep === 'trin1' ? (
@@ -2044,8 +2054,12 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
 
             ${activeStep === 'trin2' ? renderTrin2Html() : ''}
             ${activeStep === 'trin3' ? renderTrin3Html() : ''}
+            ${activeStep === 'trin4' ? '<div id="os-trin4-host"></div>' : ''}
         `;
         root.appendChild(wrap);
+
+        const t4Host = wrap.querySelector('#os-trin4-host');
+        if (t4Host) renderOrdNaestenEnsWorkshop(t4Host, trin4PairId);
 
         // Wire global nav
         const backBtn = wrap.querySelector('#os-nav-back');

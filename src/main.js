@@ -469,8 +469,9 @@ export function navigate(viewTarget, extraData = {}, skipHashUpdate = false) {
     appState.currentView = 'top100_verber';
     lazyRender(appDiv, token, () => import('./views/Top100VerberMenuView.js'), 'renderTop100VerberMenuView', (fn) => fn(appDiv, navigate), { view: appState.currentView, extraData, lang });
   } else if (viewTarget === 'tror_synes_mener') {
-    appState.currentView = 'tror_synes_mener';
-    lazyRender(appDiv, token, () => import('./views/TrorSynesMenerView.js'), 'renderTrorSynesMenerView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
+    appState.currentView = 'ord_sansning';
+    const redirectData = { ...extraData, subPath: 'trin4/tror_synes_mener' };
+    lazyRender(appDiv, token, () => import('./views/OrdSansningView.js'), 'renderOrdSansningView', (fn) => fn(appDiv, navigate, redirectData), { view: 'ord_sansning', extraData: redirectData, lang });
   } else if (viewTarget === 'punktet_og_broen') {
     appState.currentView = 'punktet_og_broen';
     lazyRender(appDiv, token, () => import('./views/PunktetOgBroenView.js'), 'renderPunktetOgBroenView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });

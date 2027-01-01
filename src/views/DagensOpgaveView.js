@@ -53,15 +53,6 @@ export function renderDagensOpgaveView(container, navigateFn) {
             action: () => navigateFn('ordstilling')
         },
         {
-            icon: '🤔',
-            svgIcon: dsSvgIcons.thought(22),
-            titleKey: 'trorSynesMenerTitle',
-            descKey: 'trorSynesMenerDesc',
-            fallbackTitle: 'Tror / synes / mener / ved?',
-            fallbackDesc: 'Lær forskellen på personlig smag, formodning, holdning og fakta.',
-            action: () => navigateFn('tror_synes_mener')
-        },
-        {
             icon: '🧭',
             svgIcon: dsSvgIcons.activity(22),
             titleKey: 'grammatikSansningTitle',

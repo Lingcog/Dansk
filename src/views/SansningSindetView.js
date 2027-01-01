@@ -1,7 +1,7 @@
 import { getTranslation, getLang } from '../utils/i18n.js';
 import { renderDsIcon } from '../utils/designSystemIcons.js';
 import { getActiveVerbNuance, applyVerbNuance } from '../components/DesignSystemToggle.js';
-import { renderTrorSynesMenerView } from './TrorSynesMenerView.js';
+import { renderOrdNaestenEnsWorkshop } from '../components/OrdNaestenEnsWorkshop.js';
 
 /**
  * SansningSindetView - Station 6: Sindets Sansning (Synes vs. Tror vs. Mener vs. Ved)
@@ -967,7 +967,7 @@ export function renderSansningSindetView(container, navigateFn, extraData = {}) 
     `;
 
     const trorsynesMount = panelOriginal.querySelector('#embedded-trorsynes-mount');
-    renderTrorSynesMenerView(trorsynesMount, navigateFn, { isEmbedded: true });
+    renderOrdNaestenEnsWorkshop(trorsynesMount, 'tror_synes_mener');
 
     panelsContainer.appendChild(panelOriginal);
 

@@ -15,7 +15,6 @@ import { mitHverdagslivTranslations } from './mit_hverdagsliv_translations.js';
 import { arbejdeTranslations } from './arbejde_translations.js';
 import { sangeTranslations } from './sange_translations.js';
 import { tidsudtrykTranslations } from './tidsudtryk_translations.js';
-import { trorSynesMenerTranslations } from './tror_synes_mener_translations.js';
 import { ordstillingHubTranslations } from './ordstilling_translations.js';
 import { substantivSaetningsbyggerTranslations } from './substantiv_saetningsbygger_translations.js';
 import { verberSaetningsbyggerTranslations } from './verber_saetningsbygger_translations.js';
@@ -92,7 +91,6 @@ const allLangs = new Set([
     ...Object.keys(arbejdeTranslations || {}),
     ...Object.keys(sangeTranslations || {}),
     ...Object.keys(tidsudtrykTranslations || {}),
-    ...Object.keys(trorSynesMenerTranslations || {}),
     ...Object.keys(ordstillingHubTranslations || {}),
     ...Object.keys(substantivSaetningsbyggerTranslations || {}),
     ...Object.keys(verberSaetningsbyggerTranslations || {}),
@@ -119,7 +117,6 @@ allLangs.forEach(lang => {
         ...(arbejdeTranslations[lang] || {}),
         ...(sangeTranslations[lang] || {}),
         ...(tidsudtrykTranslations[lang] || {}),
-        ...(trorSynesMenerTranslations[lang] || {}),
         ...(ordstillingHubTranslations[lang] || {}),
         ...(substantivSaetningsbyggerTranslations[lang] || {}),
         ...(verberSaetningsbyggerTranslations[lang] || {}),

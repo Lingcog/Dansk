@@ -492,92 +492,19 @@ export function navigate(viewTarget, extraData = {}, skipHashUpdate = false) {
   } else if (
     viewTarget === 'grammatik_sansning' ||
     viewTarget === 'sansning' ||
-    viewTarget === 'tilstand_forvandling'
+    viewTarget === 'tilstand_forvandling' ||
+    viewTarget === 'sansning_flade1' || viewTarget === 'flade1_substans' || viewTarget === 'sansning_substans' ||
+    viewTarget === 'sansning_flade2' || viewTarget === 'flade1_dynamik' || viewTarget === 'flade2_dynamik' ||
+    viewTarget === 'sansning_flade3' || viewTarget === 'flade2_rum_tid' || viewTarget === 'flade3_rum_tid' ||
+    viewTarget === 'sansning_flade4' || viewTarget === 'flade3_modalitet' || viewTarget === 'flade4_modalitet' ||
+    viewTarget === 'sansning_flade5' || viewTarget === 'flade4_flow' || viewTarget === 'flade5_flow'
   ) {
     appState.currentView = 'grammatik_sansning';
-    const sub = extraData && extraData.subPath ? extraData.subPath.toLowerCase() : '';
-    if (sub === 'vaere_blive' || sub === 'station1') {
-      lazyRender(appDiv, token, () => import('./views/SansningVaereBliveView.js'), 'renderSansningVaereBliveView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'flade1' || sub === 'substans') {
-      lazyRender(appDiv, token, () => import('./views/SansningFlade1SubstansView.js'), 'renderSansningFlade1SubstansView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'flade2' || sub === 'dynamik') {
-      lazyRender(appDiv, token, () => import('./views/SansningFlade1DynamikView.js'), 'renderSansningFlade1DynamikView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'flade3' || sub === 'rum_tid') {
-      lazyRender(appDiv, token, () => import('./views/SansningFlade2RumTidView.js'), 'renderSansningFlade2RumTidView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'flade4' || sub === 'modalitet') {
-      lazyRender(appDiv, token, () => import('./views/SansningFlade3ModalitetView.js'), 'renderSansningFlade3ModalitetView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'flade5' || sub === 'tekstflow' || sub === 'flow') {
-      lazyRender(appDiv, token, () => import('./views/SansningFlade4FlowView.js'), 'renderSansningFlade4FlowView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'stof_enhed' || sub === 'station1_2') {
-      lazyRender(appDiv, token, () => import('./views/SansningStofEnhedView.js'), 'renderSansningStofEnhedView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'bestemthed' || sub === 'station1_3') {
-      lazyRender(appDiv, token, () => import('./views/SansningBestemthedView.js'), 'renderSansningBestemthedView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'adjektiv_bestemthed' || sub === 'station1_4') {
-      lazyRender(appDiv, token, () => import('./views/SansningAdjektivBestemthedView.js'), 'renderSansningAdjektivBestemthedView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'aktivitet_til_ting' || sub === 'station1_5') {
-      lazyRender(appDiv, token, () => import('./views/SansningAktivitetTilTingView.js'), 'renderSansningAktivitetTilTingView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'i_paa' || sub === 'station2_1') {
-      lazyRender(appDiv, token, () => import('./views/SansningIPaaView.js'), 'renderSansningIPaaView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'praepositionsverber' || sub === 'station3_2') {
-      lazyRender(appDiv, token, () => import('./views/SansningPraepositionsverberView.js'), 'renderSansningPraepositionsverberView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'denne_den' || sub === 'station2_2') {
-      lazyRender(appDiv, token, () => import('./views/SansningDenneDenView.js'), 'renderSansningDenneDenView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'sin_hans' || sub === 'station2_5') {
-      lazyRender(appDiv, token, () => import('./views/SansningSinHansView.js'), 'renderSansningSinHansView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'social_deiksis' || sub === 'station2_6') {
-      lazyRender(appDiv, token, () => import('./views/SansningSocialDeiksisView.js'), 'renderSansningSocialDeiksisView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'hypotese_datid' || sub === 'station3_6') {
-      lazyRender(appDiv, token, () => import('./views/SansningHypoteseDatidView.js'), 'renderSansningHypoteseDatidView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'form_masse' || sub === 'masse' || sub === 'station1_1') {
-      lazyRender(appDiv, token, () => import('./views/SansningFormMasseView.js'), 'renderSansningFormMasseView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'aspekt_maade' || sub === 'aspekt' || sub === 'station1_5') {
-      lazyRender(appDiv, token, () => import('./views/SansningAspektMaadeView.js'), 'renderSansningAspektMaadeView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'verbernes_tider' || sub === 'tider' || sub === 'station2') {
-      lazyRender(appDiv, token, () => import('./views/SansningVerberTiderView.js'), 'renderSansningVerberTiderView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'har_er' || sub === 'station3') {
-      lazyRender(appDiv, token, () => import('./views/SansningHarErView.js'), 'renderSansningHarErView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'kraft_hvile' || sub === 'station4') {
-      lazyRender(appDiv, token, () => import('./views/SansningKraftHvileView.js'), 'renderSansningKraftHvileView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'rummet_taersklen' || sub === 'taersklen' || sub === 'station5') {
-      lazyRender(appDiv, token, () => import('./views/SansningRummetTaersklenView.js'), 'renderSansningRummetTaersklenView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'partikelverber' || sub === 'station2_5') {
-      lazyRender(appDiv, token, () => import('./views/SansningPartikelverberView.js'), 'renderSansningPartikelverberView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'praefikser' || sub === 'station2_7') {
-      lazyRender(appDiv, token, () => import('./views/SansningPraefikserView.js'), 'renderSansningPraefikserView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'sindets_sansning' || sub === 'sindet' || sub === 'station6') {
-      lazyRender(appDiv, token, () => import('./views/SansningSindetView.js'), 'renderSansningSindetView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'fundament' || sub === 'station3_1') {
-      lazyRender(appDiv, token, () => import('./views/SansningFundamentView.js'), 'renderSansningFundamentView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'evidens' || sub === 'station3_2') {
-      lazyRender(appDiv, token, () => import('./views/SansningEvidensView.js'), 'renderSansningEvidensView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'modalverber' || sub === 'station3_4') {
-      lazyRender(appDiv, token, () => import('./views/SansningModalverberView.js'), 'renderSansningModalverberView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'fremdrift' || sub === 'station4_1') {
-      lazyRender(appDiv, token, () => import('./views/SansningFremdriftView.js'), 'renderSansningFremdriftView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'modstand' || sub === 'station4_2') {
-      lazyRender(appDiv, token, () => import('./views/SansningModstandView.js'), 'renderSansningModstandView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'skilleveje' || sub === 'station4_3') {
-      lazyRender(appDiv, token, () => import('./views/SansningSkillevejeView.js'), 'renderSansningSkillevejeView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else if (sub === 'inversion' || sub === 'station4_4') {
-      lazyRender(appDiv, token, () => import('./views/SansningInversionView.js'), 'renderSansningInversionView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    } else {
-      lazyRender(appDiv, token, () => import('./views/GrammatikSansningView.js'), 'renderGrammatikSansningView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    }
-  } else if (viewTarget === 'sansning_flade1' || viewTarget === 'flade1_substans' || viewTarget === 'sansning_substans') {
-    appState.currentView = 'sansning_flade1';
-    lazyRender(appDiv, token, () => import('./views/SansningFlade1SubstansView.js'), 'renderSansningFlade1SubstansView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-  } else if (viewTarget === 'sansning_flade2' || viewTarget === 'flade1_dynamik' || viewTarget === 'flade2_dynamik') {
-    appState.currentView = 'sansning_flade2';
-    lazyRender(appDiv, token, () => import('./views/SansningFlade1DynamikView.js'), 'renderSansningFlade1DynamikView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-  } else if (viewTarget === 'sansning_flade3' || viewTarget === 'flade2_rum_tid' || viewTarget === 'flade3_rum_tid') {
-    appState.currentView = 'sansning_flade3';
-    lazyRender(appDiv, token, () => import('./views/SansningFlade2RumTidView.js'), 'renderSansningFlade2RumTidView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-  } else if (viewTarget === 'sansning_flade4' || viewTarget === 'flade3_modalitet' || viewTarget === 'flade4_modalitet') {
-    appState.currentView = 'sansning_flade4';
-    lazyRender(appDiv, token, () => import('./views/SansningFlade3ModalitetView.js'), 'renderSansningFlade3ModalitetView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-  } else if (viewTarget === 'sansning_flade5' || viewTarget === 'flade4_flow' || viewTarget === 'flade5_flow') {
-    appState.currentView = 'sansning_flade5';
-    lazyRender(appDiv, token, () => import('./views/SansningFlade4FlowView.js'), 'renderSansningFlade4FlowView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
+    const resolvedTarget = (extraData && extraData.subPath)
+      ? extraData.subPath
+      : (viewTarget === 'grammatik_sansning' || viewTarget === 'sansning' || viewTarget === 'tilstand_forvandling' ? '' : viewTarget);
+    const mergedExtra = { ...(extraData || {}), subPath: resolvedTarget };
+    lazyRender(appDiv, token, () => import('./views/GrammatikSansningView.js'), 'renderGrammatikSansningView', (fn) => fn(appDiv, navigate, mergedExtra), { view: appState.currentView, extraData: mergedExtra, lang });
   } else if (viewTarget === 'sansning_stof_enhed' || viewTarget === 'stof_enhed') {
     appState.currentView = 'sansning_stof_enhed';
     lazyRender(appDiv, token, () => import('./views/SansningStofEnhedView.js'), 'renderSansningStofEnhedView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });

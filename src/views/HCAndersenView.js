@@ -40,6 +40,11 @@ import {
     getGrantraeetCatDesc,
     getHCReadingFlowUi
 } from '../utils/grantraeet_translations.js';
+import {
+    getKlodsHansTaskSupport,
+    getKlodsHansDiagramDesc,
+    getKlodsHansCatDesc
+} from '../utils/klods_hans_translations.js';
 
 const IRREGULAR_DATID_DA = new Set([
     'var', 'havde', 'sagde', 'fortalte', 'kom', 'lo', 'red', 'sprang', 'gik', 'fandt',
@@ -953,6 +958,9 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                     explanationSupport: q?.explanationEn || ''
                 };
             }
+            if (storyId === 'klods_hans') {
+                return getKlodsHansTaskSupport(q, appLang);
+            }
             return getGrantraeetTaskSupport(q, appLang);
         };
 
@@ -1023,8 +1031,8 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
 
         const renderDiagramExplainHtml = (info, matched, extraExplainCls = '', extraFoundCls = '') => {
             if (!info) return '';
-            const localizedDesc = info.descEn ? getGrantraeetDiagramDesc(info.descEn, appLang) : '';
-            const explainBody = (storyId === 'grantraeet' && localizedDesc)
+            const localizedDesc = info.descEn ? getKlodsHansDiagramDesc(info.descEn, appLang) : '';
+            const explainBody = ((storyId === 'grantraeet' || storyId === 'klods_hans') && localizedDesc)
                 ? `
                     <span class="hc-model-b-da">${info.descDa}</span>
                     <div class="hc-model-b-l1 hc-diagram-support" dir="${grUi.dir}"><span class="hc-support-lang-tag">${grUi.tag}</span><span>${localizedDesc}</span></div>
@@ -2562,14 +2570,16 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
             }
             panel.appendChild(headerRow);
 
-            const useModelB = (storyId === 'grantraeet' || isPolishStory);
+            const useModelB = (storyId === 'grantraeet' || storyId === 'klods_hans' || isPolishStory);
 
             if ((catData.desc || catData.descEn) && qIdx === 0) {
                 const descP = document.createElement('div');
                 descP.className = 'hc-task-cat-desc';
                 const localizedCatDesc = isPolishStory
                     ? (catData.descEn || '')
-                    : getGrantraeetCatDesc(index, activeCatKey, catData.descEn, appLang);
+                    : (storyId === 'klods_hans'
+                        ? getKlodsHansCatDesc(index, activeCatKey, catData.descEn, appLang)
+                        : getGrantraeetCatDesc(index, activeCatKey, catData.descEn, appLang));
                 if (useModelB && localizedCatDesc) {
                     descP.innerHTML = `
                         <div class="hc-model-b-da">${catData.desc || localizedCatDesc}</div>
@@ -2754,7 +2764,8 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 const optBtn = document.createElement('button');
                 optBtn.type = 'button';
                 optBtn.className = 'hc-task-opt-btn';
-                const optSupport = (shuffledQ.optionsSupport && shuffledQ.optionsSupport[optIdx]) ? shuffledQ.optionsSupport[optIdx] : '';
+                const rawOptSupport = (shuffledQ.optionsSupport && shuffledQ.optionsSupport[optIdx]) ? shuffledQ.optionsSupport[optIdx] : '';
+                const optSupport = (rawOptSupport && rawOptSupport.trim() !== String(optText || '').trim()) ? rawOptSupport : '';
                 if ((storyId === 'lech_czech_rus' || storyId === 'bazyliszek') && optSupport) {
                     optBtn.innerHTML = `
                         <span class="opt-bullet">${String.fromCharCode(65 + optIdx)}</span>
@@ -2815,7 +2826,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 const isLastUnlocked = qIdx === unlocked.length - 1;
                 const hasMoreInCat = unlocked.length < totalQ;
 
-                let nextBtnLabel = isEn ? 'Next question →' : 'Næste opgave →';
+                let nextBtnLabel = (useModelB && showSupportLang && grUi.nextBtn) ? grUi.nextBtn : (isEn ? 'Next question →' : 'Næste opgave →');
                 let nextPromptNoteHtml = '';
 
                 if (isLastUnlocked) {
@@ -2828,7 +2839,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                             </div>
                         `;
                     } else {
-                        nextBtnLabel = isEn ? 'See result →' : 'Se resultat →';
+                        nextBtnLabel = (useModelB && showSupportLang && grUi.seeResultBtn) ? grUi.seeResultBtn : (isEn ? 'See result →' : 'Se resultat →');
                     }
                 }
 
@@ -2839,7 +2850,7 @@ export function renderHCAndersenView(container, navigateFn, extraData = {}) {
                 const feedbackBodyHtml = (useModelB && taskSupport.explanationSupport)
                     ? `
                         <span class="hc-model-b-da"><strong>${isCorrect ? 'Rigtigt!' : 'Ikke helt:'}</strong> ${fmtMiniMd(currentQ.explanation)}</span>
-                        <span class="hc-model-b-l1" dir="${grUi.dir}"><span class="hc-support-lang-tag">${grUi.tag}</span><span><strong>${isCorrect ? (isEn ? 'Correct!' : 'Rigtigt!') : (isEn ? 'Not quite:' : 'Ikke helt:')}</strong> ${fmtMiniMd(taskSupport.explanationSupport)}</span></span>
+                        <span class="hc-model-b-l1" dir="${grUi.dir}"><span class="hc-support-lang-tag">${grUi.tag}</span><span><strong>${isCorrect ? (grUi.correctLabel || 'Rigtigt!') : (grUi.incorrectLabel || 'Ikke helt:')}</strong> ${fmtMiniMd(taskSupport.explanationSupport)}</span></span>
                     `
                     : `
                         <strong>${isCorrect ? (isEn ? 'Correct!' : 'Rigtigt!') : (isEn ? 'Not quite:' : 'Ikke helt:')}</strong>

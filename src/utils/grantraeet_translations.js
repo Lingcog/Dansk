@@ -39,10 +39,32 @@ export function getGrantraeetBundle(appLang) {
     return BUNDLES[code] || grantraeetEn;
 }
 
+const FEEDBACK_UI = {
+    da: { correctLabel: 'Rigtigt!', incorrectLabel: 'Ikke helt:', nextBtn: 'Næste opgave →', seeResultBtn: 'Se resultat →' },
+    en: { correctLabel: 'Correct!', incorrectLabel: 'Not quite:', nextBtn: 'Next question →', seeResultBtn: 'See result →' },
+    de: { correctLabel: 'Richtig!', incorrectLabel: 'Nicht ganz:', nextBtn: 'Nächste Aufgabe →', seeResultBtn: 'Ergebnis ansehen →' },
+    es: { correctLabel: '¡Correcto!', incorrectLabel: 'No del todo:', nextBtn: 'Siguiente pregunta →', seeResultBtn: 'Ver resultado →' },
+    pt: { correctLabel: 'Certo!', incorrectLabel: 'Não exatamente:', nextBtn: 'Próxima pergunta →', seeResultBtn: 'Ver resultado →' },
+    tr: { correctLabel: 'Doğru!', incorrectLabel: 'Tam değil:', nextBtn: 'Sonraki soru →', seeResultBtn: 'Sonucu gör →' },
+    ar: { correctLabel: 'صحيح!', incorrectLabel: 'ليس تماماً:', nextBtn: 'السؤال التالي ←', seeResultBtn: 'عرض النتيجة ←' },
+    fa: { correctLabel: 'درست است!', incorrectLabel: 'نه کاملاً:', nextBtn: 'سوال بعدی ←', seeResultBtn: 'مشاهده نتیجه ←' },
+    ku: { correctLabel: 'Rast e!', incorrectLabel: 'Ne bi temamî:', nextBtn: 'Pirsa din →', seeResultBtn: 'Encamê bibîne →' },
+    ur: { correctLabel: 'درست!', incorrectLabel: 'بالکل نہیں:', nextBtn: 'اگلا سوال ←', seeResultBtn: 'نتیجہ دیکھیں ←' },
+    ps: { correctLabel: 'سمه ده!', incorrectLabel: 'پوره نه:', nextBtn: 'بله پوښتنه ←', seeResultBtn: 'پایله وګورئ ←' },
+    ru: { correctLabel: 'Верно!', incorrectLabel: 'Не совсем:', nextBtn: 'Следующий вопрос →', seeResultBtn: 'Показать результат →' },
+    uk: { correctLabel: 'Правильно!', incorrectLabel: 'Не зовсім:', nextBtn: 'Наступне питання →', seeResultBtn: 'Переглянути результат →' },
+    sq: { correctLabel: 'Saktë!', incorrectLabel: 'Jo plotësisht:', nextBtn: 'Pyetja tjetër →', seeResultBtn: 'Shiko rezultatin →' },
+    zh: { correctLabel: '正确！', incorrectLabel: '不太对：', nextBtn: '下一题 →', seeResultBtn: '查看结果 →' },
+    vi: { correctLabel: 'Đúng rồi!', incorrectLabel: 'Chưa hẳn:', nextBtn: 'Câu tiếp theo →', seeResultBtn: 'Xem kết quả →' },
+    th: { correctLabel: 'ถูกต้อง!', incorrectLabel: 'ยังไม่ถูกทีเดียว:', nextBtn: 'ข้อถัดไป →', seeResultBtn: 'ดูผลลัพธ์ →' },
+    ne: { correctLabel: 'सही!', incorrectLabel: 'ठ्याक्कै होइन:', nextBtn: 'अर्को प्रश्न →', seeResultBtn: 'नतिजा हेर्नुहोस् →' }
+};
+
 export function getGrantraeetUi(appLang) {
     const code = getGrantraeetSupportLang(appLang);
     const ui = (BUNDLES[code] && BUNDLES[code].ui) || grantraeetEn.ui;
     const isDaApp = String(appLang || '').toLowerCase() === 'da';
+    const fb = FEEDBACK_UI[isDaApp ? 'da' : code] || FEEDBACK_UI.en;
     return {
         lang: code,
         dir: RTL_LANGS.has(code) ? 'rtl' : 'ltr',
@@ -53,6 +75,10 @@ export function getGrantraeetUi(appLang) {
         tasksTitle: isDaApp ? 'Opgaver til scenen' : (ui.tasksTitle || grantraeetEn.ui.tasksTitle),
         tasksSubtitle: isDaApp ? 'Træn ord, ordklasser og sætningsdele fra denne scene:' : (ui.tasksSubtitle || grantraeetEn.ui.tasksSubtitle),
         inTextAbove: isDaApp ? 'I teksten ovenfor:' : (ui.inTextAbove || grantraeetEn.ui.inTextAbove),
+        correctLabel: fb.correctLabel,
+        incorrectLabel: fb.incorrectLabel,
+        nextBtn: fb.nextBtn,
+        seeResultBtn: fb.seeResultBtn,
         reflTitle: isDaApp ? 'Spørgsmål du kan tænke over' : (ui.reflTitle || grantraeetEn.ui.reflTitle),
         reflIntro: ui.reflIntro || grantraeetEn.ui.reflIntro,
         reflWritePrompt: ui.reflWritePrompt || grantraeetEn.ui.reflWritePrompt,

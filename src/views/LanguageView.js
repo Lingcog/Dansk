@@ -1,4 +1,3 @@
-import { navigate } from '../main.js';
 import { baseUrl } from '../utils/config.js';
 import { setLanguage, getTranslation } from '../utils/i18n.js';
 

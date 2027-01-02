@@ -32,13 +32,6 @@ export function renderDagensOpgaveView(container, navigateFn) {
             action: () => navigateFn('grounding')
         },
         {
-            icon: '⏰',
-            svgIcon: dsSvgIcons.clock(22),
-            titleKey: 'traenTidsudtryk',
-            descKey: 'traenTidsudtrykDesc',
-            action: () => navigateFn('traen_tidsudtryk')
-        },
-        {
             icon: '📖',
             svgIcon: dsSvgIcons.bookOpen(22),
             titleKey: 'traenGrammatik',
@@ -67,31 +60,17 @@ export function renderDagensOpgaveView(container, navigateFn) {
             action: () => navigateFn('ord_sansning')
         },
         {
-            icon: '⚡',
-            svgIcon: dsSvgIcons.activity(22),
-            titleKey: 'verberGrammatikTitle',
-            descKey: 'verberGrammatikDesc',
-            fallbackTitle: 'Verbernes tider',
-            fallbackDesc: 'Lær på en interaktiv måde forskellen på for eksempel datid og nutid.',
-            comingSoon: true,
-            comingSoonLabel: 'Kommer senere',
-            action: () => navigateFn('verber_grammatik')
-        },
-        {
-            icon: '🌉',
-            svgIcon: dsSvgIcons.bridge(22),
-            titleKey: 'verberTider',
-            descKey: 'punktetOgBroenDesc',
-            fallbackTitle: 'Datid vs. Førnutid (punktet & broen)',
-            fallbackDesc: 'Lær hvornår handlingen er lukket i fortiden, og hvornår den rækker ind i nutiden.',
-            action: () => navigateFn('punktet_og_broen')
+            icon: '⏰',
+            svgIcon: dsSvgIcons.clock(22),
+            titleKey: 'erVarHarVaeretTitle',
+            fallbackTitle: 'Er / var / har været? (Verber)',
+            action: () => navigateFn('verber_tid')
         },
         {
             icon: '🫂',
             svgIcon: dsSvgIcons.users(22),
             titleKey: 'hanHamHans',
             fallbackTitle: 'Han / ham / hans (Pronominer)',
-            fallbackDesc: 'Træn pronominer med familiemiddagen, aha-værkstedet, detektiven, sætningsbyggeren og historier.',
             action: () => navigateFn('pronomen', { subPath: 'p' })
         }
     ];

@@ -301,8 +301,9 @@ export function navigate(viewTarget, extraData = {}, skipHashUpdate = false) {
     appState.currentView = 'du1_rengoering';
     lazyRender(appDiv, token, () => import('./views/RengoeringView.js'), 'renderRengoeringView', (fn) => fn(appDiv, navigate), { view: appState.currentView, extraData, lang });
   } else if (viewTarget === 'traen_tidsudtryk') {
-    appState.currentView = 'traen_tidsudtryk';
-    lazyRender(appDiv, token, () => import('./views/TraenTidsudtrykView.js'), 'renderTraenTidsudtrykView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
+    appState.currentView = 'verber_tid';
+    const redirectData = { ...extraData, subPath: 'trin3' };
+    lazyRender(appDiv, token, () => import('./views/VerberTidSansningView.js'), 'renderVerberTidSansningView', (fn) => fn(appDiv, navigate, redirectData), { view: 'verber_tid', extraData: redirectData, lang });
   } else if (viewTarget === 'lav_sporgsmal') {
     appState.currentView = 'lav_sporgsmal';
     lazyRender(appDiv, token, () => import('./views/LavSporgsmalView.js'), 'renderLavSporgsmalView', (fn) => fn(appDiv, navigate), { view: appState.currentView, extraData, lang });
@@ -474,9 +475,13 @@ export function navigate(viewTarget, extraData = {}, skipHashUpdate = false) {
     appState.currentView = 'ord_sansning';
     const redirectData = { ...extraData, subPath: 'trin4/tror_synes_mener' };
     lazyRender(appDiv, token, () => import('./views/OrdSansningView.js'), 'renderOrdSansningView', (fn) => fn(appDiv, navigate, redirectData), { view: 'ord_sansning', extraData: redirectData, lang });
+  } else if (viewTarget === 'verber_tid') {
+    appState.currentView = 'verber_tid';
+    lazyRender(appDiv, token, () => import('./views/VerberTidSansningView.js'), 'renderVerberTidSansningView', (fn) => fn(appDiv, navigate, extraData), { view: 'verber_tid', extraData, lang });
   } else if (viewTarget === 'punktet_og_broen') {
-    appState.currentView = 'punktet_og_broen';
-    lazyRender(appDiv, token, () => import('./views/PunktetOgBroenView.js'), 'renderPunktetOgBroenView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
+    appState.currentView = 'verber_tid';
+    const redirectData = { ...extraData, subPath: 'trin2' };
+    lazyRender(appDiv, token, () => import('./views/VerberTidSansningView.js'), 'renderVerberTidSansningView', (fn) => fn(appDiv, navigate, redirectData), { view: 'verber_tid', extraData: redirectData, lang });
   } else if (viewTarget === 'ord_sansning') {
     appState.currentView = 'ord_sansning';
     lazyRender(appDiv, token, () => import('./views/OrdSansningView.js'), 'renderOrdSansningView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
@@ -597,22 +602,16 @@ export function navigate(viewTarget, extraData = {}, skipHashUpdate = false) {
     viewTarget === 'verber_kraft_hvile' ||
     viewTarget === 'verber_ligger_og_laeser'
   ) {
-    const isLocalhost = typeof window !== 'undefined' && (
-      window.location.hostname === 'localhost' ||
-      window.location.hostname === '127.0.0.1' ||
-      window.location.hostname === '0.0.0.0' ||
-      window.location.hostname.endsWith('.local')
-    );
-    if (!isLocalhost) {
-      navigate('dagens_opgave', {}, true);
-      return;
-    }
-    appState.currentView = viewTarget;
-    if (viewTarget === 'verber_grammatik') lazyRender(appDiv, token, () => import('./views/VerberGrammatikHubView.js'), 'renderVerberGrammatikHubView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    else if (viewTarget === 'verber_tider_4') lazyRender(appDiv, token, () => import('./views/VerberTider4View.js'), 'renderVerberTider4View', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    else if (viewTarget === 'verber_har_er') lazyRender(appDiv, token, () => import('./views/VerberHarErView.js'), 'renderVerberHarErView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    else if (viewTarget === 'verber_kraft_hvile') lazyRender(appDiv, token, () => import('./views/VerberKraftHvileView.js'), 'renderVerberKraftHvileView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
-    else if (viewTarget === 'verber_ligger_og_laeser') lazyRender(appDiv, token, () => import('./views/VerberLiggerLaeserView.js'), 'renderVerberLiggerLaeserView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });
+    const stepMap = {
+      verber_grammatik: 'trin1',
+      verber_tider_4: 'trin1',
+      verber_har_er: 'trin4',
+      verber_kraft_hvile: 'trin4',
+      verber_ligger_og_laeser: 'trin5'
+    };
+    appState.currentView = 'verber_tid';
+    const redirectData = { ...extraData, subPath: stepMap[viewTarget] || 'trin1' };
+    lazyRender(appDiv, token, () => import('./views/VerberTidSansningView.js'), 'renderVerberTidSansningView', (fn) => fn(appDiv, navigate, redirectData), { view: 'verber_tid', extraData: redirectData, lang });
   } else if (viewTarget === 'mit_sprog_sammenlignet') {
     appState.currentView = 'mit_sprog_sammenlignet';
     lazyRender(appDiv, token, () => import('./views/MitSprogSammenlignetView.js'), 'renderMitSprogSammenlignetView', (fn) => fn(appDiv, navigate, extraData), { view: appState.currentView, extraData, lang });

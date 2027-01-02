@@ -27,28 +27,30 @@ export function renderMitSprogSammenlignetView(container, navigateFn, extraData 
             margin-bottom: 0.9rem;
         }
         .mss-back-btn {
-            background: rgba(30, 41, 59, 0.85);
-            border: 1px solid rgba(148, 163, 184, 0.35);
-            color: #f8fafc;
+            background: #1a212b;
+            border: 1px solid rgba(203, 213, 225, 0.16);
+            color: #e2e8f0;
             padding: 0.5rem 0.95rem;
-            border-radius: 11px;
-            font-weight: 800;
+            border-radius: 10px;
+            font-weight: 700;
             font-size: 0.86rem;
             cursor: pointer;
             transition: all 0.18s ease;
         }
         .mss-back-btn:hover {
-            background: rgba(51, 65, 85, 0.95);
-            border-color: #fde68a;
+            background: #232d3b;
+            border-color: #4c9ba6;
+            color: #ffffff;
         }
 
         .mss-hero {
-            background: linear-gradient(135deg, rgba(127, 29, 29, 0.9), rgba(15, 23, 42, 0.97));
-            border: 1.5px solid rgba(248, 113, 113, 0.42);
-            border-radius: 20px;
-            padding: 1.15rem 1.4rem;
+            background: #151a21;
+            border: 1px solid rgba(203, 213, 225, 0.14);
+            border-left: 6px solid #2b6e78;
+            border-radius: 14px;
+            padding: 1.2rem 1.4rem;
             margin-bottom: 1rem;
-            box-shadow: 0 14px 32px rgba(0, 0, 0, 0.38);
+            box-shadow: none;
         }
         .mss-hero-kicker {
             display: inline-flex;
@@ -56,34 +58,35 @@ export function renderMitSprogSammenlignetView(container, navigateFn, extraData 
             gap: 0.4rem;
             padding: 0.24rem 0.75rem;
             border-radius: 999px;
-            background: rgba(251, 191, 36, 0.16);
-            border: 1px solid rgba(251, 191, 36, 0.45);
-            color: #fde68a;
+            background: #1f535b;
+            border: 1px solid #4c9ba6;
+            color: #e2f5f7;
             font-size: 0.72rem;
-            font-weight: 900;
+            font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.06em;
-            margin-bottom: 0.4rem;
+            margin-bottom: 0.45rem;
         }
         .mss-hero h1 {
             margin: 0 0 0.3rem;
-            font-size: clamp(1.35rem, 2.4vw, 1.9rem);
-            font-weight: 900;
+            font-size: clamp(1.35rem, 2.4vw, 1.85rem);
+            font-weight: 800;
             color: #ffffff;
+            letter-spacing: -0.02em;
         }
         .mss-hero p {
             margin: 0;
-            color: #e2e8f0;
+            color: #cbd5e1;
             font-size: 0.94rem;
-            line-height: 1.45;
+            line-height: 1.5;
         }
 
         /* Control Panel */
         .mss-control-panel {
-            background: rgba(15, 23, 42, 0.94);
-            border: 1.5px solid rgba(251, 191, 36, 0.42);
-            border-radius: 16px;
-            padding: 0.85rem 1rem;
+            background: #151a21;
+            border: 1px solid rgba(203, 213, 225, 0.14);
+            border-radius: 14px;
+            padding: 0.9rem 1.1rem;
             margin-bottom: 1.15rem;
             display: flex;
             flex-direction: column;
@@ -96,23 +99,24 @@ export function renderMitSprogSammenlignetView(container, navigateFn, extraData 
             flex-wrap: wrap;
         }
         .mss-lang-pill {
-            background: rgba(30, 41, 59, 0.8);
-            border: 1px solid rgba(148, 163, 184, 0.3);
+            background: #1a212b;
+            border: 1px solid rgba(203, 213, 225, 0.15);
             color: #cbd5e1;
-            padding: 0.32rem 0.7rem;
+            padding: 0.34rem 0.75rem;
             border-radius: 999px;
             font-size: 0.78rem;
-            font-weight: 800;
+            font-weight: 700;
             cursor: pointer;
             transition: all 0.15s ease;
         }
         .mss-lang-pill:hover {
-            border-color: #38bdf8;
+            background: #232d3b;
+            border-color: #4c9ba6;
             color: #ffffff;
         }
         .mss-lang-pill.active {
-            background: rgba(56, 189, 248, 0.22);
-            border-color: #38bdf8;
+            background: #2b6e78;
+            border-color: #4c9ba6;
             color: #ffffff;
         }
 
@@ -121,10 +125,10 @@ export function renderMitSprogSammenlignetView(container, navigateFn, extraData 
             display: flex;
             flex-direction: column;
             gap: 0.45rem;
-            background: rgba(9, 14, 26, 0.88);
-            border: 1px solid rgba(148, 163, 184, 0.22);
-            border-radius: 12px;
-            padding: 0.65rem 0.9rem;
+            background: #0f151d;
+            border: 1px solid rgba(203, 213, 225, 0.14);
+            border-radius: 10px;
+            padding: 0.7rem 0.95rem;
             width: 100%;
             box-sizing: border-box;
         }
@@ -132,9 +136,9 @@ export function renderMitSprogSammenlignetView(container, navigateFn, extraData 
             display: block;
             font-size: 0.92rem;
             line-height: 1.5;
-            color: #ffffff;
+            color: #f8fafc;
             font-weight: 600;
-            border-inline-start: 3.5px solid #ef4444;
+            border-inline-start: 3px solid rgba(203, 213, 225, 0.55);
             padding-inline-start: 0.65rem;
             overflow-wrap: break-word;
         }
@@ -142,40 +146,40 @@ export function renderMitSprogSammenlignetView(container, navigateFn, extraData 
             display: block;
             font-size: 0.9rem;
             line-height: 1.52;
-            color: #bae6fd;
+            color: #cbd5e1;
             font-weight: 500;
-            border-inline-start: 3.5px solid #38bdf8;
+            border-inline-start: 3px solid #4c9ba6;
             padding-inline-start: 0.65rem;
             overflow-wrap: break-word;
         }
         .mss-line-tag {
             display: inline-block;
             font-size: 0.69rem;
-            font-weight: 900;
+            font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.04em;
             margin-inline-end: 0.45rem;
             padding: 0.08rem 0.42rem;
             border-radius: 5px;
-            background: rgba(255, 255, 255, 0.08);
+            background: rgba(203, 213, 225, 0.1);
             vertical-align: baseline;
             white-space: normal;
         }
         .mss-hl-da {
-            background: rgba(239, 68, 68, 0.24);
-            border: 1px solid rgba(248, 113, 113, 0.55);
-            color: #fecaca;
+            background: rgba(76, 155, 166, 0.22);
+            border: 1px solid rgba(126, 196, 206, 0.5);
+            color: #ffffff;
             padding: 0.04rem 0.35rem;
             border-radius: 6px;
-            font-weight: 800;
+            font-weight: 700;
         }
         .mss-hl-my {
-            background: rgba(56, 189, 248, 0.2);
-            border: 1px solid rgba(56, 189, 248, 0.5);
-            color: #fde68a;
+            background: rgba(76, 155, 166, 0.2);
+            border: 1px solid rgba(76, 155, 166, 0.5);
+            color: #e2f5f7;
             padding: 0.04rem 0.35rem;
             border-radius: 6px;
-            font-weight: 800;
+            font-weight: 700;
         }
 
         /* Ladder Wrap */
@@ -192,16 +196,17 @@ export function renderMitSprogSammenlignetView(container, navigateFn, extraData 
             left: 22px;
             top: 18px;
             bottom: 18px;
-            width: 4px;
-            background: linear-gradient(180deg, #38bdf8 0%, #fbbf24 50%, #4ade80 100%);
-            border-radius: 4px;
+            width: 3px;
+            background: rgba(76, 155, 166, 0.45);
+            border-radius: 3px;
         }
         .mss-step-card {
             position: relative;
-            background: rgba(15, 23, 42, 0.92);
-            border: 1.5px solid rgba(148, 163, 184, 0.26);
-            border-radius: 16px;
-            padding: 0.78rem 1rem;
+            background: #151a21;
+            border: 1px solid rgba(203, 213, 225, 0.14);
+            border-left: 4px solid #2b6e78;
+            border-radius: 14px;
+            padding: 0.85rem 1.05rem;
             margin-left: 1.25rem;
             display: flex;
             flex-direction: column;
@@ -221,9 +226,10 @@ export function renderMitSprogSammenlignetView(container, navigateFn, extraData 
             min-width: 0;
         }
         .mss-step-card:hover {
-            border-color: #fde68a;
+            border-color: #4c9ba6;
+            background: #1a212b;
             transform: translateX(3px);
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+            box-shadow: none;
         }
         .mss-step-dot {
             position: absolute;
@@ -232,15 +238,15 @@ export function renderMitSprogSammenlignetView(container, navigateFn, extraData 
             width: 28px;
             height: 28px;
             border-radius: 50%;
-            background: #0f172a;
-            border: 2.5px solid var(--step-color, #38bdf8);
-            color: #ffffff;
+            background: #0f151d;
+            border: 2px solid #4c9ba6;
+            color: #f8fafc;
             font-size: 0.76rem;
-            font-weight: 900;
+            font-weight: 800;
             display: flex;
             align-items: center;
             justify-content: center;
-            box-shadow: 0 0 10px rgba(0,0,0,0.6);
+            box-shadow: none;
         }
         @media (max-width: 640px) {
             .mit-sprog-sammenlignet-view {
@@ -269,42 +275,44 @@ export function renderMitSprogSammenlignetView(container, navigateFn, extraData 
         }
 
         .mss-sub-btn {
-            background: linear-gradient(135deg, #ef4444, #b91c1c);
-            border: 1px solid rgba(254, 202, 202, 0.45);
+            background: #2b6e78;
+            border: 1px solid #3d8b96;
             color: #ffffff;
             padding: 0.44rem 0.85rem;
-            border-radius: 10px;
+            border-radius: 9px;
             font-size: 0.78rem;
-            font-weight: 800;
+            font-weight: 700;
             cursor: pointer;
             white-space: nowrap;
             transition: all 0.16s ease;
             flex-shrink: 0;
         }
         .mss-sub-btn:hover {
-            filter: brightness(1.12);
+            background: #35838f;
+            border-color: #7ec4ce;
         }
 
         /* Detail Overlay */
         .mss-detail-overlay {
-            background: linear-gradient(180deg, rgba(15, 23, 42, 0.98), rgba(9, 13, 26, 0.99));
-            border: 2px solid #fde68a;
-            border-radius: 18px;
-            padding: 1.15rem 1.25rem;
+            background: #151a21;
+            border: 1px solid #4c9ba6;
+            border-left: 6px solid #2b6e78;
+            border-radius: 14px;
+            padding: 1.2rem 1.3rem;
             margin-bottom: 1.1rem;
-            box-shadow: 0 18px 42px rgba(0, 0, 0, 0.55);
+            box-shadow: none;
         }
         .mss-link-chip {
             display: inline-flex;
             align-items: center;
             gap: 0.4rem;
-            background: rgba(56, 189, 248, 0.16);
-            border: 1.5px solid #38bdf8;
-            color: #ffffff;
-            padding: 0.5rem 0.95rem;
-            border-radius: 11px;
+            background: #1f535b;
+            border: 1px solid #4c9ba6;
+            color: #e2f5f7;
+            padding: 0.48rem 0.95rem;
+            border-radius: 10px;
             font-size: 0.84rem;
-            font-weight: 800;
+            font-weight: 700;
             cursor: pointer;
             transition: all 0.16s ease;
             max-width: 100%;
@@ -313,7 +321,9 @@ export function renderMitSprogSammenlignetView(container, navigateFn, extraData 
             box-sizing: border-box;
         }
         .mss-link-chip:hover {
-            background: rgba(56, 189, 248, 0.3);
+            background: #2b6e78;
+            border-color: #7ec4ce;
+            color: #ffffff;
             transform: translateY(-1px);
         }
         .mss-rtl {
@@ -341,7 +351,7 @@ export function renderMitSprogSammenlignetView(container, navigateFn, extraData 
 
     const SUPPORTED_MSS_LANGS = ['da', 'en', 'ar', 'uk', 'vi', 'ur', 'fa', 'pt', 'es', 'zh'];
     const appLang = getLang();
-    let selectedLang = localStorage.getItem('mss_selected_lang') || (SUPPORTED_MSS_LANGS.includes(appLang) ? appLang : 'da');
+    let selectedLang = SUPPORTED_MSS_LANGS.includes(appLang) ? appLang : 'da';
 
     // Parse step and language from extraData.subPath or window.location.hash
     let initialStepIdx = null;
@@ -1960,23 +1970,6 @@ export function renderMitSprogSammenlignetView(container, navigateFn, extraData 
         }
 
         stage.innerHTML = `
-            <div class="mss-control-panel">
-                <div class="mss-lang-row" style="border-top:none; padding-top:0;">
-                    <span style="font-size:0.78rem; font-weight:900; color:#fde68a; text-transform:uppercase; margin-right:0.25rem;">
-                        ${isZh ? '选择语言:' : (isAr ? 'اختر اللغة:' : (isUk ? 'Оберіть мову:' : (isVi ? 'Chọn ngôn ngữ:' : (isUr ? 'زبان منتخب کریں:' : (isFa ? 'زبان خود را انتخاب کنید:' : (isPt ? 'Escolha o idioma:' : (isEs ? 'Elige el idioma:' : (isEn ? 'Select language:' : 'Vælg sprog:'))))))))}
-                    </span>
-                    ${LANGUAGES.map(l => {
-                        const isSupported = SUPPORTED_MSS_LANGS.includes(l.code);
-                        return `
-                            <button class="mss-lang-pill ${selectedLang === l.code ? 'active' : ''}" data-lang="${l.code}" style="${!isSupported ? 'opacity:0.6;' : 'font-weight:900;'}">
-                                ${l.flag} ${l.name} ${!isSupported ? '<span style="font-size:0.7rem; opacity:0.8;">(Kommer senere)</span>' : ''}
-                            </button>
-                        `;
-                    }).join('')}
-                </div>
-                <div id="mss-lang-note" style="display:none; font-size:0.8rem; color:#fde047; padding:0.35rem 0.6rem; background:rgba(234,179,8,0.14); border-radius:8px;"></div>
-            </div>
-
             <div class="mss-ladder-wrap">
                 ${STEPS.map((st, idx) => {
                     const isOpen = openSubStepIndex === idx;
@@ -2057,56 +2050,56 @@ export function renderMitSprogSammenlignetView(container, navigateFn, extraData 
                                 </div>
                                 <div class="mss-two-lines">
                                     <div class="mss-line-da">
-                                        <span class="mss-line-tag" style="color:#fca5a5;">🇩🇰 ${isZh ? '丹麦语' : (isAr ? 'الدنماركية' : (isUk ? 'Данська' : (isVi ? 'Tiếng Đan Mạch' : (isUr ? 'ڈینش' : (isFa ? 'دانمارکی' : (isPt ? 'Dinamarquês' : (isEs ? 'Danés' : (isEn ? 'Danish' : 'Dansk'))))))))}:</span>
+                                        <span class="mss-line-tag" style="color:#e2e8f0;">🇩🇰 ${isZh ? '丹麦语' : (isAr ? 'الدنماركية' : (isUk ? 'Данська' : (isVi ? 'Tiếng Đan Mạch' : (isUr ? 'ڈینش' : (isFa ? 'دانمارکی' : (isPt ? 'Dinamarquês' : (isEs ? 'Danés' : (isEn ? 'Danish' : 'Dansk'))))))))}:</span>
                                         <span>${st.daLine}</span>
                                     </div>
                                     ${isZh && st.daLine_zh ? `
-                                        <div style="font-size:0.8rem; color:#fca5a5; opacity:0.88; padding-inline-start:0.65rem;">
-                                            💡 释义: ${st.daLine_zh}
+                                        <div style="font-size:0.84rem; color:#e2e8f0; padding-inline-start:0.65rem; line-height:1.5;">
+                                            <span style="color:#7ec4ce; font-weight:700;">释义:</span> ${st.daLine_zh}
                                         </div>
                                     ` : ''}
                                     ${isAr && st.daLine_ar ? `
-                                        <div style="font-size:0.8rem; color:#fca5a5; opacity:0.88; padding-inline-start:0.65rem;" dir="rtl">
-                                            💡 المعنى والمخرج: ${st.daLine_ar}
+                                        <div style="font-size:0.84rem; color:#e2e8f0; padding-inline-start:0.65rem; line-height:1.5;" dir="rtl">
+                                            <span style="color:#7ec4ce; font-weight:700;">المعنى والمخرج:</span> ${st.daLine_ar}
                                         </div>
                                     ` : ''}
                                     ${isUk && st.daLine_uk ? `
-                                        <div style="font-size:0.8rem; color:#fca5a5; opacity:0.88; padding-inline-start:0.65rem;">
-                                            💡 Значення і звучання: ${st.daLine_uk}
+                                        <div style="font-size:0.84rem; color:#e2e8f0; padding-inline-start:0.65rem; line-height:1.5;">
+                                            <span style="color:#7ec4ce; font-weight:700;">Значення і звучання:</span> ${st.daLine_uk}
                                         </div>
                                     ` : ''}
                                     ${isVi && st.daLine_vi ? `
-                                        <div style="font-size:0.8rem; color:#fca5a5; opacity:0.88; padding-inline-start:0.65rem;">
-                                            💡 Ý nghĩa & phát âm: ${st.daLine_vi}
+                                        <div style="font-size:0.84rem; color:#e2e8f0; padding-inline-start:0.65rem; line-height:1.5;">
+                                            <span style="color:#7ec4ce; font-weight:700;">Ý nghĩa & phát âm:</span> ${st.daLine_vi}
                                         </div>
                                     ` : ''}
                                     ${isUr && st.daLine_ur ? `
-                                        <div style="font-size:0.8rem; color:#fca5a5; opacity:0.88; padding-inline-start:0.65rem;" dir="rtl">
-                                            💡 مطلب اور تلفظ: ${st.daLine_ur}
+                                        <div style="font-size:0.84rem; color:#e2e8f0; padding-inline-start:0.65rem; line-height:1.5;" dir="rtl">
+                                            <span style="color:#7ec4ce; font-weight:700;">مطلب اور تلفظ:</span> ${st.daLine_ur}
                                         </div>
                                     ` : ''}
                                     ${isFa && st.daLine_fa ? `
-                                        <div style="font-size:0.8rem; color:#fca5a5; opacity:0.88; padding-inline-start:0.65rem;" dir="rtl">
-                                            💡 معنی و تلفظ: ${st.daLine_fa}
+                                        <div style="font-size:0.84rem; color:#e2e8f0; padding-inline-start:0.65rem; line-height:1.5;" dir="rtl">
+                                            <span style="color:#7ec4ce; font-weight:700;">معنی و تلفظ:</span> ${st.daLine_fa}
                                         </div>
                                     ` : ''}
                                     ${isPt && st.daLine_pt ? `
-                                        <div style="font-size:0.8rem; color:#fca5a5; opacity:0.88; padding-inline-start:0.65rem;">
-                                            💡 Significado e som: ${st.daLine_pt}
+                                        <div style="font-size:0.84rem; color:#e2e8f0; padding-inline-start:0.65rem; line-height:1.5;">
+                                            <span style="color:#7ec4ce; font-weight:700;">Significado e som:</span> ${st.daLine_pt}
                                         </div>
                                     ` : ''}
                                     ${isEs && st.daLine_es ? `
-                                        <div style="font-size:0.8rem; color:#fca5a5; opacity:0.88; padding-inline-start:0.65rem;">
-                                            💡 Significado y sonido: ${st.daLine_es}
+                                        <div style="font-size:0.84rem; color:#e2e8f0; padding-inline-start:0.65rem; line-height:1.5;">
+                                            <span style="color:#7ec4ce; font-weight:700;">Significado y sonido:</span> ${st.daLine_es}
                                         </div>
                                     ` : ''}
                                     ${isEn && st.daLine_en ? `
-                                        <div style="font-size:0.8rem; color:#fca5a5; opacity:0.88; padding-inline-start:0.65rem;">
-                                            💡 Meaning: ${st.daLine_en}
+                                        <div style="font-size:0.84rem; color:#e2e8f0; padding-inline-start:0.65rem; line-height:1.5;">
+                                            <span style="color:#7ec4ce; font-weight:700;">Meaning:</span> ${st.daLine_en}
                                         </div>
                                     ` : ''}
                                     <div class="mss-line-my" ${isRtl ? 'dir="rtl"' : ''}>
-                                        <span class="mss-line-tag" style="color:#7dd3fc;">${isZh ? '🇨🇳 中文对比' : (isAr ? '🇸🇦 المقارنة بالعربية' : (isUk ? '🇺🇦 Українська' : (isVi ? '🇻🇳 Tiếng Việt' : (isUr ? '🇵🇰 اردو موازنہ' : (isFa ? '🇮🇷 مقایسه فارسی' : (isPt ? '🇵🇹 Português' : (isEs ? '🇪🇸 Español' : (isEn ? '🇬🇧 English' : '💡 Analyse'))))))))}:</span>
+                                        <span class="mss-line-tag" style="color:#7ec4ce;">${isZh ? '🇨🇳 中文对比' : (isAr ? '🇸🇦 المقارنة بالعربية' : (isUk ? '🇺🇦 Українська' : (isVi ? '🇻🇳 Tiếng Việt' : (isUr ? '🇵🇰 اردو موازنہ' : (isFa ? '🇮🇷 مقایسه فارسی' : (isPt ? '🇵🇹 Português' : (isEs ? '🇪🇸 Español' : (isEn ? '🇬🇧 English' : 'Analyse'))))))))}:</span>
                                         <span>${myAnalysisLine}</span>
                                     </div>
                                 </div>
@@ -2117,119 +2110,10 @@ export function renderMitSprogSammenlignetView(container, navigateFn, extraData 
                 }).join('')}
             </div>
 
-            <div class="mss-bottom-bar" style="margin-top:2.75rem; padding-top:1.5rem; border-top:1px solid rgba(255,255,255,0.12); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem;">
-                <button class="mss-back-btn" data-nav="main" style="font-weight:900;">
+            <div class="mss-bottom-bar" style="margin-top:2.2rem; padding-top:1.25rem; border-top:1px solid rgba(203,213,225,0.14); display:flex; justify-content:flex-start; align-items:center;">
+                <button class="mss-back-btn" data-nav="main">
                     ${isZh ? '← Tilbage til forsiden (返回主页)' : (isAr ? '← Tilbage til forsiden (العودة إلى الصفحة الرئيسية)' : (isUk ? '← На головну (Tilbage til forsiden)' : (isVi ? '← Về trang chủ (Tilbage til forsiden)' : (isUr ? '← مرکزی صفحے پر واپس جائیں (Tilbage til forsiden)' : (isFa ? '← بازگشت به صفحه اصلی (Tilbage til forsiden)' : (isPt ? '← Voltar ao menu principal (Tilbage til forsiden)' : (isEs ? '← Volver al menú principal (Tilbage til forsiden)' : (isEn ? '← Back to main menu (Tilbage til forsiden)' : '← Tilbage til forsiden'))))))))}
                 </button>
-                <div style="display:flex; gap:0.6rem; flex-wrap:wrap;">
-                    ${isZh ? `
-                        <button class="mss-link-chip" data-nav="vanskelige_lyde_kinesisk" style="background:#0284c7; border-color:#38bdf8; color:#ffffff; font-weight:800; font-size:0.92rem; padding:0.6rem 1.25rem; border-radius:12px;">
-                            🇨🇳 华人难点发音专练 (Svære lyde) ➔
-                        </button>
-                    ` : (isAr ? `
-                        <button class="mss-link-chip" data-nav="vanskelige_lyde_arabisk" style="background:#0284c7; border-color:#38bdf8; color:#ffffff; font-weight:800; font-size:0.92rem; padding:0.6rem 1.25rem; border-radius:12px;">
-                            🇸🇦 تدريب الأصوات الصعبة للناطقين بالعربية ➔
-                        </button>
-                        <button class="mss-link-chip" data-nav="traen_bogstaver" style="background:rgba(56,189,248,0.2); border-color:#38bdf8; color:#ffffff; font-weight:800; font-size:0.86rem; padding:0.55rem 1.1rem; border-radius:12px;">
-                            🔤 تدريب الحروف والأصوات (Træn bogstaver) ➔
-                        </button>
-                    ` : (isUk ? `
-                        <button class="mss-link-chip" data-nav="vanskelige_lyde_ukrainsk" style="background:#0284c7; border-color:#38bdf8; color:#ffffff; font-weight:800; font-size:0.92rem; padding:0.6rem 1.25rem; border-radius:12px;">
-                            🇺🇦 Складні данські звуки для українців (5 звуків) ➔
-                        </button>
-                        <button class="mss-link-chip" data-nav="traen_bogstaver" style="background:rgba(56,189,248,0.2); border-color:#38bdf8; color:#ffffff; font-weight:800; font-size:0.86rem; padding:0.55rem 1.1rem; border-radius:12px;">
-                            🔤 Тренування літер і звуків (Træn bogstaver) ➔
-                        </button>
-                        <button class="mss-link-chip" data-nav="leg_med_udtale" style="background:rgba(148,163,184,0.18); border-color:rgba(148,163,184,0.4); color:#ffffff; font-weight:800; font-size:0.86rem; padding:0.55rem 1.1rem; border-radius:12px;">
-                            🎙️ Ігри з вимови (Leg med udtale) ➔
-                        </button>
-                    ` : (isVi ? `
-                        <button class="mss-link-chip" data-nav="vanskelige_lyde_vietnamesisk" style="background:#0284c7; border-color:#38bdf8; color:#ffffff; font-weight:800; font-size:0.92rem; padding:0.6rem 1.25rem; border-radius:12px;">
-                            🇻🇳 5 âm tiếng Đan Mạch khó nhất cho người Việt ➔
-                        </button>
-                        <button class="mss-link-chip" data-nav="traen_bogstaver" style="background:rgba(56,189,248,0.2); border-color:#38bdf8; color:#ffffff; font-weight:800; font-size:0.86rem; padding:0.55rem 1.1rem; border-radius:12px;">
-                            🔤 Luyện chữ cái & phát âm (Træn bogstaver) ➔
-                        </button>
-                        <button class="mss-link-chip" data-nav="leg_med_udtale" style="background:rgba(148,163,184,0.18); border-color:rgba(148,163,184,0.4); color:#ffffff; font-weight:800; font-size:0.86rem; padding:0.55rem 1.1rem; border-radius:12px;">
-                            🎙️ Trò chơi luyện phát âm (Leg med udtale) ➔
-                        </button>
-                    ` : (isUr ? `
-                        <button class="mss-link-chip" data-nav="vanskelige_lyde_urdu" style="background:#0284c7; border-color:#38bdf8; color:#ffffff; font-weight:800; font-size:0.92rem; padding:0.6rem 1.25rem; border-radius:12px;">
-                            🇵🇰 اردو بولنے والوں کے 5 مشکل ڈینش حروف کی مشق ➔
-                        </button>
-                        <button class="mss-link-chip" data-nav="traen_bogstaver" style="background:rgba(56,189,248,0.2); border-color:#38bdf8; color:#ffffff; font-weight:800; font-size:0.86rem; padding:0.55rem 1.1rem; border-radius:12px;">
-                            🔤 حروف اور تلفظ کی مشق (Træn bogstaver) ➔
-                        </button>
-                        <button class="mss-link-chip" data-nav="leg_med_udtale" style="background:rgba(148,163,184,0.18); border-color:rgba(148,163,184,0.4); color:#ffffff; font-weight:800; font-size:0.86rem; padding:0.55rem 1.1rem; border-radius:12px;">
-                            🎙️ تلفظ کے کھیل (Leg med udtale) ➔
-                        </button>
-                    ` : (isFa ? `
-                        <button class="mss-link-chip" data-nav="vanskelige_lyde_farsi" style="background:#0284c7; border-color:#38bdf8; color:#ffffff; font-weight:800; font-size:0.92rem; padding:0.6rem 1.25rem; border-radius:12px;">
-                            🇮🇷 تمرین ویژه ۵ صدای سخت برای فارسی‌زبانان ➔
-                        </button>
-                        <button class="mss-link-chip" data-nav="traen_bogstaver" style="background:rgba(56,189,248,0.2); border-color:#38bdf8; color:#ffffff; font-weight:800; font-size:0.86rem; padding:0.55rem 1.1rem; border-radius:12px;">
-                            🔤 تمرین حروف و تلفظ (Træn bogstaver) ➔
-                        </button>
-                        <button class="mss-link-chip" data-nav="leg_med_udtale" style="background:rgba(148,163,184,0.18); border-color:rgba(148,163,184,0.4); color:#ffffff; font-weight:800; font-size:0.86rem; padding:0.55rem 1.1rem; border-radius:12px;">
-                            🎙️ بازی‌های تلفظ (Leg med udtale) ➔
-                        </button>
-                    ` : (isPt ? `
-                        <button class="mss-link-chip" data-nav="vanskelige_lyde_portugisisk" style="background:#0284c7; border-color:#38bdf8; color:#ffffff; font-weight:800; font-size:0.92rem; padding:0.6rem 1.25rem; border-radius:12px;">
-                            🇵🇹 Treinador de 5 sons difíceis para Português ➔
-                        </button>
-                        <button class="mss-link-chip" data-nav="traen_bogstaver" style="background:rgba(56,189,248,0.2); border-color:#38bdf8; color:#ffffff; font-weight:800; font-size:0.86rem; padding:0.55rem 1.1rem; border-radius:12px;">
-                            🔤 Letras e sons (Træn bogstaver) ➔
-                        </button>
-                        <button class="mss-link-chip" data-nav="leg_med_udtale" style="background:rgba(148,163,184,0.18); border-color:rgba(148,163,184,0.4); color:#ffffff; font-weight:800; font-size:0.86rem; padding:0.55rem 1.1rem; border-radius:12px;">
-                            🎙️ Jogos de pronúncia (Leg med udtale) ➔
-                        </button>
-                    ` : (isEs ? `
-                        <button class="mss-link-chip" data-nav="vanskelige_lyde_spansk" style="background:#0284c7; border-color:#38bdf8; color:#ffffff; font-weight:800; font-size:0.92rem; padding:0.6rem 1.25rem; border-radius:12px;">
-                            🇪🇸 Entrenador de 5 sonidos difíciles para Español ➔
-                        </button>
-                        <button class="mss-link-chip" data-nav="traen_bogstaver" style="background:rgba(56,189,248,0.2); border-color:#38bdf8; color:#ffffff; font-weight:800; font-size:0.86rem; padding:0.55rem 1.1rem; border-radius:12px;">
-                            🔤 Letras y sonidos (Træn bogstaver) ➔
-                        </button>
-                        <button class="mss-link-chip" data-nav="leg_med_udtale" style="background:rgba(148,163,184,0.18); border-color:rgba(148,163,184,0.4); color:#ffffff; font-weight:800; font-size:0.86rem; padding:0.55rem 1.1rem; border-radius:12px;">
-                            🎙️ Juegos de pronunciación (Leg med udtale) ➔
-                        </button>
-                    ` : (isEn ? `
-                        <button class="mss-link-chip" data-nav="traen_bogstaver" style="background:#0284c7; border-color:#38bdf8; color:#ffffff; font-weight:800; font-size:0.92rem; padding:0.6rem 1.25rem; border-radius:12px;">
-                            🔤 Letters & Sounds (Træn bogstaver) ➔
-                        </button>
-                        <button class="mss-link-chip" data-nav="leg_med_udtale" style="background:rgba(56,189,248,0.2); border-color:#38bdf8; color:#ffffff; font-weight:800; font-size:0.86rem; padding:0.55rem 1.1rem; border-radius:12px;">
-                            🎙️ Pronunciation Games (Leg med udtale) ➔
-                        </button>
-                    ` : `
-                        <button class="mss-link-chip" data-nav="vanskelige_lyde_arabisk" style="background:#0284c7; border-color:#38bdf8; color:#ffffff; font-weight:800; font-size:0.86rem; padding:0.55rem 1.1rem; border-radius:12px;">
-                            🇸🇦 Arabisk udtale (5 lyde) ➔
-                        </button>
-                        <button class="mss-link-chip" data-nav="vanskelige_lyde_ukrainsk" style="background:#0284c7; border-color:#38bdf8; color:#ffffff; font-weight:800; font-size:0.86rem; padding:0.55rem 1.1rem; border-radius:12px;">
-                            🇺🇦 Ukrainsk udtale (5 lyde) ➔
-                        </button>
-                        <button class="mss-link-chip" data-nav="vanskelige_lyde_vietnamesisk" style="background:#0284c7; border-color:#38bdf8; color:#ffffff; font-weight:800; font-size:0.86rem; padding:0.55rem 1.1rem; border-radius:12px;">
-                            🇻🇳 Vietnamesisk udtale (5 lyde) ➔
-                        </button>
-                        <button class="mss-link-chip" data-nav="vanskelige_lyde_urdu" style="background:#0284c7; border-color:#38bdf8; color:#ffffff; font-weight:800; font-size:0.86rem; padding:0.55rem 1.1rem; border-radius:12px;">
-                            🇵🇰 Urdu udtale (5 lyde) ➔
-                        </button>
-                        <button class="mss-link-chip" data-nav="vanskelige_lyde_farsi" style="background:#0284c7; border-color:#38bdf8; color:#ffffff; font-weight:800; font-size:0.86rem; padding:0.55rem 1.1rem; border-radius:12px;">
-                            🇮🇷 Persisk/Farsi udtale (5 lyde) ➔
-                        </button>
-                        <button class="mss-link-chip" data-nav="vanskelige_lyde_portugisisk" style="background:#0284c7; border-color:#38bdf8; color:#ffffff; font-weight:800; font-size:0.86rem; padding:0.55rem 1.1rem; border-radius:12px;">
-                            🇵🇹 Portugisisk udtale (5 lyde) ➔
-                        </button>
-                        <button class="mss-link-chip" data-nav="vanskelige_lyde_spansk" style="background:#0284c7; border-color:#38bdf8; color:#ffffff; font-weight:800; font-size:0.86rem; padding:0.55rem 1.1rem; border-radius:12px;">
-                            🇪🇸 Spansk udtale (5 lyde) ➔
-                        </button>
-                        <button class="mss-link-chip" data-nav="vanskelige_lyde_kinesisk" style="background:rgba(56,189,248,0.2); border-color:#38bdf8; color:#ffffff; font-weight:800; font-size:0.86rem; padding:0.55rem 1.1rem; border-radius:12px;">
-                            🇨🇳 Kinesisk udtale (L vs. N) ➔
-                        </button>
-                        <button class="mss-link-chip" data-nav="traen_bogstaver" style="background:rgba(148,163,184,0.18); border-color:rgba(148,163,184,0.4); color:#ffffff; font-weight:800; font-size:0.86rem; padding:0.55rem 1.1rem; border-radius:12px;">
-                            🔤 Træn bogstaver & udtale ➔
-                        </button>
-                    `))))))))}
-                </div>
             </div>
         `;
 

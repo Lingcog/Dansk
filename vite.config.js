@@ -4,6 +4,18 @@ import { defineConfig } from 'vite';
 export default defineConfig({
     // VIGTIGT: Ret 'Dansk' herunder til navnet på dit nye GitHub repository
     base: '/Dansk/',
+    plugins: [
+        {
+            name: 'dev-no-stale-main-cache',
+            apply: 'serve',
+            transformIndexHtml(html) {
+                return html.replace(
+                    /src="([^"]*\/src\/main\.js)"/,
+                    `src="$1?v=${Date.now()}"`
+                );
+            }
+        }
+    ],
     build: {
         chunkSizeWarningLimit: 1200,
         rollupOptions: {
@@ -26,6 +38,9 @@ export default defineConfig({
         host: true,
         port: 5175,
         strictPort: true,
-        allowedHosts: true
+        allowedHosts: true,
+        headers: {
+            'Cache-Control': 'no-store'
+        }
     }
 });

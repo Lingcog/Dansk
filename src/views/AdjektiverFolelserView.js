@@ -1085,13 +1085,19 @@ export function renderAdjektiverFolelserView(container, navigateFn, extraData = 
 
     const pureBtn = document.createElement('button');
     pureBtn.className = 'pure-toggle-btn';
-    pureBtn.innerHTML = `${renderDsIcon('image', '', { size: 16 })} ${getTranslation('adj_pure_label')} <strong id="pure-status-label">${getTranslation('adj_status_off')}</strong>`;
+    const _renderPureBtn = (hidden) => {
+        const isEn = typeof getLang === "function" && getLang() === "en";
+        pureBtn.innerHTML = hidden
+            ? `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg><span>${isEn ? "Show markers" : "Vis pegefelter"}</span>`
+            : `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c6.5 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3.5 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><line x1="2" y1="2" x2="22" y2="22"/></svg><span>${isEn ? "Hide markers" : "Skjul pegefelter"}</span>`;
+    };
     let isPureMode = false;
+    _renderPureBtn(false);
     pureBtn.onclick = () => {
         isPureMode = !isPureMode;
-        stage.classList.toggle('pure-mode', isPureMode);
-        pureBtn.classList.toggle('active', isPureMode);
-        pureBtn.querySelector('#pure-status-label').textContent = isPureMode ? getTranslation('adj_status_on') : getTranslation('adj_status_off');
+        stage.classList.toggle("pure-mode", isPureMode);
+        pureBtn.classList.toggle("active", isPureMode);
+        _renderPureBtn(isPureMode);
     };
     ctrlBar.appendChild(pureBtn);
     contrastCard.appendChild(ctrlBar);
@@ -1193,7 +1199,7 @@ export function renderAdjektiverFolelserView(container, navigateFn, extraData = 
         dotA.className = 'adj-hotspot';
         dotA.style.left = `${pair.wordA.x}%`;
         dotA.style.top = `${pair.wordA.y}%`;
-        dotA.textContent = '●';
+        dotA.textContent = '?';
         dotA.title = `${pair.wordA.word} ➔ Modpol: ${pair.wordB.word}`;
         dotA.dataset.word = pair.wordA.word;
         dotA.onclick = () => selectAdjective(pair.wordA.word);
@@ -1203,7 +1209,7 @@ export function renderAdjektiverFolelserView(container, navigateFn, extraData = 
         dotB.className = 'adj-hotspot';
         dotB.style.left = `${pair.wordB.x}%`;
         dotB.style.top = `${pair.wordB.y}%`;
-        dotB.textContent = '●';
+        dotB.textContent = '?';
         dotB.title = `${pair.wordB.word} ➔ Modpol: ${pair.wordA.word}`;
         dotB.dataset.word = pair.wordB.word;
         dotB.onclick = () => selectAdjective(pair.wordB.word);

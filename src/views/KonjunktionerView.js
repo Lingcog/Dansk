@@ -75,39 +75,6 @@ export function renderKonjunktionerView(container, navigateFn, extraData = {}) {
 
     viewContainer.appendChild(topBar);
 
-    // Localhost Nuance Vælger Toolbar
-    if (isLocalhost()) {
-        const activeNuance = getActiveKonjNuance();
-        const testBar = document.createElement('div');
-        testBar.className = 'konj-localhost-toggle-bar';
-        testBar.innerHTML = `
-            <div class="konj-toggle-label">
-                <span class="konj-pulse-dot"></span>
-                <strong>Localhost Konjunktion-nuance:</strong>
-                <span class="konj-toggle-hint">Vælg mellem 4 dyb lilla nuancer live mod vinrød bund:</span>
-            </div>
-            <div class="konj-toggle-buttons">
-                ${Object.values(KONJ_PALETTES).map(p => `
-                    <button class="konj-nuance-btn ${p.id === activeNuance ? "active" : ""}" 
-                            data-nuance="${p.id}" 
-                            title="${p.desc}">
-                        <span>${p.name}</span>
-                    </button>
-                `).join("")}
-            </div>
-        `;
-
-        testBar.querySelectorAll('.konj-nuance-btn').forEach(btn => {
-            btn.onclick = () => {
-                const nuance = btn.dataset.nuance;
-                applyKonjNuance(nuance);
-                testBar.querySelectorAll('.konj-nuance-btn').forEach(b => {
-                    b.classList.toggle('active', b.dataset.nuance === nuance);
-                });
-            };
-        });
-        viewContainer.appendChild(testBar);
-    }
 
     // TTS Audio Helper (disabled)
     function speakDanish(text) {

@@ -26,8 +26,8 @@ function stripAllEmojis(text) {
 export function renderAdverbierMaadeView(container, navigateFn, extraData = {}) {
     container.innerHTML = '';
 
-    // Aktivér valgt adverbium-nuance (standard: Dyb Safirblå)
-    applyAdvNuance(getActiveAdvNuance());
+    if (document.body) document.body.removeAttribute('data-adv-nuance');
+    if (document.documentElement) document.documentElement.removeAttribute('data-adv-nuance');
 
     const viewContainer = document.createElement('div');
     viewContainer.className = 'view-container adverbier-maade-view';
@@ -43,39 +43,6 @@ export function renderAdverbierMaadeView(container, navigateFn, extraData = {}) 
     topBar.appendChild(backBtn);
     viewContainer.appendChild(topBar);
 
-    // Localhost Nuance Vælger Toolbar
-    if (isLocalhost()) {
-        const activeNuance = getActiveAdvNuance();
-        const testBar = document.createElement('div');
-        testBar.className = 'adv-localhost-toggle-bar';
-        testBar.innerHTML = `
-            <div class="adv-toggle-label">
-                <span class="adv-pulse-dot"></span>
-                <strong>Localhost Adverbium-nuance:</strong>
-                <span class="adv-toggle-hint">Vælg mellem 4 dybblå nuancer live mod vinrød bund:</span>
-            </div>
-            <div class="adv-toggle-buttons">
-                ${Object.values(ADV_PALETTES).map(p => `
-                    <button class="adv-nuance-btn ${p.id === activeNuance ? "active" : ""}" 
-                            data-nuance="${p.id}" 
-                            title="${p.desc}">
-                        <span>${p.name}</span>
-                    </button>
-                `).join("")}
-            </div>
-        `;
-
-        testBar.querySelectorAll('.adv-nuance-btn').forEach(btn => {
-            btn.onclick = () => {
-                const nuance = btn.dataset.nuance;
-                applyAdvNuance(nuance);
-                testBar.querySelectorAll('.adv-nuance-btn').forEach(b => {
-                    b.classList.toggle('active', b.dataset.nuance === nuance);
-                });
-            };
-        });
-        viewContainer.appendChild(testBar);
-    }
 
     // TTS Audio Helper
     function speakDanish(text) {
@@ -1940,7 +1907,9 @@ export function renderAdverbierMaadeView(container, navigateFn, extraData = {}) 
 
         const pureToggle = document.createElement('button');
         pureToggle.className = `pure-toggle-btn ${isPureMode ? 'active' : ''}`;
-        pureToggle.innerHTML = isPureMode ? 'Vis hotspots' : 'Skjul hotspots (ren kunst)';
+        pureToggle.innerHTML = isPureMode
+            ? `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg><span>Vis pegefelter</span>`
+            : `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c6.5 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3.5 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><line x1="2" y1="2" x2="22" y2="22"/></svg><span>Skjul pegefelter</span>`;
         pureToggle.onclick = () => {
             isPureMode = !isPureMode;
             renderTabVrimmel(container);
@@ -1969,12 +1938,8 @@ export function renderAdverbierMaadeView(container, navigateFn, extraData = {}) 
                 pin.style.left = `${item.x}%`;
                 pin.style.top = `${item.y}%`;
 
-                pin.innerHTML = `
-                    <div class="pin-pill ${item.hasTRule ? 'pin-has-t' : 'pin-special'}">
-                        <span>${item.hasTRule ? '-t' : 'særord'}</span>
-                        <span>${item.word}</span>
-                    </div>
-                `;
+                pin.textContent = '?';
+                pin.title = item.word;
 
                 pin.onclick = (e) => {
                     e.stopPropagation();

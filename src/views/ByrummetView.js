@@ -1639,14 +1639,19 @@ export function renderByrummetView(container, navigateFn, extraData = {}) {
 
     const pureBtn = document.createElement('button');
     pureBtn.className = 'pure-image-toggle-btn';
-    pureBtn.innerHTML = `<span>${renderDsIcon('image', '', { size: 16 })}</span> <span>${getTranslation('vrimmel_pure_btn')}</span> <strong id="pure-mode-status-byrum">${getTranslation('vrimmel_status_off')}</strong>`;
-
+    const _renderPureBtn = (hidden) => {
+        const isEn = typeof getLang === "function" && getLang() === "en";
+        pureBtn.innerHTML = hidden
+            ? `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg><span>${isEn ? "Show markers" : "Vis pegefelter"}</span>`
+            : `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c6.5 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3.5 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><line x1="2" y1="2" x2="22" y2="22"/></svg><span>${isEn ? "Hide markers" : "Skjul pegefelter"}</span>`;
+    };
     let pureModeActive = false;
+    _renderPureBtn(false);
     pureBtn.onclick = () => {
         pureModeActive = !pureModeActive;
-        stage.classList.toggle('pure-mode', pureModeActive);
-        pureBtn.classList.toggle('active', pureModeActive);
-        pureBtn.querySelector('#pure-mode-status-byrum').textContent = pureModeActive ? getTranslation('vrimmel_status_on') : getTranslation('vrimmel_status_off');
+        stage.classList.toggle("pure-mode", pureModeActive);
+        pureBtn.classList.toggle("active", pureModeActive);
+        _renderPureBtn(pureModeActive);
     };
 
     controlBar.appendChild(pureBtn);

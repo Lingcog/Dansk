@@ -48,39 +48,6 @@ export function renderAdjectiveComparisonView(container, navigateFn, extraData =
 
     viewContainer.appendChild(topBar);
 
-    // Localhost Nuance Vælger Toolbar
-    if (isLocalhost()) {
-        const activeNuance = getActiveAdjNuance();
-        const testBar = document.createElement('div');
-        testBar.className = 'adj-localhost-toggle-bar';
-        testBar.innerHTML = `
-            <div class="adj-toggle-label">
-                <span class="adj-pulse-dot"></span>
-                <strong>Localhost Nuance-vælger:</strong>
-                <span class="adj-toggle-hint">Vælg mellem 4 mørke orange nuancer live:</span>
-            </div>
-            <div class="adj-toggle-buttons">
-                ${Object.values(ADJ_PALETTES).map(p => `
-                    <button class="adj-nuance-btn ${p.id === activeNuance ? 'active' : ''}" 
-                            data-nuance="${p.id}" 
-                            title="${p.desc}">
-                        ${p.name}
-                    </button>
-                `).join('')}
-            </div>
-        `;
-
-        testBar.querySelectorAll('.adj-nuance-btn').forEach(btn => {
-            btn.onclick = () => {
-                const nuance = btn.dataset.nuance;
-                applyAdjNuance(nuance);
-                testBar.querySelectorAll('.adj-nuance-btn').forEach(b => {
-                    b.classList.toggle('active', b.dataset.nuance === nuance);
-                });
-            };
-        });
-        viewContainer.appendChild(testBar);
-    }
 
     // Header Title
     const title = document.createElement('h1');

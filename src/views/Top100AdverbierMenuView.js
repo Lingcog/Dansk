@@ -1,6 +1,5 @@
 import { getTranslation } from '../utils/i18n.js';
 import { renderDsIcon } from '../utils/designSystemIcons.js';
-import { getActiveAdvNuance, applyAdvNuance } from '../components/DesignSystemToggle.js';
 
 function stripLeadingEmoji(text) {
     if (!text) return '';
@@ -15,8 +14,8 @@ function stripLeadingEmoji(text) {
 export function renderTop100AdverbierMenuView(container, navigateFn) {
     container.innerHTML = '';
 
-    // Aktivér valgt adverbium-nuance (standard: Dyb safirblå / adv-safir)
-    applyAdvNuance(getActiveAdvNuance());
+    if (document.body) document.body.removeAttribute('data-adv-nuance');
+    if (document.documentElement) document.documentElement.removeAttribute('data-adv-nuance');
 
     const viewContainer = document.createElement('div');
     viewContainer.className = 'view-container top100-adverbier-hub';

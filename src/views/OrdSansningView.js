@@ -2017,7 +2017,7 @@ export function renderOrdSansningView(container, navigateFn, extraData = {}) {
             <!-- Hero -->
             <div class="os-card" style="padding-bottom:1.1rem;">
                 <span class="os-hero-badge">Søsterflade · 60 kropslige kerneverber</span>
-                <h1 class="os-h1">Ord og min sansning af verden</h1>
+                <h1 class="os-h1">Ord og min sansning af verden <span style="display:inline-block;font-size:0.74rem;font-weight:700;letter-spacing:0.02em;padding:0.18rem 0.6rem;border-radius:999px;margin-left:0.45rem;vertical-align:middle;background:rgba(43,110,120,0.22);border:1px solid rgba(126,196,206,0.45);color:#7ec4ce;">Beta-version</span></h1>
                 <p class="os-sub">Hvorfor kan man både »holde en kop«, »holde fest« og »tygge på en idé«? Opdag den kropslige kraft bag 60 danske kerneverber - og se hvordan ét fysisk greb åbner hele ordbogen.</p>
             </div>
 

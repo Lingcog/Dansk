@@ -644,7 +644,7 @@ export function renderGrammatikSansningView(container, navigateFn, extraData = {
         hero.className = 'dks-hero';
         hero.innerHTML = `
             <div class="dks-kicker">Sansegrammatik · 5 kognitive flader · ${totalStations} stationer</div>
-            <h1>Grammatik og min sansning af verden</h1>
+            <h1>Grammatik og min sansning af verden <span style="display:inline-block;font-size:0.74rem;font-weight:700;letter-spacing:0.02em;padding:0.18rem 0.6rem;border-radius:999px;margin-left:0.45rem;vertical-align:middle;background:rgba(43,110,120,0.22);border:1px solid rgba(126,196,206,0.45);color:#7ec4ce;">Beta-version</span></h1>
             <p>Glem tørre regler og udenadslære. Her mærker du dansk grammatik i kroppen — fra ro og bevægelse til nærhed, sikkerhed og sammenhæng — gennem levende akvareller, rene billedskemaer og korte hverdagsøvelser.</p>
         `;
         wrap.appendChild(hero);

@@ -50,6 +50,7 @@ export function renderDagensOpgaveView(container, navigateFn) {
             svgIcon: dsSvgIcons.activity(22),
             titleKey: 'grammatikSansningTitle',
             fallbackTitle: 'Grammatik og min sansning af verden',
+            badgeLabel: 'Beta-version',
             action: () => navigateFn('grammatik_sansning')
         },
         {
@@ -57,6 +58,7 @@ export function renderDagensOpgaveView(container, navigateFn) {
             svgIcon: dsSvgIcons.bookOpen(22),
             titleKey: 'ordSansningTitle',
             fallbackTitle: 'Ord og min sansning af verden',
+            badgeLabel: 'Beta-version',
             action: () => navigateFn('ord_sansning')
         },
         {
@@ -106,6 +108,24 @@ export function renderDagensOpgaveView(container, navigateFn) {
             <span class="card-icon-emoji">${data.icon}</span>
             <span class="card-icon-svg" aria-hidden="true">${data.svgIcon}</span>
         `;
+        if (data.badgeLabel) {
+            icon.style.display = 'inline-flex';
+            icon.style.alignItems = 'center';
+            icon.style.gap = '0.6rem';
+            const betaBadge = document.createElement('span');
+            betaBadge.style.display = 'inline-block';
+            betaBadge.style.fontSize = '0.72rem';
+            betaBadge.style.fontWeight = '700';
+            betaBadge.style.letterSpacing = '0.02em';
+            betaBadge.style.lineHeight = '1.2';
+            betaBadge.style.padding = '0.2rem 0.58rem';
+            betaBadge.style.borderRadius = '999px';
+            betaBadge.style.background = 'rgba(43, 110, 120, 0.22)';
+            betaBadge.style.border = '1px solid rgba(126, 196, 206, 0.45)';
+            betaBadge.style.color = '#7ec4ce';
+            betaBadge.textContent = data.badgeLabel;
+            icon.appendChild(betaBadge);
+        }
 
         const cardTitle = document.createElement('div');
         cardTitle.className = 'card-title';

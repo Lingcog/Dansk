@@ -9,7 +9,8 @@ import { getActiveKonjNuance, applyKonjNuance } from '../components/DesignSystem
  * "SÅ" i betydning SENERE I EN RÆKKEFØLGE (Tidsadverbium -> Inversion: (og) så + Verbum + Subjekt)
  */
 export function renderKonjunktionerSaaDuelView(container, navigateFn, extraData = {}) {
-    applyKonjNuance(getActiveKonjNuance());
+    if (document.body) document.body.removeAttribute('data-konj-nuance');
+    if (document.documentElement) document.documentElement.removeAttribute('data-konj-nuance');
     container.innerHTML = '';
 
     const viewContainer = document.createElement('div');

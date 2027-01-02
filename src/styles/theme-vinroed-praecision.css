@@ -6,25 +6,25 @@
 
 :root[data-theme="vinroed-praecision"],
 body[data-theme="vinroed-praecision"] {
-  /* Farver: Hovedbaggrunde og flader (Forsiden & standard: Vinrød Præcision) */
-  --vp-bg: #4A040B;             /* Dyb mørk bordeaux (hovedbaggrund) */
-  --vp-bg-glow: #6B0F1A;        /* Varmere vinrød (brugt i top-right radial gradient) */
-  --vp-surface: #5C0812;        /* Mørk rubinrød til forsidekort og modulflader */
-  --vp-surface-hover: #73101C;  /* Lettere vinrød ved interaktiv hover på kort */
-  --vp-surface-input: #380207;  /* Dybere kontrastfelt til skrivehjælp og tekstinput */
+  /* Farver: Global Kølig Nordisk Skifer (erstatter vinrød hovedbaggrund i hele appen) */
+  --vp-bg: #0f151d;             /* Dyb kølig nordisk skifer (hovedbaggrund) */
+  --vp-bg-glow: #0f151d;        /* Flad, rolig skifer uden vinrød glød */
+  --vp-surface: #151a21;        /* Nordisk skifer til forsidekort og modulflader */
+  --vp-surface-hover: #1d2531;  /* Let løftet skifer ved hover på kort */
+  --vp-surface-input: #1a212b;  /* Kontrastfelt til skrivehjælp og tekstinput */
 
   /* Grænser og konturer */
-  --vp-border: #851825;         /* Dæmpet bordeaux-kant til adskillelse af moduler */
-  --vp-border-focus: #FFC9CD;   /* Lys rosa fokus-ring til tastaturnavigation */
+  --vp-border: rgba(203, 213, 225, 0.14); /* Diskret lys skifer-kant */
+  --vp-border-focus: #7ec4ce;   /* Nordisk petrol fokus-ring */
 
   /* Tekst og læselighed */
   --vp-text: #FFFFFF;           /* Ren hvid for maksimal læsbarhed og kontrast */
-  --vp-text-muted: #FFC9CD;     /* Lys rosa / dæmpet rødlig kontrasttekst til undertitler */
-  --vp-text-subtle: #D49B9F;    /* Dæmpet rosa til metadata, tags og hjælpetekster */
+  --vp-text-muted: #cbd5e1;     /* Kølig lys skifer til undertitler */
+  --vp-text-subtle: #94a3b8;    /* Dæmpet skifer til metadata, tags og hjælpetekster */
 
   /* Semantiske funktionsfarver */
-  --vp-primary: #FF4D5E;        /* Livlig koralrød accent reserveret til primære CTA-handlinger */
-  --vp-accent: #FF4D5E;
+  --vp-primary: #2b6e78;        /* Nordisk petrol til primære CTA-handlinger */
+  --vp-accent: #7ec4ce;
   --vp-feedback: #FBBF24;       /* Amber 400 til pædagogisk vejledning og sprogtips */
   --vp-success: #34D399;        /* Emerald 400 til bekræftede, korrekte svar */
   --vp-error: #F87171;          /* Red 400 til grammatiske fejlretninger */
@@ -56,7 +56,7 @@ body[data-theme="vinroed-praecision"] {
 body[data-theme="vinroed-praecision"],
 [data-theme="vinroed-praecision"] body {
   background-color: var(--vp-bg) !important;
-  background-image: radial-gradient(circle at top right, var(--vp-bg-glow), var(--vp-bg)) !important;
+  background-image: none !important;
   color: var(--vp-text) !important;
   font-family: var(--vp-font-family) !important;
   letter-spacing: -0.01em;
@@ -114,16 +114,16 @@ body[data-theme="vinroed-praecision"],
   left: 0;
   right: 0;
   height: 2px;
-  background: linear-gradient(90deg, transparent, rgba(255, 77, 94, 0.4), transparent);
+  background: linear-gradient(90deg, transparent, rgba(126, 196, 206, 0.45), transparent);
   opacity: 0;
   transition: opacity 0.25s ease;
 }
 
 [data-theme="vinroed-praecision"] .card:hover {
   background-color: var(--vp-surface-hover) !important;
-  border-color: rgba(255, 201, 205, 0.5) !important;
+  border-color: #4c9ba6 !important;
   transform: translateY(-3px) !important;
-  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 77, 94, 0.2) !important;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(126, 196, 206, 0.28) !important;
 }
 
 [data-theme="vinroed-praecision"] .card:hover::before {
@@ -171,10 +171,10 @@ body[data-theme="vinroed-praecision"],
 }
 
 [data-theme="vinroed-praecision"] .card:hover .card-icon {
-  border-color: var(--vp-primary) !important;
-  background-color: #4a040b !important;
+  border-color: #4c9ba6 !important;
+  background-color: #1f535b !important;
   transform: scale(1.05) !important;
-  box-shadow: 0 0 12px rgba(255, 77, 94, 0.3) !important;
+  box-shadow: none !important;
 }
 
 [data-theme="vinroed-praecision"] .card:hover .card-icon-svg {
@@ -223,23 +223,24 @@ body[data-theme="vinroed-praecision"],
 [data-theme="vinroed-praecision"] footer {
   margin-top: 3.5rem;
   padding: 1.5rem 1rem;
-  color: var(--vp-text-subtle);
+  color: #ffffff !important;
+  opacity: 1 !important;
   font-size: 0.875rem;
-  border-top: 1px solid rgba(133, 24, 37, 0.4);
+  border-top: 1px solid rgba(203, 213, 225, 0.14);
 }
 
 [data-theme="vinroed-praecision"] footer a {
-  color: var(--vp-text-muted);
+  color: #ffffff !important;
   text-decoration: none;
-  font-weight: 500;
-  border-bottom: 1px dotted rgba(255, 201, 205, 0.5);
+  font-weight: 600;
+  border-bottom: 1px dotted rgba(255, 255, 255, 0.55);
   padding-bottom: 1px;
   transition: all 0.15s ease;
 }
 
 [data-theme="vinroed-praecision"] footer a:hover {
-  color: var(--vp-primary);
-  border-bottom-color: var(--vp-primary);
+  color: #7ec4ce !important;
+  border-bottom-color: #7ec4ce !important;
 }
 
 
@@ -2888,8 +2889,8 @@ html body .view-container.adjektiver-fysik-view .adj-hotspot.partner-active,
 }
 
 /* Diskret "Skjul pegefelter"-knap i nordisk petrol på tværs af vrimlebillederne */
-html body .view-container:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view, .adjektiver-fysik-view, .verber-vrimmel-view, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) button:is(.pure-image-toggle-btn, .pure-toggle-btn, .toggle-pins-btn, .hotspot-toggle-btn),
-[data-theme="vinroed-praecision"] .view-container:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view, .adjektiver-fysik-view, .verber-vrimmel-view, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) button:is(.pure-image-toggle-btn, .pure-toggle-btn, .toggle-pins-btn, .hotspot-toggle-btn) {
+html body .view-container:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view, .adjektiver-fysik-view, .verber-vrimmel-view, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .selvom-alligevel-view, .tekstflow-view) button:is(.pure-image-toggle-btn, .pure-toggle-btn, .toggle-pins-btn, .hotspot-toggle-btn),
+[data-theme="vinroed-praecision"] .view-container:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view, .adjektiver-fysik-view, .verber-vrimmel-view, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .selvom-alligevel-view, .tekstflow-view) button:is(.pure-image-toggle-btn, .pure-toggle-btn, .toggle-pins-btn, .hotspot-toggle-btn) {
   background: #1f535b !important;
   border: 1px solid #4c9ba6 !important;
   color: #e2f5f7 !important;
@@ -2904,10 +2905,10 @@ html body .view-container:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse
   gap: 0.35rem !important;
   transition: border-color 0.16s ease, color 0.16s ease, background 0.16s ease !important;
 }
-html body .view-container:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view, .adjektiver-fysik-view, .verber-vrimmel-view, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) button:is(.pure-image-toggle-btn, .pure-toggle-btn, .toggle-pins-btn, .hotspot-toggle-btn):hover,
-[data-theme="vinroed-praecision"] .view-container:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view, .adjektiver-fysik-view, .verber-vrimmel-view, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) button:is(.pure-image-toggle-btn, .pure-toggle-btn, .toggle-pins-btn, .hotspot-toggle-btn):hover,
-html body .view-container:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view, .adjektiver-fysik-view, .verber-vrimmel-view, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) button:is(.pure-image-toggle-btn, .pure-toggle-btn, .toggle-pins-btn, .hotspot-toggle-btn).active,
-[data-theme="vinroed-praecision"] .view-container:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view, .adjektiver-fysik-view, .verber-vrimmel-view, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) button:is(.pure-image-toggle-btn, .pure-toggle-btn, .toggle-pins-btn, .hotspot-toggle-btn).active {
+html body .view-container:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view, .adjektiver-fysik-view, .verber-vrimmel-view, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .selvom-alligevel-view, .tekstflow-view) button:is(.pure-image-toggle-btn, .pure-toggle-btn, .toggle-pins-btn, .hotspot-toggle-btn):hover,
+[data-theme="vinroed-praecision"] .view-container:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view, .adjektiver-fysik-view, .verber-vrimmel-view, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .selvom-alligevel-view, .tekstflow-view) button:is(.pure-image-toggle-btn, .pure-toggle-btn, .toggle-pins-btn, .hotspot-toggle-btn):hover,
+html body .view-container:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view, .adjektiver-fysik-view, .verber-vrimmel-view, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .selvom-alligevel-view, .tekstflow-view) button:is(.pure-image-toggle-btn, .pure-toggle-btn, .toggle-pins-btn, .hotspot-toggle-btn).active,
+[data-theme="vinroed-praecision"] .view-container:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view, .adjektiver-fysik-view, .verber-vrimmel-view, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .selvom-alligevel-view, .tekstflow-view) button:is(.pure-image-toggle-btn, .pure-toggle-btn, .toggle-pins-btn, .hotspot-toggle-btn).active {
   background: #2b6e78 !important;
   border-color: #7ec4ce !important;
   color: #ffffff !important;
@@ -3235,15 +3236,17 @@ html body .view-container:is(.top100-adverbier-hub, .adverbier-sted-view, .adver
   color: #cbd5e1 !important;
 }
 
-/* Tabs og underfaner i de 7 adverbium-scener */
-:is(.adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) .adv-tabs-nav {
-  background: #0f151d !important;
+/* Tabs og underfaner i de 7 adverbium-scener (høj specificitet så vinrød :not([data-adv-nuance]) overstyres) */
+html body .view-container:is(.adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) .adv-tabs-nav,
+[data-theme="vinroed-praecision"]:not([data-adv-nuance]):not([data-konj-nuance]) .view-container:is(.adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) .adv-tabs-nav {
+  background: #151a21 !important;
   border: 1px solid rgba(203, 213, 225, 0.14) !important;
   border-radius: 12px !important;
   padding: 0.38rem !important;
   box-shadow: none !important;
 }
-:is(.adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) :is(.adv-tab-btn, .vaerksted-subtab-btn) {
+html body .view-container:is(.adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) :is(.adv-tab-btn, .vaerksted-subtab-btn),
+[data-theme="vinroed-praecision"]:not([data-adv-nuance]):not([data-konj-nuance]) .view-container:is(.adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) :is(.adv-tab-btn, .vaerksted-subtab-btn) {
   background: transparent !important;
   color: #94a3b8 !important;
   border: 1px solid transparent !important;
@@ -3253,12 +3256,14 @@ html body .view-container:is(.top100-adverbier-hub, .adverbier-sted-view, .adver
   padding: 0.5rem 0.95rem !important;
   box-shadow: none !important;
 }
-:is(.adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) :is(.adv-tab-btn, .vaerksted-subtab-btn):hover {
+html body .view-container:is(.adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) :is(.adv-tab-btn, .vaerksted-subtab-btn):hover,
+[data-theme="vinroed-praecision"]:not([data-adv-nuance]):not([data-konj-nuance]) .view-container:is(.adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) :is(.adv-tab-btn, .vaerksted-subtab-btn):hover {
   background: #1a212b !important;
+  border-color: rgba(203, 213, 225, 0.14) !important;
   color: #f8fafc !important;
 }
 html body .view-container:is(.adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) :is(.adv-tab-btn.active, .vaerksted-subtab-btn.active, .filter-btn.active),
-[data-theme="vinroed-praecision"] .view-container:is(.adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) :is(.adv-tab-btn.active, .vaerksted-subtab-btn.active, .filter-btn.active) {
+[data-theme="vinroed-praecision"]:not([data-adv-nuance]):not([data-konj-nuance]) .view-container:is(.adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) :is(.adv-tab-btn.active, .vaerksted-subtab-btn.active, .filter-btn.active) {
   background: #2b6e78 !important;
   border: 1px solid #3d8b96 !important;
   color: #f8fafc !important;
@@ -3283,16 +3288,16 @@ html body .view-container:is(.adverbier-sted-view, .adverbier-tid-view, .adverbi
 }
 
 /* Primære handlingsknapper i nordisk petrol */
-html body .view-container:is(.top100-adverbier-hub, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) :is(.scene-action-btn, .action-btn-primary, .inspector-speak-btn, #inspector-action-next),
-[data-theme="vinroed-praecision"] .view-container:is(.top100-adverbier-hub, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) :is(.scene-action-btn, .action-btn-primary, .inspector-speak-btn, #inspector-action-next) {
+html body .view-container:is(.adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) :is(.action-btn-primary, .inspector-speak-btn, #inspector-action-next),
+[data-theme="vinroed-praecision"] .view-container:is(.adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) :is(.action-btn-primary, .inspector-speak-btn, #inspector-action-next) {
   background: #2b6e78 !important;
   border: 1px solid #3d8b96 !important;
   color: #f8fafc !important;
   box-shadow: none !important;
   border-radius: 9px !important;
 }
-html body .view-container:is(.top100-adverbier-hub, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) :is(.scene-action-btn, .action-btn-primary, .inspector-speak-btn, #inspector-action-next):hover,
-[data-theme="vinroed-praecision"] .view-container:is(.top100-adverbier-hub, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) :is(.scene-action-btn, .action-btn-primary, .inspector-speak-btn, #inspector-action-next):hover {
+html body .view-container:is(.adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) :is(.action-btn-primary, .inspector-speak-btn, #inspector-action-next):hover,
+[data-theme="vinroed-praecision"] .view-container:is(.adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) :is(.action-btn-primary, .inspector-speak-btn, #inspector-action-next):hover {
   background: #35838f !important;
 }
 :is(.top100-adverbier-hub, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view) .back-btn {
@@ -3363,11 +3368,367 @@ html body .view-container:is(.adverbier-sted-view, .adverbier-tid-view, .adverbi
   z-index: 16 !important;
 }
 
-/* Ensartet mørk baggrund (#0f151d) på alle præsentationssider under word_learning */
-html body .view-container:is(.top100-substantiver-hub, .top100-adjektiver-hub, .top100-verber-hub, .top100-adverbier-hub, .top100-konjunktioner-hub, .mit-hverdagsliv-hub),
-[data-theme="vinroed-praecision"] .view-container:is(.top100-substantiver-hub, .top100-adjektiver-hub, .top100-verber-hub, .top100-adverbier-hub, .top100-konjunktioner-hub, .mit-hverdagsliv-hub) {
-  background-color: #0f151d !important;
+/* ==========================================================================
+   Nordisk skifer + 6px nordisk lilla konjunktions-kant (#6d3fa0) for Top Konjunktioner
+   (TopKonjunktionerMenuView + alle 7 konjunktions-underflader)
+   ========================================================================== */
+:is(.top100-konjunktioner-hub, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) {
+  --konj-bg: #0f151d !important;
+  --konj-bg-glow: #0f151d !important;
+  --konj-surface: #151a21 !important;
+  --konj-surface-hover: #232d3b !important;
+  --konj-surface-input: #1a212b !important;
+  --konj-border: rgba(203, 213, 225, 0.14) !important;
+  --konj-border-focus: #6d3fa0 !important;
+  --konj-primary: #2b6e78 !important;
+  --konj-primary-hover: #35838f !important;
+  --konj-glow: rgba(43, 110, 120, 0.25) !important;
+  --konj-text: #f8fafc !important;
+  --konj-text-muted: #cbd5e1 !important;
+  --konj-text-subtle: #94a3b8 !important;
+  max-width: 1080px !important;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+}
+
+/* Hero Headers (Hub + alle 7 underflader) */
+:is(.top100-konjunktioner-hub, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) :is(.hub-hero, .konj-hero, .at-hero, .dn-hero, .fd-hero, .sa-hero, .tf-hero, .saa-hero) {
+  text-align: left !important;
+  background: #151a21 !important;
+  border: 1px solid rgba(203, 213, 225, 0.14) !important;
+  border-left: 6px solid #6d3fa0 !important;
+  border-radius: 14px !important;
+  padding: 1.25rem 1.4rem !important;
+  margin-bottom: 1.25rem !important;
+  box-shadow: none !important;
+}
+:is(.top100-konjunktioner-hub, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) :is(.hub-hero, .konj-hero, .at-hero, .dn-hero, .fd-hero, .sa-hero, .tf-hero, .saa-hero) h1 {
   color: #f8fafc !important;
+  background: none !important;
+  -webkit-background-clip: unset !important;
+  -webkit-text-fill-color: #f8fafc !important;
+  text-shadow: none !important;
+  font-size: 1.65rem !important;
+  letter-spacing: -0.02em !important;
+  margin: 0 0 0.4rem !important;
+}
+:is(.top100-konjunktioner-hub, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) :is(.hub-hero, .konj-hero, .at-hero, .dn-hero, .fd-hero, .sa-hero, .tf-hero, .saa-hero) p {
+  color: #cbd5e1 !important;
+  opacity: 1 !important;
+  font-size: 0.95rem !important;
+  margin: 0 !important;
+  max-width: 760px !important;
+}
+
+/* Hub-kort + alle modulkort i de 7 konjunktions-underflader med 6px lilla kant */
+html body .view-container:is(.top100-konjunktioner-hub, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) :is(.scene-card, .vrimmel-stage-card, .vrimmel-inspector, .vrimmel-inspector-card, .inspector-card, .detektiv-card, .vaerksted-card, .builder-card, .exercise-action-card, .saa-card, .tf-card, .golden-rule-banner, .hub-pedagogical-box, .pedagogical-box),
+[data-theme="vinroed-praecision"] .view-container:is(.top100-konjunktioner-hub, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) :is(.scene-card, .vrimmel-stage-card, .vrimmel-inspector, .vrimmel-inspector-card, .inspector-card, .detektiv-card, .vaerksted-card, .builder-card, .exercise-action-card, .saa-card, .tf-card, .golden-rule-banner, .hub-pedagogical-box, .pedagogical-box) {
+  background: #151a21 !important;
+  border: 1px solid rgba(203, 213, 225, 0.14) !important;
+  border-left: 6px solid #6d3fa0 !important;
+  border-radius: 14px !important;
+  box-shadow: none !important;
+  color: #f8fafc !important;
+}
+.top100-konjunktioner-hub .scene-card:hover {
+  transform: translateY(-3px) !important;
+  border-color: rgba(126, 196, 206, 0.35) !important;
+  border-left-color: #8554bd !important;
+  background: #18202a !important;
+  box-shadow: none !important;
+}
+.top100-konjunktioner-hub .scene-card-img-wrap {
+  background: #0f151d !important;
+  border-bottom: 1px solid rgba(203, 213, 225, 0.12) !important;
+}
+.top100-konjunktioner-hub .scene-card-content h3 {
+  color: #f8fafc !important;
+  font-size: 1.12rem !important;
+}
+.top100-konjunktioner-hub .scene-card-content p {
+  color: #cbd5e1 !important;
+}
+
+/* Tabs og underfaner i de 7 konjunktions-underflader (høj specificitet over vinrød) */
+html body .view-container:is(.konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) :is(.adv-tabs-nav, .saa-tabs-nav, .tf-tabs-nav),
+[data-theme="vinroed-praecision"]:not([data-adv-nuance]):not([data-konj-nuance]) .view-container:is(.konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) :is(.adv-tabs-nav, .saa-tabs-nav, .tf-tabs-nav) {
+  background: #151a21 !important;
+  border: 1px solid rgba(203, 213, 225, 0.14) !important;
+  border-radius: 12px !important;
+  padding: 0.38rem !important;
+  box-shadow: none !important;
+}
+html body .view-container:is(.konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) :is(.adv-tab-btn, .vaerksted-subtab-btn, .saa-tab-btn, .tf-tab-btn),
+[data-theme="vinroed-praecision"]:not([data-adv-nuance]):not([data-konj-nuance]) .view-container:is(.konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) :is(.adv-tab-btn, .vaerksted-subtab-btn, .saa-tab-btn, .tf-tab-btn) {
+  background: transparent !important;
+  color: #94a3b8 !important;
+  border: 1px solid transparent !important;
+  border-radius: 9px !important;
+  font-size: 0.86rem !important;
+  font-weight: 700 !important;
+  padding: 0.5rem 0.95rem !important;
+  box-shadow: none !important;
+}
+html body .view-container:is(.konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) :is(.adv-tab-btn, .vaerksted-subtab-btn, .saa-tab-btn, .tf-tab-btn):hover,
+[data-theme="vinroed-praecision"]:not([data-adv-nuance]):not([data-konj-nuance]) .view-container:is(.konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) :is(.adv-tab-btn, .vaerksted-subtab-btn, .saa-tab-btn, .tf-tab-btn):hover {
+  background: #1a212b !important;
+  border-color: rgba(203, 213, 225, 0.14) !important;
+  color: #f8fafc !important;
+}
+html body .view-container:is(.konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) :is(.adv-tab-btn.active, .vaerksted-subtab-btn.active, .saa-tab-btn.active, .tf-tab-btn.active, .filter-btn.active),
+[data-theme="vinroed-praecision"]:not([data-adv-nuance]):not([data-konj-nuance]) .view-container:is(.konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) :is(.adv-tab-btn.active, .vaerksted-subtab-btn.active, .saa-tab-btn.active, .tf-tab-btn.active, .filter-btn.active) {
+  background: #2b6e78 !important;
+  border: 1px solid #3d8b96 !important;
+  color: #f8fafc !important;
+  box-shadow: none !important;
+}
+
+/* Indre bokse, svarknapper og filterknapper i nordisk skifer */
+html body .view-container:is(.konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) :is(.inspector-sentence-card, .inspector-sentence-box, .inspector-trans-box, .inspector-scene-box, .vrimmel-controls-bar, .detektiv-sentence-quote, .detektiv-sentence-box, .filter-btn, .detektiv-opt-btn, .sb-puzzle-chip, .inspector-btn-action),
+[data-theme="vinroed-praecision"] .view-container:is(.konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) :is(.inspector-sentence-card, .inspector-sentence-box, .inspector-trans-box, .inspector-scene-box, .vrimmel-controls-bar, .detektiv-sentence-quote, .detektiv-sentence-box, .filter-btn, .detektiv-opt-btn, .sb-puzzle-chip, .inspector-btn-action) {
+  background: #0f151d !important;
+  border: 1px solid rgba(203, 213, 225, 0.15) !important;
+  border-radius: 10px !important;
+  color: #e2e8f0 !important;
+  box-shadow: none !important;
+}
+html body .view-container:is(.konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) :is(.filter-btn, .detektiv-opt-btn, .sb-puzzle-chip, .inspector-btn-action):hover,
+[data-theme="vinroed-praecision"] .view-container:is(.konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) :is(.filter-btn, .detektiv-opt-btn, .sb-puzzle-chip, .inspector-btn-action):hover {
+  background: #232d3b !important;
+  border-color: rgba(126, 196, 206, 0.45) !important;
+  color: #f8fafc !important;
+  box-shadow: none !important;
+}
+
+/* Primære handlingsknapper i nordisk petrol */
+html body .view-container:is(.konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) :is(.action-btn-primary, .inspector-speak-btn, #inspector-action-next),
+[data-theme="vinroed-praecision"] .view-container:is(.konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) :is(.action-btn-primary, .inspector-speak-btn, #inspector-action-next) {
+  background: #2b6e78 !important;
+  border: 1px solid #3d8b96 !important;
+  color: #f8fafc !important;
+  box-shadow: none !important;
+  border-radius: 9px !important;
+}
+html body .view-container:is(.konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) :is(.action-btn-primary, .inspector-speak-btn, #inspector-action-next):hover,
+[data-theme="vinroed-praecision"] .view-container:is(.konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) :is(.action-btn-primary, .inspector-speak-btn, #inspector-action-next):hover {
+  background: #35838f !important;
+}
+:is(.top100-konjunktioner-hub, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) .back-btn {
+  background: #1a212b !important;
+  border: 1px solid rgba(203, 213, 225, 0.16) !important;
+  color: #e2e8f0 !important;
+  box-shadow: none !important;
+}
+:is(.top100-konjunktioner-hub, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) .back-btn:hover {
+  background: #232d3b !important;
+  border-color: rgba(126, 196, 206, 0.45) !important;
+  color: #f8fafc !important;
+}
+
+/* Ensartede nordiske lilla badges og missions-overskrifter på alle konjunktions-flader */
+html body .view-container:is(.top100-konjunktioner-hub, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) :is(.inspector-badge, .inspector-cat-badge, .konj-hero-tag, .at-hero-tag, .dn-hero-tag, .fd-hero-tag, .sa-hero-tag, .tf-hero-tag, .detektiv-context-tag, .hub-facts-badge, .mission-badge),
+[data-theme="vinroed-praecision"] .view-container:is(.top100-konjunktioner-hub, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) :is(.inspector-badge, .inspector-cat-badge, .konj-hero-tag, .at-hero-tag, .dn-hero-tag, .fd-hero-tag, .sa-hero-tag, .tf-hero-tag, .detektiv-context-tag, .hub-facts-badge, .mission-badge) {
+  background: rgba(109, 63, 160, 0.25) !important;
+  border: 1px solid rgba(133, 84, 189, 0.65) !important;
+  color: #e6d8f7 !important;
+  box-shadow: none !important;
+}
+:is(.konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) .progress-bar-wrap {
+  background: #0f151d !important;
+  border: 1px solid rgba(203, 213, 225, 0.14) !important;
+}
+:is(.konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) .progress-bar-fill {
+  background: #6d3fa0 !important;
+  box-shadow: none !important;
+}
+
+/* Diskrete pegeknapper i konjunktions-illustrationerne (matcher Byrummet / Adjektiver / Verber / Adverbier) */
+html body .view-container:is(.konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .selvom-alligevel-view, .tekstflow-view) :is(.hotspot-pin, .tf-pin),
+[data-theme="vinroed-praecision"] .view-container:is(.konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .selvom-alligevel-view, .tekstflow-view) :is(.hotspot-pin, .tf-pin) {
+  width: 30px !important;
+  height: 30px !important;
+  min-width: 30px !important;
+  padding: 0 !important;
+  border-radius: 50% !important;
+  background: rgba(30, 41, 59, 0.85) !important;
+  color: #f8fafc !important;
+  border: 2px solid rgba(255, 255, 255, 0.92) !important;
+  font-size: 0.75rem !important;
+  font-weight: 800 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6) !important;
+  transition: all 0.22s ease !important;
+  z-index: 10 !important;
+}
+html body .view-container:is(.konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .selvom-alligevel-view, .tekstflow-view) :is(.hotspot-pin, .tf-pin):hover,
+[data-theme="vinroed-praecision"] .view-container:is(.konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .selvom-alligevel-view, .tekstflow-view) :is(.hotspot-pin, .tf-pin):hover {
+  transform: translate(-50%, -50%) scale(1.28) !important;
+  background: #2b6e78 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6) !important;
+  z-index: 20 !important;
+}
+html body .view-container:is(.konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .selvom-alligevel-view, .tekstflow-view) :is(.hotspot-pin, .tf-pin):is(.active, .selected),
+[data-theme="vinroed-praecision"] .view-container:is(.konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .selvom-alligevel-view, .tekstflow-view) :is(.hotspot-pin, .tf-pin):is(.active, .selected) {
+  background: #6d3fa0 !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+  transform: translate(-50%, -50%) scale(1.25) !important;
+  box-shadow: 0 0 14px rgba(133, 84, 189, 0.85) !important;
+  z-index: 16 !important;
+}
+
+/* Eksperiment: Mørk nordisk skiferbaggrund (#0f151d) i stedet for vinrød overalt i Ordindlæring (word_learning) og alle underflader */
+html:has(:is(.word-learning-container, .top100-substantiver-hub, .byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view, .top100-adjektiver-hub, .adjektiver-fysik-view, .adj-comparison-view, .top100-verber-hub, .verber-vrimmel-view, .top100-adverbier-hub, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view, .top100-konjunktioner-hub, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view, .mit-hverdagsliv-hub, .mit-hverdagsliv-subview, .bilvaerksted-view, .koekken-view)),
+html[data-theme="vinroed-praecision"]:has(:is(.word-learning-container, .top100-substantiver-hub, .byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view, .top100-adjektiver-hub, .adjektiver-fysik-view, .adj-comparison-view, .top100-verber-hub, .verber-vrimmel-view, .top100-adverbier-hub, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view, .top100-konjunktioner-hub, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view, .mit-hverdagsliv-hub, .mit-hverdagsliv-subview, .bilvaerksted-view, .koekken-view)),
+html[data-theme="vinroed-praecision"] body:has(:is(.word-learning-container, .top100-substantiver-hub, .byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view, .top100-adjektiver-hub, .adjektiver-fysik-view, .adj-comparison-view, .top100-verber-hub, .verber-vrimmel-view, .top100-adverbier-hub, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view, .top100-konjunktioner-hub, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view, .mit-hverdagsliv-hub, .mit-hverdagsliv-subview, .bilvaerksted-view, .koekken-view)),
+html body[data-theme="vinroed-praecision"]:has(:is(.word-learning-container, .top100-substantiver-hub, .byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view, .top100-adjektiver-hub, .adjektiver-fysik-view, .adj-comparison-view, .top100-verber-hub, .verber-vrimmel-view, .top100-adverbier-hub, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view, .top100-konjunktioner-hub, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view, .mit-hverdagsliv-hub, .mit-hverdagsliv-subview, .bilvaerksted-view, .koekken-view)),
+html body[data-adj-nuance]:has(:is(.top100-adjektiver-hub, .adjektiver-fysik-view, .adj-comparison-view)),
+html body[data-konj-nuance]:has(:is(.top100-konjunktioner-hub, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view)),
+html body[data-adv-nuance]:has(:is(.top100-adverbier-hub, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view)),
+html body[data-verb-nuance]:has(:is(.top100-verber-hub, .verber-vrimmel-view)) {
+  --vp-bg: #0f151d !important;
+  --vp-bg-glow: #0f151d !important;
+  --vp-text: #ffffff !important;
+  --vp-text-muted: #f1f5f9 !important;
+  --vp-text-subtle: #cbd5e1 !important;
+  background: #0f151d !important;
+  background-color: #0f151d !important;
+  background-image: none !important;
+}
+html body .view-container:is(.word-learning-container, .top100-substantiver-hub, .byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view, .top100-adjektiver-hub, .adjektiver-fysik-view, .adj-comparison-view, .top100-verber-hub, .verber-vrimmel-view, .top100-adverbier-hub, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view, .top100-konjunktioner-hub, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view, .mit-hverdagsliv-hub, .mit-hverdagsliv-subview, .bilvaerksted-view, .koekken-view),
+[data-theme="vinroed-praecision"] .view-container:is(.word-learning-container, .top100-substantiver-hub, .byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view, .top100-adjektiver-hub, .adjektiver-fysik-view, .adj-comparison-view, .top100-verber-hub, .verber-vrimmel-view, .top100-adverbier-hub, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view, .top100-konjunktioner-hub, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view, .mit-hverdagsliv-hub, .mit-hverdagsliv-subview, .bilvaerksted-view, .koekken-view) {
+  --vp-text: #ffffff !important;
+  --vp-text-muted: #f1f5f9 !important;
+  --vp-text-subtle: #cbd5e1 !important;
+  background-color: #0f151d !important;
+  background-image: none !important;
+  color: #f8fafc !important;
+}
+
+/* Link-knapper på de 5 ordklasse-præsentationssider (top100_*) følger hver ordklasses 6px kantfarve */
+html body .view-container.top100-substantiver-hub .scene-action-btn,
+[data-theme="vinroed-praecision"] .view-container.top100-substantiver-hub .scene-action-btn {
+  background: #1f6b4e !important;
+  border: 1px solid #2a8763 !important;
+  color: #f8fafc !important;
+  box-shadow: none !important;
+}
+html body .view-container.top100-substantiver-hub .scene-card:hover .scene-action-btn,
+html body .view-container.top100-substantiver-hub .scene-action-btn:hover,
+[data-theme="vinroed-praecision"] .view-container.top100-substantiver-hub .scene-card:hover .scene-action-btn,
+[data-theme="vinroed-praecision"] .view-container.top100-substantiver-hub .scene-action-btn:hover {
+  background: #267d5c !important;
+  border-color: #34a077 !important;
+}
+
+html body .view-container.top100-adjektiver-hub .adj-scene-card-btn:not(.coming-soon-btn),
+[data-theme="vinroed-praecision"] .view-container.top100-adjektiver-hub .adj-scene-card-btn:not(.coming-soon-btn) {
+  background: #c2642a !important;
+  border: 1px solid #d97736 !important;
+  color: #f8fafc !important;
+  box-shadow: none !important;
+}
+html body .view-container.top100-adjektiver-hub .adj-scene-card:hover .adj-scene-card-btn:not(.coming-soon-btn),
+html body .view-container.top100-adjektiver-hub .adj-scene-card-btn:not(.coming-soon-btn):hover,
+[data-theme="vinroed-praecision"] .view-container.top100-adjektiver-hub .adj-scene-card:hover .adj-scene-card-btn:not(.coming-soon-btn),
+[data-theme="vinroed-praecision"] .view-container.top100-adjektiver-hub .adj-scene-card-btn:not(.coming-soon-btn):hover {
+  background: #d46f30 !important;
+  border-color: #e68649 !important;
+}
+
+html body .view-container.top100-verber-hub .scene-action-btn,
+[data-theme="vinroed-praecision"] .view-container.top100-verber-hub .scene-action-btn {
+  background: #8f2432 !important;
+  border: 1px solid #b02e3f !important;
+  color: #f8fafc !important;
+  box-shadow: none !important;
+}
+html body .view-container.top100-verber-hub .scene-card:hover .scene-action-btn,
+html body .view-container.top100-verber-hub .scene-action-btn:hover,
+[data-theme="vinroed-praecision"] .view-container.top100-verber-hub .scene-card:hover .scene-action-btn,
+[data-theme="vinroed-praecision"] .view-container.top100-verber-hub .scene-action-btn:hover {
+  background: #a32939 !important;
+  border-color: #c2394b !important;
+}
+
+html body .view-container.top100-adverbier-hub .scene-action-btn,
+[data-theme="vinroed-praecision"] .view-container.top100-adverbier-hub .scene-action-btn {
+  background: #2563a6 !important;
+  border: 1px solid #3478c4 !important;
+  color: #f8fafc !important;
+  box-shadow: none !important;
+}
+html body .view-container.top100-adverbier-hub .scene-card:hover .scene-action-btn,
+html body .view-container.top100-adverbier-hub .scene-action-btn:hover,
+[data-theme="vinroed-praecision"] .view-container.top100-adverbier-hub .scene-card:hover .scene-action-btn,
+[data-theme="vinroed-praecision"] .view-container.top100-adverbier-hub .scene-action-btn:hover {
+  background: #2c71bd !important;
+  border-color: #468ad4 !important;
+}
+
+html body .view-container.top100-konjunktioner-hub :is(.scene-action-btn, .duel-card-btn),
+[data-theme="vinroed-praecision"] .view-container.top100-konjunktioner-hub :is(.scene-action-btn, .duel-card-btn) {
+  background: #6d3fa0 !important;
+  border: 1px solid #8554bd !important;
+  color: #f8fafc !important;
+  box-shadow: none !important;
+}
+html body .view-container.top100-konjunktioner-hub .scene-card:hover .scene-action-btn,
+html body .view-container.top100-konjunktioner-hub :is(.scene-action-btn, .duel-card-btn):hover,
+[data-theme="vinroed-praecision"] .view-container.top100-konjunktioner-hub .scene-card:hover .scene-action-btn,
+[data-theme="vinroed-praecision"] .view-container.top100-konjunktioner-hub :is(.scene-action-btn, .duel-card-btn):hover {
+  background: #7d4cb3 !important;
+  border-color: #9869cf !important;
+}
+
+/* Score-badges i rolig nordisk petrol (erstatter gule score-pills) */
+html body .view-container:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view, .adjektiver-fysik-view, .adj-comparison-view, .verber-vrimmel-view, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) :is(.detektiv-score-badge, .score-badge, .task-score-badge, .progress-header span:last-child),
+[data-theme="vinroed-praecision"] .view-container:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view, .adjektiver-fysik-view, .adj-comparison-view, .verber-vrimmel-view, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view) :is(.detektiv-score-badge, .score-badge, .task-score-badge, .progress-header span:last-child) {
+  background: #1f535b !important;
+  border: 1px solid #4c9ba6 !important;
+  color: #e2f5f7 !important;
+  padding: 0.35rem 0.9rem !important;
+  border-radius: 999px !important;
+  font-size: 0.85rem !important;
+  font-weight: 700 !important;
+  box-shadow: none !important;
+}
+html body .view-container:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view) .category-opt-btn,
+[data-theme="vinroed-praecision"] .view-container:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view) .category-opt-btn {
+  background: #0f151d !important;
+  border: 1px solid rgba(203, 213, 225, 0.15) !important;
+  border-radius: 10px !important;
+  color: #e2e8f0 !important;
+  box-shadow: none !important;
+}
+html body .view-container:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view) .category-opt-btn:hover,
+[data-theme="vinroed-praecision"] .view-container:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view) .category-opt-btn:hover {
+  background: #232d3b !important;
+  border-color: rgba(126, 196, 206, 0.45) !important;
+  color: #f8fafc !important;
+}
+
+html body .view-container:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view, .adjektiver-fysik-view, .adj-comparison-view, .verber-vrimmel-view, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view, .bilvaerksted-view, .koekken-view, .mit-hverdagsliv-subview) :is(button, .clue-btn, .category-opt-btn, .task-opt-btn, .mission-opt-btn, .story-opt-btn, .time-opt-btn, .context-chip-btn, .detektiv-opt-btn, .pair-card-btn, .sb-option-btn):is(.selected-correct, .correct, .found, .matched, .is-correct, .correct-choice),
+[data-theme="vinroed-praecision"] .view-container:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view, .adjektiver-fysik-view, .adj-comparison-view, .verber-vrimmel-view, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view, .bilvaerksted-view, .koekken-view, .mit-hverdagsliv-subview) :is(button, .clue-btn, .category-opt-btn, .task-opt-btn, .mission-opt-btn, .story-opt-btn, .time-opt-btn, .context-chip-btn, .detektiv-opt-btn, .pair-card-btn, .sb-option-btn):is(.selected-correct, .correct, .found, .matched, .is-correct, .correct-choice) {
+  background: rgba(34, 197, 94, 0.20) !important;
+  border: 1.5px solid #22c55e !important;
+  color: #4ade80 !important;
+  font-weight: 700 !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+html body .view-container:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view, .adjektiver-fysik-view, .adj-comparison-view, .verber-vrimmel-view, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view, .bilvaerksted-view, .koekken-view, .mit-hverdagsliv-subview) :is(button, .clue-btn, .category-opt-btn, .task-opt-btn, .mission-opt-btn, .story-opt-btn, .time-opt-btn, .context-chip-btn, .detektiv-opt-btn, .pair-card-btn, .sb-option-btn):is(.selected-wrong, .wrong, .wrong-shake, .incorrect, .is-wrong, .wrong-choice),
+[data-theme="vinroed-praecision"] .view-container:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view, .adjektiver-fysik-view, .adj-comparison-view, .verber-vrimmel-view, .adverbier-sted-view, .adverbier-tid-view, .adverbier-maade-view, .adverbier-grad-view, .adverbier-smaaord-view, .adverbier-holdning-view, .adverbier-konnektion-view, .konjunktioner-view, .konjunktioner-at-view, .da-naar-view, .fordi-derfor-view, .saa-duel-view, .selvom-alligevel-view, .tekstflow-view, .bilvaerksted-view, .koekken-view, .mit-hverdagsliv-subview) :is(button, .clue-btn, .category-opt-btn, .task-opt-btn, .mission-opt-btn, .story-opt-btn, .time-opt-btn, .context-chip-btn, .detektiv-opt-btn, .pair-card-btn, .sb-option-btn):is(.selected-wrong, .wrong, .wrong-shake, .incorrect, .is-wrong, .wrong-choice) {
+  background: rgba(239, 68, 68, 0.20) !important;
+  border: 1.5px solid #ef4444 !important;
+  color: #f87171 !important;
+  font-weight: 700 !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
 }
 
 [data-theme="vinroed-praecision"] .clue-btn.selected-correct {

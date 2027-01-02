@@ -2416,7 +2416,7 @@ export function renderAdverbierMaadeView(container, navigateFn, extraData = {}) 
 
             <div class="detektiv-progress">
                 <span>Opgave ${detektivIndex + 1} af ${DETEKTIV_TASKS.length}</span>
-                <span>Score: ${detektivScore} point ⭐</span>
+                <span class="detektiv-score-badge">Score: ${detektivScore} point</span>
             </div>
 
             <div class="detektiv-card">
@@ -3401,7 +3401,7 @@ export function renderAdverbierMaadeView(container, navigateFn, extraData = {}) 
 
             <div class="detektiv-progress">
                 <span>Opgave ${kontekstIndex + 1} af ${KONTEKST_TASKS.length}</span>
-                <span>Score: ${kontekstScore} point ⭐</span>
+                <span class="detektiv-score-badge">Score: ${kontekstScore} point</span>
             </div>
 
             <div class="cloze-card">

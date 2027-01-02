@@ -1,6 +1,7 @@
 import { getTranslation } from '../utils/i18n.js';
 import { baseUrl } from '../utils/config.js';
 import { createPromptFlowSection } from '../utils/aiPromptHelper.js';
+import { getWordLearningProgress } from '../utils/wordLearningProgress.js';
 
 const WORD_LEARNING_PROMPTS = {
   semantic: `Rolle:
@@ -704,13 +705,33 @@ export function renderWordLearningView(container, navigateFn) {
   }
 
   function renderSelection(parent) {
+    // --- SVG-ikoner (erstatter alle tekst-emojis med skarpe vektor-ikoner) ---
+    const svgDot = (color, size = 12) => `<svg width="${size}" height="${size}" viewBox="0 0 12 12" style="flex-shrink:0;display:inline-block;vertical-align:middle;" aria-hidden="true"><circle cx="6" cy="6" r="5" fill="${color}"/></svg>`;
+    const svgIcon = (path, color = 'currentColor', size = 24) => `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;display:inline-block;vertical-align:middle;" aria-hidden="true">${path}</svg>`;
+
+    const ICONS = {
+      sparkles: (c = '#7ec4ce', s = 20) => svgIcon('<path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/>', c, s),
+      car: (c = '#22c55e', s = 26) => svgIcon('<path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/>', c, s),
+      palette: (c = '#f97316', s = 26) => svgIcon('<circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/>', c, s),
+      activity: (c = '#ef4444', s = 26) => svgIcon('<path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/>', c, s),
+      compass: (c = '#38bdf8', s = 26) => svgIcon('<circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>', c, s),
+      bridge: (c = '#a855f7', s = 26) => svgIcon('<path d="M3 17h18"/><path d="M5 17v-5a7 7 0 0 1 14 0v5"/><path d="M9 17v-4"/><path d="M15 17v-4"/><path d="M2 12h20"/>', c, s),
+      home: (c = '#14b8a6', s = 26) => svgIcon('<path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>', c, s),
+      folder: (c = '#94a3b8', s = 18) => svgIcon('<path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/>', c, s),
+      users: (c = '#7ec4ce', s = 24) => svgIcon('<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>', c, s),
+      tree: (c = '#7ec4ce', s = 24) => svgIcon('<path d="M12 22v-7"/><path d="M12 15l-4-4"/><path d="M12 15l4-4"/><circle cx="12" cy="5" r="3"/><circle cx="6" cy="9" r="2.5"/><circle cx="18" cy="9" r="2.5"/>', c, s),
+      book: (c = '#7ec4ce', s = 24) => svgIcon('<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>', c, s),
+      coffee: (c = '#ffffff', s = 16) => svgIcon('<path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2v2"/>', c, s),
+      phone: (c = '#ffffff', s = 16) => svgIcon('<rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/>', c, s)
+    };
+
     // --- 1. SPROGETS BYGGEPLADS (INTERAKTIVT SÆTNINGSFLOW) ---
     const byggepladsCard = document.createElement('div');
     byggepladsCard.className = 'byggeplads-card';
 
     const flowData = {
       adjektiv: {
-        badge: "🟠 Adjektiv",
+        badgeHtml: `${svgDot('#ffffff', 9)} <span>Adjektiv</span>`,
         color: "#f97316",
         chipClass: "active-adj",
         text: "Beskriver <strong>substantivet</strong>: Hvilken bil? Den <em>røde</em> bil.",
@@ -718,7 +739,7 @@ export function renderWordLearningView(container, navigateFn) {
         targetTitle: "Gå til Adjektiver ➔"
       },
       substantiv: {
-        badge: "🟢 Substantiv",
+        badgeHtml: `${svgDot('#ffffff', 9)} <span>Substantiv</span>`,
         color: "#22c55e",
         chipClass: "active-sub",
         text: "Kernen i scenen: Hvem eller hvad taler vi om? En <em>bil</em>, en <em>mand</em>, et <em>hus</em>.",
@@ -726,7 +747,7 @@ export function renderWordLearningView(container, navigateFn) {
         targetTitle: "Gå til Substantiver ➔"
       },
       verbum: {
-        badge: "🔴 Verbum",
+        badgeHtml: `${svgDot('#ffffff', 9)} <span>Verbum</span>`,
         color: "#ef4444",
         chipClass: "active-vrb",
         text: "Motoren i sætningen: Hvad gør bilen? Den <em>kører</em>.",
@@ -734,7 +755,7 @@ export function renderWordLearningView(container, navigateFn) {
         targetTitle: "Gå til Verber ➔"
       },
       adverbium: {
-        badge: "🔵 Adverbium",
+        badgeHtml: `${svgDot('#ffffff', 9)} <span>Adverbium</span>`,
         color: "#38bdf8",
         chipClass: "active-adv",
         text: "Knytter sig til <strong>verbet</strong>: Hvordan kører den? Den kører <em>hurtigt</em> (eller <em>i dag</em>, <em>ikke</em>).",
@@ -742,7 +763,7 @@ export function renderWordLearningView(container, navigateFn) {
         targetTitle: "Gå til Adverbier ➔"
       },
       konjunktion: {
-        badge: "🟣 Konjunktion",
+        badgeHtml: `${svgDot('#ffffff', 9)} <span>Konjunktion</span>`,
         color: "#a855f7",
         chipClass: "active-konj",
         text: "Broen, der samler to billeder eller rammesætter indhold: <em>...fordi solen skinner</em> eller <em>Jeg tror, at...</em>",
@@ -755,7 +776,7 @@ export function renderWordLearningView(container, navigateFn) {
       <div class="byggeplads-header">
         <div>
           <div class="byggeplads-title">
-            <span>✨</span>
+            ${ICONS.sparkles('#7ec4ce', 20)}
             <span>Sprogets byggeplads</span>
           </div>
           <div class="byggeplads-subtitle">Tryk på en ordklasse eller et pegefelt for at se, hvordan ordene hænger sammen</div>
@@ -766,32 +787,32 @@ export function renderWordLearningView(container, navigateFn) {
       <div class="byggeplads-stage" id="byggeplads-stage">
         <img src="assets/byggeplads_vrimmel.jpg" alt="Sprogets Byggeplads Vrimlebillede" class="byggeplads-img" />
         
-        <!-- 1. 🟠 den røde (Adjektiv - på bilens røde kølerhjelm) -->
-        <button type="button" class="hotspot-pin pin-adj active" data-type="adjektiv" style="left: 36%; top: 68%;" title="🟠 den røde (Adjektiv)">
+        <!-- 1. den røde (Adjektiv - på bilens røde kølerhjelm) -->
+        <button type="button" class="hotspot-pin pin-adj active" data-type="adjektiv" style="left: 36%; top: 68%;" title="den røde (Adjektiv)">
           <span class="pin-dot"></span>
           <div class="hotspot-pill">den røde</div>
         </button>
 
-        <!-- 2. 🟢 bil (Substantiv - på bilens tag/kabine) -->
-        <button type="button" class="hotspot-pin pin-sub" data-type="substantiv" style="left: 47%; top: 45%;" title="🟢 bil (Substantiv)">
+        <!-- 2. bil (Substantiv - på bilens tag/kabine) -->
+        <button type="button" class="hotspot-pin pin-sub" data-type="substantiv" style="left: 47%; top: 45%;" title="bil (Substantiv)">
           <span class="pin-dot"></span>
           <div class="hotspot-pill">bil</div>
         </button>
 
-        <!-- 3. 🔴 kører (Verbum - på føreren og de rullende hjul) -->
-        <button type="button" class="hotspot-pin pin-vrb" data-type="verbum" style="left: 60%; top: 66%;" title="🔴 kører (Verbum)">
+        <!-- 3. kører (Verbum - på føreren og de rullende hjul) -->
+        <button type="button" class="hotspot-pin pin-vrb" data-type="verbum" style="left: 60%; top: 66%;" title="kører (Verbum)">
           <span class="pin-dot"></span>
           <div class="hotspot-pill">kører</div>
         </button>
 
-        <!-- 4. 🔵 hurtigt (Adverbium - i fartstriberne og hvirvlerne til venstre) -->
-        <button type="button" class="hotspot-pin pin-adv" data-type="adverbium" style="left: 17%; top: 86%;" title="🔵 hurtigt (Adverbium)">
+        <!-- 4. hurtigt (Adverbium - i fartstriberne og hvirvlerne til venstre) -->
+        <button type="button" class="hotspot-pin pin-adv" data-type="adverbium" style="left: 17%; top: 86%;" title="hurtigt (Adverbium)">
           <span class="pin-dot"></span>
           <div class="hotspot-pill">hurtigt</div>
         </button>
 
-        <!-- 5. 🟣 fordi... (Konjunktion - på broen og målet til højre) -->
-        <button type="button" class="hotspot-pin pin-konj" data-type="konjunktion" style="left: 87%; top: 48%;" title="🟣 fordi... (Konjunktion)">
+        <!-- 5. fordi... (Konjunktion - på broen og målet til højre) -->
+        <button type="button" class="hotspot-pin pin-konj" data-type="konjunktion" style="left: 87%; top: 48%;" title="fordi... (Konjunktion)">
           <span class="pin-dot"></span>
           <div class="hotspot-pill">fordi...</div>
         </button>
@@ -800,30 +821,30 @@ export function renderWordLearningView(container, navigateFn) {
       <div class="sentence-flow-box">
         <div class="chips-row">
           <button type="button" class="flow-chip active-adj" data-type="adjektiv" id="chip-adj">
-            <span>🟠</span>
+            ${svgDot('#f97316', 11)}
             <span>den røde</span>
           </button>
           <button type="button" class="flow-chip" data-type="substantiv" id="chip-sub">
-            <span>🟢</span>
+            ${svgDot('#22c55e', 11)}
             <span>bil</span>
           </button>
           <button type="button" class="flow-chip" data-type="verbum" id="chip-vrb">
-            <span>🔴</span>
+            ${svgDot('#ef4444', 11)}
             <span>kører</span>
           </button>
           <button type="button" class="flow-chip" data-type="adverbium" id="chip-adv">
-            <span>🔵</span>
+            ${svgDot('#38bdf8', 11)}
             <span>hurtigt</span>
           </button>
           <button type="button" class="flow-chip" data-type="konjunktion" id="chip-konj">
-            <span>🟣</span>
+            ${svgDot('#a855f7', 11)}
             <span>fordi...</span>
           </button>
         </div>
 
         <div class="flow-explanation" id="flow-explanation">
           <div class="explanation-content">
-            <span class="explanation-badge" id="flow-badge" style="background: #f97316;">🟠 Adjektiv</span>
+            <span class="explanation-badge" id="flow-badge" style="background: #f97316; display: inline-flex; align-items: center; gap: 0.38rem;">${svgDot('#ffffff', 9)} <span>Adjektiv</span></span>
             <span class="explanation-text" id="flow-text">Beskriver <strong>substantivet</strong>: Hvilken bil? Den <em>røde</em> bil.</span>
           </div>
           <button type="button" class="explanation-cta-btn" id="flow-cta">Gå til Adjektiver ➔</button>
@@ -859,8 +880,11 @@ export function renderWordLearningView(container, navigateFn) {
         }
       });
 
-      badgeEl.textContent = item.badge;
+      badgeEl.innerHTML = item.badgeHtml;
       badgeEl.style.background = item.color;
+      badgeEl.style.display = 'inline-flex';
+      badgeEl.style.alignItems = 'center';
+      badgeEl.style.gap = '0.38rem';
       textEl.innerHTML = item.text;
       ctaBtn.textContent = item.targetTitle;
       currentFlowTarget = item.target;
@@ -893,34 +917,34 @@ export function renderWordLearningView(container, navigateFn) {
 
     parent.appendChild(byggepladsCard);
 
-    // --- 2. DE 5 PRIMÆRE MODULKORT (FUNKTIONELLE BYGGEKLODSER) ---
-    function getModuleProgress(key, fallbackPct = 0) {
-      try {
-        const stored = localStorage.getItem(`lingcog_progress_${key}`);
-        if (stored !== null) {
-          const val = parseInt(stored, 10);
-          if (!isNaN(val)) return Math.min(100, Math.max(0, val));
-        }
-      } catch (e) {}
-      return fallbackPct;
-    }
+    // --- 2. DE 6 PRIMÆRE MODULKORT (FUNKTIONELLE BYGGEKLODSER) ---
+    function createPieProgressSvg(progress, color) {
+      const { completed, total, ratio } = progress;
+      const r = 16.2;
+      const cx = 20;
+      const cy = 20;
+      const titleText = completed > 0
+        ? `${completed} af ${total} træningsopgaver løst`
+        : 'Ingen træningsopgaver løst endnu';
 
-    function createCircleProgressSvg(percent, color) {
-      const radius = 16;
-      const circumference = 2 * Math.PI * radius; // ~100.53
-      const offset = circumference - (percent / 100) * circumference;
-      const isComplete = percent >= 100;
+      let sliceMarkup = '';
+      if (ratio >= 1) {
+        sliceMarkup = `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${color}" fill-opacity="0.95" />`;
+      } else if (completed > 0) {
+        const deg = Math.max(10, ratio * 360);
+        const rad = ((deg - 90) * Math.PI) / 180;
+        const x = cx + r * Math.cos(rad);
+        const y = cy + r * Math.sin(rad);
+        const largeArc = deg > 180 ? 1 : 0;
+        sliceMarkup = `<path d="M ${cx} ${cy} L ${cx} ${(cy - r).toFixed(2)} A ${r} ${r} 0 ${largeArc} 1 ${x.toFixed(2)} ${y.toFixed(2)} Z" fill="${color}" fill-opacity="0.92" />`;
+      }
+
       return `
-        <div class="progress-circle-wrap" title="${percent}% udforsket">
-          <svg class="progress-circle" viewBox="0 0 40 40">
-            <circle class="progress-circle-bg" cx="20" cy="20" r="${radius}" stroke-width="3.5" fill="none" />
-            <circle class="progress-circle-fill" cx="20" cy="20" r="${radius}" stroke-width="3.5" 
-                    stroke="${isComplete ? '#eab308' : color}" 
-                    stroke-dasharray="${circumference}" stroke-dashoffset="${offset}" stroke-linecap="round" fill="none" />
+        <div class="progress-circle-wrap" title="${titleText}" aria-label="${titleText}">
+          <svg width="38" height="38" viewBox="0 0 40 40" style="display:block;">
+            <circle cx="${cx}" cy="${cy}" r="17" fill="#0f151d" stroke="rgba(203, 213, 225, 0.24)" stroke-width="1.5" />
+            ${sliceMarkup}
           </svg>
-          <div class="progress-circle-text ${isComplete ? 'complete' : ''}">
-            ${isComplete ? '★' : (percent === 0 ? '<span style="opacity:0.4; font-size: 0.65rem;">0%</span>' : percent + '%')}
-          </div>
         </div>
       `;
     }
@@ -930,7 +954,7 @@ export function renderWordLearningView(container, navigateFn) {
         id: 'exercise_top100_substantiver',
         key: 'substantiv',
         target: 'top100_substantiver',
-        icon: '🚗',
+        icon: ICONS.car('#22c55e', 26),
         title: '1. Substantiver',
         subtext: 'Tingene & personerne',
         role: 'Byggeklodserne',
@@ -944,7 +968,7 @@ export function renderWordLearningView(container, navigateFn) {
         id: 'exercise_top100_adjektiver',
         key: 'adjektiv',
         target: 'top100_adjektiver',
-        icon: '🎨',
+        icon: ICONS.palette('#f97316', 26),
         title: '2. Adjektiver',
         subtext: 'Farver, former & følelser',
         role: 'Beskrivelsen',
@@ -958,7 +982,7 @@ export function renderWordLearningView(container, navigateFn) {
         id: 'exercise_top100_verber',
         key: 'verbum',
         target: 'top100_verber',
-        icon: '🏃',
+        icon: ICONS.activity('#ef4444', 26),
         title: '3. Verber',
         subtext: 'Handlingerne',
         role: 'Motoren',
@@ -972,7 +996,7 @@ export function renderWordLearningView(container, navigateFn) {
         id: 'exercise_top100_adverbier',
         key: 'adverbium',
         target: 'top100_adverbier',
-        icon: '🧭',
+        icon: ICONS.compass('#38bdf8', 26),
         title: '4. Adverbier',
         subtext: 'Tid, sted, måde & holdning',
         role: 'De vigtige småord',
@@ -986,7 +1010,7 @@ export function renderWordLearningView(container, navigateFn) {
         id: 'exercise_top_konjunktioner',
         key: 'konjunktion',
         target: 'top_konjunktioner',
-        icon: '🌉',
+        icon: ICONS.bridge('#a855f7', 26),
         title: '5. Konjunktioner og "at"',
         subtext: 'Bindeordene',
         role: 'Brobyggerne',
@@ -1000,7 +1024,7 @@ export function renderWordLearningView(container, navigateFn) {
         id: 'mit_hverdagsliv',
         key: 'mit_hverdagsliv',
         target: 'mit_hverdagsliv',
-        icon: '🏡',
+        icon: ICONS.home('#14b8a6', 26),
         title: 'Mit hverdagsliv',
         subtext: 'Arbejde, Fritid & årstider',
         role: 'Vrimlebilleder',
@@ -1016,8 +1040,8 @@ export function renderWordLearningView(container, navigateFn) {
     primaryGrid.className = 'primary-modules-grid';
 
     primaryModules.forEach(mod => {
-      const pct = getModuleProgress(mod.key, mod.fallbackProgress);
-      const isComplete = pct >= 100;
+      const progress = getWordLearningProgress(mod.key);
+      const isComplete = progress.ratio >= 1;
 
       const card = document.createElement('div');
       card.className = 'module-card';
@@ -1037,7 +1061,7 @@ export function renderWordLearningView(container, navigateFn) {
                 <span class="role-hint">${mod.roleHint}</span>
               </div>
             </div>
-            ${createCircleProgressSvg(pct, mod.color)}
+            ${createPieProgressSvg(progress, mod.color)}
           </div>
           <div class="module-title">${mod.title}</div>
           <div class="module-subtext">${mod.subtext}</div>
@@ -1059,7 +1083,7 @@ export function renderWordLearningView(container, navigateFn) {
     secondaryToggle.className = 'secondary-section-toggle';
     secondaryToggle.innerHTML = `
       <div style="display: flex; align-items: center; gap: 0.6rem;">
-        <span>📁</span>
+        ${ICONS.folder('#94a3b8', 18)}
         <span>Flere ordøvelser (semantik, naboord og historier)</span>
       </div>
       <span id="secondary-arrow" style="transition: transform 0.2s;">▾</span>
@@ -1070,10 +1094,10 @@ export function renderWordLearningView(container, navigateFn) {
     secondaryGrid.style.display = 'none';
 
     const legacyTasks = [
-      { id: 'exercise_semantic', title: 'laerEtNytOrd', desc: 'laerEtNytOrdDesc', icon: '✨' },
-      { id: 'exercise_naboord', title: 'laerNaboord', desc: 'laerNaboordDesc', icon: '👯' },
-      { id: 'exercise_ordfamilier', title: 'laerOrdfamilier', desc: 'laerOrdfamilierDesc', icon: '🌳' },
-      { id: 'exercise_historier', title: 'laerNyeOrdHistorier', desc: 'laerNyeOrdHistorierDesc', icon: '📖' }
+      { id: 'exercise_semantic', title: 'laerEtNytOrd', desc: 'laerEtNytOrdDesc', icon: ICONS.sparkles('#7ec4ce', 24) },
+      { id: 'exercise_naboord', title: 'laerNaboord', desc: 'laerNaboordDesc', icon: ICONS.users('#7ec4ce', 24) },
+      { id: 'exercise_ordfamilier', title: 'laerOrdfamilier', desc: 'laerOrdfamilierDesc', icon: ICONS.tree('#7ec4ce', 24) },
+      { id: 'exercise_historier', title: 'laerNyeOrdHistorier', desc: 'laerNyeOrdHistorierDesc', icon: ICONS.book('#7ec4ce', 24) }
     ];
 
     legacyTasks.forEach(task => {
@@ -1121,7 +1145,10 @@ export function renderWordLearningView(container, navigateFn) {
     kofiLink.className = 'gemini-btn';
     kofiLink.style.textDecoration = 'none';
     kofiLink.style.backgroundColor = '#ff5e5b';
-    kofiLink.textContent = '☕ Buy me a coffee';
+    kofiLink.style.display = 'inline-flex';
+    kofiLink.style.alignItems = 'center';
+    kofiLink.style.gap = '0.45rem';
+    kofiLink.innerHTML = `${ICONS.coffee('#ffffff', 16)}<span>Buy me a coffee</span>`;
 
     const mpLink = document.createElement('a');
     mpLink.href = 'https://qr.mobilepay.dk/box/0cfe35a7-fccc-4cb9-85e7-b246d3bfa48a/pay-in';
@@ -1129,7 +1156,10 @@ export function renderWordLearningView(container, navigateFn) {
     mpLink.className = 'gemini-btn';
     mpLink.style.textDecoration = 'none';
     mpLink.style.backgroundColor = '#5a78ff';
-    mpLink.textContent = '📱 Støt med MobilePay';
+    mpLink.style.display = 'inline-flex';
+    mpLink.style.alignItems = 'center';
+    mpLink.style.gap = '0.45rem';
+    mpLink.innerHTML = `${ICONS.phone('#ffffff', 16)}<span>Støt med MobilePay</span>`;
 
     supportArea.appendChild(kofiLink);
     supportArea.appendChild(mpLink);

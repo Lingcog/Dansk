@@ -16,7 +16,8 @@ function stripLeadingEmoji(text) {
 export function renderTopKonjunktionerMenuView(container, navigateFn) {
     container.innerHTML = '';
 
-    applyKonjNuance(getActiveKonjNuance());
+    if (document.body) document.body.removeAttribute('data-konj-nuance');
+    if (document.documentElement) document.documentElement.removeAttribute('data-konj-nuance');
 
     const viewContainer = document.createElement('div');
     viewContainer.className = 'view-container top100-konjunktioner-hub';

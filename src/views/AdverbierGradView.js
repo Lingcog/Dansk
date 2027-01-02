@@ -2786,12 +2786,25 @@ export function renderAdverbierGradView(container, navigateFn, extraData = {}) {
             { id: 'overskud', label: 'For meget (>100%)' }
         ];
 
+        function matchesGradFilter(item, filterId) {
+            if (filterId === 'alle') return true;
+            if (filterId === 'hoej') return item.category === 'hoej' || item.category === 'fuld';
+            return item.category === filterId;
+        }
+
+        const visibleWords = ADVERBIER_GRAD_DATA.filter(item => matchesGradFilter(item, activeFilter));
+        if (!selectedWord || !visibleWords.some(w => w.id === selectedWord.id)) {
+            selectedWord = visibleWords[0] || ADVERBIER_GRAD_DATA[0];
+        }
+
         filterOptions.forEach(opt => {
             const btn = document.createElement('button');
             btn.className = `filter-btn ${activeFilter === opt.id ? 'active' : ''}`;
             btn.textContent = opt.label;
             btn.onclick = () => {
                 activeFilter = opt.id;
+                const nextVisible = ADVERBIER_GRAD_DATA.filter(item => matchesGradFilter(item, activeFilter));
+                selectedWord = nextVisible[0] || ADVERBIER_GRAD_DATA[0];
                 renderTabVrimmel(parent);
             };
             filtersDiv.appendChild(btn);
@@ -2833,9 +2846,7 @@ export function renderAdverbierGradView(container, navigateFn, extraData = {}) {
         stage.appendChild(img);
 
         // Hotspots (permanente ordmærker)
-        ADVERBIER_GRAD_DATA.forEach((item, idx) => {
-            if (activeFilter !== 'alle' && item.category !== activeFilter) return;
-
+        visibleWords.forEach((item) => {
             const pin = document.createElement('div');
             pin.className = `hotspot-pin ${selectedWord && selectedWord.id === item.id ? 'active' : ''}`;
             pin.style.left = `${item.x}%`;
@@ -2875,11 +2886,12 @@ export function renderAdverbierGradView(container, navigateFn, extraData = {}) {
             const currentLang = getLang();
             const pctWidth = Math.min(100, (item.levelPercent / 120) * 100);
 
-            const currentIdx = ADVERBIER_GRAD_DATA.findIndex(w => w.id === item.id);
-            const prevIdx = (currentIdx - 1 + ADVERBIER_GRAD_DATA.length) % ADVERBIER_GRAD_DATA.length;
-            const nextIdx = (currentIdx + 1) % ADVERBIER_GRAD_DATA.length;
-            const prevItem = ADVERBIER_GRAD_DATA[prevIdx];
-            const nextItem = ADVERBIER_GRAD_DATA[nextIdx];
+            const navPool = visibleWords.length > 0 ? visibleWords : ADVERBIER_GRAD_DATA;
+            const currentIdx = Math.max(0, navPool.findIndex(w => w.id === item.id));
+            const prevIdx = (currentIdx - 1 + navPool.length) % navPool.length;
+            const nextIdx = (currentIdx + 1) % navPool.length;
+            const prevItem = navPool[prevIdx];
+            const nextItem = navPool[nextIdx];
 
             inspector.className = 'vrimmel-inspector is-streamlined';
 
@@ -3371,7 +3383,7 @@ export function renderAdverbierGradView(container, navigateFn, extraData = {}) {
                 <div style="font-size: 0.95rem; font-weight: 800; color: var(--adv-border-focus, #93C5FD); text-transform: uppercase;">
                     Grads-detektiven • Opgave ${detektivIndex + 1} af ${DETEKTIV_TASKS.length}
                 </div>
-                <div style="font-size: 1.1rem; font-weight: 800; color: #4ade80;">
+                <div class="detektiv-score-badge">
                     Score: ${detektivScore} point
                 </div>
             </div>
@@ -4317,7 +4329,7 @@ export function renderAdverbierGradView(container, navigateFn, extraData = {}) {
                 <div style="font-size: 0.95rem; font-weight: 800; color: var(--adv-border-focus, #93C5FD); text-transform: uppercase;">
                     Kontekst-testen • Opgave ${kontekstIndex + 1} af ${KONTEKST_TASKS.length}
                 </div>
-                <div style="font-size: 1.1rem; font-weight: 800; color: #4ade80;">
+                <div class="detektiv-score-badge">
                     Score: ${kontekstScore} point
                 </div>
             </div>

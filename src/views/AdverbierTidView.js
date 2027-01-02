@@ -2330,7 +2330,7 @@ export function renderAdverbierTidView(container, navigateFn, extraData = {}) {
         header.className = 'detektiv-header';
         header.innerHTML = `
             <div class="detektiv-progress-badge">Mission ${detektivIdx + 1} af ${DETEKTIV_MISSIONS.length}</div>
-            <div class="detektiv-score-badge">⭐ Score: ${detektivScore} point</div>
+            <div class="detektiv-score-badge">Score: ${detektivScore} point</div>
         `;
         container.appendChild(header);
 
@@ -2407,7 +2407,7 @@ export function renderAdverbierTidView(container, navigateFn, extraData = {}) {
 
                 feedbackBox.style.display = 'block';
                 nextBtn.style.display = 'block';
-                header.querySelector('.detektiv-score-badge').textContent = `⭐ Score: ${detektivScore} point`;
+                header.querySelector('.detektiv-score-badge').textContent = `Score: ${detektivScore} point`;
             };
 
             choicesGrid.appendChild(btn);
@@ -3522,7 +3522,7 @@ export function renderAdverbierTidView(container, navigateFn, extraData = {}) {
         header.className = 'detektiv-header';
         header.innerHTML = `
             <div class="detektiv-progress-badge">Spørgsmål ${clozeIdx + 1} af ${CLOZE_QUESTIONS.length}</div>
-            <div class="detektiv-score-badge">⭐ Score: ${clozeScore} point</div>
+            <div class="detektiv-score-badge">Score: ${clozeScore} point</div>
         `;
         container.appendChild(header);
 
@@ -3580,7 +3580,7 @@ export function renderAdverbierTidView(container, navigateFn, extraData = {}) {
 
                 feedbackBox.style.display = 'block';
                 nextBtn.style.display = 'block';
-                header.querySelector('.detektiv-score-badge').textContent = `⭐ Score: ${clozeScore} point`;
+                header.querySelector('.detektiv-score-badge').textContent = `Score: ${clozeScore} point`;
             };
 
             optionsGrid.appendChild(btn);

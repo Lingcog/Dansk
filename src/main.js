@@ -8,6 +8,7 @@ import { initSpotlightSearch } from './components/SpotlightSearch.js';
 import { renderLanguageView } from './views/LanguageView.js';
 import { renderMainView } from './views/MainView.js';
 import { installGlobalVrimmelStandard } from './utils/vrimmelPegefeltStandard.js';
+import { initWordLearningProgressTracker } from './utils/wordLearningProgress.js';
 import { installGlobalWordDeepLinks, applyWordDeepLinkFocus, extractTargetWordFromExtra } from './utils/wordDeepLink.js';
 import { appState, getLang, getTranslation, setLanguage, translations } from './utils/i18n.js';
 
@@ -751,6 +752,7 @@ function boot() {
   initDailyUserCounter();
   initSpotlightSearch(navigate);
   installGlobalVrimmelStandard();
+  initWordLearningProgressTracker();
   installGlobalWordDeepLinks(() => ({ lang: appState.lang || getLang(), currentView: appState.currentView }));
   window.addEventListener('hashchange', handleRouting);
   window.addEventListener('popstate', handleRouting);

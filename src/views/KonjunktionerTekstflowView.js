@@ -8,7 +8,8 @@ import { getActiveKonjNuance, applyKonjNuance } from '../components/DesignSystem
  * Super kompakt, skærmtilpasset og kognitiv tilgang til tekstflow.
  */
 export function renderKonjunktionerTekstflowView(container, navigateFn, extraData = {}) {
-    applyKonjNuance(getActiveKonjNuance());
+    if (document.body) document.body.removeAttribute('data-konj-nuance');
+    if (document.documentElement) document.documentElement.removeAttribute('data-konj-nuance');
     container.innerHTML = '';
 
     const viewContainer = document.createElement('div');
@@ -203,19 +204,18 @@ export function renderKonjunktionerTekstflowView(container, navigateFn, extraDat
             line-height: 1.35;
         }
 
-        /* Tabs Nav */
+        /* Tabs Nav (fast ombrudt menu – ingen vandret rullemenu) */
         .tf-tabs-nav {
             display: flex;
-            gap: 0.3rem;
-            overflow-x: auto;
-            -webkit-overflow-scrolling: touch;
-            scrollbar-width: none;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.4rem;
+            overflow: visible;
             width: 100%;
             max-width: 100%;
             min-width: 0;
-            padding-bottom: 0.3rem;
-            margin-bottom: 0.8rem;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 0.4rem;
+            margin-bottom: 1rem;
             box-sizing: border-box;
         }
         .tf-tabs-nav::-webkit-scrollbar {
@@ -605,13 +605,13 @@ export function renderKonjunktionerTekstflowView(container, navigateFn, extraDat
             <div style="font-weight: 700; font-size: 0.88rem; color: #f8fafc;">
                 Trafikcentralen: 10 centrale signaler
             </div>
-            <div id="tf-filter-btns">
-                <button class="action-btn-primary" data-filter="all" style="padding: 0.25rem 0.55rem; font-size: 0.76rem; flex-shrink: 0;">Alle (10)</button>
-                <button class="action-btn-primary" data-filter="sideordning" style="padding: 0.25rem 0.55rem; font-size: 0.76rem; background: #334155; flex-shrink: 0;">og, men</button>
-                <button class="action-btn-primary" data-filter="aarsag" style="padding: 0.25rem 0.55rem; font-size: 0.76rem; background: #334155; flex-shrink: 0;">fordi, derfor, så</button>
-                <button class="action-btn-primary" data-filter="trods" style="padding: 0.25rem 0.55rem; font-size: 0.76rem; background: #334155; flex-shrink: 0;">selvom, alligevel</button>
-                <button class="action-btn-primary" data-filter="tid" style="padding: 0.25rem 0.55rem; font-size: 0.76rem; background: #334155; flex-shrink: 0;">da, når</button>
-                <button class="action-btn-primary" data-filter="indhold" style="padding: 0.25rem 0.55rem; font-size: 0.76rem; background: #334155; flex-shrink: 0;">at</button>
+            <div id="tf-filter-btns" style="display:flex;gap:0.4rem;flex-wrap:wrap;">
+                <button class="filter-btn active" data-filter="all" style="padding: 0.28rem 0.65rem; font-size: 0.78rem; flex-shrink: 0;">Alle (10)</button>
+                <button class="filter-btn" data-filter="sideordning" style="padding: 0.28rem 0.65rem; font-size: 0.78rem; flex-shrink: 0;">og, men</button>
+                <button class="filter-btn" data-filter="aarsag" style="padding: 0.28rem 0.65rem; font-size: 0.78rem; flex-shrink: 0;">fordi, derfor, så</button>
+                <button class="filter-btn" data-filter="trods" style="padding: 0.28rem 0.65rem; font-size: 0.78rem; flex-shrink: 0;">selvom, alligevel</button>
+                <button class="filter-btn" data-filter="tid" style="padding: 0.28rem 0.65rem; font-size: 0.78rem; flex-shrink: 0;">da, når</button>
+                <button class="filter-btn" data-filter="indhold" style="padding: 0.28rem 0.65rem; font-size: 0.78rem; flex-shrink: 0;">at</button>
             </div>
         `;
         stageWrap.appendChild(header);
@@ -632,10 +632,8 @@ export function renderKonjunktionerTekstflowView(container, navigateFn, extraDat
             pin.style.top = `${sig.y}%`;
             pin.style.background = sig.color;
             pin.setAttribute('data-category', sig.category);
-            pin.innerHTML = `
-                <span>${sig.word.charAt(0).toUpperCase()}</span>
-                <div class="tf-pin-label">${sig.word}</div>
-            `;
+            pin.textContent = '?';
+            pin.title = sig.word;
             pin.onclick = (e) => {
                 e.stopPropagation();
                 body.querySelectorAll('.tf-pin').forEach(p => p.classList.remove('active'));
@@ -650,30 +648,31 @@ export function renderKonjunktionerTekstflowView(container, navigateFn, extraDat
         parent.appendChild(stageWrap);
 
         // Filter Handlers
+        const matchesFilter = (cat, f) => {
+            if (f === 'all') return true;
+            if (f === 'sideordning') return cat === 'sideordning' || cat === 'kontrast';
+            if (f === 'aarsag') return cat === 'aarsag' || cat === 'virkning';
+            return cat === f;
+        };
+
         const filterBtns = header.querySelectorAll('#tf-filter-btns button');
         filterBtns.forEach(btn => {
             btn.onclick = () => {
-                filterBtns.forEach(b => b.style.background = '#334155');
-                btn.style.background = '#059669';
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
                 const f = btn.getAttribute('data-filter');
                 body.querySelectorAll('.tf-pin').forEach(p => {
                     const cat = p.getAttribute('data-category');
-                    if (f === 'all') {
-                        p.style.display = 'flex';
-                    } else if (f === 'sideordning' && (cat === 'sideordning' || cat === 'kontrast')) {
-                        p.style.display = 'flex';
-                    } else if (f === 'aarsag' && (cat === 'aarsag' || cat === 'virkning')) {
-                        p.style.display = 'flex';
-                    } else if (f === 'trods' && cat === 'trods') {
-                        p.style.display = 'flex';
-                    } else if (f === 'tid' && cat === 'tid') {
-                        p.style.display = 'flex';
-                    } else if (f === 'indhold' && cat === 'indhold') {
-                        p.style.display = 'flex';
-                    } else {
-                        p.style.display = 'none';
-                    }
+                    p.style.display = matchesFilter(cat, f) ? 'flex' : 'none';
                 });
+                const firstMatch = TRAFIK_SIGNALS_DATA.find(s => matchesFilter(s.category, f));
+                if (firstMatch) {
+                    selectedSignal = firstMatch;
+                    body.querySelectorAll('.tf-pin').forEach(p => {
+                        p.classList.toggle('active', p.classList.contains(`tf-pin-${firstMatch.id}`));
+                    });
+                    renderInspector(inspectorDiv, firstMatch);
+                }
             };
         });
 
@@ -694,13 +693,13 @@ export function renderKonjunktionerTekstflowView(container, navigateFn, extraDat
             <div class="tf-inspector">
                 <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.5rem;">
                     <div>
-                        <span style="font-size: 1.35rem; font-weight: 800; color: ${sig.color};">${sig.word}</span>
+                        <span style="font-size: 1.35rem; font-weight: 800; color: #ffffff;">${sig.word}</span>
                         <span style="font-size: 0.88rem; color: #94a3b8; font-weight: 700; margin-left: 0.4rem;">– ${sig.role}</span>
                         <div style="font-size: 0.88rem; color: #cbd5e1; margin-top: 0.1rem;">${translatedDesc}</div>
                     </div>
                 </div>
 
-                <div style="background: rgba(15, 23, 42, 0.7); padding: 0.65rem 0.85rem; border-radius: 8px; border-left: 3px solid ${sig.color}; margin-bottom: 0.5rem;">
+                <div style="background: rgba(15, 23, 42, 0.7); padding: 0.65rem 0.85rem; border-radius: 8px; border-left: 3px solid #6d3fa0; margin-bottom: 0.5rem;">
                     <div style="font-size: 1.05rem; font-weight: 700; color: #ffffff; line-height: 1.45;">
                         "${sig.example}"
                     </div>

@@ -1,12 +1,12 @@
 @import './styles/theme-vinroed-praecision.css';
 
 :root {
-  --bg-color: #4a040b;
-  --card-bg: rgba(255, 255, 255, 0.08);
-  --card-hover: rgba(255, 255, 255, 0.15);
+  --bg-color: #0f151d;
+  --card-bg: #151a21;
+  --card-hover: #1d2531;
   --text-main: #ffffff;
-  --text-muted: #ffc9cd;
-  --ring-color: rgba(255, 255, 255, 0.9);
+  --text-muted: #cbd5e1;
+  --ring-color: rgba(126, 196, 206, 0.85);
 
   --font-family: 'Outfit', sans-serif;
 }
@@ -25,7 +25,7 @@ html, body {
 
 body {
   font-family: var(--font-family);
-  background: radial-gradient(circle at top right, #6b0f1a, var(--bg-color));
+  background: var(--bg-color);
   color: var(--text-main);
   min-height: 100vh;
   display: flex;

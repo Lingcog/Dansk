@@ -46,8 +46,8 @@ import { konjTransBlock, konjTransSpan, tKonj } from '../utils/konjunktioner_ext
 export function renderKonjunktionerView(container, navigateFn, extraData = {}) {
     container.innerHTML = '';
 
-    // Aktivér valgt konjunktion-nuance (standard: Dyb Ametyst-Nat)
-    applyKonjNuance(getActiveKonjNuance());
+    if (document.body) document.body.removeAttribute('data-konj-nuance');
+    if (document.documentElement) document.documentElement.removeAttribute('data-konj-nuance');
 
     const viewContainer = document.createElement('div');
     viewContainer.className = 'view-container konjunktioner-view';
@@ -1598,31 +1598,6 @@ export function renderKonjunktionerView(container, navigateFn, extraData = {}) {
     `;
     viewContainer.appendChild(hero);
 
-    // Didaktisk Grammatik-Banner med inline oversættelse
-    const bannerBox = document.createElement('div');
-    bannerBox.className = 'konj-didactic-banner';
-    bannerBox.style.background = 'rgba(234, 179, 8, 0.08)';
-    bannerBox.style.border = '1.5px solid rgba(234, 179, 8, 0.35)';
-    bannerBox.style.borderRadius = '12px';
-    bannerBox.style.padding = '0.9rem 1.25rem';
-    bannerBox.style.margin = '0 0 1.2rem 0';
-    bannerBox.style.color = '#fde047';
-    bannerBox.style.fontSize = '0.98rem';
-    bannerBox.style.lineHeight = '1.5';
-    bannerBox.style.fontWeight = '600';
-
-    const bannerTextDa = activeFelt === 2
-        ? "Ledsætningskonjunktioner (fordi, hvis, selvom, at, om...) indleder en ledsætning, hvor ordet 'ikke' ALTID tvinges foran verbet ('ikke-magneten')!"
-        : activeFelt === 3
-        ? "Når en tids-ledsætning står forrest i 'Forfeltet' ('Da jeg kom hjem, ...'), udløser det INVERSION i hovedsætningen (Verbum før Subjekt: '... drak jeg en kop te')."
-        : "Helsætningskonjunktioner (og, men, eller, for, så) forbinder to selvstændige helsætninger i 'Forbinderfeltet (F0)' – ordet 'ikke' står altid EFTER verbet.";
-
-    bannerBox.innerHTML = `
-        <div>${bannerTextDa}</div>
-        ${konjTransBlock('konj_banner_f' + activeFelt, '', 'color: #cbd5e1;')}
-    `;
-    viewContainer.appendChild(bannerBox);
-
     // Tabs Navigation tailored to Felt 1, Felt 2, or Felt 3
     const nav = document.createElement('div');
     nav.className = 'adv-tabs-nav';
@@ -1751,12 +1726,16 @@ export function renderKonjunktionerView(container, navigateFn, extraData = {}) {
             : `Underordnende tidskonjunktioner (${visibleWords.length} ord)`;
 
         const hotspotToggleBtn = document.createElement('button');
-        hotspotToggleBtn.className = `pure-toggle-btn ${showHotspots ? 'active' : ''}`;
-        hotspotToggleBtn.textContent = `Pegefelter: ${showHotspots ? 'TIL' : 'FRA'}`;
+        const updateKonjToggle = () => {
+            hotspotToggleBtn.className = `pure-toggle-btn ${!showHotspots ? 'active' : ''}`;
+            hotspotToggleBtn.innerHTML = showHotspots
+                ? `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c6.5 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3.5 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><line x1="2" y1="2" x2="22" y2="22"/></svg><span>Skjul pegefelter</span>`
+                : `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg><span>Vis pegefelter</span>`;
+        };
+        updateKonjToggle();
         hotspotToggleBtn.onclick = () => {
             showHotspots = !showHotspots;
-            hotspotToggleBtn.className = `pure-toggle-btn ${showHotspots ? 'active' : ''}`;
-            hotspotToggleBtn.textContent = `Pegefelter: ${showHotspots ? 'TIL' : 'FRA'}`;
+            updateKonjToggle();
             stage.querySelectorAll('.hotspot-pin').forEach(pin => {
                 pin.style.display = showHotspots ? 'flex' : 'none';
             });
@@ -1782,10 +1761,8 @@ export function renderKonjunktionerView(container, navigateFn, extraData = {}) {
             pin.style.top = `${item.y}%`;
             pin.style.display = showHotspots ? 'flex' : 'none';
             pin.dataset.id = item.id;
-            pin.innerHTML = `
-                <span>${idx + 1}</span>
-                <span class="hotspot-label">${item.word}</span>
-            `;
+            pin.textContent = '?';
+            pin.title = item.word;
 
             pin.onclick = (e) => {
                 e.stopPropagation();

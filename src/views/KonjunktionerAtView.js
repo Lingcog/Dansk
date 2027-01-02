@@ -26,7 +26,8 @@ import { getActiveKonjNuance, applyKonjNuance } from '../components/DesignSystem
  */
 export function renderKonjunktionerAtView(container, navigateFn, extraData = {}) {
     container.innerHTML = '';
-    applyKonjNuance(getActiveKonjNuance());
+    if (document.body) document.body.removeAttribute('data-konj-nuance');
+    if (document.documentElement) document.documentElement.removeAttribute('data-konj-nuance');
 
     const viewContainer = document.createElement('div');
     viewContainer.className = 'view-container konjunktioner-at-view';
@@ -1528,7 +1529,9 @@ export function renderKonjunktionerAtView(container, navigateFn, extraData = {})
 
         const pureBtn = document.createElement('button');
         pureBtn.className = `pure-toggle-btn ${isPureMode ? 'active' : ''}`;
-        pureBtn.textContent = isPureMode ? 'Skjul ordmærker' : 'Vis ordmærker';
+        pureBtn.innerHTML = isPureMode
+            ? `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg><span>Vis pegefelter</span>`
+            : `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c6.5 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3.5 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><line x1="2" y1="2" x2="22" y2="22"/></svg><span>Skjul pegefelter</span>`;
         pureBtn.onclick = () => {
             isPureMode = !isPureMode;
             renderTabVrimmel(parent);
@@ -1558,10 +1561,9 @@ export function renderKonjunktionerAtView(container, navigateFn, extraData = {})
             pin.style.left = `${item.x}%`;
             pin.style.top = `${item.y}%`;
             pin.dataset.id = item.id;
-            pin.innerHTML = `
-                <span>${idx + 1}</span>
-                ${!isPureMode ? `<span class="hotspot-label">${item.shortLabel}</span>` : ''}
-            `;
+            pin.textContent = '?';
+            pin.title = item.shortLabel || item.word || '';
+            if (isPureMode) pin.style.display = 'none';
 
             pin.onclick = (e) => {
                 e.stopPropagation();

@@ -2543,7 +2543,7 @@ body[data-color-mode="groen-granit"] {
 
 /* ==========================================================================
    Substantiv-fladerne (Top 100 Hub & alle 5 scener):
-   Løsning 1: Vinrød bund (#4A040B) + Dyb Skovgrønne flader (#073518)
+   Kølig nordisk skifer (#0f151d / #151a21) + 6px mørkegrøn substantiv-kant (#1f6b4e)
    ========================================================================== */
 
 .byrum-vrimmel-view,
@@ -2551,148 +2551,149 @@ body[data-color-mode="groen-granit"] {
 .koekken-vrimmel-view,
 .natur-vrimmel-view,
 .station-vrimmel-view,
-.top100-substantiver-hub,
 [data-theme="vinroed-praecision"] .byrum-vrimmel-view,
 [data-theme="vinroed-praecision"] .klasse-vrimmel-view,
 [data-theme="vinroed-praecision"] .koekken-vrimmel-view,
 [data-theme="vinroed-praecision"] .natur-vrimmel-view,
-[data-theme="vinroed-praecision"] .station-vrimmel-view,
-[data-theme="vinroed-praecision"] .top100-substantiver-hub {
-  --vp-bg: #4A040B !important;
-  --vp-bg-glow: #6B0F1A !important;
-  --vp-surface: #073518 !important;
-  --vp-surface-hover: #0c4f24 !important;
-  --vp-surface-input: #02220e !important;
-  --vp-border: #136832 !important;
-  --vp-border-focus: #a7f3d0 !important;
-  --vp-border-light: #1b793c !important;
-  --vp-primary: #22c55e !important;
-  --vp-accent: #22c55e !important;
-  --vp-text: #FFFFFF !important;
-  --vp-text-muted: #a7f3d0 !important;
-  --vp-text-subtle: #86efac !important;
+[data-theme="vinroed-praecision"] .station-vrimmel-view {
+  --vp-bg: #0f151d !important;
+  --vp-bg-glow: #151a21 !important;
+  --vp-surface: #151a21 !important;
+  --vp-surface-hover: #232d3b !important;
+  --vp-surface-input: #1a212b !important;
+  --vp-border: rgba(203, 213, 225, 0.14) !important;
+  --vp-border-focus: #7ec4ce !important;
+  --vp-border-light: rgba(203, 213, 225, 0.22) !important;
+  --vp-primary: #2b6e78 !important;
+  --vp-accent: #1f6b4e !important;
+  --vp-text: #f8fafc !important;
+  --vp-text-muted: #cbd5e1 !important;
+  --vp-text-subtle: #94a3b8 !important;
 
-  --by-bg: #4A040B !important;
-  --by-surface: #073518 !important;
-  --by-surface-hover: #0c4f24 !important;
-  --by-surface-input: #02220e !important;
-  --by-border: #136832 !important;
-  --by-border-light: #1b793c !important;
-  --by-primary: #22c55e !important;
-  --by-text: #FFFFFF !important;
-  --by-text-muted: #a7f3d0 !important;
-  --by-text-subtle: #86efac !important;
+  --by-bg: #0f151d !important;
+  --by-surface: #151a21 !important;
+  --by-surface-hover: #232d3b !important;
+  --by-surface-input: #1a212b !important;
+  --by-border: rgba(203, 213, 225, 0.14) !important;
+  --by-border-light: rgba(203, 213, 225, 0.22) !important;
+  --by-primary: #2b6e78 !important;
+  --by-text: #f8fafc !important;
+  --by-text-muted: #cbd5e1 !important;
+  --by-text-subtle: #94a3b8 !important;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
 }
 
 /* Hero Headers */
-[data-theme="vinroed-praecision"] .byrum-hero-header h1,
-[data-theme="vinroed-praecision"] .klasse-hero-header h1,
-[data-theme="vinroed-praecision"] .koekken-hero-header h1,
-[data-theme="vinroed-praecision"] .natur-hero-header h1,
-[data-theme="vinroed-praecision"] .station-hero-header h1,
-[data-theme="vinroed-praecision"] .hub-hero h1 {
-  color: #FFFFFF !important;
-  background: none !important;
-  -webkit-background-clip: unset !important;
-  -webkit-text-fill-color: #FFFFFF !important;
+:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view) :is(.byrum-hero-header, .klasse-hero-header, .kv-hero-header, .koekken-hero-header, .natur-hero-header, .station-hero-header) {
+  text-align: left !important;
+  background: #151a21 !important;
+  border: 1px solid rgba(203, 213, 225, 0.14) !important;
+  border-left: 6px solid #1f6b4e !important;
+  border-radius: 14px !important;
+  padding: 1.25rem 1.4rem !important;
+  margin-bottom: 1.2rem !important;
+  box-shadow: none !important;
 }
 
-[data-theme="vinroed-praecision"] .byrum-hero-header p,
-[data-theme="vinroed-praecision"] .klasse-hero-header p,
-[data-theme="vinroed-praecision"] .koekken-hero-header p,
-[data-theme="vinroed-praecision"] .natur-hero-header p,
-[data-theme="vinroed-praecision"] .station-hero-header p,
-[data-theme="vinroed-praecision"] .hub-hero p {
-  color: #FFFFFF !important;
-  opacity: 0.95 !important;
+:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view) :is(.byrum-hero-header, .klasse-hero-header, .kv-hero-header, .koekken-hero-header, .natur-hero-header, .station-hero-header) h1 {
+  color: #f8fafc !important;
+  background: none !important;
+  -webkit-background-clip: unset !important;
+  -webkit-text-fill-color: #f8fafc !important;
+  font-size: 1.65rem !important;
+  letter-spacing: -0.02em !important;
+  margin: 0 0 0.4rem !important;
+}
+
+:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view) :is(.byrum-hero-header, .klasse-hero-header, .kv-hero-header, .koekken-hero-header, .natur-hero-header, .station-hero-header) p {
+  color: #cbd5e1 !important;
+  opacity: 1 !important;
+  font-size: 0.95rem !important;
+  margin: 0 !important;
 }
 
 /* Tabs Navigationsrammer */
-[data-theme="vinroed-praecision"] .byrum-tabs,
-[data-theme="vinroed-praecision"] .klasse-tabs,
-[data-theme="vinroed-praecision"] .koekken-tabs,
-[data-theme="vinroed-praecision"] .natur-tabs,
-[data-theme="vinroed-praecision"] .station-tabs {
-  background: #02220e !important;
-  border: 1.5px solid #136832 !important;
-  border-radius: 16px !important;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4) !important;
+:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view) :is(.byrum-tabs, .klasse-tabs, .kv-tabs, .koekken-tabs, .natur-tabs, .station-tabs) {
+  background: #0f151d !important;
+  border: 1px solid rgba(203, 213, 225, 0.14) !important;
+  border-radius: 12px !important;
+  padding: 0.38rem !important;
+  box-shadow: none !important;
 }
 
-[data-theme="vinroed-praecision"] .byrum-tab-btn,
-[data-theme="vinroed-praecision"] .klasse-tab-btn,
-[data-theme="vinroed-praecision"] .koekken-tab-btn,
-[data-theme="vinroed-praecision"] .natur-tab-btn,
-[data-theme="vinroed-praecision"] .station-tab-btn {
-  color: #a7f3d0 !important;
+:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view) :is(.byrum-tab-btn, .klasse-tab-btn, .kv-tab-btn, .koekken-tab-btn, .natur-tab-btn, .station-tab-btn) {
+  background: transparent !important;
+  color: #94a3b8 !important;
+  border: 1px solid transparent !important;
+  border-radius: 9px !important;
+  font-size: 0.86rem !important;
+  font-weight: 700 !important;
+  padding: 0.5rem 0.95rem !important;
+}
+
+:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view) :is(.byrum-tab-btn, .klasse-tab-btn, .kv-tab-btn, .koekken-tab-btn, .natur-tab-btn, .station-tab-btn):hover {
+  background: #1a212b !important;
+  color: #f8fafc !important;
+}
+
+:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view) :is(.byrum-tab-btn, .klasse-tab-btn, .kv-tab-btn, .koekken-tab-btn, .natur-tab-btn, .station-tab-btn).active {
+  background: #2b6e78 !important;
+  border-color: #3d8b96 !important;
+  color: #f8fafc !important;
+  font-weight: 700 !important;
+  box-shadow: none !important;
+}
+
+/* Modulkort og flader i kølig nordisk skifer (#151a21) + 6px mørkegrøn kant (#1f6b4e) KUN til de 5 Substantiv-scener */
+:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view) :is(.vrimmel-card, .mission-card, .story-container, .sorting-game-box, .hotspot-detail-card, .category-card, .sentence-builder-card) {
+  background: #151a21 !important;
+  border: 1px solid rgba(203, 213, 225, 0.14) !important;
+  border-left: 6px solid #1f6b4e !important;
+  border-radius: 14px !important;
+  box-shadow: none !important;
+  color: #f8fafc !important;
+}
+
+/* Indre paneler og chips i dyb nordisk skifer (#0f151d) */
+:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view) :is(.clue-btn, .story-step-card, .story-nav-btn, .sort-word-chip, .radar-toggle-btn, .pure-image-toggle-btn, .sb-context-card, .sb-question-box, .sb-live-box, .sb-puzzle-bank, .grammar-system-banner, .grammar-legend-bar, .vrimmel-stage, .sort-bin) {
+  background: #0f151d !important;
+  border: 1px solid rgba(203, 213, 225, 0.15) !important;
+  border-radius: 10px !important;
+  color: #e2e8f0 !important;
+  box-shadow: none !important;
+  transition: all 0.18s ease !important;
+}
+
+:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view) .vrimmel-stage {
+  border-left: 6px solid #1f6b4e !important;
   border-radius: 12px !important;
 }
 
-[data-theme="vinroed-praecision"] .byrum-tab-btn:hover,
-[data-theme="vinroed-praecision"] .klasse-tab-btn:hover,
-[data-theme="vinroed-praecision"] .koekken-tab-btn:hover,
-[data-theme="vinroed-praecision"] .natur-tab-btn:hover,
-[data-theme="vinroed-praecision"] .station-tab-btn:hover {
-  background: #0c4f24 !important;
-  color: #FFFFFF !important;
+:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view) :is(.sb-puzzle-slot.slot-0, .sb-puzzle-slot.slot-2) {
+  background: linear-gradient(180deg, rgba(34, 197, 94, 0.12) 0%, #0f151d 100%) !important;
+}
+:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view) .sb-puzzle-slot.slot-1 {
+  background: linear-gradient(180deg, rgba(239, 68, 68, 0.12) 0%, #0f151d 100%) !important;
+}
+:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view) .sb-puzzle-slot.slot-3 {
+  background: linear-gradient(180deg, rgba(56, 189, 248, 0.12) 0%, #0f151d 100%) !important;
 }
 
-[data-theme="vinroed-praecision"] .byrum-tab-btn.active,
-[data-theme="vinroed-praecision"] .klasse-tab-btn.active,
-[data-theme="vinroed-praecision"] .koekken-tab-btn.active,
-[data-theme="vinroed-praecision"] .natur-tab-btn.active,
-[data-theme="vinroed-praecision"] .station-tab-btn.active {
-  background: #22c55e !important;
-  color: #02220e !important;
-  font-weight: 800 !important;
-  box-shadow: 0 4px 14px rgba(34, 197, 94, 0.45) !important;
+:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view) :is(.clue-btn, .story-nav-btn, .sort-word-chip, .radar-toggle-btn, .pure-image-toggle-btn):hover {
+  background: #232d3b !important;
+  border-color: rgba(126, 196, 206, 0.45) !important;
+  color: #f8fafc !important;
 }
 
-/* Modulkort og flader i Dyb Skovgrøn (#073518) KUN til Substantiver (ikke verber eller adjektiver) */
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .vrimmel-card,
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .mission-card,
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .story-container,
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .sorting-game-box,
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .hotspot-detail-card,
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .category-card,
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .sentence-builder-card,
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .scene-card {
-  background: #073518 !important;
-  border: 1.5px solid #136832 !important;
-  border-radius: 20px !important;
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45) !important;
-  color: #FFFFFF !important;
+:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view) :is(.sb-action-btn, .listen-word-btn, .next-mission-btn) {
+  background: #2b6e78 !important;
+  border: 1px solid #3d8b96 !important;
+  color: #f8fafc !important;
+  box-shadow: none !important;
+  border-radius: 9px !important;
 }
-
-/* Dybeste bundfelter og inputrammer i Skovgrøn (#02220e) */
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .clue-btn,
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .story-step-card,
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .story-nav-btn,
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .sort-word-chip,
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .radar-toggle-btn,
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .pure-image-toggle-btn,
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .sb-context-card,
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .sb-question-box,
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .sb-live-box,
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .sb-puzzle-bank,
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .grammar-system-banner,
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .grammar-legend-bar,
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .vrimmel-stage,
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .sort-bin {
-  background: #02220e !important;
-  border: 1.5px solid #136832 !important;
-  color: #FFFFFF !important;
-  transition: all 0.2s ease !important;
-}
-
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .clue-btn:hover,
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .story-nav-btn:hover,
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .sort-word-chip:hover,
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .radar-toggle-btn:hover,
-body:not([data-verb-nuance]):not([data-adj-nuance]) [data-theme="vinroed-praecision"] .pure-image-toggle-btn:hover {
-  background: #0c4f24 !important;
-  border-color: #22c55e !important;
-  color: #FFFFFF !important;
+:is(.byrum-vrimmel-view, .koekken-vrimmel-view, .klasse-vrimmel-view, .natur-vrimmel-view, .station-vrimmel-view) :is(.sb-action-btn, .listen-word-btn, .next-mission-btn):hover {
+  background: #35838f !important;
 }
 
 [data-theme="vinroed-praecision"] .clue-btn.selected-correct {

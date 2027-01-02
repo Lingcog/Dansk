@@ -1411,6 +1411,134 @@ export function renderByrummetView(container, navigateFn, extraData = {}) {
             background: #4ade80;
             transform: translateY(-2px);
         }
+
+        /* ==============================================================
+           NORDISK SKIFERSTIL + 6px KØLIG MØRKEGRØN SUBSTANTIV-KANTLINJE
+           ============================================================== */
+        .byrum-vrimmel-view {
+            --by-bg: #0f151d !important;
+            --by-surface: #151a21 !important;
+            --by-surface-hover: #232d3b !important;
+            --by-surface-input: #1a212b !important;
+            --by-border: rgba(203, 213, 225, 0.14) !important;
+            --by-border-light: rgba(203, 213, 225, 0.22) !important;
+            --by-primary: #2b6e78 !important;
+            --by-text: #f8fafc !important;
+            --by-text-muted: #cbd5e1 !important;
+            --by-text-subtle: #94a3b8 !important;
+            max-width: 1080px !important;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+        }
+        .byrum-vrimmel-view .byrum-hero-header {
+            text-align: left !important;
+            background: #151a21 !important;
+            border: 1px solid rgba(203, 213, 225, 0.14) !important;
+            border-left: 6px solid #1f6b4e !important;
+            border-radius: 14px !important;
+            padding: 1.25rem 1.4rem !important;
+            margin-bottom: 1.2rem !important;
+            box-shadow: none !important;
+        }
+        .byrum-vrimmel-view .byrum-hero-header h1 {
+            font-size: 1.65rem !important;
+            letter-spacing: -0.02em !important;
+            margin: 0 0 0.4rem !important;
+            color: #f8fafc !important;
+        }
+        .byrum-vrimmel-view .byrum-hero-header p {
+            color: #cbd5e1 !important;
+            opacity: 1 !important;
+            font-size: 0.95rem !important;
+            margin: 0 !important;
+            max-width: 760px !important;
+        }
+        .byrum-vrimmel-view .byrum-tabs {
+            background: #0f151d !important;
+            border: 1px solid rgba(203, 213, 225, 0.14) !important;
+            border-radius: 12px !important;
+            padding: 0.38rem !important;
+            box-shadow: none !important;
+            gap: 0.38rem !important;
+        }
+        .byrum-vrimmel-view .byrum-tab-btn {
+            background: transparent !important;
+            color: #94a3b8 !important;
+            border: 1px solid transparent !important;
+            border-radius: 9px !important;
+            font-size: 0.86rem !important;
+            font-weight: 700 !important;
+            padding: 0.5rem 0.95rem !important;
+        }
+        .byrum-vrimmel-view .byrum-tab-btn:hover {
+            background: #1a212b !important;
+            color: #f8fafc !important;
+        }
+        .byrum-vrimmel-view .byrum-tab-btn.active {
+            background: #2b6e78 !important;
+            border-color: #3d8b96 !important;
+            color: #f8fafc !important;
+            box-shadow: none !important;
+        }
+        .byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view .vrimmel-card,
+        .byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view .mission-card,
+        .byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view .story-container,
+        .byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view .sorting-game-box,
+        .byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view .hotspot-detail-card,
+        .byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view .category-card,
+        .byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view .sentence-builder-card {
+            background: #151a21 !important;
+            border: 1px solid rgba(203, 213, 225, 0.14) !important;
+            border-left: 6px solid #1f6b4e !important;
+            border-radius: 14px !important;
+            box-shadow: none !important;
+            color: #f8fafc !important;
+        }
+        .byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view .vrimmel-stage,
+        .byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view .clue-btn,
+        .byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view .story-step-card,
+        .byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view .story-nav-btn,
+        .byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view .sort-word-chip,
+        .byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view .radar-toggle-btn,
+        .byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view .pure-image-toggle-btn,
+        .byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view .sb-context-card,
+        .byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view .sb-question-box,
+        .byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view .sb-live-box,
+        .byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view .sb-puzzle-bank,
+        .byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view .grammar-legend-bar {
+            background: #0f151d !important;
+            border: 1px solid rgba(203, 213, 225, 0.15) !important;
+            border-radius: 10px !important;
+            color: #e2e8f0 !important;
+            box-shadow: none !important;
+        }
+        .byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view.byrum-vrimmel-view .vrimmel-stage {
+            border-left: 6px solid #1f6b4e !important;
+            border-radius: 12px !important;
+        }
+        .byrum-vrimmel-view .sb-puzzle-slot.slot-0,
+        .byrum-vrimmel-view .sb-puzzle-slot.slot-2 {
+            background: linear-gradient(180deg, rgba(34, 197, 94, 0.12) 0%, #0f151d 100%) !important;
+        }
+        .byrum-vrimmel-view .sb-puzzle-slot.slot-1 {
+            background: linear-gradient(180deg, rgba(239, 68, 68, 0.12) 0%, #0f151d 100%) !important;
+        }
+        .byrum-vrimmel-view .sb-puzzle-slot.slot-3 {
+            background: linear-gradient(180deg, rgba(56, 189, 248, 0.12) 0%, #0f151d 100%) !important;
+        }
+        .byrum-vrimmel-view .sb-action-btn,
+        .byrum-vrimmel-view .listen-word-btn,
+        .byrum-vrimmel-view .next-mission-btn {
+            background: #2b6e78 !important;
+            border: 1px solid #3d8b96 !important;
+            color: #f8fafc !important;
+            box-shadow: none !important;
+            border-radius: 9px !important;
+        }
+        .byrum-vrimmel-view .sb-action-btn:hover,
+        .byrum-vrimmel-view .listen-word-btn:hover,
+        .byrum-vrimmel-view .next-mission-btn:hover {
+            background: #35838f !important;
+        }
     `;
     viewContainer.appendChild(style);
 
@@ -1930,7 +2058,7 @@ export function renderByrummetView(container, navigateFn, extraData = {}) {
         let selectedCount = 0;
 
         const rawTitle = (m.id && getTranslation(m.id)) ? getTranslation(m.id) : m.title;
-        const cleanTitle = rawTitle.replace(/\s*[\(\[\{][^\)\]\}]*[\)\]\}]\s*$/, '').replace(/[\s\p{Emoji}\uFE0F]+/gu, '').trim() || rawTitle;
+        const cleanTitle = rawTitle.replace(/\s*[\(\[\{][^\)\]\}]*[\)\]\}]\s*$/, '').replace(/[\p{Extended_Pictographic}\uFE0F]+/gu, '').replace(/\s+/g, ' ').trim() || rawTitle;
 
         const header = document.createElement('div');
         header.className = 'mission-header';
@@ -1971,7 +2099,7 @@ export function renderByrummetView(container, navigateFn, extraData = {}) {
 
                     if (selectedCount === m.targetCount) {
                         const cleanDetektivComplete = getTranslation('byrum_detektiv_complete').replace(/^[\s\p{Emoji}\uFE0F]+/u, '').trim();
-                        const nextBtnText = currMissionIdx < byrumMissions.length - 1 ? getTranslation('byrum_detektiv_next') : getTranslation('byrum_detektiv_restart').replace(/[\s\p{Emoji}\uFE0F]+/gu, '').trim();
+                        const nextBtnText = currMissionIdx < byrumMissions.length - 1 ? getTranslation('byrum_detektiv_next') : getTranslation('byrum_detektiv_restart').replace(/[\p{Extended_Pictographic}\uFE0F]+/gu, '').replace(/\s+/g, ' ').trim();
                         feedbackEl.innerHTML = `
                             <div style="color: #4ade80; font-size: 1.3rem; font-weight: 800; margin-bottom: 0.8rem; display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
                                 <span>${renderDsIcon('check', '', { size: 20 })}</span>
